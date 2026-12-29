@@ -1,0 +1,35 @@
+{"titulo":"In xochitl in cuicatl",
+"texto":"«Flor y canto»: así llamaban los nahuas a la poesía. Dos poemas atribuidos a Nezahualcóyotl, explicados palabra por palabra. Toca cada verso para ver qué dice.",
+
+"poemas":[
+{"a":"Atribuido a Nezahualcóyotl",
+"n":"Quin oc ca tlamati noyollo",
+"d":"Siglo XV, copiado en el XVI",
+"c":"Nezahualcóyotl, «coyote que ayuna», fue rey de Texcoco, arquitecto y poeta. Los poemas se guardaron de memoria, y se escribieron después de la conquista: no es seguro que sean suyos.",
+"v":[
+["Quin oc ca tlamati noyollo:","kin ok ka tlamáti noyólo","Por fin lo comprende mi corazón:",[["quin","kin","por fin"],["tlamati","tlamáti","sabe"],["noyollo","noyólo","mi corazón"]]],
+["niccaqui in cuicatl,","nikkáki in kuíkatl","oigo un canto,",[["niccaqui","nikkáki","lo oigo"],["cuicatl","kuíkatl","canto"]]],
+["niquitta in xochitl.","nikítta in shóchitl","veo una flor.",[["niquitta","nikítta","la veo"],["xochitl","shóchitl","flor"]]],
+["¡Maca in cuetlahuia in tlalticpac!","máka in kuetlahuía in tlaltíkpak","¡Que no se marchite en la tierra!",[["maca","máka","que no"],["cuetlahuia","kuetlahuía","se marchita"],["tlalticpac","tlaltíkpak","sobre la tierra"]]]],
+"q":[
+["¿Quién comprende al fin?","Su corazón","El rey","La flor"],
+["¿Qué desea?","Que la flor no se marchite","Que llueva","Ganar la guerra"]]},
+
+{"a":"Atribuido a Nezahualcóyotl",
+"n":"Niquitoa",
+"d":"Siglo XV, copiado en el XVI",
+"c":"El poema náhuatl más conocido: nada dura, ni lo más duro ni lo más bello. El jade, el oro y las plumas de quetzal eran lo más precioso que había.",
+"v":[
+["Niquitoa ni Nezahualcoyotl:","nikitóa ni nesahualkóyotl","Lo digo yo, Nezahualcóyotl:",[["niquitoa","nikitóa","lo digo"],["nezahual","nesáhual","que ayuna"],["coyotl","kóyotl","coyote"]]],
+["¿cuix oc nelli nemohua in tlalticpac?","kuish ok néli nemóhua in tlaltíkpak","¿acaso de verdad se vive en la tierra?",[["cuix","kuish","acaso"],["nelli","néli","de verdad"],["nemohua","nemóhua","se vive"]]],
+["An nochipa tlalticpac:","an nochípa tlaltíkpak","No para siempre en la tierra:",[["nochipa","nochípa","siempre"]]],
+["zan achica ye nican.","san achíka ye níkan","solo un momento aquí.",[["zan","san","solo"],["achica","achíka","un momento"],["nican","níkan","aquí"]]],
+["Tel ca chalchihuitl no xamani,","tel ka chalchíhuitl no shamáni","Aunque sea jade, se quiebra;",[["chalchihuitl","chalchíhuitl","jade"],["xamani","shamáni","se quiebra"]]],
+["no teocuitlatl in tlapani,","no teokuítlatl in tlapáni","aunque sea oro, se rompe;",[["teocuitlatl","teokuítlatl","oro"],["tlapani","tlapáni","se rompe"]]],
+["no quetzalli poztequi.","no ketsáli postéki","aunque sea pluma de quetzal, se desgarra.",[["quetzalli","ketsáli","pluma de quetzal"],["poztequi","postéki","se quiebra"]]],
+["An nochipa tlalticpac:","an nochípa tlaltíkpak","No para siempre en la tierra:",[]],
+["zan achica ye nican.","san achíka ye níkan","solo un momento aquí.",[]]],
+"q":[
+["¿Cuánto se está en la tierra?","Un momento","Siempre","Cien años"],
+["¿Qué se quiebra aunque sea duro?","El jade","El agua","El canto"],
+["¿Qué se rompe aunque sea oro?","El oro","El templo","La tierra"]]}]}

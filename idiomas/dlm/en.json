@@ -1,0 +1,467 @@
+{"niveles":[
+["Udaina's house","Introduce yourself, the bell, the house, the family, counting, eating and drinking, animals and the weather."],
+["The proverbs of Krk","Festivals, the vineyard, the sea, the language, love, work and the farewell."]],
+
+"lecciones":[
+{"n":"I am Tuone",
+"w":[
+["I","yoo"],
+["you","too"],
+["he","yahl"],
+["she","YAH-lah"],
+["name","nowm"],
+["man","YOM-noh"]],
+"f":[
+["am","sy"],
+["Tuone (Anthony)","TWOH-neh"],
+["Udaina","oo-DY-nah"],
+["by/of","deh"],
+["nickname","sow-prah-NOWM"],
+["Burbur","boor-BOOR"]],
+"p":[
+["I am Tuone Udaina.","yoo sy TWOH-neh oo-DY-nah."],
+["By nickname Burbur.","deh sow-prah-NOWM boor-BOOR."]],
+"g":["The last one","Dalmatian was the Latin language of the coast of Croatia. Tuone Udaina, who was a ship's postman and sacristan on the island of Krk, was the last who knew it. Nearly everything you are going to read was said by him. He had learnt it by listening to his parents, who spoke it so that the children wouldn't understand them."]},
+
+{"n":"The bell",
+"w":[
+["gentleman/sir","seeg-NOWR"],
+["lady","DOH-nah"],
+["church","bah-SAHL-kah"],
+["priest","praht"],
+["mass","MY-ssah"],
+["bell","kahn-PWOH-nah"]],
+"f":[
+["who","kee"],
+["it","lah"],
+["rings/plays","SOO-nah"],
+["the (masculine)","el"],
+["biggest","MOW-rah"],
+["vespers","VYAHS-proh"]],
+"p":[
+["Who rings it?","kee lah SOO-nah?"],
+["The gentleman rings it.","el seeg-NOWR lah SOO-nah."],
+["The biggest bell rings.","SOO-nah lah kahn-PWOH-nah MOW-rah."],
+["It rings for vespers.","SOO-nah el VYAHS-proh."]],
+"g":["Sister of Romanian and Italian","Basalca, church, comes from basilica, like Romanian biserică. Canpuona is Italian campana: Latin a usually ends up as uo. A sacristan like Udaina must have talked a lot about bells; besides, he was hard of hearing, and had hardly any teeth left when the linguists went to see him."]},
+
+{"n":"At home",
+"w":[
+["house/home","KWOH-sah"],
+["door","PWAHR-tah"],
+["window","foo-NYAHS-trah"],
+["bed","lyaht"],
+["fireplace","kah-MIGHN"],
+["fire","fook"]],
+"f":[
+["let's go","ZY-meh"],
+["to the","ahl"],
+["in","een"],
+["here","kowk"],
+["to","ah"]],
+"p":[
+["Let's go to the fire in the fireplace.","ZY-meh ahl fook een kah-MIGHN."],
+["Let's go home here.","ZY-meh kowk ah KWOH-sah."]],
+"g":["Vowels that split","Puarta is Latin porta, door; liat, lectus, bed; cuosa, casa, house. Dalmatian split nearly every stressed vowel, even more than Spanish."]},
+
+{"n":"One, two, three",
+"w":[
+["one/a","yoyn"],
+["two","doy"],
+["three","trah"],
+["four","kwah-TER"],
+["five","cheenk"],
+["six","see"]],
+"f":[
+["we","noy"],
+["company","koon-pah-NAH-yah"],
+["years","yayn"]],
+"p":[
+["We three in company.","noy trah een koon-pah-NAH-yah."],
+["Three, four years.","trah kwah-TER yayn."]],
+"g":["The k nobody else kept","Dalmatian kept the Latin k where French, Spanish and Italian lost it: dik is ten, decem, and kenur is to dine, cenare. Only Sardinian does something similar."]},
+
+{"n":"The family",
+"w":[
+["father","TWOH-tah"],
+["mother","NYEH-nah"],
+["brother","FROO-troh"],
+["sister","sowr"],
+["wife/woman","moo-LYER"],
+["son","fayly"]],
+"f":[
+["daughters","FAY-lyeh"],
+["and","eh"],
+["sons","FAY-lyee"],
+["my/me","meh"],
+["first","PRY-moh"]],
+"p":[
+["Five daughters and two sons.","cheenk FAY-lyeh eh doy FAY-lyee."],
+["My first son.","el meh fayly PRY-moh."]],
+"g":["Udaina's family","The first sentence is his count of his own children. On the island people already spoke Venetian and Croatian, and with them the father's language was lost."]},
+
+{"n":"Half past seven",
+"w":[
+["seven","SYAHP-toh"],
+["eight","vwaht"],
+["nine/new","noof"],
+["ten","deek"],
+["hundred","syahnt"],
+["hour","YOW-rah"]],
+"f":[
+["how many","KOON-teh"],
+["hours","YOW-reh"],
+["we have","YY-meh"],
+["half","MEE-ssah"]],
+"p":[
+["How many hours do we have?","KOON-teh YOW-reh YY-meh?"],
+["Seven hours and a half.","SYAHP-toh YOW-reh eh MEE-ssah."]],
+"g":["What time is it?","You asked cunte jaure jaime, how many hours do we have. Vuat, eight, is Latin octo, and siapto, seven, is septem; notice that the p is still there."]},
+
+{"n":"Bread and wine",
+"w":[
+["bread","poon"],
+["wine","vighn"],
+["water","YAH-kwah"],
+["meat","KWOR-noh"],
+["fish","pahsk"],
+["white","ywahlb"]],
+"f":[
+["this","kost"],
+["is/are","sahnt"],
+["good","boon"],
+["a (in front)","oon"],
+["little (not much)","powk"],
+["black","nyahr"]],
+"p":[
+["This wine is good.","kost vighn sahnt boon."],
+["A little white bread and a little black.","oon powk deh poon ywahlb eh oon powk deh nyahr."]],
+"g":["Easter bread","The second sentence is from a tale by Udaina: his wife asks him what they will eat at the festival, and he answers that the white bread will be for them and the black, with wine, for the poor who knock at the door."]},
+
+{"n":"Eating and drinking",
+"w":[
+["eat/to eat","mahn-KOOR"],
+["drink/to drink","bahr"],
+["glass","meh-ZOOL"],
+["coffee","kah-FEH"],
+["dinner","KY-nah"],
+["lunch","preenz"]],
+"f":[
+["drink (order, plural)","BY-teh"],
+["not","noo"],
+["I eat","mah-NY-koh"],
+["nothing","NOH-lyah"],
+["I have","yy"],
+["drunk","beh-VOYT"]],
+"p":[
+["Drink this glass of wine.","BY-teh kost meh-ZOOL deh vighn."],
+["I eat nothing (not nothing).","yoo noo mah-NY-koh NOH-lyah."],
+["I have drunk the coffee.","yoo yy beh-VOYT el kah-FEH."]],
+"g":["Verbs in -ur","Latin infinitives in -are end in -ur: mancur, to eat; favlur, to speak; cantur, to sing. Not and nothing go together: ju nu manaico nolia, “I don't eat nothing”, is good grammar here."]},
+
+{"n":"Animals",
+"w":[
+["dog","kwon"],
+["cat","yaht"],
+["ox","boo"],
+["goat","kah-prah-EE-nah"],
+["sheep","PEE-rah"],
+["hen","gah-LY-nah"]],
+"f":[
+["eats","mah-NY-kah"],
+["that/what","keh"],
+["small/little","PEH-loh"],
+["look after","KOW-tah"],
+["the (feminine plural)","leh"],
+["sheep (several)","PEE-reh"]],
+"p":[
+["Dog does not eat dog.","kwon noo mah-NY-kah deh kwon."],
+["The cat that is in the house is small.","el yaht keh sahnt een KWOH-sah sahnt PEH-loh."],
+["Look after the ox, the sheep, the goat.","KOW-tah el boo, leh PEE-reh, lah kah-prah-EE-nah."]],
+"g":["Changing the vowel","The plural is made by changing the vowel, as in Italian and Romanian: pira, pire; feilg, feilgi. No s is added, as it is in English."]},
+
+{"n":"The sun and the wind",
+"w":[
+["sun","sowl"],
+["moon","LOY-nah"],
+["star","STAH-lah"],
+["wind","vyahnt"],
+["rain","ploh-VAH-yah"],
+["dew","roo-ZOO-dah"]],
+"f":[
+["hot","kwold"],
+["after","dah-POO"],
+["will come","veh-NAH-roh"],
+["weather/time","tyahnp"]],
+"p":[
+["The sun is hot.","el sowl sahnt kwold."],
+["The wind will come.","el vyahnt veh-NAH-roh."],
+["After the rain will come the good weather.","dah-POO lah ploh-VAH-yah veh-NAH-roh el boon tyahnp."]],
+"g":["A future straight from Latin","Venaro, will come, comes from Latin venero, “I shall have come”. Spanish, French and Italian made their future with the verb to have; Dalmatian didn't."]},
+
+{"n":"This morning",
+"w":[
+["day","dy"],
+["night","nwaht"],
+["morning","des-MOON"],
+["evening","SAH-rah"],
+["now","moot"],
+["week","seh-teh-MOO-nah"]],
+"f":[
+["this (feminine)","KOS-tah"],
+["will make","FOO-roh"],
+["fine/beautiful","byahl"],
+["fallen","kahs-KOO-tah"]],
+"p":[
+["This morning the weather will be fine.","KOS-tah des-MOON FOO-roh byahl tyahnp."],
+["What weather will it make this morning?","keh tyahnp FOO-roh KOS-tah des-MOON?"],
+["Tonight the dew has fallen.","KOS-tah nwaht sahnt kahs-KOO-tah lah roo-ZOO-dah."]],
+"g":["The bora","On Krk the bora rules, a cold wind that comes down from the mountains and strips the rocks on the coast facing the mainland. The good land, with vines and olive trees, is on the other side."]},
+
+{"n":"Festivals",
+"w":[
+["festival","FYAHS-tah"],
+["Christmas","nah-DWAHL"],
+["Easter","pwosk"],
+["square","plahs"],
+["dress/to dress","ves-TER"],
+["sleep/to sleep","door-MER"]],
+"f":[
+["fine (feminine plural)/fine/beautiful","BYAH-leh"],
+["festivals","FYAHS-teh"],
+["those/the ones","KOH-leh"]],
+"p":[
+["Fine festivals, fine dressing.","BYAH-leh FYAHS-teh, byahl ves-TER."],
+["Fine festivals, fine sleeping.","BYAH-leh FYAHS-teh, byahl door-MER."],
+["The festivals of Christmas by the fire, those of Easter in the square.","leh FYAHS-teh deh nah-DWAHL ahl fook, KOH-leh deh pwosk een plahs."]],
+"g":["Proverbs of half of Europe","The linguist Antonio Ive wrote them down on Krk around 1880. The one about Christmas and Easter is told all over Europe: if Christmas is spent outdoors, Easter will be spent by the fire, people say when the weather goes the other way round."]},
+
+{"n":"The vineyard",
+"w":[
+["vineyard","VY-nyah"],
+["grape","YOY-vah"],
+["fruit","froyt"],
+["tree","YAHR-bool"],
+["olive tree","oo-LIGHV"],
+["fig tree","FEE-keer"]],
+"f":[
+["beautiful (feminine)","BYAH-lah"],
+["little (feminine)","POW-kah"],
+["there will be","FEH-roh"],
+["outside/in the fields","FOO-reh"],
+["plants","PYAHN-teh"]],
+"p":[
+["Beautiful the vineyard and little the grape.","BYAH-lah lah VY-nyah eh POW-kah lah YOY-vah."],
+["There will be in the fields a hundred plants of olive tree.","FEH-roh ah FOO-reh syahnt PYAHN-teh deh oo-LIGHV."]],
+"g":["Pretty, but no grapes","The proverb is said of someone who is all show. Krk still makes a famous white wine, žlahtina, and an oil the Romans already praised."]},
+
+{"n":"Hard with hard",
+"w":[
+["hard","doyr"],
+["wall","moyr"],
+["mountain","mwahnt"],
+["forest/wood","der-MOON"],
+["sea","MWOH-reh"],
+["place","lwok"]],
+"f":[
+["with","koon"],
+["makes","fah-KAH-yah"],
+["can (it)","poh-TAH-yah"],
+["fall","kahs-KOOR"],
+["beside","AH-lyeh"],
+["of the","del"]],
+"p":[
+["Hard with hard does not make a good wall.","doyr koon doyr noo fah-KAH-yah boon moyr."],
+["The fruit cannot fall but beside the tree.","el froyt noo poh-TAH-yah kahs-KOOR keh AH-lyeh del YAHR-bool."]],
+"g":["The apple and the tree","The second proverb is our “the apple doesn't fall far from the tree”. Dermun, forest, is a curious word: on Krk there are still woods called Drmun."]},
+
+{"n":"The crab and the moon",
+"w":[
+["full","plighn"],
+["empty","svowd"],
+["crab","groons"],
+["boat","BAHR-kah"],
+["net","RAH-dah"],
+["mackerel (fish)","lah-KAHRT"]],
+"f":[
+["full (feminine)","PLY-nah"],
+["empty (feminine)","SVOW-dah"]],
+"p":[
+["Full moon, the crab is empty.","LOY-nah PLY-nah, el groons sahnt svowd."],
+["Empty moon, the crab is full.","LOY-nah SVOW-dah, el groons sahnt plighn."]],
+"g":["Fishermen's lore","They still say it in many harbours: at full moon crabs have little meat. The new moon is called empty here."]},
+
+{"n":"Vegliote",
+"w":[
+["Vegliote","veh-klee-SOON"],
+["speak/to speak","fah-VLOOR"],
+["word","pah-ROW-lah"],
+["law","leeg"],
+["Krk/Veglia","VEE-klah"],
+["old/old man","veh-TROON"]],
+"f":[
+["let's speak","fah-VLOO-meh"],
+["in (before v)","en"],
+["we (“we others”)","noh-YEEL-tree"],
+["lasts","doo-RAH-yah"],
+["one (feminine)","YOY-nah"],
+["of Krk","veh-klee-SOO-nah"]],
+"p":[
+["Let us speak in Vegliote.","fah-VLOO-meh en veh-klee-SOON noh-YEEL-tree."],
+["The law of Krk lasts one week.","lah leeg veh-klee-SOO-nah doo-RAH-yah YOY-nah seh-teh-MOO-nah."]],
+"g":["Veglia, Vikla, Krk","The island is called Krk in Croatian, Veglia in Italian and Vikla in Dalmatian, which comes from “old city”. There were other Dalmatians: that of Ragusa, today Dubrovnik, was lost in the 15th century, and only odd words are left."]},
+
+{"n":"Girls and Saturdays",
+"w":[
+["love","ah-MOWR"],
+["Saturday","SOO-bah-too"],
+["girl","TROH-kah"],
+["boy","trok"],
+["heart","koor"],
+["soul","YAHM-nah"]],
+"f":[
+["no (not any)","nen-CHOYN"],
+["without","SYAHN-sah"],
+["no (feminine)","nen-CHOY-nah"]],
+"p":[
+["No Saturday without sun.","nen-CHOYN SOO-bah-too SYAHN-sah sowl."],
+["No girl without love.","nen-CHOY-nah TROH-kah SYAHN-sah ah-MOWR."]],
+"g":["No Saturday without sun","In Spain and Sardinia the proverb is the same: no Saturday without sun, no girl without love. Trok and troka don't come from Latin; they were taken from the Slavic neighbours."]},
+
+{"n":"Working",
+"w":[
+["work/job","lah-VOOR"],
+["money","byek"],
+["things/clothes","ROW-bah"],
+["graze/to graze","pahs-koh-LOOR"],
+["cellar","KAHN-bah"],
+["street/time (once)","ky"]],
+"f":[
+["I take to graze","pahs-koh-LAH-yoh"],
+["go (order, plural)","ZY-teh"],
+["fetch","leh-VOOR"]],
+"p":[
+["I take the sheep to graze here.","yoo pahs-koh-LAH-yoh leh PEE-reh kowk."],
+["Go and fetch wine in the cellar.","ZY-teh leh-VOOR del vighn een KAHN-bah."]],
+"g":["The girl in white","The first sentence is from a scary story: a shepherd finds some white clothes in the forest, and a girl who isn't of this world comes to ask for them. In payment she gives him more sheep than he can count, as long as he doesn't look back. He looks back."]},
+
+{"n":"A hundred thoughts",
+"w":[
+["fear","TY-mah"],
+["evil/bad","mool"],
+["thought","peen-sah-MYAHNT"],
+["debt","deh-beh-TYAHN"],
+["alive","vyoo"],
+["dead","mwahrt"]],
+"f":[
+["not (another form)","noon"],
+["they pay","PAH-kwah"],
+["does (in proverbs)","foh"],
+["thinks","pyahns"],
+["bishop","VES-kee"]],
+"p":[
+["A hundred thoughts do not pay one debt.","syahnt peen-sah-MYAHNT noon PAH-kwah yoyn deh-beh-TYAHN."],
+["Who does evil, evil thinks.","kee foh mool, mool pyahns."],
+["The bishop is dead.","sahnt mwahrt el VES-kee."]],
+"g":["The 10th of June 1898","That day Udaina was helping to build a road on his island. A charge of explosive went off too soon and killed him. He was 74. With him the language ended. The linguist Matteo Bartoli had spoken with him the year before and published everything."]},
+
+{"n":"Stay a little",
+"w":[
+["life","VY-tah"],
+["health","sahn-TOOT"],
+["world","mwahnd"],
+["God","dee"],
+["cheerful","ah-leh-GER"],
+["voice","vowk"]],
+"f":[
+["stay (order, plural)","res-TWOH-teh"],
+["still/yet","yoon-KOW-rah"],
+["to you all","veh"],
+["I commend","reh-koh-MWAHND"],
+["mine (feminine)","MAH-yah"]],
+"p":[
+["Stay here a little still.","res-TWOH-teh oon powk yoon-KOW-rah kowk."],
+["I commend to you all my health.","veh reh-koh-MWAHND lah sahn-TOOT MAH-yah."]],
+"g":["What is left","Some Dalmatian words are still alive in the Croatian of the coast: jarbol is a ship's mast, and is the same as jarbul, tree. The second sentence is from when Udaina thanks a gentleman."]}],
+
+"poemas":{"titulo":"Texts","texto":"A serenade, a tale and the Lord's Prayer, as the last speaker or his people kept them in memory, explained word by word. Tap a line to see what it says.",
+"poemas":[
+{"d":"Collected by Antonio Ive and published in 1886",
+"c":"Udaina sang it when he was young, at night, with his friends, under his sweetheart's windows. A few lines from the middle, which can't be read well, are missing here.",
+"v":[
+["I have come by night to this street,","yoo yy veh-NOYT deh nwaht een KOS-tah ky,",[["I have come","yy veh-NOYT"],["night","nwaht"],["street","ky"]]],
+["I see the walls and the door shut:","yoo vyahd leh MOY-reh eh lah PWAHR-tah een-seh-RWOH-tah:",[["I see","vyahd"],["walls","MOY-reh"],["door","PWAHR-tah"],["shut","een-seh-RWOH-tah"]]],
+["I do not see the one who has taken my heart.","noo vyahd KOH-lah keh meh ah PRY-soh el koor.",[["that one","KOH-lah"],["taken","PRY-soh"],["heart","koor"]]],
+["If we have no house to go and stay in,","seh nown ah-VRY-meh KWOH-sah ahn-DEH-ah stoor,",[["if","seh"],["not","nown"],["we shall have","ah-VRY-meh"],["house","KWOH-sah"],["stay","stoor"]]],
+["one of straw we shall have made for us;","YOY-nah deh PAH-yah noy lah FER-meh foor;",[["one","YOY-nah"],["straw","PAH-yah"],["we shall make","FER-meh"],["make","foor"]]],
+["if we have no house nor little house,","seh nown ah-VRY-meh KWOH-sah neh koo-SAH-tah,",[["nor","neh"],["little house","koo-SAH-tah"]]],
+["the two of us will make a blessed life.","noy dooy FAHR-meh lah VY-tah beh-neh-DAH-tah.",[["two","dooy"],["we shall make","FAHR-meh"],["life","VY-tah"],["blessed","beh-neh-DAH-tah"]]]],
+"q":[
+["What will they make the house of?","Straw","Stone","Gold"],
+["How does he find the door?","Shut","Open","Broken"]]},
+
+{"n":"The sleeping girl",
+"d":"Told as having happened to a certain Frane",
+"c":"A boy finds a girl in white asleep in the sun and shades her with some branches. She isn't of this world. It is the beginning of the tale, with one or two sentences removed.",
+"v":[
+["Once there was a boy.","YOY-nah ky YEH-rah yoyn trok.",[["time","ky"],["was, there was","YEH-rah"],["a","yoyn"],["boy","trok"]]],
+["This boy went to the fields, to Valdemaur","kost trok yight zight ah FOO-reh ah vahl-deh-MOWR",[["has gone","yight zight"],["outside, to the fields","FOO-reh"]]],
+["and saw a girl dressed in white","eh yight veh-DOYT YOY-nah TROH-kah ves-TYAHT deh blahnk",[["has seen","yight veh-DOYT"],["girl","TROH-kah"],["dressed","ves-TYAHT"],["white","blahnk"]]],
+["who was sleeping.","keh lah door-MAH-yah.",[["was sleeping","door-MAH-yah"]]],
+["He saw that behind him went a little white dog.","el veh-DAH-yah keh gheh vees dah dree yoyn PEH-loh kwon blahnk.",[["saw","veh-DAH-yah"],["goes to him","gheh vees"],["behind","dah dree"],["little","PEH-loh"],["dog","kwon"]]],
+["He stopped, all terrified with fear,","yahl seh fer-MWAH tot spah-see-MWOT deh lah TY-mah",[["stopped","seh fer-MWAH"],["all","tot"],["terrified","spah-see-MWOT"],["fear","TY-mah"]]],
+["and asked her what she wanted.","eh gheh doo-mahn-DWAH KOW-sah keh lah BOO-leh.",[["to her","gheh"],["asked","doo-mahn-DWAH"],["what thing","KOW-sah"],["wants","BOO-leh"]]]],
+"q":[
+["What was following him?","A white dog","A cat","A sheep"],
+["How was the girl dressed?","In white","In black","In red"]]},
+
+{"a":"Prayer",
+"d":"Traditional from Krk",
+"c":"The Lord's Prayer in Vegliote, as given by the Italian Wikipedia. Compare it with Latin, Italian or Spanish: nearly all the words are sisters.",
+"v":[
+["Our Father, who art in heaven,","TWOH-tah NWES-ter, keh teh SAHN-teh een-TEL seel,",[["father","TWOH-tah"],["our","NWES-ter"],["you are","SAHN-teh"],["in the","een-TEL"],["heaven","seel"]]],
+["hallowed be thy name.","sight sahn-tee-fee-KWOT el nowm toh.",[["be","sight"],["hallowed","sahn-tee-fee-KWOT"],["name","nowm"],["your","toh"]]],
+["Thy kingdom come.","VEE-nyah el RIGHG-noh toh.",[["come","VEE-nyah"],["kingdom","RIGHG-noh"]]],
+["Thy will be done, as in heaven, so on earth.","sight fwot lah voh-loon-TWOT TOH-ah, KOY-sah een seel, KOY-sah een TYAH-rah.",[["done","fwot"],["will","voh-loon-TWOT"],["so","KOY-sah"],["earth","TYAH-rah"]]],
+["Give us this day our daily bread.","DWOH-teh kost dy el poon NWES-ter koh-tee-DYOON.",[["give us","DWOH-teh"],["day","dy"],["bread","poon"],["daily","koh-tee-DYOON"]]],
+["And forgive our debts,","eh reh-meh-TYY leh NWES-treh deh-BEH-teh,",[["forgive","reh-meh-TYY"],["debts","deh-BEH-teh"]]],
+["as we forgive our debtors.","KOY-sah noh-YEEL-tree reh-meh-tyah-EE-meh ah ee NWES-tree deh-beh-TWAHR.",[["we","noh-YEEL-tree"],["we forgive","reh-meh-tyah-EE-meh"],["debtors","deh-beh-TWAHR"]]],
+["And lead us not into temptation,","eh nown neh meh-NOOR een ten-tah-tyah-OON,",[["not","nown"],["lead","meh-NOOR"],["temptation","ten-tah-tyah-OON"]]],
+["but deliver us from evil.","mooy deh-lee-beh-RYY-neh dahl mool.",[["but","mooy"],["deliver us","deh-lee-beh-RYY-neh"],["evil","mool"]]]],
+"q":[
+["What is asked for this day?","Bread","Wine","The sun"],
+["What must we be delivered from?","Evil","The sea","The night"]]}]},
+
+"info":{
+"familia": [
+"Indo-European",
+"Italic",
+"Romance",
+"Dalmatian"
+],
+"hablantes": "Nobody since 1898",
+"detalle": "The last person who knew it, Tuone Udaina, died in an accident on the 10th of June 1898. This course teaches his dialect, Vegliote, from the island of Krk. Linguists don't agree on which languages to group it with: it has things of Italian and things of Romanian.",
+"historia": [
+"When the Roman Empire fell, the cities on the coast went on speaking Latin, and the Slavs settled around them. From that Latin came Dalmatian.",
+"There were several. That of Ragusa, today Dubrovnik, was the official language of the republic until the 15th century. Between the Croatian of the countryside and the Venetian of the ships, it died out city by city.",
+"In the 19th century it was left only on Krk. Giambattista Cubich and Antonio Ive collected words, tales and proverbs, and Matteo Bartoli interviewed Udaina in 1897. His book came out in German in 1906."
+],
+"fuentes": [
+[
+"Wikipedia: Lingua dalmatica",
+"https://it.wikipedia.org/wiki/Lingua_dalmatica"
+],
+[
+"Antonio Ive, «L’antico dialetto di Veglia» (1886)",
+"https://archive.org/details/archivioglottolo09fireuoft"
+],
+[
+"Wikipedia: Dalmatian language",
+"https://en.wikipedia.org/wiki/Dalmatian_language"
+]
+]
+},
+
+"arte":"The old harbour of Krk, with stone walls, a bell tower and red roofs by the Adriatic; a boat with a lateen sail, a crab and an olive tree",
+
+"creditos":"# Sources of the Dalmatian course\n\nVariety: Vegliote, the dialect of the island of Krk (Veglia).\n\nSentences: none is made up. Nearly all were dictated by Tuone Udaina.\n\n- Antonio Ive, “L'antico dialetto di Veglia”, *Archivio Glottologico Italiano* IX, 1886, pages 115-187, in the public domain, read on [archive.org](https://archive.org/details/archivioglottolo09fireuoft). It gives the Italian translation of proverbs and sentences; the tales and Udaina's life are untranslated, and were translated for the course.\n- The text was read from the automatic scan, which has faults: misread letters have been corrected by eye (“sani” for “sant”, “cosi” for “cost”). It has not been compared with the printed page.\n- Spelling: Ive's, without his accents.\n- The Lord's Prayer is the one given by the [Italian Wikipedia](https://it.wikipedia.org/wiki/Lingua_dalmatica). The modern texts in “Neo-Dalmatian” that go around the internet have not been used.\n\nWords: from Ive's vocabulary and the texts; some, from memory or from the table on the Spanish Wikipedia. They have not been checked one by one.\n\nPronunciation guide: worked out by a program from Ive's spelling, with the stress put in by rule; it is approximate.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. Translations, pronunciation, grammar and culture notes were written for the course. No specialist has reviewed them.\n\nFlag: our own drawing after the historical arms of Dalmatia, three crowned lions' heads on blue. It isn't an official flag. Cover and border: drawn for the app.\n\n## I am Tuone\n- Ju sai Tuone Udaina. — I am Tuone Udaina. (Ive, § VI, 3, life of Udaina, told by himself)\n- De saupranaum Burbur. — By nickname Burbur. (Ive, § VI, 3, life of Udaina, told by himself)\n\n## The bell\n- Chi la suna? — Who rings it? (Ive, § VI, 8, frases sueltas)\n- El signaur la suna. — The gentleman rings it. (Ive, § VI, 8, frases sueltas)\n- Suna la canpuona maura. — The biggest bell rings. (Ive, § VI, 8, frases sueltas)\n- Suna el viaspro. — It rings for vespers. (Ive, § VI, 8, frases sueltas)\n\n## At home\n- Zaime al fuk in camain. — Let's go to the fire in the fireplace. (Ive, § VI, 8, frases sueltas)\n- Zaime cauk a cuosa. — Let's go home here. (Ive, § VI, 8, frases sueltas)\n\n## One, two, three\n- Noi tra in cunpanaja. — We three in company. (Ive, § VI, 8, frases sueltas)\n- Tra quater jein. — Three, four years. (Ive, § VI, textos dictados por Udaina)\n\n## The family\n- Cink feilge e doi feilgi. — Five daughters and two sons. (Ive, § VI, 3, life of Udaina, told by himself)\n- El me feilg praimo. — My first son. (Ive, § VI, 8, frases sueltas)\n\n## Half past seven\n- Cunte jaure jaime? — How many hours do we have? (Ive, § VI, 8, frases sueltas)\n- Siapto jaure e missa. — Seven hours and a half. (Ive, § VI, 8, frases sueltas)\n\n## Bread and wine\n- Cost vain sant bun. — This wine is good. (Ive, § VI, 8, frases sueltas)\n- Un pauk de pun jualb e un pauk de niar. — A little white bread and a little black. (Ive, § VI, textos dictados por Udaina)\n\n## Eating and drinking\n- Baite cost mezul de vain. — Drink this glass of wine. (Ive, § VI, 8, frases sueltas)\n- Ju nu manaico nolia. — I eat nothing (not nothing). (Ive, § VI, 8, frases sueltas)\n- Ju jai bevoit el café. — I have drunk the coffee. (Ive, § VI, 8, frases sueltas)\n\n## Animals\n- Cuon nu manaica de cuon. — Dog does not eat dog. (Ive, § VI, 7, refranes)\n- El jat che sant in cuosa sant pelo. — The cat that is in the house is small. (Ive, § VI, 8, frases sueltas)\n- Cauta el bu, le pire, la capraina. — Look after the ox, the sheep, the goat. (Ive, § VI, 8, frases sueltas)\n\n## The sun and the wind\n- El saul sant cuold. — The sun is hot. (Ive, § VI, 8, frases sueltas)\n- El viant venaro. — The wind will come. (Ive, § VI, 8, frases sueltas)\n- Dapu la plovaja venaro el bun tianp. — After the rain will come the good weather. (Ive, § VI, 7, refranes)\n\n## This morning\n- Costa desmun furo bial tianp. — This morning the weather will be fine. (Ive, § VI, 8, frases sueltas)\n- Che tianp furo costa desmun? — What weather will it make this morning? (Ive, § VI, 8, frases sueltas)\n- Costa nuat sant cascuta la ruzuda. — Tonight the dew has fallen. (Ive, § VI, 8, frases sueltas)\n\n## Festivals\n- Biale fiaste, bial vester. — Fine festivals, fine dressing. (Ive, § VI, 7, refranes)\n- Biale fiaste, bial durmer. — Fine festivals, fine sleeping. (Ive, § VI, 7, refranes)\n- Le fiaste de Nadual al fuk, cole de Puosk in plas. — The festivals of Christmas by the fire, those of Easter in the square. (Ive, § VI, 7, refranes)\n\n## The vineyard\n- Biala la vaigna e pauca la joiva. — Beautiful the vineyard and little the grape. (Ive, § VI, 7, refranes)\n- Fero a fure siant piante de ulaiv. — There will be in the fields a hundred plants of olive tree. (Ive, § VI, 8, frases sueltas)\n\n## Hard with hard\n- Doir cun doir nu facaja bun moir. — Hard with hard does not make a good wall. (Ive, § VI, 7, refranes)\n- El froit nu potaja cascur che alle del jarbul. — The fruit cannot fall but beside the tree. (Ive, § VI, 7, refranes)\n\n## The crab and the moon\n- Loina plaina, el gruns sant svaud. — Full moon, the crab is empty. (Ive, § VI, 7, refranes)\n- Loina svauda, el gruns sant plain. — Empty moon, the crab is full. (Ive, § VI, 7, refranes)\n\n## Vegliote\n- Favlume en veclisun nojiltri. — Let us speak in Vegliote. (Ive, § VI, 8, frases sueltas)\n- La lig veclisuna duraja joina setemuna. — The law of Krk lasts one week. (Ive, § VI, 7, refranes)\n\n## Girls and Saturdays\n- Nencjoin subatu siansa saul. — No Saturday without sun. (Ive, § VI, 7, refranes)\n- Nencjoina troka siansa amaur. — No girl without love. (Ive, § VI, 7, refranes)\n\n## Working\n- Ju pascolajo le pire cauk. — I take the sheep to graze here. (Ive, § VI, textos dictados por Udaina)\n- Zaite levur del vain in canba. — Go and fetch wine in the cellar. (Ive, § VI, 8, frases sueltas)\n\n## A hundred thoughts\n- Siant pinsamiant nun pacua join debetian. — A hundred thoughts do not pay one debt. (Ive, § VI, 7, refranes)\n- Chi fo mul, mul pians. — Who does evil, evil thinks. (Ive, § VI, 7, refranes)\n- Sant muart el veski. — The bishop is dead. (Ive, § VI, 8, frases sueltas)\n\n## Stay a little\n- Restuote un pauk juncaura cauk. — Stay here a little still. (Ive, § VI, 8, frases sueltas)\n- Ve recomuand la santut maja. — I commend to you all my health. (Ive, § VI, 8, frases sueltas)\n"}

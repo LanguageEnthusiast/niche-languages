@@ -1,0 +1,526 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself, talk about your family and home, and say what you have and what the weather is like."],
+["Everyday life","Arrange a day, buy clothes, say what you can or want to do and tell what you have done."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hi/bye","bok","Among friends. It works for arriving and for leaving."],
+["thank you/thanks","KHVAH-lah"],
+["please","MOH-leem","It is also the answer to “thank you”: you're welcome."],
+["yes","dah"],
+["no","neh"],
+["well/good/fine","DOH-broh"]],
+"p":[
+["Hi, how are you?","bok KAH-koh see"],
+["Fine, thank you","DOH-broh KHVAH-lah"],
+["Thank you very much","KHVAH-lah LEE-yeh-poh"],
+["A coffee, please","KAH-voo MOH-leem"]],
+"g":["How to read the guide","Under each word you can see how it sounds, with the stressed syllable in capitals. Zh is the s in pleasure; kh, the ch in loch, though softer; ly and ny are the lli in million and the ny in canyon; and r is rolled."]},
+
+{"n":"Greetings through the day",
+"w":[
+["good morning","DOH-broh YOO-troh","Until mid-morning."],
+["good day/good afternoon/hello","DOH-bahr dahn","The greeting for the whole day."],
+["good night","LAH-koo noch","Said when leaving, before going to sleep."],
+["goodbye/see you later","doh-vee-JEH-nyah","More formal than bok."],
+["how","KAH-koh"],
+["and/also","ee"]],
+"p":[
+["How are you?","KAH-koh see"],
+["How pretty","KAH-koh LEE-yeh-poh"],
+["What is your friend's name?","KAH-koh seh ZOH-veh tvoy PREE-yah-tely"],
+["Good morning","DOH-broh YOO-troh"]],
+"g":["J sounds like y","The Croatian j is always the y in yes: jutro is YOO-troh. H is a soft ch as in loch: hvala. And lj and nj are a single letter each. C is ts, č and ć are ch, š is sh and ž is zh."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","yah"],
+["you","tee"],
+["he","on"],
+["she","OH-nah"],
+["we","mee"],
+["you (plural or polite)/you all","vee","It is also the polite way of speaking to one person."]],
+"p":[
+["I am Marija","yah sahm MAH-ree-yah"],
+["You are my mother","tee see MOH-yah MY-kah"],
+["He is young","on yeh mlahd"],
+["Who is she?","tkoh yeh OH-nah"],
+["We are brother and sister","mee smoh braht ee SES-trah"]],
+"g":["I am, you are, he is","To be is: sam, I am; si, you are; je, is; smo, we are; ste, you all are; su, they are. They are words without stress and never open the sentence: they always go second."]},
+
+{"n":"How you feel",
+"w":[
+["happy","SREH-tahn","For a woman: sretna."],
+["tired","OO-moh-rahn","For a woman: umorna."],
+["ill/sick","BOH-les-tahn","For a woman: bolesna."],
+["sad","TOO-zhahn","For a woman: tužna."],
+["young","mlahd","For a woman: mlada."],
+["married","OH-zheh-nyen","Only of a man. A woman is udana."]],
+"p":[
+["I am tired","OO-moh-rahn sahm"],
+["I am ill","BOH-les-tahn sahm"],
+["Tom is happy","tom yeh SREH-tahn"],
+["Yes, I am married","dah OH-zheh-nyen sahm"]],
+"g":["The verb goes second","As sam can't go first, and the “I” is nearly always left out, the sentence starts with what matters: umoran sam, “tired am”."]},
+
+{"n":"Name and language",
+"w":[
+["name","EE-meh"],
+["language","YEH-zeek"],
+["Croatian","khrvahts-kee"],
+["friend","PREE-yah-tely","A female friend is prijateljica."],
+["who","tkoh"],
+["what","shtoh"]],
+"p":[
+["My name is Tom","ZOH-vem seh tom"],
+["What is your name?","KAH-koh seh ZOH-vesh"],
+["I speak Croatian","goh-VOH-reem khrvahts-kee"],
+["He is my friend","on yeh moy PREE-yah-tely"],
+["I know your name","znahm TVOH-yeh EE-meh"]],
+"g":["My name is","Zovem se is “I call myself”, with the “self” behind. With you, the ending is -š: zoveš se, and kako se zoveš? is “how do you call yourself?”."]},
+
+{"n":"The family",
+"w":[
+["father","OH-tahts","Dad is tata."],
+["mother","MY-kah","Mum is mama."],
+["brother","braht"],
+["sister","SES-trah"],
+["son","seen"],
+["daughter","kchee"]],
+"p":[
+["I have a brother","EE-mahm BRAH-tah"],
+["Where is your mother?","gjeh yeh TVOH-yah MY-kah"],
+["My father gets up early","moy OH-tahts RAH-noh OOS-tah-yeh"],
+["My older sister sings well","MOH-yah STAH-ree-yah SES-trah DOH-broh PYEH-vah"]],
+"g":["My, your","My and your change with the word: moj otac, my father; moja majka, my mother. The same with tvoj and tvoja, your. Every noun has a gender, and nearly all those ending in -a are feminine."]},
+
+{"n":"People",
+"w":[
+["man","moosh-KAH-rahts"],
+["woman/wife","ZHEH-nah"],
+["child","dee-YEH-teh","The plural is djeca."],
+["boy","JEH-chahk"],
+["girl/girlfriend","JEH-voy-kah"],
+["people","LYOO-dee"]],
+"p":[
+["I am a woman","yah sahm ZHEH-nah"],
+["The girl is pretty","JEH-voy-kah yeh LEE-yeh-pah"],
+["People want peace","LYOO-dee ZHEH-leh meer"],
+["The boy is buying a dog","JEH-chahk KOO-poo-yeh psah"]],
+"g":["No a, no the","Croatian has no articles: žena is woman, a woman and the woman. The rest of the sentence tells you."]},
+
+{"n":"Eating",
+"w":[
+["bread","krookh"],
+["cheese","seer"],
+["meat","MEH-soh"],
+["fish","REE-bah"],
+["egg","YAH-yeh","Eggs: jaja."],
+["soup","YOO-khah"]],
+"p":[
+["The soup is hot","YOO-khah yeh VROO-chah"],
+["I like bread","krookh mee seh SVEE-jah"],
+["They eat fish","OH-nee YEH-doo REE-boo"],
+["I want to eat cheese","ZHEH-leem YES-tee seer"],
+["He ate bread and meat","YEH-oh yeh krookh ee MEH-soh"]],
+"g":["Riba, ribu","Nouns change their ending according to their part in the sentence, as English he turns into him. When something is what you eat, see or want, the final -a turns into -u: riba, fish; jedu ribu, they eat fish. Kruh and sir stay the same."]},
+
+{"n":"Drinking",
+"w":[
+["water","VOH-dah"],
+["milk","mlee-YEH-koh"],
+["coffee","KAH-vah"],
+["tea","chy"],
+["wine","VEE-noh"],
+["beer","PEE-voh"]],
+"p":[
+["I drink water","PEE-yem VOH-doo"],
+["Coffee or tea?","KAH-vah EE-lee chy"],
+["Do you want coffee?","ZHEH-leesh lee KAH-voo"],
+["We have wine","EE-mah-moh VEE-noh"],
+["A beer, please","PEE-voh MOH-leem"]],
+"g":["Asking with li","To ask something that is answered yes or no, put li right after the verb: želiš, you want; želiš li?, do you want?"]},
+
+{"n":"The house",
+"w":[
+["house/home","KOO-chah"],
+["door","VRAH-tah","It is always plural, like “scissors”."],
+["window","PROH-zor"],
+["bed","KREH-vet"],
+["table","stol"],
+["chair","STOH-lahts"]],
+"p":[
+["I am going home","EE-dem KOO-chee"],
+["Open the door","ot-VOH-ree VRAH-tah"],
+["That is a window","toh yeh PROH-zor"],
+["The book is on the table","KNYEE-gah yeh nah STOH-loo"],
+["I have to go to bed","MOH-rahm EE-chee oo KREH-vet"]]},
+
+{"n":"Animals",
+"w":[
+["dog","pahs"],
+["cat","MAHCH-kah"],
+["horse","kon"],
+["cow","KRAH-vah"],
+["bird","PTEE-tsah"],
+["donkey","MAH-gah-rahts"]],
+"p":[
+["The dog is black","pahs yeh tsrn"],
+["That is my cat","toh yeh MOH-yah MAHCH-kah"],
+["A bird can fly","PTEE-tsah MOH-zheh LEH-tyeh-tee"],
+["Cows give milk","KRAH-veh DAH-yoo mlee-YEH-koh"],
+["What is your horse's name?","KAH-koh seh ZOH-veh tvoy kon"]]},
+
+{"n":"What things are like",
+"w":[
+["this","OH-voh"],
+["big","VEH-leek"],
+["small/little","MAH-lee"],
+["new","nov"],
+["old","stahr"],
+["pretty/handsome","LEE-yep"]],
+"p":[
+["This is water","OH-voh yeh VOH-dah"],
+["My book is new","MOH-yah KNYEE-gah yeh NOH-vah"],
+["The book is small","KNYEE-gah yeh MAH-lah"],
+["Your house is big","TVOH-yah KOO-chah yeh VEH-lee-kah"],
+["The table is old","stol yeh stahr"]],
+"g":["-a for feminine words","Adjectives agree with the noun. With a feminine noun they end in -a: knjiga, book, is feminine, and that is why you say nova and mala. Stol, table, is masculine: star."]},
+
+{"n":"Colours",
+"w":[
+["white","BEE-yel"],
+["black","tsrn"],
+["red","tsrven"],
+["blue","plahv","Of a person, blond."],
+["green","ZEH-len"],
+["yellow","zhoot"]],
+"p":[
+["The sea is blue","MOH-reh yeh PLAH-voh"],
+["His car is red","NYEH-gov OW-toh yeh tsrven"],
+["The grass is green","TRAH-vah yeh ZEH-leh-nah"],
+["The apple is yellow","YAH-boo-kah yeh ZHOO-tah"],
+["The house is black","KOO-chah yeh tsrnah"]],
+"g":["A third gender","Besides masculine and feminine there is neuter, which usually ends in -o or -e. More, sea, is neuter, and its colour ends in -o too: more je plavo."]},
+
+{"n":"Numbers 1 to 5",
+"w":[
+["one/a","YEH-dahn","With feminine words, jedna."],
+["two","dvah","With feminine words, dvije."],
+["three","tree"],
+["four","CHEH-tee-ree"],
+["five","pet"]],
+"p":[
+["I have three dogs","EE-mahm tree psah"],
+["I have two cats","EE-mahm DVEE-yeh MAHCH-keh"],
+["I have one brother","EE-mahm YED-nog BRAH-tah"],
+["It is half past three","POH-lah CHEH-tee-ree yeh"]],
+"g":["Half, looking ahead","For half past, you think of the coming hour: pola četiri is “half four”, halfway to four. That is, half past three, not half past four. Careful with British “half four”!"]},
+
+{"n":"Numbers 6 to 10",
+"w":[
+["six","shest"],
+["seven","SEH-dahm"],
+["eight","OH-sahm"],
+["nine","DEH-vet"],
+["ten","DEH-set"],
+["hour/clock","saht"]],
+"p":[
+["What time is it?","koh-LEE-koh yeh SAH-tee"],
+["It is seven o'clock","SEH-dahm yeh SAH-tee"],
+["She is six years older than me","OH-nah yeh STAH-ree-yah od MEH-neh shest GOH-dee-nah"]]},
+
+{"n":"Places",
+"w":[
+["city","grahd"],
+["street","OO-lee-tsah"],
+["school","SHKOH-lah"],
+["shop","TRGOH-vee-nah"],
+["here","OV-jeh"],
+["where","gjeh"]],
+"p":[
+["I like this city","VOH-leem OH-vy grahd"],
+["I have to go to school","MOH-rahm EE-chee oo SHKOH-loo"],
+["Where is the beach?","gjeh yeh PLAH-zhah"],
+["You are here","tee see OV-jeh"],
+["The street is dangerous","OO-lee-tsah yeh OH-pahs-nah"]],
+"g":["Where or where to?","Gdje asks where something is. For where to there is another word, kamo: kamo ideš?, where are you going? And u, with a place, is both in and to."]},
+
+{"n":"Nature",
+"w":[
+["mountain","plah-NEE-nah"],
+["sea","MOH-reh"],
+["river","ree-YEH-kah"],
+["tree/wood","drvoh"],
+["flower","TSVEE-yet"],
+["field","POH-lyeh"]],
+"p":[
+["The river is wide","ree-YEH-kah yeh SHEE-roh-kah"],
+["The mountains are beautiful","plah-NEE-neh soo preh-KRAHS-neh"],
+["This flower smells nice","OH-vy TSVEE-yet LEE-yeh-poh MEE-ree-sheh"],
+["The big tree is not green","VEH-lee-koh drvoh NEE-yeh ZEH-leh-noh"]]},
+
+{"n":"What the weather is like",
+"w":[
+["sun","SOON-tseh"],
+["rain","KEE-shah"],
+["snow","SNEE-yeg"],
+["wind","VYEH-tahr"],
+["cold/it is cold","KHLAHD-noh"],
+["heat/hot","VROO-cheh"]],
+"p":[
+["It is raining","PAH-dah KEE-shah"],
+["It is snowing","PAH-dah SNEE-yeg"],
+["It is cold","KHLAHD-noh yeh"],
+["It is very hot","YAH-koh yeh VROO-cheh"],
+["I like the sun","VOH-leem SOON-tseh"]],
+"g":["Rain falls","There is no verb “to rain”: you say that rain falls, pada kiša, or that snow falls, pada snijeg. For cold and heat, je is enough: hladno je."]},
+
+{"n":"I am hungry",
+"w":[
+["I have","EE-mahm"],
+["hungry","GLAH-dahn","For a woman: gladna."],
+["thirsty","ZHEH-dahn","For a woman: žedna."],
+["fear","strahkh"],
+["money","NOH-vahts"],
+["book","KNYEE-gah"]],
+"p":[
+["I am hungry","yah sahm GLAH-dahn"],
+["I am thirsty","ZHEH-dahn sahm"],
+["I have a book","EE-mahm KNYEE-goo"],
+["How much money do you have?","koh-LEE-koh NOV-tsah EE-mahsh"],
+["I have no money","NEH-mahm NOV-tsah"]],
+"g":["Have and have not","Imam is I have, and nemam, I haven't, in a single word. What is missing changes its ending: novac, money, but nemam novca, “I haven't of money”. Hungry and thirsty work as in English: gladan sam."]},
+
+{"n":"Yesterday, today, tomorrow",
+"w":[
+["today","DAH-nahs"],
+["yesterday","YOO-cher"],
+["tomorrow","SOO-trah"],
+["morning","YOO-troh"],
+["now","SAH-dah"],
+["always","OO-vee-yek"]],
+"p":[
+["Today is Monday","DAH-nahs yeh poh-NEH-jeh-lyahk"],
+["Tomorrow is Christmas","SOO-trah yeh BOH-zheech"],
+["I did not work yesterday","NEE-sahm RAH-dyoh YOO-cher"],
+["Where are you now?","gjeh see SAH-dah"],
+["You are always singing","tee OO-vee-yek PYEH-vahsh"]]},
+
+{"n":"Sorry, I do not understand",
+"w":[
+["sorry/excuse me","OH-pros-tee","The polite form is oprostite."],
+["understand/to understand","rah-ZOO-myeh-tee"],
+["know/to know","ZNAH-tee"],
+["a little/little","MAH-loh"],
+["Spanish","SHPAH-nyols-kee"],
+["why","ZAHSH-toh"]],
+"p":[
+["I do not understand this word","neh rah-ZOO-mee-yem OH-voo REE-yech"],
+["I do not know","neh znahm"],
+["I do not speak English","neh goh-VOH-reem ENG-les-kee"],
+["Spanish is easy","SHPAH-nyols-kee yeh LAH-gahn"],
+["Why are you doing that?","ZAHSH-toh toh RAH-deesh"]],
+"g":["Saying no","Put ne before the verb: znam, I know; ne znam, I don't know. Only three verbs stick to it: nisam, I am not; nemam, I haven't, and neću, I won't."]},
+
+{"n":"Shopping and asking for help",
+"w":[
+["how much/how many","koh-LEE-koh"],
+["buy/to buy","KOO-pee-tee"],
+["expensive/dear","skoop"],
+["help","POH-moch"],
+["doctor","LEE-yech-neek"],
+["hospital","BOL-nee-tsah"]],
+"p":[
+["How much does that cost?","koh-LEE-koh toh KOSH-tah"],
+["I want to buy some bread","KHOH-choo KOO-pee-tee KROO-khah"],
+["I need help","TREH-bahm POH-moch"],
+["I need a doctor","TREH-bahm LEE-yech-nee-kah"],
+["I went to the hospital","OH-tee-shah-oh sahm oo BOL-nee-tsoo"]]},
+
+{"n":"Monday to Friday",
+"w":[
+["week","TYEH-dahn"],
+["Monday","poh-NEH-jeh-lyahk"],
+["Tuesday","OO-toh-rahk"],
+["Wednesday","sree-YEH-dah"],
+["Thursday","chetvr-TAHK"],
+["Friday","PEH-tahk"]],
+"p":[
+["Today is Tuesday","DAH-nahs yeh OO-toh-rahk"],
+["Today is Wednesday","DAH-nahs yeh sree-YEH-dah"],
+["Tomorrow is Monday","SOO-trah yeh poh-NEH-jeh-lyahk"],
+["Next Thursday is a holiday","SLYEH-deh-chee chetvr-TAHK yeh PRAHZ-neek"]],
+"g":["Days that are counted","The week starts on Monday, and some days have their number inside: četvrtak, the fourth, comes from četiri, and petak, the fifth, from pet. Srijeda is the middle of the week."]},
+
+{"n":"Holidays and birthdays",
+"w":[
+["Saturday","SOO-boh-tah","It comes from Sabbath."],
+["Sunday","NEH-jeh-lyah"],
+["birthday","ROH-jen-dahn","From rođen, born, and dan, day."],
+["holiday/festival","PRAHZ-neek"],
+["month/moon","MYEH-sets","It means both things."],
+["year","GOH-dee-nah"]],
+"p":[
+["Happy birthday","SREH-tahn ROH-jen-dahn"],
+["How old are you?","koh-LEE-koh GOH-dee-nah EE-mahsh"],
+["I am thirty years old","EE-mahm TREE-deh-set GOH-dee-nah"],
+["I see the moon and the stars","VEE-deem MYEH-sets ee zvee-YEZ-deh"]]},
+
+{"n":"Clothes",
+"w":[
+["shirt","KOH-shoo-lyah"],
+["trousers","KHLAH-cheh"],
+["dress","KHAH-lyee-nah"],
+["hat","SHEH-sheer"],
+["coat","KAH-poot"],
+["shoe","TSEE-peh-lah","Shoes: cipele."]],
+"p":[
+["That is a pretty shirt","toh yeh LEE-yeh-pah KOH-shoo-lyah"],
+["Those are pretty trousers","toh soo LEE-yeh-peh KHLAH-cheh"],
+["She was wearing a black hat","NOH-see-lah yeh tsrnee SHEH-sheer"],
+["I sell shoes","PROH-dah-yem TSEE-peh-leh"]],
+"g":["One and several","For the plural, feminine words in -a change to -e: cipela, shoe; cipele, shoes. With them, je turns into su, are, and the adjective takes -e too: lijepe."]},
+
+{"n":"Everyday verbs",
+"w":[
+["eat/to eat","YES-tee"],
+["drink/to drink","PEE-tee"],
+["sleep/to sleep","SPAH-vah-tee"],
+["work/do/to work","RAH-dee-tee"],
+["read/to read","CHEE-tah-tee"],
+["write/to write","PEE-sah-tee"]],
+"p":[
+["I have to work","MOH-rahm RAH-dee-tee"],
+["What do you like to eat?","shtoh VOH-leesh YES-tee"],
+["He drinks water","on PEE-yeh VOH-doo"],
+["I am reading this book","CHEE-tahm OH-voo KNYEE-goo"],
+["I am writing a letter to Marija","PEE-shem PEES-moh MAH-ree-yee"]],
+"g":["I -m, you -š","The infinitive ends in -ti. The ending tells you who is speaking: with I, always -m: čitam, I read; pijem, I drink. With you, -š: voliš, you like. With he or she, nothing: pije, drinks."]},
+
+{"n":"Can, want, go",
+"w":[
+["can/be able","MOH-chee"],
+["want/to want","KHTYEH-tee"],
+["have to/must","MOH-rah-tee"],
+["go/to go","EE-chee"],
+["come/to come","DOH-chee"],
+["say/to say","REH-chee"]],
+"p":[
+["I cannot","neh MOH-goo"],
+["You have to go","MOH-rahsh EE-chee"],
+["Where are you going?","KAH-moh EE-desh"],
+["You can come now","sahd MOH-zhesh DOH-chee"],
+["What can I do?","shtoh MOH-goo oo-CHEE-nee-tee"]],
+"g":["I can, I must","The most useful ones change a little: mogu, I can; možeš, you can; moram, I have to; hoću, I want; idem, I go. The verb that follows goes in the infinitive."]},
+
+{"n":"What has happened",
+"w":[
+["been","BEE-oh","Of a woman, bila."],
+["had","EE-mah-oh","Of a woman, imala."],
+["seen","VEE-dyoh","Of a woman, vidjela."],
+["bought","KOO-pyoh","Of a woman, kupila."],
+["gone","OH-tee-shah-oh","Of a woman, otišla."],
+["come (already)/arrived","DOH-shah-oh","Of a woman, došla."]],
+"p":[
+["I was hungry","BEE-oh sahm GLAH-dahn"],
+["I have not seen it","NEE-sahm toh VEE-dyoh"],
+["What have you bought?","shtoh see KOO-pyoh"],
+["Someone has come","NET-koh yeh DOH-shah-oh"],
+["It was night","BEE-lah yeh noch"]],
+"g":["I am seen","The past is made with to be, not with to have: vidio sam, I have seen, is “seen am”. And the participle tells you whether a man or a woman is speaking: bio sam, bila sam. It does for “I have seen”, “I saw” and “I was seeing”."]},
+
+{"n":"Finding the way",
+"w":[
+["left/on the left","LEE-yeh-voh"],
+["right/on the right","DES-noh"],
+["far","dah-LEH-koh"],
+["near","BLEE-zoo"],
+["station","KOH-lod-vor","For trains or buses."],
+["church","tsrkvah"]],
+"p":[
+["That is far away","toh yeh dah-LEH-koh"],
+["He lives near the beach","on ZHEE-vee BLEE-zoo PLAH-zheh"],
+["We are going to church tonight","EE-deh-moh oo tsrkvoo veh-CHEH-rahs"],
+["Is Boston far away?","yeh lee BOS-ton dah-LEH-koh"]]},
+
+{"n":"At the table",
+"w":[
+["salt","sol","Not the sun, which is sunce."],
+["sugar","SHEH-cher"],
+["oil","OO-lyeh"],
+["apple","YAH-boo-kah"],
+["potato","KROOM-peer"],
+["knife","nozh"]],
+"p":[
+["I like apples","VOH-leem YAH-boo-keh"],
+["Do you have a knife?","EE-mahsh lee nozh"],
+["He often eats potatoes","on CHES-toh YEH-deh KROOM-peer"],
+["Dinner is on the table","VEH-cheh-rah yeh nah STOH-loo"]]},
+
+{"n":"The body",
+"w":[
+["head","GLAH-vah"],
+["eye","OH-koh","Eyes: oči."],
+["mouth","OOS-tah","It is always plural."],
+["hand/arm","ROO-kah","It does for the whole arm."],
+["leg/foot","NOH-gah","It does for the whole leg."],
+["foot (the sole)/foot","STOH-pah-loh"]],
+"p":[
+["My head hurts","BOH-lee meh GLAH-vah"],
+["My hand itches","svrbee meh ROO-kah"],
+["One hand washes the other","ROO-kah ROO-koo MEE-yeh"],
+["Sit down and close your eyes","SYED-nee ee zaht-VOH-ree OH-chee"]],
+"g":["It hurts me","Boli me is “hurts me”: boli me glava, my head hurts. In the same way, svrbi me, it itches me."]},
+
+{"n":"The seasons and the sky",
+"w":[
+["spring","PROH-lyeh-cheh"],
+["summer","LYEH-toh"],
+["autumn","YEH-sen"],
+["winter","ZEE-mah","You also say zima je, it is cold."],
+["star","zvee-YEZ-dah"],
+["sky","NEH-boh"]],
+"p":[
+["Summer is over","LYEH-toh yeh GOH-toh-voh"],
+["Spring is coming soon","OOS-koh-roh STEE-zheh PROH-lyeh-cheh"],
+["Why is the sky blue?","ZAHSH-toh yeh NEH-boh PLAH-voh"],
+["Here it is very hot in summer","OV-jeh yeh LYEH-tee YAH-koh VROO-cheh"]]}],
+
+"info":{
+"familia": [
+"Indo-European",
+"Slavic",
+"South Slavic"
+],
+"hablantes": "A little over 5 million",
+"detalle": "As a mother tongue, in Croatia, Bosnia and Herzegovina and among emigrants. More than another million speak it as a second language.",
+"historia": [
+"One of its earliest records is the Baška tablet, a stone carved around the year 1100 in the Glagolitic alphabet, which Croats used for centuries.",
+"In the 19th century, Ljudevit Gaj adapted the Latin alphabet used today, and the common language was built on the Štokavian dialect. There are two others, Čakavian and Kajkavian, named after their way of saying “what”: što, ča and kaj.",
+"In Yugoslavia it was treated together with Serbian as a single language, Serbo-Croatian; their speakers understand each other. Since 2013 it has been an official language of the European Union."
+],
+"fuentes": [
+[
+"Wikipedia: Croatian language",
+"https://en.wikipedia.org/wiki/Croatian_language"
+],
+[
+"Wikipedia: Baška tablet",
+"https://en.wikipedia.org/wiki/Ba%C5%A1ka_tablet"
+],
+[
+"Universidad de California en Los Ángeles: Croatian",
+"https://slavic.ucla.edu/?p=1751"
+],
+[
+"UCLA: Croatian",
+"https://slavic.ucla.edu/?p=1751"
+]
+]
+},
+
+"arte":"A red licitar heart with white icing, ears of wheat and embroidered tulips, and the greeting dobar dan, good day",
+
+"creditos":"# Sources of the Croatian course\n\nVariety: standard Croatian.\n\nSentences: from - [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). We cannot tell whether all its authors are native speakers.. Only punctuation has been changed. The translations were written for the course.\n\nWords: checked one by one in [Wiktionary](https://en.wiktionary.org/wiki/Category:Serbo-Croatian_lemmas) (CC BY-SA 4.0), which also gives the stressed syllable. The conjugated forms (`imam`, `bio`, `vidio`…) come from their verb. The grammar, the notes and the approximate pronunciation were written for the course.\n\nFlag, cover and embroidery: drawn for the app.\n=etiquetas\n\n## Hello and thank you\n- Bok, kako si? ([1057623](https://tatoeba.org/en/sentences/show/1057623), akvo)\n- Dobro, hvala ([11930317](https://tatoeba.org/en/sentences/show/11930317), Adelpa)\n- Hvala lijepo ([6564371](https://tatoeba.org/en/sentences/show/6564371), vlado)\n- Kavu, molim ([12212577](https://tatoeba.org/en/sentences/show/12212577), Adelpa)\n\n## Greetings through the day\n- Kako si? ([742827](https://tatoeba.org/en/sentences/show/742827), billy_boomo_2)\n- Kako lijepo ([4543270](https://tatoeba.org/en/sentences/show/4543270), gargabeshamel)\n- Kako se zove tvoj prijatelj? ([486672](https://tatoeba.org/en/sentences/show/486672), FeuDRenais)\n- Dobro jutro ([6402544](https://tatoeba.org/en/sentences/show/6402544), Balamax)\n\n## I, you, he, she\n- Ja sam Marija ([12217471](https://tatoeba.org/en/sentences/show/12217471), Adelpa)\n- Ti si moja majka ([1342265](https://tatoeba.org/en/sentences/show/1342265), Shishir)\n- On je mlad ([3957415](https://tatoeba.org/en/sentences/show/3957415), krofna)\n- Tko je ona? ([5009003](https://tatoeba.org/en/sentences/show/5009003), Coella)\n- Mi smo brat i sestra ([1333041](https://tatoeba.org/en/sentences/show/1333041), Shishir)\n\n## How you feel\n- Umoran sam ([5582955](https://tatoeba.org/en/sentences/show/5582955), Gonic)\n- Bolestan sam ([1047854](https://tatoeba.org/en/sentences/show/1047854), akvo)\n- Tom je sretan ([3458828](https://tatoeba.org/en/sentences/show/3458828), teaizm)\n- Da, oženjen sam ([5579236](https://tatoeba.org/en/sentences/show/5579236), Gonic)\n\n## Name and language\n- Zovem se Tom ([12259802](https://tatoeba.org/en/sentences/show/12259802), Adelpa)\n- Kako se zoveš? ([12259921](https://tatoeba.org/en/sentences/show/12259921), Adelpa)\n- Govorim hrvatski ([13994053](https://tatoeba.org/en/sentences/show/13994053), mervert1)\n- On je moj prijatelj ([490780](https://tatoeba.org/en/sentences/show/490780), FeuDRenais)\n- Znam tvoje ime ([936677](https://tatoeba.org/en/sentences/show/936677), akvo)\n\n## The family\n- Imam brata ([13693436](https://tatoeba.org/en/sentences/show/13693436), mervert1)\n- Gdje je tvoja majka? ([12756164](https://tatoeba.org/en/sentences/show/12756164), Adelpa)\n- Moj otac rano ustaje ([2157051](https://tatoeba.org/en/sentences/show/2157051), akvo)\n- Moja starija sestra dobro pjeva ([3957091](https://tatoeba.org/en/sentences/show/3957091), krofna)\n\n## People\n- Ja sam žena ([1122521](https://tatoeba.org/en/sentences/show/1122521), Shishir)\n- Djevojka je lijepa ([4573893](https://tatoeba.org/en/sentences/show/4573893), Juri)\n- Ljudi žele mir ([13187122](https://tatoeba.org/en/sentences/show/13187122), atitarev)\n- Dječak kupuje psa ([1100994](https://tatoeba.org/en/sentences/show/1100994), vlado)\n\n## Eating\n- Juha je vruća ([12127410](https://tatoeba.org/en/sentences/show/12127410), Adelpa)\n- Kruh mi se sviđa ([3254625](https://tatoeba.org/en/sentences/show/3254625), biber)\n- Oni jedu ribu ([14006482](https://tatoeba.org/en/sentences/show/14006482), mervert1)\n- Želim jesti sir ([2782750](https://tatoeba.org/en/sentences/show/2782750), marsovka)\n- Jeo je kruh i meso ([12274926](https://tatoeba.org/en/sentences/show/12274926), anonymous)\n\n## Drinking\n- Pijem vodu ([4258976](https://tatoeba.org/en/sentences/show/4258976), Myushiro)\n- Kava ili čaj? ([12741927](https://tatoeba.org/en/sentences/show/12741927), Adelpa)\n- Želiš li kavu? ([3255818](https://tatoeba.org/en/sentences/show/3255818), biber)\n- Imamo vino ([2893271](https://tatoeba.org/en/sentences/show/2893271), marsovka)\n- Pivo, molim ([10349257](https://tatoeba.org/en/sentences/show/10349257), maaster)\n\n## The house\n- Idem kući ([6195472](https://tatoeba.org/en/sentences/show/6195472), nevennjovanovic)\n- Otvori vrata ([3458054](https://tatoeba.org/en/sentences/show/3458054), teaizm)\n- To je prozor ([14023914](https://tatoeba.org/en/sentences/show/14023914), mervert1)\n- Knjiga je na stolu ([2345998](https://tatoeba.org/en/sentences/show/2345998), everylanguage)\n- Moram ići u krevet ([1100672](https://tatoeba.org/en/sentences/show/1100672), vlado)\n\n## Animals\n- Pas je crn ([12413953](https://tatoeba.org/en/sentences/show/12413953), Adelpa)\n- To je moja mačka ([471760](https://tatoeba.org/en/sentences/show/471760), Adelpa)\n- Ptica može letjeti ([960384](https://tatoeba.org/en/sentences/show/960384), akvo)\n- Krave daju mlijeko ([960427](https://tatoeba.org/en/sentences/show/960427), akvo)\n- Kako se zove tvoj konj? ([12403556](https://tatoeba.org/en/sentences/show/12403556), Adelpa)\n\n## What things are like\n- Ovo je voda ([12399515](https://tatoeba.org/en/sentences/show/12399515), Adelpa)\n- Moja knjiga je nova ([12404336](https://tatoeba.org/en/sentences/show/12404336), Adelpa)\n- Knjiga je mala ([2155081](https://tatoeba.org/en/sentences/show/2155081), slavexpert)\n- Tvoja kuća je velika ([2156821](https://tatoeba.org/en/sentences/show/2156821), akvo)\n- Stol je star ([13651226](https://tatoeba.org/en/sentences/show/13651226), mervert1)\n\n## Colours\n- More je plavo ([11995731](https://tatoeba.org/en/sentences/show/11995731), Adelpa)\n- Njegov auto je crven ([13789430](https://tatoeba.org/en/sentences/show/13789430), mervert1)\n- Trava je zelena ([11995740](https://tatoeba.org/en/sentences/show/11995740), Adelpa)\n- Jabuka je žuta ([12408811](https://tatoeba.org/en/sentences/show/12408811), Adelpa)\n- Kuća je crna ([13651231](https://tatoeba.org/en/sentences/show/13651231), mervert1)\n\n## Numbers 1 to 5\n- Imam tri psa ([14029794](https://tatoeba.org/en/sentences/show/14029794), mervert1)\n- Imam dvije mačke ([3081387](https://tatoeba.org/en/sentences/show/3081387), marsovka)\n- Imam jednog brata ([6196917](https://tatoeba.org/en/sentences/show/6196917), nevennjovanovic)\n- Pola četiri je ([944965](https://tatoeba.org/en/sentences/show/944965), akvo)\n\n## Numbers 6 to 10\n- Koliko je sati? ([5010779](https://tatoeba.org/en/sentences/show/5010779), Coella)\n- Sedam je sati ([11172261](https://tatoeba.org/en/sentences/show/11172261), emitxab111)\n- Ona je starija od mene šest godina ([2220493](https://tatoeba.org/en/sentences/show/2220493), akvo)\n\n## Places\n- Volim ovaj grad ([12839650](https://tatoeba.org/en/sentences/show/12839650), andrej)\n- Moram ići u školu ([2619417](https://tatoeba.org/en/sentences/show/2619417), kkupus)\n- Gdje je plaža? ([5874363](https://tatoeba.org/en/sentences/show/5874363), ellasevia)\n- Ti si ovdje ([13711161](https://tatoeba.org/en/sentences/show/13711161), johnasm)\n- Ulica je opasna ([13981958](https://tatoeba.org/en/sentences/show/13981958), mervert1)\n\n## Nature\n- Rijeka je široka ([12817780](https://tatoeba.org/en/sentences/show/12817780), andrej)\n- Planine su prekrasne ([13654606](https://tatoeba.org/en/sentences/show/13654606), mervert1)\n- Ovaj cvijet lijepo miriše ([3458396](https://tatoeba.org/en/sentences/show/3458396), teaizm)\n- Veliko drvo nije zeleno ([3512653](https://tatoeba.org/en/sentences/show/3512653), anonymous)\n\n## What the weather is like\n- Pada kiša ([6564049](https://tatoeba.org/en/sentences/show/6564049), vlado)\n- Pada snijeg ([933739](https://tatoeba.org/en/sentences/show/933739), akvo)\n- Hladno je ([945273](https://tatoeba.org/en/sentences/show/945273), akvo)\n- Jako je vruće ([6564095](https://tatoeba.org/en/sentences/show/6564095), vlado)\n- Volim sunce ([745260](https://tatoeba.org/en/sentences/show/745260), laszchamachla)\n\n## I am hungry\n- Ja sam gladan ([8754216](https://tatoeba.org/en/sentences/show/8754216), skanne)\n- Žedan sam ([3957368](https://tatoeba.org/en/sentences/show/3957368), krofna)\n- Imam knjigu ([12239340](https://tatoeba.org/en/sentences/show/12239340), Adelpa)\n- Koliko novca imaš? ([13937811](https://tatoeba.org/en/sentences/show/13937811), maaster)\n- Nemam novca ([13671727](https://tatoeba.org/en/sentences/show/13671727), Adelpa)\n\n## Yesterday, today, tomorrow\n- Danas je ponedjeljak ([1047917](https://tatoeba.org/en/sentences/show/1047917), akvo)\n- Sutra je Božić ([5228468](https://tatoeba.org/en/sentences/show/5228468), solejar)\n- Nisam radio jučer ([14057653](https://tatoeba.org/en/sentences/show/14057653), maaster)\n- Gdje si sada? ([13928783](https://tatoeba.org/en/sentences/show/13928783), maaster)\n- Ti uvijek pjevaš ([8227049](https://tatoeba.org/en/sentences/show/8227049), marsovka)\n\n## Sorry, I do not understand\n- Ne razumijem ovu riječ ([3061352](https://tatoeba.org/en/sentences/show/3061352), marsovka)\n- Ne znam ([1100756](https://tatoeba.org/en/sentences/show/1100756), vlado)\n- Ne govorim engleski ([13248981](https://tatoeba.org/en/sentences/show/13248981), boracasli2)\n- Španjolski je lagan ([1059382](https://tatoeba.org/en/sentences/show/1059382), akvo)\n- Zašto to radiš? ([14037785](https://tatoeba.org/en/sentences/show/14037785), maaster)\n\n## Shopping and asking for help\n- Koliko to košta? ([3602132](https://tatoeba.org/en/sentences/show/3602132), razbijati)\n- Hoću kupiti kruha ([6004713](https://tatoeba.org/en/sentences/show/6004713), kkupus)\n- Trebam pomoć ([2795084](https://tatoeba.org/en/sentences/show/2795084), marsovka)\n- Trebam liječnika ([1057653](https://tatoeba.org/en/sentences/show/1057653), akvo)\n- Otišao sam u bolnicu ([2661771](https://tatoeba.org/en/sentences/show/2661771), kkupus)\n\n## Monday to Friday\n- Danas je utorak ([2743295](https://tatoeba.org/en/sentences/show/2743295), Coella)\n- Danas je srijeda ([11745429](https://tatoeba.org/en/sentences/show/11745429), maaster)\n- Sutra je ponedjeljak ([12247953](https://tatoeba.org/en/sentences/show/12247953), Adelpa)\n- Sljedeći četvrtak je praznik ([5020800](https://tatoeba.org/en/sentences/show/5020800), puzz)\n\n## Holidays and birthdays\n- Sretan rođendan ([4833948](https://tatoeba.org/en/sentences/show/4833948), Ricardo14)\n- Koliko godina imaš? ([1568758](https://tatoeba.org/en/sentences/show/1568758), Sharaf78)\n- Imam trideset godina ([12022599](https://tatoeba.org/en/sentences/show/12022599), Adelpa)\n- Vidim mjesec i zvijezde ([13912414](https://tatoeba.org/en/sentences/show/13912414), mervert1)\n\n## Clothes\n- To je lijepa košulja ([6024249](https://tatoeba.org/en/sentences/show/6024249), kkupus)\n- To su lijepe hlače ([6024250](https://tatoeba.org/en/sentences/show/6024250), kkupus)\n- Nosila je crni šešir ([14000152](https://tatoeba.org/en/sentences/show/14000152), mervert1)\n- Prodajem cipele ([12839708](https://tatoeba.org/en/sentences/show/12839708), andrej)\n\n## Everyday verbs\n- Moram raditi ([14099560](https://tatoeba.org/en/sentences/show/14099560), maaster)\n- Što voliš jesti? ([1059380](https://tatoeba.org/en/sentences/show/1059380), akvo)\n- On pije vodu ([14055163](https://tatoeba.org/en/sentences/show/14055163), mervert1)\n- Čitam ovu knjigu ([1473514](https://tatoeba.org/en/sentences/show/1473514), Balamax)\n- Pišem pismo Mariji ([8689769](https://tatoeba.org/en/sentences/show/8689769), Balamax)\n\n## Can, want, go\n- Ne mogu ([1053911](https://tatoeba.org/en/sentences/show/1053911), akvo)\n- Moraš ići ([936651](https://tatoeba.org/en/sentences/show/936651), akvo)\n- Kamo ideš? ([12747446](https://tatoeba.org/en/sentences/show/12747446), Adelpa)\n- Sad možeš doći ([5029602](https://tatoeba.org/en/sentences/show/5029602), puzz)\n- Što mogu učiniti? ([11207131](https://tatoeba.org/en/sentences/show/11207131), janTuki)\n\n## What has happened\n- Bio sam gladan ([12246414](https://tatoeba.org/en/sentences/show/12246414), Adelpa)\n- Nisam to vidio ([5582840](https://tatoeba.org/en/sentences/show/5582840), Gonic)\n- Što si kupio? ([13974089](https://tatoeba.org/en/sentences/show/13974089), maaster)\n- Netko je došao ([4543251](https://tatoeba.org/en/sentences/show/4543251), gargabeshamel)\n- Bila je noć ([4543329](https://tatoeba.org/en/sentences/show/4543329), gargabeshamel)\n\n## Finding the way\n- To je daleko ([12026395](https://tatoeba.org/en/sentences/show/12026395), Adelpa)\n- On živi blizu plaže ([5874391](https://tatoeba.org/en/sentences/show/5874391), ellasevia)\n- Idemo u crkvu večeras ([2197497](https://tatoeba.org/en/sentences/show/2197497), ellasevia)\n- Je li Boston daleko? ([12821299](https://tatoeba.org/en/sentences/show/12821299), andrej)\n\n## At the table\n- Volim jabuke ([12034859](https://tatoeba.org/en/sentences/show/12034859), Adelpa)\n- Imaš li nož? ([12265555](https://tatoeba.org/en/sentences/show/12265555), Adelpa)\n- On često jede krumpir ([10116646](https://tatoeba.org/en/sentences/show/10116646), tatoebashrek)\n- Večera je na stolu ([13760935](https://tatoeba.org/en/sentences/show/13760935), mervert1)\n\n## The body\n- Boli me glava ([933844](https://tatoeba.org/en/sentences/show/933844), akvo)\n- Svrbi me ruka ([6158576](https://tatoeba.org/en/sentences/show/6158576), kinoko)\n- Ruka ruku mije ([658907](https://tatoeba.org/en/sentences/show/658907), billy_boomo_2)\n- Sjedni i zatvori oči ([3457858](https://tatoeba.org/en/sentences/show/3457858), teaizm)\n\n## The seasons and the sky\n- Ljeto je gotovo ([655487](https://tatoeba.org/en/sentences/show/655487), billy_boomo_2)\n- Uskoro stiže proljeće ([1047894](https://tatoeba.org/en/sentences/show/1047894), akvo)\n- Zašto je nebo plavo? ([11928615](https://tatoeba.org/en/sentences/show/11928615), Adelpa)\n- Ovdje je ljeti jako vruće ([6191066](https://tatoeba.org/en/sentences/show/6191066), nevennjovanovic)\n"}

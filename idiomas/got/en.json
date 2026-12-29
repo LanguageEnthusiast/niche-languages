@@ -1,0 +1,682 @@
+{"niveles":[
+["First steps","Introduce yourself, talk about your family, your home and the weather, and understand short sentences from the Gothic Bible."],
+["Wulfila's people","Weapons, war and peace, clothes, verbs and journeys, and reading whole verses."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello","hehls","It means healthy, as in hale and hearty. To a woman, 𐌷𐌰𐌹𐌻𐌰 (haila).","h è silent l s"],
+["thank you/thanks","AH-wee-lyooth","","ah w ee l ee oo th"],
+["yes","yeh","","y è silent"],
+["no","nay","","n ay"],
+["well","weh-lah","","w è silent l ah"],
+["not (with a verb)/no","nee","It goes before the verb.","n ee"]],
+"f":[
+["lord","fraw-yah"],
+["king","THYOO-dhahns"],
+["of the Jews","yoo-DAH-yay"]],
+"p":[
+["Yes, lord","yeh fraw-yah"],
+["Hail, king of the Jews!","hehls THYOO-dhahns yoo-DAH-yay"]],
+"g":["How the lessons are set out","The text is in the Gothic alphabet, with no capitals, and underneath you have the transliteration used by scholars. If you don't know the letters yet, start with the alphabet section. The sentences are real: nearly all that is left of Gothic is the Bible translated by Bishop Wulfila in the 4th century."]},
+
+{"n":"Questions",
+"w":[
+["what","khwah","","khw ah"],
+["where from","KHWAH-throh","","khw ah th r oh"],
+["when","khwahn","Also how much: 𐍈𐌰𐌽 𐍆𐌹𐌻𐌿 (ƕan filu).","khw ah n"],
+["and","yahkh","","y ah kh"],
+["day","dahgs","","d ah g s"],
+["night","nahkhts","","n ah kh t s"]],
+"f":[
+["are (you)","ees"],
+["you","thoo"],
+["here","hayr"],
+["you came","kwahmt"],
+["comes","KWEE-meeth"]],
+"p":[
+["Where are you from?","KHWAH-throh ees thoo"],
+["When did you come here?","khwahn hayr kwahmt"],
+["Night is coming","KWEE-meeth nahkhts"]],
+"g":["How it sounds","Not everything is known, but quite a lot is. Under each word and sentence you can see how to say it, with the stressed syllable, usually the first, in capitals. In the guide, th is the th in think; dh, the th in this; khw is the ch in loch followed by w, as in old English what: 𐍈𐌰 (ƕa), khwah; z buzzes, r is rolled, and a double vowel is long."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","eek","","ee k"],
+["you","thoo","","th oo"],
+["he","ees","Also “are”: 𐌸𐌿 𐌹𐍃 (þu is).","ee s"],
+["she","see","","s ee"],
+["we","wees","If there are only two, 𐍅𐌹𐍄 (wit).","w ee silent s"],
+["you (plural)/you all","yoos","","y oo s"]],
+"f":[
+["am","eem"],
+["it/the/that","THAH-tah"],
+["door","dawr"],
+["friends","FREE-yohnds"],
+["my","MEE-neh"],
+["are (you all)","SEE-yooth"]],
+"p":[
+["I am the door","eek eem THAH-tah dawr"],
+["You are my friends","yoos FREE-yohnds MEE-neh SEE-yooth"]],
+"g":["I am, you are, he is","To be is 𐍅𐌹𐍃𐌰𐌽 (wisan): 𐌹𐌺 𐌹𐌼 (ik im), I am; 𐌸𐌿 𐌹𐍃 (þu is), you are; 𐌹𐍃 𐌹𐍃𐍄 (is ist), he is; 𐍅𐌴𐌹𐍃 𐍃𐌹𐌾𐌿𐌼 (weis sijum), we are; 𐌾𐌿𐍃 𐍃𐌹𐌾𐌿𐌸 (jus sijuþ), you all are; 𐌴𐌹𐍃 𐍃𐌹𐌽𐌳 (eis sind), they are. The verb usually goes at the end or in the middle, quite freely."]},
+
+{"n":"How you feel",
+"w":[
+["blessed/happy","aw-dhahgs","","aw silent dh ah g s"],
+["ill/sick","syooks","","s ee oo k s"],
+["hungry","GRAY-dhahgs","","g r ay dh ah g s"],
+["dead","dawths","","d aw silent th s"],
+["strong","sweenths","","s w ee n th s"],
+["sad","gawrs","","g aw silent r s"]],
+"f":[
+["whom","THAH-nee"],
+["you love","FREE-yohs"],
+["is","eest"],
+["strong (plural)","SWEEN-theh"],
+["are (also this way)","syooth"]],
+"p":[
+["He whom you love is ill","THAH-nee FREE-yohs syooks eest"],
+["You are strong","yoos SWEEN-theh syooth"]],
+"g":["Audagai","𐌰𐌿𐌳𐌰𐌲𐍃 (audags) is blessed or rich. It is the same root as in many Germanic names, such as Edward and Edith. In the plural, masculine adjectives end in -ai: 𐌰𐌿𐌳𐌰𐌲𐌰𐌹 (audagai), 𐍃𐍅𐌹𐌽𐌸𐌰𐌹 (swinþai)."]},
+
+{"n":"Name and language",
+"w":[
+["name","NAH-moh","","n ah m oh"],
+["call/to call","heh-tahn","","h è silent t ah n"],
+["language","RAHZ-dah","The tongue in your mouth is 𐍄𐌿𐌲𐌲𐍉 (tuggo).","r ah z d ah"],
+["friend","FREE-yohnds","","f r ee y oh n d s"],
+["who","khwahs","","khw ah s"],
+["speak/to speak","ROH-dyahn","","r oh d y ah n"]],
+"f":[
+["your","theen"],
+["John","EE-oh-hah-nays"],
+["his","ees"],
+["teacher","leh-sah-REES"],
+["has come/came","kwahm"]],
+"p":[
+["What is your name?","khwah eest NAH-moh theen"],
+["John is his name","EE-oh-hah-nays eest NAH-moh ees"],
+["The teacher has come","leh-sah-REES kwahm"]],
+"g":["Gothic names","The Visigoths reigned in Hispania for some three centuries and left their names there. Roderick, Ferdinand and Alphonse are of Gothic or Germanic origin. My, your and his go before or after: 𐌽𐌰𐌼𐍉 𐌸𐌴𐌹𐌽 (namo þein), your name, name thine."]},
+
+{"n":"The family",
+"w":[
+["father","AHT-tah","The name Attila comes from here: little father.","ah t t ah"],
+["mother","eh-THEE","","è silent th ee silent"],
+["brother","BROH-thahr","","b r oh th ah r"],
+["sister","SWEES-tahr","","s w ee s t ah r"],
+["son","SOO-noos","","s oo n oo s"],
+["daughter","dawkh-tahr","","d aw silent kh t ah r"]],
+"f":[
+["our","OON-sahr"],
+["in","een"],
+["heavens","HEE-mee-nahm"],
+["had","ehkh-tah"],
+["two (direct object)","twahns"],
+["sons","SOO-noons"]],
+"p":[
+["Our Father, who art in heaven","AHT-tah OON-sahr thoo een HEE-mee-nahm"],
+["He had two sons","ehkh-tah twahns SOO-noons"]],
+"g":["Atta unsar","This is the start of the Lord's Prayer, the most famous Gothic text. Words change according to their role: 𐌰𐍄𐍄𐌰 (atta), the father who acts; 𐌰𐍄𐍄𐌰𐌽 (attan), the father as object; 𐌰𐍄𐍄𐌹𐌽𐍃 (attins), of the father."]},
+
+{"n":"People",
+"w":[
+["man/person","MAH-nah","In the plural, 𐌼𐌰𐌽𐍃 (mans).","m ah n n ah"],
+["woman","KWEE-noh","","kw ee n oh"],
+["child","bahrn","","b ah r n"],
+["girl/maid","MAH-wee","","m ah w ee"],
+["boy","MAH-goos","A little boy is 𐌼𐌰𐌲𐌿𐌻𐌰 (magula).","m ah g oo s"],
+["king","THYOO-dhahns","The one who leads the 𐌸𐌹𐌿𐌳𐌰 (þiuda), the people.","th ee oo dh ah n s"]],
+"f":[
+["to him/him","EE-mah"],
+["gave","gahf"],
+["little boy","MAH-goo-lah"],
+["one/a","ehns"],
+["said","kwahth"]],
+"p":[
+["And no man gave him anything","yahkh MAH-nah EE-mah nee gahf"],
+["There is a little boy here","eest MAH-goo-lah ehns hayr"],
+["The king said","kwahth THYOO-dhahns"]],
+"g":["Wulfila","Wulfila means little wolf: 𐍅𐌿𐌻𐍆𐍃 (wulfs), wolf, plus -ila, the same small ending as in 𐌼𐌰𐌲𐌿𐌻𐌰 (magula) and Attila. 𐌽𐌹 𐌼𐌰𐌽𐌽𐌰 (ni manna), “not man”, is nobody."]},
+
+{"n":"Eating",
+"w":[
+["bread","hlehfs","","h l è silent f s"],
+["food","mahts","","m ah t s"],
+["fish","feesks","","f ee s k s"],
+["meat","meemz","","m ee m z"],
+["grain/corn","kawrn","","k aw silent r n"],
+["fruit","AH-krahn","","ah k r ah n"]],
+"f":[
+["many","MAH-nah-gahns"],
+["you have","HAH-vehth"],
+["loaves","hleh-vahns"],
+["I eat/I will eat","MAH-tyah"],
+["ever","ehw"]],
+"p":[
+["How many loaves do you have?","khwahn MAH-nah-gahns HAH-vehth hleh-vahns"],
+["I will not eat meat ever","nee MAH-tyah meemz ehw"]],
+"g":["Hlaifs","𐌷𐌻𐌰𐌹𐍆𐍃 (hlaifs) is the same word as English loaf. The final f turns into b between vowels, as in loaf and loaves: 𐌷𐌻𐌰𐌹𐍆𐍃 (hlaifs), bread; 𐌷𐌻𐌰𐌹𐌱𐌰𐌽𐍃 (hlaibans), loaves."]},
+
+{"n":"Drinking",
+"w":[
+["water","WAH-toh","","w ah t oh"],
+["wine","ween","","w ee silent n"],
+["milk","MEE-looks","","m ee l oo k s"],
+["cider","LEE-thoo","A strong drink made of fruit.","l ee silent th oo"],
+["cup","steekls","","s t ee k l s"],
+["vinegar","AH-kayt","","ah k ay t"]],
+"f":[
+["let us eat","MAH-tyahm"],
+["let us drink","DREEN-kahm"],
+["already/now","yoo"],
+["drink (don't)","DREEN-kehs"],
+["more","THAH-nah-mehs"]],
+"p":[
+["Let us eat and drink","MAH-tyahm yahkh DREEN-kahm"],
+["Drink no more water now","yoo nee DREEN-kehs THAH-nah-mehs WAH-toh"]],
+"g":["The g that sounds n","Before g, k or q, the letter 𐌲 (g) sounds like the ng in sing: 𐌳𐍂𐌹𐌲𐌺𐌰𐌽 (drigkan), to drink, is said almost like English drink. It is a habit copied from Greek."]},
+
+{"n":"The house",
+"w":[
+["house/home","gahrds","","g ah r d s"],
+["door","dawr","","d aw silent r"],
+["window","aw-gah-dhaw-ROH","Literally, eye-door.","aw silent g ah dh aw silent r oh"],
+["fire","fohn","","f oh n"],
+["table","byooths","","b ee oo th s"],
+["roof","hroht","","h r oh t"]],
+"f":[
+["goes out (a fire)","ahf-KHWAHP-neeth"],
+["go in","een-GAHN-gehth"],
+["through","thehrkh"],
+["narrow","AH-ngwoo"]],
+"p":[
+["And the fire does not go out","yahkh fohn nee ahf-KHWAHP-neeth"],
+["Go in through the narrow door","een-GAHN-gehth thehrkh AH-ngwoo dawr"]],
+"g":["Two houses","𐌲𐌰𐍂𐌳𐍃 (gards) is the house as a home, with its people, and 𐍂𐌰𐌶𐌽 (razn), the building. 𐌰𐌿𐌲𐌰𐌳𐌰𐌿𐍂𐍉 (augadauro), window, joins 𐌰𐌿𐌲𐍉 (augo), eye, and 𐌳𐌰𐌿𐍂 (daur), door. English window is “wind's eye”, from Norse."]},
+
+{"n":"Animals",
+"w":[
+["dog/hound","hoonds","","h oo n d s"],
+["wolf","woolfs","","w oo l f s"],
+["camel","OOL-bahn-doos","","oo l b ah n d oo s"],
+["lamb/sheep","lahmb","","l ah m b"],
+["bird/fowl","foogls","","f oo g l s"],
+["cock","HAH-nah","","h ah n ah"]],
+"f":[
+["at once","soons"],
+["crowed","HROO-kee-dhah"],
+["watch out for/look","seh-khweeth"],
+["the (plural object)","thahns"],
+["dogs","HOON-dahns"]],
+"p":[
+["And at once the cock crowed","yahkh soons HAH-nah HROO-kee-dhah"],
+["Watch out for the dogs","seh-khweeth thahns HOON-dahns"]],
+"g":["An elephant that is a camel","𐌿𐌻𐌱𐌰𐌽𐌳𐌿𐍃 (ulbandus) comes from the Latin and Greek word for elephant. The Germanic peoples had heard of a huge, far-off animal, and ended up giving that name to the camel."]},
+
+{"n":"What things are like",
+"w":[
+["big/great","MEE-keels","","m ee k ee l s"],
+["small/little","LEE-teels","","l ee silent t ee l s"],
+["young","yoongs","","y oo n g s"],
+["old","AHL-thees","","ah l th ee silent s"],
+["good","gohds","","g oh d s"],
+["bad/evil","OO-veels","","oo v ee l s"]],
+"f":[
+["shepherd","hehr-DEES"],
+["have become","wawr-thoon"],
+["new","NYOO-yah"],
+["all things","AH-lah"]],
+"p":[
+["I am the good shepherd","eek eem hehr-DEES gohds"],
+["All things have become new","wawr-thoon NYOO-yah AH-lah"]],
+"g":["-s, -a, -ata","The adjective changes with the gender: 𐌲𐍉𐌳𐍃 (gods), good, for a man; 𐌲𐍉𐌳𐌰 (goda), for a woman; 𐌲𐍉𐌳𐌰𐍄𐌰 (godata) or 𐌲𐍉𐌳 (god), for neuter things. For example, the word 𐌰𐌺𐍂𐌰𐌽 (akran), fruit, is neuter: that is why bad fruit is 𐌰𐌺𐍂𐌰𐌽 𐌿𐌱𐌹𐌻 (akran ubil)."]},
+
+{"n":"Colours and light",
+"w":[
+["white","khweets","","khw ee silent t s"],
+["black","swahrts","","s w ah r t s"],
+["red","rawths","","r aw silent th s"],
+["purple","pawr-paw-rah","","p aw silent r p aw silent r ah"],
+["light","LYOO-hahth","","l ee oo h ah th"],
+["darkness","REE-kwees","","r ee kw ee s"]],
+"f":[
+["white (plural)","KHWEE-tohs"],
+["just as","sway"],
+["snow","snehws"],
+["say (order)","KWEE-thehth"],
+["the light (with “in”)","LYOO-hah-dhah"]],
+"p":[
+["White as snow","KHWEE-tohs sway snehws"],
+["Say it in the light","KWEE-thehth een LYOO-hah-dhah"]],
+"g":["Silver on purple","The most famous Gothic book is the Codex Argenteus, copied in Italy around the year 520. Its pages are dyed purple and written in silver and gold ink. The colours of this course and its flag come from there."]},
+
+{"n":"Numbers 1 to 5",
+"w":[
+["one/a","ehns","","è silent n s"],
+["two","tweh","","t w è silent"],
+["three","threes","","th r ee silent s"],
+["four","FEE-dwohr","","f ee d w oh r"],
+["five","feemf","","f ee m f"]],
+"f":[
+["fishes","FEES-kohs"],
+["happened/there was","wahrth"],
+["after","AH-fahr"],
+["days","DAH-gahns"],
+["three (direct object)","threens"]],
+"p":[
+["And two fishes","yahkh FEES-kohs tweh"],
+["And it happened after three days","yahkh wahrth AH-fahr DAH-gahns threens"]],
+"g":["Letters that are numbers","Gothic letters were also used as numbers, as in Greek: 𐌰 (a) is 1; 𐌱 (b), 2; 𐌲 (g), 3; 𐌳 (d), 4, and 𐌴 (e), 5. So as not to confuse them, they were put between dots or with a line on top."]},
+
+{"n":"Numbers 6 to 10",
+"w":[
+["six","sehkhs","","s è silent kh s"],
+["seven","SEE-voon","","s ee v oo n"],
+["eight","AHKH-taw","","ah kh t aw silent"],
+["nine","nyoon","","n ee oo n"],
+["ten","teh-hoon","","t è silent h oo n"],
+["hour/while","KHWEE-lah","","khw ee silent l ah"]],
+"f":[
+["but","eeth"],
+["the (those who act)","theh"],
+["where","khwahr"],
+["coins","SKAHT-tahns"]],
+"p":[
+["But the nine, where are they?","eeth theh nyoon khwahr"],
+["Ten coins","teh-hoon SKAHT-tahns"]],
+"g":["Twelve and eleven","Twelve is 𐍄𐍅𐌰𐌻𐌹𐍆 (twalif): two left after ten, just like English twelve. Questions that expect a yes start with 𐌽𐌹𐌿 (niu), “isn't it…?”: 𐌽𐌹 (ni), not, plus -u, which turns the sentence into a question."]},
+
+{"n":"Places",
+"w":[
+["city/town","bawrgs","","b aw silent r g s"],
+["village","hehms","","h è silent m s"],
+["street","GAH-twoh","","g ah t w oh"],
+["land/field","lahnd","","l ah n d"],
+["here","hayr","","h ay r"],
+["where","khwahr","","khw ah r"]],
+"f":[
+["that one","yehns"],
+["judge","staw-ah"],
+["was/there was","wahs"],
+["a certain","sooms"],
+["a certain (feminine)","SOO-meh"],
+["city (with “in”)","bawrg"]],
+"p":[
+["Where is that one?","khwahr eest yehns"],
+["There was a certain judge in a certain city","staw-ah wahs sooms een SOO-meh bawrg"]],
+"g":["Edinburgh","𐌱𐌰𐌿𐍂𐌲𐍃 (baurgs) was at first a stronghold on a height, and then, a city. It is the same Germanic word as in borough, Edinburgh, Hamburg or the Spanish city of Burgos."]},
+
+{"n":"Nature",
+"w":[
+["mountain","fehr-goo-nee","","f è silent r g oo n ee"],
+["sea","MAH-ree","","m ah r ee silent"],
+["river","AH-khwah","","ah khw ah"],
+["tree","bahgms","","b ah g m s"],
+["stone","stehns","","s t è silent n s"],
+["earth","ehr-thah","","è silent r th ah"]],
+"f":[
+["of itself","SEEL-boh"],
+["for/because","awk"],
+["bears","beh-reeth"],
+["to","doo"],
+["the sea (with “to”)","MAH-reen"]],
+"p":[
+["For the earth bears fruit of itself","SEEL-boh awk ehr-thah AH-krahn beh-reeth"],
+["He said to the sea","kwahth doo MAH-reen"]],
+"g":["Aƕa and aqua","𐌰𐍈𐌰 (aƕa), river, is the sister of Latin aqua. Where Latin has qu, Gothic usually has 𐍈 (ƕ), and English wh: quod, 𐍈𐌰 (ƕa), what. They are distant cousins, and sometimes it shows."]},
+
+{"n":"What the weather is like",
+"w":[
+["sun","SOO-noh","","s oo n n oh"],
+["rain","reegn","","r ee g n"],
+["snow","snehws","","s n è silent w s"],
+["wind","weends","","w ee n d s"],
+["cold","kahlds","","k ah l d s"],
+["storm/shower","SKOO-rah","","s k oo r ah"]],
+"f":[
+["because","OON-tay"],
+["cold (weather)","kahld"],
+["it rains","REEG-neeth"],
+["on","AH-nah"],
+["the just","gah-rehkh-tahns"]],
+"p":[
+["Because it was cold","OON-tay kahld wahs"],
+["And it rains on the just","yahkh REEG-neeth AH-nah gah-rehkh-tahns"]],
+"g":["More cousins","Compare with English: 𐍃𐌿𐌽𐌽𐍉 (sunno), sun; 𐍂𐌹𐌲𐌽 (rign), rain; 𐍃𐌽𐌰𐌹𐍅𐍃 (snaiws), snow; 𐍅𐌹𐌽𐌳𐍃 (winds), wind; 𐌺𐌰𐌻𐌳𐍃 (kalds), cold. Gothic is the Germanic language with the oldest long texts we have, and that is why it helps to understand all the others."]},
+
+{"n":"What I have",
+"w":[
+["gold","goolth","","g oo l th"],
+["silver","SEE-loobr","","s ee l oo b r"],
+["coin/money","skahtts","","s k ah t t s"],
+["treasure/hoard","hoozd","","h oo z d"],
+["book","BOH-kohs","It is a plural: 𐌱𐍉𐌺𐌰 (boka) is a letter, and letters together, a book or an epistle.","b oh k oh s"],
+["wealth","feh-hoo","Also cattle.","f è silent h oo"]],
+"f":[
+["bring","aht-beh-reeth"],
+["me/to me","mees"],
+["coin (direct object)","skahtt"],
+["you will have","HAH-vehs"],
+["heaven (with “in”)","HEE-mee-nah"]],
+"p":[
+["Bring me a coin","aht-beh-reeth mees skahtt"],
+["And you will have treasure in heaven","yahkh HAH-vehs hoozd een HEE-mee-nah"]],
+"g":["The loot of Rome","In the year 410 Alaric's Visigoths took Rome and carried off its treasure. 𐍆𐌰𐌹𐌷𐌿 (faihu) is cattle, money and also the name of the letter 𐍆 (f), like the Norse rune. English fee is the same word."]},
+
+{"n":"Today, tomorrow, always",
+"w":[
+["today","HEE-mah DAH-gah","On this day."],
+["tomorrow","GEES-trah-dhah-gees","","g ee s t r ah dh ah g ee s"],
+["morning","mawr-geens","","m aw silent r g ee n s"],
+["now","noo","","n oo"],
+["always","SEEN-tee-noh","","s ee n t ee silent n oh"],
+["again","AHF-trah","","ah f t r ah"]],
+"f":[
+["a little","LEE-teel"],
+["you will see","gah-seh-khweeth"],
+["me (direct object)","meek"],
+["the morrow (with “to”)","mawr-gee-nah"],
+["we die","gah-SWEEL-tahm"]],
+"p":[
+["And again a little while, and you will see me","yahkh AHF-trah LEE-teel yahkh gah-seh-khweeth meek"],
+["Because tomorrow we die","OON-tay doo mawr-gee-nah gah-SWEEL-tahm"]],
+"g":["Yesterday or tomorrow?","𐌲𐌹𐍃𐍄𐍂𐌰𐌳𐌰𐌲𐌹𐍃 (gistradagis) looks like English yesterday, but in the Gothic Bible it translates “tomorrow”. Perhaps it did for “the other day”, backwards or forwards, or perhaps Wulfila made a mistake: people still argue about it."]},
+
+{"n":"I do not understand",
+"w":[
+["know/to know","WEE-tahn","","w ee t ah n"],
+["understand/to understand","FRAH-thyahn","","f r ah th y ah n"],
+["ask/to ask","frehkh-nahn","","f r è silent kh n ah n"],
+["why","doo-KHWAY","","d oo khw ay"],
+["truth","SOO-nyah","","s oo n y ah"],
+["word","wawrd","","w aw silent r d"]],
+"f":[
+["I know","kahn"],
+["you say","KWEE-thees"],
+["you strike","SLAH-hees"],
+["the","sah"],
+["way","weegs"],
+["life","LEE-vehns"]],
+"p":[
+["I do not know what you say","nee kahn khwah thoo KWEE-thees"],
+["Why do you strike me?","doo-KHWAY meek SLAH-hees"],
+["I am the way and the truth and the life","eek eem sah weegs yahkh SOO-nyah yahkh LEE-vehns"]],
+"g":["Ni kann","I don't know is 𐌽𐌹 𐌺𐌰𐌽𐌽 (ni kann) or 𐌽𐌹 𐍅𐌰𐌹𐍄 (ni wait). “The” is 𐍃𐌰 (sa) for masculine words, 𐍃𐍉 (so) for feminine ones and 𐌸𐌰𐍄𐌰 (þata) for neuter ones: 𐍃𐌰 𐍅𐌹𐌲𐍃 (sa wigs), the way; 𐍃𐍉 𐍃𐌿𐌽𐌾𐌰 (so sunja), the truth."]},
+
+{"n":"Buying and helping",
+"w":[
+["buy/to buy","BOO-gyahn","","b oo g y ah n"],
+["sell/to sell","frah-BOO-gyahn","","f r ah v oo g y ah n"],
+["give/to give","GEE-vahn","","g ee v ah n"],
+["gift","GEE-vah","It is also the name of the letter 𐌲 (g).","g ee v ah"],
+["help/to help","HEEL-pahn","","h ee l p ah n"],
+["doctor/healer","LAY-kees","","l ay k ee silent s"]],
+"f":[
+["much","FEE-loo"],
+["you owe","skahlt"],
+["we will buy","BOO-gyahm"],
+["commandment","AH-nah-voosn"],
+["I give","GEE-vah"],
+["to you all","EE-zwees"]],
+"p":[
+["How much do you owe?","khwahn FEE-loo skahlt"],
+["Where will we buy loaves","KHWAH-throh BOO-gyahm hleh-vahns"],
+["A new commandment I give you","AH-nah-voosn NYOO-yah GEE-vah EE-zwees"]],
+"g":["Fra-","𐌱𐌿𐌲𐌾𐌰𐌽 (bugjan) is to buy, and with fra- in front, 𐍆𐍂𐌰𐌱𐌿𐌲𐌾𐌰𐌽 (frabugjan), to sell: buying the other way round. 𐌷𐌹𐌻𐍀𐌰𐌽 (hilpan) is to help."]},
+
+{"n":"Weapons",
+"w":[
+["sword","heh-roos","Also 𐌼𐌴𐌺𐌹 (meki).","h è silent r oo s"],
+["shield","SKEEL-doos","","s k ee l d oo s"],
+["helmet","heelms","","h ee l m s"],
+["breastplate/mail","BROO-nyoh","","b r oo n y oh"],
+["weapons/arms","SAH-rwah","It is a plural.","s ah r w ah"],
+["soldier","gah-drawkhts","","g ah d r aw silent kh t s"]],
+"f":[
+["put/lay","LAH-gee"],
+["the (direct object)","THAH-nah"],
+["sword (direct object)","heh-roo"],
+["sheath","fohdr"]],
+"p":[
+["Put the sword into the sheath","LAH-gee THAH-nah heh-roo een fohdr"],
+["Like a good soldier","sway gohds gah-drawkhts"]],
+"g":["A warrior people","The Goths beat Rome at Adrianople in 378 and sacked it in 410. English helm is the same word as 𐌷𐌹𐌻𐌼𐍃 (hilms). They say Wulfila refused to translate the Books of Kings: his Goths were already quite fond enough of war."]},
+
+{"n":"War and peace",
+"w":[
+["army","HAH-ryees","","h ah r y ee s"],
+["fight/to fight","WEE-hahn","","w ee silent h ah n"],
+["victory","SEE-gees","","s ee g ee s"],
+["peace","gah-wehr-thee","","g ah w è silent r th ee"],
+["people (a nation)","THYOO-dhah","","th ee oo dh ah"],
+["fear","AH-gees","","ah g ee s"]],
+"f":[
+["lay/bring","LAH-gyahn"],
+["so that","thee"],
+["you may have","eh-GEETH"]],
+"p":[
+["Where is your victory","khwahr eest SEE-gees theen"],
+["I have not come to bring peace","nee kwahm LAH-gyahn gah-wehr-thee"],
+["So that you may have peace in me","thee een mees gah-wehr-thee eh-GEETH"]],
+"g":["Names of war","From 𐍃𐌹𐌲𐌹𐍃 (sigis), victory, came Sigismund; from 𐌸𐌹𐌿𐌳𐌰 (þiuda), people, Theodoric, 𐌸𐌹𐌿𐌳𐌰𐍂𐌴𐌹𐌺𐍃 (þiudareiks), king of the people; from 𐌷𐌰𐍂𐌾𐌹𐍃 (harjis), army, Walter and Harold. Gothic names were nearly all about war, fame or power."]},
+
+{"n":"Days and feasts",
+"w":[
+["Saturday/Sabbath","SAHB-bah-toh","","s ah b b ah t oh"],
+["Friday","PAH-rahs-keh-way","From Greek: the eve of the Sabbath.","p ah r ah s k è silent w ay"],
+["feast/festival","doolths","","d oo l th s"],
+["year","yayr","","y ay r"],
+["month","MAY-nohths","","m ay n oh th s"],
+["Passover/Easter","PAHS-kah","","p ah s k ah"]],
+"f":[
+["you know","WEE-tooth"],
+["that","THAH-tee"],
+["will be","wehr-theeth"],
+["go (order)","gah-LEE-theeth"],
+["feast (with “to”)","doolth"],
+["that (feminine)","thoh"]],
+"p":[
+["You know that after two days it will be Passover","WEE-tooth THAH-tee AH-fahr twahns DAH-gahns PAHS-kah wehr-theeth"],
+["Go you to that feast","yoos gah-LEE-theeth een doolth thoh"]],
+"g":["What we don't know","Of the days of the week, only those that appear in the Bible have come down to us. As nearly all the texts are religious, there are gaps in the most ordinary things: we don't know how they said Monday, or many words for the house or the kitchen."]},
+
+{"n":"Clothes",
+"w":[
+["garment/clothes","WAHS-tee","","w ah s t ee"],
+["tunic","peh-dhah","","p è silent dh ah"],
+["shoe","skohkhs","","s k oh kh s"],
+["belt/girdle","gehr-dah","","g è silent r d ah"],
+["cloak","SNAH-gah","","s n ah g ah"]],
+"f":[
+["having","HAH-vahnds"],
+["two (with feminine)","twohs"],
+["tunics","peh-DHOHS"],
+["wear (don't)","WAH-syehth"],
+["with two","twehm"],
+["with tunics","peh-DHOHM"]],
+"p":[
+["He who has two tunics","sah HAH-vahnds twohs peh-DHOHS"],
+["And do not wear two tunics","yahkh nee WAH-syehth twehm peh-DHOHM"]],
+"g":["Robe","English robe comes, through French, from a Germanic word like Gothic raupa, booty: what you rob from someone. The Spanish word for clothes, ropa, is from the same root, and so perhaps is ganso, goose. There aren't many more, because the Visigoths of Hispania soon switched to Latin."]},
+
+{"n":"Everyday verbs",
+"w":[
+["eat/to eat","MAH-tyahn","","m ah t y ah n"],
+["drink (verb)/to drink","DREEN-kahn","","d r ee n k ah n"],
+["sleep/to sleep","SLAY-pahn","","s l ay p ah n"],
+["work/to work/do","wawr-kyahn","","w aw silent r k y ah n"],
+["read/to read","oo-SSEE-ngwahn","It is to sing, 𐍃𐌹𐌲𐌲𐍅𐌰𐌽 (siggwan), with us-: to read was to recite.","oo s s ee n g w ah n"],
+["write/to write","MAY-lyahn","","m ay l y ah n"]],
+"f":[
+["how","khweh-wah"],
+["you read","oo-SSEE-ngwees"],
+["give (order)","GEE-veeth"],
+["to them","eem"],
+["can (he)","mahg"]],
+"p":[
+["How do you read?","khweh-wah oo-SSEE-ngwees"],
+["You give them something to eat","GEE-veeth eem yoos MAH-tyahn"],
+["No man can work","nee MAH-nah mahg wawr-kyahn"]],
+"g":["The endings","This is 𐌼𐌰𐍄𐌾𐌰𐌽 (matjan), to eat: 𐌼𐌰𐍄𐌾𐌰 (matja), I eat; 𐌼𐌰𐍄𐌾𐌹𐍃 (matjis), you eat; 𐌼𐌰𐍄𐌾𐌹𐌸 (matjiþ), he eats; 𐌼𐌰𐍄𐌾𐌰𐌼 (matjam), we eat; 𐌼𐌰𐍄𐌾𐌹𐌸 (matjiþ), you all eat; 𐌼𐌰𐍄𐌾𐌰𐌽𐌳 (matjand), they eat. You don't need 𐌹𐌺 (ik) or 𐌸𐌿 (þu): the ending already tells you."]},
+
+{"n":"Can, want, go",
+"w":[
+["can/be able","MAH-gahn","","m ah g ah n"],
+["want/to want","WEE-lyahn","","w ee l y ah n"],
+["must/have to","SKOO-lahn","","s k oo l ah n"],
+["walk/to walk/go","GAHN-gahn","","g ah n g ah n"],
+["come/to come","KWEE-mahn","","kw ee m ah n"],
+["go/leave/to go","gah-LEE-thahn","","g ah l ee silent th ah n"]],
+"f":[
+["for the third time","THREE-dyoh"],
+["I come","KWEE-mah"],
+["by/to","aht"],
+["I must","skahl"]],
+"p":[
+["This third time I come to you","THREE-dyoh THAH-tah KWEE-mah aht EE-zwees"],
+["I must work","eek skahl wawr-kyahn"]],
+"g":["Mag, wiljau, skal","I can is 𐌼𐌰𐌲 (mag); I want, 𐍅𐌹𐌻𐌾𐌰𐌿 (wiljau), and I must, 𐍃𐌺𐌰𐌻 (skal). They are the same verbs as English may, will and shall. There is no future: 𐌵𐌹𐌼𐌰 (qima) is I come and I will come."]},
+
+{"n":"What has happened",
+"w":[
+["said","kwahth","","kw ah th"],
+["saw","gah-SAHKHW","","g ah s ah khw"],
+["came","kwahm","","kw ah m"],
+["gave","gahf","","g ah f"],
+["was","wahs","","w ah s"],
+["went","EED-dyah","","ee d d y ah"]],
+"f":[
+["scribe","BOH-kah-rees"],
+["two (with neuter)","twah"],
+["ships/boats","SKEE-pah"],
+["stranger/guest","gahsts"]],
+"p":[
+["And the scribe said to him","yahkh kwahth doo EE-mah sah BOH-kah-rees"],
+["And he saw two boats","yahkh gah-SAHKHW twah SKEE-pah"],
+["He was a stranger","gahsts wahs"]],
+"g":["Repeating for the past","Many verbs change their vowel, as in English: 𐌵𐌹𐌸𐌰𐌽 (qiþan), to say, 𐌵𐌰𐌸 (qaþ), said, old English quoth; 𐌲𐌹𐌱𐌰𐌽 (giban), to give, 𐌲𐌰𐍆 (gaf), gave. Others repeat the beginning, something the other Germanic languages have lost: 𐌻𐌴𐍄𐌰𐌽 (letan), to let, 𐌻𐌰𐌹𐌻𐍉𐍄 (lailot), let; 𐌷𐌰𐌹𐍄𐌰𐌽 (haitan), to call, 𐌷𐌰𐌹𐌷𐌰𐌹𐍄 (haihait), called."]},
+
+{"n":"Finding the way",
+"w":[
+["way/road","weegs","","w ee g s"],
+["near","NAY-khwah","","n ay khw ah"],
+["far","feh-rrah","","f è silent r r ah"],
+["right","tehkh-swah","","t è silent kh s w ah"],
+["left","HLEE-dhoo-mah","","h l ee silent dh oo m ah"],
+["ship/boat","skeep","","s k ee p"]],
+"f":[
+["depart","ah-FLEE-theeth"],
+["you are aware/you know","KOO-nooth"],
+["summer/harvest","AH-sahns"],
+["nothing","wehkht"],
+["take","NEE-mehth"],
+["the way (with “for”)","weeg"]],
+"p":[
+["Depart far from me","ah-FLEE-theeth feh-rrah mees"],
+["You know that summer is near","KOO-nooth THAH-tee NAY-khwah eest AH-sahns"],
+["Take nothing for the way","nee wehkht NEE-mehth een weeg"]],
+"g":["The long journey of the Goths","According to their tradition, they came out of Scandinavia. From the Vistula they went down to the Black Sea and the Danube, and from there some went to Italy, the Ostrogoths, and others to Gaul and Hispania, the Visigoths, with their capital in Toledo."]},
+
+{"n":"The body",
+"w":[
+["head","haw-veeth","","h aw silent v ee th"],
+["eye","aw-GOH","","aw silent g oh"],
+["ear","aw-SOH","","aw silent s oh"],
+["mouth","moonths","","m oo n th s"],
+["hand","HAHN-doos","","h ah n d oo s"],
+["foot","FOH-toos","","f oh t oo s"]],
+"f":[
+["in exchange for","oond"],
+["eye (with “for”)","aw-geen"],
+["lamp","LOO-kahrn"],
+["of the body","LEE-kees"]],
+"p":[
+["An eye for an eye","aw-GOH oond aw-geen"],
+["The lamp of the body is the eye","LOO-kahrn LEE-kees eest aw-GOH"]],
+"g":["Augo and augin","Two cases of the same word: 𐌰𐌿𐌲𐍉 (augo), eye; 𐌰𐌿𐌲𐌹𐌽 (augin), for an eye. Eye, ear and heart are neuter in Gothic: 𐌸𐌰𐍄𐌰 𐌰𐌿𐌲𐍉 (þata augo), 𐌸𐌰𐍄𐌰 𐌰𐌿𐍃𐍉 (þata auso), 𐌸𐌰𐍄𐌰 𐌷𐌰𐌹𐍂𐍄𐍉 (þata hairto)."]},
+
+{"n":"The seasons and the sky",
+"w":[
+["summer","AH-sahns","Also the harvest.","ah s ah n s"],
+["winter","WEEN-troos","Years were counted in winters.","w ee n t r oo s"],
+["heaven/sky","HEE-meens","","h ee m ee n s"],
+["moon","MAY-nah","","m ay n ah"],
+["star","stehr-NOH","","s t è silent r n oh"]],
+"f":[
+["truly","rehkh-tees"],
+["great/much","MAH-nah-gah"],
+["hallowed be","WEEKH-neh"]],
+"p":[
+["And it was winter","yahkh WEEN-troos wahs"],
+["The harvest, truly, is great","AH-sahns rehkh-tees MAH-nah-gah"],
+["Hallowed be thy name","WEEKH-neh NAH-moh theen"]],
+"g":["The end of the Goths","Gothic died out in Italy and Hispania between the 6th and the 8th centuries, but in Crimea there were people speaking a similar language at least until the 16th: a Flemish ambassador wrote down some eighty words there. You have reached the end of A1. 𐌷𐌰𐌹𐌻𐍃 (hails)!"]}],
+
+"alfabeto":{"texto":"This is the alphabet created by Bishop Wulfila in the 4th century to translate the Bible. He took nearly all the letters from Greek and a few from Latin and the runes. It has no capitals, and at first it was written with no spaces. Each letter is also a number. Here are the 25 that have a sound; there are two more, 𐍁 and 𐍊, used only for counting 90 and 900. The names of the letters are reconstructed. Tap one to see its name and an example.",
+"letras":[
+["","a","Perhaps “god”, like the Aesir of the Norse. It is worth 1."],
+["","b, v","Birch. Between vowels it sounds softer, v. It is worth 2."],
+["","g, ng","Gift. Before g, k or q it sounds like the ng in sing. It is worth 3."],
+["","d, dh","Day. Between vowels, the th in this. It is worth 4."],
+["","ay","Perhaps “horse”. It is always long. It is worth 5."],
+["","kw","It sounds like qu in queen. It is worth 6."],
+["","z","It buzzes, as in zoo. It is worth 7."],
+["","h, kh","Hail. A puff of breath before a vowel; before a consonant or at the end, the ch in loch. It is worth 8."],
+["","th","The good. It is the th in think. It is worth 9."],
+["","i","Ice. With two dots, 𐌹̈, if it starts a syllable in some manuscripts. It is worth 10."],
+["","k","It is worth 20."],
+["","l","Lake. It is worth 30."],
+["","m","Man. It is worth 40."],
+["","n","Need. It is worth 50."],
+["","y","Year. It is the y in yes. It is worth 60."],
+["","u","Aurochs, the wild ox. It is worth 70."],
+["","p","It is worth 80."],
+["","r","Riding. It is worth 100."],
+["","s","Sun. It is worth 200."],
+["","t","The god Tyr. It is worth 300."],
+["","w","Meadow. It is the w in we. It is worth 400."],
+["","f","Cattle, wealth. It is worth 500."],
+["","k","It hardly appears except in Xristus, Christ. It is worth 600."],
+["","khw","The ch in loch followed by w. It is worth 700."],
+["","oh","Inheritance, the family's land. It is always long. It is worth 800."]],
+"grupos":[
+"The first ones follow the Greek order. 𐌲 is a gamma and 𐌴, a round epsilon. 𐌵 looks like a u, but sounds kw.",
+"𐌷 looks like a small h and 𐌸, like a Greek psi, but it sounds th. 𐌻 is a lambda.",
+"𐌼 and 𐌽 are easy to recognise. Watch out for 𐌾, which is y, for 𐌿, which is u and looks like an n, and for 𐍀, a pi.",
+"𐍃 and 𐍆 are almost Latin. 𐍅, which sounds w, looks like a y. 𐍇 is a cross, 𐍈 a circle with a dot and 𐍉, a closed omega."],
+"ejemplos":["river","child","gift","day","year","woman","treasure","dog","people","I","cold","lamb","man","night","young","bad","tunic","language","sun","two","wolf","foot","Christ","white","to fear"],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Indo-European",
+"Germanic",
+"East Germanic"
+],
+"hablantes": "Nobody for centuries",
+"detalle": "In Italy and Hispania it died out between the 6th and the 8th centuries. In Crimea there were people speaking a similar language at least until the 16th century, and perhaps later. It left no daughter languages: the whole eastern branch of the Germanic languages has disappeared.",
+"historia": [
+"It was the language of the Goths, a Germanic people who lived by the Black Sea and the Danube. In the 4th century Bishop Wulfila created an alphabet and translated the Bible: it is the oldest long text in a Germanic language.",
+"The Visigoths took Rome in the year 410 and founded a kingdom in Gaul and Hispania, with its capital in Toledo, which lasted until the Muslim conquest of 711. The Ostrogoths ruled Italy, and there the Codex Argenteus was copied, in silver letters on purple parchment.",
+"The Visigoths soon switched to Latin, so few of their words are left in Spanish, but many names are: Rodrigo, Fernando, Álvaro, Alfonso."
+],
+"fuentes": [
+[
+"Wikipedia: Gothic language",
+"https://en.wikipedia.org/wiki/Gothic_language"
+],
+[
+"Universidad de Uppsala: The Gothic language",
+"https://uu.se/en/library/visit-and-contact/exhibitions/codex-argenteus/the-gothic-language"
+],
+[
+"Wikipedia: Crimean Gothic",
+"https://en.wikipedia.org/wiki/Crimean_Gothic"
+]
+]
+},
+
+"arte":"A Germanic helmet over two crossed swords, between two eagles of gold and garnets, and the greeting hails in silver Gothic letters",
+
+"creditos":"# Sources of the Gothic course\n\nVariety: the Gothic of Wulfila's Bible (4th century), which has come down to us mostly in the *Codex Argenteus*, copied in Italy around the year 520.\n\nSentences: none is modern or made up. They are verses of the Gothic Bible, or a piece of them, as quoted by [Wiktionary](https://en.wiktionary.org/wiki/Category:Gothic_terms_with_quotations) (CC BY-SA 4.0). Only the punctuation changes. The original text is in the public domain.\n\nThe translations were written for the course, checked against the English one given by Wiktionary.\n\nWords: checked one by one in [Wiktionary](https://en.wiktionary.org/wiki/Category:Gothic_lemmas), except the expression “himma daga”, which appears in Matthew 6:11.\n\nPronunciation guide: approximate, from the reconstructed pronunciation. It follows Wiktionary's phonetics: ai and au as an open e and o. Some scholars read them as diphthongs in certain words.\n\nAlphabet: letters, values and reconstructed names, from [Gothic alphabet](https://en.wikipedia.org/wiki/Gothic_alphabet).\n\nFlag, cover and border: drawn for the app. No flag of the Goths is known: this one was created for the course, with the letter 𐌲, the first of *gutisks*, Gothic, in silver on purple, like the pages of the *Codex Argenteus*.\n\nNot all of these sentences still appear whole in the lessons: since the revision of December 2026 only a part is used, sometimes a continuous piece, so that none contains words that have not been taught before. The list below is that of the original quotations, in full.\n\n## Hello and thank you\n- hails þiudans iudaie! (John 19:3)\n- jai frauja (Mark 7:28)\n- ni þaurbun hailai lekeis (Matthew 9:12)\n- ak mais awiliuda (Ephesians 5:4)\n\n## Questions\n- ƕaþro is þu? (John 19:9)\n- ƕan her qamt? (John 6:25)\n- qimiþ nahts (John 9:4)\n- jah aftra gaggis jaind? (John 11:8)\n\n## I, you, he, she\n- ik im þata daur (John 10:9)\n- jus frijonds meinai sijuþ (John 15:14)\n- nu witum ei þu kant alla (John 16:30)\n- waitei ik iudaius im? (John 18:35)\n\n## How you feel\n- audagai jus gretandans nu (Luke 6:21)\n- þanei frijos siuks ist (John 11:3)\n- iþ jus swinþai siuþ (2 Corinthians 13:9)\n- þan þaurfta jah gredags was (Mark 2:25)\n\n## Name and language\n- ƕa ist namo þein? (Luke 8:30)\n- iohannes ist namo is (Luke 1:63)\n- razdom rodjand niujaim (Mark 16:17)\n- laisareis qam jah haitiþ þuk (John 11:28)\n- jah auk razda þeina bandweiþ þuk (Matthew 26:73)\n\n## The family\n- atta unsar þu in himinam (Matthew 6:9)\n- manne sums aihta twans sununs (Luke 15:11)\n- swerai attan þeinana jah aiþein (Luke 18:20)\n- sibun nu broþrjus wesun (Luke 20:29)\n\n## People\n- ist magula ains her (John 6:9)\n- ƕa skuli þata barn wairþan? (Luke 1:66)\n- qaþ þiudans du þizai maujai (Mark 6:22)\n- jah manna imma ni gaf (Luke 15:16)\n\n## Eating\n- hlaif unsarana þana sinteinan gif uns himma daga (Matthew 6:11)\n- ƕan managans habaiþ hlaibans? (Mark 8:5)\n- jah habaidedun fiskans fawans (Mark 8:7)\n- ni matja mimz aiw (1 Corinthians 8:13)\n- bi akranam ize ufkunnaiþ ins (Matthew 7:16)\n\n## Drinking\n- ju ni drigkais þanamais wato (1 Timothy 5:23)\n- nih hlaif matjands nih wein drigkands (Luke 7:33)\n- stikl þanei gaf mis atta (John 18:11)\n- matjam jah drigkam (1 Corinthians 15:32)\n\n## The house\n- inngaggaiþ þairh aggwu daur (Matthew 7:13)\n- saei gatimrida razn sein ana staina (Matthew 7:24)\n- merjaiþ ana hrotam (Matthew 10:27)\n- jah fon ni afƕapniþ (Mark 9:44)\n\n## Animals\n- saiƕiþ þans hundans (Philippians 3:2)\n- sai ik insandja izwis swe lamba in midumai wulfe (Luke 10:3)\n- jah suns hana hrukida (Matthew 26:74)\n- azitizo ist ulbandau þairh þairko neþlos galeiþan (Mark 10:25)\n\n## What things are like\n- ik im hairdeis gods (John 10:11)\n- ni auk ist bagms gods taujands akran ubil (Luke 6:43)\n- jah anasilaida sa winds jah warþ wis mikil (Mark 4:39)\n- waurþun niuja alla (2 Corinthians 5:17)\n\n## Colours and light\n- ƕeitos swe snaiws (Mark 9:3)\n- þatei qiþa izwis in riqiza (Matthew 10:27)\n- qiþaiþ in liuhada (Matthew 10:27)\n- unte ni magt ain tagl ƕeit aiþþau swart gataujan (Matthew 5:36)\n\n## Numbers 1 to 5\n- jah fiskos twai (Luke 9:13)\n- jah warþ afar dagans þrins (Luke 2:46)\n- jah þu sijais ufaro fimf baurgim (Luke 19:19)\n- ni manna mag twaim fraujam skalkinon (Matthew 6:24)\n\n## Numbers 6 to 10\n- niu taihun þai gahrainidai waurþun? (Luke 17:17)\n- iþ þai niun ƕar? (Luke 17:17)\n- niu twalif sind ƕeilos dagis? (John 11:9)\n- skatts þeins gawaurhta taihun skattans (Luke 19:16)\n\n## Places\n- ƕar ist jains? (John 7:11)\n- staua was sums in sumai baurg (Luke 18:2)\n- gaggats in þo wiþrawairþon haim (Luke 19:30)\n- sind sumai þize her standandane (Luke 9:27)\n\n## Nature\n- silbo auk airþa akran bairiþ (Mark 4:28)\n- ei usiddja iesus in fairguni bidjan (Luke 6:12)\n- jah urreisands gasok winda jah qaþ du marein (Mark 4:39)\n- stains þammei uswaurpun þai timrjans (Mark 12:10)\n\n## What the weather is like\n- unte kald was (John 18:18)\n- jah rigneiþ ana garaihtans (Matthew 5:45)\n- jah atiddja skura windis in þana marisaiw (Luke 8:23)\n- sunno ni dissigqai ana þwairhein izwara (Ephesians 4:26)\n\n## What I have\n- was auk habands faihu manag (Mark 10:22)\n- atbairiþ mis skatt (Mark 12:15)\n- jah habais huzd in himina (Luke 18:22)\n- nim þus bokos jah melei ahtautehund (Luke 16:7)\n\n## Today, tomorrow, always\n- leitil jah ni saiƕiþ mik (John 16:19)\n- jah aftra leitil jah gasaiƕiþ mik (John 16:19)\n- iþ mel izwar sinteino ist manwu (John 7:6)\n- unte du maurgina gaswiltam (1 Corinthians 15:32)\n\n## I do not understand\n- ni kann ƕa þu qiþis (Mark 14:68)\n- duƕe mik slahis? (John 18:23)\n- ik im sa wigs jah sunja jah libains (John 14:6)\n- jah rodida im waurd (Mark 2:2)\n\n## Buying and helping\n- ƕan filu skalt? (Luke 16:7)\n- ƕaþro bugjam hlaibans (John 6:5)\n- hilp meinaizos ungalaubeinais! (Mark 9:24)\n- anabusn niuja giba izwis (John 13:34)\n\n## Weapons\n- lagei þana hairu in fodr (John 18:11)\n- gahamoþ izwis sarwam gudis (Ephesians 6:11)\n- jah hilm naseinais nimaiþ jah meki ahmins (Ephesians 6:17)\n- þu nu arbaidei swe gods gadrauhts (2 Timothy 2:3)\n\n## War and peace\n- ƕar ist sigis þein (1 Corinthians 15:55)\n- ni qam lagjan gawairþi (Matthew 10:34)\n- þei in mis gawairþi aigeiþ (John 16:33)\n- ni wileima þana þiudanon ufar unsis (Luke 19:14)\n\n## Days and feasts\n- sabbato in mans warþ gaskapans (Mark 2:27)\n- wituþ þatei afar twans dagans paska wairþiþ (Matthew 26:2)\n- jus galeiþiþ in dulþ þo (John 7:8)\n- dagam witaiþ jah menoþum jah melam jah aþnam (Galatians 4:10)\n\n## Clothes\n- jah ni wasjaiþ twaim paidom (Mark 6:9)\n- sa habands twos paidos gibai þamma unhabandin (Luke 3:11)\n- managai þan wastjom seinaim strawidedun ana wiga (Mark 11:8)\n- ni manna plat fanins niujis siujiþ ana snagan fairnjana (Mark 2:21)\n\n## Everyday verbs\n- ƕaiwa ussiggwis? (Luke 10:26)\n- in witoda ƕa gameliþ ist? (Luke 10:26)\n- gibiþ im jus matjan (Luke 9:13)\n- þanei ni manna mag waurkjan (John 9:4)\n\n## Can, want, go\n- ni maguþ guda skalkinon jah mammonin (Matthew 6:24)\n- laistja þuk þisƕaduh þadei gaggis (Luke 9:57)\n- ik skal waurkjan waurstwa þis sandjandins mik (John 9:4)\n- þridjo þata qima at izwis (2 Corinthians 12:8)\n\n## What has happened\n- jah qaþ du imma sa bokareis (Mark 12:32)\n- jah gasaƕ twa skipa standandona at þamma saiwa (Luke 5:2)\n- gasts was jan-ni galaþodeduþ mik (Matthew 25:43)\n- ƕa usiddjeduþ in auþida saiƕan? (Luke 7:24)\n\n## Finding the way\n- afleiþiþ fairra mis (Matthew 7:23)\n- ni waiht nimaiþ in wig (Luke 9:3)\n- kunnuþ þatei neƕa ist asans (Mark 13:28)\n- jah qemun jah gafullidedun ba þo skipa (Luke 5:7)\n\n## The body\n- augo und augin (Matthew 5:38)\n- lukarn leikis ist augo (Matthew 6:22)\n- saei habai ausona hausjandona (Luke 14:35)\n- jabai qiþai fotus þatei ni im handus (1 Corinthians 12:15)\n- usluknoda þan munþs is suns jah tuggo is (Luke 1:64)\n\n## The seasons and the sky\n- jah wintrus was (John 10:22)\n- asans raihtis managa (Matthew 9:37)\n- jah fuglos himinis sitlans (Matthew 8:20)\n- weihnai namo þein (Matthew 6:9)\n"}

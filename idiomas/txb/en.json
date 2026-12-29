@@ -1,0 +1,695 @@
+{"niveles":[
+["The oasis","Introduce yourself, ask questions, count, talk about your family, the house and the road, with sentences from manuscripts thirteen hundred years old."],
+["The Silk Road","Kings, monks, fear and wisdom, a love poem and the tale of the rice porridge."]],
+
+"lecciones":[
+{"n":"Friends",
+"w":[
+["friend","wah-shah-moh","To call a friend you say waṣama."],
+["friendship/compassion","my-tuhr"],
+["good/beautiful","kahr-tseh"],
+["not/no","mah","It goes before the verb: mā nesäṃ, it isn't, there isn't."],
+["truly","ows-pah"],
+["in memory/remembrance","eh-pee-yahch","To remember is “to take in memory”."]],
+"f":[
+["listen","puhk-lyowsh"],
+["you who are so good","my-mahn-choo"],
+["tell me","poh-ksen"],
+["the director (of a monastery)","yot-koh-laht"],
+["kindly","yshoo-wahr-sah"],
+["asks","preks-huhn"]],
+"p":[
+["Listen, you who are so good","puhk-lyowsh my-mahn-choo"],
+["Truly tell me","ows-pah poh-ksen"],
+["He kindly asks the director","yot-koh-laht yshoo-wahr-sah preks-huhn"]],
+"g":["A language of the desert","Around the 5th to 8th centuries Tocharian B was spoken in Kucha, an oasis on the Silk Road, in the west of today's China. It is a distant relative of English. We don't know the “hello” of the street, so we start with friends. The last sentence is a greeting, but in a letter: a monk opens his with it. Dots and strokes change the letter: ś and ṣ sound much like sh, c is the ch in church, ñ the ny in canyon, ṃ sounds n and ä is a short, dull uh."]},
+
+{"n":"Questions",
+"w":[
+["who","koo-seh","The little ᵤ is a very short u, tucked into the k. It is the same word as “who”."],
+["what","koo-cheh"],
+["how","muhk-teh"],
+["why","kah"],
+["where/when","en-teh"],
+["which","een-tsoo"]],
+"f":[
+["life","showl"],
+["or","waht"],
+["body","kek-tseh-nyeh"],
+["this","teh"],
+["has happened to you","tah-kahch"]],
+"p":[
+["Who is life, or who the body?","koo-seh showl koo-seh waht kek-tseh-nyeh"],
+["Who is this that has happened to you?","koo-seh teh tah-kahch"]],
+"g":["Asking","The question word goes at the start, as in English, and there are no question marks. The short words hyphenated after the verb say who it happens to: takā-c, it happened to you; with -ñ, to me; with -ne, to him or her; with -me, to us, to you all or to them."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","nyuhsh","Also written ñiś."],
+["you","tweh"],
+["he","soo"],
+["she/this","sah"],
+["we","wes"],
+["you (plural)/you all","yes"]],
+"f":[
+["precisely","keh"],
+["the best/excellent","shpahl-men"],
+["sage","rshah-keh"],
+["you are (by nature)","nes"],
+["living","shah-mah-neh"],
+["you are (now)","nest"]],
+"p":[
+["You are the best of sages","tweh keh shpahl-men rshah-keh nes"],
+["You are living","shah-mah-neh nest"]],
+"g":["The verb to be","Nesau, I am; nest or nes, you are; ste or nesäṃ, is, there is; stare or skente, they are; ṣai, was. It nearly always goes at the end."]},
+
+{"n":"How you feel",
+"w":[
+["happy","skwah-ssoo","From sakw, happiness, with -ssu, having."],
+["sad","luh-kleh-ssoo","From lakle, sorrow. In the texts it also appears as läklesu."],
+["ill/sick","ah-lahsh-moh"],
+["hunger","kest"],
+["thirst","yoh-koh"],
+["happiness","sahkw"]],
+"f":[
+["I am","neh-sow"],
+["pleased","pah-plahn-tow"],
+["and","shpuh"],
+["now","nyah-keh"],
+["sad (another spelling)","luh-kleh-soo"],
+["is","steh"]],
+"p":[
+["I am happy and I am pleased","skwah-ssoo neh-sow pah-plahn-tow"],
+["And why is he sad now?","kah shpuh nyah-keh luh-kleh-soo steh"]],
+"g":["I ends in -au","Many verbs end in -au when it is I: nesau, I am; śāyau, I live or I will live; prāskau, I fear. There is no separate tense for the future: the present and the subjunctive also do for what is going to happen."]},
+
+{"n":"Name and word",
+"w":[
+["name","nyem","As much a cousin of “name” as it looks."],
+["word","reh-kee"],
+["conversation","plah-cheh"],
+["tongue","kahn-twoh"],
+["voice","weh-sheh-nyah"],
+["verse","shlok","It comes from Sanskrit śloka."]],
+"f":[
+["Brahmadatta","brah-mah-daht-teh"],
+["king","wah-loh"],
+["there was/was","shy"],
+["this (one)","cheh"],
+["said","weh-nyah"],
+["to Ananda","ah-nahn-densh-choh"]],
+"p":[
+["There was a king by the name of Brahmadatta","brah-mah-daht-teh nyem wah-loh shy"],
+["He said this verse to Ananda","cheh shlok weh-nyah ah-nahn-densh-choh"]],
+"g":["He was called","To say what someone is called, you give the name and then ñem: Brahmadatte ñem walo, a king by the name of Brahmadatta. Many proper names are Indian, because nearly all the texts are Buddhist and come from India."]},
+
+{"n":"The family",
+"w":[
+["father","pah-cher"],
+["mother","mah-cher"],
+["brother","proh-cher"],
+["sister","sher"],
+["son","soy"],
+["daughter","tkah-cher"]],
+"f":[
+["his/of him","chpee"],
+["Purnasha","poor-nah-shuh"],
+["wife","shah-nah"],
+["Netla","neh-tlah"]],
+"p":[
+["His brother, by the name of Purnasha","chpee proh-cher poor-nah-shuh nyem"],
+["His wife, by the name of Netla","chpee shah-nah neh-tlah nyem"]],
+"g":["Real relatives","Pācer, mācer, procer, tkācer: here you can see that Tocharian is Indo-European, like English. Father, mother, brother and daughter come from the same words of some six thousand years ago. With -śka or -śke you speak fondly: ṣerśka, little sister. Ammakki and appakke are mummy and daddy."]},
+
+{"n":"People",
+"w":[
+["person","show-moh","In the plural, śāmna."],
+["man","en-kweh"],
+["woman","klyee-yeh"],
+["wife","shah-nah"],
+["husband","pets"],
+["boy","kahlysh-keh"]],
+"f":[
+["then","ot"],
+["those","chy"],
+["people","shahm-nah"],
+["saw (they)","lyah-kah-reh"],
+["of the country","ypoh-yee"],
+["heard (they)","klyow-shah-reh"]],
+"p":[
+["Then those people saw","ot chy shahm-nah lyah-kah-reh"],
+["The people of the country heard","ypoh-yee shahm-nah klyow-shah-reh"]],
+"g":["Many and of many","The plural changes quite a lot from one word to another: śaumo, person, and śāmna, people. To say “of”, the word changes its ending: śāmnaṃts, of the people; lānte, of the king."]},
+
+{"n":"Eating",
+"w":[
+["food/to eat","shwah-tsee"],
+["bread","kahn-tee"],
+["fruit","oh-koh","Also the fruit of what you do."],
+["meat","mee-sah","From the same family as Polish mięso."],
+["rice porridge","on-kor-nyoh","They tell that the Buddha broke his fast with it."],
+["honey","meet","From the same family as mead. The Chinese word for honey, mì, may come from here."]],
+"f":[
+["Nanda","nahn-dah"],
+["lifted","chah-lah"],
+["porridge (direct object)","on-kor-ny"],
+["ate (they)","shwon"],
+["one another","ah-lyow-cheh"]],
+"p":[
+["Nanda lifted the porridge","nahn-dah chah-lah on-kor-ny"],
+["They did not eat one another","mah shwon ah-lyow-cheh"]],
+"g":["The one that does and the one that receives","The porridge is oṅkorño when it does or is something, and oṅkorñai when someone eats it, lifts it or brings it. Many words in -o and -a do the same."]},
+
+{"n":"Drinking",
+"w":[
+["water","wahr","Like English water."],
+["milk","mahl-kwer","Like English milk."],
+["liquor","mot"],
+["grape wine","koo-nyee-mot"],
+["drink/to drink","yok-tsee"],
+["pot/vessel","lwah-keh"]],
+"f":[
+["prepare (with “do”)/ready","ah-rwer"],
+["do (another spelling)","yahmt-tsee"],
+["began to","omt-tsah-teh"],
+["carries away","pah-ruhn"]],
+"p":[
+["He began to prepare the food and drink","shwah-tsee yok-tsee ah-rwer yahmt-tsee omt-tsah-teh"],
+["The water carries it away","wahr pah-ruhn"]],
+"g":["The forms in -tsi","Śwātsi is to eat and yoktsi, to drink: infinitives end in -tsi. Used as nouns, they are also food and drink. The grapes and wine of Kucha were famous in China."]},
+
+{"n":"The house",
+"w":[
+["house/home","ost"],
+["door","tweh-reh","Like English door."],
+["bed","leh-kee"],
+["seat/throne","ah-sahn"],
+["fire","poo-wahr","Like Greek pyr, as in pyrotechnics, and like fire itself."],
+["lamp","chok"]],
+"f":[
+["out","puhst"],
+["go away","pahsh"],
+["my","nyy"],
+["from the house","os-tah-men"],
+["again","nah-noh"],
+["you will make","yahmt-tah-ruh"]],
+"p":[
+["Go away from my house!","puhst pahsh nyy os-tah-men"],
+["You will not make a house again","mah nah-noh ost yahmt-tah-ruh"]],
+"g":["From, in, to","Where English puts from, in or with in front, Tocharian adds something behind: ost, house; ostameṃ, from the house; ostne, in the house; ostaś, to the house. With people, -mpa is “with”: wesämpa, with us."]},
+
+{"n":"Numbers 1 to 6",
+"w":[
+["one","sheh","For feminine words, sana."],
+["two","wee"],
+["three","try","For feminine words, tarya."],
+["four","shtwer","For feminine words, śtwāra."],
+["five","peesh"],
+["six","shkahs"]],
+"f":[
+["three (with feminine)","tah-ryah"],
+["times","lkwah-rwah"],
+["came","shem"],
+["Prasannaka","prah-sah-nah-keh"],
+["two (with years)","wee"],
+["years","pee-klah"]],
+"p":[
+["Three times came Prasannaka","tah-ryah lkwah-rwah shem prah-sah-nah-keh"],
+["Two years","wee pee-klah"]],
+"g":["Counting in the desert","One, three and four change depending on what they go with: trai for masculine words and tarya for feminine ones. Antapi is “the two of them”, both. There is also a form just for things that come in twos: kenī, the two knees; eśane, the two eyes."]},
+
+{"n":"From 7 to 1000",
+"w":[
+["seven","shookt"],
+["eight","okt"],
+["nine","nyoo"],
+["ten","shahk"],
+["hundred","kahn-teh"],
+["thousand","yahl-tseh"]],
+"f":[
+["in the year (of a king)","kshoo-neh"],
+["third","tree-cheh"],
+["in the month","meh-neh"],
+["in the seventh","shookt-neh"],
+["hundreds","kuhn-teh"]],
+"p":[
+["In the year nine, in the third month, on the seventeenth (ten, seven)","nyoo kshoo-neh tree-cheh meh-neh shahk shookt-neh"],
+["Five hundreds","peesh kuhn-teh"]],
+"g":["Writing the date","Śak ṣukt is ten-seven, seventeen, and piś känte, five hundreds. Dates count the years of the reigning king: the first sentence is the beginning of a real document, dated “in the time of the great king of Kucha”."]},
+
+{"n":"The weather",
+"w":[
+["sun/day","kown"],
+["moon/month","meh-nyeh"],
+["star","shchee-ryeh"],
+["rain","sweh-seh"],
+["wind","yen-teh"],
+["cold","krosh-cheh"]],
+"f":[
+["it was raining","soo-woy"],
+["that","chow"],
+["moment","preh-keh"],
+["high","kowch"],
+["already","kah"],
+["sun (another spelling)","kowm"]],
+"p":[
+["At that moment rain was falling","sweh-seh soo-woy chow preh-keh"],
+["The sun was already high","kowch kah kowm shy"]],
+"g":["The sky rules","Kauṃ is both the sun and the day, and meñe, the moon and the month. Suwoy is “it was raining”, from the same root as swese, rain. East is kauṃ-pirko, where the sun rises."]},
+
+{"n":"Now and always",
+"w":[
+["now","nyah-keh","Also ñke."],
+["by night","kuhs-twer"],
+["by day","een-kown"],
+["always","shek"],
+["year","pee-kool"],
+["time/moment","preh-keh"]],
+"f":[
+["you (after “fear”)/than you","chee-sah"],
+["I fear","prahs-kow"],
+["every","pon"],
+["at the moment","preh-keh-neh"],
+["very","aht-tsighk"],
+["short","tot-kah"]],
+"p":[
+["I fear you at every moment","chee-sah prahs-kow pon preh-keh-neh"],
+["Now life is very short","nyah-keh showl aht-tsighk tot-kah"]],
+"g":["Giving orders","To give an order you put p- before the verb: päklyauṣso, listen; pokse-ñ, tell me; petes, give. The -s or -so at the end means you are ordering several people."]},
+
+{"n":"Nature",
+"w":[
+["mountain","shah-leh"],
+["river","chah-keh"],
+["lake/sea","lyahm"],
+["tree","stahm"],
+["earth/ground","ken"],
+["forest","wahrt-toh"]],
+"f":[
+["on the Ganges","gahnk-neh"],
+["boatman","oh-lyee-tow"],
+["banyan","nee-grot"],
+["under","nyor"]],
+"p":[
+["You are a boatman on the Ganges","gahnk-neh oh-lyee-tow nes tweh"],
+["Under the banyan tree","nee-grot stahm nyor"]],
+"g":["Inside, with -ne","The ending -ne is “in”: gāṅkne, on the Ganges; wartone, in the forest; ipprerne, in the sky. Kucha lies between the Tian Shan mountains and the Taklamakan desert, and lives off the water that comes down from the snow."]},
+
+{"n":"Animals",
+"w":[
+["horse","yah-kweh","The same as Latin equus, which gives “equine”."],
+["dog","koo"],
+["cow","kehw"],
+["sheep/goat","eh-yeh"],
+["elephant","on-kol-moh"],
+["lion","sheh-chah-keh"]],
+"f":[
+["ear","klow-tsoh"],
+["like","rahmt"],
+["of the elephant","on-kol-mahn-tseh"],
+["big (feminine plural)","oh-roh-tsah-nah"],
+["ewes","ah-wee"]],
+"p":[
+["Like the elephant's ear","klow-tsoh rahmt on-kol-mahn-tseh"],
+["Big ewes","oh-roh-tsah-nah ah-wee"]],
+"g":["Counting sheep","The second sentence is from the accounts of a monastery, which kept a record of its flock. There is also a book for telling the future with animals: an elephant with a mole foretold thoughts about grain. Caravans moved with horses, donkeys, oxen and camels."]},
+
+{"n":"The body",
+"w":[
+["head","ahsh-cheh"],
+["eye","ek","The two eyes, eśane."],
+["ear","klow-tsoh","The two ears, klausane."],
+["mouth","koyn"],
+["hand","shahr"],
+["foot","py-yyeh"]],
+"f":[
+["by the hand/with the hand","shahr-sah"],
+["took him","en-sah-teh-neh"],
+["our","weh-suhn"],
+["in the hands","shahr-neh-neh"],
+["come/fallen","keh-kah-moo"]],
+"p":[
+["He took him by the hand","shahr-sah en-sah-teh-neh"],
+["Now you have fallen into our hands","weh-suhn nyah-keh shahr-neh-neh keh-kah-moo nest"]],
+"g":["With the hand","The ending -sa is “with” or “by means of”: ṣarsa, with the hand. Parts of the body that come in twos have a form of their own: ṣarne, the two hands."]},
+
+{"n":"Health",
+"w":[
+["illness","teh-kee"],
+["medicine","sahnt-keh"],
+["doctor","sahnt-kee-now"],
+["heart","ah-rahn-cheh"],
+["blood","yah-sahr"],
+["body","kek-tseh-nyeh"]],
+"f":[
+["yours","cheeshy"],
+["heart (direct object)","ah-rahsh"],
+["of me/my","nyee"],
+["tore out","suhl-kah-teh"],
+["massaged him","klah-wah-teh-neh"],
+["rubbed him","lyah-wah-neh"]],
+"p":[
+["He tore out my heart, which was yours","cheeshy ah-rahsh nyee suhl-kah-teh"],
+["He massaged him and rubbed him","klah-wah-teh-neh lyah-wah-neh"]],
+"g":["Prescriptions","Medical recipes survive in Tocharian, many translated from Indian medicine, with pepper, honey and ghee. Arañce is the heart that beats and also the one that feels; araś is the same word when it receives the action."]},
+
+{"n":"Colours",
+"w":[
+["white","ahr-kwee"],
+["black","er-kent"],
+["red","rah-treh"],
+["yellow","too-teh"],
+["green","moh-tahrts-tseh"],
+["golden/of gold","ysah-sheh","From yasa, gold."]],
+"f":[
+["crystal","spah-reer"],
+["in moats","tsrer-meh-neh"],
+["of gold (several)","ysah-shen"],
+["all","poh"],
+["ornaments","keh-twee"],
+["in the ones of silver","nykuhn-cheh-neh"]],
+"p":[
+["Crystal in moats of gold","spah-reer tsrer-meh-neh ysah-shen"],
+["All the ornaments, in the ones of silver","poh keh-twee nykuhn-cheh-neh"]],
+"g":["What it is made of","With -ṣṣe you make words that say what something is made of: ysāṣṣe, of gold; ñäkcye, of the gods. The caves of Kizil, near Kucha, keep what they painted: a lot of lapis lazuli blue, green, white and ochre."]},
+
+{"n":"Big and small",
+"w":[
+["big","oh-rots-tseh","For feminine words, orotstsa."],
+["small/little","lykahsh-keh"],
+["new","nyoo-weh"],
+["old","ktsights-tseh"],
+["bad/evil","yoh-loh"],
+["long","puhr-kah-reh"]],
+"f":[
+["is to be expected","pkwahl-leh"],
+["from the bad one","yoh-ly-men"],
+["deed/act","yah-mor"],
+["both","ahnt-pee"],
+["exist (the two of them)","nes-ten"]],
+"p":[
+["From the bad one evil is always to be expected","yoh-loh pkwahl-leh yoh-ly-men shek"],
+["Good deed, bad deed: neither exists","kahr-tseh yah-mor yoh-loh yah-mor ahnt-pee mah nes-ten"]],
+"g":["Better than","To compare you don't need “more”: you say śpālmeṃ, excellent, and the other person with -sa. Ñissa śpālmeṃ, better than me. The second sentence isn't a Buddhist teaching: in the tale it is said by someone who believes in nothing."]},
+
+{"n":"Travelling",
+"w":[
+["road/way","ytah-ryeh"],
+["city","ree-yeh"],
+["village","kwah-shoh"],
+["cart","koh-kah-leh"],
+["boat","oh-lyee"],
+["country","yah-poy"]],
+"f":[
+["his own","shahn"],
+["road (direct object)","ytah-ree"],
+["went off","mah-sah"],
+["led","wah-yah"],
+["you (direct object)","chee"],
+["far","low-keh"]],
+"p":[
+["He went off on his own road","shahn ytah-ree mah-sah"],
+["He led you far away","wah-yah chee low-keh"]],
+"g":["Caravan passes","Near Kucha hundreds of wooden tablets from the 7th century were found: they are caravan passes, which noted who was travelling, with how many people, donkeys, horses and oxen, and how far they could go."]},
+
+{"n":"Buying and giving",
+"w":[
+["merchant","kuh-ryort-tow","From käry-, to buy."],
+["gold","yah-sah"],
+["silver","nykahn-teh"],
+["price","pee-toh"],
+["debt","peh-ree"],
+["gift","ah-yor"]],
+"f":[
+["to you (given)","tahn"],
+["any","kch"],
+["who is to give","eyel-leh"],
+["to him","chweem"],
+["come on/now","ny"],
+["take (plural)","kah-lahs"]],
+"p":[
+["I am not the one who is to give you any gift","mah tahn kch ah-yor eyel-leh neh-sow"],
+["Now take it to him!","chweem ny kah-lahs"]],
+"g":["What they called themselves","“Tocharian” is a name given to them by scholars. Their documents show their own: kᵤśiññe, of Kucha. The merchants carried silk, paper, spices, horses and also ideas and religions."]},
+
+{"n":"The king",
+"w":[
+["king","wah-loh","Of the king, lānte."],
+["queen","lahn-tsah"],
+["minister","ah-mahch"],
+["army","ret-keh"],
+["sword","kert-teh","Also kerte."],
+["hero","eh-treh"]],
+"f":[
+["sword (another spelling)","ker-teh"],
+["made/had made","yahm-shah-teh"],
+["smiling","smee-mah-neh"],
+["says","weh-shuhn"]],
+"p":[
+["The king had a sword made","wah-loh keh ker-teh yahm-shah-teh"],
+["Smiling, the king says","smee-mah-neh wah-loh weh-shuhn"]],
+"g":["The king's endings","Walo, the king who does something; lant, the king it is done to; lānte, of the king; lāntaś, to the king. Tocharian has cases, like Latin, and it also sticks on endings to say in, with, from or towards."]},
+
+{"n":"Fear and courage",
+"w":[
+["fear","pros-koh"],
+["life","showl"],
+["death","sroo-kahl-nyeh"],
+["enemy","sahn"],
+["strength","my-yyoh"],
+["effort/zeal","spel-keh"]],
+"f":[
+["fear (don't)","prahs-kaht"],
+["of all","pon-tahs"],
+["who is to die","sroo-kel-leh"],
+["their own/his own (direct object)","shuhn"],
+["give up","ree-nuhs-ken-truh"]],
+"p":[
+["Do not fear","mah tweh prahs-kaht"],
+["Of all, the one who is to die","pon-tahs sroo-kel-leh"],
+["They give up their own life","shuhn showl ree-nuhs-ken-truh"]],
+"g":["It must be","With -lle or -lye you say what must be done or what is bound to happen: srukelle, who is to die; śwālle, to be eaten. In the negative, what can't or mustn't be done."]},
+
+{"n":"Love",
+"w":[
+["love","lah-row-nyeh"],
+["dear","lah-reh"],
+["wish","ah-kahlk"],
+["mind/thought","pahls-koh"],
+["joy","tsah-rwoh"],
+["torment","krah-soh"]],
+"f":[
+["either/not even","rah"],
+["afterwards","pos-tahn"],
+["will be to me","muhs-keh-tuhrn"],
+["a single","sah-ny"],
+["with the beloved","shah-ryom-pah"],
+["I will live","shah-yow"]],
+"p":[
+["Nor afterwards will anyone be dearer to me than you","mah rah pos-tahn chee-sah lah-reh muhs-keh-tuhrn"],
+["I will live with a single beloved","sah-ny shah-ryom-pah shah-yow"]],
+"g":["The love poem","Nearly everything left in Tocharian is religious. There is one famous exception: a love poem, manuscript THT 496, in Berlin. Someone speaks to their beloved, who is no longer there. These two sentences come from it."]},
+
+{"n":"The Buddha and the monks",
+"w":[
+["Buddha","pood-nyuhk-teh","Pud- is Buddha and ñäkte, god."],
+["god","nyahk-teh"],
+["monk","shah-mah-neh","From the same Indian word that, very far away, may have given “shaman”."],
+["law/doctrine","peh-lighk-neh"],
+["teacher/master","kuh-shee"],
+["pupil","ah-kahl-shuhl-leh"]],
+"f":[
+["with confidence","spahn-ty"],
+["teacher (another spelling)","kuh-shee"],
+["may he speak","wen"],
+["entered","yop-sah"],
+["in the city","ree-neh"]],
+"p":[
+["May the teacher speak with confidence","spahn-ty kuh-shee wen"],
+["The Buddha entered the city","yop-sah pood-nyuhk-teh ree-neh"]],
+"g":["Monasteries","Kucha was a great Buddhist centre, with painted caves and thousands of monks. Kumarajiva came from there, who translated into Chinese texts that are still read today. Käṣṣī translates the Indian word for teacher and sounds unlike all the other languages of the family."]},
+
+{"n":"Verbs I",
+"w":[
+["see/to see","lkah-tsee"],
+["hear/to hear","klyowsh-tsee"],
+["say/to say","wen-tsee"],
+["do/make/to do","yahm-tsee"],
+["go/to go","yah-tsee"],
+["give/to give","eye-tsee"]],
+"f":[
+["to the all-knowing one","poy-sheensh"],
+["Ananda","ah-nahn-deh"],
+["another","l-lek"],
+["that (thing)","too"],
+["can (he)","chahm-puhn"]],
+"p":[
+["The pupil says","ah-kahl-shuhl-leh weh-shuhn"],
+["Ananda said to the all-knowing one","weh-nyah poy-sheensh ah-nahn-deh"],
+["No other can do that","mah l-lek too chahm-puhn"]],
+"g":["He said, he says","Weṣṣäṃ, he says; weña, he said; weskeṃ, they say; weñāre, they said. The past usually ends in -a for one person and in -re for several. Look at lyama, he sat down; masa, he went off; klyauṣāre, they heard."]},
+
+{"n":"Verbs II",
+"w":[
+["go out/to go out","lahn-tsee"],
+["leave/abandon/to leave","reen-tsee"],
+["know/to know","kuhr-sah-tsee"],
+["be/to be","nes-tsee"],
+["be born/to be born","chmeh-tsee"],
+["be freed/to be freed","tsuhl-pah-tsee"]],
+"f":[
+["know (order)","pkahr-sah"],
+["noble sir","klyoh-my"],
+["sat down","lyah-mah"],
+["stood up","shah-mah"],
+["went","mahs"],
+["to and fro","or-kuhn-ty"]],
+"p":[
+["Know this, noble sir","teh pkahr-sah klyoh-my"],
+["He sat down, he stood up, he went to and fro","lyah-mah shah-mah mahs or-kuhn-ty"]],
+"g":["Leaving the house","“To go out of the house”, ostmeṃ lantsi, is to become a monk: to leave family and possessions. That is why it turns up so much in the texts."]},
+
+{"n":"Clothes and ornaments",
+"w":[
+["clothes","wahs-tsee","Like “vest”."],
+["cloak","kahm-pahl"],
+["garland","chahr-keh"],
+["jewel","now-mee-yeh"],
+["earring","klow-tsy-nyeh","From klautso, ear."],
+["cotton cloth","keh-nek"]],
+"f":[
+["outer/from above","shah-ryeh"],
+["clothes (another spelling)","wah-ssee"],
+["took off","root-kah-teh"],
+["without","sny"]],
+"p":[
+["He took off his outer clothes","shah-ryeh wah-ssee root-kah-teh"],
+["Without debt","sny peh-ree"]],
+"g":["How they dressed","In the paintings at Kizil the nobles of Kucha wear long coats with lapels and trimmings, a belt of plaques and a sword, and many have fair hair. The ladies, wide sleeves and tight bodices."]},
+
+{"n":"Writing and knowing",
+"w":[
+["letter (you send)","pahr-soh"],
+["syllable/letter","ahks-hahr"],
+["number/count","kesh"],
+["truth","em-pren"],
+["lie","wy-keh"],
+["wisdom","eye-shahm-nyeh"]],
+"f":[
+["to be said","weh-shuhl-leh"],
+["commands","waht-kuh-shuhn"],
+["the master (Indian title)","oo-pah-dyah-yeh"]],
+"p":[
+["A lie is not to be said","mah steh wy-keh weh-shuhl-leh"],
+["As the master commands","muhk-teh waht-kuh-shuhn oo-pah-dyah-yeh"]],
+"g":["The script","Tocharian was written from left to right, in a script from India, Brahmi, on long sheets of paper, tablets and walls. In the letters section you have the mother script."]},
+
+{"n":"The senses",
+"w":[
+["smell/scent","weh-reh"],
+["taste","shoo-keh"],
+["sound","kleh-neh"],
+["melody","keh-neh"],
+["roar","neh-weh"],
+["form/beauty","ers-nah"]],
+"f":[
+["in looks","eh-reh-neh"],
+["good (feminine)","kahrts-tsah"],
+["in smell","weh-reh-neh"],
+["in taste","shoo-keh-neh"]],
+"p":[
+["Day and night","een-kown kuhs-twer"],
+["Good in looks, good in smell and good in taste","eh-reh-neh kahrts-tsah weh-reh-neh kahrts-tsah shoo-keh-neh kahrts-tsah"]],
+"g":["To what music","Poems have the name of the melody they were sung to written at the start. The music of Kucha was all the rage at the Chinese court of the Tang, with its lutes and drums."]},
+
+{"n":"The tale of the porridge",
+"w":[
+["sage/hermit","rshah-keh"],
+["alms","peen-twaht"],
+["world","shy-sheh"],
+["birth","chmel"],
+["excellent/the best","shpahl-men"],
+["the god Brahma","brahm-nyuhk-teh"]],
+"f":[
+["that sage","sahm"],
+["more than all","poh-sah"],
+["accept","poo-rwahr"],
+["from us","weh-sahn-men"],
+["alms (another spelling)","pee-nwaht"],
+["sage (calling him)","rshah-kah"]],
+"p":[
+["That sage is the best of all","sahm rshah-keh poh-sah shpahl-men steh"],
+["Accept alms from us, sage","poo-rwahr weh-sahn-men pee-nwaht rshah-kah"]],
+"g":["Two sisters and a dish","The sisters Nanda and Nandabala make some porridge and want to give it to the best sage in the world. The gods disguise themselves as sages and keep sending them on to a better one, until they find, sitting by the river, the one who will be the Buddha. These two sentences are from that tale, manuscript THT 107."]}],
+
+"alfabeto":{"texto":"Tocharian was written in a script that came from India, Brahmi. The one used in Kucha is a slanting, ornamented variety, and it still can't be typed on a computer. Here is the mother script, the old Brahmi of India, which can: the pieces and the way of joining them are the same, but in the manuscripts the shapes are different. That is why the lessons are in Latin letters, as in scholars' books. Tocharian also had signs of its own, such as the two dots of ä. Tap a letter to see an example.",
+"letras":[
+["","a","This is how it is written at the start of a word. Inside each consonant there is already an a, unwritten."],
+["","a","It is the clear a, as in father. Attached to a consonant, a stroke on top: 𑀓𑀸, kā."],
+["","i","Attached to a consonant, 𑀓𑀺, ki."],
+["","u","Attached to a consonant it goes below or at the side: 𑀓𑀼, ku."],
+["","e","Attached to a consonant, a stroke to one side: 𑀓𑁂, ke."],
+["","ai","Two strokes to the same side: 𑀓𑁃, kai. It sounds like my."],
+["","o","A stroke on each side: 𑀓𑁄, ko."],
+["","au","It is o with one more stroke: 𑀓𑁅, kau. It sounds like cow."],
+["","k","The letter that turns up most in Tocharian."],
+["","ch","The ch in church."],
+["","ny","The ny in canyon."],
+["","t","With sa below it makes ts, which is a single sound: 𑀢𑁆𑀲."],
+["","n","The n in net."],
+["","p","The p in pen. Buddha starts with p in Tocharian."],
+["","m","The m in man."],
+["","y","The y in yes."],
+["","r","A light tap of the tongue."],
+["","l","The l in leaf."],
+["","w","The w in we."],
+["","sh","Finer than ṣ, almost like sh followed by y."],
+["","sh","The sh in show."],
+["","s","The s in sun."],
+["","n","A little dot on top, at the end of the syllable. It sounds n."],
+["no vowel","silent","It takes away the a inside the consonant: 𑀓 is ka and 𑀓𑁆, k. Between two consonants it joins them into a single figure."]],
+"grupos":[
+"Four vowels on their own. 𑀆 is 𑀅 with one more stroke.",
+"The other four. 𑀐 is the triangle of 𑀏 with a stroke, and 𑀒, 𑀑 with another.",
+"𑀓 is a cross. 𑀢 is a fork upside down and 𑀦, a t upside down.",
+"𑀧 is a hook and 𑀮, a hook with a tail. 𑀭 is just a line.",
+"𑀯 is a circle with a stick. 𑀰, 𑀱 and 𑀲 are the three s sounds.",
+"Two signs that aren't letters on their own: they always go with another."],
+"ejemplos":["study","gift","if","blue lotus","sheep, goat","wisdom","fruit","truly","hundred","lamp","name","illness","roar","price","moon","horse","red","bed","king","wife","mountain","son","truth","house"],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Indo-European",
+"Tocharian"
+],
+"hablantes": "Nobody for some thousand years",
+"detalle": "It was the Indo-European language spoken furthest east. There were two: Tocharian A, of Turpan and Karashahr, which was perhaps already used only in monasteries, and Tocharian B, that of Kucha, which was the language of the street. Old Uyghur replaced it.",
+"historia": [
+"Around 1900 several expeditions took from the caves and ruins of the Taklamakan desert thousands of leaves in an unknown language. In 1908 two German scholars, Sieg and Siegling, proved that it was Indo-European. Nobody expected to find a cousin of Greek and Latin in the west of China.",
+"Kucha was a rich kingdom on the Silk Road, with painted caves, music famous at the Chinese court and thousands of Buddhist monks. The texts go from the 5th to the 8th century: nearly all are religious, but there are also monastery accounts, caravan passes, medical recipes and a love poem.",
+"The name “Tocharian” was given by scholars after a people in Greek sources who were probably not the same. They called themselves kᵤśiññe, those of Kucha."
+],
+"fuentes": [
+[
+"Wikipedia: Kucha",
+"https://en.wikipedia.org/wiki/Kucha"
+],
+[
+"CEToM, Universidad de Viena",
+"https://cetom.univie.ac.at"
+],
+[
+"Tocharian Online, Universidad de Texas",
+"https://lrc.la.utexas.edu/eieol/tokol"
+],
+[
+"Wikipedia: Tocharian languages",
+"https://en.wikipedia.org/wiki/Tocharian_languages"
+]
+]
+},
+
+"arte":"A caravan of two-humped camels crosses the desert at dawn. Behind, snowy mountains and a cliff with painted caves; in one of them sits a Buddha. The sun is an eight-spoked wheel. Underneath it says kartse, good",
+
+"creditos":"# Sources of the Tocharian B course\n\nSentences: none is made up. They are short quotations, or a continuous piece of one, from manuscripts of the 5th to 8th centuries, read on [CEToM](https://cetom.univie.ac.at), the edition of the Tocharian texts by the University of Vienna. Beside each one is its manuscript. The edition and the English translations have their rights reserved: here only words of the ancient text are quoted, and the translation was written for the course, with the help of the published one.\n\nWhat has been changed: the brackets with which editors mark what is missing and has been restored, the verse dividers and the numbers have been removed. Many manuscripts are broken, so the odd syllable is a reconstruction by the editors. In “śwātsi yoktsi ārwer yāmttsi omttsate” the beginning, śwā-, is missing on the paper. The apostrophe marks a vowel swallowed by the verse.\n\nWords: dictionary forms, checked against the [Tocharian B vocabulary in Wiktionary](https://en.wiktionary.org/wiki/Category:Tocharian_B_lemmas), which follows Adams's dictionary, and against the texts. No spoken greeting has been found, nor any sure way of saying yes. There is a letter greeting, that of PK LC 10: the text says “kindly asks”, and “greets” is a free translation.\n\nPronunciation guide: approximate and with no stress marked. The value of each letter is known fairly well; that of ä, a and ā and the place of the stress are disputed.\n\nLetters: the slanting Brahmi of Kucha isn't in Unicode. The letters section teaches the old Brahmi of India, from which it comes, and says so. The example words written like that are a transcription made for the course; they aren't in any manuscript.\n\nGrammar and culture notes: common knowledge from handbooks, written from memory and partly checked against [Tocharian Online](https://lrc.la.utexas.edu/eieol/tokol), by the University of Texas at Austin. A specialist should review them.\n\nFlag: made up. None is known for Kucha. It bears an eight-spoked wheel, which is both the Indo-European sun wheel and that of the Buddhist law, and a two-humped camel on the sand. Cover and border of pearl medallions: drawn for the app, after the silks of the Road and the caves of Kizil.\n\nNot all of these sentences still appear whole in the lessons: since the revision of December 2026 only a part is used, sometimes a continuous piece, so that none contains words that have not been taught before. The list below is that of the original quotations, in full.\n\n## Friends\n- waṣama epiyac pi tu pkalar ([THT 77](https://cetom.univie.ac.at/?m-tht77))\n- auspa pokse-ñ mapi twe nest ([PKNS 36 y 20](https://cetom.univie.ac.at/?m-pkns36and20))\n- päklyauṣ maimañcu ([THT 99](https://cetom.univie.ac.at/?m-tht99))\n- spantai poñ ([PKAS 17C](https://cetom.univie.ac.at/?m-pkas17c))\n- yotkolat yṣuwarsa prekṣäṃ ([PKLC 10](https://cetom.univie.ac.at/?m-pklc10))\n\n## Questions\n- kā ñiś ṣeske tañ prāskau ([THT 298](https://cetom.univie.ac.at/?m-tht298))\n- kᵤse śaul kᵤse wat kektseñe ([PKAS 17A](https://cetom.univie.ac.at/?m-pkas17a))\n- kᵤce wäntaresa käṣī kekamu tāka ([PKNS 32](https://cetom.univie.ac.at/?m-pkns32))\n- ñäkte-yok saswa kᵤse te takā-c ([PKNS 36 y 20](https://cetom.univie.ac.at/?m-pkns36and20))\n\n## I, you, he, she\n- ṣerśkana ñiś ostameṃ ltu nesau ([THT 107](https://cetom.univie.ac.at/?m-tht107))\n- twe ke śpālmeṃ rṣāke nes ([THT 107](https://cetom.univie.ac.at/?m-tht107))\n- ykāk tve śāmane nest ([THT 85](https://cetom.univie.ac.at/?m-tht85))\n- eśane klausane ṣeycer-me ([THT 108](https://cetom.univie.ac.at/?m-tht108))\n\n## How you feel\n- skwassu nesau paplāntau ([THT 31](https://cetom.univie.ac.at/?m-tht31))\n- kā ṣpä ñake läklesu ste ([THT 88](https://cetom.univie.ac.at/?m-tht88))\n- maiyyane sak śaul śāyau ([PKAS 17C](https://cetom.univie.ac.at/?m-pkas17c))\n- pete plānto katkauñai ([PKAS 17A](https://cetom.univie.ac.at/?m-pkas17a))\n\n## Name and word\n- brahmadatte ñem walo ṣai ([THT 358](https://cetom.univie.ac.at/?m-tht358))\n- upoṣathe ñem tāka ñakte su pernewo ([THT 23](https://cetom.univie.ac.at/?m-tht23))\n- ce ślok weña ānandeṃśco ([THT 23](https://cetom.univie.ac.at/?m-tht23))\n- tane orottsa kwasalñeṣṣa weśeñña klyauṣāte ([THT 85](https://cetom.univie.ac.at/?m-tht85))\n\n## The family\n- ammakki poññ āppai ([THT 85](https://cetom.univie.ac.at/?m-tht85))\n- cpi procer purnāśä ñem ([THT 4001](https://cetom.univie.ac.at/?m-tht4001))\n- cpi śana netla ñem ([THT 4001](https://cetom.univie.ac.at/?m-tht4001))\n- nandābala tāy ṣerśka postäṃ msā-ne ([THT 107](https://cetom.univie.ac.at/?m-tht107))\n- pācer walo cwi comp lakle śala ([THT 88](https://cetom.univie.ac.at/?m-tht88))\n\n## People\n- ypoyi śāmna klyauṣāre ([THT 404](https://cetom.univie.ac.at/?m-tht404))\n- mäntarṣkeṃ śaul śāmnats ñke ([THT 3](https://cetom.univie.ac.at/?m-tht3))\n- ākteke te totka śaul śāmnaṃts ([THT 3](https://cetom.univie.ac.at/?m-tht3))\n- ot cai śāmna lyakare ([THT 133](https://cetom.univie.ac.at/?m-tht133))\n\n## Eating\n- nānda cāla oṅkorñai ([THT 107](https://cetom.univie.ac.at/?m-tht107))\n- mäkte pi kca tā oṅkorñai ñiś śwātsi källālle ṣeym ([THT 107](https://cetom.univie.ac.at/?m-tht107))\n- sā oṅkorño tañ śwālya mā ste ([THT 107](https://cetom.univie.ac.at/?m-tht107))\n- mā śwoṃ ālyauce ([THT 3](https://cetom.univie.ac.at/?m-tht3))\n\n## Drinking\n- śwātsi yoktsi ārwer yāmttsi omttsate ([THT 375](https://cetom.univie.ac.at/?m-tht375))\n- ñäś mā yesaññe wase yokalle rekaunaṣṣe ([THT 23](https://cetom.univie.ac.at/?m-tht23))\n- were te pūwar tsakṣäṃ war paräṃ ([THT 33](https://cetom.univie.ac.at/?m-tht33))\n\n## The house\n- päst paṣ ñy ostameṃ ([THT 23](https://cetom.univie.ac.at/?m-tht23))\n- mā nano ost yāmttarä ([PKAS 6A](https://cetom.univie.ac.at/?m-pkas6a))\n- ostmeṃ lantsi camñcer mā wat wesämpa ([THT 108](https://cetom.univie.ac.at/?m-tht108))\n- lyama poyśi asāṃne ([THT 5](https://cetom.univie.ac.at/?m-tht5))\n\n## Numbers 1 to 6\n- tarya lkwarwa śem prasaṃnake ([THT 21](https://cetom.univie.ac.at/?m-tht21))\n- säsūwerśke wī pikla ñiś no tsaukwa cī ([THT 415](https://cetom.univie.ac.at/?m-tht415))\n- antapi kenīsa keṃ teksa ([Wiktionary](https://en.wiktionary.org/wiki/keni), quoting Adams's dictionary)\n- pīś wäntarwasa tane pärskoṣ onolmi ([THT 404](https://cetom.univie.ac.at/?m-tht404))\n\n## From 7 to 1000\n- ñu kṣunne trice menne śak ṣuktne ([THT 4001](https://cetom.univie.ac.at/?m-tht4001))\n- sū śem nekcīye piś känte ceṃ ñakteṃmp' eṣe ([THT 23](https://cetom.univie.ac.at/?m-tht23))\n- śtwār' emprenma ñäś akṣāwa-me po aurtsesa ([THT 23](https://cetom.univie.ac.at/?m-tht23))\n\n## The weather\n- swese suwoy cau preke ([THT 375](https://cetom.univie.ac.at/?m-tht375))\n- kauc ka kaum ṣai ([THT 5](https://cetom.univie.ac.at/?m-tht5))\n- yaikasta aknātsaṃñeṣṣ' orkamñe ([THT 204](https://cetom.univie.ac.at/?m-tht204))\n\n## Now and always\n- ñake śaul attsaik totkā ([THT 3](https://cetom.univie.ac.at/?m-tht3))\n- tū ñke taṅsa päklyauṣso ([THT 8](https://cetom.univie.ac.at/?m-tht8))\n- cisa prāskau pon prekenne ([THT 298](https://cetom.univie.ac.at/?m-tht298))\n- preke wesäṃ ṣañ wṣeñaiś yatsi ([PKAS 17B](https://cetom.univie.ac.at/?m-pkas17b))\n\n## Nature\n- nigrot stām ñor ṣek su mäskīträ ([THT 3](https://cetom.univie.ac.at/?m-tht3))\n- gāṅkne olyitau nes twe ([THT 296](https://cetom.univie.ac.at/?m-tht296))\n- sū no śeritsi lac omte wartone ([THT 358](https://cetom.univie.ac.at/?m-tht358))\n- cey kom pirkomeṃ ipprerne ([THT 108](https://cetom.univie.ac.at/?m-tht108))\n\n## Animals\n- klautso ramt oṅkolmantse ([THT 3](https://cetom.univie.ac.at/?m-tht3))\n- gaje ākhumpa śatreṣṣe palskalñe ṣarpi ([THT 511](https://cetom.univie.ac.at/?m-tht511))\n- orotsana awi ([PKLC 1](https://cetom.univie.ac.at/?m-pklc1))\n\n## The body\n- ṣarsa eṅsate-ne ([PKAS 17C](https://cetom.univie.ac.at/?m-pkas17c))\n- wesäñ ñake ṣarnene kekamu nest ([THT 85](https://cetom.univie.ac.at/?m-tht85))\n- kartstse yolo lkātsi klyaussisa ([THT 108](https://cetom.univie.ac.at/?m-tht108))\n\n## Health\n- akṣā-ne pudñäkte teki ktsaitsñe srukalñe ([THT 5](https://cetom.univie.ac.at/?m-tht5))\n- ciṣy' araś ñi sälkāte ([THT 496](https://cetom.univie.ac.at/?m-tht496))\n- klawāte-ne lyawā-ne ([THT 5](https://cetom.univie.ac.at/?m-tht5))\n\n## Colours\n- spharir tsrermenne ysaṣṣeṃ ([THT 571](https://cetom.univie.ac.at/?m-tht571))\n- po ketwi ñkäñceṃne ([THT 571](https://cetom.univie.ac.at/?m-tht571))\n- ylai-ñäkte ram no lare-yok saswe ([PKNS 36 y 20](https://cetom.univie.ac.at/?m-pkns36and20))\n\n## Big and small\n- kwreṃntär lānte kokalyi olyapotstse pärsāñci ([THT 5](https://cetom.univie.ac.at/?m-tht5))\n- yolo pkwalle yolaiṃmeṃ ṣek ([THT 23](https://cetom.univie.ac.at/?m-tht23))\n- kartse yāmor yolo yāmor āntpi mā nesteṃ ([THT 23](https://cetom.univie.ac.at/?m-tht23))\n\n## Travelling\n- ṣañ ytāri masa ([THT 107](https://cetom.univie.ac.at/?m-tht107))\n- ṣem kautāte koklentse waiptār pwenta käskānte ([THT 5](https://cetom.univie.ac.at/?m-tht5))\n- gāṅkne olyisa tseñe kätkäṣṣar ([THT 296](https://cetom.univie.ac.at/?m-tht296))\n- wāya ci lauke ([THT 496](https://cetom.univie.ac.at/?m-tht496))\n\n## Buying and giving\n- mā tañ kc' āyor aille nesau ([THT 23](https://cetom.univie.ac.at/?m-tht23))\n- kᵤśiññ-oroccepi lānti yaitkorsa ([PKLC 11](https://cetom.univie.ac.at/?m-pklc11))\n- cwim nai kalas ([THT 107](https://cetom.univie.ac.at/?m-tht107))\n- se cisa śpālmeṃ tākaṃ cwi aiskem ([THT 107](https://cetom.univie.ac.at/?m-tht107))\n\n## The king\n- kerte watkäskau yāmtsi ñäś ñake ([THT 404](https://cetom.univie.ac.at/?m-tht404))\n- walo ke kerte yāmṣate ([THT 404](https://cetom.univie.ac.at/?m-tht404))\n- smimane walo weṣṣäṃ ([THT 100](https://cetom.univie.ac.at/?m-tht100))\n- kᵤse pi ksa wesäñ kekamor orocce lant śarsäṣṣi ([THT 81](https://cetom.univie.ac.at/?m-tht81))\n- walo aknātsa su märsau ṣañ āñm atsaik ([THT 81](https://cetom.univie.ac.at/?m-tht81))\n\n## Fear and courage\n- arai srukalyñe cisa nta kca mā prāskau ([THT 298](https://cetom.univie.ac.at/?m-tht298))\n- pontas srukelle ([THT 298](https://cetom.univie.ac.at/?m-tht298))\n- mā twe prāskat ([THT 85](https://cetom.univie.ac.at/?m-tht85))\n- mā tañ ñyātstse śolantse ([THT 5](https://cetom.univie.ac.at/?m-tht5))\n- ṣäñ śaul rīnäskenträ ([THT 133](https://cetom.univie.ac.at/?m-tht133))\n\n## Love\n- mā ñi cisa noṣ śomo ñem wnolme lāre tāka ([THT 496](https://cetom.univie.ac.at/?m-tht496))\n- mā ra postaṃ cisa lāre mäsketär-ñ ([THT 496](https://cetom.univie.ac.at/?m-tht496))\n- sanai ṣaryompa śāyau karttseś śaulu-wärñai ([THT 496](https://cetom.univie.ac.at/?m-tht496))\n- yāmor-ñīkte ṣe cau ñī palskañe śarsa ([THT 496](https://cetom.univie.ac.at/?m-tht496))\n- klyautka-ñ pāke po läklentants ([THT 496](https://cetom.univie.ac.at/?m-tht496))\n\n## The Buddha and the monks\n- käṣṣi pudñäkte rājagrine tāᵤ mäskīträ ([THT 23](https://cetom.univie.ac.at/?m-tht23))\n- ṣamyeṃ māka ṣamāni aplāc ([THT 3](https://cetom.univie.ac.at/?m-tht3))\n- palāte-me makā-ykne käṣṣī ([THT 3](https://cetom.univie.ac.at/?m-tht3))\n- yopsā pudñäkte rine ([THT 133](https://cetom.univie.ac.at/?m-tht133))\n- spantai käṣṣi weṃ ([THT 81](https://cetom.univie.ac.at/?m-tht81))\n\n## Verbs I\n- akalṣälle weṣṣäṃ ([THT 576](https://cetom.univie.ac.at/?m-tht576))\n- mā llek tu campäṃ ([THT 30](https://cetom.univie.ac.at/?m-tht30))\n- raddhi ceyknesa lakäṣṣa-me ([THT 108](https://cetom.univie.ac.at/?m-tht108))\n- weña poyśiṃś ānande ([THT 5](https://cetom.univie.ac.at/?m-tht5))\n\n## Verbs II\n- kᵤse ñi yesñ' āksaṣle ([THT 27](https://cetom.univie.ac.at/?m-tht27))\n- te pkārsa klyomai ([THT 99](https://cetom.univie.ac.at/?m-tht99))\n- ten nai pkārsa ([THT 23](https://cetom.univie.ac.at/?m-tht23))\n- lyama śama mas' orkäntai ([THT 108](https://cetom.univie.ac.at/?m-tht108))\n\n## Clothes and ornaments\n- śarye wassi rutkāte ([THT 5](https://cetom.univie.ac.at/?m-tht5))\n- snai peri ([PKLC 11](https://cetom.univie.ac.at/?m-pklc11))\n- ceṃ sklok ptārka pälskomeṃ ([THT 5](https://cetom.univie.ac.at/?m-tht5))\n\n## Writing and knowing\n- mā ste waike weṣṣälle ([THT 133](https://cetom.univie.ac.at/?m-tht133))\n- tu kka ka ñi śaul perne ste waike wentsi ([THT 78](https://cetom.univie.ac.at/?m-tht78))\n- mäkte watkäṣṣäṃ upādhyāye ([THT 81](https://cetom.univie.ac.at/?m-tht81))\n\n## The senses\n- lkālñesa ārttalñe taläṣṣeñca ([THT 107](https://cetom.univie.ac.at/?m-tht107))\n- erene kartstsa werene kartstsa śukene kartstsa ([THT 107](https://cetom.univie.ac.at/?m-tht107))\n- iṅkauṃ kästwer ([IOLTOCH 5](https://cetom.univie.ac.at/?m-ioltoch5))\n\n## The tale of the porridge\n- purwar wesanmeṃ pinwāt rṣāka ([THT 107](https://cetom.univie.ac.at/?m-tht107))\n- ṣerśkana sam rṣāke ñissa śpālmeṃ ste ([THT 107](https://cetom.univie.ac.at/?m-tht107))\n- sam rṣāke posa śpālmeṃ ste ([THT 107](https://cetom.univie.ac.at/?m-tht107))\n- mā nai ñakta praṅkäs-me ([THT 107](https://cetom.univie.ac.at/?m-tht107))\n- akālk tsäṅkā-ne ([THT 107](https://cetom.univie.ac.at/?m-tht107))\n"}

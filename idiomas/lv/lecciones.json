@@ -1,0 +1,490 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, presentarte, hablar de tu familia y de tu casa, y decir qué tienes y qué tiempo hace.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","Lo cotidiano","Quedar un día, comprar ropa, decir qué puedes o quieres hacer y contar lo que has hecho.",[22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["sveiki","sveiki","hola","","A una sola persona que tuteas: sveiks, a él; sveika, a ella."],
+["paldies","paldies","gracias","",""],
+["lūdzu","luudzu","por favor","","También se responde a «gracias»: de nada."],
+["jā","yaa","sí","",""],
+["nē","nee","no","",""],
+["labi","labi","bien/vale","",""]],
+"p":[
+["Sveiki, bērni","sveiki beerni","Hola, niños",[]],
+["Labi, paldies","labi paldies","Bien, gracias",[]],
+["Liels paldies","liels paldies","Muchas gracias",[]],
+["Alu, lūdzu","alu luudzu","Una cerveza, por favor",[]]],
+"g":["Cómo leer la pronunciación","Debajo de cada palabra tienes cómo suena. La vocal doble es larga: la raya de la ū y la ā quiere decir eso. La sh es la de show; zh, la j francesa; ts se dice de un golpe, y la z zumba, como una abeja. La fuerza va casi siempre en la primera sílaba, así que solo verás tilde cuando no es así.",[1,3]]},
+
+{"n":"Saludos del día",
+"w":[
+["labrīt","labríit","buenos días","",""],
+["labdien","labdíen","buenas tardes/buen día","","Vale para casi todo el día."],
+["labvakar","labvákar","buenas noches","","Se dice al llegar."],
+["uz redzēšanos","uz redzeeshanuos","adiós/hasta la vista","","Entre amigos se oye mucho čau, para llegar y para irse."],
+["kā","kaa","cómo","",""],
+["un","un","y","",""]],
+"p":[
+["Labrīt, jauki iepazīties","labríit yauki iepaziities","Buenos días, mucho gusto",[]],
+["Kā jūtaties?","kaa yuutaties","¿Cómo se siente?",[]],
+["Kā zupa?","kaa zupa","¿Qué tal la sopa?",[]],
+["Kā tu zini?","kaa tu zini","¿Cómo lo sabes?",[]]],
+"g":["Los saludos rompen la regla","Los saludos con lab-, «buen», son de las pocas palabras con la fuerza en la segunda parte: labríit, labdíen, labvákar. Son dos palabras pegadas: rīts es mañana; diena, día, y vakars, tarde.",[0]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["es","es","yo","",""],
+["tu","tu","tú","",""],
+["viņš","viñsh","él","",""],
+["viņa","viña","ella","",""],
+["mēs","mees","nosotros/nosotras","",""],
+["jūs","yuus","vosotros/vosotras/usted","","También sirve para hablar de usted."]],
+"p":[
+["Es esmu kaķis","es esmu kakyis","Soy un gato",[]],
+["Kas tu esi?","kas tu esi","¿Quién eres?",[]],
+["Viņš guļ","viñsh guly","Él está durmiendo",[]],
+["Viņa nerunā","viña nerunaa","Ella no habla",[]],
+["Mēs esam cilvēki","mees esam tsilveeki","Somos personas",[]]],
+"g":["Soy, eres, es","Ser y estar son el mismo verbo: es esmu, soy; tu esi, eres; viņš ir, es; mēs esam, somos; jūs esat, sois. El pronombre se puede quitar, sobre todo con esmu.",[0,1,4]]},
+
+{"n":"Cómo te sientes",
+"w":[
+["laimīgs","laimiiks","feliz","","Ella: laimīga."],
+["noguris","nuoguris","cansado","","Ella: nogurusi."],
+["slims","slims","enfermo","","Ella: slima."],
+["skumjš","skumysh","triste","","Ella: skumja."],
+["precējies","pretseeyies","casado","","Ella: precējusies."]],
+"p":[
+["Esmu noguris","esmu nuoguris","Estoy cansado",[]],
+["Viņš ir slims","viñsh ir slims","Está enfermo",[]],
+["Vai tu esi skumjš?","vai tu esi skumysh","¿Estás triste?",[]],
+["Viņš izskatās laimīgs","viñsh izskataas laimiiks","Parece feliz",[]]],
+"g":["Vai abre la pregunta","Una pregunta de sí o no empieza por vai, y el resto se queda igual: tu esi skumjš, estás triste; vai tu esi skumjš?, ¿estás triste?",[2]]},
+
+{"n":"Nombre y lengua",
+"w":[
+["vārds","vaarts","nombre/palabra","","Significa las dos cosas."],
+["valoda","valuoda","lengua/idioma","",""],
+["latviešu","latvieshu","letón/letona","","«En letón» se dice latviski."],
+["draugs","drauks","amigo","","Una amiga es draudzene."],
+["kas","kas","quién/qué","","Vale para personas y para cosas."],
+["runāt","runaat","hablar","",""]],
+"p":[
+["Mani sauc Sāra","mani sauts saara","Me llamo Sara",[]],
+["Mans vārds ir Toms","mans vaarts ir toms","Mi nombre es Tom",[]],
+["Kā tevi sauc?","kaa tevi sauts","¿Cómo te llamas?",[]],
+["Es runāju latviski","es runaayu latviski","Hablo letón",[]],
+["Toms ir labs draugs","toms ir laps drauks","Tom es un buen amigo",[]]],
+"g":["Tom se llama Toms","Casi todos los nombres de hombre acaban en -s, y los extranjeros también se adaptan: Tom es Toms. Mani sauc es «a mí me llaman», y tevi sauc, «a ti te llaman».",[0,1,2]]},
+
+{"n":"La familia",
+"w":[
+["tēvs","teeus","padre","","Papá es tētis."],
+["māte","maate","madre","","Mamá es mamma."],
+["brālis","braalis","hermano","",""],
+["māsa","maasa","hermana","",""],
+["dēls","deels","hijo","",""],
+["meita","meita","hija","",""]],
+"p":[
+["Viņš ir mans brālis","viñsh ir mans braalis","Él es mi hermano",[]],
+["Es esmu tavs tēvs","es esmu taus teeus","Soy tu padre",[]],
+["Kur ir mans dēls?","kur ir mans deels","¿Dónde está mi hijo?",[]],
+["Mana māsa ļoti labi dzied","mana maasa lyuoti labi dzied","Mi hermana canta muy bien",[]],
+["Vai tev ir meita?","vai teu ir meita","¿Tienes una hija?",[]]],
+"g":["-s para él, -a para ella","Lo masculino suele acabar en -s y lo femenino, en -a o en -e. Mi y tu también concuerdan: mans brālis, mi hermano; mana māsa, mi hermana; tavs y tava, tu.",[0,1,3]]},
+
+{"n":"Personas",
+"w":[
+["vīrietis","viirietis","hombre","",""],
+["sieviete","sieviete","mujer","",""],
+["bērns","beerns","niño/niña","","Niños: bērni."],
+["zēns","zeens","chico/muchacho","",""],
+["meitene","meitene","chica/muchacha","",""],
+["cilvēki","tsilveeki","gente/personas","","Una persona es cilvēks."]],
+"p":[
+["Sieviete lasa","sieviete lasa","La mujer está leyendo",[]],
+["Kur ir vīrietis?","kur ir viirietis","¿Dónde está el hombre?",[]],
+["Zēns ir izslāpis","zeens ir izslaapis","El niño tiene sed",[]],
+["Bērns ir gultā","beerns ir gultaa","El niño está en la cama",[]],
+["Vai tas zēns vai meitene?","vai tas zeens vai meitene","¿Es un chico o una chica?",[]]],
+"g":["Sin el, la ni un","En letón no hay artículos: sieviete es mujer, una mujer y la mujer. Tampoco cambia el verbo entre «lee» y «está leyendo»: los dos son lasa.",[0,1]]},
+
+{"n":"Comer",
+"w":[
+["maize","maize","pan","",""],
+["siers","siers","queso","",""],
+["gaļa","galya","carne","",""],
+["zivs","zius","pescado/pez","","Peces: zivis."],
+["ola","uola","huevo","","Huevos: olas."],
+["zupa","zupa","sopa","",""]],
+"p":[
+["Es ēdu maizi","es eedu maizi","Como pan",[]],
+["Siers ir dzeltens","siers ir dzeltens","El queso es amarillo",[]],
+["Gaļu vai zivis?","galyu vai zivis","¿Carne o pescado?",[]],
+["Mēs ēdam olas","mees eedam uolas","Comemos huevos",[]],
+["Šī zupa labi smaržo","shii zupa labi smarzhuo","Esta sopa huele bien",[]]],
+"g":["Maize, maizi","Los nombres cambian de final según su papel. Lo que se come, se bebe o se quiere acaba en -i o en -u: maize, pan, pero es ēdu maizi; gaļa, carne, pero gaļu.",[0,2]]},
+
+{"n":"Beber",
+"w":[
+["ūdens","uudens","agua","",""],
+["piens","piens","leche","",""],
+["kafija","kafiya","café","",""],
+["tēja","teeya","té","",""],
+["vīns","viins","vino","",""],
+["alus","alus","cerveza","",""]],
+"p":[
+["Es dzeru ūdeni","es dzeru uudeni","Bebo agua",[]],
+["Es gribu kafiju","es gribu kafiyu","Quiero café",[]],
+["Kafiju vai tēju?","kafiyu vai teeyu","¿Café o té?",["Tēju vai kafiju"]],
+["Viņa dzer pienu","viña dzer pienu","Ella bebe leche",[]],
+["Vai tu gribi alu?","vai tu gribi alu","¿Quieres una cerveza?",[]]],
+"g":["Dos usos de vai","Vai al principio abre una pregunta; en medio, es «o»: vai tu gribi alu?, ¿quieres una cerveza?; kafiju vai tēju?, ¿café o té?",[2,4]]},
+
+{"n":"La casa",
+"w":[
+["māja","maaya","casa","",""],
+["durvis","durvis","puerta","","Es siempre plural, como «las tijeras»."],
+["logs","luoks","ventana","",""],
+["gulta","gulta","cama","",""],
+["galds","galts","mesa","",""],
+["krēsls","kreesls","silla","",""]],
+"p":[
+["Nāc mājās","naats maayaas","Ven a casa",[]],
+["Logs ir vaļā","luoks ir valyaa","La ventana está abierta",[]],
+["Tas ir galds","tas ir galts","Eso es una mesa",[]],
+["Man ir liela gulta","man ir liela gulta","Tengo una cama grande",[]],
+["Kaķis gulēja uz galda","kakyis guleeya uz galda","El gato dormía en la mesa",[]]],
+"g":["Dentro, sin preposición","Para decir «en» no hace falta otra palabra: se alarga el final. Gulta, cama; gultā, en la cama. Skola, escuela; skolā, en la escuela. Mājās es en casa y a casa.",[0]]},
+
+{"n":"Animales",
+"w":[
+["suns","suns","perro","",""],
+["kaķis","kakyis","gato","",""],
+["zirgs","zirks","caballo","",""],
+["govs","guous","vaca","",""],
+["putns","putns","pájaro","",""],
+["ēzelis","eezelis","burro","",""]],
+"p":[
+["Suns guļ","suns guly","El perro está durmiendo",[]],
+["Man ir zirgs","man ir zirks","Tengo un caballo",[]],
+["Kur ir kaķis?","kur ir kakyis","¿Dónde está el gato?",[]],
+["Šie ir putni","shie ir putni","Estos son pájaros",[]],
+["Toms baro govis","toms baruo guovis","Tom da de comer a las vacas",[]]],
+"g":["A mí me es","No hay un verbo tener: se dice man ir, «a mí me es». Man ir zirgs, tengo un caballo; tev ir, tienes; viņam ir, él tiene; viņai ir, ella tiene.",[1]]},
+
+{"n":"Cómo son las cosas",
+"w":[
+["šis","shis","este/esto","","Con lo femenino, šī."],
+["liels","liels","grande","",""],
+["mazs","mas","pequeño","",""],
+["jauns","yauns","nuevo/joven","",""],
+["vecs","vets","viejo","",""],
+["skaists","skaists","bonito/guapo","",""]],
+"p":[
+["Šī ir grāmata","shii ir graamata","Esto es un libro",[]],
+["Tas ir jauns","tas ir yauns","Es nuevo",[]],
+["Galds ir vecs","galts ir vets","La mesa es vieja",[]],
+["Saule ir liela","saule ir liela","El sol es grande",[]],
+["Cik skaista puķe","tsik skaista pukye","Qué flor más bonita",[]]],
+"g":["El sol es femenina","Las cualidades concuerdan: -s para lo masculino, -a para lo femenino. Pero el género no coincide con el español: saule, el sol, es femenina, y galds, la mesa, masculino.",[2,3]]},
+
+{"n":"Los colores",
+"w":[
+["balts","balts","blanco","",""],
+["melns","melns","negro","",""],
+["sarkans","sarkans","rojo","",""],
+["zils","zils","azul","",""],
+["zaļš","zalysh","verde","",""],
+["dzeltens","dzeltens","amarillo","",""]],
+"p":[
+["Kaķis ir melns","kakyis ir melns","El gato es negro",[]],
+["Man ir balts kaķis","man ir balts kakyis","Tengo un gato blanco",[]],
+["Šī puķe ir balta","shii pukye ir balta","Esta flor es blanca",[]],
+["Tomam ir arī sarkana automašīna","tomam ir arii sarkana automashiina","Tom tiene también un coche rojo",[]]],
+"g":["Balts y balta","El color cambia como cualquier otra cualidad: balts kaķis, gato blanco, pero balta puķe, flor blanca. Va delante del nombre.",[1,2]]},
+
+{"n":"Números del 1 al 5",
+"w":[
+["viens","viens","uno/un/solo","","Con lo femenino, viena."],
+["divi","divi","dos","","Con lo femenino, divas."],
+["trīs","triis","tres","",""],
+["četri","chetri","cuatro","",""],
+["pieci","pietsi","cinco","",""]],
+"p":[
+["Man ir divi kaķi","man ir divi kakyi","Tengo dos gatos",[]],
+["Istabai ir divi logi","istabai ir divi luogui","La habitación tiene dos ventanas",[]],
+["Jau pagājuši trīs gadi","yau pagaayushi triis gadi","Ya han pasado tres años",[]],
+["Kvadrātam ir četri stūri","kvadraatam ir chetri stuuri","Un cuadrado tiene cuatro esquinas",[]]],
+"g":["Más de uno","Los masculinos en -s hacen el plural en -i: logs, ventana; logi, ventanas; kaķis, kaķi. Los femeninos en -a, con -s: ola, huevo; olas, huevos.",[0,1]]},
+
+{"n":"Números del 6 al 10",
+"w":[
+["seši","seshi","seis","",""],
+["septiņi","septiñi","siete","",""],
+["astoņi","astuoñi","ocho","",""],
+["deviņi","deviñi","nueve","",""],
+["desmit","desmit","diez","",""],
+["stunda","stunda","hora","",""]],
+"p":[
+["Viņai ir septiņi dēli","viñai ir septiñi deeli","Ella tiene siete hijos",[]],
+["Es nopirku desmit olas","es nuopirku desmit uolas","Compré diez huevos",[]],
+["Četri plus pieci ir deviņi","chetri plus pietsi ir deviñi","Cuatro más cinco son nueve",[]]]},
+
+{"n":"Sitios",
+"w":[
+["pilsēta","pilseeta","ciudad","",""],
+["iela","iela","calle","",""],
+["skola","skuola","escuela","",""],
+["veikals","veikals","tienda","",""],
+["šeit","sheit","aquí","",""],
+["kur","kur","dónde/adónde","",""]],
+"p":[
+["Tēvs ir šeit","teeus ir sheit","Papá está aquí",[]],
+["Kur ir sieviete?","kur ir sieviete","¿Dónde está la mujer?",[]],
+["Ņujorka ir liela pilsēta","ñuyórka ir liela pilseeta","Nueva York es una gran ciudad",[]],
+["Mans tētis strādā skolā","mans teetis straadaa skuolaa","Mi papá trabaja en una escuela",[]]]},
+
+{"n":"La naturaleza",
+"w":[
+["kalns","kalns","montaña/monte","",""],
+["jūra","yuura","mar","",""],
+["upe","upe","río","",""],
+["koks","kuoks","árbol/madera","",""],
+["puķe","pukye","flor","",""],
+["lauks","lauks","campo","",""]],
+"p":[
+["Tur ir koks","tur ir kuoks","Allí hay un árbol",[]],
+["Tas koks ir vecs","tas kuoks ir vets","Ese árbol es viejo",[]],
+["Puķes zied","pukyes zied","Las flores florecen",[]],
+["Viņš pārdod puķes","viñsh paarduod pukyes","Él vende flores",[]]],
+"g":["Hay y no hay","Ir es también hay: tur ir koks, allí hay un árbol. Para lo contrario, nav: no es, no está o no hay.",[0]]},
+
+{"n":"Qué tiempo hace",
+"w":[
+["saule","saule","sol","",""],
+["lietus","lietus","lluvia","",""],
+["sniegs","snieks","nieve","",""],
+["vējš","veeysh","viento","",""],
+["auksts","auksts","frío","","«Hace frío» es ir auksti."],
+["karsts","karsts","caluroso/caliente","",""]],
+"p":[
+["Spīd saule","spiid saule","Brilla el sol",["Saule spīd"]],
+["Ir ļoti auksti","ir lyuoti auksti","Hace mucho frío",[]],
+["Vai rīt būs karsts?","vai riit buus karsts","¿Hará calor mañana?",[]],
+["Visiem patīk sniegs","visiem patiik snieks","A todos les gusta la nieve",[]],
+["Vējš pūš no ziemeļiem","veeysh puush nuo ziemelyiem","El viento sopla del norte",[]]]},
+
+{"n":"Tengo hambre",
+"w":[
+["izsalcis","izsaltsis","con hambre/hambriento","","Ella: izsalkusi."],
+["izslāpis","izslaapis","con sed/sediento","","Ella: izslāpusi."],
+["bailes","bailes","miedo","",""],
+["nauda","nauda","dinero","",""],
+["grāmata","graamata","libro","",""]],
+"p":[
+["Esmu izsalcis","esmu izsaltsis","Tengo hambre",[]],
+["Man ir auksti","man ir auksti","Tengo frío",[]],
+["Man nav bail","man nau bail","No tengo miedo",[]],
+["Man ir nauda","man ir nauda","Tengo dinero",[]],
+["Man nav naudas","man nau naudas","No tengo dinero",[]]],
+"g":["Tengo y no tengo","Man ir es tengo, y man nav, no tengo. Lo que falta cambia de final: man ir nauda, pero man nav naudas, como «no tengo de dinero».",[3,4]]},
+
+{"n":"Ayer, hoy, mañana",
+"w":[
+["šodien","shuodien","hoy","",""],
+["vakar","vakar","ayer","",""],
+["rīt","riit","mañana (el día siguiente)/mañana","",""],
+["rīts","riits","mañana (parte del día)/mañana","",""],
+["tagad","tagad","ahora","",""],
+["vienmēr","vienmeer","siempre","",""]],
+"p":[
+["Šodien esmu mājās","shuodien esmu maayaas","Hoy estoy en casa",[]],
+["Es viņu vakar redzēju","es viñu vakar redzeeyu","La vi ayer",[]],
+["Rīt nelīs","riit neliis","Mañana no lloverá",[]],
+["Tu vienmēr izskaties noguris","tu vienmeer izskaties nuoguris","Siempre pareces cansado",[]]]},
+
+{"n":"Perdón, no entiendo",
+"w":[
+["atvainojiet","atvainuoyiet","perdón/disculpe","",""],
+["saprast","saprast","entender/comprender","",""],
+["zināt","zinaat","saber","",""],
+["maz","maz","poco","",""],
+["spāņu","spaañu","español","","«En español» se dice spāniski."],
+["kāpēc","kaapeets","por qué","",""]],
+"p":[
+["Es nesaprotu","es nesapruotu","No entiendo",[]],
+["Es nezinu","es nezinu","No sé",[]],
+["Kāpēc esmu šeit?","kaapeets esmu sheit","¿Por qué estoy aquí?",[]],
+["Sieviete runā spāniski","sieviete runaa spaaniski","La mujer habla español",[]],
+["Lūdzu, lēnām","luudzu leenaam","Despacio, por favor",[]]],
+"g":["No, pegado al verbo","Para negar se pone ne- delante del verbo, en una sola palabra: zinu, sé; nezinu, no sé; saprotu, entiendo; nesaprotu, no entiendo.",[0,1]]},
+
+{"n":"Comprar y pedir ayuda",
+"w":[
+["cik","tsik","cuánto/cuántos","",""],
+["pirkt","pirkt","comprar","",""],
+["dārgs","daarks","caro/querido","",""],
+["palīdzība","paliidziiba","ayuda","",""],
+["ārsts","aarsts","médico","",""],
+["slimnīca","slimniitsa","hospital","","De slims, enfermo."]],
+"p":[
+["Cik tas maksā?","tsik tas maksaa","¿Cuánto cuesta?",[]],
+["Man vajag palīdzību","man vayag paliidziibu","Necesito ayuda",[]],
+["Man vajag ūdeni","man vayag uudeni","Necesito agua",[]],
+["Lūdzu, palīdzi man","luudzu paliidzi man","Ayúdame, por favor",[]],
+["Es neesmu ārsts","es neesmu aarsts","No soy médico",[]]],
+"g":["Necesito","Man vajag es «me hace falta», y sirve para casi todo: man vajag ūdeni, necesito agua; man vajag palīdzību, necesito ayuda.",[1,2]]},
+
+{"n":"De lunes a viernes",
+"w":[
+["nedēļa","nedeelya","semana","",""],
+["pirmdiena","pirmdiena","lunes","",""],
+["otrdiena","uotrdiena","martes","",""],
+["trešdiena","treshdiena","miércoles","",""],
+["ceturtdiena","tseturtdiena","jueves","",""],
+["piektdiena","piektdiena","viernes","",""]],
+"p":[
+["Šodien ir pirmdiena","shuodien ir pirmdiena","Hoy es lunes",[]],
+["Vai šodien ir otrdiena?","vai shuodien ir uotrdiena","¿Hoy es martes?",[]],
+["Nākamā ceturtdiena ir brīvdiena","naakamaa tseturtdiena ir briivdiena","El próximo jueves es festivo",[]],
+["Oho, jau ir piektdiena","ojo yau ir piektdiena","Anda, ya es viernes",[]]],
+"g":["Primer día, segundo día","Los días se cuentan: diena es día, y delante va el número. Pirmdiena, el primero; otrdiena, el segundo; trešdiena, el tercero; ceturtdiena, el cuarto, y piektdiena, el quinto.",[0,1,3]]},
+
+{"n":"Fiestas y cumpleaños",
+"w":[
+["sestdiena","sestdiena","sábado","","El sexto día."],
+["svētdiena","sveetdiena","domingo","","El día santo."],
+["dzimšanas diena","dzimshanas diena","cumpleaños","","Literalmente «día del nacimiento»."],
+["svētki","sveetki","fiesta/fiestas","",""],
+["mēnesis","meenesis","mes","",""],
+["gads","gats","año","",""]],
+"p":[
+["Šodien ir sestdiena","shuodien ir sestdiena","Hoy es sábado",[]],
+["Vakar bija svētdiena","vakar biya sveetdiena","Ayer fue domingo",[]],
+["Laimīgu dzimšanas dienu","laimiigu dzimshanas dienu","Feliz cumpleaños",[]],
+["Kad ir tava dzimšanas diena?","kad ir tava dzimshanas diena","¿Cuándo es tu cumpleaños?",[]],
+["Rīt ir mana dzimšanas diena","riit ir mana dzimshanas diena","Mañana es mi cumpleaños",[]]]},
+
+{"n":"La ropa",
+"w":[
+["krekls","krekls","camisa","",""],
+["bikses","bikses","pantalones/pantalón","","Es siempre plural."],
+["kleita","kleita","vestido","",""],
+["cepure","tsepure","gorro/sombrero","",""],
+["mētelis","meetelis","abrigo","",""],
+["kurpe","kurpe","zapato","","Zapatos: kurpes."]],
+"p":[
+["Tas ir mans krekls","tas ir mans krekls","Esa es mi camisa",[]],
+["Uzvelc bikses","uzvelts bikses","Ponte los pantalones",[]],
+["Man vajag jaunas bikses","man vayag yaunas bikses","Necesito pantalones nuevos",[]],
+["Man patīk tavas kurpes","man patiik tavas kurpes","Me gustan tus zapatos",[]],
+["Viņa šuj kleitu","viña shuy kleitu","Ella está cosiendo un vestido",[]]],
+"g":["Me gusta","Man patīk funciona como «me gusta»: man, a mí, y patīk, que no cambia aunque gusten varias cosas. Tev patīk, te gusta.",[3]]},
+
+{"n":"Verbos de cada día",
+"w":[
+["ēst","eest","comer","",""],
+["dzert","dzert","beber","",""],
+["gulēt","guleet","dormir","",""],
+["strādāt","straadaat","trabajar","",""],
+["lasīt","lasiit","leer","",""],
+["rakstīt","rakstiit","escribir","",""]],
+"p":[
+["Toms strādā Bostonā","toms straadaa bostonaa","Tom trabaja en Boston",[]],
+["Man patīk gulēt","man patiik guleet","Me gusta dormir",[]],
+["Es varu lasīt","es varu lasiit","Sé leer",[]],
+["Tomam negribas ēst","tomam negribas eest","A Tom no le apetece comer",[]]],
+"g":["Yo -u, y poco más","El infinitivo acaba en -t. Con yo, el verbo acaba en -u: strādāju, trabajo; lasu, leo; dzeru, bebo. Para él, ella, ellos y ellas la forma es la misma: strādā, trabaja o trabajan.",[0,2]]},
+
+{"n":"Poder, querer, ir",
+"w":[
+["varēt","vareet","poder","",""],
+["gribēt","gribeet","querer","",""],
+["vajadzēt","vayadzeet","hacer falta/necesitar","",""],
+["iet","iet","ir/andar","",""],
+["nākt","naakt","venir","",""],
+["teikt","teikt","decir","",""]],
+"p":[
+["Es nevaru","es nevaru","No puedo",[]],
+["Man jāiet","man yaaiet","Tengo que irme",[]],
+["Tu ej mājās?","tu ey maayaas","¿Vas a casa?",[]],
+["Nāc atpakaļ","naats atpakaly","Vuelve",[]],
+["Vai tu vari aizvērt durvis?","vai tu vari aizveert durvis","¿Puedes cerrar la puerta?",[]]],
+"g":["Tengo que","Para la obligación hay una forma propia del verbo, con jā- delante: iet, ir; man jāiet, tengo que irme. Quien tiene la obligación va como en man ir: «a mí».",[1]]},
+
+{"n":"Lo que ha pasado",
+"w":[
+["bijis","biyis","sido/estado","","De una mujer, bijusi."],
+["redzējis","redzeeyis","visto","",""],
+["ēdis","eedis","comido","",""],
+["gājis","gaayis","ido","",""],
+["nācis","naatsis","venido","",""],
+["pircis","pirtsis","comprado","",""]],
+"p":[
+["Es biju noguris","es biyu nuoguris","Estaba cansado",[]],
+["Viss bija jauns","viss biya yauns","Todo era nuevo",[]],
+["Es nopirku maizi","es nuopirku maizi","Compré pan",[]],
+["Esmu redzējis viņus","esmu redzeeyis viñus","Los he visto",[]],
+["Es atnācu kājām","es atnaatsu kaayaam","Vine a pie",[]]],
+"g":["Dos pasados","Para lo que pasó basta un verbo: biju, era o estaba; nopirku, compré. Para «he visto» se usa ser, no haber: esmu redzējis, «soy visto». Una mujer dice esmu redzējusi.",[0,2,3]]},
+
+{"n":"Encontrar el camino",
+"w":[
+["pa kreisi","pa kreisi","a la izquierda/izquierda","",""],
+["pa labi","pa labi","a la derecha/derecha","","Labi es también «bien»."],
+["tālu","taalu","lejos","",""],
+["tuvu","tuvu","cerca","",""],
+["stacija","statsiya","estación","",""],
+["baznīca","bazniitsa","iglesia","",""]],
+"p":[
+["Pagriezies pa kreisi","pagriezies pa kreisi","Gira a la izquierda",[]],
+["Pagriezies pa labi","pagriezies pa labi","Gira a la derecha",[]],
+["Pludmale nav tālu no viesnīcas","pludmale nau taalu nuo viesniitsas","La playa no está lejos del hotel",[]],
+["Tur bija divi tilti","tur biya divi tilti","Allí había dos puentes",[]]]},
+
+{"n":"En la mesa",
+"w":[
+["sāls","saals","sal","",""],
+["cukurs","tsukurs","azúcar","",""],
+["eļļa","ellya","aceite","",""],
+["ābols","aabuols","manzana","",""],
+["kartupelis","kartupelis","patata","",""],
+["nazis","nazis","cuchillo","",""]],
+"p":[
+["Sāli, lūdzu","saali luudzu","La sal, por favor",[]],
+["Vai gribi cukuru?","vai gribi tsukuru","¿Quieres azúcar?",[]],
+["Viņš apēda ābolu","viñsh apeeda aabuolu","Se comió una manzana",[]],
+["Tas ābols ir liels","tas aabuols ir liels","Esa manzana es grande",[]],
+["Tomam bija nazis","tomam biya nazis","Tom tenía un cuchillo",[]]]},
+
+{"n":"El cuerpo",
+"w":[
+["galva","galva","cabeza","",""],
+["acs","ats","ojo","","Ojos: acis."],
+["mute","mute","boca","",""],
+["roka","ruoka","mano/brazo","","Vale para el brazo entero."],
+["kāja","kaaya","pierna/pie","","Vale para la pierna entera."],
+["pēda","peeda","pie","",""]],
+"p":[
+["Man sāp galva","man saap galva","Me duele la cabeza",[]],
+["Tev ir skaistas acis","teu ir skaistas atsis","Tienes unos ojos bonitos",[]],
+["Rokas augšā","ruokas augshaa","Arriba las manos",[]],
+["Man ir aukstas rokas","man ir aukstas ruokas","Tengo las manos frías",[]]],
+"g":["Me duele","Man sāp es «me duele», en el mismo orden que en español: man sāp galva, me duele la cabeza; man sāp acis, me duelen los ojos.",[0]]},
+
+{"n":"Las estaciones y el cielo",
+"w":[
+["pavasaris","pavasaris","primavera","",""],
+["vasara","vasara","verano","",""],
+["rudens","rudens","otoño","",""],
+["ziema","ziema","invierno","",""],
+["zvaigzne","zvaigzne","estrella","",""],
+["mēness","meeness","luna","",""]],
+"p":[
+["Zvaigznes spīd","zvaigznes spiid","Las estrellas brillan",[]],
+["Vasara šodien beidzas","vasara shuodien beidzas","El verano termina hoy",[]],
+["Tomam nepatīk vasara","tomam nepatiik vasara","A Tom no le gusta el verano",[]],
+["Janvārī snieg","yanvaarii snieg","En enero nieva",[]]]}]}

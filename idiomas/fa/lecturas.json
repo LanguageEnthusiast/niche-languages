@@ -1,0 +1,202 @@
+[
+{"lv":"A0",
+"n":"Mi familia",
+"x":[
+["این مادر من است.","in mādar-e man ast.","Esta es mi madre."],
+["این مرد پدر من است.","in mard pedar-e man ast.","Este hombre es mi padre."],
+["این پسر برادر من است.","in pesar barādar-e man ast.","Este chico es mi hermano."],
+["برادر من بزرگ است و خواهر من کوچک است.","barādar-e man bozorg ast va khāhar-e man kuchak ast.","Mi hermano es mayor y mi hermana es pequeña."],
+["این زن مادربزرگ من است.","in zan mādarbozorg-e man ast.","Esta mujer es mi abuela."]],
+"q":[
+["¿Quién es el chico?","El hermano","El padre","Un amigo"],
+["¿Cómo es la hermana?","Pequeña","Mayor que todos","Alta"],
+["¿A quién no se nombra?","Al abuelo","A la abuela","A la madre"]]},
+
+{"lv":"A0",
+"n":"La comida",
+"x":[
+["این نان و پنیر است.","in nān o panir ast.","Esto es pan y queso."],
+["نان خوب است.","nān khub ast.","El pan está bueno."],
+["سیب بزرگ است و انگور کوچک است.","sib bozorg ast va angur kuchak ast.","La manzana es grande y la uva es pequeña."],
+["این گوشت بد است.","in gusht bad ast.","Esta carne está mala."],
+["چای و آب، لطفاً.","chāy o āb, lotfan.","Té y agua, por favor."]],
+"q":[
+["¿Qué está malo?","La carne","El pan","La uva"],
+["¿Cómo es la manzana?","Grande","Pequeña","Mala"],
+["¿Qué se pide al final?","Té y agua","Leche","Más pan"]]},
+
+{"lv":"A0",
+"n":"La casa de la abuela",
+"x":[
+["این خانهٔ مادربزرگ است.","in khāne-ye mādarbozorg ast.","Esta es la casa de la abuela."],
+["خانه کوچک و قدیمی است.","khāne kuchak o ghadimi ast.","La casa es pequeña y antigua."],
+["خانه زیبا و تمیز است.","khāne zibā o tamiz ast.","La casa es bonita y está limpia."],
+["این کتاب پدربزرگ است.","in ketāb-e pedarbozorg ast.","Este es el libro del abuelo."],
+["کتاب بزرگ و قدیمی است.","ketāb bozorg o ghadimi ast.","El libro es grande y antiguo."]],
+"q":[
+["¿De quién es la casa?","De la abuela","Del abuelo","De un amigo"],
+["¿Cómo es la casa?","Pequeña y antigua","Grande y nueva","Grande y sucia"],
+["¿Qué es del abuelo?","El libro","La casa","El té"]]},
+
+{"lv":"A1",
+"n":"Un día de Omid",
+"x":[
+["امید مهندس است و در تهران کار می‌کند.","Omid mohandes ast va dar Tehrān kār mikonad.","Omid es ingeniero y trabaja en Teherán."],
+["صبح زود نان و پنیر می‌خورد.","sobh zud nān o panir mikhorad.","Por la mañana temprano come pan y queso."],
+["با مترو به کار می‌رود.","bā metro be kār miravad.","Va al trabajo en metro."],
+["ظهر در یک رستوران ناهار می‌خورد.","zohr dar yek resturān nāhār mikhorad.","A mediodía almuerza en un restaurante."],
+["شب دیر به خانه می‌آید.","shab dir be khāne miāyad.","Por la noche llega tarde a casa."],
+["جمعه کار نمی‌کند.","jomʿe kār nemikonad.","El viernes no trabaja."]],
+"q":[
+["¿Cómo va al trabajo?","En metro","En coche","Andando"],
+["¿Dónde almuerza?","En un restaurante","En casa","En el metro"],
+["¿Qué día descansa?","El viernes","El sábado","El domingo"]]},
+
+{"lv":"A1",
+"n":"Mi habitación",
+"x":[
+["اتاق من کوچک است ولی زیبا است.","otāgh-e man kuchak ast vali zibā ast.","Mi habitación es pequeña pero bonita."],
+["یک میز، یک صندلی و یک تخت دارم.","yek miz, yek sandali va yek takht dāram.","Tengo una mesa, una silla y una cama."],
+["کتاب‌ها روی میز هستند.","ketābhā ru-ye miz hastand.","Los libros están sobre la mesa."],
+["کیف من زیر صندلی است.","kif-e man zir-e sandali ast.","Mi bolso está debajo de la silla."],
+["پنجره بزرگ است.","panjere bozorg ast.","La ventana es grande."],
+["گربه روی تخت من است.","gorbe ru-ye takht-e man ast.","El gato está encima de mi cama."]],
+"q":[
+["¿Dónde está el bolso?","Debajo de la silla","Sobre la mesa","En la cama"],
+["¿Qué es grande?","La ventana","La habitación","La mesa"],
+["¿Quién está en la cama?","El gato","El perro","El hermano"]]},
+
+{"lv":"A1",
+"n":"En la zapatería",
+"x":[
+["سلام، این کفش چند است؟","salām, in kafsh chand ast?","Hola, ¿cuánto cuestan estos zapatos?"],
+["سلام، پانصد هزار تومان.","salām, pānsad hezār tumān.","Hola, quinientos mil tomanes."],
+["خیلی گران است! کفش ارزان دارید؟","kheyli gerān ast! kafsh-e arzān dārid?","¡Es muy caro! ¿Tiene zapatos baratos?"],
+["بله، این کفش سیاه ارزان است.","bale, in kafsh-e siyāh arzān ast.","Sí, estos zapatos negros son baratos."],
+["خوب است، این را می‌خواهم. مرسی!","khub ast, in rā mikhāham. mersi!","Está bien, quiero estos. ¡Gracias!"]],
+"q":[
+["¿Qué problema tienen los primeros zapatos?","Son caros","Son pequeños","Son negros"],
+["¿De qué color son los que compra?","Negros","Rojos","Blancos"],
+["¿Qué hace al final el cliente?","Los compra","Se va sin comprar","Pide otra talla"]]},
+
+{"lv":"A2",
+"n":"Un viaje a Shiraz",
+"x":[
+["پارسال با خانواده به شیراز رفتیم.","pārsāl bā khānevāde be Shirāz raftim.","El año pasado fuimos a Shiraz con la familia."],
+["با قطار رفتیم، چون بلیط هواپیما گران بود.","bā ghatār raftim, chon belit-e havāpeymā gerān bud.","Fuimos en tren, porque el billete de avión era caro."],
+["هوا گرم بود ولی شهر خیلی زیبا بود.","havā garm bud vali shahr kheyli zibā bud.","Hacía calor, pero la ciudad era preciosa."],
+["یک روز به تخت جمشید رفتیم و عکس گرفتیم.","yek ruz be Takht-e Jamshid raftim va aks gereftim.","Un día fuimos a Persépolis e hicimos fotos."],
+["شب‌ها در یک رستوران کوچک کباب خوردیم.","shabhā dar yek resturān-e kuchak kabāb khordim.","Por las noches cenamos kebab en un restaurante pequeño."],
+["این سفر بهترین سفر من بود.","in safar behtarin safar-e man bud.","Ese viaje fue mi mejor viaje."]],
+"q":[
+["¿Por qué fueron en tren?","El avión era caro","Tenían miedo a volar","El tren era más rápido"],
+["¿Qué hicieron en Persépolis?","Fotos","Comer kebab","Comprar alfombras"],
+["¿Qué tiempo hacía?","Calor","Frío","Llovía"]]},
+
+{"lv":"A2",
+"n":"Enfermo en casa",
+"x":[
+["دیروز مریض بودم و به دانشگاه نرفتم.","diruz mariz budam va be dāneshgāh naraftam.","Ayer estaba enfermo y no fui a la universidad."],
+["سرم درد می‌کرد و تب داشتم.","saram dard mikard va tab dāshtam.","Me dolía la cabeza y tenía fiebre."],
+["مادرم سوپ پخت و من خوابیدم.","mādaram sup pokht va man khābidam.","Mi madre hizo sopa y yo dormí."],
+["عصر پیش دکتر رفتیم.","asr pish-e doktor raftim.","Por la tarde fuimos al médico."],
+["دکتر گفت: آب زیاد بخور و در خانه بمان.","doktor goft: āb ziyād bokhor va dar khāne bemān.","El médico dijo: bebe mucha agua y quédate en casa."],
+["امروز بهتر هستم.","emruz behtar hastam.","Hoy estoy mejor."]],
+"q":[
+["¿Qué le pasaba?","Dolor de cabeza y fiebre","Dolor de rodilla","Tos"],
+["¿Qué le aconsejó el médico?","Beber mucha agua y quedarse en casa","Ir al hospital","Hacer deporte"],
+["¿Cómo está hoy?","Mejor","Peor","Igual"]]},
+
+{"lv":"A2",
+"n":"El gato del vecino",
+"x":[
+["همسایهٔ ما یک گربهٔ سفید دارد.","hamsāye-ye mā yek gorbe-ye sefid dārad.","Nuestro vecino tiene un gato blanco."],
+["گربه هر روز به حیاط ما می‌آید.","gorbe har ruz be hayāt-e mā miāyad.","El gato viene cada día a nuestro patio."],
+["دیروز پنجرهٔ آشپزخانه باز بود.","diruz panjere-ye āshpazkhāne bāz bud.","Ayer la ventana de la cocina estaba abierta."],
+["گربه آمد و ماهی شام را خورد!","gorbe āmad va māhi-ye shām rā khord!","¡El gato vino y se comió el pescado de la cena!"],
+["همسایه خندید و برای ما پیتزا خرید.","hamsāye khandid va barā-ye mā pitzā kharid.","El vecino se rio y nos compró una pizza."],
+["حالا گربه دوست ما است.","hālā gorbe dust-e mā ast.","Ahora el gato es amigo nuestro."]],
+"q":[
+["¿Por dónde entró el gato?","Por la ventana de la cocina","Por la puerta","Por el tejado"],
+["¿Qué se comió?","El pescado","La pizza","El queso"],
+["¿Cómo lo arregló el vecino?","Compró una pizza","Pagó dinero","Regaló el gato"]]},
+
+{"lv":"B1",
+"n":"El mulá Nasreddín y la llave",
+"x":[
+["ملا نصرالدین شب زیر چراغ کوچه دنبال چیزی می‌گشت.","mollā Nasreddin shab zir-e cherāgh-e kuche donbāl-e chizi migasht.","De noche, el mulá Nasreddín buscaba algo bajo la farola del callejón."],
+["مردی پرسید: چه چیزی گم کرده‌ای؟","mardi porsid: che chizi gom karde-i?","Un hombre le preguntó: ¿qué has perdido?"],
+["ملا گفت: کلید خانه را گم کرده‌ام.","mollā goft: kelid-e khāne rā gom karde-am.","El mulá dijo: he perdido la llave de casa."],
+["مرد پرسید: کجا آن را گم کردی؟","mard porsid: kojā ān rā gom kardi?","El hombre preguntó: ¿dónde la perdiste?"],
+["ملا گفت: در خانه.","mollā goft: dar khāne.","El mulá dijo: dentro de casa."],
+["مرد گفت: پس چرا اینجا می‌گردی؟","mard goft: pas cherā injā migardi?","El hombre dijo: entonces, ¿por qué buscas aquí?"],
+["ملا گفت: چون اینجا روشن است!","mollā goft: chon injā roshan ast!","El mulá dijo: ¡porque aquí hay luz!"]],
+"q":[
+["¿Dónde perdió la llave?","Dentro de casa","En el callejón","En el mercado"],
+["¿Por qué busca en la calle?","Porque hay luz","Porque oyó un ruido","Porque se lo dijo el hombre"],
+["¿De qué se ríe el cuento?","De buscar donde es cómodo y no donde toca","De la gente que roba","De los que hablan mucho"]]},
+
+{"lv":"B1",
+"n":"Aprender persa",
+"x":[
+["دو سال پیش تصمیم گرفتم فارسی یاد بگیرم.","do sāl-e pish tasmim gereftam fārsi yād begiram.","Hace dos años decidí aprender persa."],
+["اول فکر می‌کردم که خیلی سخت است، چون الفبا فرق دارد.","avval fekr mikardam ke kheyli sakht ast, chon alefbā fargh dārad.","Al principio pensaba que era muy difícil, porque el alfabeto es distinto."],
+["هر روز ده کلمهٔ جدید یاد گرفتم.","har ruz dah kalame-ye jadid yād gereftam.","Cada día aprendí diez palabras nuevas."],
+["بعد از یک سال توانستم با یک دوست ایرانی حرف بزنم.","baʿd az yek sāl tavānestam bā yek dust-e irāni harf bezanam.","Después de un año pude hablar con un amigo iraní."],
+["هنوز اشتباه می‌کنم، ولی دیگر نمی‌ترسم.","hanuz eshtebāh mikonam, vali digar nemitarsam.","Todavía me equivoco, pero ya no tengo miedo."]],
+"q":[
+["¿Qué le parecía difícil?","El alfabeto","Los números","La pronunciación"],
+["¿Cuándo pudo hablar con un iraní?","Tras un año","Tras un mes","Todavía no ha podido"],
+["¿Qué ha cambiado, aunque se equivoque?","Ya no tiene miedo","Ya no estudia","Ya no usa el alfabeto"]]},
+
+{"lv":"B1",
+"n":"El bazar de Tabriz",
+"x":[
+["بازار تبریز یکی از قدیمی‌ترین بازارهای خاورمیانه است.","bāzār-e Tabriz yeki az ghadimitarin bāzārhā-ye khāvarmiyāne ast.","El bazar de Tabriz es uno de los más antiguos de Oriente Medio."],
+["در گذشته کاروان‌های جادهٔ ابریشم به اینجا می‌آمدند.","dar gozashte kārvānhā-ye jādde-ye abrisham be injā miāmadand.","En el pasado venían aquí las caravanas de la Ruta de la Seda."],
+["امروز در این بازار فرش، طلا و کفش می‌فروشند.","emruz dar in bāzār farsh, talā va kafsh miforushand.","Hoy en este bazar venden alfombras, oro y zapatos."],
+["یونسکو این بازار را میراث جهانی اعلام کرده است.","Yunesko in bāzār rā mirās-e jahāni eʿlām karde ast.","La UNESCO ha declarado este bazar Patrimonio Mundial."],
+["اگر به تبریز رفتید، حتماً آن را ببینید.","agar be Tabriz raftid, hatman ān rā bebinid.","Si va a Tabriz, no deje de verlo."]],
+"q":[
+["¿Quién pasaba por allí antiguamente?","Las caravanas de la Ruta de la Seda","Los barcos del Caspio","Los turistas europeos"],
+["¿Qué se vende hoy, según el texto?","Alfombras, oro y zapatos","Solo especias","Libros antiguos"],
+["¿Qué recomienda el texto?","Visitarlo sin falta","Comprar por internet","Ir en invierno"]]},
+
+{"lv":"B2",
+"n":"Persépolis",
+"x":[
+["تخت جمشید حدود دو هزار و پانصد سال پیش به دستور داریوش ساخته شد.","Takht-e Jamshid hodud-e do hezār o pānsad sāl-e pish be dastur-e Dāriyush sākhte shod.","Persépolis fue construida hace unos dos mil quinientos años por orden de Darío."],
+["پادشاهان هخامنشی در آنجا از مهمانان خود پذیرایی می‌کردند.","pādeshāhān-e hakhāmaneshi dar ānjā az mehmānān-e khod pazirāyi mikardand.","Los reyes aqueménidas recibían allí a sus invitados."],
+["وقتی اسکندر به ایران آمد، تخت جمشید در آتش سوخت.","vaghti Eskandar be Irān āmad, Takht-e Jamshid dar ātash sukht.","Cuando Alejandro llegó a Irán, Persépolis ardió."],
+["بعضی می‌گویند که این کار انتقام بود و بعضی آن را حادثه می‌دانند.","baʿzi miguyand ke in kār enteghām bud va baʿzi ān rā hādese midānand.","Unos dicen que fue una venganza y otros lo consideran un accidente."],
+["با این حال، بسیاری از ستون‌ها هنوز باقی مانده‌اند.","bā in hāl, besyāri az sotunhā hanuz bāghi mānde-and.","Aun así, muchas de las columnas siguen en pie."]],
+"q":[
+["¿Para qué se usaba, según el texto?","Para recibir invitados","Como mercado","Como prisión"],
+["¿En qué no hay acuerdo?","En si el incendio fue intencionado","En quién la construyó","En dónde está"],
+["¿Qué queda hoy?","Muchas columnas","Nada","Solo los jardines"]]},
+
+{"lv":"B2",
+"n":"El móvil en la mesa",
+"x":[
+["این روزها در بسیاری از خانه‌ها همه سر شام به موبایل نگاه می‌کنند.","in ruzhā dar besyāri az khānehā hame sar-e shām be mobāyl negāh mikonand.","Hoy en día, en muchas casas todos miran el móvil durante la cena."],
+["به نظر من مشکل موبایل نیست، بلکه عادت ما است.","be nazar-e man moshkel mobāyl nist, balke ādat-e mā ast.","En mi opinión, el problema no es el móvil, sino nuestra costumbre."],
+["وقتی با هم حرف نمی‌زنیم، کم کم از هم دور می‌شویم.","vaghti bā ham harf nemizanim, kam kam az ham dur mishavim.","Cuando no hablamos entre nosotros, poco a poco nos alejamos."],
+["پیشنهاد من ساده است: هر شب یک ساعت موبایل‌ها را خاموش کنیم.","pishnahād-e man sāde ast: har shab yek sāʿat mobāylhā rā khāmush konim.","Mi propuesta es sencilla: apaguemos los móviles una hora cada noche."],
+["می‌دانم که آسان نیست، ولی نتیجه ارزش تلاش را دارد.","midānam ke āsān nist, vali natije arzesh-e talāsh rā dārad.","Sé que no es fácil, pero el resultado merece el esfuerzo."]],
+"q":[
+["¿Cuál es el verdadero problema, según el autor?","La costumbre","El aparato","La cena"],
+["¿Qué propone?","Una hora sin móvil cada noche","Prohibir los móviles","Cenar por separado"],
+["¿Qué admite?","Que no es fácil","Que él tampoco lo cumple","Que no servirá"]]},
+
+{"lv":"B2",
+"n":"El qanat, agua en el desierto",
+"x":[
+["قنات یکی از مهم‌ترین اختراع‌های ایران باستان است.","ghanāt yeki az mohemtarin ekhterāʿhā-ye Irān-e bāstān ast.","El qanat es uno de los inventos más importantes del antiguo Irán."],
+["قنات یک تونل است که آب را از کوه به روستا می‌آورد.","ghanāt yek tunel ast ke āb rā az kuh be rustā miāvarad.","El qanat es un túnel que lleva el agua de la montaña al pueblo."],
+["چون آب زیر زمین است، در گرمای بیابان بخار نمی‌شود.","chon āb zir-e zamin ast, dar garmā-ye biyābān bokhār nemishavad.","Como el agua va bajo tierra, no se evapora con el calor del desierto."],
+["این سیستم به برق یا موتور نیاز ندارد.","in sistem be bargh yā motor niyāz nadārad.","Este sistema no necesita electricidad ni motores."],
+["بعضی از قنات‌ها بعد از هزار سال هنوز کار می‌کنند.","baʿzi az ghanāthā baʿd az hezār sāl hanuz kār mikonand.","Algunos qanats siguen funcionando después de mil años."]],
+"q":[
+["¿Por qué no se evapora el agua?","Porque va bajo tierra","Porque está helada","Porque el túnel está cerrado con metal"],
+["¿Qué energía necesita?","Ninguna: ni luz ni motores","Electricidad","Energía solar"],
+["¿Qué une el qanat?","La montaña y el pueblo","Dos ríos","El mar y la ciudad"]]}]

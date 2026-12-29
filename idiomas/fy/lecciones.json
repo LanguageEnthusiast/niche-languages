@@ -1,0 +1,467 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, presentarte, hablar de tu familia y decir qué tienes, dónde estás y qué hora es.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","Lo cotidiano","Quedar un día, ir de compras, orientarte y contar lo que hiciste y cómo te sientes.",[22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["goeie","gúie","hola","","Sirve a cualquier hora."],
+["ja","yaa","sí","",""],
+["nee","nee","no","",""],
+["tankewol","tánkevol","gracias","","También se escribe en dos palabras: tanke wol."],
+["asjebleaft","asyeblíeft","por favor","","También se dice al dar algo: aquí tienes."],
+["wolkom","vólkom","bienvenido/bienvenida","",""]],
+"p":[
+["Hoe giet it?","hu guíet it","¿Qué tal estás?",[]],
+["Goeie, ik bin Tsjitske","gúie ik bin chítske","Hola, soy Tsjitske",[]],
+["Graach dien","graaj díen","De nada",[]]],
+"g":["Cómo leer la pronunciación","Debajo de cada palabra hay una pronunciación aproximada, para leerla como en español. La vocal doble es larga y la h se aspira un poco. La j es suave. La v se pronuncia rozando los dientes con el labio. Hay dos sonidos nuevos: ü, la u francesa, una i con los labios de u; ö, una e con los labios de o.",[0,1]]},
+
+{"n":"Las horas del día",
+"w":[
+["dei","dai","día","",""],
+["moarn","móen","mañana","","Como en español, sirve para la parte del día y para el día siguiente."],
+["jûn","yun","tarde-noche/noche/tarde","","Desde que oscurece hasta irse a dormir."],
+["nacht","najt","noche/madrugada","","Las horas de dormir."],
+["goemoarn","gumóen","buenos días","","De goeie moarn."],
+["goejûn","guyún","buenas noches/buenas tardes","","De goeie jûn. Es un saludo, no una despedida."]],
+"p":[
+["Goeie moarn","gúie móen","Buenos días",[]],
+["Goemoarn allegear","gumóen alegíer","Buenos días a todos",[]],
+["Hoe is it mei dy?","hu is it mei di","¿Cómo te va?",[]],
+["Goejûn, hoe is ’t mei jo?","guyún hu is t mei yoo","Buenas noches, ¿cómo le va a usted?",[]]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["ik","ik","yo","",""],
+["do","doo","tú","",""],
+["hy","hi","él","",""],
+["sy","si","ella/ellos/ellas","","Significa también ellos y ellas."],
+["jo","yoo","usted","",""],
+["wa","vaa","quién","",""]],
+"p":[
+["Wa bisto?","vaa bísto","¿Quién eres?",[]],
+["Wa is dêr?","vaa is deer","¿Quién está ahí?",[]],
+["Ik bin hjirre","ik bin yíre","Estoy aquí",[]],
+["Hy is hiel aardich","hi is híel áardij","Él es muy simpático",[]]],
+"g":["Ser y estar son lo mismo","Ik bin es soy o estoy; do bist, eres o estás; hy is, es o está. En las preguntas, bist y do se funden en una sola palabra: bisto.",[2,0]]},
+
+{"n":"De dónde eres",
+"w":[
+["namme","náme","nombre","",""],
+["taal","taal","lengua/idioma","",""],
+["Frysk","frisk","frisón/frisona","",""],
+["Fryslân","frísloon","Frisia","","La provincia de los Países Bajos donde se habla."],
+["lân","loon","país/tierra","",""],
+["stêd","steet","ciudad","",""]],
+"p":[
+["Wat is dyn namme?","vot is din náme","¿Cómo te llamas?",[]],
+["Ik kom út Fryslân","ik kom üüt frísloon","Soy de Frisia",[]],
+["Ik lear Frysk","ik líer frisk","Estoy aprendiendo frisón",[]],
+["Frysk is myn memmetaal","frisk is min mémetaal","El frisón es mi lengua materna",[]]],
+"g":["Preguntar y decir de dónde eres","«Wat is dyn namme?» es, palabra por palabra, «¿qué es tu nombre?». Para el origen se usa kom út, «vengo de»: ik kom út Fryslân.",[0,1]]},
+
+{"n":"La familia",
+"w":[
+["mem","mem","madre/mamá","",""],
+["heit","hait","padre/papá","",""],
+["broer","brúer","hermano","",""],
+["suster","söster","hermana","",""],
+["soan","sóen","hijo","",""],
+["dochter","dójter","hija","",""]],
+"p":[
+["Dat is myn broer","dot is min brúer","Ese es mi hermano",[]],
+["Is hy dyn heit?","is hi din hait","¿Es él tu padre?",[]],
+["Is dyn mem thús?","is din mem tüüs","¿Está tu madre en casa?",[]],
+["Mary is myn dochter","mári is min dójter","Mary es mi hija",[]]],
+"g":["Mi y tu","Myn es mi y dyn es tu. No cambian nunca: myn broer, mi hermano; myn dochter, mi hija. Para preguntar, el verbo pasa delante: hy is, él es; is hy?, ¿es él?",[0,1]]},
+
+{"n":"Personas",
+"w":[
+["man","mon","hombre/marido","",""],
+["frou","frou","mujer/esposa","",""],
+["bern","been","niño/niña/niños/hijo","","Es igual en singular y en plural."],
+["jonge","yónge","chico/muchacho","",""],
+["famke","fámke","chica/niña/muchacha","",""],
+["freon","fröen","amigo","",""]],
+"p":[
+["Ik ha in freon","ik haa in fröen","Tengo un amigo",[]],
+["Liuwe is myn freon","líue is min fröen","Liuwe es mi amigo",[]],
+["Ik haw fjouwer bern","ik haav fyóuer been","Tengo cuatro hijos",[]]],
+"g":["In: un, una","In sirve para un y una, porque no hay que elegir entre masculino y femenino: in man, un hombre; in frou, una mujer. Tengo se dice ik ha o ik haw, las dos valen.",[0,2]]},
+
+{"n":"Comer",
+"w":[
+["bôle","bóole","pan","","También se dice brea."],
+["tsiis","tsiis","queso","",""],
+["aai","aai","huevo","",""],
+["fisk","fisk","pescado/pez","",""],
+["fleis","flais","carne","",""],
+["apel","ápel","manzana","",""]],
+"p":[
+["Ik yt fisk","ik it fisk","Como pescado",[]],
+["It is hiel lekker","it is híel léker","Está muy rico",[]],
+["Dizze apel is swiet","díse ápel is suíet","Esta manzana es dulce",[]],
+["Maria kocht bûter, brea en tsiis","maría kojt búter bríe en tsiis","María compró mantequilla, pan y queso",[]]],
+"g":["Primo hermano del inglés","El frisón es uno de los parientes más cercanos del inglés, y en la mesa se nota: bûter, brea y tsiis son butter, bread y cheese. Fíjate en la última: donde el inglés tiene ch, el frisón suele tener ts.",[3,0]]},
+
+{"n":"Beber",
+"w":[
+["wetter","véter","agua","",""],
+["molke","mólke","leche","",""],
+["kofje","kófye","café","",""],
+["tee","tee","té","",""],
+["bier","bíer","cerveza","",""],
+["wyn","vin","vino/viento","","Significa las dos cosas."]],
+"p":[
+["Ik ha toarst","ik haa tóest","Tengo sed",[]],
+["Elkenien dronk kofje","elkeníen dronk kófye","Todos bebieron café",[]],
+["Meie wy noch in flesse wetter?","méie vi noj in flése véter","¿Nos pone otra botella de agua?",[]]]},
+
+{"n":"Animales",
+"w":[
+["hûn","hun","perro","",""],
+["kat","kot","gato/gata","",""],
+["hynder","hínder","caballo","",""],
+["ko","koo","vaca","",""],
+["fûgel","fúguel","pájaro","",""],
+["skiep","skíep","oveja/ovejas","","Es igual en singular y en plural."]],
+"p":[
+["Ik ha in hûn","ik haa in hun","Tengo un perro",[]],
+["Dit is in hynder","dit is in hínder","Esto es un caballo",[]],
+["It is in wyt skiep","it is in vit skíep","Es una oveja blanca",[]],
+["De kat is yn it hûs","de kot is in it huus","El gato está en la casa",[]]],
+"g":["El adjetivo va delante","Al contrario que en español, el adjetivo se pone antes del nombre: in wyt skiep es, palabra por palabra, «una blanca oveja».",[2]]},
+
+{"n":"Más de uno",
+"w":[
+["hûnen","húnen","perros","","Plural de hûn."],
+["katten","kóten","gatos/gatas","","Plural de kat."],
+["hynders","hínders","caballos","","Plural de hynder."],
+["kij","kei","vacas","","Plural de ko."],
+["aaien","áayen","huevos","","Plural de aai."]],
+"p":[
+["Dreame hûnen?","dríeme húnen","¿Sueñan los perros?",[]],
+["Katten ite mûzen","kóten íte múusen","Los gatos comen ratones",[]],
+["Hoefolle aaien?","hufóle áayen","¿Cuántos huevos?",[]],
+["Alle hûnen binne trou","ále húnen bíne trou","Todos los perros son fieles",[]]],
+"g":["El plural","Casi todos los nombres añaden -en o -s: hûn, hûnen; hynder, hynders. Unos pocos cambian entero, como ko, vaca, que pasa a kij, y otros no cambian nada, como skiep.",[0,1]]},
+
+{"n":"Esto y eso",
+"w":[
+["dit","dit","esto/este","",""],
+["dat","dot","eso/ese","",""],
+["grut","gröt","grande","",""],
+["lyts","lits","pequeño/pequeña","",""],
+["nij","nei","nuevo/nueva","",""],
+["âld","oot","viejo/vieja","",""]],
+"p":[
+["It boek is âld","it buk is oot","El libro es viejo",[]],
+["Dat is net nij","dot is net nei","Eso no es nuevo",[]],
+["It is te lyts","it is te lits","Es demasiado pequeño",[]],
+["Dit is fierste grut","dit is fíerste gröt","Esto es grandísimo",[]]],
+"g":["Decir que no","Para negar se pone net detrás del verbo: dat is nij, eso es nuevo; dat is net nij, eso no es nuevo. Te delante de un adjetivo es demasiado.",[1,2]]},
+
+{"n":"Bonito, feo, frío, caliente",
+"w":[
+["moai","mooi","bonito/bonita/hermoso","",""],
+["ûnsjoch","únsyoj","feo/fea","",""],
+["goed","gúet","bueno/buena/bien","",""],
+["min","min","malo/mala/mal","","De mala calidad o que va mal."],
+["kâld","koot","frío/fría","",""],
+["waarm","vaarm","caliente/cálido/calor","",""]],
+"p":[
+["Dat is moai","dot is mooi","Eso es bonito",[]],
+["Ik bin kâld","ik bin koot","Tengo frío",[]],
+["Dizze keamer is kâld","díse kíemer is koot","Esta habitación es fría",[]],
+["Is dat wol goed?","is dot vol gúet","¿Eso está bien?",[]]],
+"g":["Tener frío es «estar frío»","Lo que en español se tiene, en frisón a veces se es: ik bin kâld es, palabra por palabra, «estoy frío», pero significa tengo frío.",[1,2]]},
+
+{"n":"Colores",
+"w":[
+["read","ríet","rojo/roja","",""],
+["blau","blou","azul","",""],
+["giel","guíel","amarillo/amarilla","",""],
+["grien","gríen","verde","",""],
+["wyt","vit","blanco/blanca","",""],
+["swart","svat","negro/negra","",""]],
+"p":[
+["Myn kat is swart-wyt","min kot is svat-vit","Mi gato es blanco y negro",[]],
+["Ik ha griene eagen","ik haa gríene íeguen","Tengo los ojos verdes",[]],
+["Wêrom is de loft blau?","veeróm is de loft blou","¿Por qué es azul el cielo?",[]]],
+"g":["Una -e de más","Delante de un nombre, el adjetivo suele llevar una -e: grien, verde, pero griene eagen, ojos verdes. Detrás del verbo se queda como está: de loft is blau.",[1,2]]},
+
+{"n":"Números del 1 al 5",
+"w":[
+["ien","íen","uno","",""],
+["twa","tvaa","dos","",""],
+["trije","tréie","tres","",""],
+["fjouwer","fyóuer","cuatro","",""],
+["fiif","fiif","cinco","",""]],
+"p":[
+["Twa plus twa is fjouwer","tvaa plös tvaa is fyóuer","Dos más dos son cuatro",[]],
+["Hast trije sekonden","hast tréie sekónden","Tienes tres segundos",[]],
+["It hûs hat fiif keamers","it huus hat fiif kíemers","La casa tiene cinco habitaciones",[]]]},
+
+{"n":"Números del 6 al 10",
+"w":[
+["seis","sais","seis","",""],
+["sân","soon","siete","",""],
+["acht","ajt","ocho","",""],
+["njoggen","nyóguen","nueve","",""],
+["tsien","tsíen","diez","",""],
+["oere","úere","hora","",""]],
+"p":[
+["Hoe let is it?","hu let is it","¿Qué hora es?",[]],
+["It is fiif foar achten","it is fiif fuár ájten","Son las ocho menos cinco",[]],
+["It is tsien minuten rinnen","it is tsíen minüten rínen","Son diez minutos andando",[]],
+["Hoe âld bisto?","hu oot bísto","¿Cuántos años tienes?",[]]],
+"g":["La hora y la edad","«Hoe let is it?» es, palabra por palabra, «¿cómo de tarde es?». Y para la edad, «hoe âld bisto?», «¿cómo de viejo eres?».",[0,3]]},
+
+{"n":"Lugares",
+"w":[
+["hûs","huus","casa","",""],
+["skoalle","skuále","escuela","",""],
+["keamer","kíemer","habitación","",""],
+["winkel","vínkel","tienda","",""],
+["strjitte","stryíte","calle","",""],
+["doarp","duárp","pueblo","",""]],
+"p":[
+["Wêr is dyn skoalle?","veer is din skuále","¿Dónde está tu escuela?",[]],
+["Ik bin yn ’e hûs","ik bin in e huus","Estoy en casa",[]],
+["Wêr is it húske?","veer is it hüüske","¿Dónde está el baño?",[]],
+["Hoe let is de winkel iepen?","hu let is de vínkel íepen","¿A qué hora abre la tienda?",[]]],
+"g":["De y it: el, la, los, las","Hay dos artículos, de e it, y cada nombre lleva el suyo: de skoalle, it hûs. En plural es siempre de. Detrás de yn, en, de se acorta a menudo en ’e.",[2,1]]},
+
+{"n":"Cosas y transporte",
+"w":[
+["boek","buk","libro","",""],
+["auto","óuto","coche","",""],
+["fyts","fits","bicicleta/bici","",""],
+["boat","bóet","barco/barca","",""],
+["brêge","bréegue","puente","",""],
+["trein","train","tren","",""]],
+"p":[
+["Ik lês in boek","ik lees in buk","Estoy leyendo un libro",[]],
+["Ik ha in auto","ik haa in óuto","Tengo un coche",[]],
+["Wêr is de trein?","veer is de train","¿Dónde está el tren?",[]],
+["Bisto mei de fyts?","bísto mei de fits","¿Has venido en bici?",[]]]},
+
+{"n":"Cómo te encuentras",
+"w":[
+["honger","hónger","hambre","",""],
+["toarst","tóest","sed","",""],
+["jild","yilt","dinero","",""],
+["tiid","tiit","tiempo (que pasa)/tiempo","",""],
+["wurch","vörj","cansado/cansada","",""],
+["siik","siik","enfermo/enferma","",""]],
+"p":[
+["Ik bin wurch","ik bin vörj","Estoy cansado",[]],
+["Ik ha no even gjin jild","ik haa noo éeven guin yilt","Ahora mismo no tengo dinero",[]],
+["Tom leit siik yn bêd","tom leit siik in beet","Tom está enfermo en la cama",[]]],
+"g":["No tengo","Para decir que no tienes algo se usa gjin delante del nombre: ik ha jild, tengo dinero; ik ha gjin jild, no tengo dinero. Con lo demás se usa net.",[1]]},
+
+{"n":"Qué tiempo hace",
+"w":[
+["waar","vaar","tiempo (que hace)/tiempo","",""],
+["sinne","síne","sol","",""],
+["rein","rain","lluvia","",""],
+["snie","sníe","nieve","",""],
+["see","see","mar","",""],
+["iis","iis","hielo","",""]],
+"p":[
+["Hoe is it waar hjoed?","hu is it vaar yúet","¿Qué tiempo hace hoy?",[]],
+["It reint yn Nederlân","it raint in néederloon","Llueve en los Países Bajos",[]],
+["It wurdt kâld","it vört koot","Empieza a hacer frío",[]],
+["It wie moai waar","it víe mooi vaar","Hizo buen tiempo",[]]]},
+
+{"n":"Ayer, ahora, en verano",
+"w":[
+["hjoed","yúet","hoy","",""],
+["juster","yöster","ayer","",""],
+["no","noo","ahora","","No es no: para negar se dice nee."],
+["simmer","símer","verano","",""],
+["winter","vínter","invierno","",""],
+["maitiid","máitiit","primavera","",""]],
+"p":[
+["Hoe let is it no?","hu let is it noo","¿Qué hora es ahora?",[]],
+["It is hjoed tiisdei","it is yúet tíisdei","Hoy es martes",[]],
+["Ik wol moarn net wurkje","ik vol móen net vörkye","Mañana no quiero trabajar",[]]],
+"g":["Quiero y no quiero","Ik wol es quiero, y el segundo verbo va al final de la frase: ik wol moarn net wurkje es, palabra por palabra, «quiero mañana no trabajar».",[2]]},
+
+{"n":"Perdón, no entiendo",
+"w":[
+["ekskús","eksküüs","disculpa/perdón","",""],
+["begripe","begrípe","entender/comprender","",""],
+["prate","práate","hablar","",""],
+["stadich","stáadij","lento/despacio","","Más despacio es stadicher."],
+["Ingelsk","íngels","inglés/inglesa","",""],
+["witte","víte","saber","",""]],
+"p":[
+["It spyt my","it spit mi","Lo siento",[]],
+["Ik begryp it net","ik begríp it net","No lo entiendo",[]],
+["Ik wit it net","ik vit it net","No lo sé",[]],
+["Kinne jo stadicher prate asjebleaft?","kíne yoo stáadijer práate asyeblíeft","¿Puede hablar más despacio, por favor?",[]],
+["Prate jo Ingelsk?","práate yoo íngels","¿Habla usted inglés?",[]]],
+"g":["No entiendo, no sé","La negación net va al final: ik begryp it, lo entiendo; ik begryp it net, no lo entiendo. Y jo es usted: si hablas con un amigo, prate jo? pasa a ser praatsto?",[1,2]]},
+
+{"n":"Comprar y pedir ayuda",
+"w":[
+["hoefolle","hufóle","cuánto/cuánta/cuántos/cuántas","",""],
+["djoer","dyúer","caro/cara","",""],
+["goedkeap","gúetkiep","barato/barata","","De goed, bueno, y keap, compra."],
+["keapje","kíepye","comprar","",""],
+["helpe","hélpe","ayudar","",""],
+["sikehûs","síkehuus","hospital","","De siik, enfermo, y hûs, casa."]],
+"p":[
+["Wat kostet it?","vot kóstet it","¿Cuánto cuesta?",[]],
+["Dat is te djoer","dot is te dyúer","Eso es demasiado caro",[]],
+["Kinne jo my helpe?","kíne yoo mi hélpe","¿Puede ayudarme?",[]],
+["Oant sjen","óent syen","Hasta luego",[]]],
+"g":["El segundo verbo, al final","Cuando hay dos verbos, el segundo se va al final: «kinne jo my helpe?» es, palabra por palabra, «¿puede usted me ayudar?».",[2]]},
+
+{"n":"De lunes a viernes",
+"w":[
+["moandei","mándi","lunes","",""],
+["tiisdei","tíisdei","martes","",""],
+["woansdei","váansdi","miércoles","","El día de Woden, como el Wednesday inglés."],
+["tongersdei","tóensdi","jueves","",""],
+["freed","freet","viernes","",""],
+["wike","víke","semana","",""]],
+"p":[
+["Do hast dyn jierdei op woansdei","doo hast din yídi op váansdi","Tu cumpleaños es el miércoles",[]],
+["Wy geane út iten op freed","vi guíene üüt íten op freet","El viernes salimos a comer",[]],
+["Ik gean ankom tongersdei fuort","ik guíen ónkom tóensdi fúert","Me voy el jueves que viene",[]],
+["Wy ha der ferline wike west","vi haa der ferlíne víke vest","Estuvimos allí la semana pasada",[]]],
+"g":["Los días con op","El día lleva delante op: op woansdei, el miércoles; op freed, el viernes. Ankom es el que viene y ferline, el pasado.",[0,3]]},
+
+{"n":"El fin de semana",
+"w":[
+["sneon","snöen","sábado","","En algunas zonas se dice saterdei."],
+["snein","snain","domingo","",""],
+["wykein","vikáin","fin de semana","",""],
+["jierdei","yídi","cumpleaños","","De jier, año, y dei, día."],
+["feest","feest","fiesta","",""],
+["moanne","muáne","mes/luna","","Significa las dos cosas."]],
+"p":[
+["Komst sneon by ús te iten?","komst snöen bi üüs te íten","¿Vienes el sábado a comer a casa?",[]],
+["It is myn jierdei","it is min yídi","Es mi cumpleaños",[]],
+["Ik kin sneon de hiele dei","ik kin snöen de híele dai","El sábado puedo todo el día",[]],
+["Ik ferhuze in moanne lyn","ik ferhüüse in muáne lin","Me mudé hace un mes",[]]]},
+
+{"n":"La ropa",
+"w":[
+["jas","yos","abrigo/chaqueta","",""],
+["trui","tröi","jersey","",""],
+["broek","bruk","pantalón/pantalones","",""],
+["jurk","yörk","vestido","",""],
+["skuon","skúen","zapatos/zapato","","Un zapato es skoech."],
+["himd","himt","camiseta/camisa","",""]],
+"p":[
+["Wêr is myn trui?","veer is min tröi","¿Dónde está mi jersey?",[]],
+["Wat in moaie jurk","vot in móoye yörk","Qué vestido más bonito",[]],
+["Dizze broek is te grut","díse bruk is te gröt","Estos pantalones son demasiado grandes",[]],
+["Moat ik hjoed in jas oan?","muát ik yúet in yos óen","¿Tengo que ponerme abrigo hoy?",[]]],
+"g":["¡Qué bonito!","Para exclamar se dice wat in, «qué un»: wat in moaie jurk, qué vestido más bonito. Fíjate en la -e de moaie, que ya viste con los colores.",[1]]},
+
+{"n":"Verbos de cada día",
+"w":[
+["gean","guíen","ir","",""],
+["komme","kóme","venir","",""],
+["wurkje","vörkye","trabajar","",""],
+["sliepe","slíepe","dormir","",""],
+["lêze","léese","leer","",""],
+["wenje","vénye","vivir (en un sitio)/vivir","",""]],
+"p":[
+["Ik wurkje hjir","ik vörkye yir","Trabajo aquí",[]],
+["Ik gean op bêd","ik guíen op beet","Me voy a la cama",[]],
+["Ik kin net sliepe","ik kin net slíepe","No puedo dormir",[]],
+["Wêr wennet Tom?","veer vénet tom","¿Dónde vive Tom?",[]]],
+"g":["Yo trabajo, él vive","Con ik el verbo suele acabar en -e o quedarse en la raíz: ik wurkje, ik gean. Con hy y sy lleva -t: hy wennet, él vive. Con do lleva -st: do wennest, tú vives.",[0,3]]},
+
+{"n":"Poder, querer, tener que",
+"w":[
+["kinne","kíne","poder/saber hacer","",""],
+["moatte","muáte","tener que/deber","",""],
+["wolle","vóle","querer","",""],
+["meie","máie","poder (tener permiso)/poder","","También es gustar algo."],
+["freegje","fréegye","preguntar/pedir","",""],
+["sizze","síse","decir","",""]],
+"p":[
+["Mei ik jo wat freegje?","mei ik yoo vot fréegye","¿Puedo preguntarle algo?",[]],
+["Kin ik jo helpe?","kin ik yoo hélpe","¿Puedo ayudarle?",[]],
+["Wat moatst dwaan?","vot muátst duáan","¿Qué tienes que hacer?",[]],
+["Wat kin ik sizze?","vot kin ik síse","¿Qué puedo decir?",[]]],
+"g":["Dos maneras de poder","Kinne es ser capaz: ik kin net sliepe. Meie es tener permiso: mei ik jo wat freegje?, ¿me permite preguntarle algo? Con los dos, el otro verbo va al final.",[0,1]]},
+
+{"n":"Antes: el pasado",
+"w":[
+["wie","víe","era/estaba","",""],
+["hie","híe","tenía/había","",""],
+["gie","guíe","fui/fue","","También se dice gong."],
+["kaam","kaam","vine/vino/llegué","",""],
+["seach","síej","vi/vio","",""],
+["kalm","kalm","tranquilo/en calma","",""]],
+"p":[
+["De see wie kalm","de see víe kalm","El mar estaba en calma",[]],
+["Ik wie yn Hamburch","ik víe in hámbörj","Estuve en Hamburgo",[]],
+["Ik seach jimme suster earjuster","ik síej yíme söster ieryöster","Anteayer vi a vuestra hermana",[]],
+["Wy hawwe aaien iten","vi háve áayen íten","Hemos comido huevos",[]]],
+"g":["Dos pasados","Como en español, hay un pasado simple, ik seach, vi, y uno con haber: wy hawwe iten, hemos comido. En el segundo, el participio se va al final de la frase.",[2,3]]},
+
+{"n":"Encontrar el camino",
+"w":[
+["lofts","lofts","izquierda/a la izquierda","",""],
+["rjochts","ryojts","derecha/a la derecha","",""],
+["rjochtút","ryojtüüt","todo recto/recto","",""],
+["fier","fíer","lejos","",""],
+["stasjon","stasyón","estación","",""],
+["tsjerke","tsyérke","iglesia","","Es la misma palabra que el inglés church."]],
+"p":[
+["Is it fier?","is it fíer","¿Está lejos?",[]],
+["Ik bin ûnderweis nei it stasjon","ik bin underváis nei it stasyón","Voy de camino a la estación",[]],
+["Do giest de earste strjitte rjochts","doo guíest de íerste stryíte ryojts","Coges la primera calle a la derecha",[]],
+["Giest by de tsjerke rjochtsôf","guíest bi de tsyérke ryojtsóof","En la iglesia giras a la derecha",[]]]},
+
+{"n":"En la mesa",
+"w":[
+["iten","íten","comida","","También es «comido»."],
+["ierappel","yírapel","patata","","Literalmente «manzana de tierra»."],
+["sop","sop","zumo/sopa/caldo","",""],
+["sâlt","soot","sal/salado","",""],
+["sûker","súker","azúcar","",""],
+["mes","mes","cuchillo","",""]],
+"p":[
+["Lekker ite","léker íte","Que aproveche",[]],
+["Wat sil ik jûn ite?","vot sil ik yun íte","¿Qué ceno esta noche?",[]],
+["Sipels binne lekker","sípels bíne léker","Las cebollas están ricas",[]],
+["Hokker sop bestelle jimme?","hóker sop bestéle yíme","¿Qué zumo pedís?",[]]],
+"g":["Lo que voy a hacer","Para el futuro se usa sille: ik sil ite, voy a comer. «Wat sil ik jûn ite?» es «¿qué voy a comer esta noche?». El segundo verbo, como siempre, al final.",[1]]},
+
+{"n":"Dentro de casa",
+"w":[
+["doar","dóer","puerta","",""],
+["finster","fénster","ventana","",""],
+["tafel","táafel","mesa","",""],
+["stoel","stúel","silla","",""],
+["bêd","beet","cama","",""],
+["trep","trep","escalera","",""]],
+"p":[
+["Wêr is de trep?","veer is de trep","¿Dónde está la escalera?",[]],
+["Is de doar op slot?","is de dóer op slot","¿Está la puerta cerrada con llave?",[]],
+["Geartsje sjongt faak yn ’e badkeamer","guíertsye syongt faak in e bátkiemer","Geartsje canta a menudo en el baño",[]]]},
+
+{"n":"Cómo me siento",
+"w":[
+["bliid","bliit","contento/contenta/alegre","",""],
+["lokkich","lókej","feliz","",""],
+["fertrietlik","fertryítlek","triste","",""],
+["bang","bang","asustado/asustada","",""],
+["drok","drok","ocupado/ocupada","",""],
+["sear","síer","dolor/dolorido","",""]],
+"p":[
+["Wy fiele ús lokkich","vi fíele üüs lókej","Nos sentimos felices",[]],
+["Ik fiel my fertrietlik","ik fíel mi fertryítlek","Me siento triste",[]],
+["Wêr docht it sear?","veer dojt it síer","¿Dónde te duele?",[]],
+["De boer hat it drok","de búer hat it drok","El granjero está muy ocupado",[]]],
+"g":["Me siento, me duele","Sentirse es jin fiele: ik fiel my, me siento; wy fiele ús, nos sentimos. Doler es sear dwaan, «hacer daño»: it docht sear, duele.",[0,2]]}]}

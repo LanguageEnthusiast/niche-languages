@@ -1,0 +1,55 @@
+{"titulo":"Poemas",
+"texto":"El himno de Gales y dos poemas de Ceiriog, el poeta más querido del siglo XIX galés. Toca cada verso para ver qué dice.",
+
+"poemas":[
+{"a":"Evan James",
+"n":"Hen wlad fy nhadau",
+"d":"1856",
+"c":"El himno nacional. La letra es de Evan James, tejedor, y la música, de su hijo James. Aquí van la primera estrofa y el estribillo.",
+"v":[
+["Mae hen wlad fy nhadau yn annwyl i mi,","may jen úlad ve nháday en ánnuyl i mi","La vieja tierra de mis padres me es querida,",[["hen","jen","vieja"],["wlad","úlad","tierra"],["nhadau","nháday","padres"],["annwyl","ánnuyl","querida"]]],
+["Gwlad beirdd a chantorion, enwogion o fri;","gúlad beyrdh a jantóryon enuógyon o vri","tierra de poetas y cantores, famosos de renombre;",[["beirdd","beyrdh","poetas"],["chantorion","jantóryon","cantores"],["enwogion","enuógyon","famosos"]]],
+["Ei gwrol ryfelwyr, gwladgarwyr tra mad,","ey gúrol revéluyr guladgáruyr tra mad","sus valientes guerreros, patriotas tan buenos,",[["ryfelwyr","revéluyr","guerreros"],["gwladgarwyr","guladgáruyr","patriotas"]]],
+["Tros ryddid gollasant eu gwaed.","tros rédhid golhásant ey guayd","por la libertad perdieron su sangre.",[["ryddid","rédhid","libertad"],["gollasant","golhásant","perdieron"],["gwaed","guayd","sangre"]]],
+["Gwlad! Gwlad! Pleidiol wyf i'm gwlad.","gúlad gúlad pléydyol uiv im gúlad","¡País! ¡País! Soy fiel a mi país.",[["gwlad","gúlad","país"],["pleidiol","pléydyol","fiel"]]],
+["Tra môr yn fur i'r bur hoff bau,","tra mor en vir ir bir jof bay","Mientras el mar sea muro de la pura tierra amada,",[["môr","mor","mar"],["fur","vir","muro"],["hoff","jof","querida"]]],
+["O bydded i'r hen iaith barhau.","o bédhed ir jen yayz bárray","oh, que la vieja lengua dure.",[["iaith","yayz","lengua"],["barhau","bárray","durar"]]]],
+"q":[
+["¿De quién es la tierra?","De mis padres","Del rey","De nadie"],
+["¿Por qué dieron su sangre?","Por la libertad","Por el oro","Por el mar"],
+["¿Qué tiene que durar?","La lengua","La guerra","El invierno"]]},
+
+{"a":"Ceiriog",
+"n":"Aros mae'r mynyddau mawr",
+"d":"Alun Mabon, 1862",
+"c":"El final de un poema largo sobre un pastor. Las montañas se quedan y la gente pasa, pero la lengua y las canciones siguen vivas.",
+"v":[
+["Aros mae'r mynyddau mawr,","áros mayr menédhay maur","Se quedan las grandes montañas,",[["aros","áros","quedarse"],["mynyddau","menédhay","montañas"],["mawr","maur","grandes"]]],
+["Rhuo trostynt mae y gwynt;","rrío tróstint may e guint","ruge sobre ellas el viento;",[["rhuo","rrío","rugir"],["gwynt","guint","viento"]]],
+["Clywir eto gyda'r wawr,","klíuir éto gédar uaur","se oye todavía con el alba",[["clywir","klíuir","se oye"],["eto","éto","todavía"],["wawr","uaur","alba"]]],
+["Gân bugeiliaid megis cynt.","gan bigéylyayd mégis kint","la canción de los pastores, como antes.",[["gân","gan","canción"],["bugeiliaid","bigéylyayd","pastores"]]],
+["Eto tyfa'r llygad dydd,","éto tévar lhégad didh","Todavía crece la margarita",[["tyfa","téva","crece"],["llygad dydd","lhégad didh","margarita, «ojo del día»"]]],
+["Ogylch traed y graig a'r bryn;","ógilj trayd e grayg ar brin","al pie de la roca y de la colina;",[["traed","trayd","pies"],["graig","grayg","roca"],["bryn","brin","colina"]]],
+["Ond bugeiliaid newydd sydd","ond bigéylyayd néuydh sidh","pero son nuevos los pastores",[["ond","ond","pero"],["newydd","néuydh","nuevos"]]],
+["Ar yr hen fynyddoedd hyn.","ar er jen venédhoydh jin","en estas viejas montañas.",[["hen","jen","viejas"],["fynyddoedd","venédhoydh","montañas"]]]],
+"q":[
+["¿Qué se queda?","Las montañas","Los pastores","El invierno"],
+["¿Quiénes son nuevos?","Los pastores","Las rocas","Los vientos"],
+["¿Qué flor crece?","La margarita","La rosa","El narciso"]]},
+
+{"a":"Ceiriog",
+"n":"Wedi oes dymestlog hir",
+"d":"Alun Mabon, 1862",
+"c":"Los últimos versos del mismo poema, los más citados. El pastor ha muerto, y la lengua no.",
+"v":[
+["Ar arferion Cymru gynt,","ar arvéryon kémri gint","En las costumbres de la vieja Gales",[["arferion","arvéryon","costumbres"],["Cymru","kémri","Gales"]]],
+["Newid ddaeth o rod i rod;","níuid dhayz o rod i rod","vino el cambio, vuelta tras vuelta;",[["newid","níuid","cambio"],["ddaeth","dhayz","vino"],["rod","rod","rueda"]]],
+["Mae cenedlaeth wedi mynd,","may kenédlayz uédi mind","una generación se ha ido",[["cenedlaeth","kenédlayz","generación"],["wedi mynd","uédi mind","se ha ido"]]],
+["A chenedlaeth wedi dod.","a jenédlayz uédi dod","y una generación ha venido.",[["wedi dod","uédi dod","ha venido"]]],
+["Wedi oes dymestlog hir,","uédi oys deméstlog jir","Tras una vida larga y tempestuosa,",[["oes","oys","vida, época"],["dymestlog","deméstlog","tempestuosa"],["hir","jir","larga"]]],
+["Alun Mabon mwy nid yw;","álin mábon muy nid iu","Alun Mabon ya no está;",[["mwy","muy","más, ya"],["nid yw","nid iu","no está"]]],
+["Ond mae'r heniaith yn y tir,","ond mayr jényayz en e tir","pero la vieja lengua está en la tierra",[["heniaith","jényayz","vieja lengua"],["tir","tir","tierra"]]],
+["A'r alawon hen yn fyw.","ar aláuon jen en viu","y las viejas melodías, vivas.",[["alawon","aláuon","melodías"],["fyw","viu","vivas"]]]],
+"q":[
+["¿Quién ya no está?","Alun Mabon","La lengua","La lluvia"],
+["¿Qué sigue vivo?","La lengua y las melodías","Los castillos","Las ovejas"]]}]}

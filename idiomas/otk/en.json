@@ -1,0 +1,607 @@
+{"niveles":[
+["The book of omens","Say whether something is good or bad, ask questions, the family, the herds, colours, counting and the sky of the steppe."],
+["The stones of the Orkhon","Khagans, battles, journeys and whole omens, until you can read a khagan's farewell to his brother."]],
+
+"lecciones":[
+{"n":"Good and bad",
+"w":[
+["good","ed-gü"],
+["bad","yah-blahk"],
+["it is/that","ol"],
+["there is","bahr"],
+["there is not/there is no","yok"],
+["thus/so","ahn-chah"]],
+"f":[
+["know (order)","bee-leeng"],
+["very","ah-nyïg"]],
+"p":[
+["It is good","ed-gü ol"],
+["It is bad","yah-blahk ol"],
+["Know it thus","ahn-chah bee-leeng"],
+["It is very good","ah-nyïg ed-gü ol"]],
+"g":["How the lessons are set out","Old Turkic is the oldest Turkic language known, an elder relative of Turkish, Uyghur and Kazakh. Here it is in its own letters, Köktürk, which are written from right to left. On the stones two dots separate the words; here there are spaces. Underneath you have the transcription and then how it sounds: ï is an ee said very far back; ö and ü, as in German; ng, as in sing. No certain “hello” has come down to us. These sentences are from the “Irk Bitig”, the book of omens, from the 9th century: each omen ends like this, “know it thus: it is good” or “it is bad”."]},
+
+{"n":"Questions",
+"w":[
+["who","kem"],
+["what","neh"],
+["where is","kah-nï"],
+["how","neh-chük"],
+["why","neh-lük"],
+["where to","kahn-chah"]],
+"f":[
+["I am to walk/I will walk","yoh-rï-yïn"],
+["I go/goes","bah-rïr"],
+["I","men"]],
+"p":[
+["How am I to walk?","neh-chük yoh-rï-yïn"],
+["Where am I going?","kahn-chah bah-rïr men"]],
+"g":["Nearly all with k or n","Many are still alive: in today's Turkish, kim is who; ne, what; hani, where is. There were no question marks. The first sentence is said by a fawn left without grass or water; the second, by a woman who has left home and regrets it."]},
+
+{"n":"I, you, we",
+"w":[
+["I (on the steles)","ben","In the “Irk Bitig” it is men."],
+["you","sen"],
+["we","beez"],
+["you all/you (polite)","seez"],
+["I myself","ö-züm"],
+["this","boo"]],
+"f":[
+["tiger","bahrs"],
+["brave","ahlp"],
+["so (as much as that)","ahn-tahg"]],
+"p":[
+["I am a tiger","bahrs men"],
+["I am so brave","ahn-tahg ahlp men"]],
+"g":["I am, with no verb","To say “I am” just put I behind: bars men, “tiger I”. That is how the animals speak in the “Irk Bitig”. This tiger yawns among the reeds and boasts of its courage."]},
+
+{"n":"How you are",
+"w":[
+["fortunate","koo-tloog"],
+["whole/complete","tü-kel"],
+["strong","kü-chlüg"],
+["happy","men-gee-leeg"],
+["virtuous/skilful","er-dem-leeg"],
+["hungry","ahch"]],
+"f":[
+["was left/became","bol-meesh"]],
+"p":[
+["I am so strong","ahn-tahg kü-chlüg men"],
+["I am happy","men-gee-leeg men"],
+["I am virtuous","er-dem-leeg men"],
+["It was left whole","tü-kel bol-meesh"]],
+"g":["With and without","The ending -lig or -lüg means “having”: küç, strength; küçlüg, strong. The opposite is -siz or -suz: ot, grass; otsuz, without grass. The one who was left whole, safe and sound, is a rich man whose sheep ran off and who met the wolf."]},
+
+{"n":"Word and people",
+"w":[
+["horse/name","aht","The two things are spelt the same."],
+["word","sahb"],
+["writing/book","bee-teeg"],
+["Turk/Turkic","türk"],
+["people (a nation)","boh-doon"],
+["law/custom","tö-rü"]],
+"f":[
+["saying","söz"],
+["bringing","el-tee"],
+["comes","keh-leer"]],
+"p":[
+["He comes bringing good saying and word","ed-gü söz sahb el-tee keh-leer"],
+["The Turkic people","türk boh-doon"]],
+"g":["The Köktürk","Türk appears here for the first time in a script of its own. The steles of the Orkhon, in Mongolia, are from the 8th century: in them Bilge Khagan, his brother Kül Tegin and the counsellor Tonyukuk speak to the people."]},
+
+{"n":"The family",
+"w":[
+["mother","ög"],
+["father","kahng"],
+["his son","oh-glï"],
+["daughter/girl","kïz"],
+["my younger brother","ee-neem"],
+["my elder brother/my uncle","eh-cheem"]],
+"f":[
+["his mother","ö-gee"],
+["his father","kahn-gee"],
+["rejoices","ö-gee-rer"],
+["is glad","seh-bee-nür"],
+["deer/game (animals)","kee-yeek"]],
+"p":[
+["His mother and his father rejoice, are glad","ö-gee kahn-gee ö-gee-rer seh-bee-nür"],
+["I am the son of a deer","kee-yeek oh-glï men"]],
+"g":["My, your, his","The owner is stuck on the end: kaŋ, father; kaŋım, my father; kaŋı, his father. They are the same endings as in today's Turkish. The first sentence is about a lost warrior whom a swan carries flying to his parents."]},
+
+{"n":"People",
+"w":[
+["man","er"],
+["person","kee-shee"],
+["rich","by"],
+["poor","chï-gahn"],
+["slave","kool"],
+["old woman","koort-gah"]],
+"f":[
+["was frightened","kork-meesh"],
+["went/went away","bahr-meesh"],
+["hunting","ahb-kah"]],
+"p":[
+["The person was frightened","kee-shee kork-meesh"],
+["A man went hunting","er ahb-kah bahr-meesh"]],
+"g":["They say that","The ending -miş tells something you haven't seen, that you have heard or that happens in a story: barmiş, “they say he went”. Today's Turkish uses it in exactly the same way. With -dı or -tı, on the other hand, you answer for what you say."]},
+
+{"n":"Eating and drinking",
+"w":[
+["food","ahsh"],
+["water","soob"],
+["grass/fire","ot"],
+["millet/grain","tah-rïg"],
+["vessel","ee-deesh"],
+["cup","ah-yahk"]],
+"f":[
+["ripened","beesh-dee"],
+["fresh/young","yahsh"],
+["sprouted","ün-dee"],
+["drinking","ee-chee-pen"]],
+"p":[
+["The millet ripened","tah-rïg beesh-dee"],
+["Fresh grass sprouted","yahsh ot ün-dee"],
+["Drinking water","soob ee-chee-pen"]],
+"g":["The good rain","The first two sentences are from a happy omen: a cloud passes, it rains on the people, the grain ripens, the grass sprouts and all goes well for herds and people. For a nomad family, you couldn't ask for more."]},
+
+{"n":"The herds",
+"w":[
+["sheep","koyn"],
+["camel","teh-beh"],
+["cow","een-gek"],
+["ox","ö-küz"],
+["foal","koo-loon"],
+["calf","boo-zah-goo"]],
+"f":[
+["fat","seh-meez"],
+["into the mud","tee-teeg-keh"],
+["fell","tüsh-meesh"]],
+"p":[
+["The camel fell into the mud","teh-beh tee-teeg-keh tüsh-meesh"],
+["A fat horse","seh-meez aht"]],
+"g":["Wealth on legs","A family's fortune was its herds: horses, sheep, camels and cows. In the “Irk Bitig” the birth of a young one is always a good sign, and an animal getting stuck or tired, a bad one. The camel that fell in the mud is eaten by a fox."]},
+
+{"n":"Wild animals",
+"w":[
+["wolf","bö-ree","The ancestor of the Köktürk: a she-wolf suckled the first one."],
+["falcon","toh-gahn"],
+["bird","koosh"],
+["fox","teel-kü"],
+["hare","tah-bïsh-gahn"],
+["snake","yï-lahn"]],
+"f":[
+["his army","sü-see"],
+["like","teg"],
+["was","er-meesh"],
+["his enemy","yah-gï-sï"]],
+"p":[
+["I am a falcon bird","toh-gahn koosh men"],
+["His army was like a wolf","sü-see bö-ree teg er-meesh"],
+["His enemy was like a sheep","yah-gï-sï koyn teg er-meesh"]],
+"g":["The wolf of the khagans","The Chinese told that the Köktürk descended from a boy and a she-wolf, and that their khagans bore a golden wolf's head on their banner. It is the one you see on the cover, and the wolf on the flag, which is modern, comes from there. On the stele of Kül Tegin, Bilge Khagan compares his father's army to wolves, and his enemies to sheep."]},
+
+{"n":"Colours",
+"w":[
+["white","ahk"],
+["black","kah-rah"],
+["red","kï-zïl"],
+["blue/sky blue","kök"],
+["green","yah-shïl"],
+["yellow","sah-rïg"]],
+"f":[
+["rock","kah-yah"],
+["my summer pasture","yy-lah-gïm"],
+["my winter pasture","kï-shlah-gïm"]],
+"p":[
+["The green rock, my summer pasture","yah-shïl kah-yah yy-lah-gïm"],
+["The red rock is my winter pasture","kï-zïl kah-yah kï-shlah-gïm ol"],
+["Black bird (the eagle)","kah-rah koosh"]],
+"g":["Blue Turks","Kök is blue and also the sky. Köktürk is usually translated as “Celestial Turks”. In the first two sentences it is an eagle speaking: like the nomads, it spends summer in one place and winter in another."]},
+
+{"n":"Counting",
+"w":[
+["one","beer"],
+["two","eh-kee"],
+["three","üch"],
+["four","tört"],
+["five","beesh"],
+["six","ahl-tï"]],
+"f":[
+["corners","boh-lïng"],
+["all","kop"],
+["enemy","yah-gï"],
+["ox (direct object)","ö-kü-züg"],
+["to a plough","boo-koor-sï-kah"],
+["yoked","köl-meesh"]],
+"p":[
+["The four corners were all enemy","tört boh-lïng kop yah-gï er-meesh"],
+["He yoked two oxen to one plough","eh-kee ö-kü-züg beer boo-koor-sï-kah köl-meesh"]],
+"g":["The four corners","The world had four sides and in the centre were the Turkic people. The sentence is from the beginning of the stele, when the first khagans had to fight all their neighbours. After a number there is no need for a plural: “two ox”. The omen is a bad one, because the oxen get stuck."]},
+
+{"n":"Counting more",
+"w":[
+["seven","yeh-tee"],
+["eight","seh-keez"],
+["nine","toh-kooz"],
+["ten","on"],
+["hundred","yüz"],
+["thousand","meeng"]],
+"f":[
+["shrub","tah-bïl-koo"],
+["became/there was","bol-tï"],
+["ten thousand","tü-men"]],
+"p":[
+["One shrub became a hundred","beer tah-bïl-koo yüz bol-tï"],
+["A hundred shrubs became a thousand","yüz tah-bïl-koo meeng bol-tï"],
+["A thousand shrubs became ten thousand","meeng tah-bïl-koo tü-men bol-tï"]],
+"g":["From one to ten thousand","It is a whole omen, and a very good one: it promises profit. Tümen, ten thousand, was also the largest unit in the armies of the steppe. The Mongols went on using it, and hence the word “tumen”."]},
+
+{"n":"The earth",
+"w":[
+["earth/land","yeer"],
+["mountain","tahg"],
+["mountain forest","yïsh"],
+["tree/wood","ï-gahch"],
+["lake","köl"],
+["river","ö-güz"]],
+"f":[
+["above/on","ü-zeh"],
+["sky/God","teng-ree"],
+["below","ah-srah"],
+["brown","yah-gïz"]],
+"p":[
+["Above, the blue sky","ü-zeh kök teng-ree"],
+["Below, the brown earth","ah-srah yah-gïz yeer"]],
+"g":["The beginning of the world","This is how the story starts on the stele of Kül Tegin: “When above the blue sky was made and below the brown earth, between the two were made the children of men. And over the children of men sat my ancestors, Bumin Khagan and Istemi Khagan”."]},
+
+{"n":"What the weather is like",
+"w":[
+["sun/day","kün"],
+["cloud","boo-lït"],
+["mist/fog","too-mahn"],
+["dust","toz"],
+["light","yah-rook"],
+["dawn","tahng"]],
+"f":[
+["rose","toor-dï"],
+["walked/passed","yoh-rï-dï"],
+["grey","boz"]],
+"p":[
+["Above, the mist rose","ü-zeh too-mahn toor-dï"],
+["Below, the dust rose","ah-srah toz toor-dï"],
+["A grey cloud passed","boz boo-lït yoh-rï-dï"],
+["A black cloud passed","kah-rah boo-lït yoh-rï-dï"]],
+"g":["Above and below","Omens and steles like to say things in pairs: above and below, grey and black, by day and by night. In the mist and dust the birds' young, the deer's young and people's children get lost; in the third year, by the grace of heaven, they are all found safe."]},
+
+{"n":"When",
+"w":[
+["night","tün"],
+["by day","kün-tüz"],
+["in the morning","yah-rïn"],
+["in the evening","kee-cheh"],
+["now","ahm-tï"],
+["year","yïl"]],
+"f":[
+["I did not sleep","oo-dï-mah-dïm"],
+["I did not sit down","oh-loor-mah-dïm"]],
+"p":[
+["By night I did not sleep","tün oo-dï-mah-dïm"],
+["By day I did not sit down","kün-tüz oh-loor-mah-dïm"]],
+"g":["A khagan's work","“For the Turkic people, by night I did not sleep and by day I did not sit down”: that is how Bilge Khagan sums up his first years on the throne, when the people had neither food nor clothes."]},
+
+{"n":"The camp",
+"w":[
+["tent/house","eb","The felt tent, the yurt."],
+["royal camp","or-doo","Horde comes from here."],
+["camping place","yoort","Yurt comes from here. In today's Turkish it means homeland."],
+["throne","ör-geen"],
+["felt","kee-deez","Pressed wool: tents are covered with it."],
+["shrine","bahrk","The building put up next to the stele."]],
+"f":[
+["big","oo-loog"],
+["burnt down","ör-ten-meesh"],
+["made","yahp-meesh"]],
+"p":[
+["A big tent burnt down","oo-loog eb ör-ten-meesh"],
+["He made a royal camp","or-doo yahp-meesh"]],
+"g":["From ordu to horde","The khagan's camp was called ordu. In today's Turkish it is “army”; it is in the name of Urdu, the language of the camp; and in English, by way of Russian and Polish, it became horde."]},
+
+{"n":"The body",
+"w":[
+["my head","bah-shïm"],
+["my eye/my eyes","kö-züm"],
+["its mouth/his mouth","ahg-zï"],
+["its belly/his belly","kahr-nï"],
+["hand","eh-leeg"],
+["heart/spirit","kön-gül"]],
+"f":[
+["that see","kö-rür"],
+["that do not see","kör-mez"],
+["hard","kah-tïg"]],
+"p":[
+["My eyes that see, like ones that do not see","kö-rür kö-züm kör-mez teg"],
+["Its mouth became hard","ahg-zï kah-tïg bol-tï"]],
+"g":["My eyes that see","The first sentence is among the most moving on the steles. Kül Tegin has died, and his brother says: “My eyes, that see, were as if they did not see; my mind, that knows, as if it did not know”. The second is about the fat horse: it pulls so hard that its owner can't hold it."]},
+
+{"n":"Knowing and hearing",
+"w":[
+["knowledge","bee-leeg"],
+["wise","beel-geh"],
+["omen","ïrk"],
+["his fame","kü-see"],
+["lie","ee-geed"],
+["spoke/said","eye-dï"]],
+"f":[
+["heard","eh-sheed-tee"],
+["knew/learnt","beel-tee"],
+["my knowledge","bee-lee-geem"],
+["that does not know","beel-mez"],
+["became (I saw it)","bol-dï"]],
+"p":[
+["Above, the sky heard","ü-zeh teng-ree eh-sheed-tee"],
+["Below, the person knew","ah-srah kee-shee beel-tee"],
+["My knowledge became like one that does not know","bee-lee-geem beel-mez teg bol-dï"]],
+"g":["The sky hears","In the omen, the slave speaks to his master and the raven prays to the sky, and both are heard. Bilge is “wise”, and it was also a title: Bilge Khagan, the wise khagan."]},
+
+{"n":"Riches",
+"w":[
+["gold","ahl-toon"],
+["silver","kü-müsh"],
+["silk","koo-ty"],
+["treasure","ah-gï"],
+["few/little","ahz"],
+["many/much","ö-küsh"]],
+"f":[
+["gives/they give","bee-rür"],
+["the people (direct object)","boh-doo-noog"],
+["I made","kïl-tïm"]],
+"p":[
+["Gold and silver","ahl-toon kü-müsh"],
+["So they give","ahn-chah bee-rür"],
+["The few people I made many","ahz boh-doo-noog ö-küsh kïl-tïm"]],
+"g":["Sweet words","On his stele Bilge Khagan warns his people against the Chinese court: it gives gold, silver and silk without measure; its words are sweet and its gifts, soft. With them it draws far-off peoples near, and whoever comes too close fares badly."]},
+
+{"n":"Heaven and fortune",
+"w":[
+["fortune/grace","koot"],
+["Umay","oo-my","The goddess who protects mothers and children."],
+["sacred","ï-dook"],
+["road","yol"],
+["time/moment","öd"],
+["death","ö-lüm"]],
+"f":[
+["many-coloured","ah-lah"],
+["with a horse","ah-tlïg"],
+["asked for","kol-meesh"],
+["gave","beer-meesh"]],
+"p":[
+["I am the god of the road, with a many-coloured horse","ah-lah ah-tlïg yol teng-ree men"],
+["He asked for fortune","koot kol-meesh"],
+["He gave fortune","koot beer-meesh"]],
+"g":["Tengri","Teŋri is the sky and is God. On the steles it is he who gives the throne, strength and kut, the grace that makes a khagan. The second omen speaks of another: the god of roads, who rides morning and evening on his piebald horse and says to a frightened man: “Fear not, I will give you fortune”."]},
+
+{"n":"The khagan",
+"w":[
+["khagan/emperor","kah-gahn"],
+["khatun/empress","kah-toon"],
+["lord/noble","beg"],
+["empire/state","eel"],
+["minister","bwee-rook"],
+["prince","shahd"]],
+"f":[
+["Ötüken (the sacred mountain)","ö-tü-ken"],
+["if he sits","oh-loor-sahr"],
+["in the empire","eel-teh"],
+["sorrow","boong"]],
+"p":[
+["He was a wise khagan","beel-geh kah-gahn er-meesh"],
+["He was a brave khagan","ahlp kah-gahn er-meesh"],
+["If the Turkic khagan sits in the forest of Ötüken","türk kah-gahn ö-tü-ken yïsh oh-loor-sahr"],
+["In the empire there is no sorrow","eel-teh boong yok"]],
+"g":["The forest of Ötüken","Ötüken, in the Khangai mountains of Mongolia, was the centre of the Köktürk world. The last two sentences are really one: as long as the khagan rules from there, all will be well. First there was a great khaganate, from 552, and then a second, that of the steles, from 682 to 744."]},
+
+{"n":"War",
+"w":[
+["army","sü"],
+["battle","sün-güsh"],
+["spear","sün-güg"],
+["arrow","ok"],
+["sword","kï-lïch"],
+["blood/khan","kahn","Also “khan”, king: they are spelt the same."]],
+"f":[
+["to the army","sü-keh"],
+["the enemy (direct object)","yah-gïg"],
+["speared","sahnch-meesh"],
+["your blood","kah-nïng","Here the final ŋ is written with the letter for g."],
+["like water","soob-chah"],
+["ran","yü-gür-tee"]],
+"p":[
+["The khan went to the army","kahn sü-keh bahr-meesh"],
+["He speared the enemy","yah-gïg sahnch-meesh"],
+["Your blood ran like water","kah-nïng soob-chah yü-gür-tee"]],
+"g":["Your blood ran like water","The last sentence is a reproach by Bilge Khagan to his people, for having gone far away without obeying: “Your blood ran like water, your bones were left piled up like a mountain”. With -ça you say “like”."]},
+
+{"n":"What happened",
+"w":[
+["went away (I saw it)","bahr-dï"],
+["came","kel-tee"],
+["sat down","oh-loor-tï"],
+["died","öl-tee"],
+["gave (I saw it)","beer-tee"],
+["saw","kör-tee"]],
+"f":[
+["flying","oo-chah"],
+["again","yah-nah"],
+["came (they say)","kel-meesh"]],
+"p":[
+["My elder brother, the khagan, went away flying","eh-cheem kah-gahn oo-chah bahr-dï"],
+["He came again","yah-nah kel-meesh"]],
+"g":["He went away flying","Of a khagan people didn't say that he had died, but that he had gone away flying: uça bardı. The soul was a bird. Here the ending is -dı, not -miş, because the speaker lived through it."]},
+
+{"n":"Clothes and hunger",
+"w":[
+["clothes","ton"],
+["clothed/with clothes","ton-lïg"],
+["without clothes","ton-sooz"],
+["without food","ahsh-sïz"],
+["naked","yah-lïng"],
+["on foot","yah-dah-gïn"]],
+"f":[
+["within","ee-chreh"],
+["without (outside)","tah-shrah"],
+["I turned into/I made into","kïl-dïm"]],
+"p":[
+["Within, without food","ee-chreh ahsh-sïz"],
+["Outside, without clothes","tah-shrah ton-sooz"],
+["The poor people I made rich","chï-gahn boh-doo-noog by kïl-dïm"]],
+"g":["A people without food or clothes","This is how Bilge Khagan says he found his people on coming to the throne: “within, without food; outside, without clothes”. And this is how he tells what he did: the naked people he clothed, and the poor he made rich."]},
+
+{"n":"The journey",
+"w":[
+["eastwards/forwards","eel-geh-rü"],
+["westwards/backwards","koo-rï-gah-roo"],
+["northwards","yï-rï-gah-roo"],
+["southwards","bee-ree-geh-rü"],
+["China/the Chinese","tahb-gahch"],
+["near","yah-gook"]],
+"f":[
+["his road","yoh-lï"],
+["went well for him","yah-rah-meesh"],
+["to where … rises","tog-sï-kah"]],
+"p":[
+["His road went well for him","yoh-lï yah-rah-meesh"],
+["Eastwards, to where the sun rises","eel-geh-rü kün tog-sï-kah"]],
+"g":["Facing the sun","The Köktürk took their bearings by looking at the sunrise. That is why east is “forwards”, and the royal tent had its door on that side. The empire reached from Manchuria to the Iron Gates, south of Samarkand."]},
+
+{"n":"The crane and the trap",
+"w":[
+["crane","toor-nyah"],
+["trap","too-zahk"],
+["red deer","sï-goon"],
+["swan","koo-goo"],
+["camel bull","boo-grah"],
+["old","kah-rï"]],
+"f":[
+["on its perch","tüsh-neh-keen-geh"],
+["settled","kon-meesh"],
+["in the trap","too-zahk-kah"],
+["was caught","ee-leen-meesh"],
+["unable","oo-mah-tïn"],
+["sits","oh-loo-roor"]],
+"p":[
+["The crane bird settled on its perch","toor-nyah koosh tüsh-neh-keen-geh kon-meesh"],
+["It was caught in the trap","too-zahk-kah ee-leen-meesh"],
+["Unable to fly, it sits","oo-chah oo-mah-tïn oh-loo-roor"]],
+"g":["A whole omen","It is number 61, and you can now read nearly all of it. It ends: ança biliŋler, yablak ol, “know it thus: it is bad”. To use the book you threw a four-sided die three times, and each combination had its omen."]},
+
+{"n":"Eternal stones",
+"w":[
+["stone","tahsh"],
+["eternal","beng-gü"],
+["needful/missing","ker-gek"],
+["his dead","ö-lü-gee"],
+["his name/his horse","ah-tï"],
+["I wrote","bee-tee-deem"]],
+"f":[
+["Kül Tegin (Bilge Khagan's brother)","kül-tee-geen"],
+["I thought with sorrow","sah-kïn-dïm"],
+["in order to die","öl-geh-lee"],
+["was created","tö-rü-meesh"]],
+"p":[
+["My younger brother, Kül Tegin, was missing (he died)","ee-neem kül-tee-geen ker-gek bol-dï"],
+["I myself thought with sorrow","ö-züm sah-kïn-dïm"],
+["The son of man was created, every one, in order to die","kee-shee oh-glï kop öl-geh-lee tö-rü-meesh"],
+["Eternal stone","beng-gü tahsh"]],
+"g":["For you to read","Bilge Khagan had his brother's stele raised in the year 732, by the river Orkhon: “I had an eternal stone carved. Look at it and know”. Centuries later nobody understood it, until in 1893 the Dane Vilhelm Thomsen deciphered the letters. The first word he read was teŋri. You have reached the end of A1."]}],
+
+"alfabeto":{"texto":"The Köktürk script is the oldest Turkic writing. It is written from right to left, with the letters unjoined and two dots between one word and the next. As it was carved in stone and wood, nearly everything is straight strokes. It has two secrets. One: vowels are often left out. The other: many consonants have two letters, one for words with a, ı, o, u and another for those with e, i, ö, ü. It looks like Viking runes only because both were carved; they aren't related. The name of each letter tells you the vowel it asks for: ab and eb are the two b's. Tap a letter to see an example.",
+"letras":[
+["","a","The first vowel: it stands for a and for e, and is hardly written except at the end. In the middle of a word it is left out and you put it in."],
+["","i","The i, and also ı, said very far back. A stroke with a hook."],
+["","o, u","O and u, with the same letter."],
+["","ö, ü","E and ee with rounded lips, as in German."],
+["","b","The b of words with a, ı, o, u."],
+["","b","The b of words with e, i, ö, ü. It looks like a tent, and eb is “tent”."],
+["","d","The d of words with a, ı, o, u."],
+["","d","The d of words with e, i, ö, ü. An X."],
+["","g","A g in the throat, for a, ı, o, u."],
+["","g","The g in get, for e, i, ö, ü."],
+["","l","The l of a, ı, o, u."],
+["","l","The l of e, i, ö, ü."],
+["","n","The n of a, ı, o, u. A bracket."],
+["","n","The n of e, i, ö, ü."],
+["","r","The r of a, ı, o, u."],
+["","r","The r of e, i, ö, ü. It looks like a person, and er is “man”."],
+["","s","The s of a, ı, o, u."],
+["","s","The s of e, i, ö, ü. A single stroke."],
+["","t","The t of a, ı, o, u."],
+["","t","The t of e, i, ö, ü."],
+["","y","The y of a, ı, o, u."],
+["","y","The y of e, i, ö, ü."],
+["","k","A k very far back, for a and ı."],
+["","k","The k that goes with ı."],
+["","k","The k that goes with o and u. It is shaped like an arrow, and ok is “arrow”."],
+["","k","The ordinary k, for e, i."],
+["","k","The k that goes with ö and ü."],
+["","m","The m, one for all the vowels."],
+["","p","The p."],
+["","ch","The ch in church."],
+["","z","It buzzes, as in zoo."],
+["","z","Another z, that of the Orkhon steles."],
+["","sh","The sh in show. In many words it is written with the letter for s."],
+["","ng","The ng in sing, a single sound."],
+["","ny","The ny in canyon."],
+["","nch","Two sounds in one letter."],
+["","nt","Two sounds in one letter."],
+["","lt","Two sounds in one letter."],
+["","ot","A whole syllable."]],
+"grupos":[
+"Four vowels for eight sounds. They are often left out: 𐱅𐰭𐰼𐰃 is t-ng-r-i, teŋri.",
+"The pairs begin: the same consonant has two letters. The first goes with a, ı, o, u; the second, with e, i, ö, ü. That way the consonant tells you which vowel is missing.",
+"More pairs: l, n and r.",
+"The last pairs: s, t and y.",
+"Five k's. The letter already tells you the vowel beside it.",
+"The ones with no pair: they do for all the vowels. The z appears in two shapes.",
+"Double letters: each one stands for two sounds."],
+"ejemplos":[],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Turkic",
+"Old Turkic"
+],
+"hablantes": "Nobody for some thousand years",
+"detalle": "It is the oldest written Turkic language. Köktürk or Göktürk, “Celestial Turk”, is the name for that of the 8th-century steles. It isn't the direct grandmother of the Turkish of Turkey but an elder relative, though many words are still almost the same: at, horse; kara, black; altun, gold.",
+"historia": [
+"In the year 552 Bumin founded the first Turkic khaganate, which within a few decades reached from Manchuria to the Aral Sea. It split in two and fell under China. In 682 the eastern Turks rose up and founded the second, which lasted until 744, when the Uyghurs replaced them.",
+"In the Orkhon valley the steles of Tonyukuk, Kül Tegin and Bilge Khagan remain, on which the khagans themselves speak to their people. They are the first long texts in a Turkic language. The Dane Vilhelm Thomsen deciphered the letters in 1893.",
+"The Köktürk script was used until the 10th century, also in manuscripts such as the “Irk Bitig”, the book of omens, and then it was forgotten. The Orkhon valley has been a World Heritage Site since 2004."
+],
+"fuentes": [
+[
+"Wikipedia: Old Turkic",
+"https://en.wikipedia.org/wiki/Old_Turkic"
+],
+[
+"Wikipedia: Orkhon inscriptions",
+"https://en.wikipedia.org/wiki/Orkhon_inscriptions"
+],
+[
+"Wikipedia: Irk Bitig",
+"https://en.wikipedia.org/wiki/Irk_Bitig"
+],
+[
+"Unesco: Paisaje cultural del valle del Orjón",
+"https://whc.unesco.org/es/list/1081"
+],
+[
+"Unesco: Orkhon Valley Cultural Landscape",
+"https://whc.unesco.org/en/list/1081"
+]
+]
+},
+
+"arte":"The steppe of Mongolia at dawn: a stone stele with Köktürk letters on a tortoise, two yurts, two statues of warriors, a banner with a golden wolf's head and riders on the horizon. Underneath it says türk bodun, the Turkic people",
+
+"creditos":"# Sources of the Old Turkic (Köktürk) course\n\nVariety: the Old Turkic written in Köktürk letters, 8th and 9th centuries. Two sources, and no made-up sentences:\n\n- The Orkhon steles, in Mongolia: Kül Tegin (KT, year 732), Bilge Khagan (BK, 735) and Tonyukuk (T, around 716-725). The letter after the abbreviation is the side of the stone (D east, G south, K north, B west, from the Turkish) and the number, the line.\n- The “Irk Bitig” (IB), a 9th-century book of omens found at Dunhuang, now in the British Library, Or.8212/161. The number is that of the omen.\n\nThe texts in signs and their transcription are those of Wikisource: [Kül Tigin](https://tr.wikisource.org/wiki/K%C3%BCl_Tigin_Yaz%C4%B1t%C4%B1) and the other steles in the Turkish edition, and [Irk Bitig](https://wikisource.org/wiki/%F0%90%B0%83%F0%90%B0%BA%F0%90%B0%B4_%F0%90%B0%8B%F0%90%B0%83%F0%90%B1%85%F0%90%B0%83%F0%90%B0%8F). They are texts in the public domain; the Wikisource edition, CC BY-SA. The meanings have been checked in [Wiktionary](https://en.wiktionary.org/wiki/Category:Old_Turkic_lemmas) (CC BY-SA 4.0). bitig.kz has not been used because its security certificate had expired.\n\nTranscription: in Turkish spelling (ş, ç, ı), plus ŋ and ñ. The pronunciation guide is approximate: it is a dead language and its sound is deduced.\n\nSpelling: Old Turkic wrote the same word in several ways. Here each word always has the same one, taken from the texts, so that the sentence matches the card. That is why the odd sentence changes a letter with respect to its line. In the “Irk Bitig” the front r has a shape like ş, and Wikisource encodes it as ş; here it goes as r (𐰼). Between words there are spaces instead of the two dots of the original.\n\nSix basic forms (idiş, öküz, kidiz, köŋül, kılıç, tuzak) only appear in the texts with endings; they have been written by removing them. The reading “kanıŋ”, your blood, corrects Wikisource's (“kanın”) because the stone has a g. “Kül Tegin” is also read “Köl Tigin”.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. Translations, grammar and history notes were written for the course. Nobody who knows Old Turkic has reviewed them.\n\nFlag: redrawn as a vector after an image by an unknown author. It is modern: a green wolf on turquoise and the word “türk” in Köktürk letters. The Chinese chronicles tell that the khagans bore a banner with a golden wolf's head, the one on the cover, but none survives. Cover and border: drawn for the app; the horned animal is the ibex tamga that the steles bear.\n=etiquetas\n\n## Good and bad\n- edgü ol — It is good (IB 2)\n- yablak ol — It is bad (IB 6)\n- ança biliŋ — Know it thus (IB 11)\n- añıg edgü ol — It is very good (IB 11)\n\n## Questions\n- neçük yorıyın — How am I to walk? (IB 45)\n- kança barır men — Where am I going? (IB 42)\n\n## I, you, we\n- bars men — I am a tiger (IB 10)\n- antag alp men — I am so brave (IB 10)\n\n## How you are\n- antag küçlüg men — I am so strong (IB 20)\n- meŋilig men — I am happy (IB 62)\n- erdemlig men — I am virtuous (IB 10)\n- tükel bolmiş — It was left whole (IB 27)\n\n## Word and people\n- edgü söz sab elti kelir — He comes bringing good saying and word (IB 7)\n- türk bodun — The Turkic people (KT G6)\n\n## The family\n- ögi kaŋi ögirer sebinür — His mother and his father rejoice, are glad (IB 35)\n- kiyik oglı men — I am the son of a deer (IB 45)\n\n## People\n- kişi korkmiş — The person was frightened (IB 2)\n- er abka barmiş — A man went hunting (IB 12)\n\n## Eating and drinking\n- tarıg bişdi — The millet ripened (IB 53)\n- yaş ot ündi — Fresh grass sprouted (IB 53)\n- sub içipen — Drinking water (IB 17)\n\n## The herds\n- tebe titigke tüşmiş — The camel fell into the mud (IB 46)\n- semiz at — A fat horse (IB 65)\n\n## Wild animals\n- togan kuş men — I am a falcon bird (IB 64)\n- süsi böri teg ermiş — His army was like a wolf (KT D12)\n- yagısı koyn teg ermiş — His enemy was like a sheep (KT D12)\n\n## Colours\n- yaşıl kaya yaylagım — The green rock, my summer pasture (IB 51)\n- kızıl kaya kışlagım ol — The red rock is my winter pasture (IB 51)\n- kara kuş — Black bird (the eagle) (IB 43)\n\n## Counting\n- tört bolıŋ kop yagı ermiş — The four corners were all enemy (KT D2)\n- eki öküzüg bir bukursıka kölmiş — He yoked two oxen to one plough (IB 25)\n\n## Counting more\n- bir tabılku yüz boltı — One shrub became a hundred (IB 32)\n- yüz tabılku miŋ boltı — A hundred shrubs became a thousand (IB 32)\n- miŋ tabılku tümen boltı — A thousand shrubs became ten thousand (IB 32)\n\n## The earth\n- üze kök teŋri — Above, the blue sky (KT D1)\n- asra yagız yir — Below, the brown earth (KT D1)\n\n## What the weather is like\n- üze tuman turdı — Above, the mist rose (IB 15)\n- asra toz turdı — Below, the dust rose (IB 15)\n- boz bulıt yorıdı — A grey cloud passed (IB 53)\n- kara bulıt yorıdı — A black cloud passed (IB 53)\n\n## When\n- tün udımadım — By night I did not sleep (KT D27)\n- küntüz olurmadım — By day I did not sit down (KT D27)\n\n## The camp\n- ulug eb örtenmiş — A big tent burnt down (IB 9)\n- ordu yapmiş — He made a royal camp (IB 28)\n\n## The body\n- körür közüm körmez teg — My eyes that see, like ones that do not see (KT K10)\n- agzı katıg boltı — Its mouth became hard (IB 65)\n\n## Knowing and hearing\n- üze teŋri eşidti — Above, the sky heard (IB 54)\n- asra kişi bilti — Below, the person knew (IB 54)\n- biligim bilmez teg boldı — My knowledge became like one that does not know (KT K10)\n\n## Riches\n- altun kümüş — Gold and silver (KT G5)\n- ança birür — So they give (KT G5)\n- az bodunug öküş kıltım — The few people I made many (KT D29)\n\n## Heaven and fortune\n- ala atlıg yol teŋri men — I am the god of the road, with a many-coloured horse (IB 2)\n- kut kolmiş — He asked for fortune (IB 47)\n- kut birmiş — He gave fortune (IB 47)\n\n## The khagan\n- bilge kagan ermiş — He was a wise khagan (KT D3)\n- alp kagan ermiş — He was a brave khagan (KT D3)\n- türk kagan ötüken yış olursar — If the Turkic khagan sits in the forest of Ötüken (KT G3)\n- ilte buŋ yok — In the empire there is no sorrow (KT G3)\n\n## War\n- kan süke barmiş — The khan went to the army (IB 34)\n- yagıg sançmiş — He speared the enemy (IB 34)\n- kanıŋ subça yügürti — Your blood ran like water (KT D24)\n\n## What happened\n- eçim kagan uça bardı — My elder brother, the khagan, went away flying (KT D24)\n- yana kelmiş — He came again (IB 42)\n\n## Clothes and hunger\n- içre aşsız — Within, without food (KT D26)\n- taşra tonsuz — Outside, without clothes (KT D26)\n- çıgañ bodunug bay kıldım — The poor people I made rich (KT D29)\n\n## The journey\n- yolı yaramiş — His road went well for him (IB 30)\n- ilgerü kün togsıka — Eastwards, to where the sun rises (KT G2)\n\n## The crane and the trap\n- turnya kuş tüşnekiŋe konmiş — The crane bird settled on its perch (IB 61)\n- tuzakka ilinmiş — It was caught in the trap (IB 61)\n- uça umatın olurur — Unable to fly, it sits (IB 61)\n\n## Eternal stones\n- inim kültigin kergek boldı — My younger brother, Kül Tegin, was missing (he died) (KT K10)\n- özüm sakındım — I myself thought with sorrow (KT K10)\n- kişi oglı kop ölgeli törümiş — The son of man was created, every one, in order to die (KT K10)\n- beŋgü taş — Eternal stone (KT G11)\n"}

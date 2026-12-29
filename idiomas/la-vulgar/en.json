@@ -1,0 +1,650 @@
+{"niveles":[
+["First steps","Say hello, ask questions, talk about your family, your home and the weather, and watch the words of Spanish, French and Italian being born."],
+["The kingdom of Toledo","Weapons, faith, clothes, verbs and the sea, and reading proverbs and sentences from Petronius, Egeria and Isidore of Seville."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello","AH-veh"],
+["goodbye","VAH-leh","It means “be in good health”."],
+["thanks","GRAH-tsyahs","To give thanks is gratias agere."],
+["yes/so","seek","At first it was “so”. To say yes people repeated the verb or said sic."],
+["no/not","non"],
+["well","BEH-neh"]],
+"f":[
+["Gaius (calling him)","gy"],
+["and","et"],
+["as he says/saying","DEE-tsens"],
+["went away","dees-TSEH-set"],
+["giving","ah-YEN-tes"],
+["to God","DEH-oh"]],
+"p":[
+["Hello, Gaius","AH-veh gy"],
+["And saying goodbye, he went away","et VAH-leh DEE-tsens dees-TSEH-set"],
+["Giving thanks to God","GRAH-tsyahs ah-YEN-tes DEH-oh"]],
+"g":["How the lessons are set out","Vulgar Latin is what ordinary people spoke, and hardly anyone wrote it on purpose. We know it from letters, novels, travellers, monks and teachers who noted down “mistakes”. The sentences here are from those texts, and underneath is more or less how someone in Visigothic Hispania would have read them around the year 600, with the stressed syllable in capitals. È and ò are open vowels, r is rolled, and ts is a t and an s together."]},
+
+{"n":"Questions",
+"w":[
+["who","kes"],
+["what","ked"],
+["where","OH-veh","Hence French où and Italian dove."],
+["where from","ON-deh","From unde, and later de unde, comes Spanish donde."],
+["how","KOH-moh-doh","In inscriptions it is already shortened: quomo. Hence Italian come and French comme."],
+["when","KWAHN-doh"]],
+"f":[
+["you (also this way)","too"],
+["you know","EES-tses"],
+["is","est"],
+["father","PAH-ter"],
+["this","eek"],
+["young man","YOH-veh-nes"]],
+"p":[
+["And how do you know it (where from)?","et too ON-deh EES-tses"],
+["And where is the father?","et OH-veh est PAH-ter"],
+["Who is this young man?","kes est eek YOH-veh-nes"]],
+"g":["Asking","There were no question marks. The you form ends in -s and the he form in -t: scis, you know; est, he is. That final -t was still being written in Hispania centuries later. The three sentences are from the “Story of Apollonius, King of Tyre”, the most widely read adventure novel of its time."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","EH-goh","In the 6th century it already appears written eo."],
+["you","too"],
+["he","el-leh","It meant “that one”. From ille and illa come French le and la, Spanish el and la, Italian il and la."],
+["she","el-lah"],
+["we","nos","Spanish stuck an “others” on it much later: nosotros."],
+["you (plural)/you all","vos","Also for one person, to show respect."]],
+"f":[
+["then/so","EHR-goh"],
+["from Tyre","TEE-ryos"],
+["you are/are","es"],
+["human beings/men","AW-meh-nes"],
+["we are","SOH-mos"]],
+"p":[
+["Then you are from Tyre","EHR-goh too TEE-ryos es"],
+["And we are human beings","et nos AW-meh-nes SOH-mos"]],
+"g":["From “that man” to “the man”","Classical Latin had no word for “the”. People began to put ille or ipse, “that” and “the very same”, before or after nouns. Egeria writes montes illi, and there “the mountains” is being born. The verb to be: so, es, est, somos, estes, son."]},
+
+{"n":"How you feel",
+"w":[
+["happy","LEH-tos"],
+["sad","TREES-tos","“tristis, not tristus”, corrected the teacher of the Appendix Probi. People said tristus."],
+["tired","LAH-sos","Lassitude comes from here."],
+["healthy/sane","SAH-nos"],
+["ill/infirm","en-FEER-mos"],
+["strong","FAWR-tes"]],
+"f":[
+["brother","FRAH-ter"],
+["his/of him","EH-yos"],
+["was","FOH-et"],
+["rejoices","GOW-det"],
+["king","res"]],
+"p":[
+["His brother was strong","FRAH-ter EH-yos FAWR-tes FOH-et"],
+["The king rejoices","GOW-det res"]],
+"g":["The Appendix Probi","It is a list of 227 corrections, of the kind “say this, not that”, copied around the year 700. The teacher wanted to save good Latin and, without meaning to, left us a record of how people spoke: speclum, oclus, oricla. It will turn up many times in the notes of this course."]},
+
+{"n":"Name and language",
+"w":[
+["name","NOH-men"],
+["language/tongue","LEH-ngwah"],
+["word","pah-RAH-voh-lah","It was “comparison”, as in the parables of the Gospel. Hence Spanish palabra, French parole, and English parole and palaver."],
+["speak/to speak","fah-voh-LAH-reh","It was to tell fables. With the f lost, Spanish hablar."],
+["friend","ah-MEE-kos"],
+["saying/verb","VEHR-voh"]],
+"f":[
+["however","TAH-men"],
+["of a bad (kind)/bad","MAH-leh"],
+["of tongue","LEH-ngweh"],
+["but","sed"],
+["tell (order)","NAH-rrah"],
+["to me","mee"]],
+"p":[
+["However, she has a bad tongue","est TAH-men MAH-leh LEH-ngweh"],
+["But you, tell me","sed NAH-rrah too mee"]],
+"g":["The cases get lost","In Classical Latin each word changed according to its part: amicus, amici, amico, amicum. In speech the endings already sounded almost the same, and prepositions sorted it out: de, ad, cum. In the end a single form was left, the one from amicum: Spanish amigo, Italian amico, French ami."]},
+
+{"n":"The family",
+"w":[
+["father","PAH-ter"],
+["mother","MAH-ter"],
+["brother","FRAH-ter","In Hispania people said frater germanus, true brother. From germanus comes Spanish hermano, and English germane."],
+["sister","SOH-ror"],
+["son","FEE-lyos"],
+["daughter","FEE-lyah"]],
+"f":[
+["aunt (father's sister)","AH-meh-tah"],
+["of the father","PAH-tres"],
+["that one/he","es"],
+["had","AH-vwet"],
+["one (feminine)","OO-nah"],
+["daughter (direct object)","FEE-lyah"]],
+"p":[
+["The aunt is the father's sister","AH-meh-tah est SOH-ror PAH-tres"],
+["He had one daughter","es AH-vwet OO-nah FEE-lyah"]],
+"g":["Aunt and uncle","Isidore of Seville tells apart amita, the father's sister, from matertera, the mother's. English aunt comes from amita. In Hispania two other words won, thius and thia, which came from Greek: Spanish tío and tía. Isidore knew them too."]},
+
+{"n":"People",
+"w":[
+["man/human being","AW-moh","In speech, homine. In the plural, homines."],
+["woman","moh-LYEHR"],
+["child","EN-fahs","“One who does not speak”. Infant comes from here, and so does infantry."],
+["girl","poh-EHL-lah","“puella, not poella”, says the Appendix."],
+["king","res"],
+["people","PAW-poh-los"]],
+"f":[
+["among","EN-ter"],
+["I am","son"],
+["pray (they)","OH-rahnt"],
+["all/everyone","AWM-nes"]],
+"p":[
+["I am a man among men","AW-moh EN-ter AW-meh-nes son"],
+["And so they all pray","et seek OH-rahnt AWM-nes"]],
+"g":["The freedmen speak","Many sentences are from “Trimalchio's Dinner”, by Petronius, from the 1st century. It makes fun of former slaves who have become rich, and to do so it imitates how they talk: it is the best recording we have of the Latin of the street."]},
+
+{"n":"Eating",
+"w":[
+["bread","PAH-nes"],
+["meat","KAHR-nes","This is how the doctor Anthimus writes it. In Classical Latin, caro."],
+["fish","PEES-tses"],
+["cheese","KAH-syos"],
+["eggs","AW-vah"],
+["honey","mel"]],
+"f":[
+["of pheasant","fah-syah-NEE-nah"],
+["good (plural)","BAW-nah"],
+["are/there are","sont"],
+["in","en"],
+["dip/to dip","en-TEH-nyeh-reh"],
+["good (in general)","BAW-noh"]],
+"p":[
+["Pheasant eggs are good","fah-syah-NEE-nah AW-vah BAW-nah sont"],
+["To dip in honey is good","en mel en-TEH-nyeh-reh BAW-noh est"]],
+"g":["A doctor's letter","Anthimus was a Greek doctor who around the year 520 wrote a Frankish king a letter about what to eat. He knew no school Latin, only that of the street, and that is how he wrote. That is why he puts carnis and not caro. He thought pheasant eggs were good, but hen's eggs better."]},
+
+{"n":"Drinking",
+"w":[
+["water","AHK-kwah","“aqua, not acqua”, says the Appendix."],
+["wine","VEE-nos","In Classical Latin it was neuter, vinum. In the street, masculine."],
+["milk","LAHK-teh","In Classical Latin, lac."],
+["drink/to drink","VEH-veh-reh"],
+["hot water/hot wine","KAHL-dah","“calida, not calda”. Hence Spanish caldo, broth, and English cauldron."],
+["oil","AW-lyoh","English oil comes from here, through French."]],
+"f":[
+["brain/head","tseh-REH-vroh"],
+["went off","AH-vyet"],
+["if","see"],
+["you want (plural)","VOL-tes"],
+["see","veh-DEH-reh"],
+["water (direct object)","AHK-kwah"]],
+"p":[
+["The wine has gone to my head","VEE-nos mee en tseh-REH-vroh AH-vyet"],
+["If you want to see the water","see VOL-tes veh-DEH-reh AHK-kwah"]],
+"g":["The neuter drops out","Classical Latin had masculine, feminine and neuter. The neuter gradually disappeared: vinum became vinus, as a rather drunk guest says in the first sentence. Many neuter plurals in -a were taken for feminines: folia, leaves, gave French la feuille and Spanish la hoja."]},
+
+{"n":"The house",
+"w":[
+["house","KAH-sah","It was a hut. In the end it replaced domus."],
+["door","AWS-tyoh","“ostium, not osteum”."],
+["fire","FAW-kos","It was the hearth, where the fire burns. It replaced ignis, and English took focus from it."],
+["bed","LEHK-tos"],
+["table","MEH-sah","“mensa, not mesa”. The n was no longer heard."],
+["window","feh-NEHS-trah","Hence French fenêtre, Italian finestra and German Fenster."]],
+"f":[
+["empty/bare","NOO-dah"],
+["house (the learned word)","DAW-mos"],
+["before","AHN-teh-kwah"],
+["is taken off","tol-LAH-tor"],
+["of/from","deh"],
+["the fire (after “from”)","FAW-koh"]],
+"p":[
+["Where the house is bare","OH-veh NOO-dah DAW-mos est"],
+["Before it is taken off the fire","AHN-teh-kwah tol-LAH-tor deh FAW-koh"]],
+"g":["New words for everyday things","Isidore explains that casa is a country dwelling, of sticks and branches. People came to prefer the humble word to the elegant one: casa and not domus, focus and not ignis, caballus and not equus. Spanish, French and Italian nearly always inherited the humble one, and English borrowed the elegant one: domestic, ignite, equestrian."]},
+
+{"n":"Animals",
+"w":[
+["dog","KAH-nes","Canine comes from here."],
+["cat","KAHT-tos","Isidore writes catus and says it is a word of the people."],
+["horse","kah-VAHL-los","Isidore says it comes from cavare, because it digs the ground with its hoof. It doesn't, but it's a lovely idea. Cavalry and chivalry come from here."],
+["pig","PAWR-kos"],
+["sheep","oh-VEE-klah","A diminutive of ovis. In time, Spanish oveja."],
+["cock","gahl-los"]],
+"f":[
+["donkey","AH-seh-nos"],
+["the tiles (roof)","TEH-goh-les"],
+["I feed","PAHS-koh"],
+["dog (direct object)","KAH-neh"]],
+"p":[
+["A donkey on the roof","AH-seh-nos en TEH-goh-les"],
+["I feed a dog too","PAHS-koh et KAH-neh"]],
+"g":["Saint Isidore, of the etymologies","Isidore, bishop of Seville, gathered around the year 630 all the knowledge of his time in twenty books, the “Etymologies”. He explains each thing by its name, sometimes with a great deal of imagination, and on the way notes what the people called it."]},
+
+{"n":"What things are like",
+"w":[
+["big","GRAHN-des","It replaced magnus."],
+["small","peh-SEE-nos","“pusillus, not pisinnus”."],
+["new","NAW-vos"],
+["old","VEH-klos","“vetulus, not veclus”. Hence Spanish viejo, Italian vecchio and French vieux."],
+["good","BAW-nos"],
+["bad","MAH-los"]],
+"f":[
+["quite/enough","SAH-tes"],
+["two (with neuter)","DOO-oh"],
+["faults","VEE-tsyah"],
+["has","AH-vet"]],
+"p":[
+["It is not very big","non SAH-tes GRAHN-des est"],
+["However, it has two faults","DOO-oh TAH-men VEE-tsyah AH-vet"]],
+"g":["Diminutives that grew up","The people preferred long, affectionate words: vetulus, little old man, for vetus; auricula, little ear, for auris; ovicula, little sheep, for ovis. Speaking fast they swallowed a vowel, and from veclus, oricla and ovicla came Spanish viejo, oreja and oveja."]},
+
+{"n":"Colours and light",
+"w":[
+["white","AHL-vos","Alb, albino and album come from here. French blanc is Germanic."],
+["black","NEH-gros","In Classical Latin, niger."],
+["red","ROH-syos","Spanish rojo and English russet come from here."],
+["green","VER-des","“viridis, not virdis”."],
+["light","loos"],
+["shadow","OM-brah"]],
+"f":[
+["tunic","TOO-neh-kah"],
+["dressed (direct object)","ves-TEE-toh"],
+["red (feminine)","ROH-syah"],
+["moon","LOO-nah"],
+["was shining","loo-TSEH-vaht"]],
+"p":[
+["Dressed in a red tunic","TOO-neh-kah ves-TEE-toh ROH-syah"],
+["The moon was shining","LOO-nah loo-TSEH-vaht"]],
+"g":["The werewolf","The second sentence is from the scary story told by Niceros, in Petronius. He is out at night with a soldier, the moon is shining, and the soldier turns into a wolf. Niceros runs away with his sword in his hand, slashing at the shadows."]},
+
+{"n":"Numbers 1 to 5",
+"w":[
+["one","OO-nos","It also begins to be used for “a”."],
+["two","DOO-os"],
+["three","tres"],
+["four","KWAHT-tor","It appears like this, without the last u, in inscriptions."],
+["five","TSEEN-kweh","In Classical Latin, quinque. People already said it with a c."],
+["first","PREE-mos","From its derivative primarius come primary, French premier and Spanish primero."]],
+"f":[
+["I will give","DAH-voh"],
+["to you","tee"],
+["gold coins","OW-ryos"],
+["five (the learned form)","TSEEN-kweh"]],
+"p":[
+["I will give you two gold coins","DAH-voh tee DOO-os OW-ryos"],
+["There are five","sont TSEEN-kweh"]],
+"g":["The future nobody could hear","Dabo, I will give, was confused with other forms, and people began to say dare habeo, “I have to give”. All together it gave Spanish dar-é and French donner-ai. It is still visible: the endings of the future are those of the verb to have."]},
+
+{"n":"Numbers 6 to 10",
+"w":[
+["six","ses"],
+["seven","SEH-teh"],
+["eight","AWK-toh"],
+["nine","NAW-veh"],
+["ten","DEH-tseh"],
+["hundred","TSEHN-toh"]],
+"f":[
+["hour","OH-rah"],
+["tenth","DEH-tseh-mah"],
+["it was","EH-raht"],
+["already","yah"],
+["parts","PAHR-tes"]],
+"p":[
+["It was already the tenth hour","OH-rah DEH-tseh-mah EH-raht yah"],
+["There are seven parts","PAHR-tes SEH-teh sont"]],
+"g":["The tenth hour","Daylight was divided into twelve hours, so the tenth fell around four in the afternoon. The first sentence is by Egeria, a woman who travelled to Jerusalem around the year 381, probably from Galicia, and told her friends about it in a letter."]},
+
+{"n":"The city",
+"w":[
+["city","TSEE-veh-tahs","In speech, civitate."],
+["village/district","VEE-kos"],
+["road/way","VEE-ah"],
+["city gate","PAWR-tah"],
+["square/broad street","PLAH-tyah"],
+["church","eh-KLEH-syah","In inscriptions, eclesia. It is a Greek word: assembly."]],
+"f":[
+["let's go","eh-AH-mos"],
+["now","nonk"],
+["to","ahd"],
+["the gate (after “to”)","PAWR-tah"],
+["which/what","kod"],
+["we call/we say","DEE-tseh-mos"]],
+"p":[
+["Let's go to the gate now","eh-AH-mos nonk ahd PAWR-tah"],
+["What we call a village","kod nos DEE-tseh-mos VEE-kos"]],
+"g":["What we call","Egeria keeps explaining the local words to her friends: “what we call a vicus”. On seeing things she points with ecce, look, behold. Eccum plus ille, “look, that one”, gave Italian quello and Spanish aquel, that."]},
+
+{"n":"Nature",
+"w":[
+["mountains","MON-tes"],
+["river","REE-os","“rivus, not rius”."],
+["sea","MAH-reh"],
+["tree","AHR-vor"],
+["earth/land","TEH-rrah"],
+["stone","PEH-trah","From Greek. It replaced lapis."]],
+"f":[
+["themselves","seh"],
+["were opening","ah-peh-RYEH-vahnt"],
+["which (she who)","keh"],
+["flows","FLOH-et"]],
+"p":[
+["Where the mountains were opening","OH-veh seh MON-tes ah-peh-RYEH-vahnt"],
+["Which flows from the stone","keh FLOH-et deh PEH-trah"]],
+"g":["The mountains opened themselves","Look at the first sentence: se aperiebant, “they were opening themselves”. Classical Latin would have used the passive, aperiebantur. People set it aside and began to say it with se, just as Spanish, French and Italian do today."]},
+
+{"n":"The weather",
+"w":[
+["sun","sol"],
+["moon","LOO-nah"],
+["wind","VEHN-tos"],
+["rain","PLOH-vyah"],
+["snow","nes","In speech, nive."],
+["cold","FREE-dos","“frigida, not fricda”, says the Appendix of the feminine form."]],
+"f":[
+["rising","AW-ryens"],
+["day (direct object)","DEE-eh"],
+["makes","FAH-tset"],
+["everywhere","oh-VEE-kweh"],
+["in the middle","MEH-dyos"],
+["sky","TSEH-los"]],
+"p":[
+["The sun, rising, makes the day","sol AW-ryens DEE-eh FAH-tset"],
+["Everywhere the sky is in the middle","oh-VEE-kweh MEH-dyos TSEH-los est"]],
+"g":["The sky is in the middle","The proverb in the last sentence means that it's the same the whole world over. The freedman says caelus, masculine, and not caelum: the lost neuter again. Then he adds that, if you were somewhere else, you would say that here the pigs walk around ready roasted."]},
+
+{"n":"When",
+"w":[
+["today","AW-dyeh"],
+["tomorrow","krahs","Procrastinate comes from here. Sardinian still says cras."],
+["yesterday","EH-ree"],
+["now","nonk","Spanish ahora comes from hac hora, at this hour."],
+["day","DEE-es"],
+["night","NAWK-teh","In Classical Latin, nox."]],
+"f":[
+["will be","EH-ret"],
+["until","OS-kweh"],
+["is shown","os-TEN-deh-tor"]],
+"p":[
+["What is not today, will be tomorrow","kod AW-dyeh non est krahs EH-ret"],
+["It is shown to this day","OS-kweh AW-dyeh os-TEN-deh-tor"]],
+"g":["Tomorrow is another day","The first sentence goes on: sic vita truditur, that is how life trundles along. Spanish mañana, tomorrow, comes from maneana, “nice and early”, and is an idea of Hispania alone: French demain and Italian domani come from de mane, “in the morning”."]},
+
+{"n":"Knowing",
+"w":[
+["know/to know","sah-PEH-reh","It was to have flavour. In the street it became to know and replaced scire. Savour comes from here, and savvy too."],
+["hear/to hear","ow-DEE-reh"],
+["ask/to ask","en-teh-rroh-GAH-reh"],
+["truth","VEH-reh-tahs","In speech, veritate."],
+["book","LEE-ver"],
+["school","ees-KAW-lah","The i at the start was already being written: iscola."]],
+"f":[
+["book (direct object)","LEE-vroh"],
+["from/by","ahb"],
+["the eye (after “by”)","AW-koh-loh"],
+["reads","LEH-yet"],
+["hear (order)","OW-dee"]],
+"p":[
+["He reads a book at sight","LEE-vroh ahb AW-koh-loh LEH-yet"],
+["Hear now","OW-dee nonk"]],
+"g":["An extra vowel in school","People found it hard to start a word with s and another consonant, and put an i in front: iscola, ispiritu, istare. The tombstones of Hispania are full of them. It is the same e as in Spanish escuela and in Old French, which gave English estate beside state and especial beside special."]},
+
+{"n":"Buying and selling",
+"w":[
+["buy/to buy","kom-pah-RAH-reh","It was to prepare, to get."],
+["sell/to sell","VEN-deh-reh"],
+["price","PREH-tsyoh"],
+["gold","OW-roh"],
+["solidus/gold coin","SAW-leh-dos","Soldier comes from here, one paid with this coin."],
+["gift","DOH-noh"]],
+"f":[
+["I buy","EH-moh"],
+["I sell","VEN-doh"],
+["to nobody","NEH-meh-neh"],
+["I owe","DEH-vyoh"]],
+"p":[
+["I buy well, I sell well","BEH-neh EH-moh BEH-neh VEN-doh"],
+["I owe nobody anything","NEH-meh-neh DEH-vyoh"]],
+"g":["The new rich","Bene emo, bene vendo is Trimalchio's secret, according to himself. He was born a slave, grew rich with ships and doesn't owe a penny. The solidus, Constantine's gold coin, went on circulating among the Visigoths: soldiers were paid with it, and hence soldier."]},
+
+{"n":"Health and help",
+"w":[
+["doctor","MEH-deh-kos"],
+["health","SAH-neh-tahs","In speech, sanitate. Sanity comes from here."],
+["pain","DOH-lor"],
+["fear","TEE-mor"],
+["death","mors","In speech, morte."],
+["help/to help","ah-yoo-TAH-reh"]],
+"f":[
+["nor/not even","nek"],
+["doctors","MEH-deh-tsee"],
+["are found","en-VEH-nyont"],
+["I have","AH-vyoh"],
+["help (the)","ow-KSEE-lyoh"]],
+"p":[
+["Not even doctors are to be found","nek MEH-deh-tsee seh en-VEH-nyont"],
+["I have help","AH-vyoh ow-KSEE-lyoh"]],
+"g":["Healing the soul","At Trimalchio's dinner, Seleucus comes back from a funeral and says that a doctor is nothing but a comfort for the soul: nihil aliud est quam animi consolatio."]},
+
+{"n":"The weapons of the Goths",
+"w":[
+["sword","ees-PAH-tah","Long, with two edges. It replaced gladius. Spade comes from the same Greek word."],
+["lance/spear","LAHN-tsyah","“lancea, not lancia”."],
+["shield","ees-KOO-tos"],
+["arrow","sah-YEET-tah"],
+["weapon/arms","AHR-mah","It was a plural, the arms. It ended up singular."],
+["helmet","EL-mos","A Germanic word, like English helm. Latin took it from the soldiers."]],
+"f":[
+["sword (the learned word)","GLAH-dyoh"],
+["I drew","ees-TREN-see"],
+["and with the lances","ahs-TEES-kweh"],
+["shields","ees-KOO-tah"],
+["made … ring out","kon-KREH-pwet"]],
+"p":[
+["However, I drew my sword","GLAH-dyoh TAH-men ees-TREN-see"],
+["And with the lances he made the shields ring out","ahs-TEES-kweh ees-KOO-tah kon-KREH-pwet"]],
+"g":["Words brought by the Goths","The Visigoths soon switched to Latin, but left words of war and of the house: Spanish yelmo, helmet, guardia, guard, ropa, clothes. Many came in before they arrived, with the Germanic peoples who served in the Roman army."]},
+
+{"n":"War and peace",
+"w":[
+["battle/fight","POH-nyah"],
+["peace","pahs","In speech, pace."],
+["enemy/army","AWS-tes","Host, an army, comes from here."],
+["soldier","MEE-les","“miles, not milex”."],
+["victory","veek-TOH-ryah"],
+["adversary/enemy","eh-neh-MEE-kos"]],
+"f":[
+["calm","trahn-KEEL-lah"],
+["freedom","leh-VEHR-tahs"],
+["peace (direct object)","PAH-tseh"],
+["we made","FEH-tseh-mos"]],
+"p":[
+["Peace is calm freedom","pahs est trahn-KEEL-lah leh-VEHR-tahs"],
+["We made peace","PAH-tseh FEH-tseh-mos"]],
+"g":["Alaric in Rome","Isidore tells that Alaric, the Gothic king who sacked Rome in the year 410, ordered the sacred vessels to be given back to Saint Peter's: he had made war on the Romans, he said, not on the apostles. War was bellum, which sounded just like bellus, pretty, and got lost: what stayed was Germanic werra, hence French guerre, Spanish guerra and English war."]},
+
+{"n":"Faith",
+"w":[
+["God","DEH-os"],
+["prayer","oh-RAH-tsyoh","In speech, oratione."],
+["soul","AH-neh-mah"],
+["holy/saint","SAHN-tos"],
+["martyr","MAHR-ter","From Greek, witness."],
+["abbot","AH-bahs","From Aramaic abba, father."]],
+"f":[
+["first of all","PREE-moh"],
+["are given","ah-GON-tor"],
+["thanks (that are given)","GRAH-tsyeh"],
+["made","FAHK-tah"],
+["there","EE-vee"]],
+"p":[
+["First of all, thanks are given to God","PREE-moh ah-GON-tor GRAH-tsyeh DEH-oh"],
+["And a prayer was made there","et FAHK-tah est EE-vee oh-RAH-tsyoh"]],
+"g":["Was made","Egeria says facta est oratio, “a prayer was made”, with the verb to be and the participle. It is the passive that has come down to Spanish, French and Italian, and it works just like the English one. The old one, in a single word, such as interponuntur, was now only used in writing."]},
+
+{"n":"Clothes",
+"w":[
+["dress/clothing","ves-TEE-tos"],
+["shirt","kah-MEE-syah","Probably a Gaulish word. Saint Jerome already quotes it as something soldiers wore. Chemise and camisole come from here."],
+["tunic","TOO-neh-kah"],
+["shoe","KAHL-tsyos","“calceus, not calcius”."],
+["ring","ah-NEHL-los","A diminutive of anulus."],
+["crown","koh-ROH-nah"]],
+"f":[
+["Recceswinth","reh-tses-VEN-tos"],
+["offers","oh-FEH-ret"],
+["he who","kee"]],
+"p":[
+["King Recceswinth offers it","reh-tses-VEN-tos res oh-FEH-ret"],
+["He who was dressed","kee EH-raht ves-TEE-tos"]],
+"g":["Recceswinth's crown","The first sentence doesn't come from a book but from a jewel. From the golden crown that King Recceswinth gave to a church in Toledo around the year 660 hang its letters, one by one: RECCESVINTHVS REX OFFERET. It wasn't for wearing but for hanging before the altar. It is from the treasure of Guarrazar."]},
+
+{"n":"Every day",
+"w":[
+["eat/to eat","mahn-doo-KAH-reh","It was to chew. French manger and Italian mangiare come from here, and a manger is where cattle eat."],
+["sleep/to sleep","dor-MEE-reh"],
+["work/to work","lah-voh-RAH-reh","French travailler and Spanish trabajar come from tripalium, an instrument of torture, and so do travail and travel."],
+["walk/to walk","ahm-boh-LAH-reh","It is in amble and ambulance."],
+["do/make/to do","FAH-tseh-reh"],
+["see/to see","veh-DEH-reh"]],
+"f":[
+["wants","volt"],
+["once","SEH-mel"],
+["the day (after “in”)","DEE-eh"],
+["they eat","mahn-DOO-kahnt"]],
+"p":[
+["But he does not want to work","sed non volt lah-voh-RAH-reh"],
+["They eat once a day","SEH-mel en DEE-eh mahn-DOO-kahnt"]],
+"g":["I, you, he","This is to sing in the present: canto, cantas, cantat, cantamos, cantates, cantant. Compare it with Spanish canto, cantas, canta, cantamos, cantáis, cantan. It is the part of Latin that has changed least in two thousand years."]},
+
+{"n":"Want and can",
+"w":[
+["want/to want","voh-LEH-reh","In Classical Latin, velle. Volere is deduced from Italian volere and French vouloir."],
+["can/be able","poh-TEH-reh","In Classical Latin, posse. It is also deduced from its daughters."],
+["have/to have","ah-VEH-reh"],
+["ought/to owe","deh-VEH-reh"],
+["love/to love","ah-MAH-reh"],
+["seek/to seek","KEH-reh-reh"]],
+"f":[
+["escape","eh-FOO-yeh-reh"],
+["can (he)","PAW-test"],
+["an as (coin)","AH-seh"],
+["have (order)","AH-vyahs"],
+["be worth","VAH-lyahs"]],
+"p":[
+["But he cannot escape","sed eh-FOO-yeh-reh non PAW-test"],
+["Have a penny, be worth a penny","AH-seh AH-vyahs AH-seh VAH-lyahs"]],
+"g":["Mended verbs","Velle and posse were odd: volo, vis, vult; possum, potes, potest. The people made them regular as volere and potere, like children who say “goed” and “runned”. From potere come Spanish poder, French pouvoir and English power."]},
+
+{"n":"Coming and going",
+"w":[
+["go/to go","VAH-deh-reh","French je vais and Spanish voy come from here, and so does invade."],
+["come/to come","veh-NEE-reh"],
+["enter/to enter","en-TRAH-reh"],
+["go out/to go out","eh-KSEE-reh","Exit is its twin."],
+["path/way","kah-MEE-nos","A Celtic word that got into Latin. Hence French chemin and Spanish camino."],
+["run/to run","KOH-rreh-reh"]],
+"f":[
+["go (order)","VAH-deh"],
+["city (where you go)","tsee-veh-TAH-teh"],
+["the very same","EH-soh"],
+["spring (of water)","FAWN-teh"],
+["comes","VEH-net"]],
+"p":[
+["And go into the city","et VAH-deh en tsee-veh-TAH-teh"],
+["It comes from the very same spring","deh EH-soh FAWN-teh VEH-net"]],
+"g":["A verb made of three","Ire, to go, was so short that it got lost: eo, is, it. People replaced it with vadere in the present and mixed its past with that of to be. That is why Spanish says ir, voy and fui, from three different verbs, as English says go and went. In the first sentence it is already vade."]},
+
+{"n":"The sea",
+"w":[
+["ship","NAH-ves"],
+["harbour/port","PAWR-tos"],
+["wave","ON-dah","Undulate comes from here."],
+["island","EN-soh-lah"],
+["bank/shore","REE-pah","River and arrive come from here."],
+["sailor","NOW-tah"]],
+"f":[
+["because","KEE-ah"],
+["harbour (direct object)","PAWR-toh"],
+["sailors","NOW-teh"],
+["in truth","VEH-roh"],
+["servants","SEHR-vee"],
+["of Apollonius","ah-pol-LOH-nyee"]],
+"p":[
+["Because it has no harbour","KEE-ah non AH-vet PAWR-toh"],
+["And in truth the sailors and the servants of Apollonius","NOW-teh VEH-roh et SEHR-vee ah-pol-LOH-nyee"]],
+"g":["Apollonius of Tyre","King Apollonius is shipwrecked, loses his wife and daughter, and gets them back years later. The Visigoths already read the novel, and it was put into Old English before the Norman Conquest. Shakespeare drew his “Pericles” from it."]},
+
+{"n":"The body",
+"w":[
+["head","TEHS-tah","It was a clay pot. At first, a joke."],
+["eye","AW-klos","“oculus, not oclus”."],
+["ear","oh-REE-klah","“auris, not oricla”."],
+["mouth","BOK-kah","It was the cheek."],
+["hand","MAH-nos"],
+["foot","pes","In speech, pede."]],
+"f":[
+["hand (direct object)","MAH-noh"],
+["washes","LAH-vaht"],
+["lamp/light","LOO-men"],
+["of the eyes","oh-koh-LOH-roh"],
+["of mine","meh-OH-roh"]],
+"p":[
+["Hand washes hand","MAH-nos MAH-noh LAH-vaht"],
+["You are the light of my eyes","too es LOO-men oh-koh-LOH-roh meh-OH-roh"]],
+"g":["Pothead","Testa was a pot, and people began to call the head that as a joke, as English says noddle or bean. In Italian and French it stayed: testa, tête. In Hispania capitia won, from caput: Spanish cabeza."]},
+
+{"n":"The kingdom of Toledo",
+"w":[
+["Hispania/Spain","ees-PAH-nyah"],
+["the Goths","GAW-tee"],
+["kingdom","REH-nyoh"],
+["law","les"],
+["homeland","PAHT-ryah"],
+["Toledo","toh-LEH-toh","Capital of the kingdom from the middle of the 6th century until 711."]],
+"f":[
+["and of peoples","yen-TSYON-kweh"],
+["you will be","EH-res"],
+["rightly","REHK-teh"],
+["you do","FAH-tsyes"],
+["you were to do","FAH-tsyahs"]],
+"p":[
+["And mother of peoples, Hispania","yen-TSYON-kweh MAH-ter ees-PAH-nyah"],
+["You will be king if you act rightly","res EH-res see REHK-teh FAH-tsyes"],
+["If you do not, you will not be","see non FAH-tsyahs non EH-res"]],
+"g":["King you shall be if you do right","The last two sentences are a proverb quoted by Isidore: being king isn't a title, it is behaving like one. The first opens his praise of Spain, which he puts at the head of the “History of the Goths”. Around the year 1000, some monks in La Rioja would annotate a Latin book with words from the street, and what they wrote was no longer Latin."]}],
+
+"info":{
+"familia": [
+"Indo-European",
+"Italic",
+"Latin"
+],
+"hablantes": "Nobody, and nearly a billion people at once",
+"detalle": "It didn't die out: it kept changing until, around the 9th century, they were different languages. Spanish, Portuguese, Catalan, French, Italian, Romanian, Sardinian or Occitan are that same spoken Latin, centuries later.",
+"historia": [
+"It wasn't another language but the Latin of the street: that of soldiers, merchants, slaves and mothers. The classical one was that of books. Nobody wrote in Vulgar Latin on purpose, and we know it from letters, graffiti, tombstones, spelling mistakes and angry teachers.",
+"The Visigoths reached Hispania in the 5th century and had their capital in Toledo until the Muslim conquest of 711. They were few and ended up speaking the Latin of the country. From that time are Isidore of Seville, the crowns of Guarrazar and the slates on which people jotted down accounts and letters.",
+"In that Hispania people already said caballo and not equus, casa and not domus, comer and not edere. From that Latin came Spanish, Galician and Portuguese, Astur-Leonese, Aragonese, Catalan and Mozarabic."
+],
+"fuentes": [
+[
+"Wikipedia: Appendix Probi",
+"https://en.wikipedia.org/wiki/Appendix_Probi"
+],
+[
+"Wikipedia: Vulgar Latin",
+"https://en.wikipedia.org/wiki/Vulgar_Latin"
+],
+[
+"Wikipedia: Visigothic Kingdom",
+"https://en.wikipedia.org/wiki/Visigothic_Kingdom"
+],
+[
+"Wikipedia: Treasure of Guarrazar",
+"https://en.wikipedia.org/wiki/Treasure_of_Guarrazar"
+]
+]
+},
+
+"arte":"A Visigothic church with horseshoe arches and, hanging in the centre, the golden votive crown of King Recceswinth, with the letters of his name",
+
+"creditos":"# Sources of the Vulgar Latin course\n\nWhat it is: spoken Latin wasn't written on purpose, so no text records it in full. This course brings together quotations from texts that come close to it (Petronius's freedmen, the traveller Egeria, the novel of Apollonius, the doctor Anthimus) and others by learned authors of Visigothic Hispania, such as Isidore, who wrote in more careful Latin. So not all the sentences are vulgar.\n\nSentences: none is made up. They are quotations, or a continuous piece of one, from texts in the public domain read on [The Latin Library](https://www.thelatinlibrary.com) and on the [Latin Wikisource](https://la.wikisource.org); that of the crown, in [Treasure of Guarrazar](https://en.wikipedia.org/wiki/Treasure_of_Guarrazar) (the jewel reads RECCESVINTHVS REX OFFERET). Only capital letters, punctuation and the spelling of u, v, i and j change.\n\nWords: when there is a written vulgar form, that one is given. Many come from the [Appendix Probi](https://la.wikisource.org/wiki/Appendix_Probi), a list of corrected mistakes: acqua, calcius, calda, lancia, mesa, milex, oclus, oricla, osteum, pisinnus, poella, rius, tristus, veclus and virdis. Volere, potere and ovicla are deduced from the Romance languages or from a longer form, and have not been checked in a text. The etymologies and the facts about the Romance languages are common knowledge from handbooks, written from memory: a specialist should review them.\n\nPronunciation guide: approximate, that of someone in Visigothic Hispania around the year 600 reading the text aloud. It is a reconstruction from spelling mistakes and the Romance languages, and much is disputed: where p, t and c between vowels began to be voiced, for example, is not marked.\n\nTranslations: written for the course.\n\nFlag: made up. The Visigothic kingdom of Toledo had no flag, and the one that goes around the internet, green with a golden cross, is [fictitious](https://commons.wikimedia.org/wiki/File:Visigoths_flag.webp) and uses the Victory Cross of Asturias, which is later. This one keeps the colours, but with a cross with flared arms, with garnets, pearls and hanging alpha and omega, after those in the treasure of Guarrazar. Cover, border and arches: drawn for the app.\n\nNot all of these sentences still appear whole in the lessons: since the revision of December 2026 only a part is used, sometimes a continuous piece, so that none contains words that have not been taught before. The list below is that of the original quotations, in full.\n\n## Hello and thank you\n- Ave Gai (Petronius, Trimalchio's Dinner, 1st century)\n- et vale dicens discessit (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- gratias agentes Deo semper (Itinerary of Egeria, 4th century)\n- bene mihi venit in mentem (Story of Apollonius, King of Tyre, 5th-6th centuries)\n\n## Questions\n- et tu unde scis (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- et ubi est pater (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- ubi ergo naufragium fecisti (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- quid fuit de te (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- quis est hic iuvenis (Story of Apollonius, King of Tyre, 5th-6th centuries)\n\n## I, you, he, she\n- ergo tu Tyrius es (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- et nos homines sumus (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- tu es filia mea Tharsia (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- ego in terris restituam (Story of Apollonius, King of Tyre, 5th-6th centuries)\n\n## How you feel\n- frater eius fortis fuit (Petronius, Trimalchio's Dinner, 1st century)\n- gaudet rex cum filia (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- tunc gaudens experrectus sum (Passion of Perpetua and Felicity, around 203)\n- si bonae vitae est hic (Itinerary of Egeria, 4th century)\n\n## Name and language\n- sed narra tu mihi (Petronius, Trimalchio's Dinner, 1st century)\n- est tamen malae linguae (Petronius, Trimalchio's Dinner, 1st century)\n- in angustiis amici apparent (Petronius, Trimalchio's Dinner, 1st century)\n- ad nomen et verbum (Isidore of Seville, Etymologies, around 630)\n\n## The family\n- dulcis et sapiens filia (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- pater videns filiam ait (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- is habuit unam filiam (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- amita est soror patris (Isidore of Seville, Etymologies, around 630)\n\n## People\n- homo inter homines sum (Petronius, Trimalchio's Dinner, 1st century)\n- itaque populus minutus laborat (Petronius, Trimalchio's Dinner, 1st century)\n- hominem inter homines feci (Petronius, Trimalchio's Dinner, 1st century)\n- et sic orant omnes (Itinerary of Egeria, 4th century)\n\n## Eating\n- asse panem quem emisses (Petronius, Trimalchio's Dinner, 1st century)\n- quorum beneficio panem manducamus (Petronius, Trimalchio's Dinner, 1st century)\n- fasianina ova bona sunt (Anthimus, Letter on foods, around 520)\n- in mel intingere bonum est (Anthimus, Letter on foods, around 520)\n\n## Drinking\n- vinus mihi in cerebrum abiit (Petronius, Trimalchio's Dinner, 1st century)\n- si vultis videre aquam (Itinerary of Egeria, 4th century)\n- unde portabat aquam sancta Rebecca (Itinerary of Egeria, 4th century)\n- continuoque vinum et caldam poposcit (Petronius, Trimalchio's Dinner, 1st century)\n\n## The house\n- antequam tollatur de foco (Anthimus, Letter on foods, around 520)\n- paene de lectis deiecti sumus (Petronius, Trimalchio's Dinner, 1st century)\n- solito more puella claudit ostium (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- ubi nuda domus est (Story of Apollonius, King of Tyre, 5th-6th centuries)\n\n## Animals\n- hunc vulgus catum a captura vocant (Isidore of Seville, Etymologies, around 630)\n- viginti ventres pasco et canem (Petronius, Trimalchio's Dinner, 1st century)\n- dices hic porcos coctos ambulare (Petronius, Trimalchio's Dinner, 1st century)\n- asinus in tegulis (Petronius, Trimalchio's Dinner, 1st century)\n\n## What things are like\n- non satis grandis est (Itinerary of Egeria, 4th century)\n- heri non tam bonum posui (Petronius, Trimalchio's Dinner, 1st century)\n- duo tamen vitia habet (Petronius, Trimalchio's Dinner, 1st century)\n- tunc habitabat ad arcum veterem (Petronius, Trimalchio's Dinner, 1st century)\n\n## Colours and light\n- tunica vestitum russea (Petronius, Trimalchio's Dinner, 1st century)\n- luna lucebat tanquam meridie (Petronius, Trimalchio's Dinner, 1st century)\n- vel sicut vinum nigrum (Isidore of Seville, Etymologies, around 630)\n- et in tota via umbras cecidi (Petronius, Trimalchio's Dinner, 1st century)\n\n## Numbers 1 to 5\n- dabo tibi duos aureos (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- per unum ostium intrans (Itinerary of Egeria, 4th century)\n- respiciens illos tres iuvenes (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- aliae mansiones sunt quinque (Itinerary of Egeria, 4th century)\n\n## Numbers 6 to 10\n- per illos octo dies (Itinerary of Egeria, 4th century)\n- hora decima erat iam (Itinerary of Egeria, 4th century)\n- noctis partes septem sunt (Isidore of Seville, Etymologies, around 630)\n- viginti tria elementa habent (Isidore of Seville, Etymologies, around 630)\n\n## The city\n- eamus nunc ad portam (Itinerary of Egeria, 4th century)\n- quod nos dicimus vicus (Itinerary of Egeria, 4th century)\n- habitabamus in vico angusto (Petronius, Trimalchio's Dinner, 1st century)\n- nam ecce ista via (Itinerary of Egeria, 4th century)\n\n## Nature\n- ubi se montes aperiebant (Itinerary of Egeria, 4th century)\n- quae fluit de petra (Itinerary of Egeria, 4th century)\n- abundantem vineis et arboribus (Itinerary of Egeria, 4th century)\n- quod nos dicimus arbor veritatis (Itinerary of Egeria, 4th century)\n\n## The weather\n- sol oriens diem facit (Isidore of Seville, Etymologies, around 630)\n- id est antequam sol procedat (Itinerary of Egeria, 4th century)\n- et mundum frigus habuimus (Petronius, Trimalchio's Dinner, 1st century)\n- ubique medius caelus est (Petronius, Trimalchio's Dinner, 1st century)\n\n## When\n- quod hodie non est, cras erit (Petronius, Trimalchio's Dinner, 1st century)\n- qui usque hodie ostenditur (Itinerary of Egeria, 4th century)\n- et aguntur usque ad mane (Itinerary of Egeria, 4th century)\n- hodie sua octingenta possidet (Petronius, Trimalchio's Dinner, 1st century)\n\n## Knowing\n- lapidarias litteras scio (Petronius, Trimalchio's Dinner, 1st century)\n- librum ab oculo legit (Petronius, Trimalchio's Dinner, 1st century)\n- illud autem vos volo scire (Itinerary of Egeria, 4th century)\n- audi nunc tragoediam calamitatis meae (Story of Apollonius, King of Tyre, 5th-6th centuries)\n\n## Buying and selling\n- illum emi trecentis denariis (Petronius, Trimalchio's Dinner, 1st century)\n- assem aerarium nemini debeo (Petronius, Trimalchio's Dinner, 1st century)\n- bene emo, bene vendo (Petronius, Trimalchio's Dinner, 1st century)\n- ut tibi emerem fabam vitream (Petronius, Trimalchio's Dinner, 1st century)\n\n## Health and help\n- nec medici se inveniunt (Petronius, Trimalchio's Dinner, 1st century)\n- qui mori timore nisi ego (Petronius, Trimalchio's Dinner, 1st century)\n- habeo auxilium studiorum liberalium (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- medicus enim nihil aliud est quam animi consolatio (Petronius, Trimalchio's Dinner, 1st century)\n\n## The weapons of the Goths\n- secutus est Aiax strictoque gladio (Petronius, Trimalchio's Dinner, 1st century)\n- gladium tamen strinxi (Petronius, Trimalchio's Dinner, 1st century)\n- hastisque scuta concrepuit (Petronius, Trimalchio's Dinner, 1st century)\n- Gothorum antiquissimam esse gentem certum est (Isidore of Seville, History of the Goths, around 624)\n\n## War and peace\n- et stetimus et pacem fecimus (Passion of Perpetua and Felicity, around 203)\n- pax est tranquilla libertas (Isidore of Seville, Etymologies, around 630)\n- sed sciebam mihi esse victoriam (Passion of Perpetua and Felicity, around 203)\n- cum Romanis gessi bellum, non cum apostolis Dei (Isidore of Seville, History of the Goths, around 624)\n\n## Faith\n- primum aguntur gratiae Deo (Itinerary of Egeria, 4th century)\n- semper autem interponuntur orationes (Itinerary of Egeria, 4th century)\n- ubi descendit maiestas Dei (Itinerary of Egeria, 4th century)\n- et facta est ibi oratio (Itinerary of Egeria, 4th century)\n\n## Clothes\n- iam pannos meos comedi (Petronius, Trimalchio's Dinner, 1st century)\n- solve corrigiam calciamenti tui (Itinerary of Egeria, 4th century)\n- qui erat vestitus discincta candida (Passion of Perpetua and Felicity, around 203)\n- Reccesvinthus rex offeret (inscription on Recceswinth's crown, around 660)\n\n## Every day\n- semel in die manducant (Itinerary of Egeria, 4th century)\n- sed non vult laborare (Petronius, Trimalchio's Dinner, 1st century)\n- nihil sine ratione facio (Petronius, Trimalchio's Dinner, 1st century)\n- cubiculum in quo ipse dormio (Petronius, Trimalchio's Dinner, 1st century)\n\n## Want and can\n- illum volo coniugem et amo (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- sed effugere non potest (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- assem habeas, assem valeas (Petronius, Trimalchio's Dinner, 1st century)\n- qui asinum non potest, stratum caedit (Petronius, Trimalchio's Dinner, 1st century)\n\n## Coming and going\n- vade celerius et dic illi (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- de ipso fonte venit (Itinerary of Egeria, 4th century)\n- et vade in civitatem (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- omnes ad Lazarium veniunt (Itinerary of Egeria, 4th century)\n\n## The sea\n- quia non habet portum (Isidore of Seville, Etymologies, around 630)\n- quidquid iratum abstulit mare (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- cum gurgite pugno profundo (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- nautae vero et servi Apollonii (Story of Apollonius, King of Tyre, 5th-6th centuries)\n\n## The body\n- manus manum lavat (Petronius, Trimalchio's Dinner, 1st century)\n- tu es lumen oculorum meorum (Story of Apollonius, King of Tyre, 5th-6th centuries)\n- et cor nostrum cotidie liquescit (Petronius, Trimalchio's Dinner, 1st century)\n- corcillum est quod homines facit (Petronius, Trimalchio's Dinner, 1st century)\n\n## The kingdom of Toledo\n- pulcherrima es, o sacra, semperque felix (Isidore of Seville, History of the Goths, around 624)\n- gentiumque mater Hispania (Isidore of Seville, History of the Goths, around 624)\n- rex eris si recte facies (Isidore of Seville, Etymologies, around 630)\n- si non facias, non eris (Isidore of Seville, Etymologies, around 630)\n"}

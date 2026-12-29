@@ -1,0 +1,518 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself, talk about your family and home, and say what you want and what the weather is like."],
+["Everyday life","Arrange a day, buy clothes, find your way and tell what you have done and what you like."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello/good morning/good day","boon-JOOR","Literally “good day”."],
+["goodbye/hello","ah-DYOO","It works for arriving and for leaving. You will also hear adiu."],
+["thank you/thanks","mer-SEH"],
+["yes","aw","The language gets its name from this word: the language of òc."],
+["no","noo"],
+["well/very/a lot","plah"]],
+"p":[
+["Hello, my friend","boon-JOOR moon ah-MEEK"],
+["Thank you very much","mer-SEH plah"],
+["Yes, I can","aw PAW-dee"],
+["Hello, it's me","ah-DYOO swee yehw"]],
+"g":["How to read the guide","Under each word you can see how it sounds, with the stressed syllable in capitals. Ü is the French u: say ee with your lips rounded for oo. È and ò are open, as in bet and lot. J is the j in John; ly, an l and a y run together, as in million; and r is rolled."]},
+
+{"n":"How are you",
+"w":[
+["how","koo-SEE"],
+["good evening","boon-SER","Said on arriving, late in the day."],
+["good night","BOO-noh nü-EHCH","Said when leaving, before going to sleep. Also nuèit."],
+["please","seh boos ply","The polite form. To a friend: se te plai."],
+["and","eh"]],
+"p":[
+["How are you?","koo-SEE bahs"],
+["What is it like?","koo-SEE es"],
+["And your sister?","eh tah SAW-rreh"],
+["Coffee, please","kah-FEH boos PREH-gee"]],
+"g":["The o that sounds oo","In Occitan, an o with no accent sounds oo: cossí is koo-SEE, and bonjorn, boon-JOOR. The real o wears an accent: òc, sòrre."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","yehw"],
+["you","tü"],
+["he","el"],
+["she","EH-loh"],
+["we","noo-ZOW-tres","Women only, nosautras."],
+["you (plural)/you all","boo-ZOW-tres"]],
+"p":[
+["I sing","yehw KAHN-tee"],
+["It's me","ah-KAWS yehw"],
+["I am going with her","ee bow ahm EH-loh"],
+["You can come with us if you want","PAW-des beh-NEE ahm noo-ZOW-tres seh bawls"]],
+"g":["No need for I","You hardly ever have to say ieu or tu, because the verb already tells you. Canti is I sing; cantas, you sing; canta, he or she sings."]},
+
+{"n":"How you feel",
+"w":[
+["I am","swee"],
+["happy/pleased","koon-TEN","For a woman, contenta."],
+["tired","fah-tee-GAHT","For a woman, fatigada."],
+["ill/sick","mah-LOWT","For a woman, malauta."],
+["married","mah-ree-DAHT","For a woman, maridada."],
+["sad","treest","For a woman, trista."]],
+"p":[
+["I am very happy","swee plah koon-TEN"],
+["Tom is ill","tom es mah-LOWT"],
+["I feel tired","meh sen-TEE-see fah-tee-GAHT"],
+["He is married","es mah-ree-DAHT"]],
+"g":["One verb to be","Soi is I am and es is he is, for everything, as in English: Tom es malaut, Tom is ill. And plan in front of a quality is very: plan content."]},
+
+{"n":"Name and language",
+"w":[
+["name","noon"],
+["language/tongue","LEN-goh"],
+["Occitan","oo-ksee-TAH"],
+["I speak","PAHR-lee"],
+["who/which","kahl"],
+["friend","ah-MEEK","A female friend is amiga."]],
+"p":[
+["My name is Ricardo","moon noon es ree-KAHR-doo"],
+["Do you speak Occitan?","PAHR-los oo-ksee-TAH"],
+["I like Occitan","mah-GRAH-doh loo-ksee-TAH"],
+["I don't speak his language","PAHR-lee pahs sah LEN-goh"]],
+"g":["Not: pas after the verb","To say not, just put pas after the verb: parli, I speak; parli pas, I don't speak. If you know French, it is the same without the ne."]},
+
+{"n":"The family",
+"w":[
+["father","PY-reh"],
+["mother","MY-reh"],
+["brother","FRY-reh"],
+["sister","SAW-rreh"],
+["son","feel"],
+["daughter","FEE-lyoh"]],
+"p":[
+["His father is tall","soon PY-reh es grahn"],
+["I know your brother","koo-NAY-see toon FRY-reh"],
+["Tom is my son","tom es moon feel"],
+["My mother is always busy","mah MY-reh es too-JOOR oo-kü-PAH-doh"]],
+"g":["My, your, his","My, your and his change with the word they go with: mon paire, my father, but ma maire, my mother. The same with ton and ta, your, and son and sa, his or her."]},
+
+{"n":"People",
+"w":[
+["man","AW-meh"],
+["woman/wife","FEH-noh","The m is not heard: FEH-noh."],
+["child","en-FAHN"],
+["boy/lad","DRAW-leh","It looks like French “drôle”, funny, but here it is a boy."],
+["girl","DRAW-loh"],
+["people","jen"]],
+"p":[
+["People talk","lah jen PAHR-loh"],
+["The woman speaks Spanish","lah FEH-noh PAHR-loh es-pah-NYAWL"],
+["The girl is pretty","lah DRAW-loh es poo-LEE-doh"],
+["Boy or girl?","DRAW-leh oo DRAW-loh"]],
+"g":["The final a sounds o","An a at the end, with no accent, sounds like a soft o: femna is FEH-noh and dròlla, DRAW-loh. Only the short words escape, such as la, ma or ta."]},
+
+{"n":"Eating",
+"w":[
+["bread","pah"],
+["cheese","foor-MAH-jeh"],
+["meat","kahrn"],
+["fish","pays"],
+["egg","ü-OH","Eggs: uòus."],
+["soup","SOO-poh"]],
+"p":[
+["I ate the cheese","mahn-JEH-ree loo foor-MAH-jeh"],
+["I want some fish","BAW-lee deh pays"],
+["The soup is cold","lah SOO-poh es FREH-joh"],
+["How much are the eggs?","kahnt KAWS-tahn loos ü-OHS"]],
+"g":["Some fish","When you talk about an amount without saying how much, you put de, like some: vòli de peis, I want some fish."]},
+
+{"n":"Drinking",
+"w":[
+["water","EYE-goh"],
+["milk","lahch","In Occitan it is masculine: lo lach."],
+["coffee","kah-FEH"],
+["tea","teh"],
+["wine","bee"],
+["beer","BYEH-rroh","Also cervesa."]],
+"p":[
+["I drink water","BEH-bee DY-goh"],
+["I want some coffee","BAW-lee deh kah-FEH"],
+["Coffee or tea?","kah-FEH oo teh"],
+["Do you want some wine?","bawls deh bee"],
+["Bring the beer","PAWR-toh lah BYEH-rroh"]],
+"g":["The silent n","The n at the end is hardly ever heard: vin is bee, and pan, pah. V sounds like b."]},
+
+{"n":"The house",
+"w":[
+["house/home","oos-TAHL"],
+["door","PAWR-toh"],
+["window","feh-NEHS-troh"],
+["bed","lyehch"],
+["table","TOW-loh"],
+["chair","kah-DYEH-roh"]],
+"p":[
+["It is my house","es moon oos-TAHL"],
+["We are going home","ah-NAHN ah loos-TAHL"],
+["Tom broke the window","tom koo-PEHT lah feh-NEHS-troh"],
+["It is a chair","es Ü-noh kah-DYEH-roh"],
+["The bed is comfortable","loo lyehch es koon-foor-TAH-bleh"]],
+"g":["Lo, la, l'","“The” is lo, said loo, for masculine words and la for feminine ones. Before a vowel both become l': l’ostal, l’aiga. Ostal is a cousin of hostel."]},
+
+{"n":"Animals",
+"w":[
+["dog","kah","Another very common word is gos."],
+["cat","kaht","Also gat."],
+["horse","kah-BAHL"],
+["cow","BAH-koh"],
+["bird","ow-SEHL"],
+["donkey","AH-zeh"]],
+"p":[
+["I have a black dog","eye ün kah NEH-greh"],
+["It is a horse","es ün kah-BAHL"],
+["I want this cat","BAW-lee ah-KES-teh kaht"],
+["What a pretty bird","poo-LEET ow-SEHL"]]},
+
+{"n":"What things are like",
+"w":[
+["this/that","ah-KAW"],
+["big/tall","grahn","For feminine words, grand or granda."],
+["small/little","pee-CHOO","For feminine words, pichona."],
+["new","noo-BEHL","For feminine words, novèla."],
+["old","byehl","For feminine words, vièlha."],
+["pretty/handsome","poo-LEET","For feminine words, polida."]],
+"p":[
+["This is a dog","ah-KAW es ün kah"],
+["Here is my new book","bah-KEE moon noo-BEHL LEE-breh"],
+["I am very old","swee plah byehl"],
+["Your name seems pretty to me","toon noon meh SEM-bloh poo-LEET"]]},
+
+{"n":"Colours",
+"w":[
+["white","blahnk","For feminine words, blanca."],
+["black","NEH-greh","For feminine words, negra."],
+["red","ROO-jeh","For feminine words, roja: ROO-joh."],
+["blue","blow","For feminine words, blava."],
+["green","bert","For feminine words, verda."],
+["yellow","JOW-neh","For feminine words, jauna."]],
+"p":[
+["My bicycle is red","mah bee-see-KLEH-toh es ROO-joh"],
+["Snow is white","lah nehw es BLAHN-koh"],
+["This cat is black","ah-KES-teh kaht es NEH-greh"],
+["Spring is green","lah PREE-moh es BER-doh"],
+["The lemon is yellow","loo lee-MOO es JOW-neh"],
+["The car is blue","lah bay-TÜ-roh es BLAH-boh"]],
+"g":["Colours agree","Colours change with the thing they describe: lo capèl blau, the blue hat, but la veitura es blava, the car is blue, because veitura is feminine."]},
+
+{"n":"Numbers 1 to 5",
+"w":[
+["one/a","ün","For feminine words, una."],
+["two","doos","For feminine words, doas."],
+["three","tres"],
+["four","KAH-treh"],
+["five","seenk"]],
+"p":[
+["I have two eyes","eye doos ü-EHLS"],
+["This house has three bathrooms","ah-KES-teh oos-TAHL ah tres bahns"],
+["I have just turned five","BEH-nee deh fah seenk ahns"]],
+"g":["I have just","Veni de, “I come from”, plus an infinitive is “I have just”: veni de far cinc ans, “I come from making five years”, I have just turned five."]},
+
+{"n":"Numbers 6 to 10",
+"w":[
+["six","syays"],
+["seven","seht","With an open e. With a closed e, set is thirst."],
+["eight","ü-EHCH"],
+["nine","noh","It also means new."],
+["ten","dehts"],
+["hour/time","OO-roh"]],
+"p":[
+["He speaks seven languages","PAHR-loh seht LEN-gos"],
+["I am eight years old","eye ü-EHCH ahns"],
+["The train leaves at nine","loo tren pahrt ah noh OO-ros"],
+["It is time to sleep","es OO-roh deh door-MEE"],
+["What time are you leaving?","ah KEE-noh OO-roh ten bahs"]]},
+
+{"n":"Places",
+"w":[
+["city/town","BEE-loh"],
+["street","kah-RRYEH-roh"],
+["school","es-KAW-loh"],
+["shop","boo-TEE-goh"],
+["here","eye-SEE"],
+["where","oont"]],
+"p":[
+["I am going to school","bow ah les-KAW-loh"],
+["A cat crossed the street","ün kaht trah-ber-SEHT lah kah-RRYEH-roh"],
+["Where are you going like that?","oont bahs eye-TAHL"],
+["The shop is closed on Sundays","lah boo-TEE-goh es tahm-PAH-doh loo dee-MEN-jeh"]],
+"g":["Where and where to","Ont does for both: ont vas?, where are you going?, and ont es?, where is it? It is said oont."]},
+
+{"n":"Nature",
+"w":[
+["mountain","moon-TAH-nyoh"],
+["sea","mahr","In Occitan it is always feminine: la mar."],
+["river","ryoo"],
+["tree","AHR-breh"],
+["flower","floo"],
+["field","kahn"]],
+"p":[
+["I want to see the sea","BAW-lee BAY-reh lah mahr"],
+["I want to climb this mountain","BAW-lee es-kah-lah-DAH ah-KES-toh moon-TAH-nyoh"],
+["The river water is cold","LY-goh del ryoo es FREH-doh"],
+["I am far from the tree","swee lü-EHN deh LAHR-breh"],
+["What a beautiful flower","KAH-loh BEH-loh floo"]]},
+
+{"n":"What the weather is like",
+"w":[
+["sun","soo-LEL"],
+["rain","plü-EH-joh"],
+["snow","nehw"],
+["wind","ben"],
+["cold","frech"],
+["heat/hot","kowt"]],
+"p":[
+["It is raining everywhere","ploh per-TOOT"],
+["The sun is burning","loo soo-LEL KREH-moh"],
+["Yesterday it was very cold","yehr fah-ZYAW FAWR-soh frech"],
+["The tea is still hot","loo teh es en-KAH-roh kowt"],
+["I don't like cold coffee","mah-GRAH-doh pahs loo kah-FEH frech"]]},
+
+{"n":"I am hungry",
+"w":[
+["I have","eye"],
+["hunger","fahn"],
+["thirst","set"],
+["fear","poh"],
+["money/silver","ahr-JEN"],
+["book/free","LEE-breh","It means both things."]],
+"p":[
+["I am always hungry","eye too-JOOR fahn"],
+["Tom is not thirsty","tom ah pahs set"],
+["Do you have the money?","ahs lahr-JEN"],
+["Now I am free","AH-roh swee LEE-breh"],
+["The girl is afraid of dogs","lah DRAW-loh ah poh dels kahns"]],
+"g":["I have, you have, he has","Ai is I have; as, you have; a, he has. You don't “be” hungry, you have hunger: ai fam. The same verb makes the past: ai vist, I have seen."]},
+
+{"n":"Yesterday, today, tomorrow",
+"w":[
+["today","ü-AY"],
+["yesterday","yehr"],
+["tomorrow","deh-MAH"],
+["morning","mah-TEE"],
+["now","AH-roh"],
+["always","too-JOOR"]],
+"p":[
+["Today is Tuesday","ü-AY es dee-MAHRS"],
+["I work in the morning","trah-BAH-lyee loo mah-TEE"],
+["I am not working today","trah-BAH-lyee pahs ü-AY"],
+["Yesterday I went to the cinema","yehr ah-NEH-ree ahl see-NEH-moh"]]},
+
+{"n":"Sorry, I don't understand",
+"w":[
+["sorry/pardon","per-DOO"],
+["I understand","koom-PREH-nee"],
+["I know (a fact)","SAH-bee"],
+["little (not much)","powk","A little: un pauc."],
+["Spanish","es-pah-NYAWL"],
+["why","per-KEH","Because, in an answer, is written perque."]],
+"p":[
+["I don't know where to go","SAH-bee pahs oont ah-NAH"],
+["I understand you well","teh koom-PREH-nee plah"],
+["She can speak Spanish","EH-loh sahp pahr-LAH es-pah-NYAWL"],
+["Why can't you come?","per-KEH PAW-des pahs beh-NEE"],
+["How do you know that?","koo-SEE SAH-bes ah-KAW"]]},
+
+{"n":"Shopping and asking for help",
+"w":[
+["how much/how many","kahnt"],
+["buy/to buy","kroom-PAH"],
+["expensive/dear","kahr"],
+["help","ah-JÜ-doh"],
+["doctor","MEH-jeh","Also medecin."],
+["hospital","es-pee-TAHL"]],
+"p":[
+["How much is the apple?","kahnt KAWS-toh lah POO-moh"],
+["Can I help?","PAW-dee ah-jü-DAH"],
+["I am not a doctor","swee pahs MEH-jeh"],
+["I work in a hospital","trah-BAH-lyee deens ün es-pee-TAHL"],
+["I need money to eat","meh kahl dahr-JEN per mahn-JAH"]],
+"g":["Me cal","Me cal is “it is needful to me”: me cal d’argent, I need money. With a verb after it, it is “I have to”: me cal pagar, I have to pay."]},
+
+{"n":"Monday to Friday",
+"w":[
+["week","seh-MAH-noh"],
+["Monday","dee-LÜS","The day of the moon, as in English. They all start with di, day."],
+["Tuesday","dee-MAHRS"],
+["Wednesday","dee-MEH-kres"],
+["Thursday","dee-JOHS"],
+["Friday","dee-BEN-dres"]],
+"p":[
+["See you on Monday","noos beh-ZEHN dee-LÜS"],
+["Today is Wednesday","ü-AY es dee-MEH-kres"],
+["Tomorrow is Thursday","deh-MAH es dee-JOHS"],
+["It was last week","EH-roh lah seh-MAH-noh pah-SAH-doh"]],
+"g":["Days with no “on”","For “on Monday”, this coming one, you add nothing: nos vesèm diluns. With lo in front it is a habit: lo dimenge, on Sundays."]},
+
+{"n":"Holidays and birthdays",
+"w":[
+["Saturday","dee-SAHT-teh"],
+["Sunday","dee-MEN-jeh"],
+["party/festival","FEHS-toh"],
+["birthday/anniversary","ah-nee-ber-SAH-ree"],
+["month","mes"],
+["year","ahn","The whole year, with all that happens in it, is l’annada."]],
+"p":[
+["Happy birthday","boon ah-nee-ber-SAH-ree"],
+["It is my birthday","es moon ah-nee-ber-SAH-ree"],
+["Tomorrow is Saturday","deh-MAH es dee-SAHT-teh"],
+["The party is over","lah FEHS-toh es ah-kah-BAH-doh"],
+["The fourth month is called April","loo kah-TREH mes sah-PEH-loh ah-BREEL"]]},
+
+{"n":"Clothes",
+"w":[
+["shirt","kah-MEE-zoh"],
+["jacket","BEHS-toh"],
+["dress/skirt","ROW-boh"],
+["hat","kah-PEHL"],
+["coat","mahn-TEHL"],
+["shoe","sah-BAH-toh"]],
+"p":[
+["Does this dress suit me?","mes-TAH plah ah-KES-toh ROW-boh"],
+["I need a hat","meh kahl ün kah-PEHL"],
+["It is my coat","es moon mahn-TEHL"],
+["This coat is warm","ah-KES-teh mahn-TEHL es kowt"]],
+"g":["This","This is aqueste for masculine words and aquesta for feminine ones: aqueste mantèl, aquesta rauba. The u is not heard: ah-KES-teh."]},
+
+{"n":"Everyday verbs",
+"w":[
+["eat/to eat","mahn-JAH"],
+["drink/to drink","BEHW-reh"],
+["sleep/to sleep","door-MEE"],
+["work/to work","trah-bah-LYAH"],
+["read/to read","leh-JEE"],
+["write/to write","es-KRYOO-reh"]],
+"p":[
+["I want to drink a beer","BAW-lee BEHW-reh Ü-noh BYEH-rroh"],
+["I am reading a letter","leh-JEE-see Ü-noh LEH-troh"],
+["I don't want to read this book","BAW-lee pahs leh-JEE ah-KES-teh LEE-breh"],
+["Mum is working","mah-MAH trah-BAH-lyoh"]],
+"g":["The silent r","The r at the end of these verbs is not pronounced: manjar is mahn-JAH; dormir, door-MEE; and legir, leh-JEE."]},
+
+{"n":"Can, want, go",
+"w":[
+["can/be able","poo-DEH"],
+["want/to want","boo-LEH"],
+["go/to go","ah-NAH"],
+["come/become/to come","beh-NEE"],
+["do/make/to do","fah"],
+["say/to say","DEE-reh"]],
+"p":[
+["I want to play","BAW-lee joo-GAH"],
+["You have to come","teh kahl beh-NEE"],
+["Where do you want to go?","oont boo-LEHTS ah-NAH"],
+["It has to be done","oo kahl fah"]],
+"g":["I want, I can","Vòli, I want; vòls, you want; vòl, he wants. Pòdi, I can; pòdes, you can; pòt, he can. The other verb comes straight after: vòli jogar, I want to play."]},
+
+{"n":"What has happened",
+"w":[
+["was","EH-roh"],
+["had/there was","ah-BYOY"],
+["I went (somewhere)","ah-NEH-ree"],
+["eaten","mahn-JAHT"],
+["seen","beest"],
+["come (already)","bengwt"]],
+"p":[
+["I have already eaten","eye jah mahn-JAHT"],
+["I have seen a dog","eye beest ün kah"],
+["How have you come?","koo-SEE syaws bengwt"],
+["Tom was ill","tom EH-roh mah-LOWT"]],
+"g":["I have eaten, I am come","Nearly all verbs take “have”: ai manjat, ai vist. But verbs of coming and going take “be”: siás vengut is, word for word, “you are come”, as English used to say."]},
+
+{"n":"Finding the way",
+"w":[
+["left","es-KEH-rroh"],
+["right","DREH-choh"],
+["far","lü-EHN"],
+["station","GAH-roh","The railway one."],
+["church","GLAY-zoh"],
+["bridge","poont"]],
+"p":[
+["The exit is on the right","lah soor-TEE-doh es ah DREH-choh"],
+["The exit is on the left","lah soor-TEE-doh es ah es-KEH-rroh"],
+["The station isn't far from here","lah GAH-roh es pahs lü-EHN dah-KEE"],
+["I go to church every day","bow ah lah GLAY-zoh KAH-doh joor"]]},
+
+{"n":"At the table",
+"w":[
+["salt","sahl"],
+["sugar","SÜ-kreh"],
+["oil","AW-lee"],
+["apple","POO-moh"],
+["potato/truffle","TRÜ-foh","In other areas, patana or poma de tèrra."],
+["knife","koo-TEHL"]],
+"p":[
+["Do you want some sugar?","bawls deh SÜ-kreh"],
+["I drink tea without sugar","BEH-bee loo teh sens SÜ-kreh"],
+["Put in more salt","BOO-toh my deh sahl"],
+["My mother laid the table","mah MY-reh meh-TEHT lah TOW-loh"]]},
+
+{"n":"The body",
+"w":[
+["head","kahp"],
+["eye","ü-EHL","Eyes: uèlhs."],
+["mouth","BOO-koh"],
+["hand","mah"],
+["leg","KAHM-boh"],
+["foot","peh"]],
+"p":[
+["I have dark eyes","eye loos ü-EHLS NEH-gres"],
+["Open your mouth, please","doo-BREES lah BOO-koh seh teh ply"],
+["She had a flower in her hand","ah-BYAW Ü-noh floo ah lah mah"]]},
+
+{"n":"The seasons and the sky",
+"w":[
+["spring","PREE-moh"],
+["summer","es-TYOO"],
+["autumn","ow-TOO"],
+["winter","ee-BEHR"],
+["moon","LÜ-noh"],
+["star","es-TEH-loh"]],
+"p":[
+["Summer is over","les-TYOO es ah-kah-BAHT"],
+["The moon is in the sky","lah LÜ-noh es ahl sehl"],
+["Do you like winter?","tah-GRAH-doh lee-BEHR"],
+["It is my summer hat","es moon kah-PEHL des-TYOO"]],
+"g":["I like it","Agradar works like “please”: m’agrada, it pleases me, I like it; t’agrada, you like it. To say no, pas goes after it: m’agrada pas."]}],
+
+"info":{
+"familia": [
+"Indo-European",
+"Italic",
+"Romance",
+"Occitano-Romance"
+],
+"hablantes": "Close to 600,000",
+"detalle": "According to the 2020 survey by the Public Office for the Occitan Language, it is spoken by 7% of the inhabitants of the areas studied, and the average age of its speakers is 66.",
+"historia": [
+"It was the great language of medieval poetry: in it sang the troubadours of the 12th and 13th centuries, imitated across half of Europe. Its name comes from òc, which means “yes”.",
+"In 1539 the king of France imposed French in the administration, and Occitan was gradually left for use at home. In 1904 Frédéric Mistral won the Nobel Prize in Literature with his work in Provençal.",
+"Since 2006 it has been an official language in Catalonia, where it is spoken in the Aran Valley. In France it is not."
+],
+"fuentes": [
+[
+"OPLO: encuesta de 2020 (PDF, en francés)",
+"https://www.ofici-occitan.eu/wp-content/uploads/2020/08/Synthese-4-pages-sans-traits-de-coupe.pdf"
+],
+[
+"Wikipedia: Occitan language",
+"https://en.wikipedia.org/wiki/Occitan_language"
+],
+[
+"Wikipedia: Frédéric Mistral",
+"https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Mistral"
+],
+[
+"OPLO: 2020 survey (PDF, in French)",
+"https://www.ofici-occitan.eu/wp-content/uploads/2020/08/Synthese-4-pages-sans-traits-de-coupe.pdf"
+]
+]
+},
+
+"arte":"The golden Occitan cross under a Romanesque arch of brick and stone, and the greeting bonjorn, hello",
+
+"creditos":"# Sources of the Occitan course\n\nVariety: Languedocian Occitan, in the classical spelling.\n\nSentences: from - [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). We cannot tell whether all its authors are native speakers.. Only punctuation and apostrophes have been changed. The translations were written for the course.\n\nWords: checked in the [French Wiktionary](https://fr.wiktionary.org/wiki/Catégorie:occitan) and in [Wiktionary](https://en.wiktionary.org/wiki/Category:Occitan_lemmas) (CC BY-SA 4.0). The following have no entry of their own there, and come from their use on Tatoeba: `perdon`, `fatigat`, `maridat`, the expression `bona nuèch`, the conjunction `e` and the conjugated forms (`ai`, `sabi`, `compreni`, `èra`, `aviái`, `anèri`, `manjat`, `vist`, `vengut`). The approximate pronunciation follows the Languedocian phonetics of those dictionaries. The grammar and the notes were written for the course.\n\nFlag, cover and borders: drawn for the app.\n=etiquetas\n\n## Hello and thank you\n- Bonjorn, mon amic ([13775233](https://tatoeba.org/en/sentences/show/13775233), QuentiBc)\n- Mercé plan ([13637025](https://tatoeba.org/en/sentences/show/13637025), QuentiBc)\n- Òc, pòdi ([12177788](https://tatoeba.org/en/sentences/show/12177788), QuentiBc)\n- Adieu, soi ieu ([12189766](https://tatoeba.org/en/sentences/show/12189766), QuentiBc)\n\n## How are you\n- Cossí vas? ([12177772](https://tatoeba.org/en/sentences/show/12177772), QuentiBc)\n- Cossí es? ([12848068](https://tatoeba.org/en/sentences/show/12848068), QuentiBc)\n- E ta sòrre? ([12210856](https://tatoeba.org/en/sentences/show/12210856), QuentiBc)\n- Cafè, vos prègui ([12169244](https://tatoeba.org/en/sentences/show/12169244), QuentiBc)\n\n## I, you, he, she\n- Ieu canti ([12700457](https://tatoeba.org/en/sentences/show/12700457), QuentiBc)\n- Aquò’s ieu ([12716189](https://tatoeba.org/en/sentences/show/12716189), QuentiBc)\n- I vau amb ela ([12249465](https://tatoeba.org/en/sentences/show/12249465), QuentiBc)\n- Pòdes venir amb nosautres se vòls ([12282090](https://tatoeba.org/en/sentences/show/12282090), QuentiBc)\n\n## How you feel\n- Soi plan content ([13280818](https://tatoeba.org/en/sentences/show/13280818), QuentiBc)\n- Tom es malaut ([12949050](https://tatoeba.org/en/sentences/show/12949050), QuentiBc)\n- Me sentissi fatigat ([12176095](https://tatoeba.org/en/sentences/show/12176095), QuentiBc)\n- Es maridat ([12169136](https://tatoeba.org/en/sentences/show/12169136), QuentiBc)\n\n## Name and language\n- Mon nom es Ricardo ([12180681](https://tatoeba.org/en/sentences/show/12180681), QuentiBc)\n- Parlas occitan? ([12174360](https://tatoeba.org/en/sentences/show/12174360), QuentiBc)\n- M’agrada l’occitan ([12187184](https://tatoeba.org/en/sentences/show/12187184), QuentiBc)\n- Parli pas sa lenga ([12185223](https://tatoeba.org/en/sentences/show/12185223), QuentiBc)\n\n## The family\n- Son paire es grand ([12332672](https://tatoeba.org/en/sentences/show/12332672), QuentiBc)\n- Coneissi ton fraire ([12627169](https://tatoeba.org/en/sentences/show/12627169), QuentiBc)\n- Tom es mon filh ([12738890](https://tatoeba.org/en/sentences/show/12738890), QuentiBc)\n- Ma maire es totjorn ocupada ([12843986](https://tatoeba.org/en/sentences/show/12843986), QuentiBc)\n\n## People\n- La gent parla ([12367748](https://tatoeba.org/en/sentences/show/12367748), QuentiBc)\n- La femna parla espanhòl ([12618596](https://tatoeba.org/en/sentences/show/12618596), QuentiBc)\n- La dròlla es polida ([13040474](https://tatoeba.org/en/sentences/show/13040474), QuentiBc)\n- Dròlle o dròlla? ([12220207](https://tatoeba.org/en/sentences/show/12220207), QuentiBc)\n\n## Eating\n- Mangèri lo formatge ([12229851](https://tatoeba.org/en/sentences/show/12229851), QuentiBc)\n- Vòli de peis ([12842315](https://tatoeba.org/en/sentences/show/12842315), QuentiBc)\n- La sopa es freja ([13497130](https://tatoeba.org/en/sentences/show/13497130), QuentiBc)\n- Quant còstan los uòus? ([12909969](https://tatoeba.org/en/sentences/show/12909969), QuentiBc)\n\n## Drinking\n- Bevi d’aiga ([12276769](https://tatoeba.org/en/sentences/show/12276769), QuentiBc)\n- Vòli de cafè ([12169307](https://tatoeba.org/en/sentences/show/12169307), QuentiBc)\n- Cafè o tè? ([12169311](https://tatoeba.org/en/sentences/show/12169311), QuentiBc)\n- Vòls de vin? ([12276497](https://tatoeba.org/en/sentences/show/12276497), QuentiBc)\n- Pòrta la bièrra ([12165400](https://tatoeba.org/en/sentences/show/12165400), QuentiBc)\n\n## The house\n- Es mon ostal ([12273051](https://tatoeba.org/en/sentences/show/12273051), QuentiBc)\n- Anam a l’ostal ([12376492](https://tatoeba.org/en/sentences/show/12376492), QuentiBc)\n- Tom copèt la fenèstra ([12167962](https://tatoeba.org/en/sentences/show/12167962), QuentiBc)\n- Es una cadièra ([12167952](https://tatoeba.org/en/sentences/show/12167952), QuentiBc)\n- Lo lièch es confortable ([12680318](https://tatoeba.org/en/sentences/show/12680318), QuentiBc)\n\n## Animals\n- Ai un can negre ([12223649](https://tatoeba.org/en/sentences/show/12223649), QuentiBc)\n- Es un caval ([12173556](https://tatoeba.org/en/sentences/show/12173556), QuentiBc)\n- Vòli aqueste cat ([12325031](https://tatoeba.org/en/sentences/show/12325031), QuentiBc)\n- Polit aucèl ([12322732](https://tatoeba.org/en/sentences/show/12322732), QuentiBc)\n\n## What things are like\n- Aquò es un can ([13018846](https://tatoeba.org/en/sentences/show/13018846), QuentiBc)\n- Vaquí mon novèl libre ([12716325](https://tatoeba.org/en/sentences/show/12716325), QuentiBc)\n- Soi plan vièlh ([12800661](https://tatoeba.org/en/sentences/show/12800661), QuentiBc)\n- Ton nom me sembla polit ([13135010](https://tatoeba.org/en/sentences/show/13135010), QuentiBc)\n\n## Colours\n- Ma bicicleta es roja ([13438056](https://tatoeba.org/en/sentences/show/13438056), QuentiBc)\n- La nèu es blanca ([12680477](https://tatoeba.org/en/sentences/show/12680477), QuentiBc)\n- Aqueste cat es negre ([12302296](https://tatoeba.org/en/sentences/show/12302296), QuentiBc)\n- La prima es verda ([12397696](https://tatoeba.org/en/sentences/show/12397696), QuentiBc)\n- Lo limon es jaune ([12199073](https://tatoeba.org/en/sentences/show/12199073), QuentiBc)\n- La veitura es blava ([12167571](https://tatoeba.org/en/sentences/show/12167571), QuentiBc)\n\n## Numbers 1 to 5\n- Ai dos uèlhs ([12276770](https://tatoeba.org/en/sentences/show/12276770), QuentiBc)\n- Aqueste ostal a tres banhs ([12175779](https://tatoeba.org/en/sentences/show/12175779), QuentiBc)\n- Veni de far cinc ans ([12588071](https://tatoeba.org/en/sentences/show/12588071), QuentiBc)\n\n## Numbers 6 to 10\n- Parla sèt lengas ([12804613](https://tatoeba.org/en/sentences/show/12804613), QuentiBc)\n- Ai uèch ans ([12627165](https://tatoeba.org/en/sentences/show/12627165), QuentiBc)\n- Lo tren part a nòu oras ([12333883](https://tatoeba.org/en/sentences/show/12333883), QuentiBc)\n- Es ora de dormir ([12870459](https://tatoeba.org/en/sentences/show/12870459), QuentiBc)\n- A quina ora te’n vas? ([13281240](https://tatoeba.org/en/sentences/show/13281240), QuentiBc)\n\n## Places\n- Vau a l’escòla ([12220127](https://tatoeba.org/en/sentences/show/12220127), QuentiBc)\n- Un cat traversèt la carrièra ([12690409](https://tatoeba.org/en/sentences/show/12690409), QuentiBc)\n- Ont vas aital? ([12692919](https://tatoeba.org/en/sentences/show/12692919), QuentiBc)\n- La botiga es tampada lo dimenge ([12917459](https://tatoeba.org/en/sentences/show/12917459), QuentiBc)\n\n## Nature\n- Vòli veire la mar ([12682280](https://tatoeba.org/en/sentences/show/12682280), QuentiBc)\n- Vòli escaladar aquesta montanha ([12173668](https://tatoeba.org/en/sentences/show/12173668), QuentiBc)\n- L’aiga del riu es freda ([12175852](https://tatoeba.org/en/sentences/show/12175852), QuentiBc)\n- Soi luènh de l’arbre ([12188782](https://tatoeba.org/en/sentences/show/12188782), QuentiBc)\n- Quala bèla flor ([12171575](https://tatoeba.org/en/sentences/show/12171575), QuentiBc)\n\n## What the weather is like\n- Plòu pertot ([12226294](https://tatoeba.org/en/sentences/show/12226294), QuentiBc)\n- Lo solelh crema ([13017802](https://tatoeba.org/en/sentences/show/13017802), QuentiBc)\n- Ièr, fasiá fòrça freg ([1903130](https://tatoeba.org/en/sentences/show/1903130), Zyd)\n- Lo tè es encara caud ([12602641](https://tatoeba.org/en/sentences/show/12602641), QuentiBc)\n- M’agrada pas lo cafè freg ([13086939](https://tatoeba.org/en/sentences/show/13086939), QuentiBc)\n\n## I am hungry\n- Ai totjorn fam ([12370236](https://tatoeba.org/en/sentences/show/12370236), QuentiBc)\n- Tom a pas set ([12220273](https://tatoeba.org/en/sentences/show/12220273), QuentiBc)\n- As l’argent? ([12223820](https://tatoeba.org/en/sentences/show/12223820), QuentiBc)\n- Ara soi libre ([13101547](https://tatoeba.org/en/sentences/show/13101547), QuentiBc)\n- La dròlla a paur dels cans ([13408877](https://tatoeba.org/en/sentences/show/13408877), QuentiBc)\n\n## Yesterday, today, tomorrow\n- Uèi es dimars ([13000526](https://tatoeba.org/en/sentences/show/13000526), QuentiBc)\n- Trabalhi lo matin ([12172247](https://tatoeba.org/en/sentences/show/12172247), QuentiBc)\n- Trabalhi pas uèi ([12179502](https://tatoeba.org/en/sentences/show/12179502), QuentiBc)\n- Ièr, anèri al cinèma ([12787812](https://tatoeba.org/en/sentences/show/12787812), QuentiBc)\n\n## Sorry, I don't understand\n- Sabi pas ont anar ([12229631](https://tatoeba.org/en/sentences/show/12229631), QuentiBc)\n- Te compreni plan ([13019470](https://tatoeba.org/en/sentences/show/13019470), QuentiBc)\n- Ela sap parlar espanhòl ([12718295](https://tatoeba.org/en/sentences/show/12718295), QuentiBc)\n- Perqué pòdes pas venir? ([12237808](https://tatoeba.org/en/sentences/show/12237808), QuentiBc)\n- Cossí sabes aquò? ([12314160](https://tatoeba.org/en/sentences/show/12314160), QuentiBc)\n\n## Shopping and asking for help\n- Quant còsta la poma? ([12223483](https://tatoeba.org/en/sentences/show/12223483), QuentiBc)\n- Pòdi ajudar? ([12177817](https://tatoeba.org/en/sentences/show/12177817), QuentiBc)\n- Soi pas mètge ([5287719](https://tatoeba.org/en/sentences/show/5287719), cedric)\n- Trabalhi dins un espital ([12600706](https://tatoeba.org/en/sentences/show/12600706), QuentiBc)\n- Me cal d’argent per manjar ([12774152](https://tatoeba.org/en/sentences/show/12774152), QuentiBc)\n\n## Monday to Friday\n- Nos vesèm diluns ([12175885](https://tatoeba.org/en/sentences/show/12175885), QuentiBc)\n- Uèi es dimècres ([12167894](https://tatoeba.org/en/sentences/show/12167894), QuentiBc)\n- Deman es dijòus ([12167900](https://tatoeba.org/en/sentences/show/12167900), QuentiBc)\n- Èra la setmana passada ([13166784](https://tatoeba.org/en/sentences/show/13166784), QuentiBc)\n\n## Holidays and birthdays\n- Bon anniversari ([13549913](https://tatoeba.org/en/sentences/show/13549913), QuentiBc)\n- Es mon anniversari ([12168119](https://tatoeba.org/en/sentences/show/12168119), QuentiBc)\n- Deman es dissabte ([12165444](https://tatoeba.org/en/sentences/show/12165444), QuentiBc)\n- La fèsta es acabada ([12166772](https://tatoeba.org/en/sentences/show/12166772), QuentiBc)\n- Lo quatren mes s’apèla abril ([12890194](https://tatoeba.org/en/sentences/show/12890194), QuentiBc)\n\n## Clothes\n- M’està plan aquesta rauba? ([12867663](https://tatoeba.org/en/sentences/show/12867663), QuentiBc)\n- Me cal un capèl ([11249000](https://tatoeba.org/en/sentences/show/11249000), QuentiBc)\n- Es mon mantèl ([12182705](https://tatoeba.org/en/sentences/show/12182705), QuentiBc)\n- Aqueste mantèl es caud ([12182706](https://tatoeba.org/en/sentences/show/12182706), QuentiBc)\n\n## Everyday verbs\n- Vòli beure una bièrra ([12165602](https://tatoeba.org/en/sentences/show/12165602), QuentiBc)\n- Legissi una letra ([12223965](https://tatoeba.org/en/sentences/show/12223965), QuentiBc)\n- Vòli pas legir aqueste libre ([12568872](https://tatoeba.org/en/sentences/show/12568872), QuentiBc)\n- Mamà trabalha ([12824556](https://tatoeba.org/en/sentences/show/12824556), QuentiBc)\n\n## Can, want, go\n- Vòli jogar ([12702586](https://tatoeba.org/en/sentences/show/12702586), QuentiBc)\n- Te cal venir ([13099591](https://tatoeba.org/en/sentences/show/13099591), QuentiBc)\n- Ont volètz anar? ([13099625](https://tatoeba.org/en/sentences/show/13099625), QuentiBc)\n- O cal far ([14056847](https://tatoeba.org/en/sentences/show/14056847), QuentiBc)\n\n## What has happened\n- Ai ja manjat ([14068220](https://tatoeba.org/en/sentences/show/14068220), QuentiBc)\n- Ai vist un can ([12213169](https://tatoeba.org/en/sentences/show/12213169), QuentiBc)\n- Cossí siás vengut? ([12370184](https://tatoeba.org/en/sentences/show/12370184), QuentiBc)\n- Tom èra malaut ([12949045](https://tatoeba.org/en/sentences/show/12949045), QuentiBc)\n\n## Finding the way\n- La sortida es a drecha ([12789681](https://tatoeba.org/en/sentences/show/12789681), QuentiBc)\n- La sortida es a esquèrra ([12789682](https://tatoeba.org/en/sentences/show/12789682), QuentiBc)\n- La gara es pas luènh d’aquí ([11220077](https://tatoeba.org/en/sentences/show/11220077), QuentiBc)\n- Vau a la glèisa cada jorn ([12317844](https://tatoeba.org/en/sentences/show/12317844), QuentiBc)\n\n## At the table\n- Vòls de sucre? ([12177794](https://tatoeba.org/en/sentences/show/12177794), QuentiBc)\n- Bevi lo tè sens sucre ([12592472](https://tatoeba.org/en/sentences/show/12592472), QuentiBc)\n- Bota mai de sal ([12896567](https://tatoeba.org/en/sentences/show/12896567), QuentiBc)\n- Ma maire metèt la taula ([13084728](https://tatoeba.org/en/sentences/show/13084728), QuentiBc)\n\n## The body\n- Ai los uèlhs negres ([12852933](https://tatoeba.org/en/sentences/show/12852933), QuentiBc)\n- Dobrís la boca, se te plai ([11249070](https://tatoeba.org/en/sentences/show/11249070), QuentiBc)\n- Aviá una flor a la man ([13140045](https://tatoeba.org/en/sentences/show/13140045), QuentiBc)\n\n## The seasons and the sky\n- L’estiu es acabat ([12929993](https://tatoeba.org/en/sentences/show/12929993), QuentiBc)\n- La luna es al cèl ([12602334](https://tatoeba.org/en/sentences/show/12602334), QuentiBc)\n- T’agrada l’ivèrn? ([12223874](https://tatoeba.org/en/sentences/show/12223874), QuentiBc)\n- Es mon capèl d’estiu ([12723053](https://tatoeba.org/en/sentences/show/12723053), QuentiBc)\n"}

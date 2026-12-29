@@ -1,0 +1,79 @@
+{"titulo":"Coplas",
+"texto":"Lo que se cantaba en los bailes, en la hoguera y detrás del rebaño, explicado palabra por palabra. Toca cada verso para ver qué dice.",
+
+"poemas":[
+{"a":"Popular",
+"n":"Este pandeiru que toco",
+"d":"Copla de pandero",
+"c":"Es la copla que has ido leyendo por trozos en las lecciones. Se cantaba al son del pandero cuadrado, casi siempre por mujeres, y cada una le añadía sus versos.",
+"v":[
+["Este pandeiru que toco","éste pandéiru que tóco","Este pandero que toco",[["pandeiru","pandéiru","pandero"],["toco","tóco","toco"]]],
+["y este que llevo na manu","i éste que llébo na mánu","y este que llevo en la mano",[["llevo","llébo","llevo"],["na","na","en la"],["manu","mánu","mano"]]],
+["ye de la mía cuñadina,","ye de la mía cuñadína","es de mi cuñadita,",[["ye","ye","es"],["cuñadina","cuñadína","cuñadita"]]],
+["la muyer del mieu hermanu.","la muyér del mieu ermánu","la mujer de mi hermano.",[["muyer","muyér","mujer"],["mieu","mieu","mi"],["hermanu","ermánu","hermano"]]],
+["Toca, compañeira, toca,","tóca compañéira tóca","Toca, compañera, toca,",[["compañeira","compañéira","compañera"]]],
+["y allegra los corazones,","i allégra los corazónes","y alegra los corazones,",[["allegra","allégra","alegra"],["corazones","corazónes","corazones"]]],
+["que nun digan que tenemos","que nun dígan que tenémos","que no digan que tenemos",[["nun","nun","no"],["digan","dígan","digan"]]],
+["pena por outros amores.","péna por óutros amóres","pena por otros amores.",[["pena","péna","pena"],["outros","óutros","otros"],["amores","amóres","amores"]]]],
+"q":[
+["¿De quién es el pandero?","De la cuñada","De la madre","De la abuela"],
+["¿Qué no quieren que digan?","Que tienen pena","Que cantan mal","Que son pobres"]]},
+
+{"a":"Popular",
+"n":"Mándanme cantare",
+"d":"Copla de pandero",
+"c":"El final de la canción, cuando la que toca se cansa y se despide. Fíjate en los verbos con -e: cantare, baillare, toucare.",
+"v":[
+["Mándanme cantare, nun sei;","mándanme cantáre nun sei","Me mandan cantar, no sé;",[["mándanme","mándanme","me mandan"],["cantare","cantáre","cantar"],["sei","sei","sé"]]],
+["mándanme baillare, tampoucu;","mándanme bailláre tampóucu","me mandan bailar, tampoco;",[["baillare","bailláre","bailar"],["tampoucu","tampóucu","tampoco"]]],
+["mándanme toucare'l pandeiru,","mándanme toucárel pandéiru","me mandan tocar el pandero,",[["toucare'l","toucárel","tocar el"]]],
+["y eso sí que sei un poucu.","i éso sí que sei un póucu","y eso sí que sé un poco.",[["eso","éso","eso"],["poucu","póucu","poco"]]],
+["Y agora nun canto más,","i agóra nun cánto más","Y ahora no canto más,",[["agora","agóra","ahora"],["canto","cánto","canto"]]],
+["acabóuseme la gracia,","acabóuseme la grácia","se me acabó la gracia,",[["acabóuseme","acabóuseme","se me acabó"],["gracia","grácia","gracia"]]],
+["y la pouca que me queda","i la póuca que me quéda","y la poca que me queda",[["pouca","póuca","poca"],["queda","quéda","queda"]]],
+["vou deixala pa mieu casa.","bou deishála pa mieu cása","voy a dejarla para mi casa.",[["vou","bou","voy a"],["deixala","deishála","dejarla"]]]],
+"q":[
+["¿Qué sabe hacer un poco?","Tocar el pandero","Bailar","Cantar"],
+["¿Para dónde guarda la gracia que le queda?","Para su casa","Para la fiesta","Para mañana"]]},
+
+{"a":"Popular",
+"n":"El gatu y la morciella",
+"d":"Copla de risa",
+"c":"Una copla disparatada de las que se contaban en el filandón.",
+"v":[
+["Cuando me paríu mi madre","cuándo me paríu mi mádre","Cuando me parió mi madre",[["cuando","cuándo","cuando"],["paríu","paríu","parió"],["madre","mádre","madre"]]],
+["paríume nuna escudiella;","paríume núna escudiélla","me parió en una escudilla;",[["paríume","paríume","me parió"],["nuna","núna","en una"],["escudiella","escudiélla","escudilla"]]],
+["vieno'l gatu y comiéume","biénol gátu i comiéume","vino el gato y me comió",[["vieno'l","biénol","vino el"],["gatu","gátu","gato"],["comiéume","comiéume","me comió"]]],
+["cuntando que yera morciella.","cuntándo que yéra morciélla","creyendo que era morcilla.",[["cuntando","cuntándo","contando, creyendo"],["yera","yéra","era"],["morciella","morciélla","morcilla"]]]],
+"q":[
+["¿Quién se lo comió?","El gato","El lobo","El perro"],
+["¿Con qué lo confundió?","Con una morcilla","Con un ratón","Con un queso"]]},
+
+{"a":"Popular, Rabanal Viejo",
+"n":"Adiós, ouveyas del alma",
+"d":"Cantar de pastores, recogido en 1909",
+"c":"El pastor cambia de amo por San Juan y se despide del rebaño. Les desea a las ovejas un pastor mejor y buenos pastos.",
+"v":[
+["Adiós, ouveyas del alma,","adiós oubéyas del álma","Adiós, ovejas del alma,",[["adiós","adiós","adiós"],["ouveyas","oubéyas","ovejas"],["alma","álma","alma"]]],
+["cordeiros del alma mía;","cordéiros del álma mía","corderos del alma mía;",[["cordeiros","cordéiros","corderos"],["mía","mía","mía"]]],
+["Dios vos traya outru pastor","dios bos tráya óutru pastór","Dios os traiga otro pastor",[["vos","bos","os"],["traya","tráya","traiga"],["outru","óutru","otro"],["pastor","pastór","pastor"]]],
+["que vos dé mejor guarida,","que bos dé mejór guarída","que os dé mejor refugio,",[["dé","dé","dé"],["guarida","guarída","refugio"]]],
+["que vos lleve monte abajo,","que bos llébe mónte abájo","que os lleve monte abajo,",[["lleve","llébe","lleve"],["abajo","abájo","abajo"]]],
+["que vos traya monte arriba,","que bos tráya mónte arríba","que os traiga monte arriba,",[["monte","mónte","monte"],["arriba","arríba","arriba"]]],
+["a beber del agua fría.","a bebér del água fría","a beber del agua fría.",[["beber","bebér","beber"],["agua","água","agua"],["fría","fría","fría"]]]],
+"q":[
+["¿De quién se despide?","De las ovejas","De su madre","De su novia"],
+["¿Qué les desea?","Otro pastor mejor","Mucha nieve","Que vuelvan a casa"]]},
+
+{"a":"Popular, Rabanal Viejo",
+"n":"Adivina: ¿qué soy?",
+"d":"Adivinanza recogida en 1909",
+"c":"La respuesta es la mora: flor blanca, fruto verde, después rojo y al final negro.",
+"v":[
+["Blanco fui mi ñacimientu,","blánco fui mi ñacimiéntu","Blanco fue mi nacimiento,",[["blanco","blánco","blanco"],["fui","fui","fue"],["ñacimientu","ñacimiéntu","nacimiento"]]],
+["verde lluego mi niñez,","bérde lluégo mi niñéz","verde luego mi niñez,",[["verde","bérde","verde"],["lluego","lluégo","luego"],["niñez","niñéz","niñez"]]],
+["mi mucedade encarnada,","mi mucedáde encarnáda","mi juventud encarnada,",[["mucedade","mucedáde","juventud"],["encarnada","encarnáda","roja"]]],
+["negra mi curta vejez.","négra mi cúrta bejéz","negra mi corta vejez.",[["negra","négra","negra"],["curta","cúrta","corta"],["vejez","bejéz","vejez"]]]],
+"q":[
+["¿Qué es?","La mora","La cereza","La uva"],
+["¿De qué color es de joven?","Roja","Blanca","Azul"]]}]}

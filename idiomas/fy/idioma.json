@@ -1,0 +1,9 @@
+{"voz":"Todas se pueden escuchar, con voz sintética.",
+"portada":{"svg":"portada.svg"},
+"tema":"tema.css",
+
+"sobrantes":{"palabras":["boek","kat","fisk","moai","trije","hûs","molke"],"evitar":["ik","do","hy","sy","jo","it","de","in","is","dat","dit","wa","wat","no","hjoed","juster","moarn","goeie","ja","nee"]},
+
+"audio":[{"archivo":"voz.json","w":[0,117],"p":[0,72]},
+{"archivo":"voz2.json","w":[118,129],"p":[73,81]},
+{"archivo":"voz3.json","w":[130,189],"p":[82,120]}]}

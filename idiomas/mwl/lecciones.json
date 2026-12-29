@@ -1,0 +1,638 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, preguntar, la familia, la casa, los animales, contar y hablar de tu tierra.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16]],
+["A1","Por Tierra de Miranda","Comprar, estudiar, la fiesta de los pauliteiros, la salud y las estaciones.",[17,18,19,20,21,22,23]],
+["A2","Más mirandés","Contar lo que pasó, hablar de lo fácil y lo difícil, y leer una fábula y los derechos humanos.",[24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["oulá","oulá","hola","",""],
+["adius","ádius","adiós","",""],
+["oubrigado","oubrigádo","gracias","","Lo dice un hombre. Una mujer, oubrigada."],
+["buonos dies","buónos díes","buenos días","",""],
+["por fabor","por fabór","por favor","",""],
+["si","si","sí","",""]],
+"f":[
+["bun","bun","buen","",""],
+["Natal","natál","Navidad","",""],
+["stou","stou","estoy","",""],
+["d'acuordo","dacuórdo","de acuerdo","",""],
+["nun","nun","no","",""],
+["sabo","sábo","sé","",""]],
+"p":[
+["Bun Natal!","bun natál","¡Feliz (buen) Navidad!",[]],
+["Stou d'acuordo","stou dacuórdo","Estoy de acuerdo",[]],
+["Nun sabo!","nun sábo","¡No sé!",[]]],
+"g":["Cómo se lee","El mirandés se habla en Miranda do Douro, en la esquina de Portugal que toca con Zamora. Es hermano del leonés y del asturiano. Lh es nuestra ll; nh, la ñ; ch, la de «chico»; x, la sh de «show». La ç y la s suenan como una s; la z zumba, como la z inglesa. La j es la del portugués, una sh con voz; en la guía la escribimos y. No hay v: siempre b. Solo se ponen signos de pregunta y de exclamación al final.",[]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["you","you","yo","",""],
+["tu","tu","tú","",""],
+["el","el","él","",""],
+["eilha","éilla","ella","",""],
+["nós","nós","nosotros/nosotras","",""],
+["bós","bós","vosotros/vosotras","",""]],
+"f":[
+["sou","sou","soy","",""],
+["houmano","oumáno","humano","",""],
+["tamien","támien","también","",""],
+["la","la","la","",""],
+["bi","bi","vi","",""]],
+"p":[
+["You sou houmano","you sou oumáno","Yo soy humano",[]],
+["You nun sabo","you nun sábo","Yo no sé",[]],
+["You tamien la bi","you támien la bi","Yo también la vi",[]]],
+"g":["El no es «el»","Ojo: el es «él», la persona. El artículo «el» se dice l, una letra sola: l perro, el perro. Si va detrás de una vocal, se apoya en ella al hablar.",[]]},
+
+{"n":"Preguntas",
+"w":[
+["quei","quei","qué","","Delante de un nombre, que."],
+["quien","quien","quién","",""],
+["adonde","adónde","dónde/adónde","",""],
+["quando","kuándo","cuándo","",""],
+["cumo","cúmo","cómo","",""],
+["porquei","porquéi","por qué","",""]],
+"f":[
+["que","que","qué (delante de un nombre)","",""],
+["nome","nóme","nombre","",""],
+["ten","ten","tiene","",""],
+["stá","stá","está","",""],
+["me","me","me","",""],
+["perguntes","pergúntes","preguntes","",""]],
+"p":[
+["Que nome ten?","que nóme ten","¿Qué nombre tiene?",[]],
+["Adonde stá el?","adónde stá el","¿Dónde está él?",[]],
+["Nun me perguntes porquei","nun me pergúntes porquéi","No me preguntes por qué",[]]],
+"g":["Stá, stou, screbir","Donde el castellano pone una e delante de la s, el mirandés no pone nada: stá, está; stou, estoy; scuola, escuela; screbir, escribir. Suena casi como una sh muy corta.",[1]]},
+
+{"n":"Cómo estás",
+"w":[
+["feliç","felís","feliz","",""],
+["buono","buóno","bueno","",""],
+["guapo","guápo","guapo","",""],
+["bielho","biéllo","viejo","",""],
+["nuobo","nuóbo","nuevo","",""],
+["cheno","chéno","lleno","",""]],
+"f":[
+["sós","sós","eres","",""],
+["tan","tan","tan","",""],
+["bundadoso","bundadózo","bondadoso","",""],
+["seias","séias","seas","",""],
+["anfantil","anfantíl","infantil","",""]],
+"p":[
+["Stou cheno","stou chéno","Estoy lleno",[]],
+["Sós tan bundadoso!","sós tan bundadózo","¡Eres tan bondadoso!",[]],
+["Nun seias tan anfantil","nun séias tan anfantíl","No seas tan infantil",[]]],
+"g":["Buono, nuobo, puorta","El mirandés cambia la o fuerte del latín por uo: buono, bueno; nuobo, nuevo; puorta, puerta; fuogo, fuego. Donde el castellano dice ue, él dice uo. Con la e hace ie, como nosotros: tierra, bielho, diente.",[]]},
+
+{"n":"Comer",
+"w":[
+["pan","pan","pan","",""],
+["auga","áuga","agua","",""],
+["bino","bíno","vino","",""],
+["lheite","lléite","leche","",""],
+["maçana","masána","manzana","",""],
+["chicha","chícha","carne","","También carne."]],
+"f":[
+["ye","ye","es","",""],
+["bida","bída","vida","",""],
+["piérxigos","piérshigos","melocotones","",""],
+["son","son","son","",""],
+["doces","dóses","dulces","",""],
+["i","i","y","",""]],
+"p":[
+["Auga ye bida","áuga ye bída","Agua es vida",[]],
+["Piérxigos son doces","piérshigos son dóses","Los melocotones son dulces (melocotones son dulces)",[]],
+["Chicha i pan","chícha i pan","Carne y pan",[]]],
+"g":["Ye, como en asturiano","«Es» se dice ye, igual que en asturiano y en leonés: you sou, tu sós, el ye. Y muchas palabras que en castellano empiezan por l tienen lh, nuestra ll: lheite, lhobo, lhuna, lhéngua.",[0]]},
+
+{"n":"Animales",
+"w":[
+["perro","pérro","perro","",""],
+["gato","gáto","gato","",""],
+["baca","báca","vaca","",""],
+["canhona","cañóna","oveja","",""],
+["cochino","cochíno","cerdo","",""],
+["lhobo","llóbo","lobo","",""]],
+"f":[
+["l","l","el","",""],
+["come","cóme","come","",""],
+["las","las","las","",""],
+["maçanas","masánas","manzanas","",""],
+["tou","tou","tu (de ti)","",""],
+["muorde","muórde","muerde","",""]],
+"p":[
+["L cochino come las maçanas","l cochíno cóme las masánas","El cerdo come las manzanas",[]],
+["L tou perro muorde?","l tou pérro muórde","¿Tu perro muerde? (¿El tu perro muerde?)",[]]],
+"g":["L tou perro","Delante de mi, tu y su va el artículo, como en leonés: l tou perro, «el tu perro»; la mie casa, «la mi casa». El animal más famoso de la zona es el burro de Miranda, peludo y tranquilo, que estuvo a punto de desaparecer.",[1]]},
+
+{"n":"La familia",
+"w":[
+["pai","pai","padre","",""],
+["mai","mai","madre","",""],
+["armano","armáno","hermano","",""],
+["armana","armána","hermana","",""],
+["filhos","fíllos","hijos","","Uno solo, filho."],
+["filha","fílla","hija","",""]],
+"f":[
+["nuosso","nuóso","nuestro","",""],
+["stais","stais","estáis","",""],
+["ne","ne","en (delante de l)","",""],
+["cielo","siélo","cielo","",""],
+["ls","ls","los","",""],
+["mius","mius","mis","",""]],
+"p":[
+["Pai nuosso, que stais ne l cielo","pai nuóso que stais ne l siélo","Padre nuestro, que estáis en el cielo",[]],
+["Ls mius filhos","ls mius fíllos","Mis hijos (los mis hijos)",[]]],
+"g":["Ne l, de l, a l","El artículo l va siempre suelto: ne l cielo, en el cielo; de l pai, del padre. El plural es ls: ls filhos, los hijos. Fíjate en que se habla de vos a Dios, stais, como en el castellano antiguo.",[0,1]]},
+
+{"n":"La casa",
+"w":[
+["casa","cáza","casa","",""],
+["puorta","puórta","puerta","",""],
+["jinela","yinéla","ventana","",""],
+["cama","cáma","cama","",""],
+["chabe","chábe","llave","",""],
+["lhume","llúme","fuego/lumbre","",""]],
+"f":[
+["eilhes","éilles","ellos","",""],
+["stán","stán","están","",""],
+["indo","índo","yendo","",""],
+["pa","pa","para/a","",""],
+["tenes","ténes","tienes","",""],
+["tengo-la","téngo-la","la tengo","",""]],
+"p":[
+["Eilhes stán indo pa casa","éilles stán índo pa cáza","Ellos están yendo a casa",[]],
+["Tenes la chabe?","ténes la chábe","¿Tienes la llave?",[]],
+["Si, tengo-la","si téngo-la","Sí, la tengo",[]]],
+"g":["Chabe, chamar, chober","Donde el castellano tiene ll al principio, el mirandés tiene ch, como el portugués y el oeste de León: chabe, llave; chamar, llamar; chober, llover; cheno, lleno. El pronombre va detrás del verbo, con un guion: tengo-la.",[1,2]]},
+
+{"n":"La lengua",
+"w":[
+["lhéngua","lléngua","lengua","",""],
+["palabra","palábra","palabra","",""],
+["mirandés","mirandés","mirandés","",""],
+["falar","falár","hablar","",""],
+["studar","studár","estudiar","",""],
+["antender","antendér","entender","",""]],
+"f":[
+["se","se","se","",""],
+["diç","dis","dice","",""],
+["esta","ésta","esta","",""],
+["esto","ésto","esto","",""],
+["screbido","screbído","escrito","",""],
+["an","an","en","",""]],
+"p":[
+["Cumo se diç esta palabra?","cúmo se dis ésta palábra","¿Cómo se dice esta palabra?",[]],
+["Esto stá screbido an mirandés","ésto stá screbído an mirandés","Esto está escrito en mirandés",[]]],
+"g":["Una lengua oficial","El mirandés está reconocido por ley en Portugal desde 1999, y se puede estudiar en las escuelas de Miranda. Hasta finales del siglo XIX nadie lo había escrito: el primero en estudiarlo fue José Leite de Vasconcelos, en 1882. An es «en»; en muchas palabras, el en- del principio se vuelve an-: antender, entender.",[1]]},
+
+{"n":"La gente",
+"w":[
+["home","óme","hombre","",""],
+["mulhier","mulliér","mujer","",""],
+["moço","móso","joven/mozo","",""],
+["nino","níno","niño","",""],
+["amigo","amígo","amigo","",""],
+["pessona","pesóna","persona","",""]],
+"f":[
+["l'home","llóme","el hombre","",""],
+["chubiu","chubiú","subió","",""],
+["scaleiras","scaléiras","escaleras","",""],
+["moços","mósos","jóvenes/mozos","",""]],
+"p":[
+["L'home chubiu las scaleiras","llóme chubiú las scaléiras","El hombre subió las escaleras",[]],
+["Ls moços stán d'acuordo","ls mósos stán dacuórdo","Los jóvenes están de acuerdo",[]]],
+"g":["L'home","Delante de una vocal, el artículo l se pega con un apóstrofo: l'home, el hombre; l'auga, el agua; l'uolho, el ojo.",[0]]},
+
+{"n":"Contar",
+"w":[
+["un","un","uno/un","",""],
+["dous","dous","dos","","En femenino, dues."],
+["trés","trés","tres","",""],
+["quatro","kuátro","cuatro","",""],
+["cinco","sínco","cinco","",""],
+["seis","seis","seis","",""]],
+"f":[
+["tengo","téngo","tengo","",""],
+["gatos","gátos","gatos","",""]],
+"p":[
+["Tengo dous gatos","téngo dous gátos","Tengo dos gatos",[]],
+["Un, dous, trés, quatro, cinco, seis","un dous trés kuátro sínco seis","Uno, dos, tres, cuatro, cinco, seis",[]]],
+"g":["Dous y dues","El dos tiene dos formas: dous gatos, dos gatos; dues bacas, dos vacas. También el uno: un perro, ũa baca. La ũ lleva una tilde ondulada porque se dice por la nariz.",[0]]},
+
+{"n":"Contar más",
+"w":[
+["siete","siéte","siete","",""],
+["uito","uíto","ocho","",""],
+["nuobe","nuóbe","nueve","",""],
+["dieç","dies","diez","",""],
+["binte","bínte","veinte","",""],
+["cien","sien","cien","",""]],
+"f":[
+["bibo","bíbo","vivo","",""],
+["eiqui","eiquí","aquí","",""],
+["fai","fai","hace","",""],
+["anhos","áños","años","",""],
+["uns","uns","unos","",""],
+["trinta","trínta","treinta","",""]],
+"p":[
+["Siete, uito, nuobe, dieç","siéte uíto nuóbe dies","Siete, ocho, nueve, diez",[]],
+["Bibo eiqui fai dieç anhos","bíbo eiquí fai dies áños","Vivo aquí desde hace diez años (hace diez años)",[]],
+["El ten uns trinta anhos","el ten uns trínta áños","Él tiene unos treinta años",[]]],
+"g":["Eiqui, eilhi, eigual","Muchas palabras empiezan por ei- donde el castellano tiene una a, una e o una i: eiqui, aquí; eilhi, allí; eigual, igual; eigreija, iglesia.",[1]]},
+
+{"n":"El cuerpo",
+"w":[
+["uolho","uóllo","ojo","",""],
+["cabeça","cabésa","cabeza","",""],
+["mano","máno","mano","",""],
+["boca","bóca","boca","",""],
+["diente","diénte","diente","",""],
+["coraçon","corasón","corazón","",""]],
+"f":[
+["ciego","siégo","ciego","",""],
+["de","de","de","",""],
+["l'uolho","luóllo","el ojo","",""],
+["dreito","dréito","derecho","",""]],
+"p":[
+["Uolho por uolho, diente por diente","uóllo por uóllo diénte por diénte","Ojo por ojo, diente por diente",[]],
+["Sou ciego de l'uolho dreito","sou siégo de luóllo dréito","Soy ciego del ojo derecho",[]]],
+"g":["Coraçon, liçon","Lo que en castellano acaba en -ón, en mirandés acaba en -on, sin tilde, y se dice con fuerza al final: coraçon, liçon, cançon. En portugués sería coração: ahí se ve que el mirandés no es portugués.",[]]},
+
+{"n":"Los colores",
+"w":[
+["branco","bránco","blanco","",""],
+["negro","négro","negro","",""],
+["burmeilho","burméillo","rojo","",""],
+["berde","bérde","verde","",""],
+["amarielho","amariéllo","amarillo","",""],
+["azul","azúl","azul","",""]],
+"f":[
+["mie","míe","mi","",""],
+["çamarra","samárra","zamarra","",""],
+["seca","séca","seca","",""],
+["tue","tue","tu (de una cosa femenina)","",""],
+["teç","tes","piel","",""],
+["amerosa","ameróza","suave","",""]],
+"p":[
+["La mie çamarra ye seca","la míe samárra ye séca","Mi zamarra está seca (la mi zamarra es seca)",[]],
+["La tue teç ye amerosa","la tue tes ye ameróza","Tu piel es suave (la tu piel es suave)",[]]],
+"g":["Mie, tue, sue","Mi, tu y su cambian con lo que se tiene: l miu perro, la mie casa; l tou gato, la tue casa; l sou amigo, la sue amiga. La capa d'honras, la capa de lana parda bordada de Miranda, es la prenda más famosa de la tierra.",[0,1]]},
+
+{"n":"La tierra y el cielo",
+"w":[
+["sol","sol","sol","",""],
+["lhuna","llúna","luna","",""],
+["tierra","tiérra","tierra","",""],
+["monte","mónte","monte","",""],
+["mar","mar","mar","",""],
+["frol","frol","flor","",""]],
+"f":[
+["calor","calór","calor","",""],
+["streforma","strefórma","transforma","",""],
+["bafo","báfo","vapor","",""],
+["nua","nua","en una","",""],
+["cidade","sidáde","ciudad","",""]],
+"p":[
+["La calor streforma auga an bafo","la calór strefórma áuga an báfo","El calor transforma agua en vapor",[]],
+["Nun bibo nua cidade","nun bíbo nua sidáde","No vivo en una ciudad",[]]],
+"g":["El Duero","La Tierra de Miranda acaba en los Arribes: el río Duero, l Douro, corre abajo, entre paredes de roca, y hace de frontera con Zamora. Al otro lado se hablaba leonés. Por eso las dos lenguas se parecen tanto.",[]]},
+
+{"n":"Cuándo",
+"w":[
+["hoije","óiye","hoy","",""],
+["onte","ónte","ayer","",""],
+["manhana","mañána","mañana","",""],
+["agora","agóra","ahora","",""],
+["siempre","siémpre","siempre","",""],
+["nunca","núnca","nunca","",""]],
+"f":[
+["bai","bai","va","",""],
+["a","a","a","",""],
+["benir","benír","venir","",""],
+["Internet","intérnet","Internet","",""],
+["studieste","studiéste","estudiaste","",""]],
+"p":[
+["El nun bai a benir hoije","el nun bai a benír óiye","Él no va a venir hoy",[]],
+["Internet ye pa siempre","intérnet ye pa siémpre","Internet es para siempre",[]],
+["Nunca studieste mirandés?","núnca studiéste mirandés","¿Nunca estudiaste mirandés?",[]]],
+"g":["Bai a benir","El futuro se hace como en castellano: bai a benir, va a venir. El portugués diría vai vir, sin la a. En eso el mirandés se queda de este lado de la frontera.",[0]]},
+
+{"n":"Dónde",
+"w":[
+["acá","acá","acá","",""],
+["alhá","allá","allá","",""],
+["drento","drénto","dentro","",""],
+["fuora","fuóra","fuera","",""],
+["acerca","asérca","cerca","",""],
+["loinge","lóinye","lejos","",""]],
+"f":[
+["hai","ai","hay","",""],
+["café","café","café","",""],
+["eilhi","eillí","allí","",""],
+["camboio","cambóio","tren","",""]],
+"p":[
+["Eilha stá acá","éilla stá acá","Ella está acá",[]],
+["Hai un café eilhi?","ai un café eillí","¿Hay un café allí?",[]],
+["Adonde bai l camboio?","adónde bai l cambóio","¿Adónde va el tren?",[]]],
+"g":["El camboio que ya no llega","Camboio es «tren», como en portugués. A Miranda nunca llegó del todo: la línea del Sabor se quedaba en Duas Igrejas, a unos kilómetros, y cerró en 1988. Has llegado al final del A0.",[2]]},
+
+{"n":"Comprar y trabajar",
+"w":[
+["mercar","mercár","comprar","",""],
+["bender","bendér","vender","",""],
+["pagar","pagár","pagar","",""],
+["trabalhar","traballár","trabajar","",""],
+["carro","cárro","coche","",""],
+["denheiro","deñéiro","dinero","",""]],
+"f":[
+["quiero","quiéro","quiero","",""],
+["necito","nesíto","necesito","",""],
+["merquei","merquéi","compré","",""],
+["miu","miu","mi (de una cosa masculina)","",""],
+["purmeiro","purméiro","primer","",""]],
+"p":[
+["Quiero mercar","quiéro mercár","Quiero comprar",[]],
+["Necito mercar un","nesíto mercár un","Necesito comprar uno",[]],
+["Merquei l miu purmeiro carro","merquéi l miu purméiro cárro","Compré mi primer coche (el mi primer coche)",[]]],
+"g":["Mercar","Comprar es mercar, igual que en asturiano y en leonés. Yo compré se dice merquei: el pasado de yo acaba en -ei, falei, hablé; studei, estudié. El de él acaba en -ou: mercou, falou.",[0,2]]},
+
+{"n":"Querer y saber",
+"w":[
+["querer","querér","querer","",""],
+["poder","podér","poder","",""],
+["saber","sabér","saber","",""],
+["fazer","fazér","hacer","",""],
+["dezir","dezír","decir","",""],
+["haber","abér","haber","",""]],
+"f":[
+["esso","éso","eso","",""],
+["to","to","todo","",""],
+["tenen","ténen","tienen","",""],
+["te","te","te","",""],
+["deberie","deberíe","debería","",""],
+["chamar","chamár","llamar","",""]],
+"p":[
+["Esso ye to l que tengo de dezir","éso ye to l que téngo de dezír","Eso es todo lo que tengo que decir",[]],
+["Eilhes nun tenen que saber","éilles nun ténen que sabér","Ellos no tienen que saber",[]],
+["Que te deberie chamar?","que te deberíe chamár","¿Qué te debería llamar?",[]]],
+"g":["Tengo de dezir","Tener que hacer algo se dice de dos maneras: tener que y tener de. Lo mismo pasa en asturiano: tengo de facer. L que es «lo que»: to l que tengo, todo lo que tengo.",[0,1]]},
+
+{"n":"La escuela",
+"w":[
+["scuola","scuóla","escuela","",""],
+["porsor","porsór","profesor","",""],
+["lhibro","llíbro","libro","",""],
+["lher","ller","leer","",""],
+["screbir","screbír","escribir","",""],
+["daprender","daprendér","aprender","",""]],
+"f":[
+["queries","queríes","querías","",""],
+["conheço","coñéso","conozco","",""],
+["repuosta","repuósta","respuesta","",""],
+["fui","fui","fue","",""],
+["defícele","defísele","difícil","",""]],
+"p":[
+["L lhibro stá adonde queries","l llíbro stá adónde queríes","El libro está donde querías",[]],
+["You conheço la repuosta","you coñéso la repuósta","Yo conozco la respuesta",[]],
+["Fui defícele studar mirandés","fui defísele studár mirandés","Fue difícil estudiar mirandés",[]]],
+"g":["Queries, sabie, tenie","Donde el castellano dice quería, sabía, tenía, el mirandés dice querie, sabie, tenie. Es una de las cosas en que más se nota. Porsor es profesor, y daprender, aprender.",[0]]},
+
+{"n":"Lo que gusta",
+"w":[
+["gustar","gustár","gustar","",""],
+["cantar","cantár","cantar","",""],
+["beile","béile","baile","",""],
+["música","múzica","música","",""],
+["fiesta","fiésta","fiesta","",""],
+["gaita","gáita","gaita","",""]],
+"f":[
+["l'amor","lamór","el amor","",""],
+["ama","áma","ama","",""],
+["gustais","gustáis","os gustan","",""],
+["moránganos","moránganos","fresas","",""],
+["cuido","cuído","creo","",""],
+["Tom","tom","Tom","",""]],
+"p":[
+["L'amor ama l'amor","lamór áma lamór","El amor ama el amor",[]],
+["Bós gustais de moránganos?","bós gustáis de moránganos","¿Os gustan las fresas?",[]],
+["Cuido que Tom ye un nome guapo","cuído que tom ye un nóme guápo","Creo que Tom es un nombre guapo",[]]],
+"g":["Gustar de","En mirandés gusta uno, no la cosa: you gusto de cantar, «yo gusto de cantar», me gusta cantar. Los pauliteiros son la gran fiesta de Miranda: ocho hombres con falda blanca, que bailan chocando palos al son de la gaita.",[1]]},
+
+{"n":"La salud",
+"w":[
+["doutor","doutór","doctor/médico","",""],
+["salude","salúde","salud","",""],
+["delor","delór","dolor","",""],
+["fame","fáme","hambre","",""],
+["sede","séde","sed","",""],
+["drumir","drumír","dormir","",""]],
+"f":[
+["dixo-me","dísho-me","me dijo","",""],
+["ir","ir","ir","",""],
+["fago","fágo","hago","",""],
+["çporto","spórto","deporte","",""],
+["quaije","kuáiye","casi","",""],
+["dies","díes","días","",""]],
+"p":[
+["L doutor dixo-me pa ir pa la cama","l doutór dísho-me pa ir pa la cáma","El doctor me dijo que fuera a la cama (me dijo para ir para la cama)",[]],
+["Fago çporto quaije to ls dies","fágo spórto kuáiye to ls díes","Hago deporte casi todos los días",[]]],
+"g":["Çporto, çculpa","Aquí la s del principio se ha vuelto ç delante de p, de c y de otras letras: çporto, deporte; çculpa, disculpa; çcubrir, descubrir. To ls dies es «todos los días».",[1]]},
+
+{"n":"Las estaciones",
+"w":[
+["ambierno","ambiérno","invierno","",""],
+["primabera","primabéra","primavera","",""],
+["berano","beráno","verano","",""],
+["outonho","outóño","otoño","",""],
+["friu","friu","frío","",""],
+["bento","bénto","viento","","También biento."]],
+"f":[
+["naciu","nasiú","nació","",""],
+["cantando","cantándo","cantando","",""],
+["passei","paséi","pasé","",""],
+["passou","pasóu","pasó","",""]],
+"p":[
+["Adonde el naciu ye friu","adónde el nasiú ye friu","Donde él nació es frío",[]],
+["Cantando l berano passei","cantándo l beráno paséi","Cantando el verano pasé",[]],
+["Cumo passou l berano?","cúmo pasóu l beráno","¿Cómo pasó el verano?",[]]],
+"g":["La cigarra y la hormiga","Las dos últimas frases son de la fábula de La Fontaine en mirandés: la hormiga pregunta cómo pasó el verano, y la cigarra, la checharra, contesta que cantando. En Miranda dicen que hay nueve meses de invierno y tres de infierno.",[0,1,2]]},
+
+{"n":"Libres e iguales",
+"w":[
+["lhibre","llíbre","libre","",""],
+["eigual","eiguál","igual","",""],
+["mundo","múndo","mundo","",""],
+["berdade","berdáde","verdad","",""],
+["paç","pas","paz","",""],
+["paíç","país","país","",""]],
+"f":[
+["todos","tódos","todos","",""],
+["seres","séres","seres","",""],
+["houmanos","oumános","humanos","",""],
+["nácen","násen","nacen","",""],
+["lhibres","llíbres","libres","",""],
+["eiguales","eiguáles","iguales","",""]],
+"p":[
+["Todos ls seres houmanos","tódos ls séres oumános","Todos los seres humanos",[]],
+["Nácen lhibres i eiguales","násen llíbres i eiguáles","Nacen libres e iguales",[]]],
+"g":["Has llegado al final","Es el principio de la Declaración Universal de los Derechos Humanos: van las dos seguidas. Con lo que sabes ya puedes leer un cartel en Miranda, donde las calles llevan el nombre en mirandés. Has llegado al final del A1. Oubrigado!",[0,1]]},
+
+{"n":"Las cosas",
+"w":[
+["cousa","cóuza","cosa","",""],
+["porblema","porbléma","problema","",""],
+["rezon","rezón","razón","",""],
+["eideia","eidéia","idea","",""],
+["lhuç","llus","luz","",""],
+["segredo","segrédo","secreto","",""]],
+"f":[
+["ban","ban","van","",""],
+["cousas","cóuzas","cosas","",""],
+["demudórun","demudórun","cambiaron","",""],
+["yá","yá","ya","",""]],
+"p":[
+["Cumo ban las cousas?","cúmo ban las cóuzas","¿Cómo van las cosas?",[]],
+["Las cousas demudórun","las cóuzas demudórun","Las cosas cambiaron",[]],
+["Yá nun necito esto","yá nun nesíto ésto","Ya no necesito esto",[]]],
+"g":["Demudórun","Ellos hicieron acaba en -órun: demudórun, cambiaron; falórun, hablaron; chegórun, llegaron. Porblema es problema: el mirandés cambia muchas veces de sitio la r, como en porsor o purmeiro.",[1]]},
+
+{"n":"La gente que conozco",
+"w":[
+["bezino","bezíno","vecino","",""],
+["marido","marído","marido","",""],
+["rapaç","rapás","chico","",""],
+["rapaza","rapáza","chica","",""],
+["biúba","biúba","viuda","",""],
+["rei","rei","rey","",""]],
+"f":[
+["lo","lo","lo","",""],
+["sabie","sabíe","sabía","",""],
+["qu'el","quel","que él","",""],
+["staba","stába","estaba","",""],
+["casado","cazádo","casado","",""],
+["suspeita","suspéita","sospecha","",""]],
+"p":[
+["Nun lo conheço","nun lo coñéso","No lo conozco",[]],
+["Nun sabie qu'el staba casado","nun sabíe quel stába cazádo","No sabía que él estaba casado",[]],
+["El suspeita de todos","el suspéita de tódos","Él sospecha de todos",[]]],
+"g":["Sabie, staba","Hay dos pasados: sabie, sabía, con -ie; staba, estaba, con -aba. Conheço es conozco: aquí la nh es la ñ, así que se dice coñéso.",[0,1]]},
+
+{"n":"Más animales",
+"w":[
+["checharra","chechárra","cigarra","",""],
+["formiga","formíga","hormiga","",""],
+["abeilha","abéilla","abeja","",""],
+["ciguonha","siguóña","cigüeña","",""],
+["aila","áila","águila","",""],
+["burro","búrro","burro","",""]],
+"f":[
+["perros","pérros","perros","",""],
+["animales","animáles","animales","",""],
+["lhiales","lliáles","leales","",""],
+["tartuas","tártuas","tortugas","",""],
+["tiénen","tiénen","tienen (ellos)","",""],
+["dientes","diéntes","dientes","",""]],
+"p":[
+["Ls perros son animales lhiales","ls pérros son animáles lliáles","Los perros son animales leales",[]],
+["Las tartuas nun tiénen dientes","las tártuas nun tiénen diéntes","Las tortugas no tienen dientes",[]]],
+"g":["El burro de Miranda","Es una raza propia, de pelo largo y oscuro, y muy mansa. Hacia el año 2000 quedaban tan pocos que se creó una asociación para salvarlo. Hoy se puede pasear con ellos por los Arribes.",[]]},
+
+{"n":"Fácil y difícil",
+"w":[
+["fácele","fásele","fácil","",""],
+["liçon","lisón","lección","",""],
+["númaro","númaro","número","",""],
+["lhetra","llétra","letra","",""],
+["boç","bos","voz","",""],
+["stória","stória","historia","",""]],
+"f":[
+["parte","párte","parte","",""],
+["pensei","penséi","pensé","",""],
+["perdi","perdí","perdí","",""],
+["telefone","telefóne","teléfono","",""],
+["alguien","álguien","alguien","",""],
+["sabe","sábe","sabe","",""]],
+"p":[
+["Esta ye la parte fácele","ésta ye la párte fásele","Esta es la parte fácil",[]],
+["Nunca pensei an studar mirandés","núnca penséi an studár mirandés","Nunca pensé en estudiar mirandés",[]],
+["Perdi l tou númaro de telefone","perdí l tou númaro de telefóne","Perdí tu número de teléfono (el tu número)",[]],
+["Alguien eiqui sabe mirandés?","álguien eiquí sábe mirandés","¿Alguien aquí sabe mirandés?",[]]],
+"g":["Fácele, defícele, útele","Las palabras que en castellano acaban en -il llevan aquí una e detrás: fácele, defícele, útele. Pensei y perdi son de yo: los verbos en -ar hacen -ei; los demás, -i.",[0,1,2]]},
+
+{"n":"Decir y prometer",
+"w":[
+["respunder","respundér","responder","",""],
+["scuitar","scuitár","escuchar","",""],
+["ber","ber","ver","",""],
+["oubir","oubír","oír","",""],
+["spertar","spertár","despertar","",""],
+["cuntar","cuntár","contar","",""]],
+"f":[
+["pormeti","pormetí","prometí","",""],
+["dixo","dísho","dijo","",""],
+["tenie","teníe","tenía","",""],
+["polícia","polísia","policía","",""],
+["questume","questúme","costumbre","",""],
+["d'arrascar-se","darrascár-se","de rascarse","",""]],
+"p":[
+["Esso nun ye l que you pormeti fazer","éso nun ye l que you pormetí fazér","Eso no es lo que yo prometí hacer",[]],
+["Eilha dixo que tenie que chamar la polícia","éilla dísho que teníe que chamár la polísia","Ella dijo que tenía que llamar a la policía",[]],
+["El ten l questume d'arrascar-se la cabeça","el ten l questúme darrascár-se la cabésa","Él tiene la costumbre de rascarse la cabeza",[]]],
+"g":["L questume","Algunas palabras tienen otro género que en castellano: l questume, «el costumbre»; la calor, «la calor». Pormeti es prometí, otra vez con la r cambiada de sitio.",[0,2]]},
+
+{"n":"Romper y llorar",
+"w":[
+["bidro","bídro","vidrio","",""],
+["lhágrimas","llágrimas","lágrimas","","Una sola, lhágrima."],
+["çculpa","scúlpa","disculpa","",""],
+["fuorça","fuórsa","fuerza","",""],
+["alegrie","alegríe","alegría","",""],
+["pena","péna","pena","",""]],
+"f":[
+["antentei","antentéi","intenté","",""],
+["scachar","scachár","romper","",""],
+["mas","mas","pero","",""],
+["scachou","scachóu","se rompió","",""],
+["salírun-me","salírun-me","me salieron","",""],
+["uolhos","uóllos","ojos","",""]],
+"p":[
+["Antentei scachar l bidro, mas nun scachou","antentéi scachár l bídro mas nun scachóu","Intenté romper el vidrio, pero no se rompió",[]],
+["Salírun-me lhágrimas de ls uolhos","salírun-me llágrimas de ls uóllos","Me salieron lágrimas de los ojos",[]]],
+"g":["Scachar","Romper es scachar, igual que escachar en asturiano y en leonés. Pero se dice mas, como en portugués. La fuerza es fuorça: otra vez uo donde el castellano pone ue.",[0]]},
+
+{"n":"Antes y después",
+"w":[
+["hora","óra","hora","",""],
+["minuto","minúto","minuto","",""],
+["més","més","mes","",""],
+["nuite","nuíte","noche","",""],
+["tarde","tárde","tarde","",""],
+["depuis","depuís","después","",""]],
+"f":[
+["chegórun","chegórun","llegaron","",""],
+["antes","ántes","antes","",""],
+["qu'horas","kuóras","qué hora","",""],
+["ser","ser","ser","",""],
+["l'antierro","lantiérro","el entierro","",""]],
+"p":[
+["Chegórun antes de bós","chegórun ántes de bós","Llegaron antes de vosotros",[]],
+["A qu'horas bai a ser l'antierro?","a kuóras bai a ser lantiérro","¿A qué hora va a ser el entierro?",[]]],
+"g":["A qu'horas","La hora se pregunta en plural: a qu'horas, «a qué horas». Noche es nuite, y «buenas noches», buonas nuites.",[1]]},
+
+{"n":"Los derechos",
+"w":[
+["lhei","llei","ley","",""],
+["lhibardade","llibardáde","libertad","",""],
+["sigurança","siguránsa","seguridad","",""],
+["guerra","guérra","guerra","",""],
+["pobo","póbo","pueblo","",""],
+["trabalho","trabállo","trabajo","",""]],
+"f":[
+["homes","ómes","hombres","",""]],
+"p":[
+["To la pessona ten dreito a la bida","to la pesóna ten dréito a la bída","Toda persona tiene derecho a la vida",[]],
+["La lhei diç que to ls homes son eiguales","la llei dis que to ls ómes son eiguáles","La ley dice que todos los hombres son iguales",[]]],
+"g":["Has llegado al final del A2","La primera frase es el artículo 3 de la Declaración de los Derechos Humanos. Acaba así: «a la lhibardade i a la sigurança pessonal». Más abajo tienes una fábula y dos poemas de 1884, los primeros que se publicaron en mirandés.",[0,1]]}]}

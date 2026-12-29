@@ -1,0 +1,385 @@
+{"niveles":[
+["A0","La casa de Udaina","Presentarse, la campana, la casa, la familia, contar, comer y beber, los animales y el tiempo.",[0,1,2,3,4,5,6,7,8,9,10]],
+["A1","Los refranes de Krk","Las fiestas, la viña, el mar, la lengua, el amor, el trabajo y la despedida.",[11,12,13,14,15,16,17,18,19]]],
+
+"lecciones":[
+{"n":"Yo soy Tuone",
+"w":[
+["ju","yu","yo","",""],
+["tu","tu","tú","",""],
+["jal","yal","él","",""],
+["jala","yála","ella","",""],
+["naum","naum","nombre","",""],
+["jomno","yómno","hombre","",""]],
+"f":[
+["sai","sai","soy","",""],
+["Tuone","tuóne","Tuone (Antonio)","",""],
+["Udaina","udáina","Udaina","",""],
+["de","de","de","",""],
+["saupranaum","saupranáum","apodo","",""],
+["Burbur","burbúr","Burbur","",""]],
+"p":[
+["Ju sai Tuone Udaina.","yu sai tuóne udáina.","Yo soy Tuone Udaina.",[]],
+["De saupranaum Burbur.","de saupranáum burbúr.","De apodo Burbur.",[]]],
+"g":["El último","El dálmata fue la lengua latina de la costa de Croacia. Tuone Udaina, que fue cartero de barco y sacristán en la isla de Krk, era el último que lo sabía. Casi todo lo que vas a leer lo dijo él. Lo había aprendido escuchando a sus padres, que lo hablaban para que los niños no los entendieran.",[0,1]]},
+
+{"n":"La campana",
+"w":[
+["signaur","signáur","señor","",""],
+["dona","dóna","señora","",""],
+["basalca","basálka","iglesia","",""],
+["prat","prat","cura","",""],
+["maissa","máissa","misa","",""],
+["canpuona","kanpuóna","campana","",""]],
+"f":[
+["chi","ki","quién","",""],
+["la","la","la","",""],
+["suna","súna","toca/suena","",""],
+["el","el","el","",""],
+["maura","máura","mayor/grande","",""],
+["viaspro","viáspro","vísperas","",""]],
+"p":[
+["Chi la suna?","ki la súna?","¿Quién la toca?",[]],
+["El signaur la suna.","el signáur la súna.","El señor la toca.",[]],
+["Suna la canpuona maura.","súna la kanpuóna máura.","Toca la campana mayor.",[]],
+["Suna el viaspro.","súna el viáspro.","Toca a vísperas.",[]]],
+"g":["Hermana del rumano y del italiano","Basalca, iglesia, viene de basílica, como en rumano biserică. Canpuona es campana: la a latina suele acabar en uo. Un sacristán como Udaina hablaría mucho de campanas; tenía además el oído malo, y ya casi no le quedaban dientes cuando los lingüistas fueron a verlo.",[2]]},
+
+{"n":"En casa",
+"w":[
+["cuosa","kuósa","casa","",""],
+["puarta","puárta","puerta","",""],
+["funiastra","funiástra","ventana","",""],
+["liat","liat","cama","",""],
+["camain","kamáin","chimenea","",""],
+["fuk","fuk","fuego","",""]],
+"f":[
+["zaime","záime","vamos","",""],
+["al","al","al","",""],
+["in","in","en","",""],
+["cauk","kauk","aquí","",""],
+["a","a","a","",""]],
+"p":[
+["Zaime al fuk in camain.","záime al fuk in kamáin.","Vamos al fuego en la chimenea.",[]],
+["Zaime cauk a cuosa.","záime kauk a kuósa.","Vamos aquí a casa.",[]]],
+"g":["Vocales que se parten","Puarta es puerta; liat, el lecho; cuosa, casa. El dálmata partía casi todas las vocales con acento, todavía más que el español.",[0,1]]},
+
+{"n":"Uno, dos, tres",
+"w":[
+["join","yoin","uno/un","",""],
+["doi","doi","dos","",""],
+["tra","tra","tres","",""],
+["quater","kuatér","cuatro","",""],
+["cink","chink","cinco","",""],
+["si","si","seis","",""]],
+"f":[
+["noi","noi","nosotros","",""],
+["cunpanaja","kunpanáya","compañía","",""],
+["jein","yein","años","",""]],
+"p":[
+["Noi tra in cunpanaja.","noi tra in kunpanáya.","Nosotros tres en compañía.",[]],
+["Tra quater jein.","tra kuatér yein.","Tres, cuatro años.",[]]],
+"g":["La k que nadie más guardó","El dálmata conservó la k latina donde el español la perdió: dik es diez, fuk es fuego, y kenur es cenar. Solo el sardo hace algo parecido.",[]]},
+
+{"n":"La familia",
+"w":[
+["tuota","tuóta","padre","",""],
+["niena","niéna","madre","",""],
+["frutro","frútro","hermano","",""],
+["saur","saur","hermana","",""],
+["mulier","mulyér","mujer/esposa","",""],
+["feilg","feily","hijo","",""]],
+"f":[
+["feilge","féilye","hijas","",""],
+["e","e","y","",""],
+["feilgi","féilyi","hijos","",""],
+["me","me","mi/me","",""],
+["praimo","práimo","primero","",""]],
+"p":[
+["Cink feilge e doi feilgi.","chink féilye e doi féilyi.","Cinco hijas y dos hijos.",[]],
+["El me feilg praimo.","el me feily práimo.","Mi hijo primero.",[]]],
+"g":["La familia de Udaina","La primera frase es la cuenta de sus propios hijos. En la isla ya se hablaba veneciano y croata, y con ellos se perdió la lengua del padre.",[0]]},
+
+{"n":"Las siete y media",
+"w":[
+["siapto","siápto","siete","",""],
+["vuat","vuat","ocho","",""],
+["nuf","nuf","nueve/nuevo","",""],
+["dik","dik","diez","",""],
+["siant","siant","cien","",""],
+["jaura","yáura","hora","",""]],
+"f":[
+["cunte","kúnte","cuántas","",""],
+["jaure","yáure","horas","",""],
+["jaime","yáime","tenemos","",""],
+["missa","míssa","media","",""]],
+"p":[
+["Cunte jaure jaime?","kúnte yáure yáime?","¿Cuántas horas tenemos?",[]],
+["Siapto jaure e missa.","siápto yáure e míssa.","Siete horas y media.",[]]],
+"g":["¿Qué hora es?","Se preguntaba cunte jaure jaime, cuántas horas tenemos. Vuat, ocho, es el octo latino, y siapto, siete, es septem; fíjate en que la p sigue ahí.",[0,1]]},
+
+{"n":"Pan y vino",
+"w":[
+["pun","pun","pan","",""],
+["vain","vain","vino","",""],
+["jaqua","yákua","agua","",""],
+["cuorno","kuórno","carne","",""],
+["pask","pask","pescado","",""],
+["jualb","yualb","blanco","",""]],
+"f":[
+["cost","kost","este","",""],
+["sant","sant","es/está/son","",""],
+["bun","bun","bueno/buen","",""],
+["un","un","un (delante)","",""],
+["pauk","pauk","poco","",""],
+["niar","niar","negro","",""]],
+"p":[
+["Cost vain sant bun.","kost vain sant bun.","Este vino es bueno.",[]],
+["Un pauk de pun jualb e un pauk de niar.","un pauk de pun yualb e un pauk de niar.","Un poco de pan blanco y un poco de negro.",[]]],
+"g":["El pan de Pascua","La segunda frase es de un cuento de Udaina: su mujer le pregunta qué comerán en la fiesta, y él contesta que el pan blanco será para ellos y el negro, con vino, para los pobres que llamen a la puerta.",[1]]},
+
+{"n":"Comer y beber",
+"w":[
+["mancur","mankúr","comer","",""],
+["bar","bar","beber","",""],
+["mezul","mezúl","vaso","",""],
+["café","kafé","café","",""],
+["caina","káina","cena","",""],
+["prinz","prinz","comida/almuerzo","",""]],
+"f":[
+["baite","báite","bebed","",""],
+["nu","nu","no","",""],
+["manaico","manáiko","como","",""],
+["nolia","nólia","nada","",""],
+["jai","yai","he/tengo","",""],
+["bevoit","bevóit","bebido","",""]],
+"p":[
+["Baite cost mezul de vain.","báite kost mezúl de vain.","Bebed este vaso de vino.",[]],
+["Ju nu manaico nolia.","yu nu manáiko nólia.","Yo no como nada.",[]],
+["Ju jai bevoit el café.","yu yai bevóit el kafé.","Yo he bebido el café.",[]]],
+"g":["Verbos en -ur","Los infinitivos latinos en -are acaban en -ur: mancur, comer; favlur, hablar; cantur, cantar. No y nada van juntos, como en español: ju nu manaico nolia.",[1]]},
+
+{"n":"Animales",
+"w":[
+["cuon","kuon","perro","",""],
+["jat","yat","gato","",""],
+["bu","bu","buey","",""],
+["capraina","kapraína","cabra","",""],
+["pira","píra","oveja","",""],
+["galaina","galáina","gallina","",""]],
+"f":[
+["manaica","manáika","come","",""],
+["che","ke","que/qué","",""],
+["pelo","pélo","pequeño","",""],
+["cauta","káuta","cuida","",""],
+["le","le","las","",""],
+["pire","píre","ovejas","",""]],
+"p":[
+["Cuon nu manaica de cuon.","kuon nu manáika de kuon.","Perro no come de perro.",[]],
+["El jat che sant in cuosa sant pelo.","el yat ke sant in kuósa sant pélo.","El gato que está en casa es pequeño.",[]],
+["Cauta el bu, le pire, la capraina.","káuta el bu, le píre, la kapraína.","Cuida el buey, las ovejas, la cabra.",[]]],
+"g":["El segundo plural","El plural se hace cambiando la vocal, como en italiano y rumano: pira, pire; feilg, feilgi. No se añade una s, como en español.",[0]]},
+
+{"n":"El sol y el viento",
+"w":[
+["saul","saul","sol","",""],
+["loina","lóina","luna","",""],
+["stala","stála","estrella","",""],
+["viant","viant","viento","",""],
+["plovaja","plováya","lluvia","",""],
+["ruzuda","ruzúda","rocío","",""]],
+"f":[
+["cuold","kuold","caliente","",""],
+["dapu","dapú","después de","",""],
+["venaro","venáro","vendrá","",""],
+["tianp","tianp","tiempo","",""]],
+"p":[
+["El saul sant cuold.","el saul sant kuold.","El sol está caliente.",[]],
+["El viant venaro.","el viant venáro.","El viento vendrá.",[]],
+["Dapu la plovaja venaro el bun tianp.","dapú la plováya venáro el bun tianp.","Después de la lluvia vendrá el buen tiempo.",[]]],
+"g":["Un futuro que venía del latín","Venaro, vendrá, sale del latín venero, «habré venido». El español, el francés y el italiano hicieron su futuro con el verbo haber; el dálmata, no.",[1,2]]},
+
+{"n":"Esta mañana",
+"w":[
+["dai","dai","día","",""],
+["nuat","nuat","noche","",""],
+["desmun","desmún","mañana","",""],
+["sara","sára","tarde/anochecer","",""],
+["mut","mut","ahora","",""],
+["setemuna","setemúna","semana","",""]],
+"f":[
+["costa","kósta","esta","",""],
+["furo","fúro","hará","",""],
+["bial","bial","bello","",""],
+["cascuta","kaskúta","caída","",""]],
+"p":[
+["Costa desmun furo bial tianp.","kósta desmún fúro bial tianp.","Esta mañana hará bello tiempo.",[]],
+["Che tianp furo costa desmun?","ke tianp fúro kósta desmún?","¿Qué tiempo hará esta mañana?",[]],
+["Costa nuat sant cascuta la ruzuda.","kósta nuat sant kaskúta la ruzúda.","Esta noche ha caído el rocío.",[]]],
+"g":["La bora","En Krk manda la bora, un viento frío que baja de las montañas y pela las rocas de la costa que da a tierra. La tierra buena, con la viña y el olivo, está al otro lado.",[0]]},
+
+{"n":"Fiestas",
+"w":[
+["fiasta","fiásta","fiesta","",""],
+["Nadual","naduál","Navidad","",""],
+["Puosk","puosk","Pascua","",""],
+["plas","plas","plaza","",""],
+["vester","vestér","vestir","",""],
+["durmer","durmér","dormir","",""]],
+"f":[
+["biale","biále","bellas","",""],
+["fiaste","fiáste","fiestas","",""],
+["cole","kóle","aquellas/las","",""]],
+"p":[
+["Biale fiaste, bial vester.","biále fiáste, bial vestér.","Bellas fiestas, bello vestir.",[]],
+["Biale fiaste, bial durmer.","biále fiáste, bial durmér.","Bellas fiestas, bello dormir.",[]],
+["Le fiaste de Nadual al fuk, cole de Puosk in plas.","le fiáste de naduál al fuk, kóle de puosk in plas.","Las fiestas de Navidad al fuego, las de Pascua en la plaza.",[]]],
+"g":["Refranes que casi son nuestros","El lingüista Antonio Ive los apuntó en Krk hacia 1880. El de Navidad y Pascua se dice igual en media Europa: en Navidad al balcón, en Pascua al tizón, decimos nosotros cuando el tiempo va al revés.",[2]]},
+
+{"n":"La viña",
+"w":[
+["vaigna","váiña","viña","",""],
+["joiva","yóiva","uva","",""],
+["froit","froit","fruto","",""],
+["jarbul","yárbul","árbol","",""],
+["ulaiv","uláiv","olivo","",""],
+["fikir","fíkir","higuera","",""]],
+"f":[
+["biala","biála","bella","",""],
+["pauca","páuka","poca","",""],
+["fero","féro","habrá/será","",""],
+["fure","fúre","fuera/en el campo","",""],
+["piante","piánte","plantas","",""]],
+"p":[
+["Biala la vaigna e pauca la joiva.","biála la váiña e páuka la yóiva.","Bella la viña y poca la uva.",[]],
+["Fero a fure siant piante de ulaiv.","féro a fúre siant piánte de uláiv.","Habrá en el campo cien plantas de olivo.",[]]],
+"g":["Bonita, pero sin uva","El refrán se dice del que tiene mucha fachada. Krk sigue dando un vino blanco famoso, la žlahtina, y un aceite que ya alababan los romanos.",[0]]},
+
+{"n":"Duro con duro",
+"w":[
+["doir","doir","duro","",""],
+["moir","moir","muro","",""],
+["muant","muant","monte","",""],
+["dermun","dermún","bosque","",""],
+["muore","muóre","mar","",""],
+["luok","luok","lugar/allí","",""]],
+"f":[
+["cun","kun","con","",""],
+["facaja","fakáya","hace","",""],
+["potaja","potáya","puede","",""],
+["cascur","kaskúr","caer","",""],
+["alle","álle","al lado","",""],
+["del","del","del","",""]],
+"p":[
+["Doir cun doir nu facaja bun moir.","doir kun doir nu fakáya bun moir.","Duro con duro no hace buen muro.",[]],
+["El froit nu potaja cascur che alle del jarbul.","el froit nu potáya kaskúr ke álle del yárbul.","El fruto no puede caer más que al lado del árbol.",[]]],
+"g":["De tal palo","El segundo refrán es nuestro «de tal palo, tal astilla». Dermun, bosque, es palabra curiosa: en Krk todavía hay bosques que se llaman Drmun.",[1]]},
+
+{"n":"El cangrejo y la luna",
+"w":[
+["plain","plain","lleno","",""],
+["svaud","svaud","vacío","",""],
+["gruns","gruns","cangrejo","",""],
+["barca","bárka","barca","",""],
+["rada","ráda","red","",""],
+["lacart","lakárt","caballa (pez)","",""]],
+"f":[
+["plaina","pláina","llena","",""],
+["svauda","sváuda","vacía","",""]],
+"p":[
+["Loina plaina, el gruns sant svaud.","lóina pláina, el gruns sant svaud.","Luna llena, el cangrejo está vacío.",[]],
+["Loina svauda, el gruns sant plain.","lóina sváuda, el gruns sant plain.","Luna vacía, el cangrejo está lleno.",[]]],
+"g":["Saber de pescadores","Lo siguen diciendo en muchos puertos: con luna llena los cangrejos tienen poca carne. La luna nueva se llama aquí vacía.",[0,1]]},
+
+{"n":"El veglioto",
+"w":[
+["veclisun","veklisún","veglioto","",""],
+["favlur","favlúr","hablar","",""],
+["paraula","paráula","palabra","",""],
+["lig","lig","ley","",""],
+["Vikla","víkla","Krk/Veglia","",""],
+["vetrun","vetrún","viejo/anciano","",""]],
+"f":[
+["favlume","favlúme","hablemos","",""],
+["en","en","en (ante v)","",""],
+["nojiltri","noyíltri","nosotros (con «otros»)","",""],
+["duraja","duráya","dura","",""],
+["joina","yóina","una","",""],
+["veclisuna","veklisúna","de Krk","",""]],
+"p":[
+["Favlume en veclisun nojiltri.","favlúme en veklisún noyíltri.","Hablemos nosotros en veglioto.",[]],
+["La lig veclisuna duraja joina setemuna.","la lig veklisúna duráya yóina setemúna.","La ley de Krk dura una semana.",[]]],
+"g":["Veglia, Vikla, Krk","La isla se llama Krk en croata, Veglia en italiano y Vikla en dálmata, que viene de «ciudad vieja». Había otros dálmatas: el de Ragusa, hoy Dubrovnik, se perdió en el siglo XV, y solo quedan palabras sueltas.",[0]]},
+
+{"n":"Muchachas y sábados",
+"w":[
+["amaur","amáur","amor","",""],
+["subatu","súbatu","sábado","",""],
+["troka","tróka","muchacha","",""],
+["trok","trok","muchacho","",""],
+["cur","kur","corazón","",""],
+["jamna","yámna","alma","",""]],
+"f":[
+["nencjoin","nenchóin","ningún","",""],
+["siansa","siánsa","sin","",""],
+["nencjoina","nenchóina","ninguna","",""]],
+"p":[
+["Nencjoin subatu siansa saul.","nenchóin súbatu siánsa saul.","Ningún sábado sin sol.",[]],
+["Nencjoina troka siansa amaur.","nenchóina tróka siánsa amáur.","Ninguna muchacha sin amor.",[]]],
+"g":["Ni sábado sin sol","En español el refrán es igual: «ni sábado sin sol, ni moza sin amor». Trok y troka no vienen del latín; las tomaron de los vecinos eslavos.",[0,1]]},
+
+{"n":"Trabajar",
+"w":[
+["lavur","lavúr","trabajo","",""],
+["biec","biek","dinero","",""],
+["rauba","ráuba","cosas/ropa","",""],
+["pascolur","paskolúr","pastar","",""],
+["canba","kánba","bodega","",""],
+["cai","kai","calle/vez","",""]],
+"f":[
+["pascolajo","paskoláyo","llevo a pastar","",""],
+["zaite","záite","id","",""],
+["levur","levúr","coger","",""]],
+"p":[
+["Ju pascolajo le pire cauk.","yu paskoláyo le píre kauk.","Yo llevo a pastar las ovejas aquí.",[]],
+["Zaite levur del vain in canba.","záite levúr del vain in kánba.","Id a coger vino en la bodega.",[]]],
+"g":["La muchacha blanca","La primera frase es de un cuento de miedo: un pastor encuentra en el bosque una ropa blanca, y viene a pedírsela una muchacha que no es de este mundo. En pago, le da más ovejas de las que puede contar, con tal de que no se vuelva a mirar. Se vuelve.",[0]]},
+
+{"n":"Cien pensamientos",
+"w":[
+["taima","táima","miedo","",""],
+["mul","mul","mal","",""],
+["pinsamiant","pinsamiánt","pensamiento","",""],
+["debetian","debetián","deuda","",""],
+["viu","víu","vivo","",""],
+["muart","muart","muerto","",""]],
+"f":[
+["nun","nun","no (otra forma)","",""],
+["pacua","pákua","pagan","",""],
+["fo","fo","hace (en refranes)","",""],
+["pians","pians","piensa","",""],
+["veski","véski","obispo","",""]],
+"p":[
+["Siant pinsamiant nun pacua join debetian.","siant pinsamiánt nun pákua yoin debetián.","Cien pensamientos no pagan una deuda.",[]],
+["Chi fo mul, mul pians.","ki fo mul, mul pians.","Quien mal hace, mal piensa.",[]],
+["Sant muart el veski.","sant muart el véski.","Ha muerto el obispo.",[]]],
+"g":["10 de junio de 1898","Ese día Udaina ayudaba a hacer una carretera en su isla. Estalló un barreno antes de tiempo y lo mató. Tenía 74 años. Con él se acabó la lengua. El lingüista Matteo Bartoli había hablado con él el año anterior y lo publicó todo.",[0]]},
+
+{"n":"Quedaos un poco",
+"w":[
+["vaita","váita","vida","",""],
+["santut","santút","salud","",""],
+["muand","muand","mundo","",""],
+["Di","di","Dios","",""],
+["aleger","alegér","alegre","",""],
+["vauc","vauk","voz","",""]],
+"f":[
+["restuote","restuóte","quedaos","",""],
+["juncaura","yunkáura","todavía","",""],
+["ve","ve","os","",""],
+["recomuand","rekomuánd","encomiendo","",""],
+["maja","máya","mía","",""]],
+"p":[
+["Restuote un pauk juncaura cauk.","restuóte un pauk yunkáura kauk.","Quedaos todavía un poco aquí.",[]],
+["Ve recomuand la santut maja.","ve rekomuánd la santút máya.","Os encomiendo la salud mía.",[]]],
+"g":["Lo que queda","Algunas palabras dálmatas siguen vivas en el croata de la costa: jarbol es el mástil de un barco, y es la misma que jarbul, árbol. La segunda frase es de cuando Udaina da las gracias a un señor.",[0,1]]}]}

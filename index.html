@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Niche Languages</title>
+<meta name="application-name" content="Niche Languages">
+<meta name="description" content="Niche Languages: cursos de lenguas poco habituales para hispanohablantes, con lecciones cortas, lecturas y audio.">
+<script>try{if(JSON.parse(localStorage.getItem('niche-languages')).tema==='light')document.documentElement.dataset.theme='light'}catch{}</script>
+<link rel="icon" type="image/svg+xml" href="app/icono.svg">
+<link rel="stylesheet" href="app/estilos.css">
+</head><body>
+
+<main id="inicio" hidden><header><svg aria-hidden="true" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#15181b" stroke="#5a626b"/><path d="M14 46V31a18 18 0 0 1 36 0v15H31l-9 8v-8Z" fill="#f4f6f8"/><path d="M24 39v-8a8 8 0 0 1 16 0v8Z" fill="#15181b"/></svg><h1>Niche Languages</h1></header>
+<div id="mandos"><p id="ordenar"><label for="orden">Ordenar por</label> <select id="orden"><option value="recientes">Más recientes</option><option value="hechas">Más lecciones completadas</option><option value="nuevos">Idiomas más nuevos</option></select></p><button id="muertas" aria-pressed="false">Lenguas muertas</button><a id="vermapa" href="#mapa"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c3.4 2.700 3.400 15.700 0 18.400M12 2.800c-3.400 2.700-3.400 15.700 0 18.400"/></svg>Mapa</a><input id="busca" type="search" placeholder="Buscar idioma" aria-label="Buscar idioma" autocomplete="off" spellcheck="false"><button id="lengua"></button><button id="sol" aria-label="Modo claro"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.8v3" transform="rotate(0 12 12)"/><path d="M12 1.8v3" transform="rotate(45 12 12)"/><path d="M12 1.8v3" transform="rotate(90 12 12)"/><path d="M12 1.8v3" transform="rotate(135 12 12)"/><path d="M12 1.8v3" transform="rotate(180 12 12)"/><path d="M12 1.8v3" transform="rotate(225 12 12)"/><path d="M12 1.8v3" transform="rotate(270 12 12)"/><path d="M12 1.8v3" transform="rotate(315 12 12)"/></svg></button></div>
+<p id="parcial"></p>
+<p id="nada" role="status"></p>
+<ul id="tarjetas"></ul>
+<details id="guardar" hidden><summary>Guardar una copia de mi progreso</summary><div class="caja"><p>Tu progreso solo está en este navegador. Guarda una copia de vez en cuando, o úsala para pasarlo a otro dispositivo.</p><div class="bots"><button class="seguir" id="archivo">Guardar en un archivo</button><button class="seguir otro" id="copiar">Copiar como texto</button></div><p id="guardado" role="status"></p></div></details>
+<details id="traer"><summary>Traer mi progreso de otro sitio</summary><form class="caja"><p>Se suma al que ya tengas, sin bajar ninguna nota.</p><label for="fichero">Elige el archivo que guardaste</label><input type="file" id="fichero" accept=".json,application/json"><label for="pegado">O pega el progreso que copiaste</label><textarea id="pegado" rows="4" spellcheck="false" autocomplete="off"></textarea><button class="seguir">Traer progreso</button><p id="traido" role="status"></p></form></details>
+<p id="pie"><a href="#creditos">Créditos y fuentes</a></p></main>
+
+<main id="creditos" hidden><header><a href="#" class="atras">Todos los idiomas</a><h1>Créditos y fuentes</h1></header>
+<div class="hoja"><div id="comun" data-lengua><p>Los cursos los ha escrito una inteligencia artificial, Claude, y todavía no los ha revisado ningún hablante ni especialista. Sirven para empezar y para tener curiosidad, no como autoridad. Si algo no coincide con lo que dice alguien que habla la lengua, hazle caso a esa persona.</p>
+<h2>De dónde sale lo común</h2>
+<ul><li>Muchas frases son de <a href="https://tatoeba.org" target="_blank" rel="noopener noreferrer">Tatoeba</a>, con licencia <a href="https://creativecommons.org/licenses/by/2.0/fr/" target="_blank" rel="noopener noreferrer">CC BY 2.0 FR</a>. En cada curso está el número de la frase y su autor.</li>
+<li>Otras son de Wiktionary, Wikipedia, Wikivoyage y Wikiquote, con licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener noreferrer">CC BY-SA</a>, y de <a href="https://commonvoice.mozilla.org" target="_blank" rel="noopener noreferrer">Common Voice</a>, de Mozilla, en dominio público (CC0).</li>
+<li>Banderas: una parte es de <a href="https://github.com/lipis/flag-icons" target="_blank" rel="noopener noreferrer">flag-icons</a>, con licencia MIT; las demás son dibujos propios, y algunas, inventadas. <a href="banderas/LICENCIA.txt" target="_blank">Aquí está el detalle de cada una</a>.</li>
+<li>Letras: de <a href="https://fonts.google.com" target="_blank" rel="noopener noreferrer">Google Fonts</a>, con licencias libres. Los signos celtibéricos están dibujados para la app.</li>
+<li>Mapa: contornos del mundo simplificados a partir de <a href="https://www.naturalearthdata.com" target="_blank" rel="noopener noreferrer">Natural Earth</a>, de dominio público, según la página de la que se tomaron. Las zonas de cada lengua están dibujadas a ojo: no son fronteras exactas.</li>
+<li>Portadas y adornos: dibujos propios.</li></ul>
+</div><h2>Curso por curso</h2><div id="cursos"></div></div></main>
+
+<main id="mundo" hidden><header><a href="#" class="atras">Todos los idiomas</a><h1>Mapa de idiomas</h1><button id="mapamuertas" aria-pressed="false">Lenguas muertas</button></header>
+<div id="geo" tabindex="0" role="group" aria-label="Mapa del mundo. Se mueve arrastrando o con las flechas, y se acerca con la rueda o con más y menos"><div id="pines"></div>
+<div class="zz"><button data-zoom=".6" aria-label="Acercar">+</button><button data-zoom="1.667" aria-label="Alejar">−</button><button data-todos>Ver todos</button></div></div>
+<dialog id="ficha" aria-labelledby="fnom"></dialog></main>
+
+<div id="home" hidden>
+<header class="hero"><div class="in"><div>
+<h1 id="titulo"></h1>
+<p id="intro"></p>
+<div class="two"><button class="go" id="start">Empezar</button><button class="rv" id="rev" data-u="-1" hidden>Repaso mixto</button><button class="rv" id="toabc">Alfabeto</button><button class="rv" id="tocomp">Lecturas</button><button class="rv" id="tolect">Poemas</button><a class="rv" id="volver" href="#">Todos los idiomas</a></div></div>
+<div id="arte"></div></div></header>
+
+<main><section class="path in"><h2>Tus lecciones</h2><div id="list"></div></section>
+<section class="comp" id="comp">
+<div class="in"><h2>Comprensión lectora</h2><p>Textos cortos con tres preguntas. Lee primero sin abrir la traducción: para entender un texto no hace falta conocer todas sus palabras.</p><div id="rcs"></div></div></section>
+<section class="abc" id="abc">
+<div class="in"><div class="hd"><div><h2>El alfabeto</h2><p id="abct"></p></div><button class="go" id="abcgo"></button></div><div class="fam" id="fam"></div></div></section>
+<section class="lect" id="lect">
+<div class="in"><h2 id="lectn"></h2><p id="lectt"></p><div id="rds"></div></div></section>
+<section class="voc"><div class="in"><h2>Todas las palabras</h2><div id="voc"></div><p class="revision"><span id="aviso"></span> <a id="susfuentes">Ver sus fuentes</a></p></div></section></main>
+</div>
+
+<div id="play" hidden>
+<div class="top"><button id="quit">Salir</button><div class="bar" role="progressbar" aria-label="Progreso de la lección" aria-valuemin="0" aria-valuemax="100"><div id="pr"></div></div><button id="sn" aria-pressed="true" title="Reproducir la voz automáticamente">Voz</button><button id="tl" aria-pressed="true">Transliteración</button></div>
+<section id="stage"></section>
+<div class="foot" id="foot"><div class="in"><div id="msg" aria-live="polite"></div><button class="go" id="next">Continuar</button></div></div>
+</div>
+
+<script type="module" src="app/inicio.js"></script>
+</body></html>

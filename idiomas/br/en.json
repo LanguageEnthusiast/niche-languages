@@ -1,0 +1,539 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself, talk about your family and home, and say what you have and what the weather is like."],
+["Everyday life","Arrange to meet, buy clothes, say what you can or want to do and tell what you have done."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello/good day","deh-MAHT","Good at any time of day."],
+["thank you/thanks","trü-GAH-reh"],
+["please","mahr plish"],
+["yes","yah"],
+["no","nahⁿn","To turn something down you will also hear ket."],
+["good/well/fine","maht"]],
+"p":[
+["Thank you very much","trü-GAH-reh vrahs"],
+["Yes, happily","yah LOH-wen"],
+["Cider, please","sist mahr plish"],
+["A beer, please","ör BEE-er mahr plish"]],
+"g":["How to read the pronunciation","Under each word you can see how it sounds. Capitals mark the stressed syllable. Ü is the French u: say ee with your lips rounded. Ö is eh with rounded lips. The little ⁿ is not pronounced: it tells you the vowel goes through the nose. Zh is the s in measure, and kh is the ch in Scottish loch."]},
+
+{"n":"Hello and goodbye",
+"w":[
+["hi/hello","SAH-lüt","More informal than demat."],
+["goodbye/see you","keh-nah-VOH"],
+["good night","nohs vaht"],
+["how","peh-NAH-os"],
+["and","hah","Before a vowel it is hag."],
+["also/too","EE-veh"]],
+"p":[
+["How are you?","peh-NAH-os eh-MAH-okh"],
+["And you?","hah jwee"],
+["Me too","may EE-veh"],
+["Goodbye, my daughter","keh-nah-VOH mah merkh"],
+["Happy new year","BLWAH-ves maht"]],
+"g":["C'h and ch","They are two different letters. C'h, with an apostrophe, sounds like the ch in loch: merc'h. Ch, without one, is the sh in show. Before a w, c'h is softer: c'hwi."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I/me","may"],
+["you (to a friend)/you","tay","In many areas people say c'hwi even to friends."],
+["he","ehⁿ-oo"],
+["she","hee"],
+["we","nee"],
+["you (polite or plural)/you","jwee"]],
+"p":[
+["I am a boy","may soh ör poht"],
+["Who are you?","pyoo oot"],
+["She is mad about coffee","hee soh sot gahⁿnt ahr KHAH-feh"],
+["We will try","nee ah GLAHS-koh"]],
+"g":["Two ways to say “am”","If you start with the person, the verb is always 'zo: me 'zo, I am; hi 'zo, she is. If you start with something else, it changes: on, I am; out, you are; eo, he or she is; omp, we are; oc'h, you are; int, they are."]},
+
+{"n":"How you feel",
+"w":[
+["happy/glad","LOH-wen"],
+["tired","skü-ee-is"],
+["ill/sick","klahⁿ-oo"],
+["sad","trist"],
+["married","dee-MAY-zet"]],
+"p":[
+["I am tired","skü-ee-is oⁿn"],
+["Are you tired?","skü-ee-is oot"],
+["I am ill","klahⁿ-oo oⁿn"],
+["You are sad","tay soh trist"],
+["Are you married?","dee-MAY-zet oot"]],
+"g":["What matters goes first","In Breton the sentence starts with whatever you want to stress, and the verb comes after: skuizh on, “tired am I”; klañv on, “ill am I”."]},
+
+{"n":"Name and language",
+"w":[
+["name","ahⁿ-noh"],
+["language/tongue","yays"],
+["Breton (the language)/Breton","breh-ZOHⁿ-nek"],
+["friend","MEE-nyoⁿn","A female friend is mignonez."],
+["who","pyoo"],
+["speak/to speak/talk","koⁿms"]],
+"p":[
+["My name is Lily","lily ehw mah ahⁿ-noh"],
+["What is your name?","peh ahⁿ-noh hoh pös"],
+["Who is Tom?","pyoo ehw tom"],
+["Tom is my best friend","mah MEE-nyoⁿn GWEH-lahⁿ ehw tom"],
+["I do not speak Breton","breh-ZOHⁿ-nek neh GOⁿM-zahⁿn ket"]],
+"g":["The first letter changes","In Breton some words change the first letter of the next one. Komz is to speak, but ne gomzan ket, I do not speak. These are the mutations: k becomes g, b becomes v, t becomes d. No need to learn them all at once; just recognise the word."]},
+
+{"n":"The family",
+"w":[
+["father","taht"],
+["mother","mahⁿm"],
+["brother","brör"],
+["sister","jwahr"],
+["son","mahp"],
+["daughter","merkh","It is also girl."]],
+"p":[
+["She is my mother","mah mahⁿm ehw"],
+["Tomas is my brother","mah brör ehw TOH-mahs"],
+["My sister is pretty","kwahⁿnt ehw mah jwahr"],
+["I am your father","may soh dah daht"],
+["I love my mother","KAH-root ah rahⁿn mah mahⁿm"]],
+"g":["My, your, his","Ma is my; da, your; ho, your when you are being polite. Da changes the next word: tad, father, but da dad, your father; mamm, mother, but da vamm, your mother."]},
+
+{"n":"People",
+"w":[
+["man/husband","gwahs"],
+["woman","MOH-wes"],
+["child","BÜ-gel","Children: bugale."],
+["boy/lad","poht"],
+["girl","plahkh"],
+["people","tüt","With ma, ho… it means parents: ho tud, your parents."]],
+"p":[
+["I am a man","ör gwahs oⁿn-may"],
+["The woman eats bread","ahr VOH-wes ah zaybr BAH-rah"],
+["She is a pretty girl","ör plahkh kwahⁿnt ehw"],
+["The child eats the bread","ahr BÜ-gel ah zaybr ahr BAH-rah"],
+["I have children","bü-GAH-leh m ös"]],
+"g":["The and a, in three shapes","The article does not tell masculine from feminine but looks at the next letter, a bit like a and an. “The” is an before a vowel, n, d, t and h; al before l; ar elsewhere. “A” works the same way: un, ul, ur."]},
+
+{"n":"Eating",
+"w":[
+["bread","BAH-rah"],
+["cheese","kös","In much of Brittany people say formaj."],
+["meat","keek"],
+["fish","pesk","More than one: pesked."],
+["egg","vee"],
+["soup","SOO-ben"]],
+"p":[
+["Is there any bread?","BAH-rah soh"],
+["Do you eat meat?","DAY-breeⁿ ah res keek"],
+["How much is the fish?","peh-GEHⁿ-ment ehw ahr pesk"],
+["White bread, please","BAH-rah gwen mahr plish"],
+["A little bread and butter","üⁿn tahm BAH-rah hahg ah-MAHⁿN"]],
+"g":["Eat I do","The commonest way is to say the action and add “I do”: debriñ a ran, “eat I do”; debriñ a rez, you eat; debriñ a ra, he or she eats. You can use any verb like this without learning more forms."]},
+
+{"n":"Drinking",
+"w":[
+["water","door"],
+["milk","lays"],
+["coffee","KAH-feh"],
+["wine","gwiⁿn"],
+["beer","BEE-er"],
+["cider","sist","The drink that goes with crêpes."]],
+"p":[
+["He drinks water","AY-vahⁿ ah rah door"],
+["The water is good","maht ehw ahⁿn door"],
+["Do you drink coffee?","AY-vahⁿ ah res KAH-feh"],
+["I need bread and milk","BAH-rah hah lays eⁿm ös AY-zoⁿm"],
+["It is my wine","mah gwiⁿn ehw"]],
+"g":["Ran, rez, ra","The six forms of “do” work for every verb: a ran, I; a rez, you; a ra, he or she; a reomp, we; a rit, you, polite or plural; a reont, they. Evañ a ra, he drinks; evañ a rez, you drink."]},
+
+{"n":"The house",
+"w":[
+["house","tee"],
+["door","dohr","It changes with the article: an nor."],
+["window","prehⁿ-nest"],
+["bed","GWAY-leh"],
+["table","tohl"],
+["chair","KAH-dor"]],
+"p":[
+["The house is pretty","kwahⁿnt ehw ahⁿn tee"],
+["She opens the door","dee-GAY-reeⁿ ah rah ahⁿn nohr"],
+["She opens the window","dee-GOH-reeⁿ ah rah ahr prehⁿ-nest"],
+["The bread is on the table","EH-mahⁿ ahr BAH-rah wahr ahⁿn dohl"],
+["Where is your chair?","peh-LAYKH EH-mahⁿ dah GAH-dor"]],
+"g":["Two verbs for “is”","Eo says what something is like: koant eo an ti. Emañ says where it is: emañ ar bara war an daol. Notice an daol: feminine nouns change their first letter after the article."]},
+
+{"n":"Animals",
+"w":[
+["dog","kee","Dogs: chas."],
+["cat","kahs"],
+["horse","mahrkh"],
+["cow","bü-okh"],
+["bird","ehⁿ-oon","You can also say labous."],
+["donkey","AH-zen"]],
+"p":[
+["He has a dog","ör khee eⁿn dös"],
+["The dog is black","dü ehw ahr khee"],
+["I have two cats","doh gahs ahⁿm ös"],
+["It is my bicycle","mah mahrkh-hwahrn ehw"],
+["The birds drink water","ahⁿn EHⁿ-oo-net ah ayw door"]],
+"g":["An iron horse","Bicycle is marc'h-houarn, “iron horse”. And look at the dog: ki is dog, but ar c'hi, the dog, and ur c'hi, a dog. After the article k becomes c'h; after two, daou, it becomes g: daou gazh."]},
+
+{"n":"What things are like",
+"w":[
+["big/large","brahs"],
+["small/little","BEE-hahⁿn"],
+["new","NAY-veh"],
+["old","kohs"],
+["lovely/fine/handsome","brow"],
+["bad","fahl"]],
+"p":[
+["My house is big","brahs ehw mah zee"],
+["The cat is old","kohs ehw ahr khahs"],
+["Are you new here?","NAY-veh oot AHⁿ-mahⁿ"],
+["It is too small","reh VEE-hahⁿn ehw"],
+["The weather is lovely today","brow ehw ahⁿn AHⁿM-zer HEE-zyoo"]],
+"g":["My house: ma zi","Ma, my, also changes some letters, but in another way: t becomes z, k becomes c'h and p becomes f. Ti, house; ma zi, my house. Kazh, cat; ma c'hazh, my cat."]},
+
+{"n":"Colours",
+"w":[
+["white","gwen"],
+["black","dü"],
+["red","rüs"],
+["blue","glahs","It is also the green of plants."],
+["green","gwayr","For things that are not plants."],
+["yellow","MAY-len"]],
+"p":[
+["My cat is white","gwen ehw mah khahs"],
+["The car is blue","glahs ehw ahr khahr-tahⁿn"],
+["My eyes are blue","glahs ehw mah doh-LAH-gaht"],
+["That apple is not red","neh-oh ket rüs ahⁿn AH-vahl-seh"],
+["I have black eyes","doh-LAH-gaht dü ahⁿm ös"]],
+"g":["One colour for sea and field","Glas exists in all the Celtic languages and covers the blue and green of nature: sea, sky and grass are all glas. Gwer, which also means glass, is the green of painted or manufactured things."]},
+
+{"n":"Numbers 1 to 5",
+"w":[
+["one","Ü-nahⁿn","Before a noun it is ur, un or ul."],
+["two","doh","With feminine nouns, div."],
+["three","tree","With feminine nouns, teir."],
+["four","PAY-vahr","With feminine nouns, peder."],
+["five","pemp"]],
+"p":[
+["He has two cats","doh gahs eⁿn dös"],
+["They have two daughters","dyoo verkh oh dös"],
+["You have three cats","tree khahs hoh pös"],
+["Five plus three is eight","pemp hah tree ah rah ays"],
+["Tom speaks three languages","tom ah goⁿms tayr yays"]],
+"g":["Two cat, three cat","After a number the noun stays singular: daou gazh, “two cat”. From two to four, the number has masculine and feminine forms: daou gazh, but div verc'h; tri c'hazh, but teir yezh."]},
+
+{"n":"Numbers 6 to 10",
+"w":[
+["six","jwekh"],
+["seven","says"],
+["eight","ays"],
+["nine","now"],
+["ten","dayk"],
+["hour/o'clock","ör"]],
+"p":[
+["What time is it?","payt ör ehw"],
+["It is seven o'clock","says ör ehw"],
+["It is nine minutes past ten","dayk ör now ehw"],
+["Come here before seven","dös AHⁿ-mahⁿ ah-rohk says ör"],
+["Are you ten years old?","hah dayk vlwahs oot"]],
+"g":["Time and age","You tell the time with the number and eur: seizh eur eo, “seven hour it is”. For age you use to be, as in English: dek vloaz out, “ten year you are”."]},
+
+{"n":"Places",
+"w":[
+["town/city","keh-er","It is also village: many Breton places start with Ker-. È is a very open eh."],
+["street","strayt"],
+["school","skohl"],
+["shop","stahl"],
+["here","AHⁿ-mahⁿ"],
+["where","peh-LAYKH"]],
+"p":[
+["Come here","dös AHⁿ-mahⁿ"],
+["Stay at home","shom er geh-er"],
+["Tom is in town","EH-mahⁿ tom eh keh-er"],
+["I go to school every day","BEⁿM-deh es ahⁿn dahr skohl"],
+["Where are you?","peh-LAYKH eh-MAH-okh"]],
+"g":["At home or in town","The same word, kêr, says both. With the article, er gêr is at home, and d'ar gêr is homewards. Without it, e kêr is in town."]},
+
+{"n":"Nature",
+"w":[
+["mountain/hill","MEHⁿ-neh"],
+["sea","mohr","Armor, the name of the Breton coast, comes from this."],
+["river","stayr"],
+["tree","GWAY-zen","Trees: gwez."],
+["flower","blöⁿ-nyen","Flowers: bleunioù."],
+["field","pahrk"]],
+"p":[
+["There are islands in the sea","ehⁿ-neh-ZEH-noo soh er mohr"],
+["She sells flowers","GWER-zahⁿ ah rah blö-nyoo"],
+["Look, an acacia tree","sel ör WAY-zen ah-KAH-syah"],
+["The Loire is the longest river in France","stayr HEE-rahⁿ frahⁿs ehw ahl LEE-ger"]],
+"g":["One out of many","With things that come in groups, the short word is the whole group and -enn picks out one: gwez, trees; gwezenn, a tree; stered, stars; steredenn, a star."]},
+
+{"n":"What the weather is like",
+"w":[
+["sun","HEH-ol"],
+["rain","glow"],
+["snow","erkh"],
+["wind","AH-vel"],
+["cold","yeⁿn"],
+["hot/warm","tom"]],
+"p":[
+["It is raining","glow ah rah"],
+["It is snowing","erkh ah rah"],
+["What a wind","PAY-bes AH-vel"],
+["It is cold","yeⁿn ehw"],
+["It is hot today","tom ehw HEE-zyoo"]],
+"g":["It does rain","Rain and snow are things that are “done”: glav a ra, “rain it does”; erc'h a ra, “snow it does”. But for cold and heat you use to be: yen eo, tomm eo."]},
+
+{"n":"I am hungry",
+"w":[
+["hunger","nahⁿ-oon"],
+["thirst","SAY-khet"],
+["fear","ahⁿ-oon"],
+["money","AHR-gahⁿnt","It is also silver."],
+["book","lehwr"]],
+"p":[
+["I am hungry","nahⁿ-oon ahⁿm ös"],
+["I am thirsty","SAY-khet ahⁿm ös"],
+["I have a book","öl lehwr ahⁿm ös"],
+["I have no money","nem ös ket AHR-gahⁿnt"],
+["He is afraid of his father","ahⁿ-oon eⁿn dös rahk eh daht"]],
+"g":["I have, you have, he has","To have changes a lot from person to person: am eus, I have; az peus, you have; en deus, he has; he deus, she has; hon eus, we have; ho peus, you have, polite or plural; o deus, they have. You will also see em eus for am eus: it is the same."]},
+
+{"n":"Yesterday, today, tomorrow",
+"w":[
+["today","HEE-zyoo"],
+["yesterday","daykh"],
+["tomorrow","wahr-JWAHS"],
+["morning","MIⁿN-tiⁿn"],
+["now","BREHⁿ-mahⁿ"],
+["always/still","ah-TOW"]],
+"p":[
+["See you tomorrow","ken wahr-JWAHS"],
+["I was ill yesterday","klahⁿ-oo eh wahⁿn daykh"],
+["And now?","hah BREHⁿ-mahⁿ"],
+["I am always hungry","nahⁿ-oon ahⁿm bes ah-TOW"],
+["I am coming today","doⁿnt ah rahⁿn HEE-zyoo"]],
+"g":["I was, you were, he was","In the past, to be is oan, I was; oas, you were; oa, he or she was. There is usually an e in front that is not translated: klañv e oan, I was ill."]},
+
+{"n":"Sorry, I do not understand",
+"w":[
+["sorry/excuse","dee-GAH-reh","To someone you are polite with: ma digarezit, excuse me."],
+["understand/to understand","KOⁿM-pren"],
+["know/to know","GOO-zoot"],
+["little/a little","NAY-böt"],
+["Spanish","spah-NYOH-lek"],
+["why","peh-RAHK"]],
+"p":[
+["I do not understand","neh goⁿm-PREHⁿ-nahⁿn ket"],
+["Excuse me","mah dee-gah-RAY-zit"],
+["I do know","GOO-zoot ah OO-zoⁿn"],
+["I speak Spanish","koⁿms ah rahⁿn spah-NYOH-lek"],
+["Why me?","peh-RAHK may"]],
+"g":["No, in two parts","The negative wraps around the verb, as in French: ne in front and ket behind. Ne gomprenan ket, I do not understand; ne gomzan ket, I do not speak. Before a vowel ne is n': n'eo ket, it is not."]},
+
+{"n":"Shopping and asking for help",
+"w":[
+["how much","peh-GEHⁿ-ment"],
+["buy/to buy","PREHⁿ-nahⁿ"],
+["expensive/dear","kayr"],
+["help/to help","SEE-koor"],
+["doctor","meh-DEE-siⁿn","You can also say mezeg."],
+["hospital","os-PEE-tahl"]],
+"p":[
+["How much is a room?","peh-GEHⁿ-ment eh koost ör gahⁿmp"],
+["I am buying bread","PREHⁿ-nahⁿ ah rahⁿn BAH-rah"],
+["It costs a lot","KOOS-tahⁿ ah rah kayr"],
+["Help me","SEE-koor ah-KHAH-non"],
+["My wife is a doctor","mah gwrayk ah soh meh-DEE-siⁿn"]],
+"g":["Ac'hanon, me","Me, you, him… go after the verb: ac'hanon, me; ac'hanout, you; anezhañ, him; anezhi, her; ac'hanoc'h, you, polite or plural. Sikour ac'hanon, help me."]},
+
+{"n":"Monday to Friday",
+"w":[
+["week","SEE-züⁿn","It comes from Latin septimana."],
+["Monday","dee-LÜⁿN"],
+["Tuesday","dee-mörs"],
+["Wednesday","dee-MAYR-kher"],
+["Thursday","dee-RYOH"],
+["Friday","dee-GWAY-ner"]],
+"p":[
+["See you on Thursday","ken dee-RYOH"],
+["What will happen on Thursday?","PEH-trah ah jwahr-VAY-zoh dee-RYOH"],
+["He goes fishing every week","bep SEE-züⁿn es ah dah bes-KAY-tah"]],
+"g":["Di-, the day","The days begin with di-, which comes from “day”: dilun, the Moon's day; dimeurzh, Mars's; dimerc'her, Mercury's. English put its own gods there instead: Tiw, Woden, Thor."]},
+
+{"n":"Holidays and birthdays",
+"w":[
+["Saturday","dee-SAH-dorn"],
+["Sunday","dee-SÜL"],
+["birthday","days-ah-blwahs","Literally “day and year”."],
+["feast/celebration","gwayl"],
+["month","mees"],
+["year","blwahs","The whole year, with everything that happens in it, is bloavezh."]],
+"p":[
+["See you on Sunday","ken dee-SÜL"],
+["Happy birthday","days-ah-blwahs LOH-wen"],
+["Happy feast day","gwayl LOH-wen"],
+["Merry Christmas","neh-DAY-lek LOH-wen"],
+["I will come in July","doⁿnt ah rin eh mees GWEH-reh"]],
+"g":["I will come","The future is also made with “do”: dont a ran, I come; dont a rin, I will come; dont a ri, you will come; dont a raio, he or she will come."]},
+
+{"n":"Clothes",
+"w":[
+["shirt","ROH-shet","Mostly a man's."],
+["trousers","BRAH-goo","The Gauls already wore bracae, breeches."],
+["dress","say"],
+["hat","tohk"],
+["coat","MAHⁿN-tel"],
+["shoe","BOH-tes","Shoes: botoù."]],
+"p":[
+["They are my trousers","mah BRAH-goo ehw"],
+["Take your shoes off","ten dah VOH-too"],
+["Tie your shoes","skoolm dah VOH-too"],
+["She was wearing white shoes","BOH-too gwen heh dwah"],
+["I have to buy shoes","RAHⁿN-koot ah rahⁿn PREHⁿ-nahⁿ BOH-too"]],
+"g":["Orders","To tell a friend to do something, the root of the verb is enough: tenn, take off; skoulm, tie; deus, come. If you are being polite, add -it: deuit, come."]},
+
+{"n":"Everyday verbs",
+"w":[
+["eat/to eat","DAY-breeⁿ"],
+["drink/to drink","AY-vahⁿ"],
+["sleep/to sleep","KOOS-ket"],
+["work/to work","lah-BOO-raht"],
+["read/to read","len"],
+["write/to write","SKREE-vahⁿ"]],
+"p":[
+["I eat bread","BAH-rah ah ZAY-brahⁿn"],
+["I like sleeping","KOOS-ket ah blish diⁿn"],
+["I am reading","eh-MAHⁿ-oon oh len"],
+["I do not work","neh lah-BOO-rahⁿn ket"],
+["Write in Spanish","skryoo eh spah-NYOH-lek"]],
+"g":["I am reading","For what is going on right now you use to be, o and the verb: emaon o lenn, I am reading; emañ o lenn, he is reading. And I like is a blij din: kousket a blij din."]},
+
+{"n":"Can, want, go",
+"w":[
+["can/be able","GAH-loot"],
+["want/to want","FEH-loot"],
+["have to/must","RAHⁿN-koot"],
+["go/to go","moⁿnt"],
+["come/to come","doⁿnt"],
+["say/to say","lah-VAH-root"]],
+"p":[
+["Come if you can","dös mah KHAH-les"],
+["What do you want to do?","PEH-trah ah fel dit OH-ber"],
+["I have to go","RAHⁿN-koot ah rahⁿn moⁿnt"],
+["I am going","moⁿnt ah rahⁿn"],
+["Tell me","LAH-vahr diⁿn"]],
+"g":["It pleases me, it pleases you","To want works a bit like “it is my wish”: fell din, I want; fell dit, you want; fell dezhi, she wants. Din is to me and dit is to you: it is also in lavar din, tell me."]},
+
+{"n":"What has happened",
+"w":[
+["been","bayt"],
+["seen","GWAY-let"],
+["eaten","DAY-bret"],
+["gone","ayt"],
+["come (already)/come","dö-et"],
+["bought","PREHⁿ-net"]],
+"p":[
+["I have seen your father","hoh taht ahⁿm ös GWAY-let"],
+["I have eaten bread","DAY-bret eⁿm ös BAH-rah"],
+["We have bought bread and milk","PREHⁿ-net hoⁿn ös BAH-rah hah lays"],
+["I have come alone","dö-et oⁿn mah Ü-nahⁿn"],
+["My bicycle has been stolen from me","LEH-ret ehw bayt mah mahrkh-hwahrn dee-GAH-niⁿn"]],
+"g":["I have seen, I am come","The past is made with to have and the participle, which ends in -et: debret em eus, I have eaten. With go and come you use to be, like old English “I am come”: deuet on; aet eo, he is gone."]},
+
+{"n":"Finding the way",
+"w":[
+["on the left/to the left/left","ah-glays"],
+["on the right/to the right/right","ah-ZAYW"],
+["far","pel"],
+["near","tost"],
+["station","tee-gahr"],
+["church","EE-lis"]],
+"p":[
+["It is far","pel EH-mahⁿ"],
+["It is near","tost EH-mahⁿ"],
+["This way","dreh AHⁿ-mahⁿ"],
+["I am in front of the church","DEE-rahk ahⁿn EE-lis eh-MAHⁿ-oon"],
+["My house is next to the station","EH-mahⁿ mah zee eh-KEE-shen ahⁿn tee-gahr"]],
+"g":["Where I am, where you are","To say where someone is: emaon, I am; emaout, you are; emañ, he or she is; emaomp, we are; emaoc'h, you are, polite or plural; emaint, they are. Pell emaon, I am far away."]},
+
+{"n":"At the table",
+"w":[
+["salt","HOH-len"],
+["sugar","sük"],
+["oil","ehwl"],
+["apple","AH-vahl","Apples: avaloù."],
+["potato","ah-vahl-DOO-ahr","“Earth apple”, as in French."],
+["knife","KOⁿN-tel"]],
+"p":[
+["Pass me the salt, please","roh diⁿn ahⁿn HOH-len mahr plish"],
+["I am eating an apple","DAY-breeⁿ ah rahⁿn üⁿn AH-vahl"],
+["Do you like apples?","ah-VAH-loo ah blish dit"],
+["I need a knife","AY-zoⁿm eⁿm ös dös ör GOⁿN-tel"],
+["I drink my coffee without sugar","mah KHAH-feh ah AY-vahⁿn hep sük"]],
+"g":["I need","Need is ezhomm, and you “have” it: ezhomm em eus, I need. What you need comes after, with deus or eus, or at the start of the sentence."]},
+
+{"n":"The body",
+"w":[
+["head","pen"],
+["eye","LAH-gaht","Both eyes: daoulagad."],
+["mouth","GEHⁿ-noo"],
+["hand","dorn","Both hands: daouarn."],
+["arm","braykh","Both arms: divrec'h."],
+["foot","trwaht","Feet: treid."]],
+"p":[
+["I have a headache","pwahⁿn ben ahⁿm ös"],
+["It hurts here","pwahⁿn ahⁿm ös AHⁿ-mahⁿ"],
+["He has soft hands","DOH-wahrn doos eⁿn dös"],
+["I have broken my arm","TOH-ret eⁿm ös mah braykh"]],
+"g":["In pairs","What the body has two of is said with two in front: daoulagad, “two eye”, the eyes; daouarn, the hands; divrec'h, the arms. And for pain, poan am eus, “pain I have”."]},
+
+{"n":"The seasons and the sky",
+"w":[
+["spring","neh-veh-ZAHⁿM-zer","“New time”."],
+["summer","hahⁿ-oo"],
+["autumn","dis-kahr-AHⁿM-zer","“Falling time”, just like American fall."],
+["winter","gwahⁿ-oo"],
+["star","steh-RAY-den"],
+["moon","lwahr"]],
+"p":[
+["Spring has arrived","EH-rü ehw ahⁿn neh-veh-ZAHⁿM-zer"],
+["The summer holidays are over","AY-shü ehw ahr vah-KAHⁿ-soo-hahⁿ-oo"],
+["Autumn is here","EH-mahⁿ ahⁿn dis-kahr-AHⁿM-zer AHⁿ-mahⁿ"],
+["Winter is coming","EH-mahⁿ ahr gwahⁿ-oo oh toⁿnt"],
+["Look! A shooting star","sel ör steh-RAY-den-DAH-ret"]]}],
+
+"info":{
+"familia": [
+"Indo-European",
+"Celtic",
+"Brythonic"
+],
+"hablantes": "About 107,000",
+"detalle": "According to the Region of Brittany's 2024 survey, with a range of 93,000 to 120,000. In 2018 there were about 214,000: half of them have been lost in six years.",
+"historia": [
+"It does not come from the old language of the Gauls, although it is Celtic: it was brought from Great Britain by the Britons who crossed the Channel in the early Middle Ages. That is why it is so close to Cornish.",
+"Its earliest texts date from the late 8th century. In 1499 the Catholicon was printed, a dictionary of Breton, French and Latin.",
+"In the middle of the 20th century more than a million people still spoke it, but parents stopped passing it on. Since 1977 the Diwan schools have taught children all over the region in Breton."
+],
+"fuentes": [
+[
+"Región de Bretaña: encuesta de 2024 (PDF, en francés)",
+"https://www.bretagne.bzh/app/uploads/24-CP-Etude-sociolinguistique-2024.pdf"
+],
+[
+"Wikipedia: Breton language",
+"https://en.wikipedia.org/wiki/Breton_language"
+],
+[
+"Wikipedia: Catholicon",
+"https://en.wikipedia.org/wiki/Catholicon_(trilingual_dictionary)"
+]
+]
+},
+
+"arte":"A Gaulish torc between two carnyxes, war trumpets with a boar's head, and the greeting demat, hello",
+
+"creditos":"# Sources of the Breton course\n\nVariety: standard Breton, in the unified spelling (*peurunvan*) and with a pronunciation based on KLT.\n\nSentences: from [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). Only punctuation and a few capitals have been changed. The translations were written for the course.\n\nWords: checked one by one in [Wiktionary](https://en.wiktionary.org/wiki/Category:Breton_lemmas), the [French Wiktionary](https://fr.wiktionary.org/wiki/Catégorie:breton) and, for dimezet and noz vat, the Breton [Wikeriadur](https://br.wiktionary.org) (CC BY-SA 4.0), which also give the phonetics. The grammar, notes and approximate pronunciation were written for the course.\n\nFlag: our own drawing of the Gwenn-ha-Du (“white and black”), designed by Morvan Marchal in 1923. Cover and border: our own drawings, inspired by the Gaulish art of La Tène.\n\n## Hello and thank you\n- Trugarez vras ([924172](https://tatoeba.org/en/sentences/show/924172), dominiko)\n- Ya, laouen ([5400523](https://tatoeba.org/en/sentences/show/5400523), MacaGhallag)\n- Sistr, mar plij ([12236729](https://tatoeba.org/en/sentences/show/12236729), Odhran_Gwydhenn)\n- Ur bier, mar plij ([924953](https://tatoeba.org/en/sentences/show/924953), dominiko)\n\n## Hello and goodbye\n- Penaos emaoc'h? ([14104382](https://tatoeba.org/en/sentences/show/14104382), Lily_at_School)\n- Ha c'hwi? ([429647](https://tatoeba.org/en/sentences/show/429647), dominiko)\n- Me ivez ([5598049](https://tatoeba.org/en/sentences/show/5598049), MacaGhallag)\n- Kenavo, ma merc'h ([5945742](https://tatoeba.org/en/sentences/show/5945742), Iriep)\n- Bloavezh mat ([5669573](https://tatoeba.org/en/sentences/show/5669573), Iriep)\n\n## I, you, he, she\n- Me 'zo ur paotr ([8780342](https://tatoeba.org/en/sentences/show/8780342), Iriep)\n- Piv out? ([509013](https://tatoeba.org/en/sentences/show/509013), dominiko)\n- Hi 'zo sot gant ar c'hafe ([5898393](https://tatoeba.org/en/sentences/show/5898393), Iriep)\n- Ni a glasko ([5846429](https://tatoeba.org/en/sentences/show/5846429), Iriep)\n\n## How you feel\n- Skuizh on ([2331151](https://tatoeba.org/en/sentences/show/2331151), kadwallan)\n- Skuizh out? ([1255874](https://tatoeba.org/en/sentences/show/1255874), dominiko)\n- Klañv on ([1066421](https://tatoeba.org/en/sentences/show/1066421), dominiko)\n- Te 'zo trist ([5845546](https://tatoeba.org/en/sentences/show/5845546), Iriep)\n- Dimezet out? ([1756434](https://tatoeba.org/en/sentences/show/1756434), dominiko)\n\n## Name and language\n- Lily eo ma anv ([14107096](https://tatoeba.org/en/sentences/show/14107096), opalandwoof)\n- Pe anv ho peus? ([14108210](https://tatoeba.org/en/sentences/show/14108210), opalandwoof)\n- Piv eo Tom? ([5303663](https://tatoeba.org/en/sentences/show/5303663), Kadwalan)\n- Ma mignon gwellañ eo Tom ([2256785](https://tatoeba.org/en/sentences/show/2256785), kadwallan)\n- Brezhoneg ne gomzan ket ([14108227](https://tatoeba.org/en/sentences/show/14108227), opalandwoof)\n\n## The family\n- Ma mamm eo ([5945974](https://tatoeba.org/en/sentences/show/5945974), Iriep)\n- Ma breur eo Tomas ([2314326](https://tatoeba.org/en/sentences/show/2314326), kadwallan)\n- Koant eo ma c'hoar ([5946065](https://tatoeba.org/en/sentences/show/5946065), Iriep)\n- Me 'zo da dad ([8334855](https://tatoeba.org/en/sentences/show/8334855), Iriep)\n- Karout a ran ma mamm ([5946047](https://tatoeba.org/en/sentences/show/5946047), Iriep)\n\n## People\n- Ur gwaz on-me ([8334852](https://tatoeba.org/en/sentences/show/8334852), Iriep)\n- Ar vaouez a zebr bara ([5872832](https://tatoeba.org/en/sentences/show/5872832), Iriep)\n- Ur plac'h koant eo ([5328459](https://tatoeba.org/en/sentences/show/5328459), Iriep)\n- Ar bugel a zebr ar bara ([5872790](https://tatoeba.org/en/sentences/show/5872790), Iriep)\n- Bugale 'm eus ([5845496](https://tatoeba.org/en/sentences/show/5845496), Iriep)\n\n## Eating\n- Bara 'zo? ([5872920](https://tatoeba.org/en/sentences/show/5872920), Iriep)\n- Debriñ a rez kig? ([428391](https://tatoeba.org/en/sentences/show/428391), dominiko)\n- Pegement eo ar pesk? ([14106704](https://tatoeba.org/en/sentences/show/14106704), Lily_at_School)\n- Bara gwenn, mar plij ([5911293](https://tatoeba.org/en/sentences/show/5911293), Iriep)\n- Un tamm bara hag amann ([5891678](https://tatoeba.org/en/sentences/show/5891678), Iriep)\n\n## Drinking\n- Evañ a ra dour ([5260027](https://tatoeba.org/en/sentences/show/5260027), Iriep)\n- Mat eo an dour ([5932088](https://tatoeba.org/en/sentences/show/5932088), Iriep)\n- Evañ a rez kafe? ([5898403](https://tatoeba.org/en/sentences/show/5898403), Iriep)\n- Bara ha laezh em eus ezhomm ([5891872](https://tatoeba.org/en/sentences/show/5891872), Iriep)\n- Ma gwin eo ([5934457](https://tatoeba.org/en/sentences/show/5934457), Iriep)\n\n## The house\n- Koant eo an ti ([869804](https://tatoeba.org/en/sentences/show/869804), dominiko)\n- Digeriñ a ra an nor ([5667416](https://tatoeba.org/en/sentences/show/5667416), Iriep)\n- Digoriñ a ra ar prenestr ([428773](https://tatoeba.org/en/sentences/show/428773), dominiko)\n- Emañ ar bara war an daol ([5872929](https://tatoeba.org/en/sentences/show/5872929), Iriep)\n- Pelec'h emañ da gador? ([11911480](https://tatoeba.org/en/sentences/show/11911480), Odhran_Gwydhenn)\n\n## Animals\n- Ur c'hi en deus ([2256780](https://tatoeba.org/en/sentences/show/2256780), kadwallan)\n- Du eo ar c'hi ([5303616](https://tatoeba.org/en/sentences/show/5303616), Kadwalan)\n- Daou gazh am eus ([3081380](https://tatoeba.org/en/sentences/show/3081380), Iriep)\n- Ma marc'h-houarn eo ([5895495](https://tatoeba.org/en/sentences/show/5895495), Iriep)\n- An evned a ev dour ([5260055](https://tatoeba.org/en/sentences/show/5260055), Iriep)\n\n## What things are like\n- Bras eo ma zi ([5945869](https://tatoeba.org/en/sentences/show/5945869), Iriep)\n- Kozh eo ar c'hazh ([6023554](https://tatoeba.org/en/sentences/show/6023554), Iriep)\n- Nevez out amañ? ([5240709](https://tatoeba.org/en/sentences/show/5240709), Iriep)\n- Re vihan eo ([2314260](https://tatoeba.org/en/sentences/show/2314260), kadwallan)\n- Brav eo an amzer hiziv ([935602](https://tatoeba.org/en/sentences/show/935602), dominiko)\n\n## Colours\n- Gwenn eo ma c'hazh ([6023619](https://tatoeba.org/en/sentences/show/6023619), Iriep)\n- Glas eo ar c'harr-tan ([1796949](https://tatoeba.org/en/sentences/show/1796949), dominiko)\n- Glas eo ma daoulagad ([2109111](https://tatoeba.org/en/sentences/show/2109111), dominiko)\n- N'eo ket ruz an aval-se ([1306250](https://tatoeba.org/en/sentences/show/1306250), dominiko)\n- Daoulagad du am eus ([2331440](https://tatoeba.org/en/sentences/show/2331440), kadwallan)\n\n## Numbers 1 to 5\n- Daou gazh en deus ([6023452](https://tatoeba.org/en/sentences/show/6023452), Iriep)\n- Div verc'h o deus ([2331208](https://tatoeba.org/en/sentences/show/2331208), kadwallan)\n- Tri c'hazh ho peus ([6023451](https://tatoeba.org/en/sentences/show/6023451), Iriep)\n- Pemp ha tri a ra eizh ([935094](https://tatoeba.org/en/sentences/show/935094), dominiko)\n- Tom a gomz teir yezh ([11909522](https://tatoeba.org/en/sentences/show/11909522), Odhran_Gwydhenn)\n\n## Numbers 6 to 10\n- Pet eur eo? ([1641627](https://tatoeba.org/en/sentences/show/1641627), dominiko)\n- Seizh eur eo ([941064](https://tatoeba.org/en/sentences/show/941064), dominiko)\n- Dek eur nav eo ([11923353](https://tatoeba.org/en/sentences/show/11923353), Odhran_Gwydhenn)\n- Deus amañ a-raok seizh eur ([6021227](https://tatoeba.org/en/sentences/show/6021227), Iriep)\n- Ha dek vloaz out? ([2256542](https://tatoeba.org/en/sentences/show/2256542), kadwallan)\n\n## Places\n- Deus amañ ([5598140](https://tatoeba.org/en/sentences/show/5598140), MacaGhallag)\n- Chom er gêr ([8626775](https://tatoeba.org/en/sentences/show/8626775), Odhran_Gwydhenn)\n- Emañ Tom e kêr ([10257768](https://tatoeba.org/en/sentences/show/10257768), Odhran_Gwydhenn)\n- Bemdez ez an d'ar skol ([1234297](https://tatoeba.org/en/sentences/show/1234297), dominiko)\n- Pelec'h emaoc'h? ([8324723](https://tatoeba.org/en/sentences/show/8324723), Iriep)\n\n## Nature\n- Enezennoù zo er mor ([3663260](https://tatoeba.org/en/sentences/show/3663260), Iriep)\n- Gwerzhañ a ra bleunioù ([1033447](https://tatoeba.org/en/sentences/show/1033447), dominiko)\n- Sell, ur wezenn akasia ([5757049](https://tatoeba.org/en/sentences/show/5757049), Iriep)\n- Stêr hirañ Frañs eo al Liger ([12236651](https://tatoeba.org/en/sentences/show/12236651), Odhran_Gwydhenn)\n\n## What the weather is like\n- Glav a ra ([5669611](https://tatoeba.org/en/sentences/show/5669611), Iriep)\n- Erc'h a ra ([5400372](https://tatoeba.org/en/sentences/show/5400372), MacaGhallag)\n- Pebezh avel ([2571693](https://tatoeba.org/en/sentences/show/2571693), kadwallan)\n- Yen eo ([428098](https://tatoeba.org/en/sentences/show/428098), dominiko)\n- Tomm eo hiziv ([509017](https://tatoeba.org/en/sentences/show/509017), dominiko)\n\n## I am hungry\n- Naon am eus ([734026](https://tatoeba.org/en/sentences/show/734026), dominiko)\n- Sec'hed am eus ([428099](https://tatoeba.org/en/sentences/show/428099), dominiko)\n- Ul levr am eus ([5304338](https://tatoeba.org/en/sentences/show/5304338), Kadwalan)\n- Ne'm eus ket arc'hant ([1006040](https://tatoeba.org/en/sentences/show/1006040), dominiko)\n- Aon en deus rak e dad ([2331169](https://tatoeba.org/en/sentences/show/2331169), kadwallan)\n\n## Yesterday, today, tomorrow\n- Ken warc'hoazh ([5400663](https://tatoeba.org/en/sentences/show/5400663), MacaGhallag)\n- Klañv e oan dec'h ([5765669](https://tatoeba.org/en/sentences/show/5765669), Iriep)\n- Ha bremañ? ([428522](https://tatoeba.org/en/sentences/show/428522), dominiko)\n- Naon am bez atav ([1030957](https://tatoeba.org/en/sentences/show/1030957), dominiko)\n- Dont a ran hiziv ([6021135](https://tatoeba.org/en/sentences/show/6021135), Iriep)\n\n## Sorry, I do not understand\n- Ne gomprenan ket ([14108231](https://tatoeba.org/en/sentences/show/14108231), opalandwoof)\n- Ma digarezit ([5400478](https://tatoeba.org/en/sentences/show/5400478), MacaGhallag)\n- Gouzout a ouzon ([5400306](https://tatoeba.org/en/sentences/show/5400306), MacaGhallag)\n- Komz a ran spagnoleg ([1480267](https://tatoeba.org/en/sentences/show/1480267), dominiko)\n- Perak me? ([5668737](https://tatoeba.org/en/sentences/show/5668737), Iriep)\n\n## Shopping and asking for help\n- Pegement e koust ur gambr? ([1068056](https://tatoeba.org/en/sentences/show/1068056), dominiko)\n- Prenañ a ran bara ([5862612](https://tatoeba.org/en/sentences/show/5862612), Iriep)\n- Koustañ a ra ker ([1079461](https://tatoeba.org/en/sentences/show/1079461), dominiko)\n- Sikour ac'hanon ([5400419](https://tatoeba.org/en/sentences/show/5400419), MacaGhallag)\n- Ma gwreg a zo medisin ([5945953](https://tatoeba.org/en/sentences/show/5945953), Iriep)\n\n## Monday to Friday\n- Ken diriaou ([5846510](https://tatoeba.org/en/sentences/show/5846510), Iriep)\n- Petra a c'hoarvezo diriaou? ([2256768](https://tatoeba.org/en/sentences/show/2256768), kadwallan)\n- Bep sizhun ez a da besketa ([5304336](https://tatoeba.org/en/sentences/show/5304336), Kadwalan)\n\n## Holidays and birthdays\n- Ken disul ([5400700](https://tatoeba.org/en/sentences/show/5400700), MacaGhallag)\n- Deiz-ha-bloaz laouen ([5669612](https://tatoeba.org/en/sentences/show/5669612), Iriep)\n- Gouel laouen ([5598116](https://tatoeba.org/en/sentences/show/5598116), MacaGhallag)\n- Nedeleg laouen ([5873007](https://tatoeba.org/en/sentences/show/5873007), Iriep)\n- Dont a rin e miz Gouere ([6021044](https://tatoeba.org/en/sentences/show/6021044), Iriep)\n\n## Clothes\n- Ma bragoù eo ([11910040](https://tatoeba.org/en/sentences/show/11910040), Odhran_Gwydhenn)\n- Tenn da votoù ([5956167](https://tatoeba.org/en/sentences/show/5956167), Iriep)\n- Skoulm da votoù ([5956170](https://tatoeba.org/en/sentences/show/5956170), Iriep)\n- Botoù gwenn he doa ([2256575](https://tatoeba.org/en/sentences/show/2256575), kadwallan)\n- Rankout a ran prenañ botoù ([5956599](https://tatoeba.org/en/sentences/show/5956599), Iriep)\n\n## Everyday verbs\n- Bara a zebran ([5862716](https://tatoeba.org/en/sentences/show/5862716), Iriep)\n- Kousket a blij din ([942272](https://tatoeba.org/en/sentences/show/942272), dominiko)\n- Emaon o lenn ([5669544](https://tatoeba.org/en/sentences/show/5669544), Iriep)\n- Ne labouran ket ([925670](https://tatoeba.org/en/sentences/show/925670), dominiko)\n- Skriv e spagnoleg ([5668771](https://tatoeba.org/en/sentences/show/5668771), Iriep)\n\n## Can, want, go\n- Deus ma c'hallez ([6021048](https://tatoeba.org/en/sentences/show/6021048), Iriep)\n- Petra a fell dit ober? ([1066408](https://tatoeba.org/en/sentences/show/1066408), dominiko)\n- Rankout a ran mont ([5845510](https://tatoeba.org/en/sentences/show/5845510), Iriep)\n- Mont a ran ([5802405](https://tatoeba.org/en/sentences/show/5802405), Iriep)\n- Lavar din ([5846374](https://tatoeba.org/en/sentences/show/5846374), Iriep)\n\n## What has happened\n- Ho tad am eus gwelet ([1045783](https://tatoeba.org/en/sentences/show/1045783), dominiko)\n- Debret em eus bara ([5872776](https://tatoeba.org/en/sentences/show/5872776), Iriep)\n- Prenet hon eus bara ha laezh ([5891995](https://tatoeba.org/en/sentences/show/5891995), Iriep)\n- Deuet on ma unan ([5845418](https://tatoeba.org/en/sentences/show/5845418), Iriep)\n- Laeret eo bet ma marc'h-houarn diganin ([10015806](https://tatoeba.org/en/sentences/show/10015806), Odhran_Gwydhenn)\n\n## Finding the way\n- Pell emañ ([5240762](https://tatoeba.org/en/sentences/show/5240762), Iriep)\n- Tost emañ ([5240730](https://tatoeba.org/en/sentences/show/5240730), Iriep)\n- Dre amañ ([5846240](https://tatoeba.org/en/sentences/show/5846240), Iriep)\n- Dirak an iliz emaon ([8324728](https://tatoeba.org/en/sentences/show/8324728), Iriep)\n- Emañ ma zi e-kichen an ti-gar ([2331206](https://tatoeba.org/en/sentences/show/2331206), kadwallan)\n\n## At the table\n- Ro din an holen, mar plij ([5515857](https://tatoeba.org/en/sentences/show/5515857), AntonAB)\n- Debriñ a ran un aval ([693541](https://tatoeba.org/en/sentences/show/693541), Belvar)\n- Avaloù a blij dit? ([427882](https://tatoeba.org/en/sentences/show/427882), dominiko)\n- Ezhomm em eus deus ur gontell ([12093879](https://tatoeba.org/en/sentences/show/12093879), Odhran_Gwydhenn)\n- Ma c'hafe a evan hep sukr ([5931787](https://tatoeba.org/en/sentences/show/5931787), Iriep)\n\n## The body\n- Poan benn am eus ([428077](https://tatoeba.org/en/sentences/show/428077), dominiko)\n- Poan am eus amañ ([1657208](https://tatoeba.org/en/sentences/show/1657208), dominiko)\n- Daouarn dous en deus ([2331435](https://tatoeba.org/en/sentences/show/2331435), kadwallan)\n- Torret em eus ma brec'h ([2331163](https://tatoeba.org/en/sentences/show/2331163), kadwallan)\n\n## The seasons and the sky\n- Erru eo an nevezamzer ([428237](https://tatoeba.org/en/sentences/show/428237), dominiko)\n- Echu eo ar vakañsoù-hañv ([1654184](https://tatoeba.org/en/sentences/show/1654184), Leonez)\n- Emañ an diskar-amzer amañ ([2256769](https://tatoeba.org/en/sentences/show/2256769), kadwallan)\n- Emañ ar goañv o tont ([5259870](https://tatoeba.org/en/sentences/show/5259870), Iriep)\n- Sell! Ur steredenn-dared ([428501](https://tatoeba.org/en/sentences/show/428501), dominiko)\n"}

@@ -1,0 +1,327 @@
+{"niveles":[
+["A0","Las muchachas","Entender los versos que las muchachas de Al-Ándalus le cantaban a su madre, a sus hermanas y a su amado.",[0,1,2,3,4,5,6,7,8]],
+["A1","La cita","El espía, la noche, el moreno y la mañana siguiente, hasta leer cuatro jarchas enteras.",[9,10,11,12,13,14,15,16]]],
+
+"lecciones":[
+{"n":"Mamma",
+"w":[
+["mamma","mama","madre","",""],
+["habibi","jabibi","amado mío","",""],
+["amore","amore","amor","",""],
+["ay","ay","ay/qué","",""],
+["ké","ké","qué (al preguntar)","",""],
+["faré","faré","haré","",""]],
+"f":[
+],
+"p":[
+["Ké faré, mamma?","ké faré mama","¿Qué haré, madre?",[]],
+["Mamma, ay habibi!","mama ay jabibi","¡Madre, ay, amado mío!",[]]],
+"g":["Los versos de las muchachas","El mozárabe era el romance que hablaban en Al-Ándalus. Se conserva sobre todo en las jarchas: los versos finales de unos poemas árabes y hebreos de los siglos XI a XIII. Casi siempre habla una muchacha, y se lo cuenta a su madre.",[0,1]]},
+
+{"n":"De tanto amar",
+"w":[
+["tant'","tant","tanto","",""],
+["amare","amare","amar","",""],
+["welyoš","welyosh","ojos","",""],
+["dolen","dolen","duelen","",""],
+["tan","tan","tan","",""],
+["male","male","mal","",""]],
+"f":[
+["habib","jabib","amado","",""],
+["enfermiron","enfermiron","enfermaron","",""],
+["nidioš","nidiosh","brillantes","",""],
+["e","e","y","",""]],
+"p":[
+["Tant' amare, tant' amare!","tant amare tant amare","¡Tanto amar, tanto amar!",[]],
+["Habib, tant' amare!","jabib tant amare","¡Amado, tanto amar!",[]],
+["Enfermiron welyoš nidioš e dolen tan male.","enfermiron welyosh nidiosh e dolen tan male","Enfermaron los ojos brillantes y duelen tan mal.",[]]],
+"g":["La más antigua","Es de Yosef al-Kátib, de antes de 1042: más vieja que el Cantar de mio Cid. La š se lee sh. Welyoš viene de oculos, como «ojos»; cada romance lo cambió a su manera.",[0,2]]},
+
+{"n":"Mew qorazón",
+"w":[
+["mew","mew","mi","",""],
+["qorazón","koratsón","corazón","",""],
+["mib","mib","mí","",""],
+["bay-še","bayshe","se va","",""],
+["enfermo","enfermo","enfermo","",""],
+["kand","kand","cuándo","",""]],
+"f":[
+["de","de","de","",""],
+["yed","yed","está","",""],
+["šanarad","shanarad","sanará","",""],
+["me","me","me","",""],
+["doled","doled","duele","",""],
+["li-l","lil","por el","",""]],
+"p":[
+["Bay-še mew qorazón de mib.","bayshe mew koratsón de mib","Se va mi corazón de mí.",[]],
+["Tan male me doled li-l-habib!","tan male me doled liljabib","¡Tan mal me duele por el amado!",[]],
+["Enfermo yed: kand šanarad?","enfermo yed kand shanarad","Enfermo está: ¿cuándo sanará?",[]]],
+"g":["Dos lenguas en un verso","Li-l-habib es árabe, «por el amado», en mitad de una frase romance. Así hablaba la gente: con las dos lenguas a la vez. Es una jarcha de Yehudá ha-Leví, gran poeta judío de Tudela.",[0,1]]},
+
+{"n":"Ya Rabb",
+"w":[
+["ya","ya","oh","",""],
+["Rabb","rab","Señor (Dios)","",""],
+["ši","shi","si","",""],
+["tornarad","tornarad","volverá","",""],
+["alba","alba","alba","",""],
+["alma","alma","alma","",""]],
+"f":[
+["še","she","se","",""],
+["fogore","fogore","fulgor","",""],
+["ledore","ledore","alegría","",""]],
+"p":[
+["Ya Rabb, ši še me tornarad?","ya rab shi she me tornarad","¡Oh, Señor! ¿Si se me volverá?",[]],
+["Alba de mew fogore!","alba de mew fogore","¡Alba de mi fulgor!",[]],
+["Alma de mew ledore!","alma de mew ledore","¡Alma de mi alegría!",[]]],
+"g":["La -d que se perdió","Tornarad, sanarad, yed: la tercera persona guarda la -t del latín, hecha d. El castellano la perdió. Ya es árabe y sirve para llamar a alguien.",[0]]},
+
+{"n":"Las hermanitas",
+"w":[
+["garid","garid","decid","",""],
+["boš","bosh","vosotras","",""],
+["yermanellaš","yermanellash","hermanitas","",""],
+["komo","komo","cómo","",""],
+["bibreyo","bibreyo","viviré","",""],
+["šin","shin","sin","",""]],
+"f":[
+["kontener-he","kontenerje","contendré","",""],
+["al","al","el (árabe)","",""],
+["non","non","no","",""],
+["ad ob","ad ob","adónde","",""],
+["l'irey","lirey","lo iré","",""],
+["demandare","demandare","buscar","",""]],
+"p":[
+["Garid boš, ay yermanellaš!","garid bosh ay yermanellash","¡Decid vosotras, ay, hermanitas!",[]],
+["Komo kontener-he mew male?","komo kontenerje mew male","¿Cómo contendré mi mal?",[]],
+["Šin al-habib non bibreyo.","shin aljabib non bibreyo","Sin el amado no viviré.",[]],
+["Ad ob l'irey demandare?","ad ob lirey demandare","¿Adónde lo iré a buscar?",[]]],
+"g":["Los diminutivos en -ello","Hermanilla en castellano, yermanella aquí: -ello es el diminutivo de la tierra. Y todavía se puede partir el futuro: kontener-he, contener he. De ahí viene «contendré».",[0,1]]},
+
+{"n":"La adivina",
+"w":[
+["gare","gare","di","",""],
+["devina","devina","adivina","",""],
+["šoš","shosh","eres","",""],
+["haqq","jakk","verdad","",""],
+["bernad","bernad","vendrá","",""],
+["sidi","sidi","señor mío","",""]],
+"f":[
+["devinaš","devinash","adivinas","",""],
+["bi-l","bil","con la","",""],
+["gar-me","garme","dime","",""],
+["Ishaq","isjak","Isaac","",""]],
+"p":[
+["Gare, šoš devina e devinaš bi-l-haqq?","gare shosh devina e devinash biljakk","Di, ¿eres adivina y adivinas con la verdad?",[]],
+["Gar-me kand me bernad mew habibi Ishaq.","garme kand me bernad mew jabibi isjak","Dime cuándo me vendrá mi amado Isaac.",[]]],
+"g":["Garir, decir","Gare, garid y gar-me son de garir, hablar, que en castellano solo quedó en «garrir», charlar. La h de haqq y de habib se echa desde la garganta, más suave que nuestra j.",[0,1]]},
+
+{"n":"Mi Cidiello",
+"w":[
+["bened","bened","viene","",""],
+["bona","bona","buena","",""],
+["bišara","bishara","noticia","",""],
+["rayo","rayo","rayo","",""],
+["šol","shol","sol","",""],
+["yešed","yeshed","sale","",""]],
+"f":[
+["deš","desh","desde","",""],
+["Sidiello","sidiello","Cidiello","",""],
+["en","en","en","",""],
+["Wad al-hayara","wad aljayara","Guadalajara","",""]],
+"p":[
+["Deš kand mew Sidiello bened, tan bona al-bišara!","desh kand mew sidiello bened tan bona albishara","Desde cuando mi Cidiello viene, ¡tan buena noticia!",[]],
+["Komo rayo de šol yešed en Wad al-hayara.","komo rayo de shol yeshed en wad aljayara","Como rayo de sol sale en Guadalajara.",[]]],
+"g":["El pequeño Cid","Cidiello, «señorcito», era Yosef ben Ferruziel, médico judío del rey Alfonso VI. Su nombre es la misma palabra que Cid: sidi, señor mío. Wad al-hayara es el río de las piedras, y albišara dio «albricias».",[0,1]]},
+
+{"n":"La Pascua",
+"w":[
+["Paška","pashka","Pascua","",""],
+["elle","elle","él","",""],
+["aún","aún","aún","",""],
+["por","por","por","",""],
+["filiyolo","filiyolo","hijito","",""],
+["alyeno","alyeno","ajeno","",""]],
+"f":[
+["la","la","la","",""],
+["lašrando","lashrando","hiriendo","",""],
+["maš","mash","más","",""],
+["adormeš","adormesh","duermes","",""],
+["a","a","a/en","",""],
+["šeno","sheno","pecho","",""]],
+"p":[
+["Bened la Paška, ay, aún šin elle!","bened la pashka ay aún shin elle","Viene la Pascua, ¡ay, aún sin él!",[]],
+["Lašrando mew qorazón por elle.","lashrando mew koratsón por elle","Hiriendo mi corazón por él.",[]],
+["Komo ši filiyolo alyeno, non maš adormeš a mew šeno.","komo shi filiyolo alyeno non mash adormesh a mew sheno","Como si fueras un hijito ajeno, no duermes más en mi pecho.",[]]],
+"g":["Tres religiones","La jarcha habla de la Pascua cristiana, el poema es de un judío y las palabras van en letras árabes o hebreas. Las jarchas no llevan vocales escritas: cada especialista las lee un poco distinto. Aquí va una de las lecturas.",[0,1]]},
+
+{"n":"A la puerta",
+"w":[
+["yana","yana","puerta","",""],
+["ešt'","esht","este/está","",""],
+["ešpero","eshpero","espero","",""],
+["morreyo","morreyo","moriré","",""],
+["fareyo","fareyo","haré (yo)","",""],
+["šerad","sherad","será","",""]],
+"f":[
+["ad","ad","a (junto a)","",""],
+["o","o","o","",""],
+["te","te","te","",""],
+["tolgaš","tolgash","apartes","",""]],
+"p":[
+["Mew al-habib ešt' ad yana.","mew aljabib esht ad yana","Mi amado está a la puerta.",[]],
+["Ešt' al-habib ešpero: por elle morreyo.","esht aljabib eshpero por elle morreyo","A este amado espero: por él moriré.",[]],
+["Ké fareyo, o ké šerad de mib?","ké fareyo o ké sherad de mib","¿Qué haré, o qué será de mí?",[]],
+["Habibi, non te tolgaš de mib!","jabibi non te tolgash de mib","Amado mío, ¡no te apartes de mí!",[]]],
+"g":["Yana, la puerta","Yana viene del latín ianua, puerta, que en castellano se perdió: la nuestra viene de porta. Del mismo sitio salen Jano, el dios de las puertas, y enero. La -yo de fareyo es «yo» pegado al verbo.",[0,3]]},
+
+{"n":"De noche",
+"w":[
+["nohte","nojte","noche","",""],
+["nuemne","nuemne","nombre","",""],
+["dolche","dolche","dulce","",""],
+["bente","bente","vente","",""],
+["kereš","keresh","quieres","",""],
+["iréme","iréme","me iré","",""]],
+"f":[
+["mio","mio","mío","",""],
+["Ibrahim","ibrajim","Ibrahim","",""],
+["in non","in non","si no","",""],
+["tib","tib","ti","",""],
+["legarte","legarte","llegarme a ti","",""]],
+"p":[
+["Mio sidi Ibrahim, ya nuemne dolche!","mio sidi ibrajim ya nuemne dolche","Señor mío Ibrahim, ¡oh, nombre dulce!",[]],
+["Bente mib de nohte.","bente mib de nojte","Vente a mí de noche.",[]],
+["In non, ši non kereš, iréme tib.","in non shi non keresh iréme tib","Si no, si no quieres, me iré a ti.",[]],
+["Gar-me ad ob legarte.","garme ad ob legarte","Dime adónde llegarme a ti.",[]]],
+"g":["Mib y tib","Vienen del latín mihi y tibi, «a mí» y «a ti», y no necesitan la a: bente mib, vente a mí. Nohte se lee con j, nojte: está a medio camino entre nocte y noche.",[1,2]]},
+
+{"n":"El espía",
+"w":[
+["raqib","rakib","guardián","",""],
+["kero","kero","quiero","",""],
+["matare","matare","matar","",""],
+["malih","malij","hermoso","",""],
+["amanu","amanu","piedad","",""],
+["tú","tú","tú","",""]],
+"f":[
+["eštando","eshtando","estando","",""],
+["ešta","eshta","esta","",""],
+["ya-llah","yallaj","oh Dios","",""]],
+"p":[
+["Non eštando al-raqib, ešta nohte kero amore.","non eshtando alrakib eshta nojte kero amore","No estando el guardián, esta noche quiero amor.",[]],
+["Amanu, amanu, ya malih!","amanu amanu ya malij","¡Piedad, piedad, oh, hermoso!",[]],
+["Gare, por ké tú me kereš, ya-llah, matare?","gare por ké tú me keresh yallaj matare","Di, ¿por qué tú me quieres, oh Dios, matar?",[]]],
+"g":["El que estropea la cita","El raqib es un personaje fijo de la poesía de Al-Ándalus: el que vigila a los enamorados. Ya-llah, oh Dios, y law šá lláh, si Dios quiere, están detrás de «ojalá».",[0,2]]},
+
+{"n":"El moreno",
+"w":[
+["ašmar","ashmar","moreno","",""],
+["šamarello","shamarello","morenito","",""],
+["jillello","jillello","amiguito","",""],
+["potrad","potrad","podrá","",""],
+["lebar","lebar","llevar (soportar)","",""],
+["gaiba","gaiba","ausencia","",""]],
+"f":[
+["illa","illa","sino","",""],
+["ki","ki","quién","",""],
+["qurrat al-ainain","krrat alainain","consuelo de los ojos","",""]],
+"p":[
+["Non kero, non, jillello, illa al-šamarello.","non kero non jillello illa alshamarello","No quiero, no, amiguito, sino al morenito.",[]],
+["Ya ašmar, ya qurrat al-ainain!","ya ashmar ya krrat alainain","¡Oh, moreno, oh, consuelo de los ojos!",[]],
+["Ki potrad lebar al-gaiba, habibi?","ki potrad lebar algaiba jabibi","¿Quién podrá llevar la ausencia, amado mío?",[]]],
+"g":["Árabe con cola romance","Ašmar es moreno en árabe, y šamarello es la misma palabra con el diminutivo romance -ello. Con jill, amigo, pasa igual: jillello. Nada cuenta mejor cómo era aquella Córdoba.",[0,1]]},
+
+{"n":"La boquita",
+"w":[
+["bokella","bokella","boquita","",""],
+["kollo","kollo","cuello","",""],
+["albo","albo","blanco","",""],
+["hamrella","jamrella","rojita","",""],
+["šaqrella","shakrella","rubita","",""],
+["yummella","yumella","melena","",""]],
+"f":[
+["šo","sho","bajo","",""],
+["el","el","el","",""],
+["habb al-muluk","jab almuluk","cerezas","",""]],
+"p":[
+["Šo al-yummella šaqrella,","sho alyumella shakrella","Bajo la melena rubita,",[]],
+["el kollo albo e bokella hamrella.","el kollo albo e bokella jamrella","el cuello blanco y la boquita rojita.",[]],
+["Bokella de habb al-muluk.","bokella de jab almuluk","Boquita de cerezas.",[]]],
+"g":["Granos de reyes","Las cerezas se llamaban habb al-muluk, granos de reyes. Hamra es roja en árabe: de ahí la Alhambra, al-Hamra, la Roja, por el color de sus murallas.",[1,2]]},
+
+{"n":"La mañana",
+"w":[
+["sabah","sabaj","mañana","",""],
+["bono","bono","bueno","",""],
+["otri","otri","a otra persona","",""],
+["amaš","amash","amas","",""],
+["sé","sé","sé","",""],
+["beneš","benesh","vienes","",""]],
+"f":[
+["d'on","don","de dónde","",""],
+["l'i","li","eso/lo","",""],
+["ke","ke","que","",""]],
+"p":[
+["Al-sabah bono, gar-me d'on beneš.","alsabaj bono garme don benesh","Mañana buena, dime de dónde vienes.",[]],
+["Ya l'i sé ke otri amaš.","ya li sé ke otri amash","Ya sé que amas a otra persona.",[]],
+["A mib non kereš.","a mib non keresh","A mí no me quieres.",[]]],
+"g":["Buenos días, con retintín","Es lo más parecido a un saludo que ha quedado: así recibe ella al que aparece al amanecer. En la primera lección no hay hola porque no se conserva ninguno. Este ya no es «oh», sino nuestro ya: suenan igual.",[0,1]]},
+
+{"n":"La hechicera",
+"w":[
+["sahhara","sajara","hechicera","",""],
+["ben","ben","ven","",""],
+["kon","kon","con","",""],
+["biya","biya","camino","",""],
+["raqi'","raki","desvergonzado","",""],
+["niya","niya","fe","",""]],
+"f":[
+["bene","bene","viene (otra forma)","",""],
+["pidi","pidi","pide","",""],
+["bay","bay","ve","",""],
+["tu","tu","tu","",""],
+["teneš","tenesh","tienes","",""]],
+"p":[
+["Ben, ya sahhara!","ben ya sajara","¡Ven, oh, hechicera!",[]],
+["Kand bene, pidi amore.","kand bene pidi amore","Cuando viene, pide amor.",[]],
+["Bay, ya raqi', bay tu biya!","bay ya raki bay tu biya","¡Ve, desvergonzado, ve por tu camino!",[]],
+["Ke non me teneš al-niya.","ke non me tenesh alniya","Que no me tienes fe.",[]]],
+"g":["La que se enfada","No todo es suspirar: en esta jarcha ella lo echa de casa. Biya es «vía», como la v de viene: la b y la v ya sonaban igual.",[1,2]]},
+
+{"n":"En Sevilla",
+"w":[
+["Ešbilya","eshbilya","Sevilla","",""],
+["Qurtuba","kurtuba","Córdoba","",""],
+["baydeš","baydesh","vais","",""],
+["tayir","tayir","mercader","",""],
+["huli","juli","joyas","",""],
+["fora","fora","fuera","",""]],
+"f":[
+["fi zayyi","fi tsayyi","en traje de","",""],
+["berad","berad","verá","",""],
+["kebrad","kebrad","quebraos","",""],
+["mewš","mewsh","míos","",""]],
+"p":[
+["Baydeš ad Ešbilya fi zayyi tayir?","baydesh ad eshbilya fi tsayyi tayir","¿Vais a Sevilla en traje de mercader?",[]],
+["El kollo albo berad fora mew sidi.","el kollo albo berad fora mew sidi","El cuello blanco verá fuera mi señor.",[]],
+["Non berad al-huli.","non berad aljuli","No verá las joyas.",[]],
+["Kebrad, mewš welyoš!","kebrad mewsh welyosh","¡Quebraos, ojos míos!",[]]],
+"g":["De Híspalis a Sevilla","El nombre pasó del latín Hispalis al árabe Ešbilya, y de ahí a Sevilla. Qurtuba, Córdoba, fue en el siglo X una de las ciudades más grandes del mundo, con calles empedradas y alumbradas.",[0,1]]},
+
+{"n":"Šu al-raqib",
+"w":[
+["adamey","adamey","amé","",""],
+["kered","kered","quiere","",""],
+["betare","betare","apartar","",""],
+["šu","shu","su","",""],
+["ašiqa","ashika","enamorada","",""],
+["nazma","natsma","collar","",""]],
+"f":[
+["ed","ed","y (ante vocal)","",""],
+["lo","lo","lo","",""]],
+"p":[
+["Ke adamey filiyolo alyeno, ed elle a mib.","ke adamey filiyolo alyeno ed elle a mib","Que amé a un hijito ajeno, y él a mí.",[]],
+["Kered-lo de mib betare šu al-raqib.","keredlo de mib betare shu alrakib","Lo quiere apartar de mí su guardián.",[]],
+["Ya welyoš de al-ašiqa, ši non tú!","ya welyosh de alashika shi non tú","¡Oh, ojos de la enamorada, si no estás tú!",[]]],
+"g":["Has llegado al final","Con la conquista cristiana, los mozárabes fueron tomando el castellano, el portugués o el catalán, y su romance se apagó hacia el siglo XIII. Dejó nombres de pueblos y palabras. Ya puedes leer cuatro jarchas enteras en «Poemas».",[0,1]]}]}

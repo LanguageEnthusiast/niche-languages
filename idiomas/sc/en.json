@@ -1,0 +1,540 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself, talk about your family and home, and say what you have and what the weather is like."],
+["Everyday life","Talk about days and clothes, say what you can or want to do and tell what you have done."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello","sah-LOO-deh","It is also health."],
+["thank you/thanks","GRAH-tsyahs"],
+["please","proh prah-GEH-reh"],
+["yes","EH-moh","Eja is yes too, and you hear it a lot."],
+["no","NOH-noh","On its own. In front of a verb, no or non."],
+["well/fine","BEH-neh"]],
+"p":[
+["No, thank you","noh GRAH-tsyahs"],
+["Very well","BEH-neh MEH-dah"],
+["Sign this, please","FEER-mah KOOS-too proh prah-GEH-reh"],
+["Health and wheat!","sah-LOO-deh eh TREE-goo"]],
+"g":["How to read the guide","Under each word you can see how it sounds, with the stressed syllable in capitals. Z buzzes, as in zoo; r is rolled; every vowel is clear. Salude e trigu, health and wheat, is a very Sardinian way of drinking a toast and wishing good luck. Meda, placed after, is very or a lot."]},
+
+{"n":"Hello and goodbye",
+"w":[
+["good morning","BOH-nah DEE-eh","Also bonas dies."],
+["good evening","BOH-noo SEH-roh","It serves for the afternoon and early night."],
+["good night","BOH-nah NOH-teh"],
+["goodbye","ah-DYOH-zoo","From Spanish."],
+["how","koh-MEN-teh"],
+["and","eh"]],
+"p":[
+["How are you?","koh-MEN-teh EES-tahs"],
+["How do you work?","koh-MEN-teh trah-BAHL-lahs"],
+["Welcome!","BEH-neh BEH-nee-doo"],
+["Happy New Year!","BOH-nos AH-nos"]],
+"g":["Ch and gh","Ch is always k, as in chemist: chie, KEE-eh. Gh is the g in get: praghere. And ce, ci do sound like cheh, chee. When you see two l's in the guide, it is one long l: traballas, trah-BAHL-lahs."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","DEH-oh","In other areas, eo, jeo or deu."],
+["you","TOO-eh"],
+["he","EE-soo"],
+["she","EE-sah"],
+["we","noys"],
+["you (plural)/you all","boys"]],
+"p":[
+["We are Sardinian","noys SEH-moos SAHR-dos"],
+["But who is it?","mah KEE-eh est"],
+["But he does not speak","mah EE-soo noh kees-TYOH-naht"],
+["Before that, who are you?","een AHN-tees TOO-eh KEE-eh ses"],
+["She was born there","EE-sah est NAHS-kee-dah een KOO-eh"]],
+"g":["So, ses, est","To be is: so, I am; ses, you are; est, is; semus, we are; seis, you all are; sunt, they are. When a word ends in a consonant and stands alone, Sardinian adds an echo of the last vowel: nois sounds NOY-zee; est, ES-teh. It is not written."]},
+
+{"n":"How you feel",
+"w":[
+["happy/pleased","koon-TEN-too","For a woman: cuntenta."],
+["sad","TREES-too","For a woman: trista."],
+["tired","ees-TRAH-koo","For a woman: istraca."],
+["ill/sick","mah-LY-doo","For a woman: malàida."],
+["married","koh-YWAH-doo","For a woman: cojuada."]],
+"p":[
+["Is he in good health?","est een sah-LOO-deh"],
+["I have come home sad","ndeh soh toh-RRAH-doo ah DOH-moh TREES-too"],
+["I am happy that they are hiring young Sardinians","soh koon-TEN-too kee BEN-jahnt ah-SOO-mee-dos JOH-vah-nos SAHR-dos"],
+["A body that does not sleep gets up ill","KOR-poos kee non DOR-meet mah-LY-doo see ndeh PEH-zaht"]],
+"g":["-u for him, -a for her","Nearly everything masculine ends in -u, and feminine in -a: istracu, istraca. In the plural you add an s, but the u turns into o: istracos, istracas. One verb, èssere, does for to be: so cuntentu, I am happy."]},
+
+{"n":"Name and language",
+"w":[
+["name","NOO-meh-neh"],
+["language/tongue","LEEM-bah","The tongue in your mouth too."],
+["Sardinian","SAHR-doo","For a woman: sarda."],
+["friend","ah-MEE-goo","A female friend is amiga."],
+["who/whoever","KEE-eh"],
+["speak/to speak","fah-ed-DAH-reh","Also chistionare."]],
+"p":[
+["What language are you speaking about?","deh KAH-leh LEEM-bah ses fah-ed-DEN-deh"],
+["The Sardinian language is one","sah LEEM-bah SAHR-dah est OO-nah"],
+["In Monti people speak Sardinian","een MON-teh see fah-ED-daht soo SAHR-doo"],
+["He speaks Sardinian","EE-soo fah-ED-daht soo SAHR-doo"],
+["Whoever has a friend has a treasure","KEE-eh aht oo-nah-MEE-goo aht OO-noo teh-ZOH-roh"]],
+"g":["Su and sa","“The” is su for masculine words and sa for feminine ones, from Latin ipse, “itself”; nearly all its sister languages took theirs from ille instead: el, il, le. In the plural, sos and sas. Before a vowel they become s': s'amigu, the friend; s'iscola, the school."]},
+
+{"n":"The family",
+"w":[
+["father","BAHB-boo"],
+["mother","MAH-mah"],
+["brother","FRAH-deh"],
+["sister","SOH-rreh"],
+["son","FEE-joo","In Logudoro people say fizu."],
+["daughter","FEE-jah"]],
+"p":[
+["It is my father's myrtle liqueur","est sah MOOR-tah deh BAHB-boo myoo"],
+["My wife is Catalan, my son was born here","poh-BEED-dah MEE-ah est kah-tah-LAH-nah FEE-joo myoo est NAHS-kee-doo ee-NOH-geh"],
+["They were three brothers and a sister, orphans since childhood","FEE-ahnt tres FRAH-des eh OO-nah SOH-rreh OR-fah-nos DAH-eh pee-PEE-os"],
+["As the father is, so are his sons","koh-MEN-teh est soo BAHB-boo TAH-les soont sos FEE-jos"],
+["The son of a cat catches mice","FEE-joo deh GAH-too SOH-ree-geh TEH-net"]],
+"g":["Babbu miu","My goes after, with no “the”, when you speak of the family: babbu miu, my father; pobidda mia, my wife. With other things you add the article: sa domo mia, my house. Your is tuo or tua, and his or her, suo or sua."]},
+
+{"n":"People",
+"w":[
+["man","OH-mee-neh"],
+["woman","FEH-mee-nah"],
+["child/boy","pee-TSEE-noo","Also pipiu, above all if very small."],
+["girl","pee-TSEE-nah"],
+["people","JEN-teh"],
+["grandfather","JAH-yoo","Grandmother is giaja. Also mannoi and mannai."]],
+"p":[
+["Madmen and children tell the truth","sos MAH-kos eh sos pee-TSEE-nos NAH-rahnt sah veh-ree-DAH-deh"],
+["Water makes a man wise","SAHB-bah FAH-get SOH-mee-neh SAH-byoo"],
+["People know where their food comes from","sah JEN-teh EES-keet DAH-eh OO-eh ah-RREE-baht soo MAHN-dee-goo"],
+["I photograph myself because I like being a free woman","DEH-oh mee foh-TOH-grah-foh kah mee PRAH-get ah EH-seh-reh OO-nah FEH-mee-nah LEE-beh-rah"]],
+"g":["Tz","Tz is a t and an s together, as in pizza: pitzinnu, peet-SEEN-noo; gràtzias, GRAHT-syahs. Double consonants are held a little longer: pitzinnu, mannu, abba."]},
+
+{"n":"Eating",
+"w":[
+["bread","PAH-neh"],
+["cheese","KAH-zoo","It is also caso."],
+["meat","PEH-tsah"],
+["fish","PEES-keh"],
+["egg","oh"],
+["honey","MEH-leh","It is masculine: su mele."]],
+"p":[
+["Bread and cheese, and wine to the brim","PAH-neh eh KAH-zoo BEE-noo ah RAH-zoo"],
+["Better the egg today than the hen tomorrow","MEH-joos est OH-eh soh kee non krahs sah POOD-dah"],
+["The big fish eats the small one","soo PEES-keh MAH-noo see MAHN-dee-gaht soo mee-NOH-reh"],
+["The bee makes honey","SAH-beh FAH-get soo MEH-leh"]],
+"g":["Proverbs","Many sentences in this course are Sardinian proverbs. Canon Giovanni Spano collected them in 1852, and here they are in today's spelling. “More than” is prus, and “better than”, mègius… chi non."]},
+
+{"n":"Drinking",
+"w":[
+["water","AHB-bah","In the south, àcua."],
+["milk","LAH-teh","It is masculine: su late."],
+["coffee","kah-FEH"],
+["wine","BEE-noo"],
+["beer","BEE-rrah"],
+["drink/to drink","boo-FAH-reh","Also bìere."]],
+"p":[
+["In wine, truth","een soo BEE-noo sah veh-ree-DAH-deh"],
+["Yes, we do breakfasts, coffee","EH-yah fah-GEE-moos ees-MOOR-dzos soo kah-FEH"],
+["Whoever fears water should not go to sea","KEE-eh TEE-met SAHB-bah non AHN-det ah MAH-reh"],
+["Water that has passed turns no mill","AHB-bah pah-SAH-dah non TEE-raht moh-LEE-noo"],
+["Show the wine of the house","FAH-geh BEE-deh-reh soo BEE-noo deh DOH-moh"]],
+"g":["Abba","Water in Latin was aqua, as in aquatic, and Sardinian turned that qu into bb: abba. Something similar happened with limba, from lingua, and with bator, four, from quattuor. It is one of its best-known features."]},
+
+{"n":"The house",
+"w":[
+["house/home","DOH-moh","From Latin domus, as in domestic."],
+["door","GEH-nah","Also gianna or janna."],
+["window","ven-TAH-nah","In some places, balcone."],
+["bed","LEH-too"],
+["table","MEH-zah"],
+["chair","kah-DEE-rah"]],
+"p":[
+["God shuts a window and opens a door","dehws TAHN-kaht OO-noo bahl-KOH-neh eh ah-BEH-reet OO-nah GEH-nah"],
+["Whoever comes home is never lost","KEE-eh TOH-rraht ah DOH-moh non est my PER-dee-doo"],
+["A small kitchen makes a big house","sah koh-GEE-nah mee-NOH-reh FAH-get sah DOH-moh MAH-nah"],
+["Warm bed, cold house","LEH-too KAHL-doo DOH-moh FREE-tah"],
+["It is a cannonau made at home","est OO-noo kah-noh-NOW FAH-too een DOH-moh"]],
+"g":["Domo","Nearly all its sister languages say casa. Sardinian kept the older Latin word, domus: sa domo, the house. In domo is at home, and a domo, homewards. Cannonau is the island's most famous red wine."]},
+
+{"n":"Animals",
+"w":[
+["dog","KAH-neh"],
+["cat","GAH-too"],
+["horse","KAHD-doo"],
+["cow","BAH-kah"],
+["bird","poo-JOH-neh","Also puzone."],
+["donkey","EYE-noo"]],
+"p":[
+["The dog barks","soo KAH-neh ah-PED-daht"],
+["The bird is in the sky","soo poo-JOH-neh est een soo KEH-loo"],
+["Don't look at the coat of a gift horse","ah KAHD-doo doh-NAH-doo non lee MEE-res PEE-loo"],
+["The donkey does not eat pepper","SY-noo non MAHN-dee-gaht PEE-beh-reh"],
+["They raise more sheep than cows, pigs or horses","sahl-LEH-vahnt proos ber-BEH-ges kee BAH-kahs POR-kos oh KAHD-dos"]],
+"g":["Dd","The dd of caddu is said by curling the tip of your tongue back against the roof of your mouth. It is a very Sardinian sound, also found in Sicily. It comes from Latin ll: caddu, from caballus; pudda, hen, a cousin of pullet."]},
+
+{"n":"What things are like",
+"w":[
+["big/great","MAH-noo"],
+["small/younger","mee-NOH-reh","Also piticu."],
+["new","noh","For feminine words: noa."],
+["old","BEH-tsoo"],
+["pretty/beautiful","bel-loo"],
+["bad","MAH-loo"]],
+"p":[
+["This idea is not new!","KOOS-tah ee-DEH-ah noh est NOH-ah"],
+["Of course, it is an old idea","TSER-too est oo-nee-DEH-ah BEH-tsah"],
+["It is a very pretty seaside place","est OO-noo LOH-goo deh MAH-reh bel-loo MEH-dah"],
+["A great truth","OO-nah veh-ree-DAH-deh MAH-nah"],
+["What is there bad in this?","EE-teh baht deh MAH-loo een KOOS-too"]],
+"g":["B'at","There is and there are are both b'at: ite b'at?, what is there? Very is meda and goes after: bellu meda, very pretty. This is custu; that, cussu; that one over there, cuddu."]},
+
+{"n":"Colours",
+"w":[
+["white","BYAHN-koo"],
+["black","NYED-doo"],
+["red","ROO-yoo"],
+["blue","ah-ZOO-loo","Also biaitu."],
+["green","BEER-deh"],
+["yellow","GROH-goo"]],
+"p":[
+["A black shirt","kah-MEE-zah NYED-dah"],
+["A white ox is not all fat","BOH-eh BYAHN-koo non est TOH-too OH-joo"],
+["To make people see white for black","FAH-geh-reh BEE-deh-reh soo BYAHN-koo proh NYED-doo"],
+["He was already booked and the yellow turns into a red","FEE-aht jy ah-moh-NEE-doo eh soo GROH-goo see FOO-rryaht ah ROO-yoo"]],
+"g":["All that glitters","That is what the proverb of the white ox means: what shines is not always fat. J sounds like the y in yes: ruju, ROO-yoo; giaju, grandfather, JAH-yoo. The last sentence is about yellow and red cards."]},
+
+{"n":"Numbers 1 to 5",
+"w":[
+["one/a","OO-noo","For feminine words, una."],
+["two","DOO-os","For feminine words, duas."],
+["three","tres"],
+["four","BAH-tor"],
+["five","KEEM-beh"]],
+"p":[
+["In all they are five","een TOH-too soont KEEM-beh"],
+["All three are right","soont JOOS-tos TOH-tos tres"],
+["Two see more than one","proos BEE-dent DOO-os kee non OO-noo"],
+["At three there will be four matches","ah sahs tres baht AH-eh-reh BAH-tor pahr-TEE-dahs"]],
+"g":["The future","The future is made with at a, “he has to”: at a andare, he will go; at a cantare, he will sing. There will be is b'at a àere; when two a's meet, sometimes only one is written, as in the last sentence."]},
+
+{"n":"Numbers 6 to 10",
+"w":[
+["six","ses","It is also you are: tue ses."],
+["seven","SEH-teh"],
+["eight","OH-toh"],
+["nine","NOH-eh"],
+["ten","DEH-geh"],
+["hour/time","OH-rah"]],
+"p":[
+["And it was about time!","eh jy FEE-aht SOH-rah"],
+["The news is from eight o'clock this morning","sah NOH-ah est deh KOOS-too mahn-JAH-noo ah sahs OH-toh"],
+["From nine in the morning until the evening","DAH-eh sahs NOH-eh deh mahn-JAH-noo ah SEH-roh"],
+["Only six people were saved","saht sahr-VAH-doo PEH-tsee ses per-SOH-nes"],
+["For the equaliser you have to wait ten minutes","proh soo pah-REH-joo TOH-kaht deh ah-beh-TAH-reh DEH-geh mee-NOO-tos"]],
+"g":["The time","At eight is a sas oto, and it is nine, sunt sas noe. De mangianu is in the morning, and de sero, in the evening."]},
+
+{"n":"Places",
+"w":[
+["city","tsee-TAH-deh"],
+["street","kah-RREH-rah"],
+["school","ees-KOH-lah"],
+["shop","boo-TEH-gah"],
+["here","ee-NOH-geh"],
+["where","een OO-eh"]],
+"p":[
+["Where are you from?","deh OO-eh ses"],
+["And where are you all staying today?","eh een OO-eh ees-TAH-des OH-eh"],
+["Every day I go to school","OH-nyee DEE-eh AHN-doh ah ees-KOH-lah"],
+["In a big city like Barcelona","een OO-nah tsee-TAH-deh MAH-nah keh ah bahr-tsel-LOH-nah"],
+["They are here next door","soont ee-NOH-geh ah-KAHN-tah"]],
+"g":["The i of iscola","Sardinian doesn't start words with s and a consonant: it puts an i in front. Iscola, school; istare, to stay; ispidale, hospital; Ispagna, Spain."]},
+
+{"n":"Nature",
+"w":[
+["mountain/hill","MON-teh"],
+["sea","MAH-reh","It is masculine: su mare."],
+["river","ryoo"],
+["tree","AHR-boh-reh"],
+["flower","FROH-reh","It is masculine: su frore."],
+["field","KAHM-poo"]],
+"p":[
+["Every river returns to the sea","OH-nyee ryoo TOH-rraht ah MAH-reh"],
+["Every month bears its flower","OH-nyee MEH-zeh FAH-get soo FROH-reh SOO-oh"],
+["From the highest mountains, to the sea","DAH-eh sos MON-tes proos AHR-tos ah soo MAH-reh"],
+["It is all adding water to the river","TOH-too est ah-JOON-geh-reh AHB-bah ah soo ryoo"]],
+"g":["The l that turns into r","Where Latin had l after another consonant, Sardinian usually has r: frore, flower, as in floral; prus, more, from plus; craru, clear. Dae is from: dae sos montes, from the mountains."]},
+
+{"n":"What the weather is like",
+"w":[
+["sun","SOH-leh"],
+["rain","PROY-dah","You can also say abba, water."],
+["snow","NEE-eh"],
+["wind","BEN-too"],
+["cold","FREE-too"],
+["heat","kah-LOH-reh"]],
+"p":[
+["Every day the sun goes down","OH-nyee DEE-eh KAH-laht SOH-leh"],
+["Starry night, snow by the cartload","NOH-teh ees-ted-DAH-dah NEE-eh ah kah-RRAH-dah"],
+["Whoever has a fire does not die of cold","KEE-eh aht FOH-goo non MOH-reet deh FREE-too"],
+["Rain is lacking even in winter","sah PROY-dah MAHN-kaht FEEN-tsahs een YEH-rroo"],
+["Whoever has two houses, it rains in one of them","KEE-eh TEH-net DOO-ahs DOH-mos een OO-nah bee PROH-et"]],
+"g":["Chie, whoever","Many proverbs start with chie: whoever, he who. Chie at fogu, whoever has a fire. It rains is proet."]},
+
+{"n":"I am hungry",
+"w":[
+["hunger","FAH-meh-neh","It is masculine: su fàmene."],
+["thirst","SEE-dees","It is masculine: su sidis."],
+["fear","tee-MOH-ryah"],
+["money","dee-NAH-reh"],
+["book","LEE-broo"],
+["key","KRAH-eh","Also giae."]],
+"p":[
+["Hunger is the best seasoning","soo FAH-meh-neh est soo MEH-joos koon-dee-MEN-too"],
+["Hunger has no law","soo FAH-meh-neh non TEH-net LEH-jeh"],
+["Money is in the eyes of many, and in the hands of few","soo dee-NAH-reh een OH-gros deh MEH-dahs eh een MAH-noo deh PAH-gos"],
+["Up to now I have published three books","FEEN-tsahs ah KOH-moh AH-poh poo-blee-KAH-doo tres LEE-bros"],
+["We have something from Sardinia","teh-NEE-moos kah-lee-KOO-nah KOH-zah deh sahr-DEE-nyah"]],
+"g":["Tèngio, tenes, tenet","To have is tènnere: tèngio, I have; tenes, you have; tenet, he has; tenimus, we have; tenides, you all have; tenent, they have. Old proverbs also use àere: chie at unu tesoro."]},
+
+{"n":"Yesterday, today, tomorrow",
+"w":[
+["today","OH-eh"],
+["yesterday","EH-rees"],
+["tomorrow","krahs","Just as in Latin."],
+["morning","mahn-JAH-noo"],
+["now","KOH-moh","How is comente."],
+["always","SEM-per"]],
+"p":[
+["Yesterday he came back","EH-rees est toh-RRAH-doo"],
+["Today me, tomorrow you","OH-eh ah MEE-eh krahs ah TEE-eh"],
+["Tomorrow they vote in Serbia","krahs see VOH-taht een SER-byah"],
+["We always talk about food","fah-ed-DAH-moos SEM-per deh MAHN-dee-goo"],
+["But now it is like that","mah KOH-moh GAH-zee est"]],
+"g":["Cras","Tomorrow in Latin was cras, as in procrastinate. Its sister languages swapped it for another word, and Sardinian keeps it just as it was. It also survives in some dialects of southern Italy."]},
+
+{"n":"Sorry, I do not understand",
+"w":[
+["sorry/excuse me","ees-KOO-zah"],
+["understand/to understand","koom-PREN-deh-reh"],
+["know/to know","ees-KEE-reh"],
+["little (not much)","PAH-goo"],
+["Spanish","ees-pah-NYOH-loo","For a woman: ispagnola."],
+["why","proh EE-teh","Also in one word: proite. Because is ca."]],
+"p":[
+["I understand all Catalan","koom-PREN-doh TOH-too soo kah-tah-LAH-noo"],
+["I can speak Sassarese","DEH-oh EES-koh fah-ed-DAH-reh soo tah-tah-REH-zoo"],
+["But why?","mah proh EE-teh"],
+["No one can know it","NEH-mos loo POH-det ees-KEE-reh"],
+["If you want to stay healthy, speak little","see tee KEH-res SAH-noo fah-ED-dah PAH-goo"]],
+"g":["Isco and no isco","To know is ischire: isco, I know; ischis, you know; ischit, he knows. I don't know is no isco. I understand is cumprendo, and I don't understand, non cumprendo."]},
+
+{"n":"Shopping and asking for help",
+"w":[
+["how much","KAHN-too"],
+["buy/to buy","kom-poh-RAH-reh"],
+["expensive/dear","KAH-roo","Dear in both senses."],
+["help","ah-JOO-doo","It is masculine: s'agiudu."],
+["doctor","MAY-goo","Also dutore."],
+["hospital","ees-pee-DAH-leh"]],
+"p":[
+["And how much is this?","eh KOOS-too KAHN-too KOS-taht"],
+["The expensive thing is the tastiest","sah KOH-zah KAH-rah est sah proos sah-boh-REE-dah"],
+["Political help is needed","bee KEH-ret oo-nah-JOO-doo poh-LEE-tee-koo"],
+["Do not go to a doctor, but to someone he has cured","non AHN-des ah MAY-goo see non ah may-GAH-doo"]],
+"g":["Bi cheret","Something is needed is bi cheret, “there it wants”: bi cheret un'agiudu. On its own, cheret is he wants. To forbid something, use non with another form of the verb: non andes, don't go."]},
+
+{"n":"Monday to Friday",
+"w":[
+["week","KEE-dah"],
+["Monday","LOO-nees"],
+["Tuesday","MAHR-tees"],
+["Wednesday","MER-koo-rees"],
+["Thursday","JOH-vyah","Also giòbia."],
+["Friday","keh-NAH-boo-rah"]],
+"p":[
+["At the end of the week the water will come","ah KOH-ah deh sah KEE-dah aht ah ah-rree-BAH-reh SAHB-bah"],
+["A truce is expected from Monday","DAH-eh LOO-nees est preh-VEE-dee-dah OO-nah TREH-gwah"],
+["The phenomena will lessen from Tuesday","sos feh-NOH-meh-nos ahnt ah men-GWAH-reh DAH-eh MAHR-tees"],
+["On Wednesday, off to Turin to take on Juventus","MER-koo-rees KON-kah ah toh-REE-noo proh dee-zah-FYAH-reh ah sah yoo-VEN-toos"]],
+"g":["Chenàbura","The Sardinian Friday comes from Latin cena pura, “pure supper”. It is thought to have started among the island's Jews, because of the supper on the eve of the Sabbath."]},
+
+{"n":"Holidays and birthdays",
+"w":[
+["Saturday","SAH-bah-doo"],
+["Sunday","doh-MEE-nee-gah"],
+["birthday","koom-pleh-AH-noo"],
+["party/festival","FES-tah"],
+["year","AH-noo"],
+["dance (a)","bahl-loo","The Sardinian dance is danced in a ring and is called ballu tundu."]],
+"p":[
+["On Sunday people have lunch and supper","doh-MEE-nee-gah see PRAHN-det eh see KEH-naht"],
+["Whoever does not want to dance should not go to the party","KEE-eh non KEH-ret bahl-LAH-reh non AHN-det ah sah FES-tah"],
+["A year has gone by","nkaht koh-LAH-doo oo-NAH-noo"],
+["No Saturday without sun, no woman without love","nen SAH-bah-doo SEH-nah SOH-leh nen FEH-mee-nah SEH-nah ah-MOH-reh"]],
+"g":["Pràndere and chenare","Pràndere is to have lunch, and chenare, supper. To have breakfast is ismurzare. In summer there are festivals in nearly every village, and people dance su ballu tundu."]},
+
+{"n":"Clothes",
+"w":[
+["shirt","kah-MEE-zah"],
+["trousers","pahn-tah-LOH-nes","Also cartzones."],
+["dress/clothing","bes-TEE-doo"],
+["cap","beh-RREE-tah","The long black cap of the traditional costume."],
+["jacket","jah-KEH-tah"],
+["shoe","ees-KAHR-pah","Also sabata and bota."]],
+"p":[
+["A hundred heads, a hundred caps","KEN-too KON-kahs KEN-too beh-RREE-tahs"],
+["Dressed up, a stick looks like a baron","bes-TEE-doo soo bahs-TOH-neh PAH-ret OO-noo bah-ROH-neh"],
+["To find the shoe that fits the foot","ah-gah-TAH-reh sees-KAHR-pah koon-FOR-meh soo PEH-eh"],
+["A full belly sings, not a white shirt","BEN-treh PREH-nah KAHN-taht eh non kah-MEE-zah BYAHN-kah"]],
+"g":["Sa berrita","The berrita is the men's cap in Sardinian costume: a sleeve of black cloth that hangs down behind or to one side. The proverb says there are as many opinions as heads."]},
+
+{"n":"Everyday verbs",
+"w":[
+["eat/to eat","mahn-dee-GAH-reh","In the south, papare."],
+["sleep/to sleep","dor-MEE-reh"],
+["work/to work","trah-bahl-LAH-reh"],
+["read/to read","LEH-geh-reh"],
+["write/to write","ees-KREE-eh-reh"],
+["play/to play","joh-GAH-reh"]],
+"p":[
+["He did not know what to eat","noh ees-KEE-aht EE-teh mahn-dee-GAH-reh"],
+["Sleep little, live long","dor-MEE-reh PAH-goo VEE-dah MEH-dah"],
+["Whoever plays does not sleep","KEE-eh JOH-gaht non DOR-meet"],
+["I have gone to work in Bologna","soh ahn-DAH-dah ah trah-bahl-LAH-reh een boh-LOH-nyah"],
+["But how is French written?","mah koh-MEN-teh sees-KREE-et soo frahn-TSEH-zoo"]],
+"g":["Three families of verbs","Verbs end in -are, -ere or -ire. This is cantare, to sing: canto, cantas, cantat, cantamus, cantades, cantant. The -t of he and she is the one from Latin, which Sardinian has never lost: dormit, sleeps; màndigat, eats."]},
+
+{"n":"Can, want, go",
+"w":[
+["can/be able","POH-deh-reh"],
+["want/to want","KEH-rreh-reh","In the south, bòlere."],
+["have to/must","DEH-peh-reh"],
+["go/to go","ahn-DAH-reh"],
+["come/to come","BEH-neh-reh"],
+["go out/to go out","eh-SEE-reh"]],
+"p":[
+["You must sign this!","DEH-pes feer-MAH-reh KOOS-too"],
+["Do you want to tell him something?","lee KEH-res NAH-rreh-reh KAHR-kee KOH-zah"],
+["In general you can find everything","een jeh-neh-RAH-leh POH-des ah-gah-TAH-reh TOH-too"],
+["Better to go than to wait","MEH-joos ahn-DAH-reh kee non ee-zeh-TAH-reh"],
+["Love if you want to be loved","AH-mah see KEH-res EH-seh-reh ah-MAH-doo"]],
+"g":["Potzo, chèrgio, depo","I can is potzo; you can, podes; he can, podet. I want is chèrgio; you want, cheres; he wants, cheret. I have to is depo; you have to, depes; he has to, depet, a cousin of debt."]},
+
+{"n":"What has happened",
+"w":[
+["done/made","FAH-too"],
+["seen","BEE-doo"],
+["said","nah-RAH-doo"],
+["gone","ahn-DAH-doo"],
+["come (already)","BEH-nee-doo"],
+["returned/back","toh-RRAH-doo"]],
+"p":[
+["We have come to meet you","noys SEH-moos BEH-nee-dos ah tee koh-NOS-keh-reh"],
+["You went garlic and came back onion","ahn-DAH-doo ses AH-joo toh-RRAH-doo ses kee-BOOD-dah"],
+["At a certain point I said: enough","ah OO-noo TSER-too POON-too AH-poh nah-RAH-doo BAHS-taht"],
+["How did you manage to write your works?","koh-MEN-teh ahs FAH-too proh ees-KREE-eh-reh sahs OH-peh-rahs TOO-ahs"],
+["And if only he had never said it!","eh my lah-EH-ret nah-RAH-doo"]],
+"g":["Apo fatu, so andadu","To have is apo, as, at, amus, ais, ant: apo naradu, I have said. With go, come and return you use to be: so andadu, “I am gone”; semus bènnidos, “we are come”. Then it changes with the person: so andada, says a woman."]},
+
+{"n":"Finding the way",
+"w":[
+["left","MAHN-kah"],
+["right","deh-REH-tah"],
+["near","ah KOOR-tsoo"],
+["road/way","kah-MEE-noo"],
+["station","ees-tah-TSYOH-neh"],
+["church","KREH-zyah"]],
+"p":[
+["A long step shortens the road","soo PAH-soo LON-goo een-KOOR-tsaht soo kah-MEE-noo"],
+["And they do it both from the left and from the right","eh loo FAH-gent SEE-aht DAH-eh MAHN-kah SEE-aht DAH-eh deh-REH-tah"],
+["Lastly, there is a Byzantine church","een FEE-nes baht OO-nah KREH-zyah bee-dzahn-TEE-nah"],
+["Whoever goes and returns has a good trip","KEE-eh AHN-daht eh TOH-rraht BOH-noo VYAH-joo FAH-get"]],
+"g":["Conca a","Towards is conca a, “head to”: conca a mare, towards the sea. A manu manca is on the left-hand side. On signs you will see the names in Sardinian and Italian: Casteddu is Cagliari; Tàtari, Sassari; Nùgoro, Nuoro."]},
+
+{"n":"At the table",
+"w":[
+["salt","SAH-leh","It is masculine: su sale."],
+["sugar","TSOO-kah-roo"],
+["oil","OH-joo"],
+["apple","MEH-lah"],
+["potato","pah-TAH-tah"],
+["knife","goor-TED-doo"]],
+"p":[
+["Salt is good when there is little","soo SAH-leh est BOH-noo KAHN-doh est PAH-goo"],
+["Oil makes the mill go","SOH-joo FAH-get ahn-DAH-reh soo moh-LEE-noo"],
+["Sweet as sugar","DOOR-keh keh ah soo TSOO-kah-roo"],
+["To lose everything, sack and salt","PER-deh-reh TOH-too SAH-koo eh SAH-leh"]],
+"g":["Che a","To compare, use che a: durche che a su tzùcaru, sweet as sugar; mannu che a Bartzellona, big like Barcelona. Sardinian sweets are made above all with almonds and honey."]},
+
+{"n":"The body",
+"w":[
+["head","KON-kah"],
+["eye","OH-groo","In other areas, oju or ocru."],
+["mouth","BOO-kah"],
+["hand","MAH-noo"],
+["leg","AHN-kah","Also camba."],
+["foot","PEH-eh","In other areas, pede."]],
+"p":[
+["Into a closed mouth no fly ever enters","een BOO-kah seh-RRAH-dah my BEEN-traht MOOS-kah"],
+["One hand washes the other, and both wash the face","OO-nah MAH-noo SAH-moo-naht SAH-teh-rah eh TOH-tahs DOO-ahs sah KAH-rah"],
+["The eye shows the way","SOH-groo MOOS-traht sah BEE-ah"],
+["My eyes have filled with tears","mee soont PREH-nos sos OH-gros deh LAH-gree-mahs"]],
+"g":["Plurals","You add an s, and the u turns into o: ogru, ogros; pee, pees; manu, manos. The article changes too: s'ogru, sos ogros; sa manu, sas manos."]},
+
+{"n":"The seasons and the sky",
+"w":[
+["spring","beh-RAH-noo","It is masculine: su beranu."],
+["summer","ees-TYOO","Also istade."],
+["autumn","ah-TON-joo"],
+["winter","YEH-rroo"],
+["moon","LOO-nah"],
+["star","ees-TED-doo","It is masculine: s'isteddu."]],
+"p":[
+["One swallow does not make a spring","OO-nah ROON-dee-neh non FAH-get beh-RAH-noo"],
+["In summer go in front, in winter behind","deh ees-TYOO AHN-dah een AHN-tees deh YEH-rroo ah DAH-eh SEH-goos"],
+["Catalans who go to Sardinia in winter come here","ee-NOH-geh BEH-nent kah-tah-LAH-nos kee AHN-dahnt een YEH-rroo een sahr-DEE-nyah"],
+["To look for the moon in the water","keer-KAH-reh sah LOO-nah een SAHB-bah"]],
+"g":["See you soon","You have reached the end of A1. To say goodbye, a mègius bìere: until we see each other better. To look for the moon in the water is to look for the impossible, and learning Sardinian is not."]}],
+
+"info":{
+"familia": [
+"Indo-European",
+"Italic",
+"Romance",
+"Sardinian"
+],
+"hablantes": "Close to a million",
+"detalle": "This is an estimate from between 2010 and 2016, and there are no more recent figures that are reliable. In a survey by the Region in 2007, 68% said they spoke one of the languages of the island, and another 29% that they understood it. Among the young there are far fewer: UNESCO considers it endangered.",
+"historia": [
+"It comes from the Latin brought by Rome, which ruled the island from 238 BC. It was left fairly isolated from the rest and keeps very old features: domo, house, and cras, tomorrow, are almost the same as in Latin.",
+"It has been written since the 11th century, in the documents of the island's four kingdoms or giudicati. In Sardinian is the Carta de Logu, the code of laws of Marianus IV and Eleanor of Arborea, from the 14th century, which was in force until 1827.",
+"Under the Crown of Aragon and Spain, Catalan and Spanish were the languages of prestige, and left it many words. From 1760, under the House of Savoy, Italian was imposed in schools. In 1997 the Region recognised Sardinian, in 1999 Italy did, and since 2006 it has had a common written standard."
+],
+"fuentes": [
+[
+"Wikipedia: Sardinian language",
+"https://en.wikipedia.org/wiki/Sardinian_language"
+],
+[
+"Wikipedia: Limba Sarda Comuna",
+"https://en.wikipedia.org/wiki/Limba_Sarda_Comuna"
+],
+[
+"Informe de la encuesta de 2007, dirigida por Anna Oppo",
+"https://www.sardegnaeliberta.it/docs/rapporto_lingue.pdf"
+],
+[
+"Minority Rights Group: Sardinians",
+"https://minorityrights.org/communities/sardinians/"
+],
+[
+"Report of the 2007 survey, led by Anna Oppo (in Italian)",
+"https://www.sardegnaeliberta.it/docs/rapporto_lingue.pdf"
+]
+]
+},
+
+"arte":"A Sardinian tapestry with a nuraghe between two birds, a row of ballu tundu dancers and the greeting salude",
+
+"creditos":"# Sources of the Sardinian course\n\nVariety: *Limba Sarda Comuna* (LSC), the written standard that the Region of Sardinia adopted in 2006 on an experimental basis, with northern and central forms (sos and sas, abba, limba, deo). It is not mixed with the Campidanese of the south.\n\nSentences, in order of quantity:\n- Mozilla's **Common Voice**: sentences written by speakers and donated under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). They are literal; only punctuation changes. [Full list](https://github.com/common-voice/common-voice/tree/main/server/data/sc).\n- **Giovanni Spano**, *Proverbios sardos* (Cagliari, 1852), in the public domain, read on the [Internet Archive](https://archive.org/details/vocabolariosardo00spanuoft). They are in Logudorese and in the spelling of the time: here they have been put into LSC, sometimes with the standard form of the word (janna, ghenna; oju, ogru; hat, tenet). The original is given beside them. The Internet Archive text is a machine reading with errors, corrected in the light of Spano's own Italian translation.\n- [Wikiquote](https://it.wikiquote.org/wiki/Proverbi_sardi), [Wiktionary](https://en.wiktionary.org/wiki/Category:Sardinian_lemmas) and the [Sardinian Wikipedia](https://sc.wikipedia.org), CC BY-SA 4.0, and [Tatoeba](https://tatoeba.org), CC BY 2.0 FR.\n\nThe translations were written for the course.\n\nWords: checked one by one in the Sardinian-Italian dictionary of [Apertium](https://apertium.org/index.srd.html), made in LSC; a good part, also in Wiktionary and in the table of standard forms of the article “Limba sarda” in the Sardinian Wikipedia. The conjugations, in [Sardinian conjugation](https://en.wikipedia.org/wiki/Sardinian_conjugation).\n\nLSC does not set a pronunciation. The one in the course is approximate and has been worked out from the spelling itself, with a reading from the centre and north of the island. The grammar and the notes were written for the course.\n\nFlag, cover and border: drawn for the app. The cover imitates Sardinian woollen tapestries.\n\n## Hello and thank you\n- No, gràtzias (Common Voice)\n- Bene meda (Common Voice)\n- Firma custu, pro praghere (Common Voice)\n- Salude e trigu! (Common Voice)\n\n## Hello and goodbye\n- Comente istas? (Tatoeba, [5137520](https://tatoeba.org/en/sentences/show/5137520))\n- Comente traballas? (Common Voice)\n- Bene bènnidu! (Common Voice)\n- Bonos Annos! (Common Voice)\n\n## I, you, he, she\n- Nois semus sardos (Common Voice)\n- Ma chie est? (Common Voice)\n- Ma issu no chistionat (Common Voice)\n- In antis, tue chie ses? (Common Voice)\n- Issa est nàschida in cue (Common Voice)\n\n## How you feel\n- Est in salude? (Common Voice)\n- Nde so torradu a domo tristu (Common Voice)\n- So cuntentu chi bèngiant assùmidos giòvanos sardos (Common Voice)\n- Corpus chi non dormit, malàidu si nde pesat (Spano, 1852: «Corpus qui non dormit, malaidu sinde pesat.»)\n\n## Name and language\n- De cale limba ses faeddende? (Common Voice)\n- Sa limba sarda est una (Common Voice)\n- In Monte si faeddat su sardu (Common Voice)\n- Issu faeddat su sardu (Wiktionary, [faeddare](https://en.wiktionary.org/wiki/faeddare#Sardinian))\n- Chie at un'amigu at unu tesoro (Spano, 1852: «Qui hat un amigu, hat unu tesoro.»)\n\n## The family\n- Est sa murta de babbu miu (Common Voice)\n- Pobidda mia est catalana, fìgiu miu est nàschidu inoghe (Common Voice)\n- Fiant tres frades e una sorre, òrfanos dae pipios (Common Voice)\n- Comente est su babbu, tales sunt sos fìgios (Spano, 1852: «Comente est su babbu, tales sunt sos fizos.»)\n- Fìgiu de gatu sòrighe tenet (Spano, 1852: «Fizu de attu sorighe tenet.»)\n\n## People\n- Sos macos e sos pitzinnos narant sa veridade (Spano, 1852: «Sos maccos et pizzinnos narant sa veridade.»)\n- S'abba faghet s'òmine sàbiu (Spano, 1852: «S'abba faghet s'homine sabiu.»)\n- Sa gente ischit dae ue arribat su màndigu (Common Voice)\n- Deo mi fotògrafo ca mi praghet a èssere una fèmina lìbera (Common Voice)\n\n## Eating\n- Pane e casu, binu a rasu (Spano, 1852: «Pane et casu, binu a rasu.»)\n- Mègius est oe s'ou chi non cras sa pudda (Spano, 1852: «Mezus est hoe s'ou qui non cras sa pudda.»)\n- Su pische mannu si màndigat su minore (Spano, 1852: «Su pische mannu si mandigat su minore.»)\n- S'abe faghet su mele (Wiktionary, [abe](https://en.wiktionary.org/wiki/abe#Sardinian))\n\n## Drinking\n- In su binu sa veridade (Spano, 1852: «In su binu sa veridade.»)\n- Eja, faghimus ismurzos, su cafè (Common Voice)\n- Chie timet s'abba non andet a mare (Spano, 1852: «Quie timet s'abba non andet a mare.»)\n- Abba passada non tirat molinu (Spano, 1852: «Abba passada non tirat molinu.»)\n- Faghe bìdere su binu de domo (Common Voice)\n\n## The house\n- Deus tancat unu balcone e aberit una ghenna (Spano, 1852: «Deus tancat unu balcone, et aberit una janna.»)\n- Chie torrat a domo non est mai pèrdidu (Wikiquote: «Chie torrat a domo non est mai perdidu.»)\n- Sa coghina minore faghet sa domo manna (Spano, 1852: «Sa coghina minore faghet sa domo manna.»)\n- Letu caldu, domo frita (Spano, 1852: «Lectu caldu domo fritta.»)\n- Est unu cannonau fatu in domo (Common Voice)\n\n## Animals\n- Su cane apeddat (Sardinian Wikipedia, [Cane](https://sc.wikipedia.org/wiki/Cane))\n- Su pugione est in su chelu (Tatoeba, [3840378](https://tatoeba.org/en/sentences/show/3840378))\n- A caddu donadu non li mires pilu (Spano, 1852: «A caddu donadu non li mires pilu.»)\n- S'àinu non màndigat pìbere (Spano, 1852: «S'ainu non mandigat pibere.»)\n- S'allevant prus berbeghes chi bacas, porcos o caddos (Sardinian Wikipedia, [Noragùgume](https://sc.wikipedia.org/wiki/Noragùgume))\n\n## What things are like\n- Custa idea no est noa! (Common Voice)\n- Tzertu, est un'idea betza (Common Voice)\n- Est unu logu de mare bellu meda (Common Voice)\n- Una veridade manna (Common Voice)\n- Ite b'at de malu in custu? (Common Voice)\n\n## Colours\n- Camisa niedda (Common Voice)\n- Boe biancu non est totu ògiu (Spano, 1852: «Boe biancu non est totu ozu.»)\n- Fàghere bìdere su biancu pro nieddu (Spano, 1852: «Fagher bider su biancu pro nieddu.»)\n- Fiat giai ammonidu e su grogu si fùrriat a ruju (Common Voice)\n\n## Numbers 1 to 5\n- In totu sunt chimbe (Common Voice)\n- Sunt giustos totos tres (Common Voice)\n- Prus bident duos chi non unu (Spano, 1852: «Plus bident duos qui non unu.»)\n- A sas tres b'at àere bator partidas (Common Voice)\n\n## Numbers 6 to 10\n- E giai fiat s'ora! (Common Voice)\n- Sa noa est de custu mangianu a sas oto (Common Voice)\n- Dae sas noe de mangianu a sero (Common Voice)\n- S'at sarvadu petzi ses persones (Common Voice)\n- Pro su parègiu tocat de abetare deghe minutos (Common Voice)\n\n## Places\n- De ue ses? (Common Voice)\n- E in ue istades oe? (Common Voice)\n- Ogni die ando a iscola (Wiktionary, [donzi](https://en.wiktionary.org/wiki/donzi#Sardinian))\n- In una tzitade manna che a Bartzellona (Common Voice)\n- Sunt inoghe acanta (Common Voice)\n\n## Nature\n- Ogni riu torrat a mare (Spano, 1852: «Ogni riu torrat a mare.»)\n- Ogni mese faghet su frore suo (Spano, 1852: «Ogni mese faghet su fiore sou.»)\n- Dae sos montes prus artos, a su mare (Common Voice)\n- Totu est agiùnghere abba a su riu (Spano, 1852: «Totu est adjungher abba ad su riu.»)\n\n## What the weather is like\n- Ogni die calat sole (Spano, 1852: «Ogni die calat sole.»)\n- Note isteddada, nie a carrada (Spano, 1852: «Nocte isteddada, nie a carrada.»)\n- Chie at fogu non morit de fritu (Spano, 1852: «Qui hat fogu non morit de frittu.»)\n- Sa pròida mancat fintzas in ierru (Sardinian Wikipedia, [Sharm el-Sheikh](https://sc.wikipedia.org/wiki/Sharm_el-Sheikh))\n- Chie tenet duas domos, in una bi proet (Spano, 1852: «Qui tenet duas domos, ind'una bi pioet.»)\n\n## I am hungry\n- Su fàmene est su mègius cundimentu (Spano, 1852: «Su famine est su mezus condimentu.»)\n- Su fàmene non tenet lege (Spano, 1852: «Su famine non hat lege.»)\n- Su dinare in ogros de medas, e in manu de pagos (Wikiquote: «Su dinari in ojos de medas, et in manu de pagos.»)\n- Fintzas a como apo publicadu tres libros (Common Voice)\n- Tenimus calicuna cosa de Sardigna (Common Voice)\n\n## Yesterday, today, tomorrow\n- Eris est torradu (Common Voice)\n- Oe a mie, cras a tie (Spano, 1852: «Hoe ad mie, cras ad tie.»)\n- Cras si votat in Sèrbia (Common Voice)\n- Faeddamus semper de màndigu (Common Voice)\n- Ma como gasi est (Common Voice)\n\n## Sorry, I do not understand\n- Cumprendo totu su catalanu (Common Voice)\n- Deo isco faeddare su tataresu (Wiktionary, [tataresu](https://en.wiktionary.org/wiki/tataresu#Sardinian))\n- Ma pro ite? (Common Voice)\n- Nemos lu podet ischire (Common Voice)\n- Si ti cheres sanu, faedda pagu (Wikiquote: «Si ti queres sanu, faedda pagu.»)\n\n## Shopping and asking for help\n- E custu cantu costat? (Common Voice)\n- Sa cosa cara est sa prus saborida (Spano, 1852: «Sa cosa cara est sa plus saborida.»)\n- Bi cheret un'agiudu polìticu (Common Voice)\n- Non andes a mèigu si non a meigadu (Spano, 1852: «Non andes a meigu si non a meigadu.»)\n\n## Monday to Friday\n- A coa de sa chida at a arribare s'abba (Common Voice)\n- Dae lunis est prevìdida una trègua (Common Voice)\n- Sos fenòmenos ant a menguare dae martis (Common Voice)\n- Mèrcuris conca a Torinu pro disafiare a sa Juventus (Common Voice)\n\n## Holidays and birthdays\n- Domìniga si prandet e si chenat (Common Voice)\n- Chie non cheret ballare non andet a sa festa (Spano, 1852: «Quie non queret ballare non andet ad sa festa.»)\n- Nch'at coladu un'annu (Common Voice)\n- Nen sàbadu sena sole, nen fèmina sena amore (Spano, 1852: «Ne sapadu senza sole, nen femina senza amore.»)\n\n## Clothes\n- Chentu concas, chentu berritas (Wikiquote: «Chentu concas, chentu berrittas.»)\n- Bestidu, su bastone paret unu barone (Spano, 1852: «Bestidu su bastone paret unu barone.»)\n- Agatare s'iscarpa cunforme su pee (Spano, 1852: «Agatare s'iscarpa conforme su pè.»)\n- Bentre prena cantat, e non camisa bianca (Spano, 1852: «Bentre piena cantat et non camija bianca.»)\n\n## Everyday verbs\n- No ischiat ite mandigare (Common Voice)\n- Dormire pagu, vida meda (Spano, 1852: «Dormire pagu vida meda.»)\n- Chie giogat non dormit (Spano, 1852: «Qui jogat non dormit.»)\n- So andada a traballare in Bologna (Common Voice)\n- Ma, comente s'iscriet su frantzesu? (Common Voice)\n\n## Can, want, go\n- Depes firmare custu! (Common Voice)\n- Li cheres nàrrere carchi cosa? (Common Voice)\n- In generale podes agatare totu (Common Voice)\n- Mègius andare chi non isetare (Spano, 1852: «Mezus andare qui non isettare.»)\n- Ama si cheres èssere amadu (Spano, 1852: «Ama si queres esser amadu.»)\n\n## What has happened\n- Nois semus bènnidos a ti connòschere (Common Voice)\n- Andadu ses àgiu, torradu ses chibudda (Spano, 1852: «Andadu ses azu, torradu ses chibudda.»)\n- A unu tzertu puntu apo naradu: bastat (Common Voice)\n- Comente as fatu pro iscrìere sas òperas tuas? (Common Voice)\n- E mai l'aeret naradu! (Common Voice)\n\n## Finding the way\n- Su passu longu incurtzat su caminu (Spano, 1852: «Su passu longu incurzat su caminu.»)\n- E lu faghent siat dae manca, siat dae dereta (Common Voice)\n- In fines, b'at una crèsia bizantina (Common Voice)\n- Chie andat e torrat bonu viàgiu faghet (Spano, 1852: «Qui andat et torrat bonu viaggiu faghet.»)\n\n## At the table\n- Su sale est bonu cando est pagu (Spano, 1852: «Su sale est bonu quando est pagu.»)\n- S'ògiu faghet andare su molinu (Spano, 1852: «S'ozu faghet andare su molinu.»)\n- Durche che a su tzùcaru (Wiktionary, [durche](https://en.wiktionary.org/wiki/durche#Sardinian))\n- Pèrdere totu, sacu e sale (Spano, 1852: «Perder totu, saccu et sale.»)\n\n## The body\n- In buca serrada mai b'intrat musca (Spano, 1852: «In bucca serrada mai b'intrat musca.»)\n- Una manu sàmunat s'àtera, e totas duas sa cara (Spano, 1852: «Una manu sàmunat s'atera, et totas duas sa cara.»)\n- S'ogru mustrat sa bia (Spano, 1852: «S'oju mustrat sa via.»)\n- Mi sunt prenos sos ogros de làgrimas (Common Voice)\n\n## The seasons and the sky\n- Una rùndine non faghet beranu (Spano, 1852: «Una rundine non faghet beranu.»)\n- De istiu anda in antis, de ierru a dae segus (Spano, 1852: «De istiu anda innantis, de ierru addaisegus.»)\n- Inoghe benent catalanos chi andant in ierru in Sardigna (Common Voice)\n- Chircare sa luna in s'abba (Spano, 1852: «Quircare, o sighire sa luna in s'abba.»)\n"}

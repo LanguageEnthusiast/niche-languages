@@ -1,0 +1,688 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself, the family, eating and drinking, the weather, counting and money."],
+["Milan and the lakes","The months, the body, the shop, the city, work and lots of proverbs."]],
+
+"lecciones":[
+{"w":[
+["hello/bye","chow"],
+["thank you/thanks","GRAH-syeh"],
+["yes","see"],
+["no","noh"],
+["mum","MAH-mah"],
+["dad","pah-PAH"]],
+"f":[
+["Armida","ahr-MEE-dah"]],
+"p":[
+["Thank you!","GRAH-syeh"],
+["Mum, hello.","MAH-mah chow"],
+["Hello, Armida.","chow ahr-MEE-dah"],
+["Yes, dad.","see pah-PAH"]],
+"g":["Lombard, not “badly spoken Italian”","Lombard is a Romance language of its own, in many ways closer to French and Occitan than to the Italian of Florence. It is spoken in Lombardy and in Italian-speaking Switzerland. This course follows that of Milan, in the classical spelling of its writers. The guide under each word puts the stressed syllable in capitals."]},
+
+{"w":[
+["how/like","KOO-meh"],
+["you are (now)","teh stay"],
+["well/fine","ben"],
+["here","kee"],
+["I am","soont"],
+["everything/all","tüt"]],
+"f":[
+["you","tee"],
+["grandfather","NOH-noo"],
+["see you","seh veh-DOOM"]],
+"p":[
+["How are you, grandfather?","KOO-meh teh stay tee NOH-noo"],
+["I am here.","soont kee"],
+["All is well.","tüt ben"],
+["See you!","seh veh-DOOM"]],
+"g":["Saying you twice","In front of the verb there is always a little word saying who does it: te stee, you are. You use it even if ti is already there: ti te stee. French does something similar with toi tu es."]},
+
+{"w":[
+["I","mee"],
+["he","lü"],
+["she","lay"],
+["is","leh"],
+["not (with the verb)","MEEN-gah"],
+["or","oo"]],
+"f":[
+["Lombard","loom-BAHRD"],
+["you are","teh sayt"],
+["English","eeng-LES"]],
+"p":[
+["Yes, it is her.","see leh lay"],
+["Is it her or is it not her?","leh lay oo leh MEEN-gah lay"],
+["I am Lombard.","mee soont loom-BAHRD"],
+["You are English.","tee teh sayt eeng-LES"]],
+"g":["Not goes after","Minga comes after the verb, like English not: l'è minga lee, it is not her. It comes from “crumb”, like Corsican micca. The Milanese have even put it into their Italian: they say “mica male”, not bad."]},
+
+{"w":[
+["he has","el gah"],
+["she has","lah gah"],
+["I have","goh"],
+["name","nom"],
+["reason/right","reh-SOON"],
+["happy/pleased","koon-TENT"]],
+"f":[],
+"p":[
+["What is her name?","KOO-meh lah gah nom"],
+["He is right!","el gah reh-SOON lü"],
+["Are you happy, dad?","teh sayt koon-TENT pah-PAH"]],
+"g":["Having a name","To be called is “to have a name”: come la gh'ha nomm, how does she have name. And to be right is to have reason: el gh'ha reson. The verb to have always wears gh' in front, all in one breath: gh'hoo sounds like “go”."]},
+
+{"w":[
+["father","PAH-der"],
+["mother","MAH-der"],
+["son","fyö"],
+["girl","TOO-sah"],
+["wife","myeh"],
+["my","el meh"]],
+"f":[
+["listen/hears","sent"],
+["before","PREE-mah"],
+["of/from","deh"]],
+"p":[
+["My father.","el meh PAH-der"],
+["Listen, my son.","sent el meh fyö"],
+["Before everything.","PREE-mah deh tüt"]],
+"g":["Ö and ü","Oeu is an e said with rounded lips, as in German ö or French eu: fioeu, fyö. U is nearly always the French u, an ee with rounded lips: we write ü. The letter o often sounds oo: sont, soont."]},
+
+{"w":[
+["house/home","kah"],
+["room","STAHN-sah"],
+["chair","kah-DREH-gah"],
+["table","TAH-vool"],
+["door","üs"],
+["in","een"]],
+"f":[
+["his (feminine)/her","lah SOO-ah"],
+["the (plural)","ee"],
+["there is/there are","gheh"],
+["his (masculine)/her","el soh"],
+["chores/things to do","deh-FAH"]],
+"p":[
+["Is he at home?","leh een kah"],
+["She is in her room.","leh een lah SOO-ah STAHN-sah"],
+["In every home there are things to do.","een tüt ee kah gheh el soh deh-FAH"]],
+"g":["An invisible plural","Many nouns don't change in the plural: la cà, i cà. The article tells you, and i does for both genders. Feminine words in -a lose it: ona cadrega, i cadregh."]},
+
+{"w":[
+["bread","pahn"],
+["wine","veen"],
+["milk","laht"],
+["today","een-KÖ"],
+["old (people)","vech"],
+["drink/to drink","bev"]],
+"f":[
+["I like","meh pyahs"],
+["give us","dahn"],
+["our","NOS-ter"],
+["every day","tüch ee dee"],
+["breast/teat","TEH-tah"],
+["of the (plural)","dee"]],
+"p":[
+["I like milk.","meh pyahs el laht"],
+["Give us today our daily bread.","dahn een-KÖ el NOS-ter pahn deh tüch ee dee"],
+["Wine is the breast of the old.","el veen leh lah TEH-tah dee vech"]],
+"g":["From prayer to proverb","The second sentence is from the Lord's Prayer. Plurals in -tt change the ending to -cc, which sounds like ch in much: tutt, tucc; gatt, gatt or gacc. Vecc is the same in the singular and the plural."]},
+
+{"w":[
+["weather/time","temp"],
+["makes/it is (weather)","fah"],
+["cold","frech"],
+["heat/hot","kahld"],
+["it rains","el pyöv"],
+["snow","nev"]],
+"f":[],
+"p":[
+["It is cold.","fah frech"],
+["It is hot.","fah kahld"],
+["Today it is cold.","een-KÖ fah frech"],
+["It is not raining.","el pyöv MEEN-gah"]],
+"g":["Double g, double c","At the end of a word, -gg and -cc sound like ch in much: fregg, frech. And final -ch sounds like k. In winter the fog of the Po covers Milan for days."]},
+
+{"w":[
+["one","vün"],
+["two","dü"],
+["three","tree"],
+["four","KWAH-ter"],
+["five","cheen-koo"],
+["six","ses"]],
+"f":[
+["summer","es-TAH"],
+["Saint Martin","sahn mahr-TEEN"],
+["lasts","dü-rah"],
+["and","eh"],
+["a/one","oon"],
+["little bit","chee-CHEEN"]],
+"p":[
+["One, two, three.","vün dü tree"],
+["Four, five, six.","KWAH-ter cheen-koo ses"],
+["Saint Martin's summer lasts three days and a little bit.","les-TAH deh sahn mahr-TEEN lah dü-rah tree dee eh oon chee-CHEEN"]],
+"g":["Long vowels","A double vowel is long: duu, trii, estaa. Many come from a consonant that got lost: estaa is Italian estate. One is vun, but before a noun it is on: on dì, one day. Saint Martin's summer is a warm spell in November."]},
+
+{"w":[
+["seven","set"],
+["eight","vot"],
+["nine","növ"],
+["ten","des"],
+["hundred","chent"],
+["February","feh-BRAHR"]],
+"f":[
+["short","kürt"],
+["but","mah"],
+["worse","pesg"],
+["Turk","türk"],
+["head/heads","koo"],
+["brain/brains","krahp"]],
+"p":[
+["Seven, eight, nine, ten.","set vot növ des"],
+["February is short, but it is worse than a Turk.","feh-BRAHR leh kürt mah leh pesg doon türk"],
+["A hundred heads, a hundred brains.","chent koo chent krahp"]],
+"g":["Worse than a Turk","The proverb is from the days when the Ottomans frightened half of Europe. “Than” can be de: pesg d'on Turch. Cent coo, cent crapp: everyone thinks in their own way."]},
+
+{"w":[
+["dog","kahn"],
+["cat","gaht"],
+["wolf","loof"],
+["cow","VAH-kah"],
+["bird","ü-SEL"],
+["mouth","BOH-kah"]],
+"f":[
+["if","seh"],
+["will be","sah-RAH"],
+["misfortune","des-GRAH-syah"],
+["of the","del"],
+["luck","foor-tü-nah"],
+["to the/of the","ahl"]],
+"p":[
+["If it is not a wolf, it will be a dog.","seh noh leh loof el sah-RAH kahn"],
+["The dog's misfortune, the wolf's luck.","des-GRAH-syah del kahn foor-tü-nah del loof"],
+["Into the wolf's mouth!","een BOH-kah ahl loof"]],
+"g":["Good luck","“Into the wolf's mouth” is what you say to wish someone luck, like “break a leg”, as in Italian in bocca al lupo. Before an exam, the answer is: may it die."]},
+
+{"w":[
+["tomorrow","doo-MAHN"],
+["yesterday","yer"],
+["never","my"],
+["now","ah-DES"],
+["already","jah-MOH"],
+["tired","strahk"]],
+"f":[
+["leaf","FÖ-yah"],
+["are","heen"],
+["leaves","föy"],
+["word","pah-ROH-lah"],
+["kept quiet","tah-sü-dah"],
+["written","skree-vü-dah"]],
+"p":[
+["Now I am already tired.","ah-DES soont jah-MOH strahk"],
+["Today it is a leaf, tomorrow they are leaves.","een-KÖ leh FÖ-yah doo-MAHN heen föy"],
+["A word kept quiet is never written.","pah-ROH-lah tah-sü-dah leh my skree-vü-dah"]],
+"g":["A comedy about 1984","The first sentence comes from a comedy by Cletto Arrighi, from the end of the 19th century, which imagines the Milan of 1984: there is divorce and women are in charge. The second is about mulberry trees, which put out their leaves overnight."]},
+
+{"w":[
+["language/tongue","LEN-gwah"],
+["speak/to speak","pahr-LAH"],
+["German","too-DESK"],
+["Milanese","mee-lah-NES"],
+["I understand","kah-PEE-see"],
+["you understand","teh kah-pee-SET"]],
+"f":[
+["one (feminine)/a","OO-nah"],
+["enough","ah-SAY"],
+["Italian","ee-tah-LYAHN"],
+["Spanish (feminine)","spah-nyö-lah"]],
+"p":[
+["Do you understand?","teh kah-pee-SET"],
+["I understand German.","mee kah-PEE-see el too-DESK"],
+["One language is never enough.","OO-nah LEN-gwah leh my ah-SAY"],
+["To speak Italian like a Spanish cow.","pahr-LAH ee-tah-LYAHN KOO-meh OO-nah VAH-kah spah-nyö-lah"]],
+"g":["Lombards","Lombardy is named after the Longobards, a Germanic people who entered Italy in 568 and set up their capital in Pavia. They left words such as biccer, glass, a cousin of beaker, or scossaa, apron."]},
+
+{"w":[
+["what","KOH-seh"],
+["you want","teh vö-RET"],
+["I want","vö-ree"],
+["visit/to visit","vee-see-TAH"],
+["France","FRAHN-sah"],
+["novel/novels","roo-MAHNS"]],
+"f":[
+["I like (several things)","meh pyah-SEN"]],
+"p":[
+["What do you want?","KOH-seh teh vö-RET"],
+["I want to visit France.","mee vö-ree vee-see-TAH lah FRAHN-sah"],
+["I like novels.","meh pyah-SEN ee roo-MAHNS"]],
+"g":["You ends in -et","In questions and out of them, the you form ends in -t or -et: te voeuret, te capisset. I want and you want have ö; to want, on the other hand, is vorè."]},
+
+{"w":[
+["go/to go","ahn-DAH"],
+["I go","voo"],
+["she goes","lah vah"],
+["let's go/we go","ahn-DEM"],
+["school","skö-lah"],
+["church","JEH-sah"]],
+"f":[
+["to/at","ah"],
+["is worth","vahl"],
+["more","pü-SAY"],
+["than/that","keh"]],
+"p":[
+["Let's go, let's go!","ahn-DEM ahn-DEM"],
+["I go to school.","mee voo ah skö-lah"],
+["She goes to church.","lay lah vah een JEH-sah"],
+["One “go” is worth more than a hundred “let's go”.","vahl pü-SAY oon ahn-DAH keh chent ahn-DEM"]],
+"g":["More is pussee","Pussee, more, looks nothing like Italian più. The proverb laughs at people who keep saying “let's go, let's go” and never leave their chair."]},
+
+{"w":[
+["money","dah-NEH"],
+["poor","poo-VER"],
+["little (not much)","pok"],
+["too much","trop"],
+["whoever/who","kee"],
+["make/do (they)","fahn"]],
+"f":[],
+"p":[
+["Whoever has money makes money.","kee gah dah-NEH fah dah-NEH"],
+["Money makes money.","ee dah-NEH fahn dah-NEH"],
+["A little is a little, and all too much is too much.","el pok leh pok eh tüt ee trop heen trop"]],
+"g":["Danee is plural","Danee are “denarii”, Roman coins: always in the plural, i danee fann. The last proverb opens a collection printed in Milan in 1821, all in verse."]},
+
+{"w":[
+["January","jee-NEH"],
+["March","mahrs"],
+["April","ah-PREEL"],
+["May","mahch"],
+["July","lüy"],
+["flower","fyoor"]],
+"f":[
+["honour","oo-NOOR"],
+["earth/land","TEH-rah"],
+["boils","büy"],
+["great","grahn"],
+["beautiful/fine","bel"],
+["month","mes"]],
+"p":[
+["April makes the flower and May has the honour.","ah-PREEL fah el fyoor eh mahch el gah loo-NOOR"],
+["July, the earth boils.","lüy lah TEH-rah lah büy"],
+["May is a great fine month.","mahch leh oon grahn bel mes"]],
+"g":["He, she, again","Even if there is a subject, you add el or la: magg el gh'ha, “May he has”; la terra la buj, “the earth she boils”. It is one of the marks of Lombard."]},
+
+{"w":[
+["sky","chel"],
+["sun","soo"],
+["mountain","moont"],
+["wind","vent"],
+["star","STEH-lah"],
+["water","AH-kwah"]],
+"f":[
+["when","kwahnd"],
+["made","fah"],
+["we have","gem"],
+["hat","kah-PEL"],
+["ugly/bad","brüt"],
+["washes","LAH-vah"]],
+"p":[
+["When the sky is made of loaves, we have water today or tomorrow.","kwahnd el chel leh fah ah pahn gem LAH-kwah een-KÖ oo doo-MAHN"],
+["When the mountain has its hat on, the weather is either bad or fine.","kwahnd el moont el gah el kah-PEL oo el fah brüt oo el fah bel"],
+["Water washes.","AH-kwah LAH-vah"]],
+"g":["Weather lore","Many proverbs in this course are from Brianza, the hills between Milan and the lakes. The mountain with a hat is one with a cloud on top; the proverb is always right."]},
+
+{"w":[
+["eye","öch"],
+["hand/hands","mahn"],
+["tooth","dent"],
+["foot/feet","pay"],
+["heart","kör"],
+["ear","oo-REH-jah"]],
+"f":[
+["for/by","per"],
+["washes himself","el seh LAH-vah"],
+["wants","vör"],
+["share/part","pahrt"]],
+"p":[
+["An eye for an eye, a tooth for a tooth.","öch per öch dent per dent"],
+["He washes his hands.","el seh LAH-vah ee mahn"],
+["The eye wants its share.","löch el vör lah SOO-ah pahrt"]],
+"g":["The eye eats too","It is a cook's proverb: the dish has to look good. Oeugg is said öch, with the lips rounded and the ch of much at the end."]},
+
+{"w":[
+["friend","ah-MEES"],
+["together","een-SEH-mah"],
+["rice","rees"],
+["cart","kahr"],
+["people","jent"],
+["silver","ah-RJENT"]],
+"f":[
+["do/make/to make","fah"],
+["eat (order)","MAHN-jah"],
+["trust/to trust","fee-DAHS"],
+["better","may"]],
+"p":[
+["Before you make a friend, eat a cartload of rice together.","PREE-mah deh fah oon ah-MEES MAHN-jah een-SEH-mah oon kahr deh rees"],
+["Either people or silver.","oo jent oo ah-RJENT"],
+["To trust is good, but not to trust is better.","fee-DAHS leh ben mah noh fee-DAHS leh may"]],
+"g":["Rice, not pasta","Rice has been grown on the plain of the Po since the 15th century, and the dish of Milan is yellow risotto, with saffron. A whole cartload: you have to share a lot to get to know someone."]},
+
+{"w":[
+["man","om"],
+["woman","DOH-nah"],
+["women","don"],
+["child/boy","bah-GY"],
+["young/young man","joo-VEEN"],
+["morning","mah-TEE-nah"]],
+"f":[
+["beastly/tremendous","bes-TYAHL"],
+["three (feminine)","treh"],
+["hen","gah-EE-nah"],
+["market","mer-KAH"],
+["all (feminine)","tü-tah"]],
+"p":[
+["He is a tremendous man.","leh oon om bes-TYAHL"],
+["He is a young man.","lü leh oon joo-VEEN"],
+["Three women and a hen make a market all morning.","treh don eh OO-nah gah-EE-nah fahn mer-KAH tü-tah mah-TEE-nah"]],
+"g":["Three, depending","Three is trii for masculine words and tre for feminine ones; two, duu and dò. Ona, a, is the feminine of on."]},
+
+{"w":[
+["shop","bü-TEH-gah"],
+["how much","kwahnt"],
+["hour/time","OO-rah"],
+["closes","lah SAH-rah"],
+["jacket","jah-KEH-tah"],
+["buy/to buy","koom-PRAH"]],
+"f":[
+["costs","KOS-tah"],
+["this (feminine)","stah"],
+["world","moond"],
+["half","mes"],
+["sell/to sell","vend"]],
+"p":[
+["What time does the shop close?","ah keh OO-rah lah SAH-rah lah bü-TEH-gah"],
+["How much does this jacket cost?","kwahnt KOS-tah stah jah-KEH-tah"],
+["The world is half selling and half buying.","el moond leh mes deh vend eh mes deh koom-PRAH"]],
+"g":["City of merchants","Milan has lived off trade since the Middle Ages. English milliner, hat maker, comes from Milaner: someone who sold goods from Milan."]},
+
+{"w":[
+["Milan","mee-LAHN"],
+["street/road","STRAH-dah"],
+["city","chee-TAH"],
+["lake","lahk"],
+["also/even","AHN-kah"],
+["stone","sahs"]],
+"f":[
+["Adda","AH-dah"],
+["crosses","trah-VER-sah"],
+["Como","kom"],
+["mulberry trees","moo-ROON"],
+["grapes","ü-gah"],
+["our (also this way)","noost"]],
+"p":[
+["In Milan even mulberry trees give grapes.","ah mee-LAHN AHN-kah ee moo-ROON fahn lü-gah"],
+["The Adda crosses Lake Como.","LAH-dah lah trah-VER-sah el lahk deh kom"],
+["Our Milan.","el noost mee-LAHN"]],
+"g":["Mulberries and silk","The whole plain was full of mulberry trees, because silkworms were raised on their leaves. In Milan, they said, everything turns out well: even mulberry trees give grapes. El nost Milan is a play from 1893."]},
+
+{"w":[
+["soup","mee-NES-trah"],
+["eat/to eat","mahn-JAH"],
+["cheese","foor-MY"],
+["polenta","poo-LEN-tah"],
+["pumpkins","sük"],
+["melons","meh-LOON"]],
+"f":[
+["thin/clear","RAH-rah"],
+["mush","polt"],
+["thick","SPEH-sah"],
+["season/station","stah-JOON"],
+["then","pö"]],
+"p":[
+["Better thin soup than thick mush.","may mee-NES-trah RAH-rah keh polt SPEH-sah"],
+["Pumpkins and melons in their season.","sük eh meh-LOON ah lah SOO-ah stah-JOON"],
+["And then eat and drink.","eh pö MAHN-jah eh bev"]],
+"g":["Eating in Lombardy","Polenta, rice, butter and cheese: gorgonzola, taleggio and grana are from here. Mej goes with che: better this than that."]},
+
+{"w":[
+["tavern","oos-teh-REE-ah"],
+["good","boon"],
+["evening/night","SEE-rah"],
+["hospital","oos-peh-DAH"],
+["glass","bee-CHER"],
+["thirst","sed"]],
+"f":[
+["leads/takes","MEH-nah"],
+["pull/throw","trahn"],
+["air","AH-ree"]],
+"p":[
+["Cheap wine takes a man to hospital.","el veen ah boon mer-KAH el MEH-nah lom ah loos-peh-DAH"],
+["The land does not go to the tavern.","lah TEH-rah lah vah MEEN-gah ah loos-TEH-ryah"],
+["Wine and women throw your head in the air.","el veen eh ee don trahn ah LAH-ree el koo"]],
+"g":["The land doesn't go to the tavern","That is: the fields never rest and never let you down. A bon mercaa, “at good market”, is cheap. Old proverbs say things about women that we wouldn't say today; they are here as a document."]},
+
+{"w":[
+["work/to work","lah-voo-RAH"],
+["trade/job","mes-TAY"],
+["pastry cook","oo-feh-LEH"],
+["boss/master","pah-DROON"],
+["shirt","kah-MEE-sah"],
+["doctor","doh-TOOR"]],
+"f":[
+["your","el toh"],
+["that one/that","kwel"],
+["works","lah-VOO-rah"],
+["has (also this way)","hah"],
+["seeks","CHER-kah"],
+["finds","trö-vah"]],
+"p":[
+["Pastry cook, do your job!","oo-feh-LEH fah el toh mes-TAY"],
+["He who works has one shirt.","kwel keh lah-VOO-rah hah OO-nah kah-MEE-sah"],
+["Whoever seeks, finds.","kee CHER-kah trö-vah"]],
+"g":["Stick to your pastry","English tells the cobbler to stick to his last; in Milan it is the pastry cook who should mind his own trade: an offella is a sweet puff pastry. The second proverb is missing its end: and he who doesn't, has two."]},
+
+{"w":[
+["horse","kah-VAHL"],
+["wall","mür"],
+["hard","dür"],
+["flies","moosk"],
+["closed/shut","chü-sah"],
+["looks","GWAHR-dah"]],
+"f":[
+["they go","vahn"],
+["inside","den-TER"],
+["with","koon"],
+["will make","fah-RAH"],
+["given as a gift","doo-NAH"],
+["to it/to him","geh"]],
+"p":[
+["No flies go into a shut mouth.","noh vahn den-TER ee moosk een BOH-kah chü-sah"],
+["Hard with hard will never make a good wall.","dür koon dür noh fah-RAH my boon mür"],
+["You don't look a gift horse in the mouth.","kah-VAHL doo-NAH noh seh geh GWAHR-dah een BOH-kah"]],
+"g":["Proverbs you already knew","They are in the 1821 collection, and one of them is the same in English. In it not goes in front, nò van; in the street people say van minga."]},
+
+{"w":[
+["badly/pain","mah"],
+["doctor (physician)","meh-DEG"],
+["priest","pret"],
+["lawyer","ah-voo-KAHT"],
+["patience","pah-SYEN-sah"],
+["life","VEE-tah"]],
+"f":[
+["virtue","veer-tü"],
+["be/to be","stah"],
+["alone","sool"],
+["between","een trah"],
+["lose them/to lose them","PER-dee"],
+["find them/to find them","troo-VY"]],
+"p":[
+["Patience is a virtue.","lah pah-SYEN-sah leh OO-nah veer-tü"],
+["It is better to be one alone and well than two together and badly.","leh may stah ben vün sool keh mah een trah dü"],
+["Priest, doctor and lawyer: better to lose them than to find them.","pret meh-DEG eh ah-voo-KAHT may PER-dee keh troo-VY"]],
+"g":["The pronoun, stuck on","Pronouns stick to the end of the infinitive: trovà, trovai, to find them; perd, perdi, to lose them. L'è mej, it is better, never takes an article."]},
+
+{"w":[
+["book/books","LEE-ber"],
+["colour/colours","koo-LOOR"],
+["red","ros"],
+["white","byahnk"],
+["black","NEH-gher"],
+["green","verd"]],
+"f":[
+["so many","TAHN-tee"],
+["there are (several)","geen"],
+["down there","lah-JOH"],
+["I have (done)","hoo"],
+["broken","spah-KAH"],
+["red (feminine)","ROH-sah"]],
+"p":[
+["So many colours, yes.","TAHN-tee koo-LOOR see"],
+["There are books down there.","geen dee LEE-ber lah-JOH"],
+["I have broken a red chair.","hoo spah-KAH OO-nah kah-DREH-gah ROH-sah"]],
+"g":["Spaccaa, andaa","Participles end in a long vowel: spaccaa, broken; andaa, gone; capii, understood. In the feminine the d comes back: spaccada, andada."]},
+
+{"w":[
+["love","ah-MOOR"],
+["girlfriend/bride","SPOO-sah"],
+["boyfriend/sweetheart","moo-ROOS"],
+["kiss","bah-SEEN"],
+["rose","rö-sah"],
+["dear","kahr"]],
+"f":[
+["seen","veest"],
+["was","EH-rah"],
+["beautiful (feminine)","BEH-lah"],
+["becomes","deh-VEN-tah"],
+["rose hip","grah-tah-KÜ"],
+["rich (she)/lady","SHOO-rah"]],
+"p":[
+["I saw that she was beautiful.","hoo veest keh LEH-rah BEH-lah"],
+["Is she rich?","leh SHOO-rah"],
+["A beautiful rose becomes a rose hip.","BEH-lah rö-sah lah deh-VEN-tah oon grah-tah-KÜ"]],
+"g":["The bum-scratcher","Grattacuu, the fruit of the rose bush, is literally “bum-scratcher”, because of its itchy little hairs. French calls it the same, gratte-cul. Sciora is rich and also lady."]},
+
+{"w":[
+["party/festival/feast","FES-tah"],
+["Christmas","nah-TAHL"],
+["Easter","PAHS-kwah"],
+["holy/saint","SAHN-tah"],
+["dance/to dance","bah-LAH"],
+["play (music)/to play","soo-NAH"]],
+"f":[
+["Saint Gall","sahn gahl"],
+["until","FEE-nah"],
+["Varenna","vah-REH-nah"],
+["Bellano","beh-LAHN"],
+["Dervio","derv"],
+["festive","fes-TAY"]],
+"p":[
+["January is a festive month.","yee-NEH leh oon mes fes-TAY"],
+["If it is fine on the feast of Saint Gall, it is fine until Christmas.","seh fah bel lah FES-tah deh sahn gahl el fah bel FEE-nah ah nah-TAHL"],
+["To Varenna to eat, to Bellano to drink, to Dervio to dance!","ah vah-REH-nah per mahn-JAH ah beh-LAHN ah bev ah derv per bah-LAH"]],
+"g":["Three lake villages","Varenna, Bellano and Dervio are in a row on the eastern shore of Lake Como. Saint Gall is the 16th of October. In Milan, Carnival ends four days later than in the rest of the world."]},
+
+{"w":[
+["Lombardy","loom-bahr-DEE-ah"],
+["cathedral","dom"],
+["fog","NEH-byah"],
+["spring","pree-mah-VEH-rah"],
+["each/every","OH-nyee"],
+["thing","KOH-sah"]],
+"f":[
+["mine/my","myah"],
+["favourite","preh-feh-REE-dah"],
+["is learnt","seh eem-PAH-rah"],
+["youth","joo-ven-TÜ"],
+["is forgotten","seh des-MEN-teh-gah"],
+["any more (in “never again”)","pü"]],
+"p":[
+["Spring is my favourite season.","lah pree-mah-VEH-rah leh lah myah stah-JOON preh-feh-REE-dah"],
+["What is learnt in the time of youth is never forgotten again.","kwel keh seh eem-PAH-rah een temp deh joo-ven-TÜ seh des-MEN-teh-gah my pü"],
+["Every thing in its time.","OH-nyee KOH-sah ah soh temp"]],
+"g":["You have reached the end","The cross on the flag looks like the Camunian rose, a drawing that the Camunni carved on the rocks of Val Camonica over two thousand years ago. Now you can read Carlo Porta. Se vedom!"]}],
+
+"poemas":{"titulo":"Poems","texto":"Carlo Porta, the great poet of Milan, and a verse made of proverbs, explained word by word. Tap a line to see what it says.",
+"poemas":[
+{"d":"Around 1812",
+"c":"The first eight lines of a sonnet against an Italian who had made fun of Milanese. Porta answers that no language is ugly: it depends on who uses it.",
+"v":[
+["The words of a language, dear Mr Gorelli,","ee pah-ROL doon len-GWAHCH kahr sür goo-REL",[["words","pah-ROL"],["language","len-GWAHCH"],["dear","kahr"],["Mr","sür"]]],
+["are a palette of colours,","heen OO-nah tah-voo-LOO-sah deh koo-LOOR",[["are","heen"],["palette","tah-voo-LOO-sah"],["colours","koo-LOOR"]]],
+["that can make the picture ugly, and can make it beautiful","keh pon fah el kwah-DER brüt eh el pon fah bel",[["can","pon"],["picture","kwah-DER"],["ugly","brüt"],["beautiful","bel"]]],
+["according to the painter's skill.","seh-GOOND lah mah-EST-ryah del pee-TOOR",[["according to","seh-GOOND"],["painter","pee-TOOR"]]],
+["Without ideas, without taste, without a brain","SEN-sah ee-DAY SEN-sah  SEN-sah oon cher-VEL",[["without","SEN-sah"],["taste",""],["brain","cher-VEL"]]],
+["that sets the words in order when speaking,","keh reh-GOO-lah ee pah-ROL een del des-KOOR",[["sets in order","reh-GOO-lah"],["speech, talking","des-KOOR"]]],
+["all the languages in the world are like the one","tüt ee len-GWAHCH del moond heen KOO-meh kwel",[["world","moond"],["that one","kwel"]]],
+["spoken by a most humble servant of yours.","keh PAHR-lah oon soh ü-mee-lee-SEEM ser-vee-TOOR",[["most humble","ü-mee-lee-SEEM"],["servant","ser-vee-TOOR"]]]],
+"q":[
+["What does he compare words to?","A palette of colours","Stones","Wine"],
+["What does a beautiful picture depend on?","The painter","The frame","The price"],
+["What is needed besides words?","Ideas, taste and a brain","Money","A dictionary"]]},
+
+{"d":"1814",
+"c":"To the French soldiers leaving when Napoleon falls. He calls them paracar, kerbstones, because of their hats. Further on he warns: those who come next will also want food and money.",
+"v":[
+["Kerbstones fleeing from Lombardy,","pah-rah-KAHR keh skah-PAY deh loom-bahr-DEE-ah",[["kerbstones","pah-rah-KAHR"],["you flee","skah-PAY"]]],
+["if they give you a moment to look back","seh veh dahn kwy moo-MENT deh vahr-DAH een-DRAY",[["some","kwy"],["look","vahr-DAH"],["back","een-DRAY"]]],
+["cast an eye and see with what joy","day oo-noh-JAH-dah eh fay ah ment koon keh LEG-ryah",[["glance","oh-JAH-dah"],["take note","fay ah ment"],["joy","LEG-ryah"]]],
+["people celebrate this moving day of yours.","seh fes-TEH-jah stoo voos-TER sahnt mee-KAY",[["celebrates","fes-TEH-jah"],["your","voos-TER"],["Saint Michael, moving day","sahnt mee-KAY"]]],
+["And yet the whole world knows you are going away","eh see keh tüt el moond sah keh vay vyah",[["knows","sah"],["you go away","vay vyah"]]],
+["to leave the place to other strangers","per lah-SAH el poost ah dee ool-TER foo-rahs-TAY",[["leave","lah-SAH"],["place","poost"],["others","ool-TER"],["strangers","foo-rahs-TAY"]]],
+["who, however full of courtesy they may be,","keh per kwahnt fü-SEN pyen deh koor-TEH-syah",[["full","pyen"],["courtesy","koor-TEH-syah"]]],
+["will want goods and money too.","voo-rah-RAHN AHN-kah loor ROH-bah eh dah-NEH",[["will want","voo-rah-RAHN"],["also","AHN-kah"],["money","dah-NEH"]]]],
+"q":[
+["Who is leaving?","The French","The Austrians","The Spanish"],
+["How do the people feel?","Happy","Sad","Sleepy"],
+["What will those who come next want?","Goods and money","Peace","Books"]]},
+
+{"d":"Around 1816",
+"c":"The end of a sonnet. In the hospital, the poet admires the statue of a famous doctor; then a donkey goes by, carrying a sick man up on its back.",
+"v":[
+["At this point, all the love of virtue","ah stoo poont tüt lah-MOOR per lah veer-TOO",[["point","poont"],["virtue","veer-TOO"]]],
+["which that doctor of stone inspired in me","kel meh ees-pee-RAH-vah kwel doh-TOOR deh sahs",[["inspired","ees-pee-RAH-vah"],["stone","sahs"]]],
+["sank to my heels all by itself.","leh ahn-DAH een foond dee kahl-KAHN lü deh per lü",[["gone","ahn-DAH"],["heels","kahl-KAHN"],["all by itself","lü deh per lü"]]],
+["And I saw at last that the rich are not wrong","eh hoo veest een-FEEN keh ee SHOO-ree noo ghahn toort",[["seen","veest"],["rich people","SHOO-ree"],["wrong","toort"]]],
+["when they tell each other for comfort","kwahnd seh dee-SEN trah loor per koon-foor-TAHS",[["say","dee-SEN"],["comfort themselves","koon-foor-TAHS"]]],
+["that a live donkey is worth more than a dead doctor.","keh vahr pü oon AH-sen veev keh oon doh-TOOR mort",[["is worth","vahr"],["donkey","AH-sen"],["alive","veev"],["dead","mort"]]]],
+"q":[
+["What is the doctor made of?","Stone","Wood","Flesh and blood"],
+["What is worth more, according to the rich?","A live donkey","A dead doctor","A statue"]]},
+
+{"a":"Anonymous",
+"d":"1821",
+"c":"The third verse of a little book that put the proverbs of Milan into rhyme, in 140 six-line verses. Each line is a different proverb. The third is missing here, because it isn't clear what it means.",
+"v":[
+["A mistake pays no debt; water washes;","eh-ROOR noh PAH-gah deh-BET AH-kwah LAH-vah",[["debt","deh-BET"],["washes","LAH-vah"]]],
+["you don't look a gift horse in the mouth;","kah-VAHL doo-NAH noh seh geh GWAHR-dah een BOH-kah",[["horse","kah-VAHL"],["given","doo-NAH"],["mouth","BOH-kah"]]],
+["he who can, commands; he whose turn it is obeys;","kee poh koo-MAHN-dah hah dü-beh-DEE kee TOH-kah",[["can","poh"],["commands","koo-MAHN-dah"],["obey","ü-beh-DEE"]]],
+["there is no doubt that good rules","noh gheh dü-bee kel boon reh-goo-lah-MENT",[["doubt","dü-bee"],["good","boon"]]],
+["keep up the friars as much as the convent.","el mahn-TEN tahnt ee frah KOO-meh el koon-VENT",[["keeps up","mahn-TEN"],["friars","frah"]]]],
+"q":[
+["What don't you look in the mouth?","A gift horse","A friar","Water"],
+["What does water do?","It washes","It runs","It burns"]]}]},
+
+"info":{
+"familia": [
+"Indo-European",
+"Italic",
+"Romance",
+"Gallo-Italic"
+],
+"hablantes": "About 3.5 million",
+"detalle": "The figure comes from surveys made years ago and includes people who mix it with Italian. It is not official, and in Italy many people call it a dialect, though its grammar is as close to French as to Italian. Among young people in the cities it is hardly spoken.",
+"historia": [
+"It grew on the Latin learnt by the Celtic Insubres and Cenomani. In 568 came the Longobards, a Germanic people who made Pavia their capital and gave the region its name.",
+"The first long texts are from the 13th century: the poems of Bonvesin de la Riva, in Milan. Later Tuscan took over serious writing, but Milanese stayed alive in theatre and poetry.",
+"The great classic is Carlo Porta (1775-1821). There are two branches, the western, with Milan, and the eastern, with Bergamo and Brescia, which differ quite a lot. There is no common spelling."
+],
+"fuentes": [
+[
+"Wikipedia: Lombard language",
+"https://en.wikipedia.org/wiki/Lombard_language"
+],
+[
+"Wikipedia: Carlo Porta",
+"https://en.wikipedia.org/wiki/Carlo_Porta"
+]
+]
+},
+
+"arte":"A brick Lombard Romanesque church with two bell towers, by a lake and with the snowy Alps behind. In front, the Iron Crown of the Lombard kings",
+
+"creditos":"# Sources of the Lombard course\n\nVariety: the western Lombard of Milan, in the classical Milanese spelling.\n\nSentences: none of them is made up.\n\n- [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). Some are in eastern Lombard and have been put into Milanese; the original is given.\n- Examples from the [Western Lombard grammar](https://en.wikipedia.org/wiki/Western_Lombard_grammar) on English Wikipedia and the Lord's Prayer from the [article on Milanese](https://en.wikipedia.org/wiki/Milanese_dialect), CC BY-SA.\n- Proverbs of Brianza and Milan, on the [Italian Wikiquote](https://it.wikiquote.org/wiki/Proverbi_brianzoli), CC BY-SA. In Brianza the article is “ol”; here it is that of Milan, “el”.\n- “Raccolta de proverbi milanes”, from 1821, on [Wikisource](https://it.wikisource.org/wiki/Raccolta_de_proverbi_milanes).\n- “El divorzi de chì a cent ann”, a comedy by Cletto Arrighi (1828-1906), in the [Antologia Meneghina](https://it.wikisource.org/wiki/Antologia_Meneghina_(1900)) of 1900.\n\nThe spelling has been made uniform, and some sentences are shortened. Where something changes, the closest original is given.\n\nWords: chosen from memory. They have not been checked one by one against a dictionary; many also appear in the sentences.\n\nPoems: Carlo Porta (1775-1821) and a verse from the “Raccolta” of 1821, in the public domain, read on Wikisource.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them. The pronunciation was adapted from the Spanish version of the course.\n\nFlag: our own drawing after the official one of the region, with the Camunian rose. Cover and border: drawn for the app.\n=etiquetas\n\n## Ciao!\n- Grazie! — Thank you! (Cletto Arrighi)\n- Mamma, ciao. — Mum, hello. (Cletto Arrighi. Original: «Oh, mamma, ciao.»)\n- Ciao, Armida. — Hello, Armida. (Cletto Arrighi)\n- Sì, papà. — Yes, dad. (Cletto Arrighi)\n\n## Come te stee?\n- Come te stee, ti, nonno? — How are you, grandfather? (Cletto Arrighi)\n- Sont chì. — I am here. (Cletto Arrighi)\n- Tutt ben. — All is well. ([Tatoeba 9775633](https://tatoeba.org/en/sentences/show/9775633), escudo119. Original: «Tœt ben.»)\n- Se vedom! — See you! ([Tatoeba 9775639](https://tatoeba.org/en/sentences/show/9775639), escudo119)\n\n## Lù e lee\n- Sì, l'è lee. — Yes, it is her. (Cletto Arrighi. Original: «Sì, sì, l'è lee.»)\n- L'è lee o l'è minga lee? — Is it her or is it not her? (Cletto Arrighi. Original: «Donca l'è lee o l'è minga lee?»)\n- Mi sont lombard. — I am Lombard. (gramática de Wikipedia. Original: «vs. mi son lombard»)\n- Ti te seet ingles. — You are English. (gramática de Wikipedia. Original: «Ti te set ingles.»)\n\n## Come la gh'ha nomm?\n- Come la gh'ha nomm? — What is her name? (Cletto Arrighi)\n- El gh'ha reson lù! — He is right! (Cletto Arrighi)\n- Te seet content, papà? — Are you happy, dad? (Cletto Arrighi. Original: «Donca te see content, papà?»)\n\n## La famiglia\n- El mè pader. — My father. (gramática de Wikipedia)\n- Sent, el mè fioeu. — Listen, my son. (Cletto Arrighi. Original: «Sent el me fiœu.»)\n- Primma de tutt. — Before everything. (Cletto Arrighi. Original: «…o, pensa, prima de tutt, che nè…»)\n\n## In cà\n- L'è in cà? — Is he at home? (Cletto Arrighi. Original: «El Guglielmo, che lù el sappia, l'è in casa?»)\n- L'è in la soa stanza. — She is in her room. (Cletto Arrighi)\n- In tutt i cà gh'è el sò defà. — In every home there are things to do. (Proverbi brianzoli)\n\n## El pan e el vin\n- Me pias el latt. — I like milk. (gramática de Wikipedia)\n- Dann incoeu el noster pan de tucc i dì. — Give us today our daily bread. (padrenuestro)\n- El vin l'è la tetta di vecc. — Wine is the breast of the old. (Proverbi milanesi)\n\n## Che temp!\n- Fa fregg. — It is cold. ([Tatoeba 9775622](https://tatoeba.org/en/sentences/show/9775622), escudo119. Original: «Fa freid.»)\n- Fa cald. — It is hot. ([Tatoeba 9775627](https://tatoeba.org/en/sentences/show/9775627), escudo119. Original: «Fa cold.»)\n- Incoeu fa fregg. — Today it is cold. ([Tatoeba 9775624](https://tatoeba.org/en/sentences/show/9775624), escudo119. Original: «Incœ fa freid.»)\n- El pioeuv minga. — It is not raining. ([Tatoeba 9775635](https://tatoeba.org/en/sentences/show/9775635), escudo119. Original: «Al piœv miga.»)\n\n## Vun, duu, trii\n- Vun, duu, trii. — One, two, three. ([Tatoeba 7918618](https://tatoeba.org/en/sentences/show/7918618), anonymous. Original: «Vun, duu, trii, quatter, cinqu, ses, sett, vott, noeuv, des.»)\n- Quatter, cinqu, ses. — Four, five, six. ([Tatoeba 7918618](https://tatoeba.org/en/sentences/show/7918618), anonymous. Original: «Vun, duu, trii, quatter, cinqu, ses, sett, vott, noeuv, des.»)\n- L'estaa de San Martin la dura trii dì e on ciccin. — Saint Martin's summer lasts three days and a little bit. (Proverbi brianzoli. Original: «L'estaa de Sòn Martin la dura trii dì e on ciccin.»)\n\n## Sett, vott, noeuv\n- Sett, vott, noeuv, des. — Seven, eight, nine, ten. ([Tatoeba 7918618](https://tatoeba.org/en/sentences/show/7918618), anonymous. Original: «Vun, duu, trii, quatter, cinqu, ses, sett, vott, noeuv, des.»)\n- Febrar l'è curt, ma l'è pesg d'on Turch. — February is short, but it is worse than a Turk. (Proverbi brianzoli. Original: «Febrar l'è coeurt, ma l'è pesg d'on Turch.»)\n- Cent coo, cent crapp. — A hundred heads, a hundred brains. (Proverbi brianzoli. Original: «Cent cò, cent crapp, cent cuu, dusent ciapp!»)\n\n## I besti\n- Se nò l'è loff el sarà can. — If it is not a wolf, it will be a dog. (Proverbi brianzoli)\n- Desgrazia del can, fortunna del loff. — The dog's misfortune, the wolf's luck. (Proverbi brianzoli)\n- In bocca al loff! — Into the wolf's mouth! (Modi di dire milanesi. Original: «Andà in bocca al loff.»)\n\n## Incoeu e doman\n- Adess sont giamò stracch. — Now I am already tired. (Cletto Arrighi)\n- Incoeu l'è foeuja, doman hinn foeuj. — Today it is a leaf, tomorrow they are leaves. (Proverbi brianzoli)\n- Parolla tasuda l'è mai scrivuda. — A word kept quiet is never written. (Proverbi brianzoli)\n\n## Te capisset?\n- Te capisset? — Do you understand? (Cletto Arrighi)\n- Mi capissi el todesch. — I understand German. (gramática de Wikipedia. Original: «Mi a capissi el todesch.»)\n- Ona lengua l'è mai assee. — One language is never enough. ([Tatoeba 5978127](https://tatoeba.org/en/sentences/show/5978127), anonymous. Original: «Una lengua l'è mai assé.»)\n- Parlà italian come ona vacca spagnoeula. — To speak Italian like a Spanish cow. (Modi di dire milanesi)\n\n## Cosse te voeuret?\n- Cosse te voeuret? — What do you want? (Cletto Arrighi. Original: «Cosse te vœuret, padregn?»)\n- Mi voeuri visità la Franza. — I want to visit France. (gramática de Wikipedia. Original: «Mi se voeuri visità la Franza.»)\n- Me piasen i romanz. — I like novels. (gramática de Wikipedia)\n\n## Andemm!\n- Andemm, andemm! — Let's go, let's go! (Cletto Arrighi. Original: «Andemm, andemm Alfonsin, caragna minga, che già l'è istess!»)\n- Mi voo a scoeula. — I go to school. (gramática de Wikipedia. Original: «Mi a voo a scoeula. / * Mi se voo a scoeula.»)\n- Lee la va in gesa. — She goes to church. (gramática de Wikipedia)\n- Val pussee on andà che cent andemm. — One “go” is worth more than a hundred “let's go”. (Proverbi brianzoli)\n\n## I danee\n- Chi gh'ha danee fa danee. — Whoever has money makes money. (Proverbi brianzoli. Original: «Chi gh'ha danee fa danee, e chi gh'ha pioeucc fa lenden.»)\n- I danee fann danee. — Money makes money. (Proverbi brianzoli. Original: «I danee fann danee, i pioeucc fann lanee.»)\n- El pocch l'è pocch, e tutt i tropp hinn tropp. — A little is a little, and all too much is too much. (Raccolta de 1821. Original: «El pocch l’è pocch, e tutt i tropp hin tropp,»)\n\n## I mes\n- April fa el fior e magg el gh'ha l'onor. — April makes the flower and May has the honour. (Proverbi brianzoli. Original: «April fà ol fior e magg el gh'ha l'onor.»)\n- Luj, la terra la buj. — July, the earth boils. (Proverbi brianzoli)\n- Magg l'è on gran bell mes. — May is a great fine month. (Proverbi brianzoli. Original: «Magg l'è on gran bell mes: fior, magioster e scires.»)\n\n## El cel\n- Quand el cel l'è faa a pan, gh'emm l'acqua incoeu o doman. — When the sky is made of loaves, we have water today or tomorrow. (Proverbi brianzoli)\n- Quand el mont el gh'ha el cappell, o el fa brutt o el fa bell. — When the mountain has its hat on, the weather is either bad or fine. (Proverbi brianzoli. Original: «Quand el munt al gh'ha 'l cappell, ò 'l fa brutt ò 'l fa bell.»)\n- Acqua lava. — Water washes. (Raccolta de 1821. Original: «Error nô paga debet; acqua lava;»)\n\n## El corp\n- Oeugg per oeugg, dent per dent. — An eye for an eye, a tooth for a tooth. ([Tatoeba 5848019](https://tatoeba.org/en/sentences/show/5848019), Balamax. Original: «Œch per œch, dent per dent.»)\n- El se lava i man. — He washes his hands. (gramática de Wikipedia)\n- L'oeugg el voeur la soa part. — The eye wants its share. (Proverbi brianzoli)\n\n## Amis\n- Primma de fà on amis, mangia insemma on carr de ris. — Before you make a friend, eat a cartload of rice together. (Proverbi brianzoli)\n- O gent o argent. — Either people or silver. (Proverbi brianzoli)\n- Fidass l'è ben, ma nò fidass l'è mej. — To trust is good, but not to trust is better. (Raccolta de 1821)\n\n## Omen e donn\n- L'è on omm bestial. — He is a tremendous man. (Modi di dire milanesi)\n- Lù l'è on giovin. — He is a young man. (Cletto Arrighi. Original: «Lù l'è on giovin della giornada e bisogna avègh pazienza.»)\n- Tre donn e ona gaina fann mercaa tutta mattina. — Three women and a hen make a market all morning. (Proverbi brianzoli)\n\n## In buttega\n- A che ora la sara la buttega? — What time does the shop close? ([Tatoeba 14106755](https://tatoeba.org/en/sentences/show/14106755), Lily_at_School)\n- Quant costa sta giacchetta? — How much does this jacket cost? ([Tatoeba 14106810](https://tatoeba.org/en/sentences/show/14106810), Lily_at_School. Original: «Quant custa chesta giachetta?»)\n- El mond l'è mezz de vend e mezz de comprà. — The world is half selling and half buying. (Proverbi brianzoli)\n\n## Milan\n- A Milan anca i moron fann l'uga. — In Milan even mulberry trees give grapes. (Proverbi milanesi. Original: «A Milan anca i morón fan l'uga.»)\n- L'Adda la traversa el lach de Comm. — The Adda crosses Lake Como. (gramática de Wikipedia. Original: «L'Ada la traversa el lach de Còmm.»)\n- El nost Milan. — Our Milan. (título de una obra de Carlo Bertolazzi, 1893)\n\n## A tavola\n- Mej minestra rara che polt spessa. — Better thin soup than thick mush. (Proverbi brianzoli)\n- Zucch e melon a la soa stagion. — Pumpkins and melons in their season. (Proverbi brianzoli)\n- E poeu mangia e bev. — And then eat and drink. (Raccolta de 1821. Original: «Ara drizz, e pœù mangia, e bev, e caga,»)\n\n## All'osteria\n- El vin a bon mercaa el menna l'omm a l'ospedaa. — Cheap wine takes a man to hospital. (Proverbi milanesi. Original: «El vin a bon mercaa el menna l'om a l'ospedaa.»)\n- La terra la va minga a l'osteria. — The land does not go to the tavern. (Proverbi brianzoli)\n- El vin e i donn tran a l'ari el coo. — Wine and women throw your head in the air. (Proverbi milanesi)\n\n## Lavorà\n- Offellee, fa el tò mestee! — Pastry cook, do your job! (Modi di dire milanesi. Original: «Offelée fa el tò mestée»)\n- Quell che lavora ha ona camisa. — He who works has one shirt. (Raccolta de 1821. Original: «Quell che lavôra ha ona camisa, e dò»)\n- Chi cerca, troeuva. — Whoever seeks, finds. (Raccolta de 1821. Original: «Se romp col tirà tropp: chi cerca, trœuva;»)\n\n## Proverbi\n- Nò van denter i mosch in bocca ciusa. — No flies go into a shut mouth. (Raccolta de 1821)\n- Dur con dur nò farà mai bon mur. — Hard with hard will never make a good wall. (Raccolta de 1821. Original: «E dûr con dûr, nô farà mai bon mûr;»)\n- Cavall donaa, nò se ghe guarda in bocca. — You don't look a gift horse in the mouth. (Raccolta de 1821)\n\n## La salut\n- La pazienza l'è ona virtù. — Patience is a virtue. (gramática de Wikipedia. Original: «La pascenza a l'è on virtù.»)\n- L'è mej stà ben vun soll, che maa in tra duu. — It is better to be one alone and well than two together and badly. (Raccolta de 1821)\n- Pret, medegh e avvocat, mej perdi che trovai. — Priest, doctor and lawyer: better to lose them than to find them. (Proverbi brianzoli. Original: «Pret, medeg e avucat mej perdi che truvai.»)\n\n## I color\n- Tanti color, sì. — So many colours, yes. (Cletto Arrighi. Original: «Tanti color, sì; ma che se saveva minga polid che color fussen!»)\n- Gh'hinn di liber laggiò. — There are books down there. (gramática de Wikipedia. Original: «. Unlike a/an, the Insubric indefinite article has a plural form, often translated as some but usually simply omitted in English; so, gh'hinn di liber laggiò»)\n- Hoo spaccaa ona cadrega rossa. — I have broken a red chair. (gramática de Wikipedia. Original: «…em is; so, ho spaccaa ona cadrega rossa…»)\n\n## L'amor\n- Hoo vist che l'era bella. — I saw that she was beautiful. (Cletto Arrighi. Original: «Allora mi gh'hoo alzaa i œucc in faccia, hoo vist che l'era bella e me sont lassaa taccà giò.»)\n- L'è sciora? — Is she rich? (Cletto Arrighi)\n- Bella roeusa la deventa on grattacuu. — A beautiful rose becomes a rose hip. (Raccolta de 1821. Original: «Bella rœusa, deventa on grattacuu;»)\n\n## I fest\n- Ginee l'è on mes festee. — January is a festive month. (Proverbi brianzoli)\n- Se fa bell la festa de San Gall, el fa bell finna a Natal. — If it is fine on the feast of Saint Gall, it is fine until Christmas. (Proverbi brianzoli)\n- A Varena per mangià, a Belan a bev, a Derv per ballà! — To Varenna to eat, to Bellano to drink, to Dervio to dance! (Modi di dire lombardi. Original: «A Varena per mangià, a Belan a bef, a Derf per balà!»)\n\n## Lombardia\n- La primavera l'è la mia stagion preferida. — Spring is my favourite season. (gramática de Wikipedia. Original: «La primavera a l'è la mia stagion preferida.»)\n- Quell che se impara in temp de gioventù, se desmentega mai pù. — What is learnt in the time of youth is never forgotten again. (Raccolta de 1821. Original: «Quell che se impara in temp de gioventù,»)\n- Ogni cossa a sò temp. — Every thing in its time. (Raccolta de 1821. Original: «Ogni cossa a sò temp, da temp al temp;»)\n"}

@@ -1,0 +1,652 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself, the family, the house, tereré, counting, the sky and the body."],
+["From the village to the forest","School, work, money, the forest, music, goblins and the two kinds of “we”."]],
+
+"lecciones":[
+{"w":[
+["hello","my-teh-EE"],
+["how/how are things","mbah-AY-shah-pah"],
+["thank you/thanks","ah-gwɨ-DYEH"],
+["yes","khehⁿ-eh"],
+["no","nah-KHAH-nee-ree"],
+["see you later","dyah-dyoh-kheh-SHAH-tah"]],
+"f":[],
+"p":[
+["Hello!","my-teh-EE"],
+["How are things!","mbah-AY-shah-pah"],
+["Thank you!","ah-gwɨ-DYEH"],
+["See you later!","dyah-dyoh-kheh-SHAH-tah"]],
+"g":["The language of nearly a whole country","In Paraguay most of the population speaks Guarani, whether they are indigenous or not: it is the only case like it in the Americas. It is also spoken in Corrientes, Misiones, Bolivia and Brazil. With no written accent, the stress goes at the end: maitei, my-teh-EE."]},
+
+{"w":[
+["I/my","sheh"],
+["you/your","ndeh"],
+["he/she","khah-EH"],
+["I am happy","ah-bɨ-AH"],
+["I am not happy","ndah-bɨ-EYE"],
+["I am tired","sheh-kah-neh-ohⁿ"]],
+"f":[
+["in Paraguay","pah-rah-GWY-peh"]],
+"p":[
+["I am happy.","ah-bɨ-AH"],
+["I am not happy.","ndah-bɨ-EYE"],
+["I am tired.","sheh-kah-neh-ohⁿ"],
+["I am happy in Paraguay.","sheh ah-bɨ-AH pah-rah-GWY-peh"]],
+"g":["One verb, one sentence","Who does it is stuck on in front: a- is I, avy'a. To say no you wrap up the word: nd- in front, -i behind, ndavy'ái. The apostrophe is called puso and cuts the voice for an instant, as in “uh-oh”."]},
+
+{"w":[
+["his name/her name","KHEH-rah"],
+["name (with my, your)","REH-rah"],
+["father","roo"],
+["mother","sɨ"],
+["who","MAH-bah-pah"],
+["I do not know","ndy-KWY"]],
+"f":[
+["Hopkins","khop-KEENS"]],
+"p":[
+["My name is Hopkins.","sheh REH-rah khop-KEENS"],
+["What is your father's name?","mbah-AY-shah-pah KHEH-rah ndeh roo"],
+["What is your mother's name?","mbah-AY-shah-pah KHEH-rah ndeh sɨ"],
+["I do not know who you are.","ndy-KWY MAH-bah-pah ndeh"]],
+"g":["T, r, h","Many words change their first letter according to whose they are: téra, name; che réra, my name; héra, his or her name. There is no verb to be: you put the two things together, che réra Hopkins."]},
+
+{"w":[
+["where","moh-ohⁿ-PAH"],
+["from where","moh-ohⁿ-GWAH-pah"],
+["you live","ray-KOH"],
+["I live","eye-KOH"],
+["in the city","TAH-bah-peh"],
+["country","teh-tahⁿ"]],
+"f":[
+["from Argentina","ahr-gen-tee-nah-GWAH"]],
+"p":[
+["Where are you from?","moh-ohⁿ-GWAH-pah ndeh"],
+["Where do you live?","moh-ohⁿ-PAH ray-KOH"],
+["I live in the city.","eye-KOH TAH-bah-peh"],
+["I am from Argentina.","sheh ahr-gen-tee-nah-GWAH"]],
+"g":["Endings that help","-pe means “in”: táva, city; távape, in the city. -gua is “from there”. And -pa turns the sentence into a question. Re- is you: reiko, you live."]},
+
+{"w":[
+["language/word","nyeh-ehⁿ"],
+["Guarani","gwah-rah-NEE"],
+["I speak","ah-nyeh-ehⁿ"],
+["I understand","eye-koom-BƗ"],
+["I do not understand","ny-koom-BƗI"],
+["speak (order)","eh-nyeh-ehⁿ"]],
+"f":[
+["I do not speak well","nah-nyeh-ehⁿ-poh-rãi"],
+["in Guarani","gwah-rah-NEE-meh"]],
+"p":[
+["The Guarani language.","gwah-rah-NEE nyeh-ehⁿ"],
+["I understand.","eye-koom-BƗ"],
+["I do not understand.","ny-koom-BƗI"],
+["Speak!","eh-nyeh-ehⁿ"],
+["I do not speak well in Guarani.","sheh nah-nyeh-ehⁿ-poh-rãi gwah-rah-NEE-meh"]],
+"g":["Speaking through the nose","Vowels with ~ come out through the nose, as in French: the guide marks them with ⁿ. Ñe'ẽ is word, language and also soul: for the Guarani, speaking is what makes a person human. Since 1992 it has been an official language of Paraguay."]},
+
+{"w":[
+["child (of a woman)","mem-BƗ"],
+["child/boy","mee-tahⁿ"],
+["girl","mee-tahⁿ-koo-NYAH"],
+["woman","koo-NYAH"],
+["man","kweem-bah-EH"],
+["sir/lord","kah-rah-EE"]],
+"f":[
+["let's go","dyah-KHAH"],
+["wants to go out","oh-sehⁿ-SEH"],
+["(is being)","KHEE-nah"]],
+"p":[
+["I am a man.","sheh khah-EH kweem-bah-EH"],
+["I am a girl.","sheh KHEE-nah mee-tahⁿ-koo-NYAH"],
+["The boy wants to go out.","mee-tahⁿ oh-sehⁿ-SEH"],
+["Let's go, my child.","dyah-KHAH sheh mem-BƗ"]],
+"g":["Her child and his","A mother says che memby, and a father, che ra'y: there is a word for each. It is the same with brothers and sisters, depending on whether a man or a woman is speaking."]},
+
+{"w":[
+["house/home","OH-gah"],
+["house (someone's)","ROH-gah"],
+["this","KOH-bah"],
+["big","twee-SHAH"],
+["small/little","mee-sheeⁿ"],
+["door","oh-kehⁿ"]],
+"f":[
+["it is small","ee-mee-sheeⁿ"],
+["it is pretty","ee-poh-rahⁿ"],
+["come","eh-DYOO"],
+["to the house","ROH-gah-peh"],
+["or","TEH-rahⁿ"]],
+"p":[
+["This is my house.","KOH-bah sheh ROH-gah"],
+["My house is small.","sheh ROH-gah ee-mee-sheeⁿ"],
+["My house is pretty.","sheh ROH-gah ee-poh-rahⁿ"],
+["Come to my house.","eh-DYOO sheh ROH-gah-peh"],
+["Big or small?","twee-SHAH TEH-rahⁿ mee-sheeⁿ"]],
+"g":["Óga, róga, hóga","Óga is house, che róga, my house, and hóga, his or her house: the same wheel as before. The i- of imichĩ means “is”: michĩ, small; imichĩ, it is small."]},
+
+{"w":[
+["food","tem-bee-OO"],
+["water","ɨ"],
+["meat","soh-OH"],
+["cassava","mahn-dee-OH"],
+["cheese bread","shee-PAH"],
+["I eat","ah-kah-ROO"]],
+"f":[
+["there is no","ndy-POH-ree"],
+["let's eat","dyah-kah-ROO"],
+["please","ee-kah-too-MEE-rohⁿ"]],
+"p":[
+["There is no food.","ndy-POH-ree tem-bee-OO"],
+["There is no water.","ndy-POH-ree ɨ"],
+["Water, please.","ɨ ee-kah-too-MEE-rohⁿ"],
+["Come, let's eat.","eh-DYOO dyah-kah-ROO"]],
+"g":["The vowel of water","Y is water, a single letter, and it sounds with the tongue back, like saying oo with your lips spread for ee; in the guide it is written ɨ. It is on half the map: Paraguay, Uruguay, Iguazú. Chipa is made with cassava starch and cheese."]},
+
+{"w":[
+["tereré (cold mate)","teh-reh-REH"],
+["mate","kah-ah-Ɨ"],
+["hot","khah-KOO"],
+["good/pretty/well","poh-rahⁿ"],
+["I want (a thing)","eye-poh-TAH"],
+["I need","eye-koh-teh-behⁿ"]],
+"f":[
+["let's go now","dyah-KHAH-pɨ"],
+["let's drink","dyah-OO"],
+["it is cold","khoh-ɨ-sahⁿ"],
+["the","lah"]],
+"p":[
+["I need a tereré.","eye-koh-teh-behⁿ teh-reh-REH"],
+["Let's go now, let's drink a tereré.","dyah-KHAH-pɨ dyah-OO teh-reh-REH"],
+["The tereré is nice and cold.","khoh-ɨ-sahⁿ poh-rahⁿ lah teh-reh-REH"]],
+"g":["One cup for everyone","Tereré is mate, a herbal tea, with iced water and herbs, and it is drunk in a circle from the same horn cup. Unesco made it heritage in 2020. That la is Spanish: mixing the two languages is called jopara, and it is the normal thing in the street."]},
+
+{"w":[
+["one/a","peh-teh-eeⁿ"],
+["two","moh-kõi"],
+["three","mboh-khah-PƗ"],
+["four","ee-roon-DƗ"],
+["five/hand","poh"],
+["six","poh-teh-eeⁿ"]],
+"f":[
+["sing","oh-poo-rah-KHAY"],
+["we have (asking)","dyah-reh-KOH-pah"],
+["problem","ah-pah-NYWY"],
+["has","oh-geh-reh-KOH"],
+["year/years","ah-RƗ"]],
+"p":[
+["Two women sing.","moh-kõi koo-NYAH oh-poo-rah-KHAY"],
+["Do we have a problem?","dyah-reh-KOH-pah peh-teh-eeⁿ ah-pah-NYWY"],
+["She is four years old.","oh-geh-reh-KOH ee-roon-DƗ ah-RƗ"]],
+"g":["Five is a hand","Po is hand and five; poteĩ, six, is a hand and one. The Guarani counted up to four; from five on, the numbers were made later. In the street people count in Spanish."]},
+
+{"w":[
+["dog","dyah-GWAH"],
+["cat","mbah-rah-kah-DYAH"],
+["cow","bah-KAH"],
+["horse","kah-bah-DYOO"],
+["bird","gwɨ-RAH"],
+["fish","pee-RAH"]],
+"f":[
+["it is white","ee-moh-roh-teeⁿ"],
+["ear","nahm-BEE"],
+["runs","nyah-NEE"],
+["there is/there are","oh-eeⁿ"],
+["in the water","ɨ-PEH"]],
+"p":[
+["This is a dog.","KOH-bah dyah-GWAH"],
+["My dog is white.","sheh dyah-GWAH ee-moh-roh-teeⁿ"],
+["The cat's ears are two.","mbah-rah-kah-DYAH nahm-BEE moh-kõi"],
+["The horse runs.","kah-bah-DYOO nyah-NEE"],
+["There are fish in the water.","oh-eeⁿ pee-RAH ɨ-PEH"]],
+"g":["Words you already use","Jagua was the jaguar; when dogs arrived, they took over the name. Piranha, toucan, coati, tapioca and capybara are Guarani or Tupi too. Vaka and kavaju, of course, came by ship: Spanish vaca and caballo."]},
+
+{"w":[
+["day/time","AH-rah"],
+["afternoon/evening","kah-ah-ROO"],
+["night","pɨ-khah-REH"],
+["dawn","koh-ehⁿ"],
+["now","koh-ahⁿ-GAH"],
+["tomorrow","koh-ehⁿ-rohⁿ"]],
+"f":[
+["this (before a noun)","koh"],
+["you are (somehow)","ray-MEH"]],
+"p":[
+["The day is pretty.","AH-rah ee-poh-rahⁿ"],
+["See you tomorrow.","dyah-dyoh-kheh-SHAH-tah koh-ehⁿ-rohⁿ"],
+["See you tonight.","dyah-dyoh-kheh-SHAH-tah koh pɨ-khah-REH"],
+["How are you now?","mbah-AY-shah-pah ray-MEH koh-ahⁿ-GAH"]],
+"g":["We shall see each other","Jajohecháta is a whole sentence: ja-, we; -jo-, each other; hecha, see; -ta, future. “We shall see each other”. Tomorrow, ko'ẽrõ, is “when it dawns”."]},
+
+{"w":[
+["sun","kwah-rah-KHƗ"],
+["rain","ah-MAH"],
+["it rains","oh-KƗ"],
+["cold","roh-Ɨ"],
+["wind","ɨ-bɨ-TOO"],
+["cloud","ah-rah-EE"]],
+"f":[
+["comes out","oh-sehⁿ"],
+["shines","oh-meem-BEE"],
+["it is boiling hot","khah-kweh-teh-reh-EE"],
+["isn't it?","ah-DYEH-pah"],
+["again (in the future)","dyeh-Ɨ-tah"]],
+"p":[
+["The sun is coming out.","oh-sehⁿ kwah-rah-KHƗ"],
+["The sun shines.","kwah-rah-KHƗ oh-meem-BEE"],
+["It is boiling hot.","khah-kweh-teh-reh-EE"],
+["It is cold, isn't it?","ah-DYEH-pah roh-Ɨ"],
+["It will rain again this evening.","oh-KƗ dyeh-Ɨ-tah koh kah-ah-ROO"]],
+"g":["The future is -ta","You stick -ta on and that's it: oky, it rains; okýta, it will rain. And -eterei is “ever so”: haku, hakueterei. In summer it goes above forty degrees."]},
+
+{"w":[
+["sky","ɨ-BAH-gah"],
+["moon","dyah-SƗ"],
+["star","mbɨ-DYAH"],
+["earth/land","ɨ-BƗ"],
+["red","pɨ-tahⁿ"],
+["blue","khoh-BƗ"]],
+"f":[
+["has come out","oh-sehⁿ-MAH"],
+["is prettier","ee-poh-rahⁿ-BEH"]],
+"p":[
+["The sky is blue.","ɨ-BAH-gah khoh-BƗ KHEE-nah"],
+["The moon has come out.","dyah-SƗ oh-sehⁿ-MAH"],
+["The moon is shining.","dyah-SƗ oh-meem-BEE KHEE-nah"],
+["Red is prettier.","pɨ-tahⁿ ee-poh-rahⁿ-BEH"]],
+"g":["Moon and month","Jasy is the moon and also the month. Jasy Jatere, “piece of moon”, is a fair-haired goblin who roams at siesta time and takes away children who don't sleep. Green and blue are almost the same: hovyũ and hovy."]},
+
+{"w":[
+["head","ah-kahⁿ"],
+["eye","teh-SAH"],
+["foot","pɨ"],
+["arm","dyɨ-BAH"],
+["heart","koh-rah-sohⁿ"],
+["body","teh-TEH"]],
+"f":[
+["hurts (with my, your)","rah-SƗ"],
+["I am ill","sheh-rah-SƗ"],
+["his eyes/her eyes","kheh-SAH"],
+["wash your hands","eh-dyeh-poh-KHAY"]],
+"p":[
+["My arm hurts.","sheh dyɨ-BAH rah-SƗ"],
+["I am ill.","sheh-rah-SƗ"],
+["Her eyes are blue.","kheh-SAH khoh-BƗ KHEE-nah"],
+["Wash your hands!","eh-dyeh-poh-KHAY"]],
+"g":["Wash-your-hands","Parts of the body go inside the verb: e-, you; -je-, yourself; po, hand; hei, wash. All in one word: ejepohéi. Tesa, resa, hesa is the t, r, h wheel once again."]},
+
+{"w":[
+["I love you","roh-khah-ɨ-KHOO"],
+["love","mboh-rah-ɨ-KHOO"],
+["everyone","oh-pah-bah-BEH"],
+["also/too","ah-beh-EE"],
+["friend","ahn-gee-rooⁿ"],
+["joy","bɨ-AH"]],
+"f":[
+["everything","oh-pahm-bah-EH"],
+["needs","oy-koh-teh-behⁿ"],
+["we need","ny-koh-teh-behⁿ"]],
+"p":[
+["I love you!","roh-khah-ɨ-KHOO"],
+["I love you too.","roh-khah-ɨ-KHOO ah-beh-EE"],
+["Love is everything.","mboh-rah-ɨ-KHOO khah-EH oh-pahm-bah-EH"],
+["The child needs love.","mee-tahⁿ oy-koh-teh-behⁿ mboh-rah-ɨ-KHOO"],
+["We all need love.","oh-pah-bah-BEH ny-koh-teh-behⁿ mboh-rah-ɨ-KHOO"]],
+"g":["I to you","Ro- means “I to you”: ro-hayhu, I love you. If it is someone else, you say a-: ahayhu, I love him or her. Mborayhu is love and also solidarity, helping each other."]},
+
+{"w":[
+["illness","mbah-ah-SƗ"],
+["medicine/remedy","poh-khahⁿ"],
+["doctor","poh-khahⁿ-noh-KHAH-rah"],
+["is ill","khah-SƗ"],
+["other/another","ahm-BWEH"],
+["strong","mbah-reh-TEH"]],
+"f":[
+["stay","eh-pɨ-TAH"],
+["I am sleepy","sheh-roh-peh-KHƗI"],
+["I will stay","ah-pɨ-TAH-tah"],
+["hurts ever so much","khah-sɨ-eh-teh-reh-EE"],
+["him/her","shoo-PEH"]],
+"p":[
+["Stay at home.","eh-pɨ-TAH ndeh ROH-gah-peh"],
+["I will stay at home.","ah-pɨ-TAH-tah sheh ROH-gah-peh"],
+["I am sleepy.","sheh-roh-peh-KHƗI"],
+["It hurts him ever so much.","khah-sɨ-eh-teh-reh-EE shoo-PEH"]],
+"g":["Remedies from the wild","Pohã ñana are medicinal herbs. In the markets the yuyeras, herb sellers, pound them for tereré, and each one cures something. Pohãnohára is “the one who gives medicine”."]},
+
+{"w":[
+["school","mboh-eh-khah-OH"],
+["teacher","mboh-eh-KHAH-rah"],
+["book","ah-rahn-doo-KAH"],
+["I go","ah-KHAH"],
+["I read","ah-moh-nyeh-ehⁿ"],
+["wisdom","ah-rahn-DOO"]],
+"f":[
+["to school","mboh-eh-khah-OH-peh"],
+["I want to study","ah-nyeh-moh-ah-rahn-doo-SEH"],
+["I do not want to go","ndah-khah-SAY"]],
+"p":[
+["I go to school.","ah-KHAH mboh-eh-khah-OH-peh"],
+["I read.","sheh ah-moh-nyeh-ehⁿ"],
+["I want to study.","ah-nyeh-moh-ah-rahn-doo-SEH"],
+["I do not want to go to school.","ndah-khah-SAY mboh-eh-khah-OH-peh"]],
+"g":["To want is -se","Aha, I go; ahase, I want to go; ndahaséi, I don't want to go. To read, amoñe'ẽ, is “to make speak”: a reader makes the paper talk. And arandu, wisdom, is often explained as “to feel time”."]},
+
+{"w":[
+["work/job","tem-byah-POH"],
+["I work","ahm-bah-ah-POH"],
+["vegetable garden","koh-KWEH"],
+["field/countryside","nyoo"],
+["fast","pɨ-ah-EH"],
+["tiredness","kah-neh-ohⁿ"]],
+"f":[
+["I do not want to work","nahm-bah-ah-poh-SAY"],
+["works","om-bah-ah-POH"],
+["in the field","NYOO-meh"],
+["pray","eh-nyem-boh-EH"],
+["and","khah"],
+["work (order)","em-bah-ah-POH"]],
+"p":[
+["I do not want to work.","nahm-bah-ah-poh-SAY"],
+["He works in the field.","om-bah-ah-POH NYOO-meh"],
+["Pray and work.","eh-nyem-boh-EH khah em-bah-ah-POH"]],
+"g":["The missions","Between 1609 and 1767 the Jesuits built thirty villages with the Guarani, and there people prayed, worked and printed books in Guarani. Of the ruins, the best known are Trinidad, in Paraguay, and San Ignacio, in Argentina."]},
+
+{"w":[
+["money","pee-rah-pee-REH"],
+["how much","mboh-BƗ-pah"],
+["costs/is expensive","kheh-PƗ"],
+["I buy","ah-dyoh-GWAH"],
+["shop","nyeh-moo-KHAH"],
+["thing","mbah-EH"]],
+"f":[
+["those","oo-MEE-bah"]],
+"p":[
+["How much does it cost?","mboh-BƗ-pah kheh-PƗ"],
+["How much do those cost?","mboh-BƗ-pah kheh-PƗ oo-MEE-bah"],
+["There is no money.","ndy-POH-ree pee-rah-pee-REH"],
+["Everyone needs money.","oh-pah-bah-BEH oy-koh-teh-behⁿ pee-rah-pee-REH"]],
+"g":["Fish skin","Pirapire is literally “fish skin”: scales shine like coins. The currency of Paraguay is called the guaraní, so you have to make clear whether someone has guaraníes or speaks Guarani."]},
+
+{"w":[
+["road/way","tah-PEH"],
+["far","mom-bɨ-RƗ"],
+["near","ah-GWEE"],
+["city/town","TAH-bah"],
+["I walk","ah-gwah-TAH"],
+["new","pɨ-ah-KHOO"]],
+"f":[
+["it is far","ee-mom-bɨ-RƗ"],
+["we walk","dyah-gwah-TAH"],
+["along the river","ɨ-sɨ-RƗ-reh"]],
+"p":[
+["This road is pretty.","koh tah-PEH ee-poh-rahⁿ"],
+["New road.","tah-PEH pɨ-ah-KHOO"],
+["My house is far away.","sheh ROH-gah ee-mom-bɨ-RƗ"],
+["I am walking.","ah-gwah-TAH KHEE-nah"],
+["We walk along the river.","dyah-gwah-TAH ɨ-sɨ-RƗ-reh"]],
+"g":["The road to the Land without Evil","For centuries many Guarani walked east in search of yvy marane'ỹ, the land without evil, where no one dies. Tapé is also the name of a Guarani people of Brazil."]},
+
+{"w":[
+["forest","kah-ah-GWƗ"],
+["tree","ɨ-bɨ-RAH"],
+["river","ɨ-sɨ-RƗ"],
+["flower","ɨ-boh-TƗ"],
+["mountain","ɨ-bɨ-TƗ"],
+["game (animals)","soh-OH kah-ah-GWƗ"]],
+"f":[
+["that","oo-PEH"],
+["flows","oh-sɨ-RƗ"],
+["is strong","eem-bah-reh-TEH"],
+["endures","khoh-sahⁿ"]],
+"p":[
+["That river is pretty.","oo-PEH ɨ-sɨ-RƗ ee-poh-rahⁿ"],
+["The water flows.","ɨ oh-sɨ-RƗ"],
+["Small flower.","ɨ-boh-TƗ mee-sheeⁿ"],
+["The tree is strong and endures.","ɨ-bɨ-RAH eem-bah-reh-TEH khah khoh-sahⁿ"]],
+"g":["It all begins in water","Y, water; ysyry, river, running water; yvy, earth; yvyra, tree; yvoty, flower; yvága, sky. Change a letter and you change the world: that is why you must take good care of the ɨ."]},
+
+{"w":[
+["song","poo-rah-KHAY"],
+["I sing","ah-poo-rah-KHAY"],
+["I dance","ah-dyeh-roh-KƗ"],
+["guitar","mbah-rah-KAH"],
+["party/festival","ah-reh-TEH"],
+["harp","ahr-PAH"]],
+"f":[
+["let's dance","dyah-dyeh-roh-KƗ"],
+["do you want to dance","reh-dyeh-roh-kɨ-SEH-pah"],
+["I cannot dance","ndah-dyeh-roh-kɨ-KWY"]],
+"p":[
+["I sing.","sheh ah-poo-rah-KHAY"],
+["Come on, let's dance.","dyah-KHAH dyah-dyeh-roh-KƗ"],
+["Do you want to dance?","reh-dyeh-roh-kɨ-SEH-pah"],
+["I cannot dance.","ndah-dyeh-roh-kɨ-KWY"],
+["I want a guitar.","eye-poh-TAH peh-teh-eeⁿ mbah-rah-KAH"]],
+"g":["The guarania","José Asunción Flores invented the guarania in 1925: slow music, with harp and guitar. Manuel Ortiz Guerrero wrote words for many of them; “Panambi vera” is under “Poems”. Mbaraka was the maraca, and came to mean the guitar."]},
+
+{"w":[
+["I see","ah-kheh-SHAH"],
+["look (order)","eh-kheh-SHAH"],
+["I hear","ah-khen-DOO"],
+["listen (order)","eh-khen-DOO"],
+["be quiet (order)","eh-kee-ree-reeⁿ"],
+["silence","kee-ree-reeⁿ"]],
+"f":[
+["Tom","tom"],
+["listens","oh-khen-DOO"]],
+"p":[
+["Look!","eh-kheh-SHAH"],
+["Be quiet and listen!","eh-kee-ree-reeⁿ khah eh-khen-DOO"],
+["Tom is listening.","tom oh-khen-DOO KHEE-nah"],
+["I see my mother.","ah-kheh-SHAH sheh sɨ"]],
+"g":["A, re, o, e","A summary of what goes in front of the verb: a-, I; re-, you; o-, he, she or they; ja-, we. With e- you give orders: ehendu, listen. The rest never changes."]},
+
+{"w":[
+["clothes","ah-OH"],
+["skirt","sy"],
+["shoe","sah-pah-TOO"],
+["long","poo-KOO"],
+["short","mbɨ-KƗ"],
+["yellow","sah-ɨ-DYOO"]],
+"f":[
+["that (near you)","peh"],
+["is long","ee-poo-KOO"],
+["is new","ee-pɨ-ah-KHOO"],
+["green","khoh-bɨ-ooⁿ"]],
+"p":[
+["That skirt is long.","peh sy ee-poo-KOO"],
+["The red skirt is new.","sy pɨ-tahⁿ ee-pɨ-ah-KHOO"],
+["The skirt is green.","sy khoh-bɨ-ooⁿ KHEE-nah"]],
+"g":["Ñandutí","Paraguayan lace is called ñanduti, “white spider's web”. The legend tells that a young man found no better gift than the web a spider was weaving in the forest, and his mother copied it with her white hairs. Ao po'i is fine cotton cloth."]},
+
+{"w":[
+["life","teh-koh-BEH"],
+["old","too-DYAH"],
+["young (one)/new one","pɨ-ah-KHOO-bah"],
+["memory","mahn-doo-AH"],
+["forgetting","teh-sah-RY"],
+["again","dyeh-Ɨ"]],
+"f":[
+["its nature/way of being","kheh-KOH"],
+["I do not want to forget","ndah-sheh-reh-sah-ry-SAY"],
+["lives","oy-koh-BEH"],
+["has died","oh-mah-NOH-mah"],
+["is old","ee-too-DYAH"],
+["is ugly/is bad","ee-bah-EE"]],
+"p":[
+["Water is life.","ɨ teh-koh-BEH kheh-KOH"],
+["I do not want to forget.","ndah-sheh-reh-sah-ry-SAY"],
+["Is he alive or has he died?","oy-koh-BEH TEH-rahⁿ oh-mah-NOH-mah"],
+["It is old and it is ugly.","ee-too-DYAH khah ee-bah-EE"]],
+"g":["Teko, the way of being","Teko is the way of living, custom, law. Tekove, life, is “teko that goes on”, and tekoha, the place where one can be Guarani: one's own land."]},
+
+{"w":[
+["God","too-pahⁿ"],
+["ghost","POH-rah"],
+["church","too-pahⁿ-oh"],
+["soul","AHN-gah"],
+["holy/good","mah-rahn-gah-TOO"],
+["spell/shaman","pah-DYEH"]],
+"f":[
+["sees","oh-kheh-SHAH"],
+["I believe in","ah-geh-roh-BYAH"],
+["that there are","oh-eeⁿ-KHAH"]],
+"p":[
+["Who is God?","MAH-bah-pah too-pahⁿ"],
+["Thank you, my God.","ah-gwɨ-DYEH sheh too-pahⁿ"],
+["Tom sees a ghost.","tom oh-kheh-SHAH POH-rah"],
+["I believe that there are ghosts.","ah-geh-roh-BYAH oh-eeⁿ-KHAH POH-rah"]],
+"g":["Goblins of the siesta","Guarani myths are still very much alive: the Pombéro, who whistles at night and asks for tobacco; the Kurupi; the Luisõ, who is the werewolf; and Jasy Jatere. Tupã was the thunder, and the missionaries used him for God."]},
+
+{"w":[
+["news","mah-rahn-DOO"],
+["bad","bah-EE"],
+["paper","kwah-TYAH"],
+["I write","ah-khah-EE"],
+["truth","ah-nyeh-TEH"],
+["lie","dyah-POO"]],
+"f":[
+["words","nyeh-ehⁿn-GEH-rah"],
+["fly","oh-beh-BEH"],
+["what is written","dyah-khy-pɨ-REH"],
+["stays","oh-pɨ-TAH"],
+["really","ah-nyeh-TEH-pah"]],
+"p":[
+["There is a piece of bad news.","oh-eeⁿ mah-rahn-DOO bah-EE"],
+["Bad news flies.","mah-rahn-DOO bah-EE oh-beh-BEH"],
+["Words fly, what is written stays.","nyeh-ehⁿn-GEH-rah oh-beh-BEH dyah-khy-pɨ-REH oh-pɨ-TAH"],
+["Really?","ah-nyeh-TEH-pah"]],
+"g":["Verba volant","The proverb is the Latin one, in Guarani. What is written is jahaipyre, and ahai, to write, used to be to paint or draw lines. Today's spelling, with ã, ẽ and the puso, was agreed in Montevideo in 1950."]},
+
+{"w":[
+["yesterday","kweh-KHEH"],
+["after/then","oo-PAY"],
+["there","oo-PEH-peh"],
+["here","koh-AH-peh"],
+["I come","ah-DYOO"],
+["in front/ahead","teh-non-DEH"]],
+"f":[
+["you go","reh-KHOH"],
+["(it has passed)","koo-REE"],
+["Monday","ah-rah-kõi"],
+["I came","ah-DYOO-koo-ree"],
+["for/because of","reh-KHEH"],
+["I do not want to eat","ndah-kah-roo-SAY"]],
+"p":[
+["You went there.","reh-KHOH koo-REE oo-PEH-peh"],
+["On Monday I will come again.","ah-rah-kõi ah-DYOO dyeh-Ɨ-tah"],
+["I came because of you.","ah-DYOO-koo-ree ndeh reh-KHEH"],
+["I do not want to eat here.","ndah-kah-roo-SAY koh-AH-peh"]],
+"g":["Kuri, a while ago","A bare verb can be present or past. Kuri makes it clear that it has already happened, and -va'ekue, that it happened long ago. The days of the week are numbered: arakõi, the second day, is Monday."]},
+
+{"w":[
+["game","nyem-boh-sah-RY"],
+["football","bah-kah-pee-poh-POH"],
+["I laugh","ah-poo-KAH"],
+["cheerful","khoh-RƗ"],
+["smile","poo-kah-BƗ"],
+["don't","ah-NEE"]],
+"f":[
+["we will play","nyah-nyem-boh-sah-RY-tah"],
+["you laugh (plural)","peh-poo-KAH"],
+["wait","eh-khah-ah-rohⁿ"]],
+"p":[
+["We will play football.","nyah-nyem-boh-sah-RY-tah bah-kah-pee-poh-POH"],
+["Don't laugh, all of you!","ah-NEE peh-poo-KAH"],
+["Don't go!","ah-NEE reh-KHOH"],
+["Wait!","eh-khah-ah-rohⁿ"]],
+"g":["The leather that bounces","Vakapipopo is “cow leather that bounces”: the ball. In the 17th century the Jesuits already told how the Guarani played with their feet with a rubber ball, the manga ñembosarái."]},
+
+{"w":[
+["we (you too)","nyahn-DEH"],
+["we (not you)","oh-REH"],
+["you (plural)/you all","peh-ehⁿ"],
+["they","khah-eh-KWEH-rah"],
+["together","oh-nyon-dee-BEH"],
+["one's own place","teh-koh-KHAH"]],
+"f":[
+["I love (someone)","ah-khah-ɨ-KHOO"],
+["cats","mbah-rah-kah-dyah-KWEH-rah"],
+["eats/eat","oh-kah-ROO"],
+["they (after the verb)","khee-KWY"],
+["we are very happy","oh-reh-roh-rɨ-eh-TEH"],
+["you sing (plural)","peh-poo-rah-KHAY"]],
+"p":[
+["I love our cats.","ah-khah-ɨ-KHOO nyahn-DEH mbah-rah-kah-dyah-KWEH-rah"],
+["They eat together.","oh-kah-ROO khee-KWY oh-nyon-dee-BEH"],
+["We are very happy.","oh-reh-roh-rɨ-eh-TEH"],
+["You all sang.","peh-ehⁿ peh-poo-rah-KHAY koo-REE"]],
+"g":["Two kinds of we","Ñande includes the listener; ore leaves them out. “Our house” is ñande róga if it is yours too and ore róga if it isn't: something English has to explain. The plural is -kuéra, and you only add it if needed."]},
+
+{"w":[
+["Paraguay","pah-rah-GWY"],
+["Guarani (the people's language)","ah-bah-nyeh-ehⁿ"],
+["mixture","dyoh-pah-RAH"],
+["butterfly","pah-nahm-BEE"],
+["shining/shine","beh-RAH"],
+["daybreak","koh-ehⁿ-DYOO"]],
+"f":[
+["are you happy","reh-bɨ-AH-pee-koh"],
+["on (my) path","rah-peh-rahⁿ-MEH"],
+["I am very proud","sheh-ah-gwah-ry-TEH"]],
+"p":[
+["Are you happy in Paraguay?","reh-bɨ-AH-pee-koh pah-rah-GWY-peh"],
+["A butterfly on my path.","pah-nahm-BEE sheh rah-peh-rahⁿ-MEH"],
+["I am very proud of you.","sheh-ah-gwah-ry-TEH ndeh reh-KHEH"],
+["And Guarani!","khah ah-bah-nyeh-ehⁿ"]],
+"g":["You have reached the end","Avañe'ẽ, the people's language, is what the Guarani call their language. For a long time it was banned in schools, and even so they never gave it up. Now you can read “Panambi vera”. Jajohecháta!"]}],
+
+"poemas":{"titulo":"Ñe'ẽpoty","texto":"Ñe'ẽpoty, poetry, is literally “flower of words”. This is one of the best loved in Paraguay, explained word by word. Tap a line to see what it says.",
+"poemas":[
+{"d":"Around 1930",
+"c":"“Shining butterfly”. José Asunción Flores set it to guarania music. The poet, who had leprosy, lived apart from others and earned his living printing his own verses. The translation is approximate.",
+"v":[
+["Butterfly that on my path","pah-nahm-BEE sheh rah-peh-rahⁿ-MEH",[["butterfly","pah-nahm-BEE"],["on my path","rah-peh-rahⁿ-MEH"]]],
+["comes out dancing,","reh-sehⁿ-BAH reh-dyeh-roh-KƗ",[["you who come out","reh-sehⁿ-BAH"],["you dance","reh-dyeh-roh-KƗ"]]],
+["in the shade of your wings","ndeh peh-POH kwah-rah-khɨ-ahⁿ-MEH",[["wing","peh-POH"],["in the shade","kwah-rah-khɨ-ahⁿ-MEH"]]],
+["I wish I were planted.","tah-moh-rah-EH ah-nyeh-nyoh-tɨ",[["I wish","tah-moh-rah-EH"],["I plant myself","ah-nyeh-nyoh-tɨ"]]],
+["Your name, that lives like wild honey in my throat","ndeh REH-rah oy-KOH-bah koo eh-EE-rah sy-TAY-shah sheh khah-ɨ-oh-KWAH-peh",[["name","REH-rah"],["honey","eh-EE-rah"],["in my throat","khah-ɨ-oh-KWAH-peh"]]],
+["and sweetens me when I drink my tears,","khah oh-moh-kheh-ehⁿ-BAH SHEH-beh ahm-boh-ɨ-OO-boh sheh reh-sah-Ɨ",[["that sweetens","oh-moh-kheh-ehⁿ-BAH"],["tears","reh-sah-Ɨ"]]],
+["among thorns, through fields and forests chasing you,","koo nywah-teeⁿn-DƗ roo-PEE nyoo kah-ah-GWƗ-reh nyeh-moh-nyah-KHAH-peh",[["thorns","nywah-teeⁿn-DƗ"],["field","nyoo"],["through the forest","kah-ah-GWƗ-reh"]]],
+["my soul worn away, in my hand its blood runs.","ee-koo-ee-PAH-bah sheh AHN-gah sheh POH-peh khoo-GWƗ sɨ-RƗ",[["soul","AHN-gah"],["in the hand","POH-peh"],["its blood","khoo-GWƗ"]]],
+["So that you come down to my hand","reh-geh-DYƗ khah-GWAH sheh POH-peh",[["you come down","reh-geh-DYƗ"],["so that","khah-GWAH"]]],
+["I go, alas, chasing you,","eye-KOH-bah ahn-GAH roh-moo-NYAH",[["I chase you","roh-moo-NYAH"]]],
+["and joyful, so joyful,","khah toh-RƗ-peh toh-rɨ-PAH-peh",[["with joy","toh-RƗ-peh"]]],
+["you pass above me.","sheh AH-ree-pee reh-khah-SAH",[["above","AH-ree-pee"],["you pass","reh-khah-SAH"]]],
+["Butterfly like you, creature of God, how beautiful!","pah-nahm-BEE NDAY-shah-gwah too-pahⁿ rɨm-BAH poh-KOO oy-MEH ee-poh-rahⁿ-BAH",[["like you","NDAY-shah-gwah"],["God","too-pahⁿ"],["animal (someone's)","rɨm-BAH"]]],
+["You come out with the wind through my garden, playful;","reh-sehⁿ ɨ-bɨ-TOO ndee-BEH sheh ɨ-boh-tɨ-TƗ-reh ndeh-sah-rah-KEE",[["wind","ɨ-bɨ-TOO"],["through the garden","ɨ-boh-tɨ-TƗ-reh"],["you are playful","ndeh-sah-rah-KEE"]]],
+["if you shine more, you who light up everything in my eyes,","reh-meem-bee-BEH-rohⁿ koh sheh reh-SAH-peh reh-meem-bee-PAH-bah",[["if you shine more","reh-meem-bee-BEH-rohⁿ"],["in the eyes","reh-SAH-peh"]]],
+["let me lose myself behind you.","toh-BEH mbah-EH-nah ndeh-rah-pɨ-KWEH-ree tah-nyeh-khoon-DEE",[["behind you","ndeh-rah-pɨ-KWEH-ree"],["let me be lost","tah-nyeh-khoon-DEE"]]]],
+"q":[
+["What comes out on his path?","A butterfly","A bird","A girl"],
+["What is her name like?","Honey","Water","Salt"],
+["What does he want at the end?","To lose himself behind her","To catch her and keep her","To sleep"],
+["Where does he want her to land?","On his hand","On a flower","On his house"]]}]},
+
+"info":{
+"familia": [
+"Tupian",
+"Tupi-Guarani",
+"Guarani"
+],
+"hablantes": "About 6 million",
+"detalle": "Most of them in Paraguay, where nearly everyone speaks it alongside Spanish, often mixing the two: that is jopara. It is official in Paraguay, in Bolivia and in the Argentine province of Corrientes. The Guarani peoples, such as the Mbya or the Avá, speak varieties of their own.",
+"historia": [
+"The Guarani lived in the forests between the rivers Paraná, Paraguay and Uruguay. The Spanish founded Asunción in 1537, and out of the mixed families came a country where mothers spoke Guarani.",
+"In 1639 the Jesuit Antonio Ruiz de Montoya published his Tesoro de la lengua guaraní in Madrid. In the missions books were printed in Guarani, and the written language lasted into the 19th century.",
+"After the War of the Triple Alliance, which ended in 1870 and killed a large part of the Paraguayans, it was banned in schools. It was written again during the Chaco War, and in 1992 the Constitution made it official."
+],
+"fuentes": [
+[
+"Wikipedia en guaraní",
+"https://gn.wikipedia.org"
+],
+[
+"Wikipedia: Guarani language",
+"https://en.wikipedia.org/wiki/Guarani_language"
+]
+]
+},
+
+"arte":"The Iguazú falls in the rainforest, with a sun of ñandutí lace, a toucan on a branch, blue butterflies and a red earth path",
+
+"creditos":"# Sources of the Guarani course\n\nVariety: Paraguayan Guarani, in the usual spelling (ã, ẽ, ỹ, puso).\n\nSentences: none of them is made up.\n\n- [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). We cannot tell whether all its authors are native speakers.\n- Mozilla's [Common Voice](https://github.com/common-voice/common-voice/tree/main/server/data/gn): sentences given to the public domain (CC0). They come with no translation: the translations are the course's own.\n- One line from the poem of the course.\n\nWords: chosen from memory. They have not been checked one by one against a dictionary; many also appear in the sentences.\n\nPoem: “Panambi vera”, by Manuel Ortiz Guerrero (1893-1933), in the public domain, read on the [Guarani Wikipedia](https://gn.wikipedia.org/wiki/%C3%91e%27%E1%BA%BDpoty_Guaran%C3%ADme). The translation was written for the course and is approximate.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them. The pronunciation was adapted from the Spanish version of the course. In the guide, ɨ is the Guarani y.\n\nFlag: our own drawing of that of Paraguay, with a simplified coat of arms. The Guarani peoples have no common flag. Cover and border: drawn for the app, with ñandutí lace.\n=etiquetas\n\n## Maitei\n- Maitei! — Hello! ([Tatoeba 7039775](https://tatoeba.org/en/sentences/show/7039775), PauloSamuel)\n- Mba'éichapa! — How are things! ([Tatoeba 7039776](https://tatoeba.org/en/sentences/show/7039776), PauloSamuel)\n- Aguyje! — Thank you! (Common Voice)\n- Jajohecháta! — See you later! ([Tatoeba 8901015](https://tatoeba.org/en/sentences/show/8901015), PauloSamuel)\n\n## Che ha nde\n- Avy'a. — I am happy. ([Tatoeba 13838661](https://tatoeba.org/en/sentences/show/13838661), rul)\n- Ndavy'ái. — I am not happy. ([Tatoeba 13838611](https://tatoeba.org/en/sentences/show/13838611), rul)\n- Chekane'õ. — I am tired. ([Tatoeba 13838562](https://tatoeba.org/en/sentences/show/13838562), rul)\n- Che avy'a Paraguáipe. — I am happy in Paraguay. (Common Voice)\n\n## Cheréra\n- Che réra Hopkins. — My name is Hopkins. ([Tatoeba 10806841](https://tatoeba.org/en/sentences/show/10806841), PauloSamuel)\n- Mba'éichapa héra nde ru? — What is your father's name? (Common Voice)\n- Mba'éichapa héra nde sy? — What is your mother's name? (Common Voice)\n- Ndaikuaái mávapa nde. — I do not know who you are. ([Tatoeba 9007178](https://tatoeba.org/en/sentences/show/9007178), PauloSamuel)\n\n## Moõguápa nde?\n- Moõguápa nde? — Where are you from? ([Tatoeba 14138934](https://tatoeba.org/en/sentences/show/14138934), waltheof_Northumbria)\n- Moõpa reiko? — Where do you live? (Common Voice)\n- Aiko távape. — I live in the city. ([Tatoeba 2600922](https://tatoeba.org/en/sentences/show/2600922), PauloSamuel)\n- Che Argentinagua. — I am from Argentina. ([Tatoeba 9001092](https://tatoeba.org/en/sentences/show/9001092), PauloSamuel)\n\n## Guarani ñe'ẽ\n- Guarani ñe'ẽ. — The Guarani language. (Common Voice)\n- Aikumby. — I understand. ([Tatoeba 3783158](https://tatoeba.org/en/sentences/show/3783158), PauloSamuel)\n- Naikumbýi. — I do not understand. ([Tatoeba 9012987](https://tatoeba.org/en/sentences/show/9012987), PauloSamuel)\n- Eñe'ẽ! — Speak! ([Tatoeba 10083509](https://tatoeba.org/en/sentences/show/10083509), PauloSamuel)\n- Che nañe'ẽporãi guaraníme. — I do not speak well in Guarani. (Common Voice)\n\n## Kuña ha kuimba'e\n- Che ha'e kuimba'e. — I am a man. ([Tatoeba 13797981](https://tatoeba.org/en/sentences/show/13797981), rul)\n- Che hína mitãkuña. — I am a girl. ([Tatoeba 6483231](https://tatoeba.org/en/sentences/show/6483231), PauloSamuel)\n- Mitã osẽse. — The boy wants to go out. ([Tatoeba 2606122](https://tatoeba.org/en/sentences/show/2606122), PauloSamuel)\n- Jaha, che memby. — Let's go, my child. (Common Voice)\n\n## Óga\n- Kóva che róga. — This is my house. ([Tatoeba 6727599](https://tatoeba.org/en/sentences/show/6727599), PauloSamuel)\n- Che róga imichĩ. — My house is small. ([Tatoeba 6727612](https://tatoeba.org/en/sentences/show/6727612), PauloSamuel)\n- Che róga iporã. — My house is pretty. ([Tatoeba 6727598](https://tatoeba.org/en/sentences/show/6727598), PauloSamuel)\n- Eju che rógape. — Come to my house. ([Tatoeba 6727596](https://tatoeba.org/en/sentences/show/6727596), PauloSamuel)\n- Tuicha térã michĩ? — Big or small? ([Tatoeba 6811299](https://tatoeba.org/en/sentences/show/6811299), PauloSamuel)\n\n## Tembi'u\n- Ndaipóri tembi'u. — There is no food. ([Tatoeba 6811422](https://tatoeba.org/en/sentences/show/6811422), PauloSamuel)\n- Ndaipóri y. — There is no water. ([Tatoeba 6811419](https://tatoeba.org/en/sentences/show/6811419), PauloSamuel)\n- Y, ikatumírõ. — Water, please. ([Tatoeba 9694268](https://tatoeba.org/en/sentences/show/9694268), PauloSamuel)\n- Eju jakaru. — Come, let's eat. (Common Voice)\n\n## Terere\n- Aikotevẽ terere. — I need a tereré. (Common Voice)\n- Jahápy ja'u terere. — Let's go now, let's drink a tereré. (Common Voice)\n- Ho'ysã porã la terere. — The tereré is nice and cold. (Common Voice)\n\n## Peteĩ, mokõi, mbohapy\n- Mokõi kuña opurahéi. — Two women sing. ([Tatoeba 6114313](https://tatoeba.org/en/sentences/show/6114313), mctpyt)\n- Jarekópa peteĩ apañuái? — Do we have a problem? ([Tatoeba 6829096](https://tatoeba.org/en/sentences/show/6829096), PauloSamuel)\n- Oguereko irundy ary. — She is four years old. (Common Voice)\n\n## Mymba\n- Kóva jagua. — This is a dog. ([Tatoeba 1925084](https://tatoeba.org/en/sentences/show/1925084), Tlustulimu)\n- Che jagua imorotĩ. — My dog is white. ([Tatoeba 7032757](https://tatoeba.org/en/sentences/show/7032757), PauloSamuel)\n- Mbarakaja nambi mokõi. — The cat's ears are two. ([Tatoeba 2805915](https://tatoeba.org/en/sentences/show/2805915), Tlustulimu)\n- Kavaju ñani. — The horse runs. (Common Voice)\n- Oĩ pira ype. — There are fish in the water. ([Tatoeba 13901934](https://tatoeba.org/en/sentences/show/13901934), rul)\n\n## Ára\n- Ára iporã. — The day is pretty. (Common Voice)\n- Jajohecháta ko'ẽrõ. — See you tomorrow. ([Tatoeba 8901026](https://tatoeba.org/en/sentences/show/8901026), PauloSamuel)\n- Jajohecháta ko pyhare. — See you tonight. ([Tatoeba 8901036](https://tatoeba.org/en/sentences/show/8901036), PauloSamuel)\n- Mba'éichapa reime ko'ãga? — How are you now? ([Tatoeba 9001164](https://tatoeba.org/en/sentences/show/9001164), PauloSamuel)\n\n## Kuarahy ha ama\n- Osẽ kuarahy. — The sun is coming out. ([Tatoeba 7032499](https://tatoeba.org/en/sentences/show/7032499), PauloSamuel)\n- Kuarahy omimbi. — The sun shines. ([Tatoeba 7032497](https://tatoeba.org/en/sentences/show/7032497), PauloSamuel)\n- Hakueterei. — It is boiling hot. (Common Voice)\n- Ajépa ro'y? — It is cold, isn't it? (Common Voice)\n- Oky jeýta ko ka'aru. — It will rain again this evening. ([Tatoeba 9017202](https://tatoeba.org/en/sentences/show/9017202), PauloSamuel)\n\n## Yvága\n- Yvága hovy hína. — The sky is blue. ([Tatoeba 7032441](https://tatoeba.org/en/sentences/show/7032441), PauloSamuel)\n- Jasy osẽma. — The moon has come out. ([Tatoeba 7032523](https://tatoeba.org/en/sentences/show/7032523), PauloSamuel)\n- Jasy omimbi hína. — The moon is shining. ([Tatoeba 7032516](https://tatoeba.org/en/sentences/show/7032516), PauloSamuel)\n- Pytã iporãve. — Red is prettier. ([Tatoeba 8887262](https://tatoeba.org/en/sentences/show/8887262), PauloSamuel)\n\n## Tete\n- Che jyva rasy. — My arm hurts. ([Tatoeba 7107784](https://tatoeba.org/en/sentences/show/7107784), PauloSamuel)\n- Cherasy. — I am ill. (Common Voice)\n- Hesa hovy hína. — Her eyes are blue. ([Tatoeba 7032477](https://tatoeba.org/en/sentences/show/7032477), PauloSamuel)\n- Ejepohéi! — Wash your hands! ([Tatoeba 9020839](https://tatoeba.org/en/sentences/show/9020839), PauloSamuel)\n\n## Rohayhu\n- Rohayhu! — I love you! ([Tatoeba 6691511](https://tatoeba.org/en/sentences/show/6691511), Ensjo)\n- Rohayhu avei. — I love you too. ([Tatoeba 7039786](https://tatoeba.org/en/sentences/show/7039786), PauloSamuel)\n- Mborayhu ha'e opamba'e. — Love is everything. ([Tatoeba 8964232](https://tatoeba.org/en/sentences/show/8964232), PauloSamuel)\n- Mitã oikotevẽ mborayhu. — The child needs love. ([Tatoeba 2613264](https://tatoeba.org/en/sentences/show/2613264), PauloSamuel)\n- Opavave ñaikotevẽ mborayhu. — We all need love. ([Tatoeba 8964074](https://tatoeba.org/en/sentences/show/8964074), PauloSamuel)\n\n## Mba'asy\n- Epyta nde rógape. — Stay at home. ([Tatoeba 8970593](https://tatoeba.org/en/sentences/show/8970593), PauloSamuel)\n- Apytáta che rógape. — I will stay at home. ([Tatoeba 8970603](https://tatoeba.org/en/sentences/show/8970603), PauloSamuel)\n- Cheropehýi. — I am sleepy. ([Tatoeba 8964079](https://tatoeba.org/en/sentences/show/8964079), PauloSamuel)\n- Hasyeterei chupe. — It hurts him ever so much. (Common Voice)\n\n## Mbo'ehao\n- Aha mbo'ehaópe. — I go to school. ([Tatoeba 8900850](https://tatoeba.org/en/sentences/show/8900850), PauloSamuel)\n- Che amoñe'ẽ. — I read. ([Tatoeba 8965974](https://tatoeba.org/en/sentences/show/8965974), PauloSamuel)\n- Añemoaranduse. — I want to study. ([Tatoeba 9711590](https://tatoeba.org/en/sentences/show/9711590), PauloSamuel)\n- Ndahaséi mbo'ehaópe. — I do not want to go to school. ([Tatoeba 12864034](https://tatoeba.org/en/sentences/show/12864034), anonymous)\n\n## Tembiapo\n- Namba'aposéi. — I do not want to work. ([Tatoeba 10813311](https://tatoeba.org/en/sentences/show/10813311), PauloSamuel)\n- Omba'apo ñúme. — He works in the field. ([Tatoeba 6811281](https://tatoeba.org/en/sentences/show/6811281), PauloSamuel)\n- Eñembo'e ha emba'apo. — Pray and work. ([Tatoeba 9000597](https://tatoeba.org/en/sentences/show/9000597), PauloSamuel)\n\n## Pirapire\n- Mbovýpa hepy? — How much does it cost? ([Tatoeba 9788438](https://tatoeba.org/en/sentences/show/9788438), PauloSamuel)\n- Mbovýpa hepy umíva? — How much do those cost? ([Tatoeba 9788434](https://tatoeba.org/en/sentences/show/9788434), PauloSamuel)\n- Ndaipóri pirapire. — There is no money. ([Tatoeba 6811429](https://tatoeba.org/en/sentences/show/6811429), PauloSamuel)\n- Opavave oikotevẽ pirapire. — Everyone needs money. ([Tatoeba 8593565](https://tatoeba.org/en/sentences/show/8593565), PauloSamuel)\n\n## Tape\n- Ko tape iporã. — This road is pretty. (Common Voice)\n- Tape pyahu. — New road. (Common Voice)\n- Che róga imombyry. — My house is far away. ([Tatoeba 6727618](https://tatoeba.org/en/sentences/show/6727618), PauloSamuel)\n- Aguata hína. — I am walking. ([Tatoeba 13838099](https://tatoeba.org/en/sentences/show/13838099), rul)\n- Jaguata ysyrýre. — We walk along the river. ([Tatoeba 6727568](https://tatoeba.org/en/sentences/show/6727568), PauloSamuel)\n\n## Ka'aguy\n- Upe ysyry iporã. — That river is pretty. ([Tatoeba 6727567](https://tatoeba.org/en/sentences/show/6727567), PauloSamuel)\n- Y osyry. — The water flows. ([Tatoeba 9707207](https://tatoeba.org/en/sentences/show/9707207), PauloSamuel)\n- Yvoty michĩ. — Small flower. (Common Voice)\n- Yvyra imbarete ha hosã. — The tree is strong and endures. (Common Voice)\n\n## Purahéi ha jeroky\n- Che apurahéi. — I sing. ([Tatoeba 6114289](https://tatoeba.org/en/sentences/show/6114289), mctpyt)\n- Jaha jajeroky. — Come on, let's dance. ([Tatoeba 6477295](https://tatoeba.org/en/sentences/show/6477295), PauloSamuel)\n- Rejerokysépa? — Do you want to dance? ([Tatoeba 6114141](https://tatoeba.org/en/sentences/show/6114141), mctpyt)\n- Ndajerokykuaái. — I cannot dance. ([Tatoeba 7077998](https://tatoeba.org/en/sentences/show/7077998), PauloSamuel)\n- Aipota peteĩ mbaraka. — I want a guitar. ([Tatoeba 9001102](https://tatoeba.org/en/sentences/show/9001102), PauloSamuel)\n\n## Ehendu!\n- Ehecha! — Look! ([Tatoeba 10083511](https://tatoeba.org/en/sentences/show/10083511), PauloSamuel)\n- Ekirirĩ ha ehendu! — Be quiet and listen! ([Tatoeba 8900927](https://tatoeba.org/en/sentences/show/8900927), PauloSamuel)\n- Tom ohendu hína. — Tom is listening. ([Tatoeba 8900906](https://tatoeba.org/en/sentences/show/8900906), PauloSamuel)\n- Ahecha che sy. — I see my mother. (Common Voice)\n\n## Ao\n- Pe sái ipuku. — That skirt is long. ([Tatoeba 7032547](https://tatoeba.org/en/sentences/show/7032547), PauloSamuel)\n- Sái pytã ipyahu. — The red skirt is new. ([Tatoeba 7032557](https://tatoeba.org/en/sentences/show/7032557), PauloSamuel)\n- Sái hovyũ hína. — The skirt is green. ([Tatoeba 7032544](https://tatoeba.org/en/sentences/show/7032544), PauloSamuel)\n\n## Tekove\n- Y tekove heko. — Water is life. ([Tatoeba 5978209](https://tatoeba.org/en/sentences/show/5978209), anonymous)\n- Ndacheresaraiséi. — I do not want to forget. ([Tatoeba 10813330](https://tatoeba.org/en/sentences/show/10813330), PauloSamuel)\n- Oikove térã omanóma? — Is he alive or has he died? ([Tatoeba 13903399](https://tatoeba.org/en/sentences/show/13903399), rul)\n- Ituja ha ivai. — It is old and it is ugly. ([Tatoeba 8961510](https://tatoeba.org/en/sentences/show/8961510), PauloSamuel)\n\n## Tupã ha póra\n- Mávapa Tupã? — Who is God? ([Tatoeba 13865025](https://tatoeba.org/en/sentences/show/13865025), rul)\n- Aguyje, che Tupã. — Thank you, my God. ([Tatoeba 2610150](https://tatoeba.org/en/sentences/show/2610150), PauloSamuel)\n- Tom ohecha póra. — Tom sees a ghost. ([Tatoeba 10813261](https://tatoeba.org/en/sentences/show/10813261), PauloSamuel)\n- Aguerovia oĩha póra. — I believe that there are ghosts. ([Tatoeba 10813259](https://tatoeba.org/en/sentences/show/10813259), PauloSamuel)\n\n## Marandu\n- Oĩ marandu vai. — There is a piece of bad news. ([Tatoeba 7077985](https://tatoeba.org/en/sentences/show/7077985), PauloSamuel)\n- Marandu vai oveve. — Bad news flies. ([Tatoeba 7077987](https://tatoeba.org/en/sentences/show/7077987), PauloSamuel)\n- Ñe'ẽnguéra oveve, jahaipyre opyta. — Words fly, what is written stays. ([Tatoeba 9713133](https://tatoeba.org/en/sentences/show/9713133), PauloSamuel)\n- Añetépa? — Really? ([Tatoeba 10083478](https://tatoeba.org/en/sentences/show/10083478), PauloSamuel)\n\n## Kuehe\n- Reho kuri upépe. — You went there. ([Tatoeba 9006675](https://tatoeba.org/en/sentences/show/9006675), PauloSamuel)\n- Arakõi aju jeýta. — On Monday I will come again. ([Tatoeba 7032514](https://tatoeba.org/en/sentences/show/7032514), PauloSamuel)\n- Ajúkuri nde rehe. — I came because of you. ([Tatoeba 8981677](https://tatoeba.org/en/sentences/show/8981677), PauloSamuel)\n- Ndakaruséi ko'ápe. — I do not want to eat here. ([Tatoeba 8972539](https://tatoeba.org/en/sentences/show/8972539), PauloSamuel)\n\n## Ñembosarái\n- Ñañembosaráita vakapipopo. — We will play football. ([Tatoeba 13903877](https://tatoeba.org/en/sentences/show/13903877), rul)\n- Ani pepuka! — Don't laugh, all of you! ([Tatoeba 9017199](https://tatoeba.org/en/sentences/show/9017199), PauloSamuel)\n- Ani reho! — Don't go! ([Tatoeba 13838096](https://tatoeba.org/en/sentences/show/13838096), rul)\n- Eha'arõ! — Wait! ([Tatoeba 10083506](https://tatoeba.org/en/sentences/show/10083506), PauloSamuel)\n\n## Ñande ha ore\n- Ahayhu ñande mbarakajakuéra. — I love our cats. ([Tatoeba 13838432](https://tatoeba.org/en/sentences/show/13838432), rul)\n- Okaru hikuái oñondive. — They eat together. ([Tatoeba 8965980](https://tatoeba.org/en/sentences/show/8965980), PauloSamuel)\n- Oreroryete. — We are very happy. ([Tatoeba 8964346](https://tatoeba.org/en/sentences/show/8964346), PauloSamuel)\n- Peẽ pepurahéi kuri. — You all sang. ([Tatoeba 6114280](https://tatoeba.org/en/sentences/show/6114280), mctpyt)\n\n## Paraguái\n- Revy'ápiko Paraguáipe? — Are you happy in Paraguay? (Common Voice)\n- Panambi che raperãme. — A butterfly on my path. (Panambi vera)\n- Cheaguaraite nde rehe. — I am very proud of you. ([Tatoeba 8910087](https://tatoeba.org/en/sentences/show/8910087), PauloSamuel)\n- Ha avañe'ẽ! — And Guarani! (Common Voice)\n"}

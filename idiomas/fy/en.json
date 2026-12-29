@@ -1,0 +1,503 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself, talk about your family and say what you have, where you are and what time it is."],
+["Everyday life","Arrange a day, go shopping, find your way and tell what you did and how you feel."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello","GOO-yeh","It works at any time of day."],
+["yes","yah"],
+["no","nay"],
+["thank you/thanks","TAHN-keh-vol","Also written as two words: tanke wol."],
+["please","ah-syeh-BLEE-eft","You also say it when handing something over: here you are."],
+["welcome","VOL-kom"]],
+"p":[
+["How are you?","hoo GEE-et eet"],
+["Hello, I'm Tsjitske","GOO-yeh eek been CHEETS-keh"],
+["You're welcome","grahkh DEE-en"]],
+"g":["How to read the guide","Under each word there is an approximate pronunciation, with the stressed syllable in capitals. There are two new sounds: ü, the French u, an ee said with your lips rounded for oo; and ö, an e with your lips rounded for oh. V is as in English and r is rolled."]},
+
+{"n":"The times of day",
+"w":[
+["day","dy"],
+["morning/tomorrow","MOH-en","As in the old English word morrow, it does for the part of the day and for the next day."],
+["evening","yoon","From nightfall until bedtime."],
+["night","nahkht","The hours of sleep."],
+["good morning","goo-MOH-en","From goeie moarn."],
+["good evening","goo-YOON","From goeie jûn. It is a greeting, not a farewell."]],
+"p":[
+["Good morning","GOO-yeh MOH-en"],
+["Good morning, everyone","goo-MOH-en ah-leh-GEE-er"],
+["How are things with you?","hoo ees eet may dee"],
+["Good evening, how are you, sir?","goo-YOON hoo ees t may yoh"]]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","eek"],
+["you","doh"],
+["he","hee"],
+["she/they","see","It also means they."],
+["you (polite)","yoh"],
+["who","vah"]],
+"p":[
+["Who are you?","vah BEES-toh"],
+["Who is there?","vah ees dayr"],
+["I am here","eek been YEE-reh"],
+["He is very nice","hee ees HEE-el AHR-deekh"]],
+"g":["I am, you are, he is","Ik bin, do bist, hy is: the same verb as in English, for what you are and for where you are. In questions, bist and do melt into a single word: bisto. Old English had thou art too."]},
+
+{"n":"Where you are from",
+"w":[
+["name","NAH-meh"],
+["language","tahl"],
+["Frisian","freesk"],
+["Friesland","FREE-slohn","The Dutch province where it is spoken."],
+["country/land","lohn"],
+["city/town","stayt"]],
+"p":[
+["What is your name?","vot ees deen NAH-meh"],
+["I am from Friesland","eek kom üt FREE-slohn"],
+["I am learning Frisian","eek LEE-er freesk"],
+["Frisian is my mother tongue","freesk ees meen MEH-meh-tahl"]],
+"g":["Asking and saying where you are from","“Wat is dyn namme?” is word for word “what is thy name?”. For where you are from, use kom út, “come out of”: ik kom út Fryslân."]},
+
+{"n":"The family",
+"w":[
+["mother/mum","mem"],
+["father/dad","hight"],
+["brother","BROO-er"],
+["sister","sös-ter"],
+["son","SOH-en"],
+["daughter","DOKH-ter"]],
+"p":[
+["That is my brother","dot ees meen BROO-er"],
+["Is he your father?","ees hee deen hight"],
+["Is your mother at home?","ees deen mem tüs"],
+["Mary is my daughter","MAH-ree ees meen DOKH-ter"]],
+"g":["My and your","Myn is my, or mine, and dyn is thy, your. They never change: myn broer, my brother; myn dochter, my daughter. To ask, the verb goes in front, as in English: hy is, he is; is hy?, is he?"]},
+
+{"n":"People",
+"w":[
+["man/husband","mon"],
+["woman/wife","froh"],
+["child/children","bayn","It is the same in the singular and the plural. Scots has bairn."],
+["boy","YON-geh"],
+["girl","FAHM-keh"],
+["friend","frö-en"]],
+"p":[
+["I have a friend","eek hah een frö-en"],
+["Liuwe is my friend","LEE-weh ees meen frö-en"],
+["I have four children","eek hahv FYOH-wer bayn"]],
+"g":["In: a","In means a, not in: in man, a man; in frou, a woman. “In” is yn. I have is ik ha or ik haw, both are fine."]},
+
+{"n":"Eating",
+"w":[
+["bread","BOH-leh","You can also say brea."],
+["cheese","tsees"],
+["egg","eye"],
+["fish","feesk"],
+["meat","flighs"],
+["apple","AH-pel"]],
+"p":[
+["I eat fish","eek eet feesk"],
+["It is very tasty","eet ees HEE-el LEH-ker"],
+["This apple is sweet","DEE-seh AH-pel ees SWEE-et"],
+["Maria bought butter, bread and cheese","mah-REE-ah kokht BOO-ter BREE-eh en tsees"]],
+"g":["English's closest cousin","Frisian is one of the closest relatives of English, and it shows at the table: bûter, brea and tsiis are butter, bread and cheese. Look at the last one: where English has ch, Frisian usually has ts."]},
+
+{"n":"Drinking",
+"w":[
+["water","VEH-ter"],
+["milk","MOL-keh"],
+["coffee","KOH-fyeh"],
+["tea","tay"],
+["beer","BEE-er"],
+["wine/wind","veen","It means both things."]],
+"p":[
+["I am thirsty","eek hah TOH-est"],
+["Everyone drank coffee","el-keh-NEE-en dronk KOH-fyeh"],
+["May we have another bottle of water?","MEH-yeh vee nokh een FLEH-seh VEH-ter"]]},
+
+{"n":"Animals",
+"w":[
+["dog","hoon"],
+["cat","kot"],
+["horse","HEEN-der"],
+["cow","koh"],
+["bird","FOO-gel"],
+["sheep","SKEE-ep","It is the same in the singular and the plural, as in English."]],
+"p":[
+["I have a dog","eek hah een hoon"],
+["This is a horse","deet ees een HEEN-der"],
+["It is a white sheep","eet ees een veet SKEE-ep"],
+["The cat is in the house","deh kot ees een eet hoos"]],
+"g":["Old friends","Many of these are everyday words with an English twin: hûn is hound, fûgel is fowl, and skiep, sheep. The adjective goes before the noun, as in English: in wyt skiep."]},
+
+{"n":"More than one",
+"w":[
+["dogs","HOO-nen","Plural of hûn."],
+["cats","KOH-ten","Plural of kat."],
+["horses","HEEN-ders","Plural of hynder."],
+["cows","kay","Plural of ko."],
+["eggs","AH-yen","Plural of aai."]],
+"p":[
+["Do dogs dream?","DREE-eh-meh HOO-nen"],
+["Cats eat mice","KOH-ten EE-teh MOO-sen"],
+["How many eggs?","hoo-FOH-leh AH-yen"],
+["All dogs are loyal","AH-leh HOO-nen BEE-neh troh"]],
+"g":["The plural","Nearly all nouns add -en or -s: hûn, hûnen; hynder, hynders. A few change completely, like ko, cow, which turns into kij, like old English kine, and others don't change at all, like skiep."]},
+
+{"n":"This and that",
+"w":[
+["this","deet"],
+["that","dot"],
+["big","gröt"],
+["small/little","leets"],
+["new","nay"],
+["old","oht"]],
+"p":[
+["The book is old","eet book ees oht"],
+["That is not new","dot ees net nay"],
+["It is too small","eet ees teh leets"],
+["This is really huge","deet ees FEE-ers-teh gröt"]],
+"g":["Saying not","To say not, put net after the verb: dat is nij, that is new; dat is net nij, that is not new. Te in front of an adjective is too."]},
+
+{"n":"Pretty, ugly, cold, hot",
+"w":[
+["pretty/beautiful","moy"],
+["ugly","OON-syokh"],
+["good/well","GOO-et"],
+["bad","meen","Of poor quality, or going badly."],
+["cold","koht"],
+["warm/hot","vahrm"]],
+"p":[
+["That is pretty","dot ees moy"],
+["I am cold","eek been koht"],
+["This room is cold","DEE-seh KEE-eh-mer ees koht"],
+["Is that all right?","ees dot vol GOO-et"]],
+"g":["I am cold","Frisian says it just as English does: ik bin kâld, I am cold. Wol, in the last question, is a little word that softens or stresses, something like “really”."]},
+
+{"n":"Colours",
+"w":[
+["red","REE-et"],
+["blue","bloh"],
+["yellow","GEE-el"],
+["green","GREE-en"],
+["white","veet"],
+["black","svaht"]],
+"p":[
+["My cat is black and white","meen kot ees svaht-veet"],
+["I have green eyes","eek hah GREE-eh-neh EE-eh-gen"],
+["Why is the sky blue?","vay-ROM ees deh loft bloh"]],
+"g":["An extra -e","Before a noun, the adjective usually takes an -e: grien, green, but griene eagen, green eyes. After the verb it stays as it is: de loft is blau. Swart is like English swarthy."]},
+
+{"n":"Numbers 1 to 5",
+"w":[
+["one","EE-en"],
+["two","tvah"],
+["three","TREH-yeh"],
+["four","FYOH-wer"],
+["five","feef"]],
+"p":[
+["Two plus two is four","tvah plös tvah ees FYOH-wer"],
+["You have three seconds","hahst TREH-yeh seh-KON-den"],
+["The house has five rooms","eet hoos haht feef KEE-eh-mers"]]},
+
+{"n":"Numbers 6 to 10",
+"w":[
+["six","sighs"],
+["seven","sohn"],
+["eight","ahkht"],
+["nine","NYOH-gen"],
+["ten","TSEE-en"],
+["hour","OO-eh-reh"]],
+"p":[
+["What time is it?","hoo let ees eet"],
+["It is five to eight","eet ees feef fwahr AHKH-ten"],
+["It is ten minutes' walk","eet ees TSEE-en mee-nü-ten REE-nen"],
+["How old are you?","hoo oht BEES-toh"]],
+"g":["Telling the time","“Hoe let is it?” is word for word “how late is it?”. And for your age, “hoe âld bisto?”, how old art thou?"]},
+
+{"n":"Places",
+"w":[
+["house/home","hoos"],
+["school","SKWAH-leh"],
+["room","KEE-eh-mer"],
+["shop","VEEN-kel"],
+["street","STRYEE-teh"],
+["village","dwahrp"]],
+"p":[
+["Where is your school?","vayr ees deen SKWAH-leh"],
+["I am at home","eek been een eh hoos"],
+["Where is the toilet?","vayr ees eet HÜS-keh"],
+["What time does the shop open?","hoo let ees deh VEEN-kel EE-eh-pen"]],
+"g":["De and it: the","There are two words for “the”, de and it, and each noun has its own: de skoalle, it hûs. In the plural it is always de. After yn, in, de is often shortened to ’e. The toilet is it húske, the little house."]},
+
+{"n":"Things and transport",
+"w":[
+["book","book"],
+["car","OH-toh"],
+["bicycle/bike","feets"],
+["boat/ship","BOH-et"],
+["bridge","BRAY-geh"],
+["train","trighn"]],
+"p":[
+["I am reading a book","eek lays een book"],
+["I have a car","eek hah een OH-toh"],
+["Where is the train?","vayr ees deh trighn"],
+["Did you come by bike?","BEES-toh may deh feets"]]},
+
+{"n":"How you are feeling",
+"w":[
+["hunger","HON-ger"],
+["thirst","TOH-est"],
+["money","yeelt"],
+["time","teet"],
+["tired","vörkh"],
+["ill/sick","seek"]],
+"p":[
+["I am tired","eek been vörkh"],
+["I have no money right now","eek hah noh AY-ven geen yeelt"],
+["Tom is ill in bed","tom layt seek een bayt"]],
+"g":["No and not","To say you don't have something, use gjin before the noun: ik ha jild, I have money; ik ha gjin jild, I have no money. With everything else use net, not. Hunger and thirst are things you have: ik ha toarst."]},
+
+{"n":"What the weather is like",
+"w":[
+["weather","vahr"],
+["sun","SEE-neh"],
+["rain","righn"],
+["snow","SNEE-eh"],
+["sea","say"],
+["ice","ees"]],
+"p":[
+["What is the weather like today?","hoo ees eet vahr YOO-et"],
+["It is raining in the Netherlands","eet righnt een NAY-der-lohn"],
+["It is getting cold","eet vört koht"],
+["The weather was fine","eet VEE-eh moy vahr"]]},
+
+{"n":"Yesterday, now, in summer",
+"w":[
+["today","YOO-et"],
+["yesterday","yös-ter"],
+["now","noh","It isn't “no”: no is nee."],
+["summer","SEE-mer"],
+["winter","VEEN-ter"],
+["spring","MY-teet"]],
+"p":[
+["What time is it now?","hoo let ees eet noh"],
+["Today is Tuesday","eet ees YOO-et TEES-day"],
+["I do not want to work tomorrow","eek vol MOH-en net vör-kyeh"]],
+"g":["I want to and I don't","Ik wol is I want, a cousin of I will, and the second verb goes to the end of the sentence: ik wol moarn net wurkje is word for word “I want tomorrow not work”."]},
+
+{"n":"Sorry, I don't understand",
+"w":[
+["excuse me/sorry","eks-KÜS"],
+["understand/to understand","beh-GREE-peh"],
+["speak/talk/to speak","PRAH-teh"],
+["slowly/slow","STAH-deekh","More slowly is stadicher."],
+["English","EEN-gels"],
+["know/to know","VEE-teh"]],
+"p":[
+["I am sorry","eet speet mee"],
+["I do not understand it","eek beh-GREEP eet net"],
+["I do not know","eek veet eet net"],
+["Can you speak more slowly, please?","KEE-neh yoh STAH-dee-kher PRAH-teh ah-syeh-BLEE-eft"],
+["Do you speak English?","PRAH-teh yoh EEN-gels"]],
+"g":["I don't understand, I don't know","Net goes at the end: ik begryp it, I understand it; ik begryp it net, I don't understand it. And jo is the polite you: if you are talking to a friend, prate jo? becomes praatsto?"]},
+
+{"n":"Shopping and asking for help",
+"w":[
+["how much/how many","hoo-FOH-leh"],
+["expensive/dear","DYOO-er"],
+["cheap","GOO-et-kyep","From goed, good, and keap, buy. English cheap was once “good cheap” too."],
+["buy/to buy","KEE-eh-pyeh"],
+["help/to help","HEL-peh"],
+["hospital","SEE-keh-hoos","From siik, ill, and hûs, house."]],
+"p":[
+["How much does it cost?","vot KOS-tet eet"],
+["That is too expensive","dot ees teh DYOO-er"],
+["Can you help me?","KEE-neh yoh mee HEL-peh"],
+["See you later","OH-ent syen"]],
+"g":["The second verb, at the end","When there are two verbs, the second goes to the end: “kinne jo my helpe?” is word for word “can you me help?”."]},
+
+{"n":"Monday to Friday",
+"w":[
+["Monday","MAHN-dee"],
+["Tuesday","TEES-day"],
+["Wednesday","VAHNS-dee","Woden's day, just as in English."],
+["Thursday","TOH-ens-dee"],
+["Friday","frayt"],
+["week","VEE-keh"]],
+"p":[
+["Your birthday is on Wednesday","doh hahst deen YEE-dee op VAHNS-dee"],
+["We are eating out on Friday","vee GEE-eh-neh üt EE-ten op frayt"],
+["I am leaving next Thursday","eek GEE-en ON-kom TOH-ens-dee FOO-ert"],
+["We were there last week","vee hah der fer-LEE-neh VEE-keh vest"]],
+"g":["Days with op","Days take op in front: op woansdei, on Wednesday; op freed, on Friday. Ankom is the coming one and ferline, the last one."]},
+
+{"n":"The weekend",
+"w":[
+["Saturday","snö-en","In some areas people say saterdei."],
+["Sunday","snighn"],
+["weekend","vee-KIGHN"],
+["birthday","YEE-dee","From jier, year, and dei, day."],
+["party/feast","fayst"],
+["month/moon","MWAH-neh","It means both things."]],
+"p":[
+["Are you coming to eat with us on Saturday?","komst snö-en bee üs teh EE-ten"],
+["It is my birthday","eet ees meen YEE-dee"],
+["I am free all day on Saturday","eek keen snö-en deh HEE-eh-leh dy"],
+["I moved house a month ago","eek fer-HÜ-seh een MWAH-neh leen"]]},
+
+{"n":"Clothes",
+"w":[
+["coat/jacket","yos"],
+["jumper/sweater","tröy"],
+["trousers","brook"],
+["dress","yörk"],
+["shoes","SKOO-en","One shoe is skoech."],
+["shirt/vest","heemt"]],
+"p":[
+["Where is my jumper?","vayr ees meen tröy"],
+["What a pretty dress","vot een MOH-yeh yörk"],
+["These trousers are too big","DEE-seh brook ees teh gröt"],
+["Do I have to wear a coat today?","mwaht eek YOO-et een yos OH-en"]],
+"g":["How pretty!","To exclaim you say wat in, what a: wat in moaie jurk, what a pretty dress. Notice the -e of moaie, which you already saw with the colours."]},
+
+{"n":"Everyday verbs",
+"w":[
+["go/to go","GEE-en"],
+["come/to come","KOH-meh"],
+["work/to work","vör-kyeh"],
+["sleep/to sleep","SLEE-eh-peh"],
+["read/to read","LAY-seh"],
+["live (somewhere)/to live","VEH-nyeh"]],
+"p":[
+["I work here","eek vör-kyeh yeer"],
+["I am going to bed","eek GEE-en op bayt"],
+["I cannot sleep","eek keen net SLEE-eh-peh"],
+["Where does Tom live?","vayr VEH-net tom"]],
+"g":["I work, he lives","With ik the verb usually ends in -e or stays bare: ik wurkje, ik gean. With hy and sy it takes -t, as in English lives: hy wennet. With do it takes -st, like thou livest: do wennest."]},
+
+{"n":"Can, want, have to",
+"w":[
+["can/be able","KEE-neh"],
+["must/have to","MWAH-teh"],
+["want/to want","VOH-leh"],
+["may/be allowed","MAH-yeh","It is also to like something."],
+["ask/to ask","FRAY-gyeh"],
+["say/to say","SEE-seh"]],
+"p":[
+["May I ask you something?","may eek yoh vot FRAY-gyeh"],
+["Can I help you?","keen eek yoh HEL-peh"],
+["What do you have to do?","vot mwahtst dwahn"],
+["What can I say?","vot keen eek SEE-seh"]],
+"g":["Can and may","It is the same pair as in English. Kinne is to be able: ik kin net sliepe. Meie is to be allowed: mei ik jo wat freegje?, may I ask you something? With both, the other verb goes to the end."]},
+
+{"n":"Before: the past",
+"w":[
+["was","VEE-eh"],
+["had","HEE-eh"],
+["went","GEE-eh","You can also say gong."],
+["came","kahm"],
+["saw","SEE-ekh"],
+["calm","kahlm"]],
+"p":[
+["The sea was calm","deh say VEE-eh kahlm"],
+["I was in Hamburg","eek VEE-eh een HAHM-börkh"],
+["I saw your sister the day before yesterday","eek SEE-ekh YEE-meh sös-ter yeh-ryös-ter"],
+["We have eaten eggs","vee HAH-veh AH-yen EE-ten"]],
+"g":["Two pasts","As in English, there is a simple past, ik seach, I saw, and one with have: wy hawwe iten, we have eaten. In the second, the participle goes to the end of the sentence."]},
+
+{"n":"Finding the way",
+"w":[
+["left","lofts"],
+["right","ryokhts"],
+["straight on","ryokh-TÜT"],
+["far","FEE-er"],
+["station","stah-SYON"],
+["church","TSYER-keh","It is the same word as English church."]],
+"p":[
+["Is it far?","ees eet FEE-er"],
+["I am on my way to the station","eek been oon-der-VIGHS nay eet stah-SYON"],
+["Take the first street on the right","doh GEE-est deh EE-ers-teh STRYEE-teh ryokhts"],
+["At the church you turn right","GEE-est bee deh TSYER-keh ryokh-TSOHF"]]},
+
+{"n":"At the table",
+"w":[
+["food","EE-ten","It is also “eaten”."],
+["potato","YEE-rah-pel","Literally “earth apple”."],
+["juice/soup","sop"],
+["salt","soht"],
+["sugar","SOO-ker"],
+["knife","mes"]],
+"p":[
+["Enjoy your meal","LEH-ker EE-teh"],
+["What shall I eat this evening?","vot seel eek yoon EE-teh"],
+["Onions are tasty","SEE-pels BEE-neh LEH-ker"],
+["Which juice are you all ordering?","HOH-ker sop bes-TEH-leh YEE-meh"]],
+"g":["What I'm going to do","For the future use sille, a twin of shall: ik sil ite, I shall eat. “Wat sil ik jûn ite?” is “what shall I this evening eat?”. The second verb, as always, at the end."]},
+
+{"n":"Inside the house",
+"w":[
+["door","DOH-er"],
+["window","FENS-ter"],
+["table","TAH-fel"],
+["chair","STOO-el"],
+["bed","bayt"],
+["stairs/ladder","trep"]],
+"p":[
+["Where are the stairs?","vayr ees deh trep"],
+["Is the door locked?","ees deh DOH-er op slot"],
+["Geartsje often sings in the bathroom","GEE-er-tsyeh syongt fahk een eh BAHT-kyeh-mer"]]},
+
+{"n":"How I feel",
+"w":[
+["glad/pleased","bleet"],
+["happy","LOH-kekh"],
+["sad","fert-RYEE-tlek"],
+["afraid/scared","bahng"],
+["busy","drok"],
+["sore/pain","SEE-er"]],
+"p":[
+["We feel happy","vee FEE-eh-leh üs LOH-kekh"],
+["I feel sad","eek FEE-el mee fert-RYEE-tlek"],
+["Where does it hurt?","vayr dokht eet SEE-er"],
+["The farmer is very busy","deh BOO-er haht eet drok"]],
+"g":["I feel, it hurts","To feel is jin fiele, “to feel oneself”: ik fiel my, I feel; wy fiele ús, we feel. To hurt is sear dwaan, “to do sore”: it docht sear, it hurts."]}],
+
+"info":{
+"familia": [
+"Indo-European",
+"Germanic",
+"West Germanic",
+"Frisian"
+],
+"hablantes": "About 450,000",
+"detalle": "Nearly all in the Dutch province of Friesland. Between 350,000 and 400,000 people have it as their mother tongue.",
+"historia": [
+"Old Frisian was spoken on the North Sea coast between the 8th and the 16th centuries. Together with its sisters in Germany, it is the language closest to English. Its oldest texts, from the 13th century, are mostly laws.",
+"In the 16th century Dutch replaced it as the written and official language, and it remained as a spoken one. In the 17th, the poet Gysbert Japicx founded its modern literature.",
+"In 1951 the protest against a judge who would not allow Frisian in his courtroom, the Kneppelfreed, opened the way to its recognition. Today it is the second official language of the Netherlands."
+],
+"fuentes": [
+[
+"Wikipedia: West Frisian language",
+"https://en.wikipedia.org/wiki/West_Frisian_language"
+],
+[
+"Endangered Languages Project: West Frisian",
+"https://endangeredlanguages.com/lang/10425"
+],
+[
+"Wikipedia: Kneppelfreed",
+"https://en.wikipedia.org/wiki/Kneppelfreed"
+]
+]
+},
+
+"voz":"All of it can be heard, in a synthetic voice.",
+
+"arte":"A Frisian brooch of gold and garnets with runes, inspired by the Wijnaldum fibula, and the greeting goeie, hello",
+
+"creditos":"# Sources of the Frisian course\n\nSentences: from - [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). We cannot tell whether all its authors are native speakers., and from [Common Voice](https://commonvoice.mozilla.org/fy-NL), in the public domain (CC0). Only punctuation and apostrophes have been changed. The translations were written for the course.\n\nWords: checked one by one on [frysker.nl](https://frysker.nl), the portal of the Fryske Akademy, except `tankewol`, which has no entry and comes from Common Voice and Wiktionary. The approximate pronunciation starts from the phonetics of that dictionary and of [Wiktionary](https://en.wiktionary.org/wiki/Category:West_Frisian_lemmas) (CC BY-SA 4.0). The grammar and the notes were written for the course.\n\nAudio: synthetic voice by Phat Do, University of Groningen ([Frysk-TTS](https://huggingface.co/spaces/phatdo/Frysk-TTS), MIT licence), trained with Common Voice.\n\nFlag: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Frisian_flag.svg), public domain, adjusted to 4:3. Cover and borders: drawn for the app, inspired by the [Wijnaldum fibula](https://www.friesmuseum.nl/en/collection/icons/fibula-from-wijnaldum), from around the year 600. The runes are the first ones of the Anglo-Frisian futhorc.\n=etiquetas\n\n## Hello and thank you\n- Hoe giet it? (Tatoeba [7841083](https://tatoeba.org/en/sentences/show/7841083), MarijnKp)\n- Goeie, ik bin Tsjitske (Common Voice)\n- Graach dien (Tatoeba [5174606](https://tatoeba.org/en/sentences/show/5174606), RobinvanderVliet)\n\n## The times of day\n- Goeie moarn (Tatoeba [6402545](https://tatoeba.org/en/sentences/show/6402545), Balamax)\n- Goemoarn allegear (Tatoeba [387590](https://tatoeba.org/en/sentences/show/387590), Dorenda)\n- Hoe is it mei dy? (Common Voice)\n- Goejûn, hoe is ’t mei jo? (Tatoeba [384974](https://tatoeba.org/en/sentences/show/384974), Dorenda)\n\n## I, you, he, she\n- Wa bisto? (Common Voice)\n- Wa is dêr? (Tatoeba [5176731](https://tatoeba.org/en/sentences/show/5176731), RobinvanderVliet)\n- Ik bin hjirre (Common Voice)\n- Hy is hiel aardich (Common Voice)\n\n## Where you are from\n- Wat is dyn namme? (Tatoeba [384970](https://tatoeba.org/en/sentences/show/384970), Dorenda)\n- Ik kom út Fryslân (Tatoeba [7841096](https://tatoeba.org/en/sentences/show/7841096), MarijnKp)\n- Ik lear Frysk (Tatoeba [8320296](https://tatoeba.org/en/sentences/show/8320296), MarijnKp)\n- Frysk is myn memmetaal (Tatoeba [6397742](https://tatoeba.org/en/sentences/show/6397742), RobinvanderVliet)\n\n## The family\n- Dat is myn broer (Common Voice)\n- Is hy dyn heit? (Common Voice)\n- Is dyn mem thús? (Tatoeba [2345896](https://tatoeba.org/en/sentences/show/2345896), everylanguage)\n- Mary is myn dochter (Tatoeba [8625142](https://tatoeba.org/en/sentences/show/8625142), MarijnKp)\n\n## People\n- Ik ha in freon (Tatoeba [8313473](https://tatoeba.org/en/sentences/show/8313473), MarijnKp)\n- Liuwe is myn freon (Common Voice)\n- Ik haw fjouwer bern (Tatoeba [9253992](https://tatoeba.org/en/sentences/show/9253992), MarijnKp)\n\n## Eating\n- Ik yt fisk (Tatoeba [11220370](https://tatoeba.org/en/sentences/show/11220370), emilitcha)\n- It is hiel lekker (Common Voice)\n- Dizze apel is swiet (Tatoeba [12397646](https://tatoeba.org/en/sentences/show/12397646), emilitcha)\n- Maria kocht bûter, brea en tsiis (Tatoeba [11220564](https://tatoeba.org/en/sentences/show/11220564), emilitcha)\n\n## Drinking\n- Ik ha toarst (Tatoeba [384939](https://tatoeba.org/en/sentences/show/384939), Dorenda)\n- Elkenien dronk kofje (Tatoeba [8320322](https://tatoeba.org/en/sentences/show/8320322), MarijnKp)\n- Meie wy noch in flesse wetter? (Common Voice)\n\n## Animals\n- Ik ha in hûn (Tatoeba [8313471](https://tatoeba.org/en/sentences/show/8313471), MarijnKp)\n- Dit is in hynder (Tatoeba [983674](https://tatoeba.org/en/sentences/show/983674), Arraroak)\n- It is in wyt skiep (Common Voice)\n- De kat is yn it hûs (Tatoeba [5179985](https://tatoeba.org/en/sentences/show/5179985), RobinvanderVliet)\n\n## More than one\n- Dreame hûnen? (Tatoeba [9769095](https://tatoeba.org/en/sentences/show/9769095), MarijnKp)\n- Katten ite mûzen (Tatoeba [11133199](https://tatoeba.org/en/sentences/show/11133199), emilitcha)\n- Hoefolle aaien? (Tatoeba [11224380](https://tatoeba.org/en/sentences/show/11224380), emilitcha)\n- Alle hûnen binne trou (Common Voice)\n\n## This and that\n- It boek is âld (Tatoeba [12397628](https://tatoeba.org/en/sentences/show/12397628), emilitcha)\n- Dat is net nij (Tatoeba [11136293](https://tatoeba.org/en/sentences/show/11136293), emilitcha)\n- It is te lyts (Common Voice)\n- Dit is fierste grut (Common Voice)\n\n## Pretty, ugly, cold, hot\n- Dat is moai (Common Voice)\n- Ik bin kâld (Common Voice)\n- Dizze keamer is kâld (Tatoeba [11215560](https://tatoeba.org/en/sentences/show/11215560), emilitcha)\n- Is dat wol goed? (Tatoeba [386477](https://tatoeba.org/en/sentences/show/386477), Dorenda)\n\n## Colours\n- Myn kat is swart-wyt (Tatoeba [11140448](https://tatoeba.org/en/sentences/show/11140448), emilitcha)\n- Ik ha griene eagen (Tatoeba [11140603](https://tatoeba.org/en/sentences/show/11140603), emilitcha)\n- Wêrom is de loft blau? (Tatoeba [11140526](https://tatoeba.org/en/sentences/show/11140526), emilitcha)\n\n## Numbers 1 to 5\n- Twa plus twa is fjouwer (Tatoeba [394883](https://tatoeba.org/en/sentences/show/394883), Dorenda)\n- Hast trije sekonden (Tatoeba [11220219](https://tatoeba.org/en/sentences/show/11220219), emilitcha)\n- It hûs hat fiif keamers (Common Voice)\n\n## Numbers 6 to 10\n- Hoe let is it? (Tatoeba [8314169](https://tatoeba.org/en/sentences/show/8314169), MarijnKp)\n- It is fiif foar achten (Common Voice)\n- It is tsien minuten rinnen (Common Voice)\n- Hoe âld bisto? (Tatoeba [7344924](https://tatoeba.org/en/sentences/show/7344924), \\N)\n\n## Places\n- Wêr is dyn skoalle? (Tatoeba [384948](https://tatoeba.org/en/sentences/show/384948), Dorenda)\n- Ik bin yn ’e hûs (Common Voice)\n- Wêr is it húske? (Tatoeba [384946](https://tatoeba.org/en/sentences/show/384946), Dorenda)\n- Hoe let is de winkel iepen? (Common Voice)\n\n## Things and transport\n- Ik lês in boek (Tatoeba [5174328](https://tatoeba.org/en/sentences/show/5174328), RobinvanderVliet)\n- Ik ha in auto (Tatoeba [8313470](https://tatoeba.org/en/sentences/show/8313470), MarijnKp)\n- Wêr is de trein? (Tatoeba [14098096](https://tatoeba.org/en/sentences/show/14098096), Lily_at_School)\n- Bisto mei de fyts? (Common Voice)\n\n## How you are feeling\n- Ik bin wurch (Tatoeba [384937](https://tatoeba.org/en/sentences/show/384937), Dorenda)\n- Ik ha no even gjin jild (Common Voice)\n- Tom leit siik yn bêd (Tatoeba [4451464](https://tatoeba.org/en/sentences/show/4451464), Will)\n\n## What the weather is like\n- Hoe is it waar hjoed? (Common Voice)\n- It reint yn Nederlân (Tatoeba [6201375](https://tatoeba.org/en/sentences/show/6201375), RobinvanderVliet)\n- It wurdt kâld (Common Voice)\n- It wie moai waar (Common Voice)\n\n## Yesterday, now, in summer\n- Hoe let is it no? (Tatoeba [8314172](https://tatoeba.org/en/sentences/show/8314172), MarijnKp)\n- It is hjoed tiisdei (Common Voice)\n- Ik wol moarn net wurkje (Tatoeba [11220385](https://tatoeba.org/en/sentences/show/11220385), emilitcha)\n\n## Sorry, I don't understand\n- It spyt my (Common Voice)\n- Ik begryp it net (Tatoeba [384961](https://tatoeba.org/en/sentences/show/384961), Dorenda)\n- Ik wit it net (Common Voice)\n- Kinne jo stadicher prate asjebleaft? (Tatoeba [387599](https://tatoeba.org/en/sentences/show/387599), Dorenda)\n- Prate jo Ingelsk? (Tatoeba [384957](https://tatoeba.org/en/sentences/show/384957), Dorenda)\n\n## Shopping and asking for help\n- Wat kostet it? (Tatoeba [384945](https://tatoeba.org/en/sentences/show/384945), Dorenda)\n- Dat is te djoer (Tatoeba [384944](https://tatoeba.org/en/sentences/show/384944), Dorenda)\n- Kinne jo my helpe? (Common Voice)\n- Oant sjen (Common Voice)\n\n## Monday to Friday\n- Do hast dyn jierdei op woansdei (Common Voice)\n- Wy geane út iten op freed (Tatoeba [11220322](https://tatoeba.org/en/sentences/show/11220322), emilitcha)\n- Ik gean ankom tongersdei fuort (Common Voice)\n- Wy ha der ferline wike west (Common Voice)\n\n## The weekend\n- Komst sneon by ús te iten? (Common Voice)\n- It is myn jierdei (Common Voice)\n- Ik kin sneon de hiele dei (Common Voice)\n- Ik ferhuze in moanne lyn (Tatoeba [12397630](https://tatoeba.org/en/sentences/show/12397630), emilitcha)\n\n## Clothes\n- Wêr is myn trui? (Common Voice)\n- Wat in moaie jurk (Common Voice)\n- Dizze broek is te grut (Common Voice)\n- Moat ik hjoed in jas oan? (Common Voice)\n\n## Everyday verbs\n- Ik wurkje hjir (Tatoeba [8301412](https://tatoeba.org/en/sentences/show/8301412), MarijnKp)\n- Ik gean op bêd (Common Voice)\n- Ik kin net sliepe (Tatoeba [11147039](https://tatoeba.org/en/sentences/show/11147039), emilitcha)\n- Wêr wennet Tom? (Tatoeba [11126956](https://tatoeba.org/en/sentences/show/11126956), emilitcha)\n\n## Can, want, have to\n- Mei ik jo wat freegje? (Common Voice)\n- Kin ik jo helpe? (Common Voice)\n- Wat moatst dwaan? (Tatoeba [11140493](https://tatoeba.org/en/sentences/show/11140493), emilitcha)\n- Wat kin ik sizze? (Common Voice)\n\n## Before: the past\n- De see wie kalm (Tatoeba [14098996](https://tatoeba.org/en/sentences/show/14098996), Lily_at_School)\n- Ik wie yn Hamburch (Tatoeba [8320294](https://tatoeba.org/en/sentences/show/8320294), MarijnKp)\n- Ik seach jimme suster earjuster (Tatoeba [11220521](https://tatoeba.org/en/sentences/show/11220521), emilitcha)\n- Wy hawwe aaien iten (Tatoeba [12397665](https://tatoeba.org/en/sentences/show/12397665), emilitcha)\n\n## Finding the way\n- Is it fier? (Common Voice)\n- Ik bin ûnderweis nei it stasjon (Common Voice)\n- Do giest de earste strjitte rjochts (Common Voice)\n- Giest by de tsjerke rjochtsôf (Common Voice)\n\n## At the table\n- Lekker ite (Common Voice)\n- Wat sil ik jûn ite? (Common Voice)\n- Sipels binne lekker (Tatoeba [13018213](https://tatoeba.org/en/sentences/show/13018213), Tom9358)\n- Hokker sop bestelle jimme? (Common Voice)\n\n## Inside the house\n- Wêr is de trep? (Common Voice)\n- Is de doar op slot? (Common Voice)\n- Geartsje sjongt faak yn ’e badkeamer (Common Voice)\n\n## How I feel\n- Wy fiele ús lokkich (Common Voice)\n- Ik fiel my fertrietlik (Common Voice)\n- Wêr docht it sear? (Common Voice)\n- De boer hat it drok (Common Voice)\n"}

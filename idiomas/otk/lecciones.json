@@ -1,0 +1,515 @@
+{"niveles":[
+["A0","El libro de los augurios","Decir si algo es bueno o malo, preguntar, la familia, los rebaños, los colores, contar y el cielo de la estepa.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]],
+["A1","Las piedras del Orjón","Khaganes, batallas, viajes y augurios enteros, hasta leer el adiós de un khagan a su hermano.",[20,21,22,23,24,25,26,27]]],
+
+"lecciones":[
+{"n":"Bueno y malo",
+"w":[
+["𐰓𐰏𐰇","edgü","bueno","","","edgü"],
+["𐰖𐰉𐰞𐰴","yablak","malo","","","yablak"],
+["𐰆𐰞","ol","es/eso","","","ol"],
+["𐰉𐰺","bar","hay","","","bar"],
+["𐰖𐰸","yok","no hay","","","yok"],
+["𐰨𐰀","ança","así","","","ancha"]],
+"f":[
+["𐰋𐰃𐰠𐰃𐰭","biliŋ","sabed/sabe","","","biling"],
+["𐰪𐰃𐰍","añıg","muy","","","añïg"]],
+"p":[
+["𐰓𐰏𐰇 𐰆𐰞","edgü ol","Es bueno",[],"edgü ol"],
+["𐰖𐰉𐰞𐰴 𐰆𐰞","yablak ol","Es malo",[],"yablak ol"],
+["𐰨𐰀 𐰋𐰃𐰠𐰃𐰭","ança biliŋ","Sabedlo así",[],"ancha biling"],
+["𐰪𐰃𐰍 𐰓𐰏𐰇 𐰆𐰞","añıg edgü ol","Es muy bueno",[],"añïg edgü ol"]],
+"g":["Cómo están las lecciones","El turco antiguo es la lengua túrquica más antigua que se conoce, pariente mayor del turco, el uigur y el kazajo. Aquí va en su propia letra, la köktürk, que se escribe de derecha a izquierda. En las piedras, dos puntos separan las palabras; aquí van con espacios. Debajo tienes la transcripción y, en «Se lee», cómo suena: sh es la del inglés; ng, la n de «tango»; ï, una i dicha muy atrás; ö y ü, como en alemán. No nos ha llegado ningún «hola» seguro. Estas frases son del «Irk Bitig», el libro de los augurios, del siglo IX: cada augurio acaba así, «sabedlo así: es bueno» o «es malo».",[]]},
+
+{"n":"Preguntas",
+"w":[
+["𐰚𐰢","kem","quién","","","kem"],
+["𐰤𐰀","ne","qué","","","ne"],
+["𐰴𐰣𐰃","kanı","dónde está","","","kanï"],
+["𐰤𐰲𐰜","neçük","cómo","","","nechük"],
+["𐰤𐰠𐰜","nelük","por qué","","","nelük"],
+["𐰴𐰣𐰨𐰀","kança","adónde","","","kancha"]],
+"f":[
+["𐰖𐰆𐰺𐰃𐰖𐰃𐰣","yorıyın","voy a andar/andaré","","","yorïyïn"],
+["𐰉𐰺𐰃𐰺","barır","voy/va","","","barïr"],
+["𐰢𐰤","men","yo","","","men"]],
+"p":[
+["𐰤𐰲𐰜 𐰖𐰆𐰺𐰃𐰖𐰃𐰣","neçük yorıyın","¿Cómo voy a andar?",[],"nechük yorïyïn"],
+["𐰴𐰣𐰨𐰀 𐰉𐰺𐰃𐰺 𐰢𐰤","kança barır men","¿Adónde voy yo?",[],"kancha barïr men"]],
+"g":["Casi todas con k o con n","Muchas siguen vivas: en turco actual, kim es quién; ne, qué; hani, dónde está. No había signos de interrogación. La primera frase la dice una cría de ciervo que se ha quedado sin hierba y sin agua; la segunda, una mujer que se ha ido de casa y se arrepiente.",[0,1]]},
+
+{"n":"Yo, tú, nosotros",
+"w":[
+["𐰋𐰤","ben","yo, en las estelas","","En el «Irk Bitig» se dice men.","ben"],
+["𐰾𐰤","sen","tú","","","sen"],
+["𐰋𐰃𐰕","biz","nosotros/nosotras","","","biz"],
+["𐰾𐰃𐰕","siz","vosotros/usted","","","siz"],
+["𐰇𐰕𐰢","özüm","yo mismo","","","özüm"],
+["𐰉𐰆","bu","este/esta","","","bu"]],
+"f":[
+["𐰉𐰺𐰽","bars","tigre","","","bars"],
+["𐰞𐰯","alp","valiente","","","alp"],
+["𐰦𐰍","antag","así de","","","antag"]],
+"p":[
+["𐰉𐰺𐰽 𐰢𐰤","bars men","Yo soy un tigre",[],"bars men"],
+["𐰦𐰍 𐰞𐰯 𐰢𐰤","antag alp men","Yo soy así de valiente",[],"antag alp men"]],
+"g":["Yo soy, sin verbo","Para decir «soy» basta con poner yo detrás: bars men, «tigre yo». Así hablan los animales en el «Irk Bitig». Este tigre bosteza entre las cañas y presume de su valor.",[0,1]]},
+
+{"n":"Cómo estás",
+"w":[
+["𐰴𐰆𐱃𐰞𐰆𐰍","kutlug","afortunado","","","kutlug"],
+["𐱅𐰇𐰚𐰠","tükel","entero/completo","","","tükel"],
+["𐰚𐰇𐰲𐰠𐰇𐰏","küçlüg","fuerte","","","küchlüg"],
+["𐰢𐰭𐰃𐰠𐰃𐰏","meŋilig","feliz","","","menguilig"],
+["𐰼𐰓𐰢𐰠𐰃𐰏","erdemlig","virtuoso/hábil","","","erdemlig"],
+["𐰀𐰲","aç","hambriento","","","ach"]],
+"f":[
+["𐰉𐰆𐰞𐰢𐰃𐰾","bolmiş","quedó/se hizo","","","bolmish"]],
+"p":[
+["𐰦𐰍 𐰚𐰇𐰲𐰠𐰇𐰏 𐰢𐰤","antag küçlüg men","Yo soy así de fuerte",[],"antag küchlüg men"],
+["𐰢𐰭𐰃𐰠𐰃𐰏 𐰢𐰤","meŋilig men","Yo soy feliz",[],"menguilig men"],
+["𐰼𐰓𐰢𐰠𐰃𐰏 𐰢𐰤","erdemlig men","Yo soy virtuoso",[],"erdemlig men"],
+["𐱅𐰇𐰚𐰠 𐰉𐰆𐰞𐰢𐰃𐰾","tükel bolmiş","Quedó entero",[],"tükel bolmish"]],
+"g":["Con y sin","El final -lig o -lüg quiere decir «que tiene»: küç, fuerza; küçlüg, fuerte. Lo contrario es -siz o -suz: ot, hierba; otsuz, sin hierba. El que quedó entero, sano y salvo, es un rico al que se le escapó una oveja y se topó con el lobo.",[0,3]]},
+
+{"n":"Palabra y pueblo",
+"w":[
+["𐱃","at","caballo/nombre","","Las dos cosas se escriben igual.","at"],
+["𐰽𐰉","sab","palabra","","","sab"],
+["𐰋𐰃𐱅𐰏","bitig","escrito/libro","","","bitig"],
+["𐱅𐰇𐰼𐰜","türk","turco","","","türk"],
+["𐰉𐰆𐰑𐰣","bodun","pueblo","","","bodun"],
+["𐱅𐰇𐰼𐰇","törü","ley/costumbre","","","törü"]],
+"f":[
+["𐰾𐰇𐰔","söz","dicho","","","söz"],
+["𐰠𐱅𐰃","elti","trayendo","","","elti"],
+["𐰚𐰠𐰃𐰼","kelir","viene","","","kelir"]],
+"p":[
+["𐰓𐰏𐰇 𐰾𐰇𐰔 𐰽𐰉 𐰠𐱅𐰃 𐰚𐰠𐰃𐰼","edgü söz sab elti kelir","Viene trayendo buen dicho y palabra",[],"edgü söz sab elti kelir"],
+["𐱅𐰇𐰼𐰜 𐰉𐰆𐰑𐰣","türk bodun","El pueblo turco",[],"türk bodun"]],
+"g":["Los köktürk","Türk aparece aquí por primera vez en una escritura propia. Las estelas del Orjón, en Mongolia, son del siglo VIII: en ellas hablan al pueblo Bilge Kagan, su hermano Kül Tegin y el consejero Tonyukuk.",[1]]},
+
+{"n":"La familia",
+"w":[
+["𐰇𐰏","ög","madre","","","ög"],
+["𐰴𐰭","kaŋ","padre","","","kang"],
+["𐰆𐰍𐰞𐰃","oglı","su hijo","","","oglï"],
+["𐰶𐰃𐰕","kız","hija/chica","","","kïz"],
+["𐰃𐰤𐰢","inim","mi hermano menor","","","inim"],
+["𐰲𐰃𐰢","eçim","mi hermano mayor/mi tío","","","echim"]],
+"f":[
+["𐰇𐰏𐰃","ögi","su madre","","","ögui"],
+["𐰴𐰭𐰃","kaŋi","su padre","","","kangui"],
+["𐰇𐰏𐰃𐰼𐰼","ögirer","se alegra","","","öguirer"],
+["𐰾𐰋𐰃𐰤𐰇𐰼","sebinür","se pone contento","","","sebinür"],
+["𐰚𐰃𐰘𐰃𐰚","kiyik","ciervo/caza","","","kiyik"]],
+"p":[
+["𐰇𐰏𐰃 𐰴𐰭𐰃 𐰇𐰏𐰃𐰼𐰼 𐰾𐰋𐰃𐰤𐰇𐰼","ögi kaŋi ögirer sebinür","Su madre, su padre se alegra, se pone contento",[],"ögui kangui öguirer sebinür"],
+["𐰚𐰃𐰘𐰃𐰚 𐰆𐰍𐰞𐰃 𐰢𐰤","kiyik oglı men","Yo soy hijo de ciervo",[],"kiyik oglï men"]],
+"g":["Mi, tu, su","El dueño va pegado al final: kaŋ, padre; kaŋım, mi padre; kaŋı, su padre. Son los mismos finales que en el turco de hoy. La primera frase es de un guerrero perdido al que un cisne lleva volando hasta sus padres.",[0]]},
+
+{"n":"La gente",
+"w":[
+["𐰼","er","hombre","","","er"],
+["𐰚𐰃𐰾𐰃","kişi","persona","","","kishi"],
+["𐰉𐰖","bay","rico","","","bay"],
+["𐰲𐰃𐰍𐰪","çıgañ","pobre","","","chïgañ"],
+["𐰴𐰆𐰞","kul","esclavo","","","kul"],
+["𐰴𐰆𐰺𐱃𐰍𐰀","kurtga","anciana","","","kurtga"]],
+"f":[
+["𐰴𐰆𐰺𐰴𐰢𐰃𐰾","korkmiş","se asustó","","","korkmish"],
+["𐰉𐰺𐰢𐰃𐰾","barmiş","fue/se fue","","","barmish"],
+["𐰉𐰴𐰀","abka","de caza","","","abka"]],
+"p":[
+["𐰚𐰃𐰾𐰃 𐰴𐰆𐰺𐰴𐰢𐰃𐰾","kişi korkmiş","La persona se asustó",[],"kishi korkmish"],
+["𐰼 𐰉𐰴𐰀 𐰉𐰺𐰢𐰃𐰾","er abka barmiş","Un hombre fue de caza",[],"er abka barmish"]],
+"g":["Dicen que","El final -miş cuenta algo que uno no ha visto, que ha oído o que pasa en un cuento: barmiş, «dicen que fue». El turco actual lo usa exactamente igual. Con -dı o -tı, en cambio, uno responde de lo que dice.",[0,1]]},
+
+{"n":"Comer y beber",
+"w":[
+["𐱁","aş","comida","","","ash"],
+["𐰽𐰆𐰉","sub","agua","","","sub"],
+["𐱇","ot","hierba/fuego","","","ot"],
+["𐱃𐰺𐰃𐰍","tarıg","mijo/cereal","","","tarïg"],
+["𐰃𐰓𐰃𐰾","idiş","vasija","","","idish"],
+["𐰖𐰴","ayak","copa","","","ayak"]],
+"f":[
+["𐰋𐰃𐰾𐰓𐰃","bişdi","maduró","","","bishdi"],
+["𐰖𐰽","yaş","fresca/joven","","","yash"],
+["𐰇𐰤𐰓𐰃","ündi","brotó","","","ündi"],
+["𐰃𐰲𐰃𐰯𐰤","içipen","bebiendo","","","ichipen"]],
+"p":[
+["𐱃𐰺𐰃𐰍 𐰋𐰃𐰾𐰓𐰃","tarıg bişdi","El mijo maduró",[],"tarïg bishdi"],
+["𐰖𐰽 𐱇 𐰇𐰤𐰓𐰃","yaş ot ündi","Brotó hierba fresca",[],"yash ot ündi"],
+["𐰽𐰆𐰉 𐰃𐰲𐰃𐰯𐰤","sub içipen","Bebiendo agua",[],"sub ichipen"]],
+"g":["La buena lluvia","Las dos primeras frases son de un augurio feliz: pasa una nube, llueve sobre el pueblo, madura el cereal, brota la hierba y les va bien a los rebaños y a la gente. Para una familia nómada, no se podía pedir más.",[0,1]]},
+
+{"n":"Los rebaños",
+"w":[
+["𐰸𐰆𐰪","koyn","oveja","","","koyn"],
+["𐱅𐰋𐰀","tebe","camello","","","tebe"],
+["𐰃𐰤𐰏𐰚","ingek","vaca","","","inguek"],
+["𐰇𐰚𐰇𐰔","öküz","buey","","","öküz"],
+["𐰴𐰆𐰞𐰆𐰣","kulun","potro","","","kulun"],
+["𐰉𐰆𐰔𐰍𐰆","buzagu","ternero","","","buzagu"]],
+"f":[
+["𐰾𐰢𐰃𐰔","semiz","gordo","","","semiz"],
+["𐱅𐰃𐱅𐰃𐰏𐰚𐰀","titigke","en el barro","","","titigke"],
+["𐱅𐰇𐰾𐰢𐰃𐰾","tüşmiş","cayó","","","tüshmish"]],
+"p":[
+["𐱅𐰋𐰀 𐱅𐰃𐱅𐰃𐰏𐰚𐰀 𐱅𐰇𐰾𐰢𐰃𐰾","tebe titigke tüşmiş","El camello cayó en el barro",[],"tebe titigke tüshmish"],
+["𐰾𐰢𐰃𐰔 𐱃","semiz at","Un caballo gordo",[],"semiz at"]],
+"g":["Riqueza con patas","La fortuna de una familia eran sus rebaños: caballos, ovejas, camellos y vacas. En el «Irk Bitig», que nazca una cría es siempre buena señal, y que un animal se atasque o se canse, mala. Al camello caído en el barro se lo come un zorro.",[0]]},
+
+{"n":"Los animales salvajes",
+"w":[
+["𐰋𐰇𐰼𐰃","böri","lobo","","El antepasado de los köktürk: una loba amamantó al primero.","böri"],
+["𐱃𐰆𐰍𐰣","togan","halcón","","","togan"],
+["𐰴𐰆𐰽","kuş","pájaro","","","kush"],
+["𐱅𐰃𐰠𐰚𐰇","tilkü","zorro","","","tilkü"],
+["𐱃𐰉𐰽𐰍𐰣","tabışgan","liebre","","","tabïshgan"],
+["𐰖𐰃𐰞𐰣","yılan","serpiente","","","yïlan"]],
+"f":[
+["𐰾𐰇𐰾𐰃","süsi","su ejército","","","süsi"],
+["𐱅𐰏","teg","como","","","teg"],
+["𐰼𐰢𐰃𐰾","ermiş","era","","","ermish"],
+["𐰖𐰍𐰃𐰾𐰃","yagısı","su enemigo","","","yagïsï"]],
+"p":[
+["𐱃𐰆𐰍𐰣 𐰴𐰆𐰽 𐰢𐰤","togan kuş men","Yo soy un pájaro halcón",[],"togan kush men"],
+["𐰾𐰇𐰾𐰃 𐰋𐰇𐰼𐰃 𐱅𐰏 𐰼𐰢𐰃𐰾","süsi böri teg ermiş","Su ejército era como un lobo",[],"süsi böri teg ermish"],
+["𐰖𐰍𐰃𐰾𐰃 𐰸𐰆𐰪 𐱅𐰏 𐰼𐰢𐰃𐰾","yagısı koyn teg ermiş","Su enemigo era como una oveja",[],"yagïsï koyn teg ermish"]],
+"g":["El lobo de los khaganes","Contaban los chinos que los köktürk descendían de un niño y de una loba, y que sus khaganes llevaban en el estandarte una cabeza de lobo de oro. Es el que ves en la portada, y de ahí viene el lobo de la bandera, que es moderna. En la estela de Kül Tegin, Bilge Kagan compara el ejército de su padre con lobos, y a sus enemigos, con ovejas.",[1,2]]},
+
+{"n":"Los colores",
+"w":[
+["𐰀𐰴","ak","blanco","","","ak"],
+["𐰴𐰺𐰀","kara","negro","","","kara"],
+["𐰴𐰃𐰔𐰃𐰞","kızıl","rojo","","","kïzïl"],
+["𐰚𐰇𐰚","kök","azul/celeste","","","kök"],
+["𐰖𐰽𐰞","yaşıl","verde","","","yashïl"],
+["𐰽𐰺𐰍","sarıg","amarillo","","","sarïg"]],
+"f":[
+["𐰴𐰖𐰀","kaya","roca","","","kaya"],
+["𐰖𐰖𐰞𐰍𐰢","yaylagım","mi pasto de verano","","","yaylagïm"],
+["𐰴𐰃𐰽𐰞𐰍𐰢","kışlagım","mi pasto de invierno","","","kïshlagïm"]],
+"p":[
+["𐰖𐰽𐰞 𐰴𐰖𐰀 𐰖𐰖𐰞𐰍𐰢","yaşıl kaya yaylagım","La roca verde, mi pasto de verano",[],"yashïl kaya yaylagïm"],
+["𐰴𐰃𐰔𐰃𐰞 𐰴𐰖𐰀 𐰴𐰃𐰽𐰞𐰍𐰢 𐰆𐰞","kızıl kaya kışlagım ol","La roca roja es mi pasto de invierno",[],"kïzïl kaya kïshlagïm ol"],
+["𐰴𐰺𐰀 𐰴𐰆𐰽","kara kuş","Pájaro negro (el águila)",[],"kara kush"]],
+"g":["Turcos azules","Kök es el azul y también el cielo. Köktürk se suele traducir como «turcos celestes». Quien habla en las dos primeras frases es un águila: como los nómadas, pasa el verano en un sitio y el invierno en otro.",[0,1]]},
+
+{"n":"Contar",
+"w":[
+["𐰋𐰃𐰼","bir","uno","","","bir"],
+["𐰚𐰃","eki","dos","","","eki"],
+["𐰇𐰲","üç","tres","","","üch"],
+["𐱅𐰇𐰼𐱅","tört","cuatro","","","tört"],
+["𐰋𐰃𐰾","biş","cinco","","","bish"],
+["𐰞𐱃𐰃","altı","seis","","","altï"]],
+"f":[
+["𐰉𐰆𐰞𐰭","bolıŋ","rincones","","","bolïng"],
+["𐰴𐰆𐰯","kop","todos","","","kop"],
+["𐰖𐰍𐰃","yagı","enemigo","","","yagï"],
+["𐰇𐰚𐰇𐰔𐰇𐰏","öküzüg","buey (complemento directo)","","","öküzüg"],
+["𐰉𐰆𐰴𐰺𐰽𐰃𐰴𐰀","bukursıka","al arado","","","bukursïka"],
+["𐰚𐰇𐰠𐰢𐰾","kölmiş","unció","","","kölmish"]],
+"p":[
+["𐱅𐰇𐰼𐱅 𐰉𐰆𐰞𐰭 𐰴𐰆𐰯 𐰖𐰍𐰃 𐰼𐰢𐰃𐰾","tört bolıŋ kop yagı ermiş","Los cuatro rincones, todos, eran enemigo",[],"tört bolïng kop yagï ermish"],
+["𐰚𐰃 𐰇𐰚𐰇𐰔𐰇𐰏 𐰋𐰃𐰼 𐰉𐰆𐰴𐰺𐰽𐰃𐰴𐰀 𐰚𐰇𐰠𐰢𐰾","eki öküzüg bir bukursıka kölmiş","Unció dos bueyes a un arado",[],"eki öküzüg bir bukursïka kölmish"]],
+"g":["Los cuatro rincones","El mundo tenía cuatro lados y en el centro estaba el pueblo turco. La frase es del principio de la estela, cuando los primeros khaganes tuvieron que pelear con todos sus vecinos. Tras un número no hace falta el plural: «dos buey». El augurio es malo, porque los bueyes se quedan atascados.",[0]]},
+
+{"n":"Contar más",
+"w":[
+["𐰘𐱅𐰃","yeti","siete","","","yeti"],
+["𐰾𐰚𐰔","sekiz","ocho","","","sekiz"],
+["𐱃𐰸𐰆𐰕","tokuz","nueve","","","tokuz"],
+["𐰆𐰣","on","diez","","","on"],
+["𐰘𐰇𐰔","yüz","cien","","","yüz"],
+["𐰢𐰃𐰭","miŋ","mil","","","ming"]],
+"f":[
+["𐱃𐰉𐰞𐰴𐰆","tabılku","arbusto","","","tabïlku"],
+["𐰉𐰆𐰞𐱃𐰃","boltı","se hizo/hubo","","","boltï"],
+["𐱅𐰇𐰢𐰤","tümen","diez mil","","","tümen"]],
+"p":[
+["𐰋𐰃𐰼 𐱃𐰉𐰞𐰴𐰆 𐰘𐰇𐰔 𐰉𐰆𐰞𐱃𐰃","bir tabılku yüz boltı","Un arbusto se hizo cien",[],"bir tabïlku yüz boltï"],
+["𐰘𐰇𐰔 𐱃𐰉𐰞𐰴𐰆 𐰢𐰃𐰭 𐰉𐰆𐰞𐱃𐰃","yüz tabılku miŋ boltı","Cien arbustos se hicieron mil",[],"yüz tabïlku ming boltï"],
+["𐰢𐰃𐰭 𐱃𐰉𐰞𐰴𐰆 𐱅𐰇𐰢𐰤 𐰉𐰆𐰞𐱃𐰃","miŋ tabılku tümen boltı","Mil arbustos se hicieron diez mil",[],"ming tabïlku tümen boltï"]],
+"g":["De uno a diez mil","Es un augurio completo, y muy bueno: promete provecho. Tümen, diez mil, era también la unidad más grande del ejército de las estepas. Los mongoles la siguieron usando, y de ahí nos ha llegado el nombre «tumen».",[0,1,2]]},
+
+{"n":"La tierra",
+"w":[
+["𐰘𐰃𐰼","yir","tierra","","","yir"],
+["𐱃𐰍","tag","montaña","","","tag"],
+["𐰘𐰃𐱁","yış","bosque de montaña","","","yïsh"],
+["𐰃𐰍𐰲","ıgaç","árbol/madera","","","ïgach"],
+["𐰚𐰇𐰠","köl","lago","","","köl"],
+["𐰇𐰏𐰕","ögüz","río","","","ögüz"]],
+"f":[
+["𐰇𐰔𐰀","üze","arriba/sobre","","","üze"],
+["𐱅𐰭𐰼𐰃","teŋri","cielo/Dios","","","tengri"],
+["𐰽𐰺𐰀","asra","abajo","","","asra"],
+["𐰖𐰍𐰕","yagız","parda","","","yagïz"]],
+"p":[
+["𐰇𐰔𐰀 𐰚𐰇𐰚 𐱅𐰭𐰼𐰃","üze kök teŋri","Arriba, el cielo azul",[],"üze kök tengri"],
+["𐰽𐰺𐰀 𐰖𐰍𐰕 𐰘𐰃𐰼","asra yagız yir","Abajo, la tierra parda",[],"asra yagïz yir"]],
+"g":["El principio del mundo","Así empieza la historia en la estela de Kül Tegin: «Cuando arriba se hizo el cielo azul y abajo la tierra parda, entre los dos fueron hechos los hijos del hombre. Y sobre los hijos del hombre se sentaron mis antepasados, Bumin Kagan e Istemi Kagan».",[0,1]]},
+
+{"n":"El tiempo que hace",
+"w":[
+["𐰚𐰇𐰤","kün","sol/día","","","kün"],
+["𐰉𐰆𐰞𐰃𐱃","bulıt","nube","","","bulït"],
+["𐱃𐰆𐰢𐰣","tuman","niebla","","","tuman"],
+["𐱃𐰆𐰔","toz","polvo","","","toz"],
+["𐰖𐰺𐰸","yaruk","luz","","","yaruk"],
+["𐱃𐰭","taŋ","alba","","","tang"]],
+"f":[
+["𐱃𐰆𐰺𐰑𐰃","turdı","se levantó","","","turdï"],
+["𐰖𐰆𐰺𐰃𐰑𐰃","yorıdı","anduvo/pasó","","","yorïdï"],
+["𐰉𐰆𐰔","boz","gris","","","boz"]],
+"p":[
+["𐰇𐰔𐰀 𐱃𐰆𐰢𐰣 𐱃𐰆𐰺𐰑𐰃","üze tuman turdı","Arriba se levantó la niebla",[],"üze tuman turdï"],
+["𐰽𐰺𐰀 𐱃𐰆𐰔 𐱃𐰆𐰺𐰑𐰃","asra toz turdı","Abajo se levantó el polvo",[],"asra toz turdï"],
+["𐰉𐰆𐰔 𐰉𐰆𐰞𐰃𐱃 𐰖𐰆𐰺𐰃𐰑𐰃","boz bulıt yorıdı","Pasó una nube gris",[],"boz bulït yorïdï"],
+["𐰴𐰺𐰀 𐰉𐰆𐰞𐰃𐱃 𐰖𐰆𐰺𐰃𐰑𐰃","kara bulıt yorıdı","Pasó una nube negra",[],"kara bulït yorïdï"]],
+"g":["Arriba y abajo","A los augurios y a las estelas les gusta decir las cosas de dos en dos: arriba y abajo, gris y negro, de día y de noche. Con la niebla y el polvo se pierden las crías de los pájaros, las de los ciervos y los hijos de la gente; al tercer año, por gracia del cielo, se encuentran todos sanos.",[0,1]]},
+
+{"n":"Cuándo",
+"w":[
+["𐱅𐰇𐰤","tün","noche","","","tün"],
+["𐰚𐰇𐰤𐱅𐰕","küntüz","de día","","","küntüz"],
+["𐰖𐰺𐰣","yarın","por la mañana","","","yarïn"],
+["𐰚𐰃𐰲𐰀","kiçe","por la tarde","","","kiche"],
+["𐰢𐱃𐰃","amtı","ahora","","","amtï"],
+["𐰖𐰃𐰞","yıl","año","","","yïl"]],
+"f":[
+["𐰆𐰑𐰢𐰑𐰢","udımadım","no dormí","","","udïmadïm"],
+["𐰆𐰞𐰺𐰢𐰑𐰢","olurmadım","no me senté","","","olurmadïm"]],
+"p":[
+["𐱅𐰇𐰤 𐰆𐰑𐰢𐰑𐰢","tün udımadım","De noche no dormí",[],"tün udïmadïm"],
+["𐰚𐰇𐰤𐱅𐰕 𐰆𐰞𐰺𐰢𐰑𐰢","küntüz olurmadım","De día no me senté",[],"küntüz olurmadïm"]],
+"g":["El trabajo de un khagan","«Por el pueblo turco, de noche no dormí y de día no me senté»: así resume Bilge Kagan sus primeros años en el trono, cuando el pueblo no tenía ni comida ni ropa.",[0,1]]},
+
+{"n":"El campamento",
+"w":[
+["𐰋","eb","tienda/casa","","La tienda de fieltro, la yurta.","eb"],
+["𐰆𐰺𐰑𐰆","ordu","campamento real","","De aquí viene «horda».","ordu"],
+["𐰖𐰆𐰺𐱃","yurt","sitio donde se acampa","","En turco actual, patria.","yurt"],
+["𐰇𐰼𐰏𐰃𐰤","örgin","trono","","","örguin"],
+["𐰚𐰃𐰓𐰔","kidiz","fieltro","","Lana prensada: con ella se cubren las tiendas.","kidiz"],
+["𐰉𐰺𐰴","bark","santuario","","El edificio que se levantaba junto a la estela.","bark"]],
+"f":[
+["𐰆𐰞𐰆𐰍","ulug","grande","","","ulug"],
+["𐰇𐰼𐱅𐰤𐰢𐰃𐰾","örtenmiş","se quemó","","","örtenmish"],
+["𐰖𐰯𐰢𐰃𐰾","yapmiş","hizo","","","yapmish"]],
+"p":[
+["𐰆𐰞𐰆𐰍 𐰋 𐰇𐰼𐱅𐰤𐰢𐰃𐰾","ulug eb örtenmiş","Una tienda grande se quemó",[],"ulug eb örtenmish"],
+["𐰆𐰺𐰑𐰆 𐰖𐰯𐰢𐰃𐰾","ordu yapmiş","Hizo un campamento real",[],"ordu yapmish"]],
+"g":["De ordu a horda","El campamento del khagan se llamaba ordu. En turco actual es «ejército»; en el nombre del urdu, la lengua del campamento; y en español, a través del ruso y el polaco, dio horda.",[1]]},
+
+{"n":"El cuerpo",
+"w":[
+["𐰉𐰽𐰢","başım","mi cabeza","","","bashïm"],
+["𐰚𐰇𐰕𐰢","közüm","mi ojo/mis ojos","","","közüm"],
+["𐰍𐰔𐰃","agzı","su boca","","","agzï"],
+["𐰴𐰺𐰣𐰃","karnı","su vientre","","","karnï"],
+["𐰠𐰏","elig","mano","","","elig"],
+["𐰚𐰇𐰭𐰠","köŋül","corazón/ánimo","","","köngül"]],
+"f":[
+["𐰚𐰇𐰼𐰼","körür","que ve","","","körür"],
+["𐰚𐰇𐰼𐰢𐰕","körmez","que no ve","","","körmez"],
+["𐰴𐱃𐰍","katıg","duro/dura","","","katïg"]],
+"p":[
+["𐰚𐰇𐰼𐰼 𐰚𐰇𐰕𐰢 𐰚𐰇𐰼𐰢𐰕 𐱅𐰏","körür közüm körmez teg","Mis ojos que ven, como que no ven",[],"körür közüm körmez teg"],
+["𐰍𐰔𐰃 𐰴𐱃𐰍 𐰉𐰆𐰞𐱃𐰃","agzı katıg boltı","Su boca se hizo dura",[],"agzï katïg boltï"]],
+"g":["Mis ojos que ven","La primera frase es de las más conmovedoras de las estelas. Ha muerto Kül Tegin, y su hermano dice: «Mis ojos, que ven, fue como si no vieran; mi saber, que sabe, como si no supiera». La segunda es del caballo gordo: tira tanto que el dueño no lo puede sujetar.",[0]]},
+
+{"n":"Saber y oír",
+"w":[
+["𐰋𐰃𐰠𐰏","bilig","saber/conocimiento","","","bilig"],
+["𐰋𐰃𐰠𐰏𐰀","bilge","sabio","","","bilgue"],
+["𐰃𐰺𐰴","ırk","augurio","","","ïrk"],
+["𐰚𐰇𐰾𐰃","küsi","su fama","","","küsi"],
+["𐰃𐰏𐰓","igid","mentira","","","iguid"],
+["𐰖𐰑𐰃","aydı","habló/dijo","","","aydï"]],
+"f":[
+["𐰾𐰃𐰓𐱅𐰃","eşidti","oyó","","","eshidti"],
+["𐰋𐰃𐰠𐱅𐰃","bilti","supo","","","bilti"],
+["𐰋𐰃𐰠𐰏𐰢","biligim","mi saber","","","biliguim"],
+["𐰋𐰃𐰠𐰢𐰕","bilmez","que no sabe","","","bilmez"],
+["𐰉𐰆𐰡𐰃","boldı","se volvió/se hizo","","","boldï"]],
+"p":[
+["𐰇𐰔𐰀 𐱅𐰭𐰼𐰃 𐰾𐰃𐰓𐱅𐰃","üze teŋri eşidti","Arriba, el cielo oyó",[],"üze tengri eshidti"],
+["𐰽𐰺𐰀 𐰚𐰃𐰾𐰃 𐰋𐰃𐰠𐱅𐰃","asra kişi bilti","Abajo, la persona supo",[],"asra kishi bilti"],
+["𐰋𐰃𐰠𐰏𐰢 𐰋𐰃𐰠𐰢𐰕 𐱅𐰏 𐰉𐰆𐰡𐰃","biligim bilmez teg boldı","Mi saber se volvió como que no sabe",[],"biliguim bilmez teg boldï"]],
+"g":["El cielo oye","En el augurio, el esclavo habla a su señor y el cuervo reza al cielo, y los dos son escuchados. Bilge es «sabio», y era también un título: Bilge Kagan, el khagan sabio.",[0,1]]},
+
+{"n":"Las riquezas",
+"w":[
+["𐰞𐱃𐰆𐰣","altun","oro","","","altun"],
+["𐰚𐰇𐰢𐱁","kümüş","plata","","","kümüsh"],
+["𐰸𐰆𐱃𐰖","kutay","seda","","","kutay"],
+["𐰍𐰃","agı","tesoro","","","agï"],
+["𐰕","az","poco","","","az"],
+["𐰇𐰚𐱁","öküş","mucho","","","öküsh"]],
+"f":[
+["𐰋𐰃𐰼𐰇𐰼","birür","da/dan","","","birür"],
+["𐰉𐰆𐰑𐰣𐰍","bodunug","al pueblo","","","bodunug"],
+["𐰴𐰃𐰞𐱃𐰢","kıltım","hice","","","kïltïm"]],
+"p":[
+["𐰞𐱃𐰆𐰣 𐰚𐰇𐰢𐱁","altun kümüş","Oro y plata",[],"altun kümüsh"],
+["𐰨𐰀 𐰋𐰃𐰼𐰇𐰼","ança birür","Así dan",[],"ancha birür"],
+["𐰕 𐰉𐰆𐰑𐰣𐰍 𐰇𐰚𐱁 𐰴𐰃𐰞𐱃𐰢","az bodunug öküş kıltım","Al pueblo, poco, lo hice mucho",[],"az bodunug öküsh kïltïm"]],
+"g":["Palabras dulces","En su estela, Bilge Kagan avisa a su gente contra la corte china: da oro, plata y seda sin medida; sus palabras son dulces y sus regalos, blandos. Con ellos atrae a los pueblos lejanos, y al que se acerca demasiado le va mal.",[0,1]]},
+
+{"n":"El cielo y la suerte",
+"w":[
+["𐰸𐰆𐱃","kut","fortuna/gracia","","","kut"],
+["𐰆𐰢𐰖","umay","Umay","","La diosa que protege a las madres y a los niños.","umay"],
+["𐰃𐰑𐰸","ıduk","sagrado","","","ïduk"],
+["𐰖𐰆𐰞","yol","camino","","","yol"],
+["𐰇𐰓","öd","tiempo/momento","","","öd"],
+["𐰇𐰠𐰢","ölüm","muerte","","","ölüm"]],
+"f":[
+["𐰀𐰞𐰀","ala","de varios colores","","","ala"],
+["𐱃𐰞𐰍","atlıg","de caballo/con caballo","","","atlïg"],
+["𐰴𐰆𐰞𐰢𐰃𐰾","kolmiş","pidió","","","kolmish"],
+["𐰋𐰃𐰼𐰢𐰃𐰾","birmiş","dio","","","birmish"]],
+"p":[
+["𐰀𐰞𐰀 𐱃𐰞𐰍 𐰖𐰆𐰞 𐱅𐰭𐰼𐰃 𐰢𐰤","ala atlıg yol teŋri men","Yo soy el dios del camino, con caballo de varios colores",[],"ala atlïg yol tengri men"],
+["𐰸𐰆𐱃 𐰴𐰆𐰞𐰢𐰃𐰾","kut kolmiş","Pidió fortuna",[],"kut kolmish"],
+["𐰸𐰆𐱃 𐰋𐰃𐰼𐰢𐰃𐰾","kut birmiş","Dio fortuna",[],"kut birmish"]],
+"g":["Tengri","Teŋri es el cielo y es Dios. En las estelas es quien da el trono, la fuerza y el kut, la gracia que hace a un khagan. El segundo augurio habla de otro: el dios de los caminos, que va mañana y tarde en su caballo pinto y le dice a un hombre asustado: «No temas, te daré fortuna».",[0,1,2]]},
+
+{"n":"El khagan",
+"w":[
+["𐰴𐰍𐰣","kagan","khagan/emperador","","","kagan"],
+["𐰴𐱃𐰆𐰣","katun","la khatun/la emperatriz","","","katun"],
+["𐰋𐰏","beg","señor/noble","","","beg"],
+["𐰃𐰠","il","imperio/estado","","","il"],
+["𐰉𐰆𐰖𐰺𐰸","buyruk","ministro","","","buyruk"],
+["𐱁𐰑","şad","príncipe","","","shad"]],
+"f":[
+["𐰇𐱅𐰜𐰤","ötüken","Ötüken (la montaña sagrada)","","","ötüken"],
+["𐰆𐰞𐰺𐰽𐰺","olursar","si se sienta","","","olursar"],
+["𐰃𐰠𐱅𐰀","ilte","en el imperio","","","ilte"],
+["𐰉𐰆𐰭","buŋ","pena","","","bung"]],
+"p":[
+["𐰋𐰃𐰠𐰏𐰀 𐰴𐰍𐰣 𐰼𐰢𐰃𐰾","bilge kagan ermiş","Era un khagan sabio",[],"bilgue kagan ermish"],
+["𐰞𐰯 𐰴𐰍𐰣 𐰼𐰢𐰃𐰾","alp kagan ermiş","Era un khagan valiente",[],"alp kagan ermish"],
+["𐱅𐰇𐰼𐰜 𐰴𐰍𐰣 𐰇𐱅𐰜𐰤 𐰘𐰃𐱁 𐰆𐰞𐰺𐰽𐰺","türk kagan ötüken yış olursar","Si el khagan turco se sienta en el bosque de Ötüken",[],"türk kagan ötüken yïsh olursar"],
+["𐰃𐰠𐱅𐰀 𐰉𐰆𐰭 𐰖𐰸","ilte buŋ yok","En el imperio no hay pena",[],"ilte bung yok"]],
+"g":["El bosque de Ötüken","Ötüken, en los montes Khangai de Mongolia, era el centro del mundo köktürk. Las dos últimas frases son una sola: mientras el khagan gobierne desde allí, todo irá bien. Primero hubo un gran khaganato, desde 552, y luego un segundo, el de las estelas, de 682 a 744.",[2,3]]},
+
+{"n":"La guerra",
+"w":[
+["𐰾𐰇","sü","ejército","","","sü"],
+["𐰾𐰇𐰭𐱁","süŋüş","batalla","","","süngüsh"],
+["𐰾𐰇𐰭𐰏","süŋüg","lanza","","","süngüg"],
+["𐰸","ok","flecha","","","ok"],
+["𐰴𐰃𐰞𐰃𐰲","kılıç","espada","","","kïlïch"],
+["𐰴𐰣","kan","sangre/kan","","También «kan», rey: se escriben igual.","kan"]],
+"f":[
+["𐰾𐰇𐰚𐰀","süke","al ejército","","","süke"],
+["𐰖𐰍𐰃𐰍","yagıg","al enemigo","","","yagïg"],
+["𐰽𐰣𐰨𐰢𐰃𐰾","sançmiş","ensartó","","","sanchmish"],
+["𐰴𐰣𐰍","kanıŋ","tu sangre","","Aquí la ŋ final se escribe con la letra de la g.","kanïng"],
+["𐰽𐰆𐰉𐰲𐰀","subça","como agua","","","subcha"],
+["𐰘𐰇𐰏𐰼𐱅𐰃","yügürti","corrió","","","yügürti"]],
+"p":[
+["𐰴𐰣 𐰾𐰇𐰚𐰀 𐰉𐰺𐰢𐰃𐰾","kan süke barmiş","El kan fue al ejército",[],"kan süke barmish"],
+["𐰖𐰍𐰃𐰍 𐰽𐰣𐰨𐰢𐰃𐰾","yagıg sançmiş","Ensartó al enemigo",[],"yagïg sanchmish"],
+["𐰴𐰣𐰍 𐰽𐰆𐰉𐰲𐰀 𐰘𐰇𐰏𐰼𐱅𐰃","kanıŋ subça yügürti","Tu sangre corrió como agua",[],"kanïng subcha yügürti"]],
+"g":["Tu sangre corrió como agua","La última frase es un reproche de Bilge Kagan a su pueblo, por haberse ido lejos sin obedecer: «Tu sangre corrió como agua, tus huesos quedaron amontonados como una montaña». Con -ça se dice «como».",[2]]},
+
+{"n":"Lo que pasó",
+"w":[
+["𐰉𐰺𐰑𐰃","bardı","se fue","","","bardï"],
+["𐰚𐰠𐱅𐰃","kelti","vino","","","kelti"],
+["𐰆𐰞𐰺𐱃𐰃","olurtı","se sentó","","","olurtï"],
+["𐰇𐰠𐱅𐰃","ölti","murió","","","ölti"],
+["𐰋𐰃𐰼𐱅𐰃","birti","dio (lo vi)","","","birti"],
+["𐰚𐰇𐰼𐱅𐰃","körti","vio","","","körti"]],
+"f":[
+["𐰆𐰲𐰀","uça","volando","","","ucha"],
+["𐰖𐰣𐰀","yana","otra vez","","","yana"],
+["𐰚𐰠𐰢𐰃𐰾","kelmiş","vino (dicen)","","","kelmish"]],
+"p":[
+["𐰲𐰃𐰢 𐰴𐰍𐰣 𐰆𐰲𐰀 𐰉𐰺𐰑𐰃","eçim kagan uça bardı","Mi hermano mayor, el khagan, se fue volando",[],"echim kagan ucha bardï"],
+["𐰖𐰣𐰀 𐰚𐰠𐰢𐰃𐰾","yana kelmiş","Vino otra vez",[],"yana kelmish"]],
+"g":["Se fue volando","De un khagan no se decía que había muerto, sino que se había ido volando: uça bardı. El alma era un pájaro. Aquí el final es -dı, no -miş, porque quien habla lo vivió.",[0,1]]},
+
+{"n":"La ropa y el hambre",
+"w":[
+["𐱃𐰆𐰣","ton","ropa","","","ton"],
+["𐱃𐰆𐰣𐰞𐰍","tonlıg","vestido/con ropa","","","tonlïg"],
+["𐱃𐰆𐰣𐰽𐰕","tonsuz","sin ropa","","","tonsuz"],
+["𐱁𐰽𐰕","aşsız","sin comida","","","ashsïz"],
+["𐰖𐰞𐰭","yalıŋ","desnudo","","","yalïng"],
+["𐰖𐰑𐰍𐰣","yadagın","a pie","","","yadagïn"]],
+"f":[
+["𐰃𐰲𐰼𐰀","içre","por dentro","","","ichre"],
+["𐱃𐱁𐰺𐰀","taşra","por fuera","","","tashra"],
+["𐰴𐰃𐰡𐰢","kıldım","convertí en/hice","","","kïldïm"]],
+"p":[
+["𐰃𐰲𐰼𐰀 𐱁𐰽𐰕","içre aşsız","Por dentro, sin comida",[],"ichre ashsïz"],
+["𐱃𐱁𐰺𐰀 𐱃𐰆𐰣𐰽𐰕","taşra tonsuz","Por fuera, sin ropa",[],"tashra tonsuz"],
+["𐰲𐰃𐰍𐰪 𐰉𐰆𐰑𐰣𐰍 𐰉𐰖 𐰴𐰃𐰡𐰢","çıgañ bodunug bay kıldım","Al pueblo pobre lo convertí en rico",[],"chïgañ bodunug bay kïldïm"]],
+"g":["Un pueblo sin comida ni ropa","Así cuenta Bilge Kagan que se encontró a su gente al subir al trono: «por dentro, sin comida; por fuera, sin ropa». Y así cuenta lo que hizo: al pueblo desnudo lo vistió, y al pobre lo hizo rico.",[0,1,2]]},
+
+{"n":"El viaje",
+"w":[
+["𐰃𐰠𐰏𐰼𐰇","ilgerü","hacia el este/adelante","","","ilguerü"],
+["𐰸𐰆𐰺𐰍𐰺𐰆","kurıgaru","hacia el oeste/atrás","","","kurïgaru"],
+["𐰘𐰃𐰺𐰍𐰺𐰆","yırıgaru","hacia el norte","","","yïrïgaru"],
+["𐰋𐰃𐰼𐰏𐰼𐰇","birigerü","hacia el sur","","","biriguerü"],
+["𐱃𐰉𐰍𐰲","tabgaç","China/los chinos","","","tabgach"],
+["𐰖𐰍𐰸","yaguk","cerca","","","yaguk"]],
+"f":[
+["𐰖𐰆𐰞𐰃","yolı","su camino","","","yolï"],
+["𐰖𐰺𐰀𐰢𐰃𐰾","yaramiş","le fue bien","","","yaramish"],
+["𐱃𐰆𐰍𐰽𐰴𐰀","togsıka","a donde nace","","","togsïka"]],
+"p":[
+["𐰖𐰆𐰞𐰃 𐰖𐰺𐰀𐰢𐰃𐰾","yolı yaramiş","Su camino le fue bien",[],"yolï yaramish"],
+["𐰃𐰠𐰏𐰼𐰇 𐰚𐰇𐰤 𐱃𐰆𐰍𐰽𐰴𐰀","ilgerü kün togsıka","Hacia el este, a donde nace el sol",[],"ilguerü kün togsïka"]],
+"g":["De cara al sol","Los köktürk se orientaban mirando al amanecer. Por eso el este es «adelante», y su tienda real abría la puerta hacia ese lado. El imperio llegó desde Manchuria hasta las Puertas de Hierro, al sur de Samarcanda.",[1]]},
+
+{"n":"La grulla y la trampa",
+"w":[
+["𐱃𐰆𐰺𐰪𐰖𐰀","turnya","grulla","","","turnya"],
+["𐱃𐰆𐰔𐰴","tuzak","trampa","","","tuzak"],
+["𐰽𐰃𐰍𐰆𐰣","sıgun","ciervo maral","","","sïgun"],
+["𐰴𐰆𐰍𐰆","kugu","cisne","","","kugu"],
+["𐰉𐰆𐰍𐰺𐰀","bugra","camello macho","","","bugra"],
+["𐰴𐰺𐰃","karı","viejo","","","karï"]],
+"f":[
+["𐱅𐰇𐰾𐰤𐰀𐰚𐰃𐰭𐰀","tüşnekiŋe","en su percha","","","tüshnekingue"],
+["𐰴𐰆𐰣𐰢𐰃𐰾","konmiş","se posó","","","konmish"],
+["𐱃𐰆𐰔𐰴𐰀","tuzakka","en la trampa","","","tuzakka"],
+["𐰃𐰠𐰃𐰤𐰢𐰃𐰾","ilinmiş","quedó atrapada","","","ilinmish"],
+["𐰆𐰢𐰀𐱃𐰃𐰣","umatın","sin poder","","","umatïn"],
+["𐰆𐰞𐰆𐰺𐰆𐰺","olurur","está sentada","","","olurur"]],
+"p":[
+["𐱃𐰆𐰺𐰪𐰖𐰀 𐰴𐰆𐰽 𐱅𐰇𐰾𐰤𐰀𐰚𐰃𐰭𐰀 𐰴𐰆𐰣𐰢𐰃𐰾","turnya kuş tüşnekiŋe konmiş","El pájaro grulla se posó en su percha",[],"turnya kush tüshnekingue konmish"],
+["𐱃𐰆𐰔𐰴𐰀 𐰃𐰠𐰃𐰤𐰢𐰃𐰾","tuzakka ilinmiş","Quedó atrapada en la trampa",[],"tuzakka ilinmish"],
+["𐰆𐰲𐰀 𐰆𐰢𐰀𐱃𐰃𐰣 𐰆𐰞𐰆𐰺𐰆𐰺","uça umatın olurur","Sin poder volar, está sentada",[],"ucha umatïn olurur"]],
+"g":["Un augurio entero","Es el número 61, y ya lo puedes leer casi completo. Acaba: ança biliŋler, yablak ol, «sabedlo así: es malo». Para usar el libro se tiraba tres veces un dado de cuatro caras, y cada combinación tenía su augurio.",[0,1,2]]},
+
+{"n":"Piedras eternas",
+"w":[
+["𐱃𐱁","taş","piedra","","","tash"],
+["𐰋𐰭𐰏𐰇","beŋgü","eterno","","","benggü"],
+["𐰚𐰼𐰏𐰚","kergek","necesario/falta","","","kerguek"],
+["𐰇𐰠𐰏𐰃","ölügi","su muerto","","","ölügui"],
+["𐱃𐰃","atı","su nombre/su caballo","","","atï"],
+["𐰋𐰃𐱅𐰃𐰓𐰢","bitidim","escribí","","","bitidim"]],
+"f":[
+["𐰚𐰇𐰠𐱅𐰃𐰏𐰤","kültigin","Kül Tegin (el hermano de Bilge Kagan)","","","kültiguin"],
+["𐰽𐰴𐰦𐰢","sakındım","pensé con pena","","","sakïndïm"],
+["𐰇𐰠𐰏𐰠𐰃","ölgeli","para morir","","","ölgueli"],
+["𐱅𐰇𐰼𐰇𐰢𐰾","törümiş","fue creado","","","törümish"]],
+"p":[
+["𐰃𐰤𐰢 𐰚𐰇𐰠𐱅𐰃𐰏𐰤 𐰚𐰼𐰏𐰚 𐰉𐰆𐰡𐰃","inim kültigin kergek boldı","Mi hermano menor, Kül Tegin, se volvió falta (murió)",[],"inim kültiguin kerguek boldï"],
+["𐰇𐰕𐰢 𐰽𐰴𐰦𐰢","özüm sakındım","Yo mismo pensé con pena",[],"özüm sakïndïm"],
+["𐰚𐰃𐰾𐰃 𐰆𐰍𐰞𐰃 𐰴𐰆𐰯 𐰇𐰠𐰏𐰠𐰃 𐱅𐰇𐰼𐰇𐰢𐰾","kişi oglı kop ölgeli törümiş","El hijo de la persona, todos, fue creado para morir",[],"kishi oglï kop ölgueli törümish"],
+["𐰋𐰭𐰏𐰇 𐱃𐱁","beŋgü taş","Piedra eterna",[],"benggü tash"]],
+"g":["Para que lo leáis","Bilge Kagan hizo levantar la estela de su hermano en el año 732, junto al río Orjón: «Hice tallar una piedra eterna. Miradla y sabed». Siglos después nadie la entendía, hasta que en 1893 el danés Vilhelm Thomsen descifró la letra. La primera palabra que leyó fue teŋri. Has llegado al final del A1.",[0,1,2]]}]}

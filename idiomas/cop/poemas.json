@@ -1,0 +1,49 @@
+{"titulo":"Textos",
+"texto":"Un llanto, un trozo del Evangelio y el padrenuestro que se canta hoy en las iglesias coptas, explicados palabra por palabra. Toca cada línea para ver qué dice.",
+
+"poemas":[
+{"a":"Vida de Juan Kalybites",
+"n":"El llanto de la madre",
+"d":"Anónimo, antes del año 1000",
+"c":"Juan, hijo de una familia rica, se escapa de casa para hacerse monje. Esto dice su madre cuando el siervo vuelve sin él. Es prosa, pero suena a canto fúnebre.",
+"v":[
+["ⲟⲩⲟⲓ ⲛⲁⲓ","ouoi nai","¡Ay de mí!",[["ⲟⲩⲟⲓ","ouoi","ay"],["ⲛⲁⲓ","nai","a mí"]],"woi nai"],
+["ⲛⲓⲙ ⲡⲉ ⲛⲧⲁϥϥⲓ ⲙⲡⲁϩⲏⲃⲥ ⲛϩⲏⲧ","nim pe ntaffi mpahēbs nhēt","¿Quién se ha llevado la lámpara de mis entrañas?",[["ⲛⲓⲙ","nim","quién"],["ⲛⲧⲁϥϥⲓ","ntaffi","el que se llevó"],["ⲙⲡⲁϩⲏⲃⲥ","mpahēbs","mi lámpara"],["ⲛϩⲏⲧ","nhēt","de vientre, de corazón"]],"nim pe entaffi empajeebs enjeet"],
+["ⲛϯⲥⲟⲟⲩⲛ ⲁⲛ","ntisooun an","No lo sé.",[["ⲛϯⲥⲟⲟⲩⲛ","ntisooun","no sé"]],"entisoun an"],
+["ⲛⲓⲙ ⲡⲉ ⲛⲧⲁϥϥⲓ ⲙⲡⲁⲙⲉⲣⲓⲧ ⲛϣⲏⲣⲉ","nim pe ntaffi mpamerit nšēre","¿Quién se ha llevado a mi amado hijo,",[["ⲙⲡⲁⲙⲉⲣⲓⲧ","mpamerit","a mi amado"],["ⲛϣⲏⲣⲉ","nšēre","hijo"]],"nim pe entaffi empamerit ensheere"],
+["ⲡⲙⲉⲣⲓⲧ ⲛⲧⲁⲯⲩⲭⲏ","pmerit ntapsukhē","el amado de mi alma?",[["ⲡⲙⲉⲣⲓⲧ","pmerit","el amado"],["ⲛⲧⲁⲯⲩⲭⲏ","ntapsukhē","de mi alma"]],"pmerit entapsikee"],
+["ⲱ ⲓⲱϩⲁⲛⲛⲏⲥ ⲡⲁϣⲏⲣⲉ ⲙⲙⲉⲣⲓⲧ","ō iōhannēs pašēre mmerit","¡Oh, Juan, mi hijo querido!",[["ⲡⲁϣⲏⲣⲉ","pašēre","mi hijo"],["ⲙⲙⲉⲣⲓⲧ","mmerit","querido"]],"oo ioojannees pasheere emmerit"],
+["ⲱ ⲡⲟⲩⲟⲉⲓⲛ ⲛⲛⲁⲃⲁⲗ","ō pouoein nnabal","¡Oh, luz de mis ojos!",[["ⲡⲟⲩⲟⲉⲓⲛ","pouoein","la luz"],["ⲛⲛⲁⲃⲁⲗ","nnabal","de mis ojos"]],"oo puoin ennabal"]],
+"q":[
+["¿A quién llora?","A su hijo","A su padre","A un monje"],
+["¿Qué era Juan para ella?","La luz de sus ojos","El sol de su casa","La sal del mar"]]},
+
+{"a":"Evangelio de Mateo",
+"n":"Tuve hambre",
+"d":"Capítulo 25, citado en un sermón",
+"c":"Lo que dirá el rey a los justos el último día. El predicador lo cita a su manera, sin seguir la Biblia letra por letra. En las lecciones ya has leído las dos primeras líneas.",
+"v":[
+["ⲁⲓϩⲕⲟ ⲅⲁⲣ ⲁⲧⲉⲧⲛⲧⲙⲟⲓ","aihko gar atetntmoi","Pues tuve hambre y me disteis de comer;",[["ⲁⲓϩⲕⲟ","aihko","tuve hambre"],["ⲅⲁⲣ","gar","pues"],["ⲁⲧⲉⲧⲛⲧⲙⲟⲓ","atetntmoi","me disteis de comer"]],"aijko gar atetentmoi"],
+["ⲁⲓⲉⲓⲃⲉ ⲁⲧⲉⲧⲛⲧⲥⲟⲓ","aieibe atetntsoi","tuve sed y me disteis de beber;",[["ⲁⲓⲉⲓⲃⲉ","aieibe","tuve sed"],["ⲁⲧⲉⲧⲛⲧⲥⲟⲓ","atetntsoi","me disteis de beber"]],"aiibe atetentsoi"],
+["ⲉⲛⲉⲓⲟ ⲛϣⲙⲙⲟ ⲁⲧⲉⲧⲛϣⲟⲡⲧ ⲉⲣⲱⲧⲛ","eneio nšmmo atetnšopt erōtn","era extranjero y me acogisteis;",[["ⲉⲛⲉⲓⲟ","eneio","era yo"],["ⲛϣⲙⲙⲟ","nšmmo","extranjero"],["ⲁⲧⲉⲧⲛϣⲟⲡⲧ","atetnšopt","me recibisteis"],["ⲉⲣⲱⲧⲛ","erōtn","entre vosotros"]],"enyo enshemmo atetenshopt erooten"],
+["ⲉⲓⲕⲏⲕⲁϩⲏⲩ ⲁⲧⲉⲧⲛϯ ϩⲓⲱⲱⲧ","eikēkahēu atetnti hiōōt","estaba desnudo y me vestisteis;",[["ⲉⲓⲕⲏⲕⲁϩⲏⲩ","eikēkahēu","estando desnudo"],["ⲁⲧⲉⲧⲛϯ","atetnti","pusisteis"],["ϩⲓⲱⲱⲧ","hiōōt","sobre mí"]],"ikeekajeeu atetenti jioot"],
+["ⲉⲓϣⲱⲛⲉ ⲛⲉ ⲡⲉ ⲁⲧⲉⲧⲛϭⲙⲡⲁϣⲓⲛⲉ","eišōne ne pe atetnkympašine","estaba enfermo y me visitasteis;",[["ⲉⲓϣⲱⲛⲉ","eišōne","estando enfermo"],["ⲁⲧⲉⲧⲛϭⲙⲡⲁϣⲓⲛⲉ","atetnkympašine","me visitasteis"]],"ishoone ne pe atetenkympashine"],
+["ⲛⲉⲓϩⲙⲡⲉϣⲧⲉⲕⲟ ⲁⲧⲉⲧⲛⲉⲓ ϣⲁⲣⲟⲓ","neihmpešteko atetnei šaroi","estaba en la cárcel y vinisteis a mí.",[["ⲛⲉⲓϩⲙⲡⲉϣⲧⲉⲕⲟ","neihmpešteko","estaba en la cárcel"],["ⲁⲧⲉⲧⲛⲉⲓ","atetnei","vinisteis"],["ϣⲁⲣⲟⲓ","šaroi","hacia mí"]],"nijempeshteko atetni sharoi"]],
+"q":[
+["¿Dónde estaba cuando fueron a verlo?","En la cárcel","En el desierto","En un barco"],
+["¿Qué le dieron cuando tuvo sed?","De beber","Una red","Un libro"]]},
+
+{"a":"Oración",
+"n":"ⲡⲉⲛⲓⲱⲧ",
+"d":"Tradicional, en bohaírico",
+"c":"El padrenuestro en el dialecto del norte, el de la misa copta de hoy. Verás letras y palabras algo distintas: ϧ es una j fuerte, y «grande» o «cielo» cambian de forma. Va hasta el pan de mañana.",
+"v":[
+["ⲡⲉⲛⲓⲱⲧ ⲉⲧϧⲉⲛ ⲛⲓⲫⲏⲟⲩⲓ","peniōt etxen niphēoui","Padre nuestro que estás en los cielos,",[["ⲡⲉⲛⲓⲱⲧ","peniōt","nuestro padre"],["ⲉⲧϧⲉⲛ","etxen","que está en"],["ⲛⲓⲫⲏⲟⲩⲓ","niphēoui","los cielos"]],"penioot etjen nipeewi"],
+["ⲙⲁⲣⲉϥⲧⲟⲩⲃⲟ ⲛϫⲉ ⲡⲉⲕⲣⲁⲛ","mareftoubo nče pekran","que sea santificado tu nombre,",[["ⲙⲁⲣⲉϥⲧⲟⲩⲃⲟ","mareftoubo","que se purifique"],["ⲡⲉⲕⲣⲁⲛ","pekran","tu nombre"]],"mareftubo enche pekran"],
+["ⲙⲁⲣⲉⲥⲓ ⲛϫⲉ ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ","maresi nče tekmetouro","que venga tu reino,",[["ⲙⲁⲣⲉⲥⲓ","maresi","que venga"],["ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ","tekmetouro","tu reino"]],"maresi enche tekmeturo"],
+["ⲡⲉⲧⲉϩⲛⲁⲕ ⲙⲁⲣⲉϥϣⲱⲡⲓ","petehnak marefšōpi","que se haga tu voluntad,",[["ⲡⲉⲧⲉϩⲛⲁⲕ","petehnak","lo que quieres"],["ⲙⲁⲣⲉϥϣⲱⲡⲓ","marefšōpi","que ocurra"]],"petejnak marefshoopi"],
+["ⲙⲫⲣⲏϯ ϧⲉⲛ ⲧⲫⲉ ⲛⲉⲙ ϩⲓϫⲉⲛ ⲡⲓⲕⲁϩⲓ","mphrēti xen tphe nem hičen pikahi","como en el cielo, también sobre la tierra.",[["ⲙⲫⲣⲏϯ","mphrēti","como"],["ⲧⲫⲉ","tphe","el cielo"],["ⲛⲉⲙ","nem","y"],["ϩⲓϫⲉⲛ","hičen","sobre"],["ⲡⲓⲕⲁϩⲓ","pikahi","la tierra"]],"empreeti jen tpe nem jichen pikaji"],
+["ⲡⲉⲛⲱⲓⲕ ⲛⲧⲉ ⲣⲁⲥϯ ⲙⲏⲓϥ ⲛⲁⲛ ⲙⲫⲟⲟⲩ","penōik nte rasti mēif nan mphoou","Nuestro pan de mañana dánoslo hoy.",[["ⲡⲉⲛⲱⲓⲕ","penōik","nuestro pan"],["ⲣⲁⲥϯ","rasti","mañana"],["ⲙⲏⲓϥ","mēif","dalo"],["ⲛⲁⲛ","nan","a nosotros"],["ⲙⲫⲟⲟⲩ","mphoou","hoy"]],"penooik ente rasti meeif nan empou"]],
+"q":[
+["¿Qué pan se pide?","El de mañana","El de ayer","El de los pobres"],
+["¿Dónde está el padre?","En los cielos","En la tierra","En la casa"]]}]}

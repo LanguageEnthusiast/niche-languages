@@ -1,0 +1,387 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, presentarse, la familia, comer, contar, el tiempo y el cuerpo.",[0,1,2,3,4,5,6,7,8,9,10,11]],
+["A1","La isla de Man","El camino, el mar, el trabajo, el amor, la noche de Hop-tu-Naa y los refranes.",[12,13,14,15,16,17,18,19]]],
+
+"lecciones":[
+{"n":"Moghrey mie",
+"w":[
+["moghrey mie","móorie mai","buenos días","",""],
+["fastyr mie","fáster mai","buenas tardes","",""],
+["oie vie","ei vai","buenas noches","",""],
+["gura mie ayd","gúra mai ed","gracias","",""],
+["slane lhiat","sleen liat","adiós","",""],
+["failt","feelch","bienvenida","",""]],
+"f":[
+],
+"p":[
+["Moghrey mie.","móorie mai","Buenos días.",[]],
+["Fastyr mie.","fáster mai","Buenas tardes.",[]],
+["Oie vie.","ei vai","Buenas noches.",[]],
+["Gura mie ayd!","gúra mai ed","¡Gracias!",[]],
+["Slane lhiat.","sleen liat","Adiós.",[]]],
+"g":["La lengua que volvió","El manés es el gaélico de la isla de Man, entre Irlanda y Gran Bretaña. Ned Maddrell, el último que lo aprendió de niño en casa, murió en 1974. Pero lo habían grabado, otros lo aprendieron de él, y hoy hay una escuela entera en manés.",[]]},
+
+{"n":"Kys t'ou?",
+"w":[
+["kys","kis","cómo","",""],
+["t'ou","táu","estás/eres","",""],
+["ta mee","tee mii","estoy/soy","",""],
+["braew","breu","muy bien","",""],
+["as","as","y","",""],
+["oo","u","tú","",""]],
+"f":[
+],
+"p":[
+["Kys t'ou?","kis táu","¿Cómo estás?",[]],
+["Ta mee braew.","tee mii breu","Estoy muy bien.",[]],
+["Braew, gura mie ayd.","breu gúra mai ed","Muy bien, gracias.",[]]],
+"g":["Gaélico con letra inglesa","Suena muy parecido al irlandés y al escocés, pero no lo parece al verlo: lo escribieron unos clérigos en el siglo XVII con las costumbres del inglés y del galés. Ta mee es el tá mé irlandés.",[0,1]]},
+
+{"n":"Cre'n ennym?",
+"w":[
+["ennym","énem","nombre","",""],
+["cre","kre","qué","",""],
+["ta","tee","está","",""],
+["cha nel","ja nel","no está","",""],
+["mish","mish","yo (con fuerza)","",""],
+["quoi","kuéi","quién","",""]],
+"f":[
+["cre'n","kren","cuál es el","",""],
+["t'ort","tort","que está sobre ti","",""],
+["Lily","líli","Lily","",""],
+["voish","vosh","de (desde)","",""]],
+"p":[
+["Cre'n ennym t'ort?","kren énem tort","¿Cuál es el nombre que está sobre ti?",[]],
+["Ta mee Lily.","tee mii líli","Soy Lily.",[]],
+["Cre voish t'ou?","kre vosh táu","¿De dónde eres?",[]]],
+"g":["El nombre se lleva puesto","En manés el nombre está «sobre» uno, como un abrigo: cre'n ennym t'ort. Se contesta ta'n ennym orrym, el nombre sobre mí, y lo que sea. Muchos apellidos de la isla empiezan por Q o K: Quayle, Quilliam, Kelly. Es lo que queda de Mac.",[0]]},
+
+{"n":"Gaelg",
+"w":[
+["Gaelg","guilg","manés","",""],
+["Baarle","béerl","inglés","",""],
+["toiggal","tígal","entender","",""],
+["monney","móne","mucho","",""],
+["aym","em","conmigo","",""],
+["ynsaghey","ínsaje","aprender","",""]],
+"f":[
+["mee","mii","yo","",""],
+["vel","vel","¿está?","",""]],
+"p":[
+["Cha nel mee toiggal.","ja nel mii tígal","No entiendo.",[]],
+["Vel oo toiggal?","vel u tígal","¿Entiendes?",[]],
+["Vel Baarle ayd?","vel béerl ed","¿Hablas inglés?",[]],
+["Cha nel monney Gaelg aym.","ja nel móne guilg em","No sé mucho manés.",[]]],
+"g":["Ta, vel, cha nel","Estar tiene tres caras: ta, está; vel, ¿está?; cha nel, no está. No hay sí ni no: se contesta ta o cha nel. Saber una lengua es tenerla contigo, como en los otros dos gaélicos.",[0,1,2]]},
+
+{"n":"Mannin",
+"w":[
+["Mannin","mánin","isla de Man","",""],
+["ellan","élian","isla","",""],
+["balley","bálie","pueblo","",""],
+["thie","tai","casa","",""],
+["aalin","éelin","bonito","",""],
+["keayn","kíen","mar","",""]],
+"f":[
+["she","shi","es","",""],
+["Doolish","dúulish","Douglas","",""],
+["preeu-valley","príu-válie","capital","",""],
+["Vannin","vánin","de Man","",""],
+["ta'n","teen","está el/la","",""],
+["shoh","sho","este/esta","",""]],
+"p":[
+["She Doolish preeu-valley Vannin.","shi dúulish príu-válie vánin","Douglas es la capital de Man.",[]],
+["Ta'n thie shoh aalin.","teen tai sho éelin","Esta casa es bonita.",[]]],
+"g":["Ni Inglaterra ni Reino Unido","La isla depende de la Corona británica, pero no es parte del Reino Unido. Tiene su propio parlamento, el Tynwald, que fundaron los vikingos y presume de más de mil años. Cada 5 de julio se leen las leyes al aire libre, en inglés y en manés.",[0]]},
+
+{"n":"Yn lught-thie",
+"w":[
+["ayr","éear","padre","",""],
+["moir","móor","madre","",""],
+["braar","breer","hermano","",""],
+["shuyr","shúur","hermana","",""],
+["mac","mak","hijo","",""],
+["inneen","iníin","hija/chica","",""]],
+"f":[
+["ain","ein","nuestro","",""],
+["t'ayns","tens","que está en","",""],
+["niau","niáu","cielo","",""],
+["quoid","kuuch","cuántos","",""],
+["paitçhey","pátche","niño","",""],
+["t'eu","teu","tenéis","",""]],
+"p":[
+["Ayr ain t'ayns niau.","éear ein tens niáu","Padre nuestro que está en el cielo.",[]],
+["Quoid paitçhey t'eu?","kuuch pátche teu","¿Cuántos niños tenéis?",[]]],
+"g":["La ç de los maneses","Çh se lee como nuestra ch, y ch sin rabito, como una j. El primer libro impreso en manés es de 1707, un catecismo, y la Biblia entera, de 1775. Las grabaciones más viejas son de 1909, en cilindros de cera.",[0]]},
+
+{"n":"Yn thie",
+"w":[
+["dorrys","dóris","puerta","",""],
+["aile","ail","fuego","",""],
+["lhiabbee","liávi","cama","",""],
+["shamyr","shéemer","habitación","",""],
+["boayrd","buurd","mesa","",""],
+["stoyl","stuul","silla","",""]],
+"f":[
+["jeigh","yei","cierra","",""],
+["yn","in","el/la","",""],
+["eh","e","él","",""],
+["fo'n","fon","debajo de la","",""],
+["voayrd","vuurd","mesa (cambiada)","",""]],
+"p":[
+["Jeigh yn dorrys!","yei in dóris","¡Cierra la puerta!",[]],
+["Quoi eh fo'n voayrd?","kuéi e fon vuurd","¿Quién está debajo de la mesa?",[]]],
+"g":["Boayrd, voayrd","El principio de la palabra se ablanda según lo que lleve delante: boayrd, voayrd; Mannin, Vannin. Es la mutación, la marca de todas las lenguas celtas. Aquí tienes la forma cambiada en su tarjeta.",[1]]},
+
+{"n":"Bee as jough",
+"w":[
+["bee","bii","comida","",""],
+["arran","áran","pan","",""],
+["bainney","bañe","leche","",""],
+["ushtey","úshtie","agua","",""],
+["feill","feel","carne","",""],
+["eeast","yiis","pescado","",""]],
+"f":[
+["glen","glen","limpio","",""],
+["cur","cur","da","",""],
+["dooin","duin","a nosotros","",""],
+["nyn","nin","nuestro (delante)","",""],
+["jiu","yuu","hoy","",""],
+["broie","brai","hierve (tú)","",""]],
+"p":[
+["Ta'n ushtey glen.","teen úshtie glen","El agua está limpia.",[]],
+["Cur dooin nyn arran jiu.","cur duin nin áran yuu","Danos nuestro pan hoy.",[]],
+["Broie yn ushtey.","brai in úshtie","Hierve el agua.",[]]],
+"g":["Arenques","La comida de la isla era patatas con arenques, spuds an' herrin'. Los ahumados, kippers, aún se hacen en Peel con humo de roble. La segunda frase es del padrenuestro.",[1]]},
+
+{"n":"Nane, jees, tree",
+"w":[
+["nane","neen","uno","",""],
+["jees","yiis","dos","",""],
+["tree","trii","tres","",""],
+["kiare","kéer","cuatro","",""],
+["queig","kueg","cinco","",""],
+["shey","shei","seis","",""]],
+"f":[
+["feed","fiid","veinte","",""]],
+"p":[
+["Nane as feed.","neen as fiid","Veintiuno.",[]],
+["Jees as feed.","yiis as fiid","Veintidós.",[]],
+["Tree feed as nane.","trii fiid as neen","Sesenta y uno.",[]]],
+"g":["Uno y veinte","Se cuenta por veintenas y al revés que nosotros: nane as feed, uno y veinte; tree feed, tres veintes, sesenta. Los pastores contaban así las ovejas.",[0,2]]},
+
+{"n":"Shiaght, hoght",
+"w":[
+["shiaght","shajt","siete","",""],
+["hoght","jojt","ocho","",""],
+["nuy","nei","nueve","",""],
+["jeih","yei","diez","",""],
+["keead","kíid","cien","",""],
+["tousane","táusan","mil","",""]],
+"f":[
+["nane-jeig","neen-yeig","once","",""],
+["daa","dee","dos (ante nombre)","",""],
+["cheead","jíid","cien (cambiado)","",""]],
+"p":[
+["Nane-jeig.","neen-yeig","Once.",[]],
+["Daa cheead.","dee jíid","Doscientos.",[]],
+["Queig tousane.","kueg táusan","Cinco mil.",[]]],
+"g":["Siete días de carreras","Cada junio la isla se llena de motos: el Tourist Trophy, de 1907, se corre por las carreteras de siempre, 60 kilómetros por vuelta entre casas y muros de piedra.",[1]]},
+
+{"n":"Yn emshyr",
+"w":[
+["emshyr","émsher","tiempo (que hace)","",""],
+["fliaghey","flée","lluvia","",""],
+["grian","griin","sol","",""],
+["geay","guii","viento","",""],
+["sniaghtey","shnájte","nieve","",""],
+["laa","lee","día","",""]],
+"f":[
+["va","ve","fue/estaba","",""],
+["ayn","un","ahí","",""],
+["jea","ye","ayer","",""],
+["eayst","ees","luna","",""],
+["soilshean","sélshen","brillando","",""]],
+"p":[
+["Va laa aalin ayn jea.","ve lee éelin un ye","Fue un día bonito ayer.",[]],
+["Ta'n eayst soilshean.","teen ees sélshen","La luna está brillando.",[]]],
+"g":["La capa de Manannán","Manannán mac Lir, dios del mar, da nombre a la isla. Cuando venían barcos enemigos la escondía bajo su capa de niebla. Se le pagaba el alquiler en juncos verdes, la víspera de San Juan, y todavía se esparcen el día del Tynwald.",[1]]},
+
+{"n":"Yn corp",
+"w":[
+["sooill","suul","ojo","",""],
+["kione","kiáun","cabeza","",""],
+["laue","leeu","mano","",""],
+["cass","caas","pie/pierna","",""],
+["cree","crii","corazón","",""],
+["beeal","bíal","boca","",""]],
+"f":[
+["sooillyn","súulien","ojos","",""],
+["dhone","gon","marrones","",""],
+["streighyraght houree","stréirajt jáuri","fiebre del heno","",""],
+["cooney","cúne","ayudando","",""],
+["lhiam","liam","conmigo (a mí)","",""]],
+"p":[
+["Cha nel sooillyn dhone ayd.","ja nel súulien gon ed","No tienes los ojos marrones.",[]],
+["Ta streighyraght houree aym.","tee stréirajt jáuri em","Tengo fiebre del heno.",[]],
+["Vel oo cooney lhiam?","vel u cúne liam","¿Me estás ayudando?",[]]],
+"g":["Tres piernas","Ny Tree Cassyn, las tres piernas, son el emblema de la isla desde el siglo XIII. Su lema en latín dice: «dondequiera que lo tires, quedará de pie». Se cuenta que Manannán rodaba así sobre sus tres piernas.",[0,2]]},
+
+{"n":"Yn raad",
+"w":[
+["raad","reed","camino","",""],
+["barroose","barúus","autobús","",""],
+["gleashtan","gléshtan","coche","",""],
+["shapp","shap","tienda","",""],
+["baatey","béete","barco","",""],
+["droghad","drójad","puente","",""]],
+"f":[
+["c'raad","cred","dónde","",""],
+["premmee","prémi","servicio","",""],
+["otel","otél","hotel","",""],
+["ny jig stiagh","ne yig shtiáj","no entréis","",""]],
+"p":[
+["C'raad ta'n premmee?","cred teen prémi","¿Dónde está el servicio?",[]],
+["C'raad ta'n otel mie?","cred teen otél mai","¿Dónde está el buen hotel?",[]],
+["Ny jig stiagh!","ne yig shtiáj","¡No entréis!",[]]],
+"g":["Saluda a las hadas","En la carretera de Douglas a Castletown está el Fairy Bridge, el puente de las hadas. Hay que saludarlas al pasar, y muchos lo hacen: el que no, que no se queje luego. En la isla no se les dice hadas, sino mooinjer veggey, la gente pequeña.",[0]]},
+
+{"n":"Yn keayn",
+"w":[
+["awin","áuñ","río","",""],
+["slieau","shliúu","monte","",""],
+["creg","creg","roca","",""],
+["traie","trai","playa","",""],
+["lhong","long","barco grande","",""],
+["ushag","úzhag","pájaro","",""]],
+"f":[
+["ellanyn","élianen","islas","",""],
+["ayns","uns","en","",""],
+["aarkey","éerke","mar abierto","",""],
+["t'eh","te","él está","",""],
+["cummal","cúmal","viviendo","",""],
+["Sostyn","sósten","Inglaterra","",""]],
+"p":[
+["Ta ellanyn ayns yn aarkey.","tee élianen uns in éerke","Hay islas en el mar abierto.",[]],
+["T'eh cummal ayns Sostyn.","te cúmal uns sósten","Él está viviendo en Inglaterra.",[]]],
+"g":["Snaefell, el monte de nieve","El monte más alto, 621 metros, tiene nombre vikingo: Snaefell. Dicen que desde arriba se ven siete reinos: Man, Inglaterra, Escocia, Irlanda, Gales, el del mar y el del cielo.",[0,1]]},
+
+{"n":"Obbyr",
+"w":[
+["obbyr","óber","trabajo","",""],
+["gobbraghey","góbraje","trabajando","",""],
+["ynseyder","ínseder","maestro","",""],
+["lioar","líor","libro","",""],
+["lhaih","lei","leer","",""],
+["screeu","scríu","escribir","",""]],
+"f":[
+["ny","ne","en su/las","",""],
+["obbree","óbri","trabajador","",""],
+["nagh","naj","¿no?","",""],
+["c'red","cred","qué cosa","",""],
+["jannoo","yínu","haciendo","",""]],
+"p":[
+["T'eh ny obbree braew, nagh vel?","te ne óbri breu naj vel","Es muy buen trabajador, ¿no?",[]],
+["C'red t'ou jannoo jiu?","cred táu yínu yuu","¿Qué estás haciendo hoy?",[]]],
+"g":["Estar haciendo","Casi todo se dice con ta y el verbo: ta mee gobbraghey, estoy trabajando, trabajo. Edward Faragher, pescador, escribió poemas y puso en manés las fábulas de Esopo hacia 1900.",[0,1]]},
+
+{"n":"Goll as çheet",
+"w":[
+["goll","gol","ir","",""],
+["çheet","chiit","venir","",""],
+["mairagh","méeraj","mañana","",""],
+["nish","nish","ahora","",""],
+["blein","bleeñ","año","",""],
+["shiaghtin","shájtin","semana","",""]],
+"f":[
+["shegin dou","shéguin dau","tengo que","",""],
+["dys y","dis e","al/a la","",""],
+["phremmee","frémi","servicio (cambiado)","",""],
+["s'mie","smai","es bueno","",""],
+["looyrt","lúurt","hablar","",""],
+["Rangish","ránguish","francés","",""]],
+"p":[
+["Shegin dou goll dys y phremmee.","shéguin dau gol dis e frémi","Tengo que ir al servicio.",[]],
+["S'mie lhiam looyrt yn Rangish.","smai liam lúurt in ránguish","Me gusta hablar el francés.",[]]],
+"g":["Es bueno conmigo","Gustar se dice «es bueno conmigo»: s'mie lhiam. Y tener que, «es fuerza para mí»: shegin dou. Traa dy liooar, «tiempo de sobra», es el lema de la isla para no tener prisa.",[0,1]]},
+
+{"n":"Graih",
+"w":[
+["graih","grai","amor","",""],
+["ben","ben","mujer/esposa","",""],
+["dooinney","dúñe","hombre","",""],
+["maynrey","mánre","feliz","",""],
+["caarjyn","kéeryen","amigos","",""],
+["arrane","aréeñ","canción","",""]],
+"f":[
+["bannaghtyn","bánajten","saludos","",""],
+["joaree","yóori","forastero","",""],
+["ooilley","úlie","todos/todas","",""],
+["mraane","mréen","mujeres","",""],
+["jeeaghyn","yíjen","mirando","",""],
+["orrym","órem","sobre mí","",""]],
+"p":[
+["Ta mee ayns graih.","tee mii uns grai","Estoy enamorado.",[]],
+["Bannaghtyn, dooinney joaree.","bánajten dúñe yóori","Saludos, forastero.",[]],
+["Va ooilley ny mraane jeeaghyn orrym.","ve úlie ne mréen yíjen órem","Todas las mujeres me estaban mirando.",[]]],
+"g":["Votaron antes que nadie","En 1881 el Tynwald fue el primer parlamento nacional que dejó votar a mujeres, a las que tenían propiedades. Graih my chree, amor de mi corazón, es una manera de decir cariño.",[0]]},
+
+{"n":"Hop-tu-Naa",
+"w":[
+["oie","ei","noche","",""],
+["shenn","shen","viejo","",""],
+["Sauin","sáuin","noviembre","",""],
+["ferrish","férish","hada","",""],
+["buitçh","buch","bruja","",""],
+["kiark","kiárk","gallina","",""]],
+"f":[
+["Houiney","jáuñe","de noviembre (Halloween)","",""],
+["roie","rei","correr/corrí","",""],
+["gys y","guis e","hasta el/la","",""],
+["chibbyr","chíber","pozo","",""],
+["ren","ren","hice/hizo","",""],
+["ersooyl","ersúul","lejos (marchándose)","",""]],
+"p":[
+["Shoh shenn oie Houiney.","sho shen ei jáuñe","Esta es la vieja noche de noviembre.",[]],
+["Roie mee gys y chibbyr.","rei mii guis e chíber","Corrí hasta el pozo.",[]],
+["As ren mee roie ersooyl.","as ren mii rei ersúul","Y eché a correr y me marché.",[]]],
+"g":["Halloween, pero más viejo","El 31 de octubre es Hop-tu-Naa, el fin de año celta. Los niños van de casa en casa con un nabo vaciado y una vela dentro, y cantan esta canción. La calabaza es cosa de América. La tienes en «Poemas».",[0,1,2]]},
+
+{"n":"Raaghyn",
+"w":[
+["fockle","fókel","palabra","",""],
+["share","sheer","mejor","",""],
+["booa","búa","vaca","",""],
+["moddey","móode","perro","",""],
+["kayt","ket","gato","",""],
+["cabbyl","káabel","caballo","",""]],
+"f":[
+["nee","nii","es (al negar)","",""],
+["wooa","wúa","vaca (cambiada)","",""],
+["smoo","smuu","más","",""],
+["eieys","éies","que muge","",""],
+["vlieaunys","vlíunes","que da leche","",""],
+["er my","er me","en mi","",""]],
+"p":[
+["Cha nee yn wooa smoo eieys smoo vlieaunys.","ja nii in wúa smuu éies smuu vlíunes","No es la vaca que más muge la que más leche da.",[]],
+["Er my raad thie.","er me reed tai","En mi camino a casa.",[]]],
+"g":["Gatos sin cola","El gato manés nace sin cola. Dicen que Noé, con prisa, se la pilló con la puerta del arca. Y en el castillo de Peel anda el Moddey Dhoo, un perro negro fantasma que asustaba a la guardia.",[0]]},
+
+{"n":"Mannin dy bragh",
+"w":[
+["bragh","braj","siempre","",""],
+["seyrsnys","séersnes","libertad","",""],
+["shee","shii","paz","",""],
+["ree","rii","rey","",""],
+["mooar","muur","grande","",""],
+["beg","beg","pequeño","",""]],
+"f":[
+["moylley","móle","alabanza","",""],
+["dhyt","get","para ti","",""],
+["Ghaelg","guilg","manés (cambiado)","",""],
+["aashagh","éeshaj","fácil","",""],
+["dy liooar","de liúur","de sobra","",""]],
+"p":[
+["Moylley dhyt!","móle get","¡Enhorabuena!",[]],
+["Ta'n Ghaelg aashagh dy liooar!","teen guilg éeshaj de liúur","¡El manés es fácil de sobra!",[]]],
+"g":["Has llegado al final","«Gyn çhengey, gyn çheer», sin lengua no hay país, dicen los que lo han recuperado. En 2009 la Unesco lo dio por extinguido, y los niños de la escuela le escribieron, en manés: si está extinguido, ¿en qué lengua escribimos? La Unesco rectificó.",[1]]}]}

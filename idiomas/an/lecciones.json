@@ -1,0 +1,471 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, presentarte, hablar de tu familia y de tu casa, y decir qué tienes y qué tiempo hace.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","Lo cotidiano","Hablar de los días y de la ropa, decir qué puedes o quieres hacer y contar lo que has hecho.",[22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["ola","óla","hola","","También se escribe hola."],
+["gracias","grácias","gracias","",""],
+["per favor","per fabór","por favor","","También se dice por favor."],
+["sí","sí","sí","",""],
+["no","no","no","",""],
+["bien","bien","bien","",""]],
+"p":[
+["Atención, per favor","atención per fabór","Atención, por favor",[]],
+["Sí, un poco","sí un póco","Sí, un poco",[]],
+["Sí, una mica","sí úna míca","Sí, un poquito",[]],
+["Qué aprofeite","qué aproféite","Que aproveche",[]]],
+"g":["Se lee casi como el español","La x y la ix suenan como la sh de show: caixa, cáisha. La ny es nuestra ñ, y la ch, la de chico. La h no suena, y la b y la v son iguales. Al final, la t de -nt y de -rt no se oye: chent, chen; en otras palabras, la t y la r finales se oyen o no según el valle. La tilde de debajo marca la sílaba fuerte.",[0,3]]},
+
+{"n":"Saludos y despedidas",
+"w":[
+["buen día","buen día","buenos días","","En singular."],
+["buena nueit","buéna nueit","buenas noches","",""],
+["adiós","adiós","adiós","",""],
+["dica luego","díca luégo","hasta luego","","Dica es hasta."],
+["cómo","cómo","cómo","",""],
+["y","i","y","",""]],
+"p":[
+["Buen día a toz","buen día a toz","Buenos días a todos",[]],
+["Qué tal plantas?","qué tal plántas","¿Qué tal estás?",[]],
+["Que tiengas un buen día","que tiéngas un buen día","Que tengas un buen día",[]],
+["Buen viache","buen biáche","Buen viaje",[]]],
+"g":["La ch donde el español tiene j","Viache es viaje; chent, gente; chugar, jugar; chóvens, jóvenes. El sonido de nuestra j no es propio del aragonés: donde esperas una j, suele haber una ch.",[3]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["yo","yo","yo","",""],
+["tu","tu","tú","","Sin tilde."],
+["él","él","él","",""],
+["ella","élla","ella","",""],
+["nusatros","nusátros","nosotros/nosotras","",""],
+["vusatros","busátros","vosotros/vosotras","",""]],
+"p":[
+["L'he feito yo","l'e féito yo","Lo he hecho yo",[]],
+["Quiers bailar con yo?","quiers bailár con yo","¿Bailas conmigo?",[]],
+["Si no pleve, igual voi con tu","si no plébe iguál boi con tu","Si no llueve, igual voy contigo",[]]],
+"g":["Con yo, con tu","No hay conmigo ni contigo: se dice con yo y con tu. Ser y estar son el mismo verbo: soi, yes, ye; en plural, somos, soz y son.",[1,2]]},
+
+{"n":"Cómo te sientes",
+"w":[
+["feliz","felíz","feliz","",""],
+["contento","conténto","contento","",""],
+["triste","tríste","triste","",""],
+["malauto","maláuto","enfermo","","En algunos valles, malato o maloto."],
+["casau","casáu","casado","","Ella: casada."]],
+"p":[
+["Chorchi pareix estar feliz","chórchi paréish estár felíz","Jorge parece estar feliz",[]],
+["No me trobo brenca bien","no me tróbo brénca bien","No me encuentro nada bien",[]],
+["Que t'amillores","que t'amillóres","Que te mejores",[]],
+["No'n puedo mas, de cansada","no'n puédo mas de cansáda","No puedo más, de cansada",[]]],
+"g":["Brenca, garra, mica, gota","Para decir nada o ninguno, el aragonés usa cosas pequeñas: brenca, una brizna; mica, una miga; gota. No me trobo brenca bien es no me encuentro nada bien.",[1]]},
+
+{"n":"Nombre y lengua",
+"w":[
+["nombre","nómbre","nombre","",""],
+["luenga","luénga","lengua/idioma","",""],
+["aragonés","aragonés","aragonés","",""],
+["amigo","amígo","amigo","",""],
+["qui","qui","quien/quién","","En las preguntas, quí."],
+["charrar","charrár","hablar","","En el oeste se dice fablar."]],
+"p":[
+["Cómo te clamas?","cómo te clámas","¿Cómo te llamas?",[]],
+["Me clamo Tom","me clámo tom","Me llamo Tom",[]],
+["Charras aragonés?","chárras aragonés","¿Hablas aragonés?",[]],
+["A luenga aragonesa ye un buen eixemplo","a luénga aragonésa ye un buen eishémplo","La lengua aragonesa es un buen ejemplo",[]],
+["Quí l'ha feito?","quí l'a féito","¿Quién lo ha hecho?",[]]],
+"g":["Clamar, plever, flama","Donde el español tiene ll- al principio, el aragonés guarda el sonido latino: clamar, llamar; plever, llover; clau, llave; plorar, llorar; flama, llama.",[0,1]]},
+
+{"n":"La familia",
+"w":[
+["pai","pai","padre","","También se dice padre."],
+["mai","mai","madre","","También se dice madre."],
+["chirmán","chirmán","hermano","","También chermano."],
+["chirmana","chirmána","hermana","","También chermana."],
+["fillo","fíllo","hijo","",""],
+["filla","fílla","hija","",""]],
+"p":[
+["He dos fillas, un fillo y un can","e dos fíllas un fíllo i un can","Tengo dos hijas, un hijo y un perro",[]],
+["Tu chermana se casa pues?","tu chermána se cása pues","¿Entonces tu hermana se casa?",[]],
+["No te'n fayas, tu mai arribará bien luego","no te'n fáyas tu mai arribará bien luégo","No te preocupes, tu madre llegará muy pronto",[]]],
+"g":["La f que se conservó","El español perdió muchas f al principio de palabra; el aragonés las guarda: fillo, hijo; fer, hacer; fambre, hambre; formiga, hormiga. Y la ll de fillo es nuestra j: muller, mujer; uello, ojo.",[0]]},
+
+{"n":"Personas",
+"w":[
+["hombre","ómbre","hombre","",""],
+["muller","mullér","mujer","",""],
+["nino","níno","niño","",""],
+["mesacha","mesácha","chica/muchacha","","Un chico es un mesache."],
+["chent","chen","gente","",""],
+["yayo","yáyo","abuelo","","También se dice lolo."]],
+"p":[
+["As mesachas de Zaragoza","as mesáchas de zaragóza","Las chicas de Zaragoza",[]],
+["Encara queda cualques mullers en a plaza","encára quéda cuálques mullérs en a pláza","Todavía quedan algunas mujeres en la plaza",[]],
+["Cualques hombres, cualques mullers","cuálques ómbres cuálques mullérs","Algunos hombres, algunas mujeres",["Cualques mullers, cualques hombres"]],
+["I hai muita chent","i ai muíta chen","Hay mucha gente",[]]],
+"g":["O, lo, el: tres artículos","El artículo cambia de un valle a otro y todas las formas son correctas: o y a; lo y la; el y la. En plural, os y as; los y las; es. En estas lecciones verás los tres, porque las frases son de sitios distintos: a plaza, la nueit, el caixón.",[0,1]]},
+
+{"n":"Comer",
+"w":[
+["pan","pan","pan","",""],
+["queso","quéso","queso","","También se dice formache."],
+["carne","cárne","carne","",""],
+["peix","peish","pescado/pez","",""],
+["uevo","uébo","huevo","","También güevo."],
+["sopa","sópa","sopa","",""]],
+"p":[
+["Tallar pan","tallár pan","Cortar pan",[]],
+["Come-te cualque cosa antes de marchar","cóme-te cuálque cósa ántes de marchár","Cómete algo antes de irte",[]],
+["Bi ha centenars de variedaz de queso","bi a centenárs de bariedáz de quéso","Hay cientos de variedades de queso",[]],
+["Os animals que nomás minchan carne se dicen carnivoros","os animáls que nomás mínchan cárne se dícen carnibóros","Los animales que solo comen carne se llaman carnívoros",[]]],
+"g":["Plurales con s y con z","El plural se hace con -s: animal, animals; muller, mullers. Las palabras que acaban en -t cambian esa letra por -z: variedat, variedaz; nueit, nueiz; tot, toz.",[2,3]]},
+
+{"n":"Beber",
+"w":[
+["augua","áugua","agua","",""],
+["leit","leit","leche","",""],
+["café","café","café","",""],
+["vino","bíno","vino","","También se dice vin."],
+["cerveza","cerbéza","cerveza","","También biera."]],
+"p":[
+["Ha pleviu muita augua","a plebiú muíta áugua","Ha llovido mucha agua",[]],
+["No queda gota vino en lo porrón","no quéda góta bíno en lo porrón","No queda gota de vino en el porrón",[]],
+["D'augua? N'i heba arrienda, pertot","d'áugua n'i éba arriénda pertót","¿Agua? Había muchísima, por todas partes",[]]],
+"g":["It donde el español tiene ch","Leit es leche; nueit, noche; muito, mucho; feito, hecho; ueito, ocho. Es un cambio que se repite: si ves -it-, prueba con una ch.",[0]]},
+
+{"n":"La casa",
+"w":[
+["casa","cása","casa","",""],
+["puerta","puérta","puerta","",""],
+["finestra","finéstra","ventana","",""],
+["leito","léito","cama","","También se dice cama."],
+["mesa","mésa","mesa","",""],
+["siella","siélla","silla","","También cadiera."]],
+"p":[
+["Carinyo, ya soi en casa","caríño ya soi en cása","Cariño, ya estoy en casa",[]],
+["Casa nuestra ye aquí cerca","cása nuéstra ye aquí cérca","Nuestra casa está aquí cerca",[]],
+["La casa por que preguntan ye ixa","la cása por que pregúntan ye ísha","La casa por la que preguntan es esa",[]],
+["Las claus han d'estar al caixón","las claus an d'estár al caishón","Las llaves tienen que estar en el cajón",[]]],
+"g":["Este, ixe, aquel","Ixe es ese, e ixa, esa: suenan íshe e ísha. Este se dice este o iste, y aquel, igual que en español. El posesivo suele ir detrás de casa: casa nuestra, casa suya.",[1,2]]},
+
+{"n":"Animales",
+"w":[
+["can","can","perro","",""],
+["gato","gáto","gato","",""],
+["caballo","cabállo","caballo","",""],
+["vaca","báca","vaca","",""],
+["paixaro","paisháro","pájaro","","En el este, muixón."],
+["burro","búrro","burro","",""]],
+"p":[
+["Tiengo dos gatos","tiéngo dos gátos","Tengo dos gatos",[]],
+["O gato negro","o gáto négro","El gato negro",[]],
+["Aquel can yera o suyo","aquél can yéra o súyo","Aquel perro era el suyo",[]]],
+"g":["Ye y yera","Ye es es o está, y yera, era o estaba. O suyo es el suyo; a suya, la suya. Con un nombre también se pone el artículo: o suyo can, su perro.",[2]]},
+
+{"n":"Cómo son las cosas",
+"w":[
+["gran","gran","grande","",""],
+["chicot","chicót","pequeño","",""],
+["nuevo","nuébo","nuevo","",""],
+["viello","biéllo","viejo","",""],
+["polito","políto","bonito","","Ella: polida."],
+["buen","buen","buen/bueno","","Buena, para lo femenino."]],
+"p":[
+["Conoixco un buen restaurant italián","conóishco un buen restaurán italián","Conozco un buen restaurante italiano",[]],
+["Ye muito fato","ye muíto fáto","Es muy tonto",[]],
+["S'ha chirau un airet mes bueno","s'a chiráu un airét mes buéno","Se ha levantado un airecillo muy bueno",[]],
+["Bella ye buena, muitas no en son","bélla ye buéna muítas no en son","Alguna es buena, muchas no lo son",[]]],
+"g":["Un airet","Para hacer algo pequeño o cariñoso se añade -et y -eta: aire, airet; un rato, un ratet. Con la gente también: mocet, chico; moceta, chica.",[2]]},
+
+{"n":"Los colores",
+"w":[
+["blanco","blánco","blanco","",""],
+["negro","négro","negro","",""],
+["royo","róyo","rojo","",""],
+["azul","azúl","azul","",""],
+["verde","bérde","verde","",""],
+["amariello","amariéllo","amarillo","",""]],
+"p":[
+["Blanco y negro, azul e royo","blánco i négro azúl e róyo","Blanco y negro, azul y rojo",["Azul e royo, blanco y negro"]],
+["O suyo complementario ye o royo","o súyo complementário ye o róyo","Su complementario es el rojo",[]],
+["A suya color complementaria ye l'azul","a súya colór complementária ye l'azúl","Su color complementario es el azul",[]],
+["O Sol ye clarament amarillenco","o sol ye claramén amarillénco","El Sol es claramente amarillento",[]]],
+"g":["La color, en femenino","Color puede ser femenino, como en el español antiguo: a suya color. Y «y» se escribe y o e: blanco y negro, azul e royo.",[0,2]]},
+
+{"n":"Números del 1 al 5",
+"w":[
+["uno","úno","uno","","Delante de un nombre, un y una."],
+["dos","dos","dos","",""],
+["tres","tres","tres","",""],
+["cuatro","cuátro","cuatro","","También cuatre."],
+["cinco","cínco","cinco","",""]],
+"p":[
+["El fayó dos vegadas","el fayó dos begádas","Lo hizo dos veces",[]],
+["Va venir fa dos días","ba benír fa dos días","Vino hace dos días",[]],
+["Esta tarde te'n daré tres","ésta tárde te'n daré tres","Esta tarde te daré tres",[]],
+["Cada mes agrupa un minimo de cuatre semanas","cáda mes agrúpa un minímo de cuátre semánas","Cada mes agrupa un mínimo de cuatro semanas",[]]],
+"g":["Va venir no es «va a venir»","Va venir quiere decir vino. En buena parte del aragonés, voi, vas, va y el infinitivo sin nada en medio hablan del pasado. Para el futuro se pone a: va a plever, va a llover.",[1]]},
+
+{"n":"Números del 6 al 10",
+"w":[
+["seis","seis","seis","",""],
+["siet","siet","siete","","También siete."],
+["ueito","uéito","ocho","",""],
+["nueu","nueu","nueve","",""],
+["diez","diez","diez","","En el este, deu."],
+["hora","óra","hora","",""]],
+"p":[
+["Un reloch tien dos u tres sayetas","un relóch tien dos u tres sayétas","Un reloj tiene dos o tres agujas",[]],
+["Nino, sabes si ya ye la hora de plegar?","níno sábes si ya ye la óra de plegár","Niño, ¿sabes si ya es hora de terminar?",[]],
+["Siete en ha saliu estianyo","siéte en a saliú estiáño","Siete han salido este año",[]]],
+"g":["La partícula en","En, ne o 'n quiere decir «de eso»: siete en ha saliu, «siete de eso ha salido». El español no la tiene; el francés y el catalán, sí. No hace falta traducirla.",[2]]},
+
+{"n":"Sitios",
+"w":[
+["ciudat","ciudát","ciudad","",""],
+["carrera","carréra","calle","","También es carretera."],
+["escuela","escuéla","escuela","",""],
+["botiga","botíga","tienda","",""],
+["aquí","aquí","aquí","",""],
+["an","an","donde/dónde","","En las preguntas también aón, adónde."]],
+"p":[
+["No quiero ir a l'escuela","no quiéro ir a l'escuéla","No quiero ir a la escuela",[]],
+["Án vives?","án bíbes","¿Dónde vives?",[]],
+["D'an yes?","d'an yes","¿De dónde eres?",[]],
+["Enta la dreta ye la botiga de Francho","énta la dréta ye la botíga de fráncho","Hacia la derecha está la tienda de Francho",["La botiga de Francho ye enta la dreta"]]],
+"g":["Ta y enta","Ta y enta dicen hacia dónde: ta casa, a casa; enta la dreta, hacia la derecha. Con el artículo se juntan: t'o monte, al monte; t'a escuela, a la escuela.",[3]]},
+
+{"n":"La naturaleza",
+"w":[
+["montanya","montáña","montaña","",""],
+["ibón","ibón","lago de montaña","","Los del Pirineo: ibón d'Estanés, ibón de Plan."],
+["mar","mar","mar","",""],
+["río","río","río","",""],
+["árbol","árbol","árbol","",""],
+["flor","flor","flor","",""]],
+"p":[
+["O río Ebro","o río ébro","El río Ebro",[]],
+["Os árbols son plantas con fusta","os árbols son plántas con fústa","Los árboles son plantas con madera",[]],
+["Chaca, la Perla d'o Pirineu, ye una capital turistica","cháca la pérla d'o pirinéu ye úna capitál turistíca","Jaca, la Perla del Pirineo, es una capital turística",[]],
+["Estiemos en Parzán","estiémos en parzán","Estuvimos en Parzán",[]]],
+"g":["D'o, d'a, n'o","De y el artículo se pegan con apóstrofo: d'o Pirineu, del Pirineo; d'a casa, de la casa; d'os, d'as. Con en, lo normal es escribirlo separado: en a plaza.",[2]]},
+
+{"n":"Qué tiempo hace",
+"w":[
+["sol","sol","sol","",""],
+["plevia","plébia","lluvia","",""],
+["nieu","nieu","nieve","",""],
+["aire","áire","viento/aire","",""],
+["frío","frío","frío","","También fredo."],
+["calor","calór","calor","",""]],
+"p":[
+["Fa muito frío","fa muíto frío","Hace mucho frío",[]],
+["Diz que va a plever, pero que no fará frío","diz que ba a plebér péro que no fará frío","Dice que va a llover, pero que no hará frío",[]],
+["La nueit ye freda","la nueit ye fréda","La noche es fría",[]],
+["Pleveba mas que no podeba","plebéba mas que no podéba","Llovía a más no poder",[]]],
+"g":["La b de los pasados","Donde el español dice llovía, podía o tenía, el aragonés guarda la b: pleveba, podeba, teneba. Es la misma del español cantaba.",[3]]},
+
+{"n":"Tengo hambre",
+"w":[
+["fambre","fámbre","hambre","",""],
+["set","set","sed","",""],
+["miedo","miédo","miedo","",""],
+["diners","dinérs","dinero","","En plural."],
+["libro","líbro","libro","",""]],
+"p":[
+["No tiengo garra libro","no tiéngo gárra líbro","No tengo ningún libro",[]],
+["No en tiengo garra","no en tiéngo gárra","No tengo ninguno",[]],
+["Tiengo muitas cosas pa fer","tiéngo muítas cósas pa fer","Tengo muchas cosas que hacer",[]],
+["No tiengo brenca perras","no tiéngo brénca pérras","No tengo nada de dinero",[]]],
+"g":["Garra","Garra es ninguno o ninguna, y no cambia: garra libro, ningún libro; garra casa, ninguna casa. También es la pierna: son dos palabras que se escriben igual.",[0,1]]},
+
+{"n":"Ayer, hoy, mañana",
+"w":[
+["hue","ue","hoy","",""],
+["ahier","aiér","ayer","",""],
+["manyana","mañána","mañana (el día siguiente)/mañana","",""],
+["maitín","maitín","mañana (parte del día)/mañana","",""],
+["agora","agóra","ahora","",""],
+["siempre","siémpre","siempre","",""]],
+"p":[
+["Manyana ya me vagará de fregar","mañána ya me bagará de fregár","Mañana ya tendré tiempo de fregar",[]],
+["Cualque día d'estes me'n voi de casa","cuálque día d'éstes me'n boi de cása","Un día de estos me voy de casa",[]],
+["Me lo pensarei, y talment manyana te diga","me lo pensaréi i talmén mañána te díga","Me lo pensaré, y quizá mañana te diga",[]]],
+"g":["Me'n voi","Irse es ir-se-ne, con la partícula ne: me'n voi, me voy; te'n vas, te vas; se'n va, se va. Se parece al francés je m'en vais.",[1]]},
+
+{"n":"Perdón, no entiendo",
+"w":[
+["perdón","perdón","perdón","",""],
+["entender","entendér","entender","",""],
+["saber","sabér","saber","",""],
+["poco","póco","poco","",""],
+["castellano","castelláno","español/castellano","",""],
+["per qué","per qué","por qué","","También por qué."]],
+"p":[
+["No entiendo","no entiéndo","No entiendo",[]],
+["Dengún no lo sabe","dengún no lo sábe","Nadie lo sabe",[]],
+["Tampoco no lo sé","tampóco no lo sé","Tampoco lo sé",[]],
+["Por favor, charra mas lento","por fabór chárra mas lénto","Por favor, habla más despacio",["Charra mas lento, por favor"]],
+["Por qué te me miras asinas?","por qué te me míras asínas","¿Por qué me miras así?",[]]],
+"g":["Nadie no lo sabe","Con palabras negativas, el aragonés repite el no aunque vayan delante: dengún no lo sabe, nadie lo sabe; tampoco no lo sé, tampoco lo sé; nunca no la he vista, nunca la he visto.",[1,2]]},
+
+{"n":"Comprar y pedir ayuda",
+"w":[
+["cuánto","cuánto","cuánto","",""],
+["crompar","crompár","comprar","",""],
+["caro","cáro","caro","",""],
+["aduya","adúya","ayuda","","Para pedir socorro: aduya!"],
+["medico","medíco","médico","",""],
+["hespital","espitál","hospital","",""]],
+"p":[
+["Cuánto ye?","cuánto ye","¿Cuánto es?",[]],
+["Puedo fer servir el telefon?","puédo fer serbír el teléfon","¿Puedo usar el teléfono?",[]],
+["No soi doctor","no soi doctór","No soy médico",[]],
+["Grita a la policía","gríta a la policía","Llama a la policía",[]],
+["An ye o escusau?","an ye o escusáu","¿Dónde está el baño?",[]]],
+"g":["Fer servir","Usar se dice fer servir, «hacer servir». Fer es hacer: foi, hago; fas, haces; fa, hace. Y la tilde de medíco, debajo, no es un error: en aragonés estas palabras suelen tener la fuerza en la penúltima sílaba.",[1]]},
+
+{"n":"De lunes a viernes",
+"w":[
+["semana","semána","semana","",""],
+["lunes","lúnes","lunes","",""],
+["martes","mártes","martes","",""],
+["miércols","miércols","miércoles","","También miercres."],
+["chueves","chuébes","jueves","",""],
+["viernes","biérnes","viernes","",""]],
+"p":[
+["Os días d'a semana","os días d'a semána","Los días de la semana",[]],
+["Ye situato entre o martes y o chueves","ye situáto éntre o mártes i o chuébes","Está situado entre el martes y el jueves",["Ye situato entre o chueves y o martes"]],
+["Si un mes prencipia en chueves habrá martes trece","si un mes prencípia en chuébes abrá mártes tréce","Si un mes empieza en jueves habrá martes trece",[]]],
+"g":["Situau y situato","El participio cambia según el valle: situau, cantau, en la mayor parte; situato, cantato, en Tella, Bielsa o Ansó. Los dos son correctos: casau y casato quieren decir casado.",[1]]},
+
+{"n":"Fiestas y meses",
+"w":[
+["sabado","sabádo","sábado","",""],
+["domingo","domíngo","domingo","","También dominche."],
+["cumpleanyos","cumpleáños","cumpleaños","",""],
+["fiesta","fiésta","fiesta","",""],
+["mes","mes","mes","",""],
+["anyo","áño","año","",""]],
+"p":[
+["En abril cada gota vale mil","en abríl cáda góta bále mil","En abril cada gota vale mil",[]],
+["Buenas pascuas","buénas páscuas","Felices Pascuas",[]],
+["El zaguer día de vacacions","el zaguér día de bacacións","El último día de vacaciones",[]],
+["Vas ir a la feria?","bas ir a la féria","¿Fuiste a la feria?",[]]],
+"g":["Vas ir","Aquí está otra vez el pasado con ir: vas ir es fuiste, no «vas a ir». Zaguer es último, y viene de zaga, como el español zaguero.",[2,3]]},
+
+{"n":"La ropa",
+"w":[
+["ropa","rópa","ropa","",""],
+["camisa","camísa","camisa","",""],
+["pantalons","pantalóns","pantalones","",""],
+["chaqueta","chaquéta","chaqueta","",""],
+["zapatos","zapátos","zapatos","",""]],
+"p":[
+["Fica las cosas dintro d'ixa caixa","fíca las cósas díntro d'ísha cáisha","Mete las cosas dentro de esa caja",[]],
+["Cal meter-se las lunetas de sol","cal metér-se las lunétas de sol","Hay que ponerse las gafas de sol",[]],
+["Cuan as mangas son curtas se puet dicir camiseta","cuan as mángas son cúrtas se puet dicír camiséta","Cuando las mangas son cortas se puede decir camiseta",[]]],
+"g":["Cal","Cal es hay que o hace falta: cal meter-se, hay que ponerse; no cal, no hace falta. Los pronombres que van detrás del verbo se unen con un guion: meter-se, fer-lo.",[1]]},
+
+{"n":"Verbos de cada día",
+"w":[
+["minchar","minchár","comer","",""],
+["beber","bebér","beber","",""],
+["dormir","dormír","dormir","",""],
+["treballar","treballár","trabajar","",""],
+["leyer","leyér","leer","",""],
+["escribir","escribír","escribir","",""]],
+"p":[
+["Dormir poco y treballar muito","dormír póco i treballár muíto","Dormir poco y trabajar mucho",["Treballar muito y dormir poco"]],
+["Me'n voi perque he de treballar","me'n boi pérque e de treballár","Me voy porque tengo que trabajar",[]],
+["He d'escribir isto","e d'escribír ísto","Tengo que escribir esto",[]],
+["Nusatros li faríanos leyer o libro","nusátros li faríanos leyér o líbro","Nosotros le haríamos leer el libro",[]]],
+"g":["Tengo que","La obligación se dice con haber de: he de treballar, tengo que trabajar; has de, tienes que; ha de, tiene que. Delante de vocal, la e se cae: he d'escribir.",[1,2]]},
+
+{"n":"Poder, querer, ir",
+"w":[
+["poder","podér","poder","",""],
+["querer","querér","querer","",""],
+["haber de","abér de","tener que/deber","",""],
+["ir","ir","ir","",""],
+["venir","benír","venir","",""],
+["dicir","dicír","decir","",""]],
+"p":[
+["Quiero lo mío","quiéro lo mío","Quiero lo mío",[]],
+["Ya podez comenzar","ya podéz comenzár","Ya podéis empezar",[]],
+["Aón vas?","aón bas","¿Adónde vas?",[]],
+["Vien dende casa suya china-chana cada día","bien dénde cása súya chína-chána cáda día","Viene desde su casa poquito a poco todos los días",[]],
+["He de fer isto","e de fer ísto","Tengo que hacer esto",[]]],
+"g":["Podez, minchaz, trobarez","Con vosotros, el verbo acaba en -z: podez, podéis; minchaz, coméis; trobarez, encontraréis. China-chana es una de esas parejas de palabras que tanto gustan en Aragón: despacito, sin prisa.",[1,3]]},
+
+{"n":"Lo que ha pasado",
+"w":[
+["feito","féito","hecho","","También feto."],
+["visto","bísto","visto","",""],
+["dito","díto","dicho","",""],
+["minchau","mincháu","comido","",""],
+["iu","iu","ido","",""],
+["crompau","crompáu","comprado","",""]],
+"p":[
+["Qué has feito?","qué as féito","¿Qué has hecho?",[]],
+["Nunca no la he vista","núnca no la e bísta","Nunca la he visto",[]],
+["Te l'has minchau","te l'as mincháu","Te lo has comido",[]],
+["Li agradeixem el favor que nos ha feito","li agradeishém el fabór que nos a féito","Le agradecemos el favor que nos ha hecho",[]]],
+"g":["La he vista","El participio puede concordar con aquello de lo que se habla: la he vista, «la he vista a ella». Los verbos en -ar hacen -au, minchau; los demás, -iu: entendiu, saliu, iu.",[1,2]]},
+
+{"n":"Encontrar el camino",
+"w":[
+["man dreita","man dréita","derecha/mano derecha","",""],
+["man cucha","man cúcha","izquierda/mano izquierda","","También man zurda."],
+["leixos","léishos","lejos","","También luent."],
+["cerca","cérca","cerca","",""],
+["estación","estación","estación","",""],
+["ilesia","ilésia","iglesia","",""]],
+"p":[
+["Como yera leixos nos el puyaban allí","cómo yéra léishos nos el puyában allí","Como estaba lejos nos lo subían allí",[]],
+["Ixe lugar no teneba muitas casas","íshe lugár no tenéba muítas cásas","Ese pueblo no tenía muchas casas",[]],
+["No va ta garra cabo","no ba ta gárra cábo","No va a ninguna parte",[]],
+["Lo viyó salir d'a casa","lo biyó salír d'a cása","Lo vio salir de la casa",[]]],
+"g":["Puyar y baixar","Puyar es subir, y baixar, bajar. Lugar es también pueblo: en Aragón, un lugar es un pueblo pequeño, como en el «lugar de la Mancha» del Quijote.",[0,1]]},
+
+{"n":"En la mesa",
+"w":[
+["sal","sal","sal","",""],
+["zucre","zúcre","azúcar","",""],
+["aceite","acéite","aceite","",""],
+["mazana","mazána","manzana","",""],
+["trunfa","trúnfa","patata","",""],
+["cuitiello","cuitiéllo","cuchillo","",""]],
+"p":[
+["No queda brenca de sal","no quéda brénca de sal","No queda nada de sal",[]],
+["No gastes brenca d'aceite","no gástes brénca d'acéite","No gastes nada de aceite",[]],
+["No tiene mas mazanas que tu","no tiéne mas mazánas que tu","No tiene más manzanas que tú",[]]],
+"g":["-iello, el sufijo antiguo","Cuitiello es cuchillo; amariello, amarillo; siella, silla; martiello, martillo. El español antiguo también decía castiello y siella; luego redujo el ie, y el aragonés lo guardó.",[]]},
+
+{"n":"El cuerpo",
+"w":[
+["cabeza","cabéza","cabeza","","También tozuelo."],
+["uello","uéllo","ojo","",""],
+["boca","bóca","boca","",""],
+["man","man","mano","",""],
+["garra","gárra","pierna","",""],
+["piet","piet","pie","","En plural, piez."]],
+"p":[
+["Me fa mal la garra","me fa mal la gárra","Me duele la pierna",[]],
+["En fa tanto de mal","en fa tánto de mal","Duele tanto",[]],
+["La moceta se raspalla es pels","la mocéta se raspálla es pels","La chica se cepilla el pelo",[]]],
+"g":["Me fa mal","Doler es fer mal, «hacer mal»: me fa mal la garra, me duele la pierna; me fa mal la cabeza, me duele la cabeza.",[0,1]]},
+
+{"n":"Las estaciones y el cielo",
+"w":[
+["primavera","primabéra","primavera","",""],
+["verano","beráno","verano","",""],
+["agüerro","agüérro","otoño","",""],
+["hibierno","ibiérno","invierno","",""],
+["luna","lúna","luna","",""],
+["estrela","estréla","estrella","",""]],
+"p":[
+["As cuatre estacions son primavera, verano, agüerro y hibierno","as cuátre estacións son primabéra beráno agüérro i ibiérno","Las cuatro estaciones son primavera, verano, otoño e invierno",[]],
+["El cielo ye estrellau","el ciélo ye estrelláu","El cielo está estrellado",[]],
+["Estudio cada nueit sin descansar","estúdio cáda nueit sin descansár","Estudio todas las noches sin descansar",[]]]}]}

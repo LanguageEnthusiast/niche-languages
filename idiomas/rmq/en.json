@@ -1,0 +1,496 @@
+{"niveles":[
+["First steps","Say hello, say who you are, talk about your people and your home, and spot the Caló hidden in Spanish."],
+["Everyday life","Name the days, clothes and the body, and say what you do, what you want and what you have done."]],
+
+"lecciones":[
+{"n":"Hello and truth",
+"w":[
+["hello","oh-REE"],
+["yes","OON-gah"],
+["no","nah-NY","Spanish slang has “nanay” for a flat no."],
+["well/fine","mees-TOH"],
+["good","lah-CHOH","Feminine, lachí."],
+["gratitude/grace/thanks","gah-rah-pah-TEE"]],
+"p":[
+["You have thought well","mees-TOS hahs pen-chah-BAH-doh"],
+["Do not fear, María","nah kahn-GEH-les mah-REE-ah"],
+["Truly I tell you","ah-roh-mah-LEE teh peh-NEH-loh"]],
+"g":["What Caló is","It is the language of the Roma of Spain: words that came from India set on top of Spanish grammar. Z is th in think, j is the ch in loch, ñ the ny in canyon and ll the lli in million; h is silent. The guide under each word marks the stressed syllable, very often the last, in capitals. The sentences come from 19th-century books, so they sound old."]},
+
+{"n":"Day and night",
+"w":[
+["day","chee-BEH","Days: chibeses."],
+["night","rah-CHEE"],
+["afternoon/late","tah-SAH-tah"],
+["how/like","SAH-tah"],
+["and","tah","The Spanish y is used too."],
+["greet/to greet","ahs-pah-SAHR"]],
+"p":[
+["And one day it happened","y ah-nah-KOH YEH-keh chee-BES"],
+["And when it was day","y poor see-NAH-bah deh chee-BES"],
+["Because it is late","PREH-sahs tah-SAH-tah see-NEH-lah"],
+["Greet no one","nah ahs-pah-SAH-rays ah KY-keh"]],
+"g":["Verbs, Spanish style","Verbs end in -ar and take Spanish endings: aspasar, to greet; aspasareis, you all will greet. Many have a long form in -elar that says the same more strongly: penar and penelar, to say."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","MEN-dah","Spanish slang keeps “mi menda”, yours truly."],
+["you","TOO-kweh"],
+["he","oh","With an accent. Without it, o is “the”."],
+["she","see-ROH"],
+["we","ah-MAHN-geh"],
+["you (plural)/you all","SAHN-geh"]],
+"p":[
+["I am old","MEN-dah see-NEH-loh poo-ROH"],
+["You are my son","TOO-kweh see-NEH-lahs meen-RYOH chah-boh-ROH"],
+["And you all, who do you say?","y SAHN-geh koyn peh-NEH-lighs"]],
+"g":["I am, you are, he is","To be is a single verb, sinar or sinelar: menda sinelo, I am; tucue sinelas, you are; ó sinela, he is; sinaba, was."]},
+
+{"n":"How each one is",
+"w":[
+["happy/glad","ah-len-DOY"],
+["ill/sick","nah-sah-LOH","Feminine, nasallí."],
+["sad","chah-rah-bah-ROH"],
+["old","poo-ROH","Feminine, purí."],
+["rich","bahl-bah-LOH"],
+["poor","choh-roh-ROH"]],
+"p":[
+["He was a rich man","see-NAH-bah mah-NOO bahl-bah-LOH"],
+["He is feeling a little ill","soh-kah-BEH-lah goo-LOO nah-sah-LOH"],
+["Blessed are the poor","mah-khah-RAH-dos os choh-roh-RES"]],
+"g":["-ó, -í, -és","Nouns and qualities usually end in -ó for the masculine and -í for the feminine: chororó, chororí. The plural of -ó is -és: chororés, the poor."]},
+
+{"n":"Name and language",
+"w":[
+["name","NAH-oh"],
+["language/speech","CHEE-peh"],
+["Romani (person)","kah-loh-RROH","Feminine, calorrí. Also caló, which gives the language its name."],
+["friend/acquaintance","mon-ROH"],
+["who","koyn"],
+["speak/to speak","chah-moo-LYAHR","In Spanish slang, “chamullar” is to chat."]],
+"p":[
+["His name is Juan","khwahn see-NEH-lah soo NAH-oh"],
+["What name do you have?","keh NAH-oh teh-REH-lahs TOO-kweh"],
+["Who is this?","koyn see-NEH-lah oh-KOH-nah"],
+["I am Gabriel","see-NEH-loh gahb-RYEL"]]},
+
+{"n":"The family",
+"w":[
+["father","bah-TOO","Dad is dadá."],
+["mother","dy"],
+["brother","plahl"],
+["sister","pen-CHEE"],
+["son","chah-boh-ROH","This is where Spanish “chaval”, lad, comes from. English chav may be its cousin."],
+["daughter","doo-GEE-dah"]],
+"p":[
+["Your brother has come","hah ah-bee-LYAH-doh tee-ROH plahl"],
+["I have five brothers","teh-REH-loh pahnsch plah-loh-RES"],
+["Your mother and your brothers are outside","tee-REE dy y tee-RES plah-loh-RES see-NEH-lahn ah-BREE"],
+["Honour your father","pah-chee-BEH-lah ah tee-ROH bah-TOO"]],
+"g":["My, your, his","They agree with the noun: minrió, minrí, my; tiró, tirí, your; desqueró, desquerí, his. In the plural, tirés plalorés, your brothers."]},
+
+{"n":"People",
+"w":[
+["man","mah-NOO"],
+["woman","kah-CHEE"],
+["wife/married woman","roh-MEE","Husband is rom."],
+["child/little boy","chah-BOH","Feminine, chabí."],
+["girl","beh-doh-REE","A young man is bedoró."],
+["people","sweh-TEE"]],
+"p":[
+["Do you see this woman?","dee-KEH-lahs oh-KOH-nah kahd-CHEE"],
+["This man was good","oh-KOH-nah mah-NOO see-NAH-bah lah-CHOH"],
+["The girl is not dead","nah see-NEH-lah moo-LEE ah beh-doh-REE"],
+["The Romani people","ah sweh-TEE kah-LYEE"]],
+"g":["O, a: the","The article is o or or for masculine words and a for feminine ones: a bedorí, the girl; o manú, the man. In the plural, os and as. Don't mix up this a with á, “to”, which carries an accent in old books."]},
+
+{"n":"Eating",
+"w":[
+["bread","mahn-ROH"],
+["cheese","kee-RAH"],
+["meat","mahs"],
+["fish","mah-CHOH"],
+["egg","peh-LEH"],
+["soup","khee-BEE-chah"]],
+"p":[
+["Lend me three loaves","pres-teh-lah-MAHN-geh treen mahn-RES"],
+["And the two fishes","y os dwee mah-CHES"],
+["He took the bread and broke it","oos-tee-LOH oh mahn-ROH y oh ahs-pah-rah-BOH"],
+["He asked for two fried eggs for lunch","mahn-GOH dwee peh-LES ah-kheh-ree-THAH-os pah boo-feh-teh-AHR"]],
+"g":["To ask is mangar","Mangar is to ask for, though Spanish has given the word another sense, to steal. Mangó, he asked for. And mangue, which looks like it, is “me”: prestelamangue, lend me."]},
+
+{"n":"Drinking",
+"w":[
+["water","pah-NYEE"],
+["milk","choo-TEE"],
+["wine","mol"],
+["brandy/spirits","peh-nyahs-kah-ROH"],
+["drink/to drink","pee-YAHR","“Privar”, to drink in Spanish slang, is Caló too."]],
+"p":[
+["The wine will be spilt","oh mol seh boo-tah-nah-RAH"],
+["He neither ate bread nor drank wine","nah khah-MAH-bah mahn-ROH nee pee-YAH-bah mol"],
+["You gave me no water","nah dee-NYAHS-teh MAHN-geh pah-NYEE"]],
+"g":["Not is na","To say “not” in front of a verb, use na: na jamaba, he did not eat. Nanai is kept for a “no” on its own."]},
+
+{"n":"The house",
+"w":[
+["house/home","ker"],
+["door","boon-DAHL"],
+["window","ber-dah-koo-NYEE"],
+["bed","cheh-ree-PEN","Spanish slang says “piltra”, which is also found in Caló."],
+["table","men-sah-LYEH"],
+["chair/seat","bes-TEE"]],
+"p":[
+["He went off to his house","seh chah-LOH ah soo ker"],
+["Take your bed","oos-TEE-lah toon cheh-ree-PEN"],
+["Go back to your house","leem-bee-dyah-TOO-kweh ah toon ker"],
+["I will go back to my house","MAHN-geh leem-bee-dyah-REH ah meen-RYOH ker"]]},
+
+{"n":"Animals",
+"w":[
+["dog","choo-KEL"],
+["cat","mah-chee-KOH"],
+["horse","grahs-TEH"],
+["cow","boo-REE","Ox is burú."],
+["bird","chee-ree-KLOH"],
+["donkey","grel"]],
+"p":[
+["The dogs came","ah-bee-LYAH-bahn os choo-KEH-les"],
+["Bring a calf","lah-neh-LAHD goh-ROOY chee-noh-ROH"],
+["When the cock sings, the day comes","boos or bahs-NOH khee-LYAH-bah or chee-BEH ah-BEE-lyah"]]},
+
+{"n":"What things are like",
+"w":[
+["this/that","oh-KOH-noh"],
+["big","bah-ROH","Feminine, barí."],
+["small/little","chee-noh-RREH"],
+["new","neh-BOH","Feminine, nebí."],
+["bad/ugly","choh-RREH","Feminine, chorrí."],
+["thing","boo-CHEE"]],
+"p":[
+["What thing is this?","keh boo-CHEE see-NEH-lah oh-KOH-nah"],
+["He brings nothing new","nah lah-NEH-lah chee eh neh-BOH"],
+["The old is better","feh-TER see-NEH-lah oh poo-ROH"],
+["The good man","oh mah-NOO lah-CHOH"]],
+"g":["More and better","More is buter: buter baró, bigger. Better is fetér, and very is but."]},
+
+{"n":"Colours",
+"w":[
+["white","pahr-NOH"],
+["black","gah-lyahr-DOH"],
+["red","loh-LOH"],
+["blue","khool"],
+["green","BAHR-dree"],
+["yellow","bah-tah-koh-LEH"]],
+"p":[
+["Look here","dee-keh-LAHD ah-KOY"],
+["He saw two boats","dee-KOH dwee ber-DES"],
+["Because my eyes have seen","PREH-sahs hahn dee-KAH-doh meen-REE-ahs ah-KEE-ahs"]],
+"g":["Seeing and looking","Dicar is to see and diquelar, to look: English slang has “take a dekko”, from the same root. Dicó, he saw; han dicado, they have seen; diquelad, look, all of you."]},
+
+{"n":"Numbers 1 to 5",
+"w":[
+["one/a","YEH-keh"],
+["two","dwee"],
+["three","treen"],
+["four","os-TAHR"],
+["five","PAHN-cheh","Also pansch."]],
+"p":[
+["The two eyes of the face","ahs dwee ah-KEE-ahs yah chee-CHEE"],
+["The five fingers of the hand","ahs PAHN-cheh ahn-goos-TEE-ahs yah BAH-eh"],
+["A man had two sons","mah-NOO teh-reh-LOH dwee chah-boh-RES"]],
+"g":["Numbers from India","Dui, trin, ostar and panche are relatives of the Hindi numbers do, tin, char, panch. The Roma left the north of India about a thousand years ago and brought them along. Punch, the drink of five ingredients, may have the same root."]},
+
+{"n":"Numbers 6 to 10",
+"w":[
+["six","KHOH-beh"],
+["seven","es-TER","Also eftá."],
+["eight","oh-TOR"],
+["nine","neh-BEL","Also esnia."],
+["ten","DEH-keh"],
+["hour","oh-KAH-nah"]],
+"p":[
+["Half past six","ahs KHOH-beh y mah-kah-RAH"],
+["They were seven brothers","see-NAH-bahn ef-TAH plah-loh-RES"],
+["He gave them ten coins","les dee-NYOH DEH-keh es-tong-REE-ahs"]]},
+
+{"n":"Places",
+"w":[
+["city","foh-ROH"],
+["street","oo-LEE-chah"],
+["shop","kah-chee-mah-NEE"],
+["square/market","mahs-keh-ROH"],
+["here","ah-KOY"],
+["where","DOO-keh","Also anduque."]],
+"p":[
+["He is not here","nah see-NEH-lah ah-KOY"],
+["On seeing the city","ahl dee-KAHR oh foh-ROS"],
+["Where is the room?","ahn-DOO-keh see-NEH-lah ah koo-MOH-rrah"],
+["In the city of David","ahn-DREH oh foh-ROS deh dah-VEED"]],
+"g":["In is andré","André is in or inside: andré o forós, in the city. Foró and forós are two ways of saying city. Outside is abrí, and of is e or ye."]},
+
+{"n":"Nature",
+"w":[
+["mountain/hill","boor"],
+["sea","moh-ROH"],
+["river","len","The Guadalquivir is Len Baró, the big river. Its Arabic name says the same."],
+["tree","kahrch-TAH"],
+["flower","thoo-KHEH-myah"],
+["land/country","CHEE-ken"]],
+"p":[
+["To the Mount of Olives","ahl boor es theh-TAH-lyahs"],
+["The flood came","ah-bee-LYOH ah pah-NYEE bah-REE"],
+["Every mountain","sah-ROH boor"],
+["Let them flee to the mountains","nah-khah-LEH-len ah os BOO-res"]]},
+
+{"n":"What the weather is like",
+"w":[
+["sun","kahm"],
+["rain","bree-KHEEN-dah"],
+["snow","khee-BEH"],
+["wind","beh-AHR"],
+["cold","bah-roh-KHEEL"],
+["heat","khahr"]],
+"p":[
+["It will be hot","khahr keh-reh-lah-RAH"],
+["The sun has set","oh kahm hah chah-LAH-doh os-teh-LEE"],
+["He spoke to the wind","chah-moo-LYOH ahl beh-AHR"]],
+"g":["It makes heat","Querelar is to make or do, and it serves for the weather too, as in Spanish: jar querelará, “it will make heat”, it will be hot."]},
+
+{"n":"I am hungry",
+"w":[
+["have/to have","teh-reh-LAHR"],
+["hunger","boh-KEE"],
+["thirst","khah-pee-LYEE"],
+["fear","kahn-GEH-loh","Spanish slang uses the very same word."],
+["money","pahr-NEH","It has also passed as it is into Spanish slang."],
+["book","gah-bee-KOH-teh"]],
+"p":[
+["He was hungry","teh-reh-LAH-bah boh-KEES"],
+["I am dying of hunger","see-NEH-loh meh-RAHN-doh deh boh-KEES"],
+["Why are you all afraid?","preh-SAHS teh-REH-lighs dahl"],
+["There he lost all his money","oh-TEH nah-khah-BOH sah-ROH oh pahr-NEH"]],
+"g":["To have","Terelar is to have, both for owning and for “I have done”: terelo, I have; terelas, you have; terela, he has. You have hunger and fear, you aren't them. Dal is another word for fear, the one used in the old texts."]},
+
+{"n":"Yesterday, today, tomorrow",
+"w":[
+["today","seh-KHOH-nyah","Also achibés."],
+["yesterday","ah-cheh-TEH"],
+["tomorrow","kah-lyee-KOH"],
+["now/already","ah-KAH-nah"],
+["always","del-TOH"],
+["never","NAHR-dyahn"]],
+"p":[
+["Today we have seen wonders","ah-chee-BES HEH-mos dee-KAH-doh THEE-bos"],
+["You are always with me","del-TOH see-NEH-lahs kon-ah-MAHN-geh"],
+["He has now been found","ah-KAH-nah see-NEH-lah ah-lah-CHAH-doh"]]},
+
+{"n":"Knowing and not knowing",
+"w":[
+["forgive/to forgive","er-tee-NAHR"],
+["understand/to understand","khah-bee-LYAHR"],
+["know/to know","chah-neh-LAHR","In Spanish slang, “chanelar” is to be good at something."],
+["much/a lot","bah-ree-BOO"],
+["little (not much)","free-MEH"],
+["because/why","PREH-sahs"]],
+"p":[
+["And nobody knows","y KY-keh chah-NEH-lah"],
+["They know not what they do","nah chah-NEH-lahn mah keh-REH-lahn"],
+["Because she loved much","PREH-sahs kah-meh-LOH bah-ree-BOO"],
+["He speaks nothing but the truth","nah ah-rah-KEH-rah boo-TER sos chah-chee-PEN"]],
+"g":["Nouns in -ipén","With -ipén or -ipen you make abstract nouns: chachipén, truth; lachipén, goodness, from lachó; meripén, death, from merar. Spanish slang “chachi”, great, comes from chachipén."]},
+
+{"n":"Shopping and asking for help",
+"w":[
+["how much","kee-CHEE"],
+["buy/to buy","kee-NAHR"],
+["expensive/dear","bool-MOON"],
+["help/to help","ah-khee-LAHR"],
+["doctor","sah-lah-mee-TOH"],
+["hospital","KOH-toh"]],
+"p":[
+["Nothing is bought without money","nah seh KEE-nah boo-CHEE nee khahn-doh-ROH"],
+["And you, how much do you owe?","y TOO-kweh KWAHN-toh deh-bee-sah-REH-lahs"],
+["I have bought five yoke of oxen","heh kee-NAH-doh pahnsch YOON-tahs deh goh-RWES"]]},
+
+{"n":"Monday to Friday",
+"w":[
+["week","DRAH-myah"],
+["Monday","lee-MEE-tren"],
+["Tuesday","ger-geh-REH"],
+["Wednesday","sees-koon-DEH"],
+["Thursday","kahs-kah-NYEH"],
+["Friday","ah-khoh-ROH"]],
+"p":[
+["Twice every week","dwee BEH-gighs sah-REE seh-MAH-nah"],
+["In those days","ahn-DREH oh-KOH-lahs chee-BEH-ses"],
+["Every day","KAH-tah chee-BES"]]},
+
+{"n":"Holidays and months",
+"w":[
+["Saturday","kahn-CHEH"],
+["Sunday","koor-KOH"],
+["party/festival","oo-LAH-keh"],
+["month","choh-NOH"],
+["year","BREH-kheh","Also dañé."],
+["wedding","roh-mahn-dee-NYEE-pen"]],
+"p":[
+["The festivals of the church","os oo-LAH-kes yah kahng-REE"],
+["April and May make the year","ahl-PAHN-dee tah keen-dah-LEH groh-VEH-lahn or dah-NYEH"],
+["Five months","pahnsch choh-NOS"],
+["The year eight hundred","or BREH-kheh oh-tor-GRES"]]},
+
+{"n":"Clothes",
+"w":[
+["shirt","LEE-mah"],
+["stocking/sock","soh-leh-BAH"],
+["hat","kahs-toh-RROH"],
+["cape/cloak","PLAHS-tah"],
+["shoe","tee-rah-KHY"],
+["skirt","CHER-khah"]],
+"p":[
+["Nor have two tunics","nee teh-REH-lays dwee koh-NEH-les"],
+["He was already dressed","see-NAH-bah ah-KAH-nah ves-TEE-doh"],
+["The man who has two tunics","oh mah-NOO sos teh-REH-lah dwees koh-NEH-les"]],
+"g":["Sos is who, that","To link sentences use sos: o manú sos terela, the man who has. It works for people and for things."]},
+
+{"n":"Everyday verbs",
+"w":[
+["eat/to eat","khah-MAHR","Also jalar, as in Spanish slang."],
+["sleep/to sleep","sor-NAHR","Spanish slang “sobar”, to sleep, comes from its brother sobelar."],
+["work/to work","rahn-dee-NYAHR"],
+["read/to read","lee-reh-NAHR"],
+["write/to write","lee-bah-NAHR"],
+["sing/to sing","gee-yah-BAHR"]],
+"p":[
+["And they all ate","y khah-MAH-ron os sah-RES"],
+["Thus it is written","ahn-DYAHR see-NEH-lah lee-bah-NAH-doh"],
+["Serve me something to eat","chee-teh-LAH-meh deh khah-MAHR"],
+["The girl is not dead, but sleeping","nah see-NEH-lah moo-LEE ah beh-doh-REE SEE-noh keh soh-BEH-lah"]],
+"g":["Talking about the past","The past is the Spanish one: jamé, I ate; jamaste, you ate; jamó, he ate; jamaron, they ate. It is the same for every verb, with no exceptions."]},
+
+{"n":"Want, can, go",
+"w":[
+["want/love/to want","kah-meh-LAHR","In Spanish, “camelar” is to charm or sweet-talk."],
+["can/be able","ahs-tee-SAHR"],
+["go/to go","chah-LAHR"],
+["come/arrive/to come","ah-bee-LYAHR"],
+["do/make/to do","keh-RAHR","Also querelar."],
+["say/to say","peh-NAHR"]],
+"p":[
+["What shall we do?","keh keh-reh-lah-REH-mos"],
+["They want to see you","teh kah-MEH-lahn dee-KAHR"],
+["I have to go","MAHN-geh KHOM-teh chah-LAHR"],
+["Then who can be saved?","pwes koyn ahs-tee-sah-REH-lah sahl-VAHR-seh"]],
+"g":["You must and you can","Three words never change: jomte, one must; astis, one can; and nastis, one cannot. Mangue jomte chalar is “to me it is necessary to go”."]},
+
+{"n":"What has happened",
+"w":[
+["seen","dee-KAH-oh"],
+["gone","chah-LAH-oh"],
+["done/made","keh-RAH-oh"],
+["come (already)/arrived","ah-bee-lyeh-LAH-oh"],
+["said/spoken","peh-NAH-oh"],
+["dead","moo-LOH","Feminine, mulí."]],
+"p":[
+["I have seen him","teh-REH-loh dee-KAH-oh ah oh"],
+["Why have you not gone?","preh-SAHS neh EYES-nahs chah-LAH-oh"],
+["He told me to do it, and I have done it","peh-NOH MAHN-geh keh-RAHR oh-KOH-noh y teh-REH-loh keh-RAH-oh"],
+["The princes have now arrived","ah-KAH-nah teh-REH-lahn ah-bee-lyeh-LAH-oh os mahn-KLAH-yes"]],
+"g":["I have seen","“I have seen” is said with terelar and the verb ending in -ao: terelo dicao. The d of Spanish -ado was lost long ago, just as in Andalusian speech."]},
+
+{"n":"Finding the way",
+"w":[
+["road/way","droon"],
+["left","YES-drah"],
+["right","bahs-tah-REH"],
+["far","ah-loo-NEH","Also dur."],
+["near","soom-pah-RAHL"],
+["church","kahng-REE"]],
+"p":[
+["He passed by far away","nah-KOH deh door"],
+["And when he was near","y poor see-NAH-bah soon-pah-RAHL"],
+["Go to the roads","chahl ah os droo-NES"],
+["And they, by the road","y khoo-NOS soon-pah-RAHL ahl droon"]]},
+
+{"n":"At the table",
+"w":[
+["salt","lon"],
+["sugar","gah-loo-CHEE"],
+["oil","AHM-pyoh"],
+["apple","POH-bah"],
+["potato","bee-tah-khee-MEE"],
+["honey","ah-GEE"]],
+"p":[
+["Salt is good","lah-CHEE see-NEH-lah lah lon"],
+["A hundred barrels of oil","kyen pee-GOH-tes deh AHM-pyoh"],
+["And they ate their fill","y seh peh-reh-LAH-ron"]]},
+
+{"n":"The body",
+"w":[
+["head","kheh-ROH"],
+["eye","ah-KEE","Not Spanish “aquí”, here, which in Caló is acoi."],
+["mouth","mwee","“Mui”, mouth or face, is heard in Spanish too."],
+["hand","BAHS-teh"],
+["foot","peen-REH","Spanish slang “pinreles”, feet, comes from here."],
+["heart","gahr-loh-CHEEN"]],
+"p":[
+["Stretch out your hand","boo-CHAH-rah toon BAHS-teh"],
+["He raised his eyes to heaven","ahr-dee-NYOH ahs ah-KEE-ahs ahl tahr-PEH"],
+["Look at my hands and my feet","dee-keh-LAHD meen-REE-ahs BAHS-tes y meen-RES peen-DRES"],
+["She opened all her heart","peen-drah-beh-LOH sah-ROH soon gahr-loh-CHEEN"]]},
+
+{"n":"The sky and music",
+"w":[
+["summer","kahn-RYAH-noh"],
+["winter","ven"],
+["moon","chee-moo-TREE"],
+["star","oo-choor-gah-NYEE"],
+["sky/heaven","TAHR-peh"],
+["guitar","bah-khah-NYEE"]],
+"p":[
+["Summer is near","soon-pah-RAHL see-NEH-lah oh kahn-RYAH-noh"],
+["Heaven opened","seh des-pahn-DOH oh TAHR-peh"],
+["In heaven","ahn-DREH oh TAHR-peh"]],
+"g":["Neither spring nor autumn","The 1867 dictionary only has names for summer, canriano, and winter, ven. For the other two seasons it gives none."]}],
+
+"info":{
+"familia": [
+"Mixed language",
+"Romani vocabulary (Indo-European, Indo-Aryan)",
+"Spanish grammar"
+],
+"hablantes": "No reliable figures",
+"detalle": "Between 40,000 and 70,000 people in Spain and Portugal are often quoted, but those who study it warn that there is hardly any data on its real use. Today it survives above all as a vocabulary inside Spanish.",
+"historia": [
+"The ancestors of the Romani people left the north of India about a thousand years ago, and their language, Romani, is related to Hindi. On the Iberian Peninsula they are documented from 1425.",
+"From 1499 they suffered centuries of laws against them. In 1633 their language was banned, and in 1749, in the Great Round-up, thousands of people were jailed just for being Roma. In those conditions Romani was gradually lost, and Caló was what remained.",
+"Many of its words live on in everyone's Spanish: chaval, lad; currar, to work; molar, to be cool."
+],
+"fuentes": [
+[
+"Gobierno de España: 600 años del pueblo gitano",
+"https://www.dsca.gob.es/es/600-anos-pueblo-gitano/historia"
+],
+[
+"Universidad de Granada: J. Gamella y otros, sobre el caló",
+"https://www.ugr.es/%7Epwlac/G27_39Juan_Gamella-y-otros.html"
+],
+[
+"Wikipedia: Caló language",
+"https://en.wikipedia.org/wiki/Cal%C3%B3_language"
+],
+[
+"Government of Spain: 600 years of the Romani people",
+"https://www.dsca.gob.es/es/600-anos-pueblo-gitano/historia"
+],
+[
+"University of Granada: J. Gamella and others, on Caló",
+"https://www.ugr.es/%7Epwlac/G27_39Juan_Gamella-y-otros.html"
+]
+]
+},
+
+"arte":"A Romani wagon at night, by a bonfire, under the moon, and the greeting orí, hello",
+
+"creditos":"# Sources of the Caló course\n\nVariety: the Caló of the Roma of Spain as it was collected in the 19th century.\n\nThe sentences are literal and come from two works in the public domain:\n\n- Francisco Quindalé (Francisco de Sales Mayo), *Diccionario gitano. Epítome de gramática gitana y vocabulario caló-castellano*, Madrid, 1867, on [Wikisource](https://es.wikisource.org/wiki/Diccionario_gitano). The translations rely on his.\n- George Borrow, *Embéo e Majaró Lucas*, the Gospel of Luke translated into Caló, Madrid, 1837, on the [Internet Archive](https://archive.org/details/emboemajarlucas29470gut). Chapter and verse are given; the translations were written for the course.\n\nMany are pieces of a longer sentence. Only punctuation and capital letters have been changed, and the accents and the ñ missing in Borrow have been restored, following Quindalé.\n\nWords: all of them are in Quindalé's vocabulary or grammar, except `bedorí`, the regular feminine of `bedoró`, which Borrow uses. The syllables, the notes and the grammar of the course were written for the app.\n\nFlag, cover and ruffles: drawn for the app.\n=etiquetas\n\n## Hello and truth\n- Mistós has penchabado (*Embéo e Majaró Lucas*, 7, 43)\n- Na cangueles María (*Embéo e Majaró Lucas*, 1, 30)\n- Aromalí te penelo (*Embéo e Majaró Lucas*, 23, 43)\n\n## Day and night\n- Y anacó yeque chibés (*Embéo e Majaró Lucas*, 20, 1)\n- Y pur sinaba de chibés (*Embéo e Majaró Lucas*, 4, 42)\n- Presas tasata sinela (*Embéo e Majaró Lucas*, 24, 29)\n- Na aspasareis a caique (Quindalé, voz *aspasar*)\n\n## I, you, he, she\n- Menda sinelo puró (*Embéo e Majaró Lucas*, 1, 18)\n- Tucue sinelas minrió chaboró (*Embéo e Majaró Lucas*, 3, 22)\n- Y sangue coin penelais (*Embéo e Majaró Lucas*, 9, 20)\n\n## How each one is\n- Sinaba manú balbaló (*Embéo e Majaró Lucas*, 16, 1)\n- Socabela gulú nasaló (Quindalé, voz *gulu*)\n- Majarados os chororés (*Embéo e Majaró Lucas*, 6, 20)\n\n## Name and language\n- Juan sinela su nao (*Embéo e Majaró Lucas*, 1, 63)\n- ¿Qué nao terelas tucue? (*Embéo e Majaró Lucas*, 8, 30)\n- ¿Coin sinela ocona? (*Embéo e Majaró Lucas*, 5, 21)\n- Sinelo Gabriel (*Embéo e Majaró Lucas*, 1, 19)\n\n## The family\n- Ha abillado tiró plal (*Embéo e Majaró Lucas*, 15, 27)\n- Terelo pansch plalorés (*Embéo e Majaró Lucas*, 16, 28)\n- Tirí dai y tirés plalorés sinelan abrí (*Embéo e Majaró Lucas*, 8, 20)\n- Pachibela á tiró batú (*Embéo e Majaró Lucas*, 18, 20)\n\n## People\n- ¿Diquelas ocona cadchí? (*Embéo e Majaró Lucas*, 7, 44)\n- Ocona manú sinaba lachó (*Embéo e Majaró Lucas*, 23, 47)\n- Na sinela mulí a bedorí (*Embéo e Majaró Lucas*, 8, 52)\n- A suetí callí (Quindalé, voz *caló, llí*)\n\n## Eating\n- Prestelamangue trin manrés (*Embéo e Majaró Lucas*, 11, 5)\n- Y os dui machés (*Embéo e Majaró Lucas*, 9, 16)\n- Ustiló o manró y o asparabó (Quindalé, voz *asparabar*)\n- Mangó dui pelés ajerizaos pa bufetear (Quindalé, voz *ajeriar, ajerizar*)\n\n## Drinking\n- O mol se butanará (*Embéo e Majaró Lucas*, 5, 37)\n- Na jamaba manró ni piyaba mol (*Embéo e Majaró Lucas*, 7, 33)\n- Na diñaste mangue pañí (*Embéo e Majaró Lucas*, 7, 44)\n\n## The house\n- Se chaló á su quer (*Embéo e Majaró Lucas*, 1, 23)\n- Ustila tun cheripén (*Embéo e Majaró Lucas*, 5, 24)\n- Limbidiatucue á tun quer (*Embéo e Majaró Lucas*, 8, 39)\n- Mangue limbidiaré á minrió quer (*Embéo e Majaró Lucas*, 11, 24)\n\n## Animals\n- Abillaban os chuqueles (*Embéo e Majaró Lucas*, 16, 21)\n- Lanelad goruy chinoró (*Embéo e Majaró Lucas*, 15, 23)\n- Bus or basnó jillaba or chibé abilla (Quindalé, voz *abillar*)\n\n## What things are like\n- ¿Que buchí sinela ocona? (*Embéo e Majaró Lucas*, 4, 36)\n- Na lanela chi e nebó (Quindalé, voz *lanelar*)\n- Fetér sinela o puró (*Embéo e Majaró Lucas*, 5, 39)\n- O manú lachó (*Embéo e Majaró Lucas*, 6, 45)\n\n## Colours\n- Diquelad acoi (*Embéo e Majaró Lucas*, 22, 21)\n- Dicó dui berdés (*Embéo e Majaró Lucas*, 5, 2)\n- Presas han dicado minrías aquías (*Embéo e Majaró Lucas*, 2, 30)\n\n## Numbers 1 to 5\n- As dui aquías ya chichí (Quindalé, voz *aquí*)\n- As panche angustías ya bae (Quindalé, voz *angustí*)\n- Manú tereló dui chaborés (*Embéo e Majaró Lucas*, 15, 11)\n\n## Numbers 6 to 10\n- As jobe y macará (Quindalé, voz *macara*)\n- Sinaban eftá plalorés (*Embéo e Majaró Lucas*, 20, 29)\n- Les diñó deque estongrías (*Embéo e Majaró Lucas*, 19, 13)\n\n## Places\n- Na sinela acoi (*Embéo e Majaró Lucas*, 24, 6)\n- Al dicar o forós (*Embéo e Majaró Lucas*, 19, 41)\n- ¿Anduque sinela a cumorra? (*Embéo e Majaró Lucas*, 22, 11)\n- André o forós de David (*Embéo e Majaró Lucas*, 2, 11)\n\n## Nature\n- Al bur es zetallas (*Embéo e Majaró Lucas*, 22, 39)\n- Abilló a pañí barí (*Embéo e Majaró Lucas*, 17, 27)\n- Saró bur (*Embéo e Majaró Lucas*, 3, 5)\n- Najalelen á os bures (*Embéo e Majaró Lucas*, 21, 21)\n\n## What the weather is like\n- Jar querelará (*Embéo e Majaró Lucas*, 12, 55)\n- O cam ha chalado ostelý (*Embéo e Majaró Lucas*, 24, 29)\n- Chamulió al bear (*Embéo e Majaró Lucas*, 8, 24)\n\n## I am hungry\n- Terelaba boquís (*Embéo e Majaró Lucas*, 4, 2)\n- Sinelo merando de boquís (*Embéo e Majaró Lucas*, 15, 17)\n- ¿Presás terelais dal? (*Embéo e Majaró Lucas*, 24, 38)\n- Oté najabó saró o parné (*Embéo e Majaró Lucas*, 15, 13)\n\n## Yesterday, today, tomorrow\n- Achibés hemos dicado zibos (*Embéo e Majaró Lucas*, 5, 26)\n- Deltó sinelas con-a-mangue (*Embéo e Majaró Lucas*, 15, 31)\n- Acana sinela alachado (*Embéo e Majaró Lucas*, 15, 24)\n\n## Knowing and not knowing\n- Y caique chanela (*Embéo e Majaró Lucas*, 10, 22)\n- Na chanelan ma querelan (*Embéo e Majaró Lucas*, 23, 34)\n- Presas cameló baribú (*Embéo e Majaró Lucas*, 7, 47)\n- Na araquera buter sos chachipén (Quindalé, voz *araquerar*)\n\n## Shopping and asking for help\n- Na se quina buchí ni jandoró (Quindalé, voz *jandoró, jandoripen*)\n- ¿Y tucue quanto debisarelas? (*Embéo e Majaró Lucas*, 16, 7)\n- He quinado pansch yuntas de gorués (*Embéo e Majaró Lucas*, 14, 19)\n\n## Monday to Friday\n- Dui begais sarí semana (*Embéo e Majaró Lucas*, 18, 12)\n- André ocolas chibeses (*Embéo e Majaró Lucas*, 1, 39)\n- Cata chibés (*Embéo e Majaró Lucas*, 16, 19)\n\n## Holidays and months\n- Os ulaques ya cangrí (Quindalé, voz *ulaque*)\n- Alpandy ta Quindalé grovelan or dañé (Quindalé, voz *alpandy*)\n- Pansch chonós (*Embéo e Majaró Lucas*, 1, 24)\n- Or breje otorgrés (Quindalé, voz *gres*)\n\n## Clothes\n- Ni tereleis dui coneles (*Embéo e Majaró Lucas*, 9, 3)\n- Sinaba acana vestido (*Embéo e Majaró Lucas*, 8, 35)\n- O manú sos terela duis coneles (*Embéo e Majaró Lucas*, 3, 11)\n\n## Everyday verbs\n- Y jamaron os sarés (*Embéo e Majaró Lucas*, 9, 17)\n- Andiar sinela libanado (*Embéo e Majaró Lucas*, 24, 46)\n- Chitelame de jamar (*Embéo e Majaró Lucas*, 17, 8)\n- Na sinela mulí a bedorí sino que sobela (*Embéo e Majaró Lucas*, 8, 52)\n\n## Want, can, go\n- ¿Qué querelaremos? (*Embéo e Majaró Lucas*, 3, 10)\n- Te camelan dicar (*Embéo e Majaró Lucas*, 8, 20)\n- Mangue jomte chalar (*Embéo e Majaró Lucas*, 14, 18)\n- ¿Pues coin astisarela salvarse? (*Embéo e Majaró Lucas*, 18, 26)\n\n## What has happened\n- Terelo dicao á ó (Quindalé, gramática)\n- ¿Presás ne aisnas chalao? (Quindalé, gramática)\n- Penó mangue querar ocono y terelo querao (Quindalé, voz *querar*)\n- Acana terelan abillelao os manclayes (Quindalé, voz *abillelar*)\n\n## Finding the way\n- Nacó de dur (*Embéo e Majaró Lucas*, 10, 32)\n- Y pur sinaba sunparal (*Embéo e Majaró Lucas*, 7, 6)\n- Chal á os drunés (*Embéo e Majaró Lucas*, 14, 23)\n- Y junós sunparal al drun (*Embéo e Majaró Lucas*, 8, 12)\n\n## At the table\n- Lachí sinela la lon (*Embéo e Majaró Lucas*, 14, 34)\n- Cien pigotes de ampio (*Embéo e Majaró Lucas*, 16, 6)\n- Y se perelaron (*Embéo e Majaró Lucas*, 9, 17)\n\n## The body\n- Buchara tun baste (*Embéo e Majaró Lucas*, 6, 10)\n- Ardiñó as aquías al tarpé (*Embéo e Majaró Lucas*, 9, 16)\n- Diquelad minrías bastes y minrés pindrés (*Embéo e Majaró Lucas*, 24, 39)\n- Pindrabeló saró sun garlochín (Quindalé, voz *pindrabar, pindrabelar*)\n\n## The sky and music\n- Sunparal sinela o canriano (*Embéo e Majaró Lucas*, 21, 30)\n- Se despandó o tarpe (*Embéo e Majaró Lucas*, 3, 21)\n- André o tarpe (*Embéo e Majaró Lucas*, 2, 14)\n"}

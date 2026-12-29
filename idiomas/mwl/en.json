@@ -1,0 +1,734 @@
+{"niveles":[
+["First steps","Say hello, ask questions, the family, the house, animals, counting, and talking about where you live."],
+["Around the Land of Miranda","Shopping, studying, the pauliteiros' festival, health and the seasons."],
+["More Mirandese","Tell what happened, talk about what is easy and hard, and read a fable and the human rights."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello","oh-LAH"],
+["goodbye","AH-dyoos"],
+["thank you/thanks","oh-bree-GAH-doh","Said by a man. A woman says oubrigada."],
+["good morning","BWOH-nos DEE-es"],
+["please","por fah-BOR"],
+["yes","see"]],
+"f":[
+["good (before a noun)","boon"],
+["Christmas","nah-TAHL"],
+["I am","stoh"],
+["agreed","dah-KWOR-doh"],
+["not/don't","noon"],
+["I know","SAH-boh"]],
+"p":[
+["Merry Christmas!","boon nah-TAHL"],
+["I agree","stoh dah-KWOR-doh"],
+["I don't know!","noon SAH-boh"]],
+"g":["How to read it","Mirandese is spoken in Miranda do Douro, in the corner of Portugal that touches Zamora, in Spain. It is a sister of Leonese and Asturian. Lh is the lli in million; nh, the ny in canyon; ch, the ch in church; x, the sh in show. Ç and s sound like s; z buzzes as in zoo. J is the s in pleasure, written zh in our guide. There is no v: always b. Capitals in the guide mark the stressed syllable."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","yoh"],
+["you","too"],
+["he","el"],
+["she","AY-lyah"],
+["we","nos"],
+["you (plural)/you all","bos"]],
+"f":[
+["I am (by nature)","soh"],
+["human","oh-MAH-noh"],
+["also/too","TAH-myen"],
+["her/it","lah"],
+["I saw","bee"]],
+"p":[
+["I am human","yoh soh oh-MAH-noh"],
+["I don't know","yoh noon SAH-boh"],
+["I saw her too","yoh TAH-myen lah bee"]],
+"g":["You is I","Watch out: you means I! And tu is you. El is he, the person. The article “the” is just l, a single letter: l perro, the dog. After a vowel it leans on it when you speak."]},
+
+{"n":"Questions",
+"w":[
+["what","kay","Before a noun, que."],
+["who","kyen"],
+["where","ah-DON-deh"],
+["when","KWAHN-doh"],
+["how","KOO-moh"],
+["why","por-KAY"]],
+"f":[
+["what (before a noun)","keh"],
+["name","NOH-meh"],
+["has","ten"],
+["is (somewhere, somehow)","stah"],
+["me","meh"],
+["ask (don't)","per-GOON-tes"]],
+"p":[
+["What name does he have?","keh NOH-meh ten"],
+["Where is he?","ah-DON-deh stah el"],
+["Don't ask me why","noon meh per-GOON-tes por-KAY"]],
+"g":["Stá, stou, screbir","Mirandese is happy to start a word with s and another consonant, as English is: stá, is; stou, I am; scuola, school; screbir, to write, as in scribe. Spanish and Asturian add an e in front. That s is almost a very short sh."]},
+
+{"n":"How you are",
+"w":[
+["happy","feh-LEES"],
+["good","BWOH-noh"],
+["handsome/pretty","GWAH-poh"],
+["old","BYEH-lyoh"],
+["new","NWOH-boh"],
+["full","CHEH-noh"]],
+"f":[
+["you are","sos"],
+["so","tahn"],
+["kind","boon-dah-DOH-zoh"],
+["be (don't)","SEH-yahs"],
+["childish","ahn-fahn-TEEL"]],
+"p":[
+["I am full","stoh CHEH-noh"],
+["You are so kind!","sos tahn boon-dah-DOH-zoh"],
+["Don't be so childish","noon SEH-yahs tahn ahn-fahn-TEEL"]],
+"g":["Buono, nuobo, puorta","Mirandese turns the strong o of Latin into uo: buono, good; nuobo, new; puorta, door, as in portal; fuogo, fire. And strong e becomes ie: tierra, land; bielho, old; diente, tooth, as in dentist."]},
+
+{"n":"Eating",
+"w":[
+["bread","pahn"],
+["water","OW-gah"],
+["wine","BEE-noh"],
+["milk","LYAY-teh"],
+["apple","mah-SAH-nah"],
+["meat","CHEE-chah","Also carne."]],
+"f":[
+["is","yeh"],
+["life","BEE-dah"],
+["peaches","PYER-shee-gos"],
+["are","son"],
+["sweet","DOH-ses"],
+["and","ee"]],
+"p":[
+["Water is life","OW-gah yeh BEE-dah"],
+["Peaches are sweet","PYER-shee-gos son DOH-ses"],
+["Meat and bread","CHEE-chah ee pahn"]],
+"g":["To be, twice","There are two verbs for to be. For what things are: you sou, tu sós, el ye. For where or how they are: you stou, el stá. And many words that start with l in Latin have lh here: lheite, milk, as in lactose; lhobo, wolf, as in lupine; lhuna, moon, as in lunar."]},
+
+{"n":"Animals",
+"w":[
+["dog","PEH-rroh"],
+["cat","GAH-toh"],
+["cow","BAH-kah"],
+["sheep","kah-NYOH-nah"],
+["pig","koh-CHEE-noh"],
+["wolf","LYOH-boh"]],
+"f":[
+["the (masculine)","l"],
+["eats","KOH-meh"],
+["the (feminine plural)","lahs"],
+["apples","mah-SAH-nahs"],
+["your","toh"],
+["bites","MWOR-deh"]],
+"p":[
+["The pig eats the apples","l koh-CHEE-noh KOH-meh lahs mah-SAH-nahs"],
+["Does your dog bite?","l toh PEH-rroh MWOR-deh"]],
+"g":["L tou perro","Mirandese puts “the” before my, your and his: l tou perro, “the your dog”; la mie casa, “the my house”. The most famous animal of the area is the Miranda donkey, shaggy and calm, which nearly disappeared."]},
+
+{"n":"The family",
+"w":[
+["father","py"],
+["mother","my"],
+["brother","ahr-MAH-noh"],
+["sister","ahr-MAH-nah"],
+["sons/children","FEE-lyos","Just one, filho."],
+["daughter","FEE-lyah"]],
+"f":[
+["our","NWOH-soh"],
+["you are (to God, to several people)","stighs"],
+["in (before l)","neh"],
+["heaven/sky","SYEH-loh"],
+["the (masculine plural)","ls"],
+["my (plural)","myoos"]],
+"p":[
+["Our Father, who art in heaven","py NWOH-soh keh stighs neh l SYEH-loh"],
+["My sons","ls myoos FEE-lyos"]],
+"g":["Ne l, de l, a l","The article l is always written apart: ne l cielo, in heaven; de l pai, of the father. The plural is ls: ls filhos, the sons."]},
+
+{"n":"The house",
+"w":[
+["house/home","KAH-zah"],
+["door","PWOR-tah"],
+["window","zhee-NEH-lah"],
+["bed","KAH-mah"],
+["key","CHAH-beh"],
+["fire","LYOO-meh"]],
+"f":[
+["they","AY-lyes"],
+["are (somewhere, somehow)","stahn"],
+["going","EEN-doh"],
+["to (a place)/for","pah"],
+["you have/do you have","TEH-nes"],
+["I have it","TEN-goh-lah"]],
+"p":[
+["They are going home","AY-lyes stahn EEN-doh pah KAH-zah"],
+["Do you have the key?","TEH-nes lah CHAH-beh"],
+["Yes, I have it","see TEN-goh-lah"]],
+"g":["Chabe, chamar, chober","Where Latin had cl or pl, Mirandese has ch, like Portuguese and the west of León: chabe, key, as in clavicle; chamar, to call, as in claim; cheno, full, as in plenty. The pronoun goes after the verb, with a hyphen: tengo-la, I have it."]},
+
+{"n":"The language",
+"w":[
+["language/tongue","LYEN-gwah"],
+["word","pah-LAH-brah"],
+["Mirandese","mee-rahn-DES"],
+["speak/to speak","fah-LAHR"],
+["study/to study","stoo-DAHR"],
+["understand/to understand","ahn-ten-DER"]],
+"f":[
+["itself/one","seh"],
+["says","dees"],
+["this","ES-tah"],
+["this (thing)","ES-toh"],
+["written","skreh-BEE-doh"],
+["in","ahn"]],
+"p":[
+["How do you say this word?","KOO-moh seh dees ES-tah pah-LAH-brah"],
+["This is written in Mirandese","ES-toh stah skreh-BEE-doh ahn mee-rahn-DES"]],
+"g":["An official language","Mirandese has been recognised by law in Portugal since 1999, and it can be studied in the schools of Miranda. Until the end of the 19th century nobody had written it: the first to study it was José Leite de Vasconcelos, in 1882."]},
+
+{"n":"People",
+"w":[
+["man","OH-meh"],
+["woman","moo-LYER"],
+["young man/lad","MOH-soh"],
+["child/boy","NEE-noh"],
+["friend","ah-MEE-goh"],
+["person","peh-SOH-nah"]],
+"f":[
+["the man","LYOH-meh"],
+["went up","choo-BYOO"],
+["stairs","skah-LAY-rahs"],
+["young people/lads","MOH-sos"]],
+"p":[
+["The man went up the stairs","LYOH-meh choo-BYOO lahs skah-LAY-rahs"],
+["The young people agree","ls MOH-sos stahn dah-KWOR-doh"]],
+"g":["L'home","Before a vowel, the article l is joined with an apostrophe: l'home, the man; l'auga, the water; l'uolho, the eye."]},
+
+{"n":"Counting",
+"w":[
+["one/a","oon"],
+["two","dohs","For feminine words, dues."],
+["three","tres"],
+["four","KWAH-troh"],
+["five","SEEN-koh"],
+["six","says"]],
+"f":[
+["I have","TEN-goh"],
+["cats","GAH-tos"]],
+"p":[
+["I have two cats","TEN-goh dohs GAH-tos"],
+["One, two, three, four, five, six","oon dohs tres KWAH-troh SEEN-koh says"]],
+"g":["Dous and dues","Two has two forms: dous gatos, two cats; dues bacas, two cows. So does one: un perro, ũa baca. The ũ wears a wavy tilde because it is said through the nose."]},
+
+{"n":"Counting more",
+"w":[
+["seven","SYEH-teh"],
+["eight","WEE-toh"],
+["nine","NWOH-beh"],
+["ten","dyes"],
+["twenty","BEEN-teh"],
+["hundred","syen"]],
+"f":[
+["I live","BEE-boh"],
+["here","ay-KEE"],
+["makes/ago","fy"],
+["years","AH-nyos"],
+["some/about","oons"],
+["thirty","TREEN-tah"]],
+"p":[
+["Seven, eight, nine, ten","SYEH-teh WEE-toh NWOH-beh dyes"],
+["I have lived here for ten years","BEE-boh ay-KEE fy dyes AH-nyos"],
+["He is about thirty years old","el ten oons TREEN-tah AH-nyos"]],
+"g":["You have your years","In Mirandese you don't “be” an age, you have it: el ten trinta anhos, he has thirty years. And many words begin with ei-: eiqui, here; eilhi, there; eigual, equal; eigreija, church."]},
+
+{"n":"The body",
+"w":[
+["eye","WOH-lyoh"],
+["head","kah-BEH-sah"],
+["hand","MAH-noh"],
+["mouth","BOH-kah"],
+["tooth","DYEN-teh"],
+["heart","koh-rah-SON"]],
+"f":[
+["blind","SYEH-goh"],
+["of/from/in","deh"],
+["the eye","LWOH-lyoh"],
+["right (side)","DRAY-toh"]],
+"p":[
+["An eye for an eye, a tooth for a tooth","WOH-lyoh por WOH-lyoh DYEN-teh por DYEN-teh"],
+["I am blind in my right eye","soh SYEH-goh deh LWOH-lyoh DRAY-toh"]],
+"g":["Coraçon, liçon","English words in -tion often have a Mirandese cousin in -on, strong at the end: liçon, lesson; naçon, nation. So does coraçon, heart. In Portuguese it would be coração: here you can see that Mirandese is not Portuguese."]},
+
+{"n":"Colours",
+"w":[
+["white","BRAHN-koh"],
+["black","NEH-groh"],
+["red","boor-MAY-lyoh"],
+["green","BER-deh"],
+["yellow","ah-mah-RYEH-lyoh"],
+["blue","ah-ZOOL"]],
+"f":[
+["my (feminine)","MEE-eh"],
+["sheepskin jacket","sah-MAH-rrah"],
+["dry","SEH-kah"],
+["your (feminine)","tweh"],
+["skin","tes"],
+["soft","ah-meh-ROH-zah"]],
+"p":[
+["My sheepskin jacket is dry","lah MEE-eh sah-MAH-rrah yeh SEH-kah"],
+["Your skin is soft","lah tweh tes yeh ah-meh-ROH-zah"]],
+"g":["Mie, tue, sue","My, your and his change with what is owned: l miu perro, la mie casa; l tou gato, la tue casa; l sou amigo, la sue amiga. The capa d'honras, Miranda's embroidered cape of brown wool, is the most famous garment of the land."]},
+
+{"n":"Earth and sky",
+"w":[
+["sun","sol"],
+["moon","LYOO-nah"],
+["earth/land","TYEH-rrah"],
+["hill/mountain","MON-teh"],
+["sea","mahr"],
+["flower","frol"]],
+"f":[
+["heat","kah-LOR"],
+["turns/transforms","streh-FOR-mah"],
+["steam","BAH-foh"],
+["in a (feminine)","nwah"],
+["city","see-DAH-deh"]],
+"p":[
+["Heat turns water into steam","lah kah-LOR streh-FOR-mah OW-gah ahn BAH-foh"],
+["I don't live in a city","noon BEE-boh nwah see-DAH-deh"]],
+"g":["The Douro","The Land of Miranda ends at the Arribes: the river Douro runs far below, between walls of rock, and marks the border with Zamora. On the other side people spoke Leonese. That is why the two languages are so alike."]},
+
+{"n":"When",
+"w":[
+["today","OY-zheh"],
+["yesterday","ON-teh"],
+["tomorrow","mah-NYAH-nah"],
+["now","ah-GOH-rah"],
+["always/forever","SYEM-preh"],
+["never","NOON-kah"]],
+"f":[
+["is going","by"],
+["to","ah"],
+["come/to come","beh-NEER"],
+["Internet","een-TER-net"],
+["you studied","stoo-DYES-teh"]],
+"p":[
+["He is not going to come today","el noon by ah beh-NEER OY-zheh"],
+["The Internet is forever","een-TER-net yeh pah SYEM-preh"],
+["Did you never study Mirandese?","NOON-kah stoo-DYES-teh mee-rahn-DES"]],
+"g":["Bai a benir","The future is made with go, just as in English: bai a benir, he is going to come. Portuguese would say vai vir, without the a."]},
+
+{"n":"Where",
+"w":[
+["over here","ah-KAH"],
+["over there","ah-LYAH"],
+["inside","DREN-toh"],
+["outside","FWOH-rah"],
+["near","ah-SER-kah"],
+["far","LOY-nyeh"]],
+"f":[
+["there is/there are","eye"],
+["café","kah-FEH"],
+["there","ay-LYEE"],
+["train","kahm-BOH-yoh"]],
+"p":[
+["She is over here","AY-lyah stah ah-KAH"],
+["Is there a café there?","eye oon kah-FEH ay-LYEE"],
+["Where does the train go?","ah-DON-deh by l kahm-BOH-yoh"]],
+"g":["The train that never came","Camboio is train, a cousin of convoy, as in Portuguese. It never quite reached Miranda: the Sabor line stopped at Duas Igrejas, a few kilometres away, and closed in 1988. You have reached the end of A0."]},
+
+{"n":"Buying and working",
+"w":[
+["buy/to buy","mer-KAHR"],
+["sell/to sell","ben-DER"],
+["pay/to pay","pah-GAHR"],
+["work/to work","trah-bah-LYAHR"],
+["car","KAH-rroh"],
+["money","deh-NYAY-roh"]],
+"f":[
+["I want","KYEH-roh"],
+["I need","neh-SEE-toh"],
+["I bought","mer-KAY"],
+["my (masculine)","myoo"],
+["first","poor-MAY-roh"]],
+"p":[
+["I want to buy","KYEH-roh mer-KAHR"],
+["I need to buy one","neh-SEE-toh mer-KAHR oon"],
+["I bought my first car","mer-KAY l myoo poor-MAY-roh KAH-rroh"]],
+"g":["Mercar","To buy is mercar, a relative of merchant and market, as in Asturian and Leonese. I bought is merquei: the past with I ends in -ei, falei, I spoke; studei, I studied. With he it ends in -ou: mercou, falou."]},
+
+{"n":"Wanting and knowing",
+"w":[
+["want/to want","keh-RER"],
+["can/be able","poh-DER"],
+["know/to know","sah-BER"],
+["do/make/to do","fah-ZER"],
+["say/to say","deh-ZEER"],
+["have (done something)/to have","ah-BER"]],
+"f":[
+["that (thing)","EH-soh"],
+["all/every","toh"],
+["they have","TEH-nen"],
+["you (as object)","teh"],
+["ought to","deh-beh-REE-eh"],
+["call/to call","chah-MAHR"]],
+"p":[
+["That is all I have to say","EH-soh yeh toh l keh TEN-goh deh deh-ZEER"],
+["They don't have to know","AY-lyes noon TEH-nen keh sah-BER"],
+["What ought I to call you?","keh teh deh-beh-REE-eh chah-MAHR"]],
+"g":["Tengo de dezir","Having to do something is said in two ways: tener que and tener de. L que is “that which”, what: to l que tengo, all that I have."]},
+
+{"n":"School",
+"w":[
+["school","SKWOH-lah"],
+["teacher","por-SOR"],
+["book","LYEE-broh"],
+["read/to read","lyer"],
+["write/to write","skreh-BEER"],
+["learn/to learn","dah-pren-DER"]],
+"f":[
+["you wanted","keh-REE-es"],
+["I know (someone, something)","koh-NYEH-soh"],
+["answer","reh-PWOS-tah"],
+["was","fwee"],
+["hard/difficult","deh-FEE-seh-leh"]],
+"p":[
+["The book is where you wanted it","l LYEE-broh stah ah-DON-deh keh-REE-es"],
+["I know the answer","yoh koh-NYEH-soh lah reh-PWOS-tah"],
+["It was hard to study Mirandese","fwee deh-FEE-seh-leh stoo-DAHR mee-rahn-DES"]],
+"g":["Queries, sabie, tenie","The past for “used to” or “was doing” ends in -ie: querie, wanted; sabie, knew; tenie, had. It is one of the clearest marks of Mirandese."]},
+
+{"n":"What you like",
+"w":[
+["like/to like","goos-TAHR"],
+["sing/to sing","kahn-TAHR"],
+["dance (a)","BAY-leh"],
+["music","MOO-zee-kah"],
+["party/festival","FYES-tah"],
+["bagpipes","GY-tah"]],
+"f":[
+["love","lah-MOR"],
+["loves","AH-mah"],
+["you like (plural)","goos-TIGHS"],
+["strawberries","moh-RAHN-gah-nos"],
+["I think","KWEE-doh"],
+["Tom","tom"]],
+"p":[
+["Love loves love","lah-MOR AH-mah lah-MOR"],
+["Do you all like strawberries?","bos goos-TIGHS deh moh-RAHN-gah-nos"],
+["I think Tom is a handsome name","KWEE-doh keh tom yeh oon NOH-meh GWAH-poh"]],
+"g":["Gustar de","Here you like things just as in English, only with de: you gusto de cantar, I like to sing. The pauliteiros are Miranda's great show: eight men in white skirts who dance clashing sticks to the sound of the bagpipes."]},
+
+{"n":"Health",
+"w":[
+["doctor","doh-TOR"],
+["health","sah-LOO-deh"],
+["pain","deh-LOR"],
+["hunger","FAH-meh"],
+["thirst","SEH-deh"],
+["sleep/to sleep","droo-MEER"]],
+"f":[
+["told me","DEE-shoh-meh"],
+["go/to go","eer"],
+["I do","FAH-goh"],
+["sport","SPOR-toh"],
+["almost","KWY-zheh"],
+["days","DEE-es"]],
+"p":[
+["The doctor told me to go to bed","l doh-TOR DEE-shoh-meh pah eer pah lah KAH-mah"],
+["I do sport almost every day","FAH-goh SPOR-toh KWY-zheh toh ls DEE-es"]],
+"g":["Çporto, çculpa","Here the des- at the start has shrunk to ç before p, c and other letters: çporto, sport; çculpa, sorry; çcubrir, to discover. To ls dies is every day."]},
+
+{"n":"The seasons",
+"w":[
+["winter","ahm-BYER-noh"],
+["spring","pree-mah-BEH-rah"],
+["summer","beh-RAH-noh"],
+["autumn","oh-TOH-nyoh"],
+["cold","fryoo"],
+["wind","BEN-toh","Also biento."]],
+"f":[
+["was born","nah-SYOO"],
+["singing","kahn-TAHN-doh"],
+["I spent","pah-SAY"],
+["passed/spent","pah-SOH"]],
+"p":[
+["Where he was born it is cold","ah-DON-deh el nah-SYOO yeh fryoo"],
+["Singing I spent the summer","kahn-TAHN-doh l beh-RAH-noh pah-SAY"],
+["How did you spend the summer?","KOO-moh pah-SOH l beh-RAH-noh"]],
+"g":["The cicada and the ant","The last two sentences are from La Fontaine's fable in Mirandese: the ant asks how the cicada, la checharra, spent the summer, and she answers that she spent it singing. In Miranda they say there are nine months of winter and three of hell."]},
+
+{"n":"Free and equal",
+"w":[
+["free","LYEE-breh"],
+["equal/the same","ay-GWAHL"],
+["world","MOON-doh"],
+["truth","ber-DAH-deh"],
+["peace","pahs"],
+["country","pah-EES"]],
+"f":[
+["everyone/all","TOH-dos"],
+["beings","SEH-res"],
+["human (plural)","oh-MAH-nos"],
+["are born","NAH-sen"],
+["free (plural)","LYEE-bres"],
+["equal (plural)","ay-GWAH-les"]],
+"p":[
+["All human beings","TOH-dos ls SEH-res oh-MAH-nos"],
+["They are born free and equal","NAH-sen LYEE-bres ee ay-GWAH-les"]],
+"g":["You have reached the end","This is the start of the Universal Declaration of Human Rights: the two pieces go together. With what you know you can already read a sign in Miranda, where the streets have their names in Mirandese. You have reached the end of A1. Oubrigado!"]},
+
+{"n":"Things",
+"w":[
+["thing","KOH-zah"],
+["problem","por-BLEH-mah"],
+["reason","reh-ZON"],
+["idea","ay-DEH-yah"],
+["light","lyoos"],
+["secret","seh-GREH-doh"]],
+"f":[
+["they go/are going","bahn"],
+["things","KOH-zahs"],
+["changed","deh-moo-DOH-roon"],
+["already/any more","yah"]],
+"p":[
+["How are things going?","KOO-moh bahn lahs KOH-zahs"],
+["Things changed","lahs KOH-zahs deh-moo-DOH-roon"],
+["I don't need this any more","yah noon neh-SEE-toh ES-toh"]],
+"g":["Demudórun","They did ends in -órun: demudórun, they changed; falórun, they spoke; chegórun, they arrived. Porblema is problem: Mirandese often moves the r, as in porsor, professor, or purmeiro, primary, first."]},
+
+{"n":"People I know",
+"w":[
+["neighbour","beh-ZEE-noh"],
+["husband","mah-REE-doh"],
+["boy","rah-PAHS"],
+["girl","rah-PAH-zah"],
+["widow","BYOO-bah"],
+["king","ray"]],
+"f":[
+["him/it","loh"],
+["knew","sah-BEE-eh"],
+["that he","kel"],
+["was (somewhere, somehow)","STAH-bah"],
+["married","kah-ZAH-doh"],
+["suspects","soos-PAY-tah"]],
+"p":[
+["I don't know him","noon loh koh-NYEH-soh"],
+["I didn't know that he was married","noon sah-BEE-eh kel STAH-bah kah-ZAH-doh"],
+["He suspects everyone","el soos-PAY-tah deh TOH-dos"]],
+"g":["Sabie, staba","There are two shapes for this past: sabie, knew, with -ie; staba, was, with -aba. And two verbs for to know: saber, a fact; conhecer, a person, as in connoisseur."]},
+
+{"n":"More animals",
+"w":[
+["cicada","cheh-CHAH-rrah"],
+["ant","for-MEE-gah"],
+["bee","ah-BAY-lyah"],
+["stork","see-GWOH-nyah"],
+["eagle","EYE-lah"],
+["donkey","BOO-rroh"]],
+"f":[
+["dogs","PEH-rros"],
+["animals","ah-nee-MAH-les"],
+["loyal","LYAH-les"],
+["tortoises","TAHR-twahs"],
+["have","TYEH-nen"],
+["teeth","DYEN-tes"]],
+"p":[
+["Dogs are loyal animals","ls PEH-rros son ah-nee-MAH-les LYAH-les"],
+["Tortoises have no teeth","lahs TAHR-twahs noon TYEH-nen DYEN-tes"]],
+"g":["The Miranda donkey","It is a breed of its own, with long dark hair, and very gentle. Around the year 2000 there were so few left that an association was set up to save it. Today you can go walking with them through the Arribes."]},
+
+{"n":"Easy and hard",
+"w":[
+["easy","FAH-seh-leh"],
+["lesson","lee-SON"],
+["number","NOO-mah-roh"],
+["letter","LYEH-trah"],
+["voice","bos"],
+["story/history","STOH-ryah"]],
+"f":[
+["part","PAHR-teh"],
+["I thought","pen-SAY"],
+["I lost","per-DEE"],
+["telephone","teh-leh-FOH-neh"],
+["someone/anyone","AHL-gyen"],
+["knows","SAH-beh"]],
+"p":[
+["This is the easy part","ES-tah yeh lah PAHR-teh FAH-seh-leh"],
+["I never thought of studying Mirandese","NOON-kah pen-SAY ahn stoo-DAHR mee-rahn-DES"],
+["I lost your telephone number","per-DEE l toh NOO-mah-roh deh teh-leh-FOH-neh"],
+["Does anyone here know Mirandese?","AHL-gyen ay-KEE SAH-beh mee-rahn-DES"]],
+"g":["Fácele, defícele, útele","English words in -ile and -cult, facile, difficult, have cousins here with an extra e: fácele, defícele, útele, useful. Pensei and perdi go with I: verbs in -ar make -ei; the rest, -i."]},
+
+{"n":"Saying and promising",
+"w":[
+["reply/to reply","res-poon-DER"],
+["listen/to listen","skwee-TAHR"],
+["see/to see","ber"],
+["hear/to hear","oh-BEER"],
+["wake up/to wake up","sper-TAHR"],
+["count/tell/to count","koon-TAHR"]],
+"f":[
+["I promised","por-meh-TEE"],
+["said","DEE-shoh"],
+["had","teh-NEE-eh"],
+["police","poh-LEE-syah"],
+["habit","kes-TOO-meh"],
+["of scratching","dah-rrahs-KAHR-seh"]],
+"p":[
+["That is not what I promised to do","EH-soh noon yeh l keh yoh por-meh-TEE fah-ZER"],
+["She said she had to call the police","AY-lyah DEE-shoh keh teh-NEE-eh keh chah-MAHR lah poh-LEE-syah"],
+["He has the habit of scratching his head","el ten l kes-TOO-meh dah-rrahs-KAHR-seh lah kah-BEH-sah"]],
+"g":["L questume","Every noun is masculine or feminine, and you learn it with its article: l questume, the custom; la calor, the heat. Pormeti is I promised, again with the r moved."]},
+
+{"n":"Breaking and crying",
+"w":[
+["glass","BEE-droh"],
+["tears","LYAH-gree-mahs","Just one, lhágrima."],
+["excuse/sorry","SKOOL-pah"],
+["strength","FWOR-sah"],
+["joy","ah-leh-GREE-eh"],
+["sorrow/pity","PEH-nah"]],
+"f":[
+["I tried","ahn-ten-TAY"],
+["break/to break","skah-CHAHR"],
+["but","mahs"],
+["broke","skah-CHOH"],
+["came out of me","sah-LEE-roon-meh"],
+["eyes","WOH-lyos"]],
+"p":[
+["I tried to break the glass, but it didn't break","ahn-ten-TAY skah-CHAHR l BEE-droh mahs noon skah-CHOH"],
+["Tears came out of my eyes","sah-LEE-roon-meh LYAH-gree-mahs deh ls WOH-lyos"]],
+"g":["Scachar","To break is scachar, like escachar in Asturian and Leonese. But “but” is mas, as in Portuguese. Strength is fuorça, a cousin of force: uo for a strong o once again."]},
+
+{"n":"Before and after",
+"w":[
+["hour","OH-rah"],
+["minute","mee-NOO-toh"],
+["month","mes"],
+["night","NWEE-teh"],
+["afternoon/late","TAHR-deh"],
+["after","deh-PWEES"]],
+"f":[
+["they arrived","cheh-GOH-roon"],
+["before","AHN-tes"],
+["what time","KWOH-rahs"],
+["be/to be","ser"],
+["the funeral","lahn-TYEH-rroh"]],
+"p":[
+["They arrived before you all","cheh-GOH-roon AHN-tes deh bos"],
+["What time is the funeral going to be?","ah KWOH-rahs by ah ser lahn-TYEH-rroh"]],
+"g":["A qu'horas","You ask the time in the plural: a qu'horas, “at what hours”. Night is nuite, and good night, buonas nuites."]},
+
+{"n":"Rights",
+"w":[
+["law","lyay"],
+["freedom","lyee-bahr-DAH-deh"],
+["safety/security","see-goo-RAHN-sah"],
+["war","GEH-rrah"],
+["people (a nation)","POH-boh"],
+["job/work","trah-BAH-lyoh"]],
+"f":[
+["men","OH-mes"]],
+"p":[
+["Every person has the right to life","toh lah peh-SOH-nah ten DRAY-toh ah lah BEE-dah"],
+["The law says that all men are equal","lah lyay dees keh toh ls OH-mes son ay-GWAH-les"]],
+"g":["You have reached the end of A2","The first sentence is article 3 of the Declaration of Human Rights. It ends like this: “a la lhibardade i a la sigurança pessonal”. Further down you have a fable and two poems from 1884, the first ever published in Mirandese."]}],
+
+"poemas":{"titulo":"Poems","texto":"A fable and two poems from the first book ever published in Mirandese, explained word by word. Tap a line to see what it says.",
+"poemas":[
+{"d":"Fable, in a Mirandese version",
+"c":"The cicada has sung all summer and, when winter comes, she has nothing to eat. She goes to ask the ant. Between the first six lines and the last four we skip a piece.",
+"v":[
+["A happy cicada","OO-nah cheh-CHAH-rrah feh-LEES",[["a","OO-nah"],["cicada","cheh-CHAH-rrah"],["happy","feh-LEES"]]],
+["spent the summer having fun,","pah-SOH l beh-RAH-noh seh dee-ber-TEEN-doh",[["spent","pah-SOH"],["summer","beh-RAH-noh"],["having fun","dee-ber-TEEN-doh"]]],
+["and on the first day of winter","ee neh l poor-MAY-roh DEE-eh deh ahm-BYER-noh",[["on","neh"],["first","poor-MAY-roh"],["day","DEE-eh"],["winter","ahm-BYER-noh"]]],
+["saw that she was hungry:","byoo keh STAH-bah fah-MEEN-tah",[["saw","byoo"],["was","STAH-bah"],["hungry","fah-MEEN-tah"]]],
+["of meat and bread","deh CHEE-chah ee pahn",[["meat","CHEE-chah"],["bread","pahn"]]],
+["she had not a scrap!","nah-NYOON peh-DAH-soh teh-NEE-eh",[["no, not any","nah-NYOON"],["piece","peh-DAH-soh"],["had","teh-NEE-eh"]]],
+["How did you spend the summer?","KOO-moh pah-SOH l beh-RAH-noh",[["how","KOO-moh"]]],
+["Singing I spent the summer.","kahn-TAHN-doh l beh-RAH-noh pah-SAY",[["singing","kahn-TAHN-doh"],["I spent","pah-SAY"]]],
+["You were singing?","boh-SEH kahn-TAH-bah",[["you (polite)","boh-SEH"],["were singing","kahn-TAH-bah"]]],
+["Now you will have to dance.","ah-GOH-rah teh-RAHS keh bay-LAHR",[["now","ah-GOH-rah"],["you will have","teh-RAHS"],["dance","bay-LAHR"]]]],
+"q":[
+["What did the cicada do in summer?","Sing","Work","Sleep"],
+["What does she lack in winter?","Food","A house","Friends"],
+["What does the ant tell her in the end?","To dance now","To come back tomorrow","That she will give her bread"]]},
+
+{"d":"Flores mirandesas, 1884",
+"c":"Leite de Vasconcelos was studying medicine in Porto when he discovered Mirandese, listening to a classmate who came from there. This was the first book in the language. The spelling has been modernised.",
+"v":[
+["The moon, like a cheese,","lah LYOO-nah KOO-moh oon KAY-zoh",[["moon","LYOO-nah"],["cheese","KAY-zoh"]]],
+["can be seen raised up in the air:","NY-reh seh bay ahr-GEE-dah",[["in the air","NY-reh"],["is seen","bay"],["raised","ahr-GEE-dah"]]],
+["give me a kiss on the mouth...","dah-meh nah BOH-kah oon BAY-zoh",[["give me","dah-meh"],["mouth","BOH-kah"],["kiss","BAY-zoh"]]],
+["with it you will give me life!","kwel meh dah-RAHS lah BEE-dah",[["with it","kwel"],["you will give","dah-RAHS"],["life","BEE-dah"]]],
+["Among the green willows","AHN-treh lahs BREE-mes BER-des",[["among","AHN-treh"],["willows","BREE-mes"],["green","BER-des"]]],
+["the river goes by singing:","PAH-sah kahn-TAHN-doh l ryoo",[["goes by","PAH-sah"],["singing","kahn-TAHN-doh"],["river","ryoo"]]],
+["with me you do not get lost,","koo-MEE-goh noon teh PER-des",[["with me","koo-MEE-goh"],["you get lost","PER-des"]]],
+["my love, my love!","ah-MOR myoo ah-MOR myoo",[["love","ah-MOR"],["my","myoo"]]]],
+"q":[
+["What does the moon look like?","A cheese","A coin","An eye"],
+["What does he ask for?","A kiss","A cheese","A flower"],
+["Who goes by singing?","The river","The wind","A shepherd"]]},
+
+{"d":"Flores mirandesas, 1884",
+"c":"The poet is amazed that a language nobody knew was living in some lost valleys. He compares it to the rockrose of the hills. The spelling has been modernised.",
+"v":[
+["Who would say that among the bristling scrub,","kyen dee-REE-eh KWAHN-treh ls MAH-tos ay-ree-SAH-dos",[["would say","dee-REE-eh"],["that among","KWAHN-treh"],["scrub","MAH-tos"],["bristling","ay-ree-SAH-dos"]]],
+["the little valleys and the rivers of this land,","lahs oh-RRYEH-tahs ee ls ryoos DES-tah TYEH-rrah",[["small valleys","oh-RRYEH-tahs"],["rivers","ryoos"],["of this","DES-tah"],["land","TYEH-rrah"]]],
+["there lived, like the rockrose of the hills,","bee-BEE-eh KOO-moh l chah-GWAHR-soh deh lah SYEH-rrah",[["lived","bee-BEE-eh"],["rockrose","chah-GWAHR-soh"],["mountain range","SYEH-rrah"]]],
+["a language of such varied sounds?","OO-nah LYEN-gwah deh sons tahn bah-RYAH-dos",[["language","LYEN-gwah"],["sounds","sons"],["varied","bah-RYAH-dos"]]],
+["Let that language be shown and be spoken, daughter","MOS-treh-seh ee FAH-leh-seh EH-sah LYEN-gwah FEE-lyah",[["let it be shown","MOS-treh-seh"],["let it be spoken","FAH-leh-seh"],["daughter","FEE-lyah"]]],
+["of a people that has in it its weeping and its song!","doon POH-boh keh ten NAY-lyah l CHOH-roh ee l KAHN-toh",[["people","POH-boh"],["in it","NAY-lyah"],["weeping","CHOH-roh"],["song","KAHN-toh"]]]],
+"q":[
+["Where did the language live?","Among hills and valleys","In the city","In books"],
+["What does he compare it to?","A plant","A river","A bird"],
+["What does the poet ask?","That it be spoken","That it be forgotten","That it be translated"]]}]},
+
+"lecturas":[
+{"n":"Human rights",
+"x":[
+["All human beings are born free and equal in dignity and in rights.","TOH-dos ls SEH-res oh-MAH-nos NAH-sen LYEE-bres ee ay-GWAH-les ahn deh-nee-DAH-deh ee ahn DRAY-tos"],
+["They should act towards one another in a spirit of brotherhood.","DEH-ben por-TAHR-seh oons kools OH-tros ahn SPREE-toh deh ahr-mahn-DAH-deh"],
+["Every person has the right to life, to freedom and to personal safety.","toh lah peh-SOH-nah ten DRAY-toh ah lah BEE-dah ah lah lyee-bahr-DAH-deh ee ah lah see-goo-RAHN-sah peh-soh-NAHL"],
+["No one shall be subjected to torture or to cruel, inhuman or degrading punishment or treatment.","NY-deh seh-RAH soob-meh-TEE-doh ah ter-TOO-rah nyen ah PEH-nahs oh TRAH-tos KRWEH-les zoh-MAH-nos oh deh-grah-DAHN-tes"],
+["All are equal before the law.","TOH-dos son ay-GWAH-les deh-LAHN-treh lah lay"]],
+"q":[
+["How are human beings born?","Free and equal","Brothers and sisters","Afraid"],
+["What does every person have a right to?","Life and freedom","A job","A house"],
+["What is forbidden?","Torture","Travelling","Speaking Mirandese"]]}],
+
+"info":{
+"familia": [
+"Indo-European",
+"Italic",
+"Romance"
+],
+"hablantes": "About 3,500",
+"detalle": "That is what a study by the University of Vigo worked out in 2020, warning that only some 1,500 use it often. It belongs to the Astur-Leonese group, a sister of Leonese and Asturian, though it has spent centuries in Portugal and has taken a lot from Portuguese.",
+"historia": [
+"In the Middle Ages the Land of Miranda belonged to the diocese of Astorga and was settled by people and monasteries from León. That is why it went on speaking Leonese when it was left in Portugal. The town of Miranda ended up switching to Portuguese, and the language held out in the villages.",
+"In 1882 the young José Leite de Vasconcelos met a student from Duas Igrejas, Manuel Sardinha, who spoke it, and made it known that there was another language in Portugal. Two years later he published Flores mirandesas.",
+"In 1999 the Portuguese parliament recognised the rights of the Mirandese community by law, and its spelling was published that same year. It is taught as an optional subject in Miranda. Amadeu Ferreira translated Os Lusíadas and the Gospels into it."
+],
+"fuentes": [
+[
+"Wikipedia: Mirandese language",
+"https://en.wikipedia.org/wiki/Mirandese_language"
+],
+[
+"Wikipedia en mirandés: Amadeu Ferreira",
+"https://mwl.wikipedia.org/wiki/Amadeu_Ferreira"
+],
+[
+"Wikipedia: Mirandese language",
+"https://en.wikipedia.org/wiki/Mirandese_language"
+]
+]
+},
+
+"arte":"Miranda do Douro: the cathedral and the ruined castle high above the Arribes, with the Douro squeezed between rocks. In front, two pauliteiros in white skirts and flowered hats clash their sticks, and a shaggy Miranda donkey watches them. Underneath it says la nuossa lhéngua, our language",
+
+"creditos":"# Sources of the Mirandese course\n\nVariety: central Mirandese, with the Convenção Ortográfica da Língua Mirandesa (1999).\n\nSentences: none of them is made up. Some are a piece of a longer sentence; in that case the original is given.\n\n- 73 are from [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). Nearly all are by a single contributor, and we cannot tell whether that person is a native speaker.\n- Usage examples from [Wiktionary](https://en.wiktionary.org/wiki/Category:Mirandese_lemmas) (CC BY-SA 4.0).\n- The fable [La Checharra i la Formiga](https://wikisource.org/wiki/La_Checharra_i_la_Formiga), by La Fontaine, in the Mirandese version on Wikisource.\n- Article 1 of the Universal Declaration of Human Rights in Mirandese.\n\nPoems and readings: the fable is the same one from Wikisource, without the middle lines; it says “beilçar”, which is given here as beilar. Mariê and La lhéngua mirandesa are from *Flores mirandezas* (1884), by José Leite de Vasconcelos (1858-1941), in the public domain, read on [Wikisource](https://wikisource.org/wiki/Flores_Mirandezas) and put into today's spelling; of La lhéngua mirandesa only the first six lines are given. The human rights articles are 1, 3, 5 and the start of 7; “reconhecimento” and other doubtful forms have been left out.\n\nThe translated novels on Wikisource and many articles of the Mirandese Wikipedia have not been used: they contain a lot of half-adapted Portuguese.\n\nWords: checked in Wiktionary, on Tatoeba or in the Mirandese texts on Wikisource. Gustar, beile, gaita, mercar and bender hardly appear in them, or only in another form.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them. The pronunciation was adapted from the Spanish version of the course. Mirandese has more kinds of s than the guide shows.\n\nFlag: made up for the course. A castle, for that of Miranda do Douro, two crossed sticks of the pauliteiros and the waves of the Douro, on crimson. Cover and border: drawn for the app.\n=etiquetas\n\n## Hello and thank you\n- Bun Natal! — Merry Christmas! ([Tatoeba 8405627](https://tatoeba.org/en/sentences/show/8405627), Txoria)\n- Stou d'acuordo — I agree ([Tatoeba 12377137](https://tatoeba.org/en/sentences/show/12377137), MdMV)\n- Nun sabo! — I don't know! ([Tatoeba 12045154](https://tatoeba.org/en/sentences/show/12045154), enebi)\n\n## I, you, he, she\n- You sou houmano — I am human ([Tatoeba 12045143](https://tatoeba.org/en/sentences/show/12045143), enebi)\n- You nun sabo — I don't know ([Tatoeba 12045152](https://tatoeba.org/en/sentences/show/12045152), enebi)\n- You tamien la bi — I saw her too ([Tatoeba 12622131](https://tatoeba.org/en/sentences/show/12622131), MdMV)\n\n## Questions\n- Que nome ten? — What name does he have? ([Tatoeba 8405625](https://tatoeba.org/en/sentences/show/8405625), Txoria)\n- Adonde stá el? — Where is he? ([Tatoeba 12373286](https://tatoeba.org/en/sentences/show/12373286), MdMV)\n- Nun me perguntes porquei — Don't ask me why ([Tatoeba 12601868](https://tatoeba.org/en/sentences/show/12601868), MdMV)\n\n## How you are\n- Stou cheno — I am full ([Tatoeba 12373247](https://tatoeba.org/en/sentences/show/12373247), MdMV)\n- Sós tan bundadoso! — You are so kind! ([Tatoeba 12578571](https://tatoeba.org/en/sentences/show/12578571), MdMV)\n- Nun seias tan anfantil — Don't be so childish ([Tatoeba 12601870](https://tatoeba.org/en/sentences/show/12601870), MdMV)\n\n## Eating\n- Auga ye bida — Water is life ([Tatoeba 5978206](https://tatoeba.org/en/sentences/show/5978206), anonymous)\n- Piérxigos son doces — Peaches are sweet ([Tatoeba 12611464](https://tatoeba.org/en/sentences/show/12611464), MdMV)\n- Chicha i pan — Meat and bread (La Checharra i la Formiga, versión en Wikisource)\n\n## Animals\n- L cochino come las maçanas — The pig eats the apples (Wiktionary)\n- L tou perro muorde? — Does your dog bite? ([Tatoeba 12601862](https://tatoeba.org/en/sentences/show/12601862), MdMV)\n\n## The family\n- Pai nuosso, que stais ne l cielo — Our Father, who art in heaven ([Tatoeba 8406322](https://tatoeba.org/en/sentences/show/8406322), Txoria)\n- Ls mius filhos — My sons ([Tatoeba 12598819](https://tatoeba.org/en/sentences/show/12598819), MdMV. Original: «Ls mius filhos deben yá haber quemido to ls doces quando houbir chegado.»)\n\n## The house\n- Eilhes stán indo pa casa — They are going home ([Tatoeba 12611454](https://tatoeba.org/en/sentences/show/12611454), MdMV)\n- Tenes la chabe? — Do you have the key? ([Tatoeba 12375805](https://tatoeba.org/en/sentences/show/12375805), MdMV. Original: «\"Tenes la chabe?\" \"Si, tengo-la.\"»)\n- Si, tengo-la — Yes, I have it ([Tatoeba 12375805](https://tatoeba.org/en/sentences/show/12375805), MdMV. Original: «\"Tenes la chabe?\" \"Si, tengo-la.\"»)\n\n## The language\n- Cumo se diç esta palabra? — How do you say this word? ([Tatoeba 12611483](https://tatoeba.org/en/sentences/show/12611483), MdMV)\n- Esto stá screbido an mirandés — This is written in Mirandese ([Tatoeba 12611479](https://tatoeba.org/en/sentences/show/12611479), MdMV)\n\n## People\n- L'home chubiu las scaleiras — The man went up the stairs ([Tatoeba 12578550](https://tatoeba.org/en/sentences/show/12578550), MdMV)\n- Ls moços stán d'acuordo — The young people agree ([Tatoeba 12623271](https://tatoeba.org/en/sentences/show/12623271), MdMV. Original: «Mira cumo, pa anganhar als bielhos, ls moços stán d'acuordo!»)\n\n## Counting\n- Tengo dous gatos — I have two cats ([Tatoeba 12045168](https://tatoeba.org/en/sentences/show/12045168), enebi)\n- Un, dous, trés, quatro, cinco, seis — One, two, three, four, five, six ([Tatoeba 12598893](https://tatoeba.org/en/sentences/show/12598893), MdMV. Original: «Un, dous, trés, quatro, cinco, seis, siete, uito, nuobe, dieç.»)\n\n## Counting more\n- Siete, uito, nuobe, dieç — Seven, eight, nine, ten ([Tatoeba 12598893](https://tatoeba.org/en/sentences/show/12598893), MdMV. Original: «Un, dous, trés, quatro, cinco, seis, siete, uito, nuobe, dieç.»)\n- Bibo eiqui fai dieç anhos — I have lived here for ten years ([Tatoeba 12601827](https://tatoeba.org/en/sentences/show/12601827), MdMV)\n- El ten uns trinta anhos — He is about thirty years old ([Tatoeba 12377116](https://tatoeba.org/en/sentences/show/12377116), MdMV)\n\n## The body\n- Uolho por uolho, diente por diente — An eye for an eye, a tooth for a tooth ([Tatoeba 5848034](https://tatoeba.org/en/sentences/show/5848034), Balamax)\n- Sou ciego de l'uolho dreito — I am blind in my right eye ([Tatoeba 12374625](https://tatoeba.org/en/sentences/show/12374625), MdMV)\n\n## Colours\n- La mie çamarra ye seca — My sheepskin jacket is dry ([Tatoeba 12667267](https://tatoeba.org/en/sentences/show/12667267), MdMV)\n- La tue teç ye amerosa — Your skin is soft ([Tatoeba 12667221](https://tatoeba.org/en/sentences/show/12667221), MdMV)\n\n## Earth and sky\n- La calor streforma auga an bafo — Heat turns water into steam ([Tatoeba 12601901](https://tatoeba.org/en/sentences/show/12601901), MdMV)\n- Nun bibo nua cidade — I don't live in a city ([Tatoeba 12045163](https://tatoeba.org/en/sentences/show/12045163), enebi)\n\n## When\n- El nun bai a benir hoije — He is not going to come today ([Tatoeba 12622392](https://tatoeba.org/en/sentences/show/12622392), MdMV)\n- Internet ye pa siempre — The Internet is forever ([Tatoeba 12603571](https://tatoeba.org/en/sentences/show/12603571), MdMV)\n- Nunca studieste mirandés? — Did you never study Mirandese? ([Tatoeba 12611471](https://tatoeba.org/en/sentences/show/12611471), MdMV)\n\n## Where\n- Eilha stá acá — She is over here (Wiktionary)\n- Hai un café eilhi? — Is there a café there? ([Tatoeba 12603520](https://tatoeba.org/en/sentences/show/12603520), MdMV)\n- Adonde bai l camboio? — Where does the train go? ([Tatoeba 12622119](https://tatoeba.org/en/sentences/show/12622119), MdMV. Original: «\"Adonde bai l camboio?\" \"A Praga.\"»)\n\n## Buying and working\n- Quiero mercar — I want to buy ([Tatoeba 12373242](https://tatoeba.org/en/sentences/show/12373242), MdMV)\n- Necito mercar un — I need to buy one ([Tatoeba 12373243](https://tatoeba.org/en/sentences/show/12373243), MdMV)\n- Merquei l miu purmeiro carro — I bought my first car ([Tatoeba 12622129](https://tatoeba.org/en/sentences/show/12622129), MdMV. Original: «Merquei l miu purmeiro carro an 1998.»)\n\n## Wanting and knowing\n- Esso ye to l que tengo de dezir — That is all I have to say ([Tatoeba 12622385](https://tatoeba.org/en/sentences/show/12622385), MdMV)\n- Eilhes nun tenen que saber — They don't have to know ([Tatoeba 12598832](https://tatoeba.org/en/sentences/show/12598832), MdMV)\n- Que te deberie chamar? — What ought I to call you? ([Tatoeba 12603572](https://tatoeba.org/en/sentences/show/12603572), MdMV)\n\n## School\n- L lhibro stá adonde queries — The book is where you wanted it (Wiktionary)\n- You conheço la repuosta — I know the answer ([Tatoeba 12621010](https://tatoeba.org/en/sentences/show/12621010), MdMV)\n- Fui defícele studar mirandés — It was hard to study Mirandese ([Tatoeba 12611478](https://tatoeba.org/en/sentences/show/12611478), MdMV. Original: «Fui defícele studiar mirandés.»)\n\n## What you like\n- L'amor ama l'amor — Love loves love ([Tatoeba 12611460](https://tatoeba.org/en/sentences/show/12611460), MdMV)\n- Bós gustais de moránganos? — Do you all like strawberries? ([Tatoeba 12603526](https://tatoeba.org/en/sentences/show/12603526), MdMV)\n- Cuido que Tom ye un nome guapo — I think Tom is a handsome name ([Tatoeba 12578546](https://tatoeba.org/en/sentences/show/12578546), MdMV)\n\n## Health\n- L doutor dixo-me pa ir pa la cama — The doctor told me to go to bed ([Tatoeba 12601831](https://tatoeba.org/en/sentences/show/12601831), MdMV)\n- Fago çporto quaije to ls dies — I do sport almost every day ([Tatoeba 12598741](https://tatoeba.org/en/sentences/show/12598741), MdMV)\n\n## The seasons\n- Adonde el naciu ye friu — Where he was born it is cold (Wiktionary)\n- Cantando l berano passei — Singing I spent the summer (La Checharra i la Formiga, versión en Wikisource)\n- Cumo passou l berano? — How did you spend the summer? (La Checharra i la Formiga, versión en Wikisource)\n\n## Free and equal\n- Todos ls seres houmanos — All human beings (Declaración Universal de los Derechos Humanos)\n- Nácen lhibres i eiguales — They are born free and equal (Declaración Universal de los Derechos Humanos)\n\n## Things\n- Cumo ban las cousas? — How are things going? ([Tatoeba 12374612](https://tatoeba.org/en/sentences/show/12374612), MdMV)\n- Las cousas demudórun — Things changed ([Tatoeba 12374583](https://tatoeba.org/en/sentences/show/12374583), MdMV)\n- Yá nun necito esto — I don't need this any more ([Tatoeba 12377115](https://tatoeba.org/en/sentences/show/12377115), MdMV)\n\n## People I know\n- Nun lo conheço — I don't know him ([Tatoeba 12372999](https://tatoeba.org/en/sentences/show/12372999), MdMV)\n- Nun sabie qu'el staba casado — I didn't know that he was married ([Tatoeba 12598739](https://tatoeba.org/en/sentences/show/12598739), MdMV)\n- El suspeita de todos — He suspects everyone ([Tatoeba 12598785](https://tatoeba.org/en/sentences/show/12598785), MdMV)\n\n## More animals\n- Ls perros son animales lhiales — Dogs are loyal animals ([Tatoeba 12601866](https://tatoeba.org/en/sentences/show/12601866), MdMV)\n- Las tartuas nun tiénen dientes — Tortoises have no teeth ([Tatoeba 5923475](https://tatoeba.org/en/sentences/show/5923475), Balamax)\n\n## Easy and hard\n- Esta ye la parte fácele — This is the easy part ([Tatoeba 12621005](https://tatoeba.org/en/sentences/show/12621005), MdMV)\n- Nunca pensei an studar mirandés — I never thought of studying Mirandese ([Tatoeba 12611472](https://tatoeba.org/en/sentences/show/12611472), MdMV. Original: «Nunca pensei an studiar mirandés.»)\n- Perdi l tou númaro de telefone — I lost your telephone number ([Tatoeba 12374655](https://tatoeba.org/en/sentences/show/12374655), MdMV)\n- Alguien eiqui sabe mirandés? — Does anyone here know Mirandese? ([Tatoeba 12611476](https://tatoeba.org/en/sentences/show/12611476), MdMV)\n\n## Saying and promising\n- Esso nun ye l que you pormeti fazer — That is not what I promised to do ([Tatoeba 12598828](https://tatoeba.org/en/sentences/show/12598828), MdMV)\n- Eilha dixo que tenie que chamar la polícia — She said she had to call the police ([Tatoeba 12603523](https://tatoeba.org/en/sentences/show/12603523), MdMV)\n- El ten l questume d'arrascar-se la cabeça — He has the habit of scratching his head ([Tatoeba 12374659](https://tatoeba.org/en/sentences/show/12374659), MdMV)\n\n## Breaking and crying\n- Antentei scachar l bidro, mas nun scachou — I tried to break the glass, but it didn't break ([Tatoeba 12667193](https://tatoeba.org/en/sentences/show/12667193), MdMV)\n- Salírun-me lhágrimas de ls uolhos — Tears came out of my eyes ([Tatoeba 12622390](https://tatoeba.org/en/sentences/show/12622390), MdMV. Original: «Salírun-me lhágrimas de ls uolhos quando cortaba las cebolhas.»)\n\n## Before and after\n- Chegórun antes de bós — They arrived before you all ([Tatoeba 12603536](https://tatoeba.org/en/sentences/show/12603536), MdMV)\n- A qu'horas bai a ser l'antierro? — What time is the funeral going to be? ([Tatoeba 12622389](https://tatoeba.org/en/sentences/show/12622389), MdMV)\n\n## Rights\n- To la pessona ten dreito a la bida — Every person has the right to life (Declaración Universal de los Derechos Humanos)\n- La lhei diç que to ls homes son eiguales — The law says that all men are equal ([Tatoeba 12377128](https://tatoeba.org/en/sentences/show/12377128), MdMV)\n"}

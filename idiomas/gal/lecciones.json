@@ -1,0 +1,272 @@
+{"niveles":[
+["A0","Copas, piedras y dioses","Leer lo que los galos grababan en husos, copas y santuarios, de los piropos a las dedicatorias.",[0,1,2,3,4,5,6,7]],
+["A1","Magia, consejos y calendario","La oración de Chamalières, el plato de Lezoux, los ordinales y los meses.",[8,9,10,11,12,13,14,15]]],
+
+"lecciones":[
+{"n":"Soy una chica",
+"w":[
+["geneta","gueneta","chica","",""],
+["imi","imi","soy","",""],
+["daga","daga","buena","",""],
+["uimpi","uimpi","bonita","",""],
+["gnatha","gnata","muchacha","",""],
+["gabi","gabi","toma","",""]],
+"f":[
+["moni","moni","ven","",""]],
+"p":[
+["Geneta imi, daga uimpi.","gueneta imi daga uimpi","Soy una chica buena y bonita.",[]],
+["Moni, gnatha, gabi!","moni gnata gabi","¡Ven, muchacha, toma!",[]]],
+"g":["Ligar en galo","Estas frases están grabadas en fusayolas, las pesas del huso de hilar, que los chicos regalaban a las chicas. La segunda sigue con un piropo que los especialistas no se atreven a traducir. No se conserva ningún saludo galo seguro, así que el curso no trae ninguno.",[0,1]]},
+
+{"n":"Madres e hijas",
+"w":[
+["duxtir","dujtir","hija","",""],
+["matir","matir","madre","",""],
+["atir","atir","padre","",""],
+["mapos","mapos","hijo","",""],
+["bena","bena","mujer","",""],
+["uiros","uiros","hombre","",""]],
+"f":[
+["Aia","aia","Aia","",""],
+["Adiegias","adieguias","de Adiega","",""],
+["Adiega","adiega","Adiega","",""],
+["Aiias","aiyas","de Aia","",""]],
+"p":[
+["Aia duxtir Adiegias.","aia dujtir adieguias","Aia, hija de Adiega.",[]],
+["Adiega matir Aiias.","adiega matir aiyas","Adiega, madre de Aia.",[]]],
+"g":["Una lista de brujas","Vienen del plomo del Larzac, el texto galo más largo: una maldición, hacia el año 100, contra un grupo de mujeres con poderes. «Madre» e «hija» quizá quieran decir maestra y aprendiz. La -as del final es «de», como en latín antiguo.",[0,1]]},
+
+{"n":"El banquete",
+"w":[
+["delgu","delgu","contengo","",""],
+["linda","linda","bebidas","",""],
+["neddamon","netsamon","de los siguientes","",""],
+["pannas","panas","vasijas","",""],
+["medu","medu","hidromiel","","Reconstruida."],
+["curmi","kurmi","cerveza","",""]],
+"f":[
+["sioxti","siojti","las añadió","",""],
+["Albanos","albanos","Albanos","",""]],
+"p":[
+["Neddamon delgu linda.","netsamon delgu linda","Contengo las bebidas de los siguientes.",[]],
+["Sioxti Albanos pannas.","siojti albanos panas","Las añadió Albanos, las vasijas.",[]]],
+"g":["Una copa que habla","La primera frase está en una copa: es la copa la que habla, y pide que la pasen. La segunda es de las cuentas de un taller de cerámica. Los galos bebían cerveza e hidromiel, y pagaban fortunas por el vino.",[0,1]]},
+
+{"n":"El santuario",
+"w":[
+["ieuru","ieuru","dedicó","",""],
+["sosin","sosin","este","",""],
+["nemeton","nemeton","santuario","",""],
+["celicnon","keliknon","edificio","",""],
+["deuos","deuos","dios","",""],
+["toutious","toutious","ciudadano","",""]],
+"f":[
+["Segomaros","segomaros","Segomaros","",""],
+["Uilloneos","uiloneos","hijo de Uilú","",""],
+["Namausatis","namausatis","de Nimes","",""],
+["eioru","eioru","dedicó (otra grafía)","",""],
+["Belesami","belesami","a Belisama","",""]],
+"p":[
+["Segomaros Uilloneos, toutious Namausatis,","segomaros uiloneos toutious namausatis","Segomaros, hijo de Uilú, ciudadano de Nimes,",[]],
+["eioru Belesami sosin nemeton.","eioru belesami sosin nemeton","dedicó a Belisama este santuario.",[]]],
+"g":["Bosques sagrados","Es una sola frase, de una piedra de Vaison escrita en letras griegas. El nemeton era un lugar sagrado, muchas veces un claro del bosque, y los druidas hacían allí sus ritos. Belisama quiere decir quizá «la muy brillante».",[0,1]]},
+
+{"n":"Alesia",
+"w":[
+["etic","etik","y","",""],
+["in","in","en","",""],
+["Alisiia","alisiya","Alesia","",""],
+["gobedbi","gobedbi","a los herreros","",""],
+["dugiiontiio","duguiyontiyo","que veneran","",""],
+["Ucuete","ukuete","a Ucuetis","",""]],
+"f":[
+["Martialis","martialis","Marcial","",""],
+["Dannotali","danotali","hijo de Danótalos","",""],
+["Ucuetin","ukuetin","a Ucuetis (al ser venerado)","",""]],
+"p":[
+["Martialis Dannotali ieuru Ucuete sosin celicnon","martialis danotali ieuru ukuete sosin keliknon","Marcial, hijo de Danótalos, dedicó a Ucuetis este edificio",[]],
+["etic gobedbi dugiiontiio Ucuetin in Alisiia.","etik gobedbi duguiyontiyo ukuetin in alisiya","y a los herreros que veneran a Ucuetis en Alesia.",[]]],
+"g":["Donde se rindió Vercingétorix","En Alesia cercó César a los galos en el año 52 antes de Cristo. Un siglo después, allí se seguía escribiendo en galo. Ucuetis era un dios de los herreros. Fíjate: Ucuete, para él; Ucuetin, a él. El final cambia, como en latín.",[0,1]]},
+
+{"n":"El puente",
+"w":[
+["ratin","ratin","muelle","",""],
+["briua","briua","puente","",""],
+["karros","karros","carro","","Reconstruida. De aquí viene «carro»."],
+["epos","epos","caballo","",""],
+["benna","bena","carreta","",""],
+["briga","briga","fortaleza en alto","","Reconstruida."]],
+"f":[
+["briuatiom","briuatiom","del puente","",""],
+["Frontu","frontu","Frontú","",""],
+["Tarbetisonios","tarbetisonios","hijo de Tarbetiso","",""],
+["tosokote","tosokote","lo dio","",""]],
+"p":[
+["Ratin briuatiom Frontu Tarbetisonios ieuru.","ratin briuatiom frontu tarbetisonios ieuru","Frontú, hijo de Tarbetiso, dedicó el muelle del puente.",[]],
+["Tosokote.","tosokote","Lo dio.",[]]],
+"g":["Palabras que hablas sin saberlo","Carro, camisa, cerveza, abedul, alondra y braga son palabras galas que pasaron al latín y de ahí al español. Briga está en Segóbriga, y briua en Brive, en Francia.",[0]]},
+
+{"n":"Dioses y hombres",
+"w":[
+["so","so","este (otra forma)","",""],
+["nemetos","nemetos","santuario (otra forma)","",""],
+["atom","atom","límite","",""],
+["bardos","bardos","poeta","",""],
+["uatis","uatis","adivino","","Reconstruida."],
+["cassanos","kasanos","roble","",""]],
+"f":[
+["deuogdonion","deuogdonion","de los dioses y los hombres","",""],
+["Uatiounui","uatiounui","a Vatiounos","",""],
+["Commu","kommu","por Comos","",""],
+["Escengilu","eskenguilu","Escéngilos","",""]],
+"p":[
+["Atom deuogdonion.","atom deuogdonion","Límite de los dioses y los hombres.",[]],
+["Uatiounui so nemetos Commu Escengilu.","uatiounui so nemetos kommu eskenguilu","Este santuario, a Vatiounos, por Comos Escéngilos.",[]]],
+"g":["Druidas, bardos y vates","Los griegos cuentan que entre los galos había tres clases de sabios: los bardos cantaban, los vates adivinaban y los druidas enseñaban y juzgaban. Los druidas no escribían su saber: había que aprenderlo de memoria, durante veinte años.",[0]]},
+
+{"n":"Toros y grullas",
+"w":[
+["taruos","taruos","toro","",""],
+["trigaranus","trigaranus","de las tres grullas","",""],
+["natina","natina","hijita","",""],
+["orkos","orkos","cerdo","","Reconstruida."],
+["alauda","alauda","alondra","","La cuentan los romanos."],
+["bekos","bekos","abeja","",""]],
+"f":[
+["Tomedeclai","tomedeklai","me levantó","",""],
+["Obalda","obalda","Obalda","",""]],
+"p":[
+["Taruos trigaranus.","taruos trigaranus","El toro de las tres grullas.",[]],
+["Tomedeclai Obalda natina.","tomedeklai obalda natina","Me levantó Obalda, la hijita.",[]]],
+"g":["El pilar de los barqueros","El toro está en un pilar que los barqueros de París levantaron a sus dioses; apareció bajo Notre-Dame en 1711. También está Cernunnos, el dios con cuernos de ciervo. En la segunda frase habla la propia lápida.",[0,1]]},
+
+{"n":"La oración",
+"w":[
+["uediiumi","uediyumi","ruego","",""],
+["Mapon","mapon","a Maponos","",""],
+["risunartiu","risunartiu","por la fuerza","",""],
+["diiiuion","diyiuion","de los dioses","",""],
+["andedion","andedion","de abajo","",""],
+["brixtia","brijtia","magia","",""]],
+"f":[
+["dessumiis","desumiys","los preparo","",""]],
+"p":[
+["Andedion uediiumi diiiuion risunartiu Mapon.","andedion uediyumi diyiuion risunartiu mapon","Ruego a Maponos por la fuerza de los dioses de abajo.",[]],
+["Dessumiis.","desumiys","Los preparo.",[]]],
+"g":["En tierra de los arvernos","Es el plomo de Chamalières, hallado en 1971 en una fuente cerca de Clermont-Ferrand, la tierra de los arvernos y de Vercingétorix. Lo echaron al agua para que llegara a los dioses. Maponos es el dios joven, el «gran hijo». La traducción es dudosa en muchos puntos.",[0]]},
+
+{"n":"Lo pequeño será grande",
+"w":[
+["meion","meion","pequeño","",""],
+["ponc","ponk","cuando","",""],
+["buetid","buetid","será","",""],
+["ollon","olon","grande","",""],
+["exsops","ekssops","ciego","",""],
+["pissiiumi","pisiyumi","veré","",""]],
+"f":[
+["sesit","sesit","se siembre","",""],
+["regu","regu","enderezo","",""],
+["cambion","kambion","lo torcido","",""]],
+"p":[
+["Meion, ponc sesit, buetid ollon.","meion ponk sesit buetid olon","Lo pequeño, cuando se siembre, será grande.",[]],
+["Regu cambion.","regu kambion","Enderezo lo torcido.",[]],
+["Exsops pissiiumi.","ekssops pisiyumi","Ciego, veré.",[]]],
+"g":["Lo que promete el dios","Siguen siendo del plomo de Chamalières: todo se da la vuelta gracias a la magia. Exsops lleva dentro ops, ojo, y ex-, sin. De cambion viene «cambiar»: torcer, dar la vuelta, trocar.",[0,1,2]]},
+
+{"n":"El plato de Lezoux",
+"w":[
+["nu","nu","ahora","",""],
+["gnate","gnate","hijo mío","",""],
+["ne","ne","no","",""],
+["dama","dama","cedas","",""],
+["ueia","ueia","camino","",""],
+["molatus","molatus","elogio","",""]],
+"f":[
+["gussou","gusou","a la violencia","",""],
+["batoron","batoron","hay que andar","",""],
+["suebreto","suebreto","según el propio juicio","",""]],
+"p":[
+["Nu, gnate, ne dama gussou.","nu gnate ne dama gusou","Ahora, hijo mío, no cedas a la violencia.",[]],
+["Batoron ueia suebreto.","batoron ueia suebreto","Hay que andar el camino según el propio juicio.",[]]],
+"g":["Consejos de padre","Están arañados en un plato roto de Lezoux, también en tierra arverna. Parece una lista de consejos para un joven. Del resto no se entiende casi nada, y estas dos traducciones son solo propuestas.",[0,1]]},
+
+{"n":"El anillo",
+"w":[
+["ni","ni","no (otra forma)","",""],
+["appisetu","apisetu","que vea","",""],
+["dede","dede","dio","",""],
+["bratou","bratou","en agradecimiento","",""],
+["dekanten","dekanten","el diezmo","",""],
+["anuana","anuana","nombres","",""]],
+"f":[
+["Adiantunne","adiantune","Adiantunnos","",""],
+["exuertinin","eksuertinin","que me aparte","",""]],
+"p":[
+["Adiantunne, ni exuertinin appisetu.","adiantune ni eksuertinin apisetu","Adiantunnos, que no vea que me aparte.",[]],
+["Dede bratou dekanten.","dede bratou dekanten","Dio el diezmo en agradecimiento.",[]]],
+"g":["Un amor en oro","La primera frase está dentro de un anillo de oro: que el anillo no vea nunca que me aparto de ti. La segunda es una fórmula que se repite en las piedras del sur, cerca de Marsella, escrita en letras griegas.",[0,1]]},
+
+{"n":"Primero, segundo",
+"w":[
+["cintuxos","kintuksos","primero","",""],
+["allos","alos","segundo","",""],
+["tritos","tritos","tercero","",""],
+["petuarios","petuarios","cuarto","",""],
+["pinpetos","pinpetos","quinto","",""],
+["suexos","sueksos","sexto","",""]],
+"f":[
+],
+"p":[
+["Cintuxos, allos, tritos.","kintuksos alos tritos","Primero, segundo, tercero.",[]],
+["Petuarios, pinpetos, suexos.","petuarios pinpetos sueksos","Cuarto, quinto, sexto.",[]]],
+"g":["La p gala","Cinco es pempe en galo y pump en galés, pero cúig en irlandés: donde unos celtas tenían p, otros tenían k. Los ordinales salen de las cuentas de los hornos de La Graufesenque, donde se cocían miles de vasijas.",[0,1]]},
+
+{"n":"Las tres noches",
+"w":[
+["sextametos","sejtametos","séptimo","",""],
+["oxtumetos","ojtumetos","octavo","",""],
+["nametos","nametos","noveno","",""],
+["decametos","dekametos","décimo","",""],
+["oxtu","ojtu","ocho","",""],
+["decan","dekan","diez","",""]],
+"f":[
+["trinox","trinoks","tres noches","",""],
+["Samoni","samoni","de Samonios","",""]],
+"p":[
+["Sextametos, oxtumetos, nametos, decametos.","sejtametos ojtumetos nametos dekametos","Séptimo, octavo, noveno, décimo.",[]],
+["Trinox Samoni.","trinoks samoni","Las tres noches de Samonios.",[]]],
+"g":["Contar por noches","Los galos contaban el tiempo por noches y no por días, dice César. Las tres noches de Samonios se comparan con el Samhain irlandés, de donde viene Halloween, aunque no es seguro que cayeran en la misma época.",[1]]},
+
+{"n":"El calendario",
+"w":[
+["mid","mid","mes","",""],
+["matu","matu","completo/de buena suerte","",""],
+["anmatu","anmatu","incompleto/de mala suerte","",""],
+["lat","lat","día","",""],
+["Giamonios","guiamonios","Yamonios (el mes del invierno)","",""],
+["Riuros","riuros","Riuros (el mes de las heladas)","",""]],
+"f":[
+["Samonios","samonios","Samonios","",""],
+["Dumannios","dumanios","Dumannios","",""]],
+"p":[
+["Mid Samonios matu.","mid samonios matu","Mes de Samonios, completo.",[]],
+["Mid Dumannios anmatu.","mid dumanios anmatu","Mes de Dumannios, incompleto.",[]]],
+"g":["El calendario de Coligny","Es una gran placa de bronce del siglo II, rota en unos 150 trozos. Tiene cinco años de doce meses, y dos meses de más para cuadrar la luna con el sol. Los meses de 30 días son matu y los de 29, anmatu. En la placa las palabras van abreviadas.",[0,1]]},
+
+{"n":"Vercingétorix",
+"w":[
+["uercobretos","uerkobretos","vergobreto (el que juzga)","",""],
+["rix","riks","rey","",""],
+["touta","touta","pueblo/tribu","",""],
+["dunon","dunon","fortaleza","","Reconstruida."],
+["maros","maros","grande (otra palabra)","","Reconstruida."],
+["senos","senos","viejo","","Reconstruida."]],
+"f":[
+["readdas","reatsas","lo ofreció","",""],
+["Cisiambos","kisiambos","Cisiambos","",""],
+["Cattos","kattos","Catos","",""],
+["uercobreto","uerkobreto","vergobreto (en monedas)","",""]],
+"p":[
+["Uercobretos readdas.","uerkobretos reatsas","El vergobreto lo ofreció.",[]],
+["Cisiambos Cattos uercobreto.","kisiambos kattos uerkobreto","Cisiambos Catos, vergobreto.",[]]],
+"g":["Has llegado al final","Vercingetorix quiere decir «gran rey de los guerreros»: uer, sobre; cingeto-, guerrero; rix, rey. Era arverno. El vergobreto era el magistrado que mandaba un año en algunas tribus. Lyon era Lugudunon, la fortaleza de Lug.",[0]]}]}

@@ -1,0 +1,614 @@
+{"niveles":[
+["A0","Primeros pasos","Presentarte, hablar de tu familia, de tu casa y del tiempo, y entender frases cortas de la Biblia gótica.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","El pueblo de Wulfila","Armas, guerra y paz, ropa, verbos y viajes, y leer versículos enteros.",[22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["𐌷𐌰𐌹𐌻𐍃","hails","hola","h è muda l s","Quiere decir sano. A una mujer, 𐌷𐌰𐌹𐌻𐌰 (haila).","hèls"],
+["𐌰𐍅𐌹𐌻𐌹𐌿𐌸","awiliuþ","gracias","a w i l i u th","","áwiliuth"],
+["𐌾𐌰𐌹","jai","sí","y è muda","","yè"],
+["𐌽𐌴","ne","no","n ee","","nee"],
+["𐍅𐌰𐌹𐌻𐌰","waila","bien","w è muda l a","","wèla"],
+["𐌽𐌹","ni","no (con un verbo)/no","n i","Va delante del verbo.","ni"]],
+"f":[
+["𐍆𐍂𐌰𐌿𐌾𐌰","frauja","señor","","","fròya"],
+["𐌸𐌹𐌿𐌳𐌰𐌽𐍃","þiudans","rey","","","thíudhans"],
+["𐌹𐌿𐌳𐌰𐌹𐌴","iudaie","de los judíos","","","yudáyee"]],
+"p":[
+["𐌾𐌰𐌹 𐍆𐍂𐌰𐌿𐌾𐌰","jai frauja","Sí, señor",[],"yè fròya"],
+["𐌷𐌰𐌹𐌻𐍃 𐌸𐌹𐌿𐌳𐌰𐌽𐍃 𐌹𐌿𐌳𐌰𐌹𐌴!","hails þiudans iudaie!","¡Hola, rey de los judíos!",[],"hèls thíudhans yudáyee"]],
+"g":["Cómo están las lecciones","El texto va en el alfabeto gótico, sin mayúsculas, y debajo tienes la transliteración, que es la que usan los estudiosos. Si aún no conoces las letras, empieza por la sección del alfabeto. Las frases son reales: casi todo lo que queda del gótico es la Biblia que tradujo el obispo Wulfila en el siglo IV.",[]]},
+
+{"n":"Preguntas",
+"w":[
+["𐍈𐌰","ƕa","qué","jw a","","jwa"],
+["𐍈𐌰𐌸𐍂𐍉","ƕaþro","de dónde","jw a th r oo","","jwáthroo"],
+["𐍈𐌰𐌽","ƕan","cuándo","jw a n","También cuánto: 𐍈𐌰𐌽 𐍆𐌹𐌻𐌿 (ƕan filu).","jwan"],
+["𐌾𐌰𐌷","jah","y","y a j","","yaj"],
+["𐌳𐌰𐌲𐍃","dags","día","d a g s","","dags"],
+["𐌽𐌰𐌷𐍄𐍃","nahts","noche","n a j t s","","najts"]],
+"f":[
+["𐌹𐍃","is","eres","","","is"],
+["𐌸𐌿","þu","tú","","","thu"],
+["𐌷𐌴𐍂","her","aquí","","","heer"],
+["𐌵𐌰𐌼𐍄","qamt","viniste","","","kwamt"],
+["𐌵𐌹𐌼𐌹𐌸","qimiþ","llega/viene","","","kwímith"]],
+"p":[
+["𐍈𐌰𐌸𐍂𐍉 𐌹𐍃 𐌸𐌿?","ƕaþro is þu?","¿De dónde eres?",[],"jwáthroo is thu"],
+["𐍈𐌰𐌽 𐌷𐌴𐍂 𐌵𐌰𐌼𐍄?","ƕan her qamt?","¿Cuándo viniste aquí?",[],"jwan heer kwamt"],
+["𐌵𐌹𐌼𐌹𐌸 𐌽𐌰𐌷𐍄𐍃","qimiþ nahts","Llega la noche",["𐌽𐌰𐌷𐍄𐍃 𐌵𐌹𐌼𐌹𐌸"],"kwímith najts"]],
+"g":["Cómo suena","No se sabe todo, pero sí bastante. Debajo de cada palabra y de cada frase, en «Se lee», tienes cómo se dice, para que lo leas como en español. La fuerza va en la primera sílaba, salvo que una tilde como la de á diga otra cosa. En esa línea, th es la z de España; dh, la d de «cada»; kw, cu; jw, una j seguida de u: 𐍈𐌰 (ƕa), jua; è y ò son abiertas; la z zumba como una abeja, y una vocal doble es larga.",[]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["𐌹𐌺","ik","yo","i k","","ik"],
+["𐌸𐌿","þu","tú","th u","","thu"],
+["𐌹𐍃","is","él","i s","También «eres»: 𐌸𐌿 𐌹𐍃 (þu is).","is"],
+["𐍃𐌹","si","ella","s i","","si"],
+["𐍅𐌴𐌹𐍃","weis","nosotros/nosotras","w ii muda s","Si son solo dos, 𐍅𐌹𐍄 (wit).","wiis"],
+["𐌾𐌿𐍃","jus","vosotros/vosotras","y u s","","yus"]],
+"f":[
+["𐌹𐌼","im","soy","","","im"],
+["𐌸𐌰𐍄𐌰","þata","la/lo/eso","","","tháta"],
+["𐌳𐌰𐌿𐍂","daur","puerta","","","dòr"],
+["𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐍃","frijonds","amigos","","","fríyoonds"],
+["𐌼𐌴𐌹𐌽𐌰𐌹","meinai","mis","","","míinè"],
+["𐍃𐌹𐌾𐌿𐌸","sijuþ","sois","","","síyuth"]],
+"p":[
+["𐌹𐌺 𐌹𐌼 𐌸𐌰𐍄𐌰 𐌳𐌰𐌿𐍂","ik im þata daur","Yo soy la puerta",[],"ik im tháta dòr"],
+["𐌾𐌿𐍃 𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐍃 𐌼𐌴𐌹𐌽𐌰𐌹 𐍃𐌹𐌾𐌿𐌸","jus frijonds meinai sijuþ","Vosotros sois mis amigos",[],"yus fríyoonds míinè síyuth"]],
+"g":["Soy, eres, es","Ser es 𐍅𐌹𐍃𐌰𐌽 (wisan): 𐌹𐌺 𐌹𐌼 (ik im), yo soy; 𐌸𐌿 𐌹𐍃 (þu is), tú eres; 𐌹𐍃 𐌹𐍃𐍄 (is ist), él es; 𐍅𐌴𐌹𐍃 𐍃𐌹𐌾𐌿𐌼 (weis sijum), nosotros somos; 𐌾𐌿𐍃 𐍃𐌹𐌾𐌿𐌸 (jus sijuþ), vosotros sois; 𐌴𐌹𐍃 𐍃𐌹𐌽𐌳 (eis sind), ellos son. El verbo suele ir al final o en medio, con mucha libertad.",[0,1]]},
+
+{"n":"Cómo te sientes",
+"w":[
+["𐌰𐌿𐌳𐌰𐌲𐍃","audags","dichoso","ò muda dh a g s","","òdhags"],
+["𐍃𐌹𐌿𐌺𐍃","siuks","enfermo","s i u k s","","siuks"],
+["𐌲𐍂𐌴𐌳𐌰𐌲𐍃","gredags","hambriento","g r ee dh a g s","","gréedhags"],
+["𐌳𐌰𐌿𐌸𐍃","dauþs","muerto","d ò muda th s","","dòths"],
+["𐍃𐍅𐌹𐌽𐌸𐍃","swinþs","fuerte","s w i n th s","","swinths"],
+["𐌲𐌰𐌿𐍂𐍃","gaurs","triste","g ò muda r s","","gòrs"]],
+"f":[
+["𐌸𐌰𐌽𐌴𐌹","þanei","a quien","","","thánii"],
+["𐍆𐍂𐌹𐌾𐍉𐍃","frijos","quieres/amas","","","fríyoos"],
+["𐌹𐍃𐍄","ist","es/está","","","ist"],
+["𐍃𐍅𐌹𐌽𐌸𐌰𐌹","swinþai","fuertes","","","swínthè"],
+["𐍃𐌹𐌿𐌸","siuþ","sois (otra forma)","","","siuth"]],
+"p":[
+["𐌸𐌰𐌽𐌴𐌹 𐍆𐍂𐌹𐌾𐍉𐍃 𐍃𐌹𐌿𐌺𐍃 𐌹𐍃𐍄","þanei frijos siuks ist","A quien quieres está enfermo",[],"thánii fríyoos siuks ist"],
+["𐌾𐌿𐍃 𐍃𐍅𐌹𐌽𐌸𐌰𐌹 𐍃𐌹𐌿𐌸","jus swinþai siuþ","Vosotros sois fuertes",[],"yus swínthè siuth"]],
+"g":["Audagai","𐌰𐌿𐌳𐌰𐌲𐍃 (audags) es dichoso o rico. Es la misma raíz que hay en muchos nombres germánicos, como Eduardo. En plural, los adjetivos masculinos acaban en -ai: 𐌰𐌿𐌳𐌰𐌲𐌰𐌹 (audagai), 𐍃𐍅𐌹𐌽𐌸𐌰𐌹 (swinþai).",[1]]},
+
+{"n":"Nombre y lengua",
+"w":[
+["𐌽𐌰𐌼𐍉","namo","nombre","n a m oo","","námoo"],
+["𐌷𐌰𐌹𐍄𐌰𐌽","haitan","llamar","h è muda t a n","","hètan"],
+["𐍂𐌰𐌶𐌳𐌰","razda","lengua/idioma","r a z d a","La lengua de la boca es 𐍄𐌿𐌲𐌲𐍉 (tuggo).","rázda"],
+["𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐍃","frijonds","amigo","f r i y oo n d s","","fríyoonds"],
+["𐍈𐌰𐍃","ƕas","quién","jw a s","","jwas"],
+["𐍂𐍉𐌳𐌾𐌰𐌽","rodjan","hablar","r oo d y a n","","róodyan"]],
+"f":[
+["𐌸𐌴𐌹𐌽","þein","tu","","","thiin"],
+["𐌹𐍉𐌷𐌰𐌽𐌽𐌴𐍃","iohannes","Juan","","","íoohannees"],
+["𐌹𐍃","is","su (de él)","","","is"],
+["𐌻𐌰𐌹𐍃𐌰𐍂𐌴𐌹𐍃","laisareis","maestro","","","lèsariis"],
+["𐌵𐌰𐌼","qam","ha venido/vino","","","kwam"]],
+"p":[
+["𐍈𐌰 𐌹𐍃𐍄 𐌽𐌰𐌼𐍉 𐌸𐌴𐌹𐌽?","ƕa ist namo þein?","¿Qué es tu nombre?",["𐍈𐌰 𐌽𐌰𐌼𐍉 𐌸𐌴𐌹𐌽 𐌹𐍃𐍄"],"jwa ist námoo thiin"],
+["𐌹𐍉𐌷𐌰𐌽𐌽𐌴𐍃 𐌹𐍃𐍄 𐌽𐌰𐌼𐍉 𐌹𐍃","iohannes ist namo is","Juan es su nombre",["𐌽𐌰𐌼𐍉 𐌹𐍃 𐌹𐍃𐍄 𐌹𐍉𐌷𐌰𐌽𐌽𐌴𐍃"],"íoohannees ist námoo is"],
+["𐌻𐌰𐌹𐍃𐌰𐍂𐌴𐌹𐍃 𐌵𐌰𐌼","laisareis qam","Ha venido el maestro",[],"lèsariis kwam"]],
+"g":["Nombres godos","Los visigodos reinaron en Hispania unos tres siglos y nos dejaron sus nombres. Rodrigo, Fernando, Álvaro, Alfonso y Gonzalo son de origen godo o germánico. Mi, tu y su van detrás o delante: 𐌽𐌰𐌼𐍉 𐌸𐌴𐌹𐌽 (namo þein), tu nombre.",[0,1]]},
+
+{"n":"La familia",
+"w":[
+["𐌰𐍄𐍄𐌰","atta","padre","a t t a","El nombre Atila viene de aquí: padrecito.","átta"],
+["𐌰𐌹𐌸𐌴𐌹","aiþei","madre","è muda th ii muda","","èthii"],
+["𐌱𐍂𐍉𐌸𐌰𐍂","broþar","hermano","b r oo th a r","","bróothar"],
+["𐍃𐍅𐌹𐍃𐍄𐌰𐍂","swistar","hermana","s w i s t a r","","swístar"],
+["𐍃𐌿𐌽𐌿𐍃","sunus","hijo","s u n u s","","súnus"],
+["𐌳𐌰𐌿𐌷𐍄𐌰𐍂","dauhtar","hija","d ò muda j t a r","","dòjtar"]],
+"f":[
+["𐌿𐌽𐍃𐌰𐍂","unsar","nuestro","","","únsar"],
+["𐌹𐌽","in","en","","","in"],
+["𐌷𐌹𐌼𐌹𐌽𐌰𐌼","himinam","los cielos","","","híminam"],
+["𐌰𐌹𐌷𐍄𐌰","aihta","tenía","","","èjta"],
+["𐍄𐍅𐌰𐌽𐍃","twans","dos (complemento directo)","","","twans"],
+["𐍃𐌿𐌽𐌿𐌽𐍃","sununs","hijos","","","súnuns"]],
+"p":[
+["𐌰𐍄𐍄𐌰 𐌿𐌽𐍃𐌰𐍂 𐌸𐌿 𐌹𐌽 𐌷𐌹𐌼𐌹𐌽𐌰𐌼","atta unsar þu in himinam","Padre nuestro, tú en los cielos",[],"átta únsar thu in híminam"],
+["𐌰𐌹𐌷𐍄𐌰 𐍄𐍅𐌰𐌽𐍃 𐍃𐌿𐌽𐌿𐌽𐍃","aihta twans sununs","Tenía dos hijos",[],"èjta twans súnuns"]],
+"g":["Atta unsar","Es el comienzo del padrenuestro, el texto gótico más famoso. Como en latín, las palabras cambian según su papel: 𐌰𐍄𐍄𐌰 (atta), el padre; 𐌰𐍄𐍄𐌰𐌽 (attan), al padre; 𐌰𐍄𐍄𐌹𐌽𐍃 (attins), del padre.",[0]]},
+
+{"n":"Personas",
+"w":[
+["𐌼𐌰𐌽𐌽𐌰","manna","hombre/persona","m a n n a","En plural, 𐌼𐌰𐌽𐍃 (mans).","mánna"],
+["𐌵𐌹𐌽𐍉","qino","mujer","kw i n oo","","kwínoo"],
+["𐌱𐌰𐍂𐌽","barn","niño","b a r n","","barn"],
+["𐌼𐌰𐍅𐌹","mawi","muchacha","m a w i","","máwi"],
+["𐌼𐌰𐌲𐌿𐍃","magus","muchacho","m a g u s","Un muchachito es 𐌼𐌰𐌲𐌿𐌻𐌰 (magula).","mágus"],
+["𐌸𐌹𐌿𐌳𐌰𐌽𐍃","þiudans","rey","th i u dh a n s","El que está al frente de la 𐌸𐌹𐌿𐌳𐌰 (þiuda), el pueblo.","thíudhans"]],
+"f":[
+["𐌹𐌼𐌼𐌰","imma","a él/le","","","ímma"],
+["𐌲𐌰𐍆","gaf","daba/dio","","","gaf"],
+["𐌼𐌰𐌲𐌿𐌻𐌰","magula","muchachito","","","mágula"],
+["𐌰𐌹𐌽𐍃","ains","un/uno","","","èns"],
+["𐌵𐌰𐌸","qaþ","dijo","","","kwath"]],
+"p":[
+["𐌾𐌰𐌷 𐌼𐌰𐌽𐌽𐌰 𐌹𐌼𐌼𐌰 𐌽𐌹 𐌲𐌰𐍆","jah manna imma ni gaf","Y ningún hombre le daba",[],"yaj mánna ímma ni gaf"],
+["𐌹𐍃𐍄 𐌼𐌰𐌲𐌿𐌻𐌰 𐌰𐌹𐌽𐍃 𐌷𐌴𐍂","ist magula ains her","Aquí hay un muchachito",[],"ist mágula èns heer"],
+["𐌵𐌰𐌸 𐌸𐌹𐌿𐌳𐌰𐌽𐍃","qaþ þiudans","Dijo el rey",[],"kwath thíudhans"]],
+"g":["Wulfila","Wulfila quiere decir lobito: 𐍅𐌿𐌻𐍆𐍃 (wulfs), lobo, más -ila, el mismo diminutivo de 𐌼𐌰𐌲𐌿𐌻𐌰 (magula) y de Atila. 𐌽𐌹 𐌼𐌰𐌽𐌽𐌰 (ni manna), «no hombre», es nadie.",[1,0]]},
+
+{"n":"Comer",
+"w":[
+["𐌷𐌻𐌰𐌹𐍆𐍃","hlaifs","pan","h l è muda f s","","hlèfs"],
+["𐌼𐌰𐍄𐍃","mats","comida","m a t s","","mats"],
+["𐍆𐌹𐍃𐌺𐍃","fisks","pez/pescado","f i s k s","","fisks"],
+["𐌼𐌹𐌼𐌶","mimz","carne","m i m z","","mimz"],
+["𐌺𐌰𐌿𐍂𐌽","kaurn","grano","k ò muda r n","","kòrn"],
+["𐌰𐌺𐍂𐌰𐌽","akran","fruto","a k r a n","","ákran"]],
+"f":[
+["𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐍃","managans","muchos","","","mánagans"],
+["𐌷𐌰𐌱𐌰𐌹𐌸","habaiþ","tenéis","","","hávèth"],
+["𐌷𐌻𐌰𐌹𐌱𐌰𐌽𐍃","hlaibans","panes","","","hlèvans"],
+["𐌼𐌰𐍄𐌾𐌰","matja","como/comeré","","","mátya"],
+["𐌰𐌹𐍅","aiw","jamás","","","èw"]],
+"p":[
+["𐍈𐌰𐌽 𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐍃 𐌷𐌰𐌱𐌰𐌹𐌸 𐌷𐌻𐌰𐌹𐌱𐌰𐌽𐍃?","ƕan managans habaiþ hlaibans?","¿Cuántos panes tenéis?",["𐍈𐌰𐌽 𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐍃 𐌷𐌻𐌰𐌹𐌱𐌰𐌽𐍃 𐌷𐌰𐌱𐌰𐌹𐌸"],"jwan mánagans hávèth hlèvans"],
+["𐌽𐌹 𐌼𐌰𐍄𐌾𐌰 𐌼𐌹𐌼𐌶 𐌰𐌹𐍅","ni matja mimz aiw","No comeré carne jamás",[],"ni mátya mimz èw"]],
+"g":["Hlaifs","𐌷𐌻𐌰𐌹𐍆𐍃 (hlaifs) es de la misma familia que el inglés loaf, hogaza. La f del final se vuelve b entre vocales: 𐌷𐌻𐌰𐌹𐍆𐍃 (hlaifs), pan; 𐌷𐌻𐌰𐌹𐌱𐌰𐌽𐍃 (hlaibans), panes.",[0]]},
+
+{"n":"Beber",
+"w":[
+["𐍅𐌰𐍄𐍉","wato","agua","w a t oo","","wátoo"],
+["𐍅𐌴𐌹𐌽","wein","vino","w ii muda n","","wiin"],
+["𐌼𐌹𐌻𐌿𐌺𐍃","miluks","leche","m i l u k s","","míluks"],
+["𐌻𐌴𐌹𐌸𐌿","leiþu","sidra","l ii muda th u","Una bebida fuerte de fruta.","líithu"],
+["𐍃𐍄𐌹𐌺𐌻𐍃","stikls","copa","s t i k l s","","stikls"],
+["𐌰𐌺𐌴𐍄","aket","vinagre","a k ee t","","ákeet"]],
+"f":[
+["𐌼𐌰𐍄𐌾𐌰𐌼","matjam","comamos","","","mátyam"],
+["𐌳𐍂𐌹𐌲𐌺𐌰𐌼","drigkam","bebamos","","","drínkam"],
+["𐌾𐌿","ju","ya","","","yu"],
+["𐌳𐍂𐌹𐌲𐌺𐌰𐌹𐍃","drigkais","bebas","","","drínkès"],
+["𐌸𐌰𐌽𐌰𐌼𐌰𐌹𐍃","þanamais","más","","","thánamès"]],
+"p":[
+["𐌼𐌰𐍄𐌾𐌰𐌼 𐌾𐌰𐌷 𐌳𐍂𐌹𐌲𐌺𐌰𐌼","matjam jah drigkam","Comamos y bebamos",["𐌳𐍂𐌹𐌲𐌺𐌰𐌼 𐌾𐌰𐌷 𐌼𐌰𐍄𐌾𐌰𐌼"],"mátyam yaj drínkam"],
+["𐌾𐌿 𐌽𐌹 𐌳𐍂𐌹𐌲𐌺𐌰𐌹𐍃 𐌸𐌰𐌽𐌰𐌼𐌰𐌹𐍃 𐍅𐌰𐍄𐍉","ju ni drigkais þanamais wato","Ya no bebas más agua",[],"yu ni drínkès thánamès wátoo"]],
+"g":["La g que suena n","Delante de g, k o q, la letra 𐌲 (g) suena como la n de «tango»: 𐌳𐍂𐌹𐌲𐌺𐌰𐌽 (drigkan), beber, se dice drinkan, casi como el inglés drink. Es una costumbre copiada del griego.",[1,0]]},
+
+{"n":"La casa",
+"w":[
+["𐌲𐌰𐍂𐌳𐍃","gards","casa","g a r d s","","gards"],
+["𐌳𐌰𐌿𐍂","daur","puerta","d ò muda r","","dòr"],
+["𐌰𐌿𐌲𐌰𐌳𐌰𐌿𐍂𐍉","augadauro","ventana","ò muda g a dh ò muda r oo","Literalmente, puerta del ojo.","ògadhòroo"],
+["𐍆𐍉𐌽","fon","fuego","f oo n","","foon"],
+["𐌱𐌹𐌿𐌸𐍃","biuþs","mesa","b i u th s","","biuths"],
+["𐌷𐍂𐍉𐍄","hrot","tejado","h r oo t","","hroot"]],
+"f":[
+["𐌰𐍆𐍈𐌰𐍀𐌽𐌹𐌸","afƕapniþ","se apaga","","","afjwápnith"],
+["𐌹𐌽𐌽𐌲𐌰𐌲𐌲𐌰𐌹𐌸","inngaggaiþ","entrad","","","inngángèth"],
+["𐌸𐌰𐌹𐍂𐌷","þairh","por/a través de","","","thèrj"],
+["𐌰𐌲𐌲𐍅𐌿","aggwu","estrecha","","","ángwu"]],
+"p":[
+["𐌾𐌰𐌷 𐍆𐍉𐌽 𐌽𐌹 𐌰𐍆𐍈𐌰𐍀𐌽𐌹𐌸","jah fon ni afƕapniþ","Y el fuego no se apaga",[],"yaj foon ni afjwápnith"],
+["𐌹𐌽𐌽𐌲𐌰𐌲𐌲𐌰𐌹𐌸 𐌸𐌰𐌹𐍂𐌷 𐌰𐌲𐌲𐍅𐌿 𐌳𐌰𐌿𐍂","inngaggaiþ þairh aggwu daur","Entrad por la puerta estrecha",[],"inngángèth thèrj ángwu dòr"]],
+"g":["Dos casas","𐌲𐌰𐍂𐌳𐍃 (gards) es la casa como hogar, con su gente, y 𐍂𐌰𐌶𐌽 (razn), el edificio. 𐌰𐌿𐌲𐌰𐌳𐌰𐌿𐍂𐍉 (augadauro), ventana, junta 𐌰𐌿𐌲𐍉 (augo), ojo, y 𐌳𐌰𐌿𐍂 (daur), puerta. En inglés, window es «ojo del viento».",[]]},
+
+{"n":"Animales",
+"w":[
+["𐌷𐌿𐌽𐌳𐍃","hunds","perro","h u n d s","","hunds"],
+["𐍅𐌿𐌻𐍆𐍃","wulfs","lobo","w u l f s","","wulfs"],
+["𐌿𐌻𐌱𐌰𐌽𐌳𐌿𐍃","ulbandus","camello","u l b a n d u s","","úlbandus"],
+["𐌻𐌰𐌼𐌱","lamb","cordero/oveja","l a m b","","lamb"],
+["𐍆𐌿𐌲𐌻𐍃","fugls","pájaro","f u g l s","","fugls"],
+["𐌷𐌰𐌽𐌰","hana","gallo","h a n a","","hána"]],
+"f":[
+["𐍃𐌿𐌽𐍃","suns","en seguida","","","suns"],
+["𐌷𐍂𐌿𐌺𐌹𐌳𐌰","hrukida","cantó (el gallo)","","","hrúkidha"],
+["𐍃𐌰𐌹𐍈𐌹𐌸","saiƕiþ","mirad/cuidado con","","","sèjwith"],
+["𐌸𐌰𐌽𐍃","þans","los","","","thans"],
+["𐌷𐌿𐌽𐌳𐌰𐌽𐍃","hundans","perros","","","húndans"]],
+"p":[
+["𐌾𐌰𐌷 𐍃𐌿𐌽𐍃 𐌷𐌰𐌽𐌰 𐌷𐍂𐌿𐌺𐌹𐌳𐌰","jah suns hana hrukida","Y en seguida cantó el gallo",[],"yaj suns hána hrúkidha"],
+["𐍃𐌰𐌹𐍈𐌹𐌸 𐌸𐌰𐌽𐍃 𐌷𐌿𐌽𐌳𐌰𐌽𐍃","saiƕiþ þans hundans","Cuidado con los perros",[],"sèjwith thans húndans"]],
+"g":["Un elefante que es un camello","𐌿𐌻𐌱𐌰𐌽𐌳𐌿𐍃 (ulbandus) viene de la palabra latina y griega para elefante. Los germanos habían oído hablar de un animal enorme y lejano, y acabaron llamando así al camello.",[]]},
+
+{"n":"Cómo son las cosas",
+"w":[
+["𐌼𐌹𐌺𐌹𐌻𐍃","mikils","grande","m i k i l s","","míkils"],
+["𐌻𐌴𐌹𐍄𐌹𐌻𐍃","leitils","pequeño","l ii muda t i l s","","líitils"],
+["𐌾𐌿𐌲𐌲𐍃","juggs","joven","y u n g s","","yungs"],
+["𐌰𐌻𐌸𐌴𐌹𐍃","alþeis","viejo","a l th ii muda s","","álthiis"],
+["𐌲𐍉𐌳𐍃","gods","bueno","g oo d s","","goods"],
+["𐌿𐌱𐌹𐌻𐍃","ubils","malo","u v i l s","","úvils"]],
+"f":[
+["𐌷𐌰𐌹𐍂𐌳𐌴𐌹𐍃","hairdeis","pastor","","","hèrdiis"],
+["𐍅𐌰𐌿𐍂𐌸𐌿𐌽","waurþun","se han vuelto","","","wòrthun"],
+["𐌽𐌹𐌿𐌾𐌰","niuja","nuevas/nuevo","","","níuya"],
+["𐌰𐌻𐌻𐌰","alla","todas las cosas","","","ála"]],
+"p":[
+["𐌹𐌺 𐌹𐌼 𐌷𐌰𐌹𐍂𐌳𐌴𐌹𐍃 𐌲𐍉𐌳𐍃","ik im hairdeis gods","Yo soy el buen pastor",[],"ik im hèrdiis goods"],
+["𐍅𐌰𐌿𐍂𐌸𐌿𐌽 𐌽𐌹𐌿𐌾𐌰 𐌰𐌻𐌻𐌰","waurþun niuja alla","Todo se ha vuelto nuevo",[],"wòrthun níuya ála"]],
+"g":["-s, -a, -ata","El adjetivo cambia con el género: 𐌲𐍉𐌳𐍃 (gods), bueno; 𐌲𐍉𐌳𐌰 (goda), buena; 𐌲𐍉𐌳𐌰𐍄𐌰 (godata) o 𐌲𐍉𐌳 (god), para lo neutro.Por ejemplo, la palabra 𐌰𐌺𐍂𐌰𐌽 (akran), fruto, es neutra: por eso 𐌰𐌺𐍂𐌰𐌽 𐌿𐌱𐌹𐌻 (akran ubil).",[0]]},
+
+{"n":"Colores y luz",
+"w":[
+["𐍈𐌴𐌹𐍄𐍃","ƕeits","blanco","jw ii muda t s","","jwiits"],
+["𐍃𐍅𐌰𐍂𐍄𐍃","swarts","negro","s w a r t s","","swarts"],
+["𐍂𐌰𐌿𐌸𐍃","rauþs","rojo","r ò muda th s","","ròths"],
+["𐍀𐌰𐌿𐍂𐍀𐌰𐌿𐍂𐌰","paurpaura","púrpura","p ò muda r p ò muda r a","","pòrpòra"],
+["𐌻𐌹𐌿𐌷𐌰𐌸","liuhaþ","luz","l i u h a th","","líuhath"],
+["𐍂𐌹𐌵𐌹𐍃","riqis","oscuridad","r i kw i s","","ríkwis"]],
+"f":[
+["𐍈𐌴𐌹𐍄𐍉𐍃","ƕeitos","blancas","","","jwíitoos"],
+["𐍃𐍅𐌴","swe","igual que","","","swee"],
+["𐍃𐌽𐌰𐌹𐍅𐍃","snaiws","nieve","","","snèws"],
+["𐌵𐌹𐌸𐌰𐌹𐌸","qiþaiþ","decid","","","kwíthèth"],
+["𐌻𐌹𐌿𐌷𐌰𐌳𐌰","liuhada","la luz (con «en»)","","","líuhadha"]],
+"p":[
+["𐍈𐌴𐌹𐍄𐍉𐍃 𐍃𐍅𐌴 𐍃𐌽𐌰𐌹𐍅𐍃","ƕeitos swe snaiws","Blancas como la nieve",[],"jwíitoos swee snèws"],
+["𐌵𐌹𐌸𐌰𐌹𐌸 𐌹𐌽 𐌻𐌹𐌿𐌷𐌰𐌳𐌰","qiþaiþ in liuhada","Decidlo a la luz",["𐌹𐌽 𐌻𐌹𐌿𐌷𐌰𐌳𐌰 𐌵𐌹𐌸𐌰𐌹𐌸"],"kwíthèth in líuhadha"]],
+"g":["Plata sobre púrpura","El libro gótico más famoso es el Codex Argenteus, copiado en Italia hacia el año 520. Sus páginas están teñidas de púrpura y escritas con tinta de plata y de oro. De ahí salen los colores de este curso y de su bandera.",[0]]},
+
+{"n":"Números del 1 al 5",
+"w":[
+["𐌰𐌹𐌽𐍃","ains","uno/un","è muda n s","","èns"],
+["𐍄𐍅𐌰𐌹","twai","dos","t w è muda","","twè"],
+["𐌸𐍂𐌴𐌹𐍃","þreis","tres","th r ii muda s","","thriis"],
+["𐍆𐌹𐌳𐍅𐍉𐍂","fidwor","cuatro","f i d w oo r","","fídwoor"],
+["𐍆𐌹𐌼𐍆","fimf","cinco","f i m f","","fimf"]],
+"f":[
+["𐍆𐌹𐍃𐌺𐍉𐍃","fiskos","peces","","","fískoos"],
+["𐍅𐌰𐍂𐌸","warþ","pasó/hubo","","","warth"],
+["𐌰𐍆𐌰𐍂","afar","después de","","","áfar"],
+["𐌳𐌰𐌲𐌰𐌽𐍃","dagans","días","","","dágans"],
+["𐌸𐍂𐌹𐌽𐍃","þrins","tres (complemento directo)","","","thrins"]],
+"p":[
+["𐌾𐌰𐌷 𐍆𐌹𐍃𐌺𐍉𐍃 𐍄𐍅𐌰𐌹","jah fiskos twai","Y dos peces",[],"yaj fískoos twè"],
+["𐌾𐌰𐌷 𐍅𐌰𐍂𐌸 𐌰𐍆𐌰𐍂 𐌳𐌰𐌲𐌰𐌽𐍃 𐌸𐍂𐌹𐌽𐍃","jah warþ afar dagans þrins","Y pasó después de tres días",[],"yaj warth áfar dágans thrins"]],
+"g":["Letras que son números","Las letras góticas servían también de números, como en griego: 𐌰 (a) es 1; 𐌱 (b), 2; 𐌲 (g), 3; 𐌳 (d), 4, y 𐌴 (e), 5. Para que no se confundieran, se ponían entre puntos o con una raya encima.",[0,1]]},
+
+{"n":"Números del 6 al 10",
+"w":[
+["𐍃𐌰𐌹𐌷𐍃","saihs","seis","s è muda j s","","sèjs"],
+["𐍃𐌹𐌱𐌿𐌽","sibun","siete","s i v u n","","sívun"],
+["𐌰𐌷𐍄𐌰𐌿","ahtau","ocho","a j t ò muda","","ájtò"],
+["𐌽𐌹𐌿𐌽","niun","nueve","n i u n","","niun"],
+["𐍄𐌰𐌹𐌷𐌿𐌽","taihun","diez","t è muda h u n","","tèhun"],
+["𐍈𐌴𐌹𐌻𐌰","ƕeila","hora/rato","jw ii muda l a","","jwíila"]],
+"f":[
+["𐌹𐌸","iþ","pero","","","ith"],
+["𐌸𐌰𐌹","þai","los (los que hacen)","","","thè"],
+["𐍈𐌰𐍂","ƕar","dónde","","","jwar"],
+["𐍃𐌺𐌰𐍄𐍄𐌰𐌽𐍃","skattans","monedas","","","skáttans"]],
+"p":[
+["𐌹𐌸 𐌸𐌰𐌹 𐌽𐌹𐌿𐌽 𐍈𐌰𐍂?","iþ þai niun ƕar?","Pero los nueve, ¿dónde?",[],"ith thè niun jwar"],
+["𐍄𐌰𐌹𐌷𐌿𐌽 𐍃𐌺𐌰𐍄𐍄𐌰𐌽𐍃","taihun skattans","Diez monedas",[],"tèhun skáttans"]],
+"g":["Doce y once","Doce es 𐍄𐍅𐌰𐌻𐌹𐍆 (twalif): dos que quedan después de diez. Igual que twelve en inglés. Las preguntas que esperan un sí empiezan por 𐌽𐌹𐌿 (niu), «¿no…?»: 𐌽𐌹 (ni), no, más -u, que convierte la frase en pregunta.",[]]},
+
+{"n":"Sitios",
+"w":[
+["𐌱𐌰𐌿𐍂𐌲𐍃","baurgs","ciudad","b ò muda r g s","","bòrgs"],
+["𐌷𐌰𐌹𐌼𐍃","haims","aldea","h è muda m s","","hèms"],
+["𐌲𐌰𐍄𐍅𐍉","gatwo","calle","g a t w oo","","gátwoo"],
+["𐌻𐌰𐌽𐌳","land","país/campo","l a n d","","land"],
+["𐌷𐌴𐍂","her","aquí","h ee r","","heer"],
+["𐍈𐌰𐍂","ƕar","dónde","jw a r","","jwar"]],
+"f":[
+["𐌾𐌰𐌹𐌽𐍃","jains","ese/aquel","","","yèns"],
+["𐍃𐍄𐌰𐌿𐌰","staua","juez","","","stòa"],
+["𐍅𐌰𐍃","was","era/había","","","was"],
+["𐍃𐌿𐌼𐍃","sums","cierto (uno)","","","sums"],
+["𐍃𐌿𐌼𐌰𐌹","sumai","una/cierta","","","súmè"],
+["𐌱𐌰𐌿𐍂𐌲","baurg","ciudad (con «en»)","","","bòrg"]],
+"p":[
+["𐍈𐌰𐍂 𐌹𐍃𐍄 𐌾𐌰𐌹𐌽𐍃?","ƕar ist jains?","¿Dónde está ese?",[],"jwar ist yèns"],
+["𐍃𐍄𐌰𐌿𐌰 𐍅𐌰𐍃 𐍃𐌿𐌼𐍃 𐌹𐌽 𐍃𐌿𐌼𐌰𐌹 𐌱𐌰𐌿𐍂𐌲","staua was sums in sumai baurg","Había un juez en una ciudad",[],"stòa was sums in súmè bòrg"]],
+"g":["Burgos","𐌱𐌰𐌿𐍂𐌲𐍃 (baurgs) era en origen una fortaleza en alto, y luego, la ciudad. Es la misma palabra germánica que hay en Burgos, Hamburgo o Edimburgo. 𐌲𐌰𐌲𐌲𐌰𐍄𐍃 (gaggats), id, es una forma solo para dos personas.",[1]]},
+
+{"n":"La naturaleza",
+"w":[
+["𐍆𐌰𐌹𐍂𐌲𐌿𐌽𐌹","fairguni","montaña","f è muda r g u n i","","fèrguni"],
+["𐌼𐌰𐍂𐌴𐌹","marei","mar","m a r ii muda","","márii"],
+["𐌰𐍈𐌰","aƕa","río","a jw a","","ájwa"],
+["𐌱𐌰𐌲𐌼𐍃","bagms","árbol","b a g m s","","bagms"],
+["𐍃𐍄𐌰𐌹𐌽𐍃","stains","piedra","s t è muda n s","","stèns"],
+["𐌰𐌹𐍂𐌸𐌰","airþa","tierra","è muda r th a","","èrtha"]],
+"f":[
+["𐍃𐌹𐌻𐌱𐍉","silbo","por sí sola","","","sílboo"],
+["𐌰𐌿𐌺","auk","pues","","","òk"],
+["𐌱𐌰𐌹𐍂𐌹𐌸","bairiþ","da/lleva","","","bèrith"],
+["𐌳𐌿","du","a/hacia","","","du"],
+["𐌼𐌰𐍂𐌴𐌹𐌽","marein","el mar (con «a»)","","","máriin"]],
+"p":[
+["𐍃𐌹𐌻𐌱𐍉 𐌰𐌿𐌺 𐌰𐌹𐍂𐌸𐌰 𐌰𐌺𐍂𐌰𐌽 𐌱𐌰𐌹𐍂𐌹𐌸","silbo auk airþa akran bairiþ","Pues la tierra da fruto por sí sola",[],"sílboo òk èrtha ákran bèrith"],
+["𐌵𐌰𐌸 𐌳𐌿 𐌼𐌰𐍂𐌴𐌹𐌽","qaþ du marein","Dijo al mar",[],"kwath du máriin"]],
+"g":["Aƕa y aqua","𐌰𐍈𐌰 (aƕa), río, es hermana de la palabra latina aqua. Donde el latín tiene qu, el gótico suele tener 𐍈 (ƕ): quod, 𐍈𐌰 (ƕa). Son lenguas primas lejanas, y a veces se nota.",[]]},
+
+{"n":"Qué tiempo hace",
+"w":[
+["𐍃𐌿𐌽𐌽𐍉","sunno","sol","s u n n oo","","súnnoo"],
+["𐍂𐌹𐌲𐌽","rign","lluvia","r i g n","","rign"],
+["𐍃𐌽𐌰𐌹𐍅𐍃","snaiws","nieve","s n è muda w s","","snèws"],
+["𐍅𐌹𐌽𐌳𐍃","winds","viento","w i n d s","","winds"],
+["𐌺𐌰𐌻𐌳𐍃","kalds","frío","k a l d s","","kalds"],
+["𐍃𐌺𐌿𐍂𐌰","skura","tormenta","s k u r a","","skúra"]],
+"f":[
+["𐌿𐌽𐍄𐌴","unte","porque","","","úntee"],
+["𐌺𐌰𐌻𐌳","kald","frío (hace frío)","","","kald"],
+["𐍂𐌹𐌲𐌽𐌴𐌹𐌸","rigneiþ","llueve","","","rígniith"],
+["𐌰𐌽𐌰","ana","sobre","","","ána"],
+["𐌲𐌰𐍂𐌰𐌹𐌷𐍄𐌰𐌽𐍃","garaihtans","los justos","","","garèjtans"]],
+"p":[
+["𐌿𐌽𐍄𐌴 𐌺𐌰𐌻𐌳 𐍅𐌰𐍃","unte kald was","Porque hacía frío",[],"úntee kald was"],
+["𐌾𐌰𐌷 𐍂𐌹𐌲𐌽𐌴𐌹𐌸 𐌰𐌽𐌰 𐌲𐌰𐍂𐌰𐌹𐌷𐍄𐌰𐌽𐍃","jah rigneiþ ana garaihtans","Y llueve sobre los justos",[],"yaj rígniith ána garèjtans"]],
+"g":["Más primos","Compara con el inglés: 𐍃𐌿𐌽𐌽𐍉 (sunno), sun; 𐍂𐌹𐌲𐌽 (rign), rain; 𐍃𐌽𐌰𐌹𐍅𐍃 (snaiws), snow; 𐍅𐌹𐌽𐌳𐍃 (winds), wind; 𐌺𐌰𐌻𐌳𐍃 (kalds), cold. El gótico es la lengua germánica de la que tenemos los textos largos más antiguos, y por eso ayuda a entender todas las demás.",[1]]},
+
+{"n":"Lo que tengo",
+"w":[
+["𐌲𐌿𐌻𐌸","gulþ","oro","g u l th","","gulth"],
+["𐍃𐌹𐌻𐌿𐌱𐍂","silubr","plata","s i l u b r","","sílubr"],
+["𐍃𐌺𐌰𐍄𐍄𐍃","skatts","moneda","s k a t t s","","skatts"],
+["𐌷𐌿𐌶𐌳","huzd","tesoro","h u z d","","huzd"],
+["𐌱𐍉𐌺𐍉𐍃","bokos","libro","b oo k oo s","Es un plural: 𐌱𐍉𐌺𐌰 (boka) es una letra, y las letras juntas, un libro o una carta.","bóokoos"],
+["𐍆𐌰𐌹𐌷𐌿","faihu","riqueza","f è muda h u","También ganado.","fèhu"]],
+"f":[
+["𐌰𐍄𐌱𐌰𐌹𐍂𐌹𐌸","atbairiþ","traed","","","atbèrith"],
+["𐌼𐌹𐍃","mis","me/a mí","","","mis"],
+["𐍃𐌺𐌰𐍄𐍄","skatt","moneda (complemento directo)","","","skatt"],
+["𐌷𐌰𐌱𐌰𐌹𐍃","habais","tendrás","","","hávès"],
+["𐌷𐌹𐌼𐌹𐌽𐌰","himina","el cielo (con «en»)","","","hímina"]],
+"p":[
+["𐌰𐍄𐌱𐌰𐌹𐍂𐌹𐌸 𐌼𐌹𐍃 𐍃𐌺𐌰𐍄𐍄","atbairiþ mis skatt","Traedme una moneda",[],"atbèrith mis skatt"],
+["𐌾𐌰𐌷 𐌷𐌰𐌱𐌰𐌹𐍃 𐌷𐌿𐌶𐌳 𐌹𐌽 𐌷𐌹𐌼𐌹𐌽𐌰","jah habais huzd in himina","Y tendrás un tesoro en el cielo",[],"yaj hávès huzd in hímina"]],
+"g":["El botín de Roma","En el año 410 los visigodos de Alarico tomaron Roma y se llevaron su tesoro. 𐍆𐌰𐌹𐌷𐌿 (faihu) es ganado, dinero y también el nombre de la letra 𐍆 (f), como la runa de los nórdicos.",[1]]},
+
+{"n":"Hoy, mañana, siempre",
+"w":[
+["𐌷𐌹𐌼𐌼𐌰 𐌳𐌰𐌲𐌰","himma daga","hoy","","En este día.","hímma dága"],
+["𐌲𐌹𐍃𐍄𐍂𐌰𐌳𐌰𐌲𐌹𐍃","gistradagis","mañana (el día siguiente)/mañana","g i s t r a dh a g i s","","guístradhaguis"],
+["𐌼𐌰𐌿𐍂𐌲𐌹𐌽𐍃","maurgins","mañana (parte del día)/mañana","m ò muda r g i n s","","mòrguins"],
+["𐌽𐌿","nu","ahora","n u","","nu"],
+["𐍃𐌹𐌽𐍄𐌴𐌹𐌽𐍉","sinteino","siempre","s i n t ii muda n oo","","síntiinoo"],
+["𐌰𐍆𐍄𐍂𐌰","aftra","otra vez","a f t r a","","áftra"]],
+"f":[
+["𐌻𐌴𐌹𐍄𐌹𐌻","leitil","un poco","","","líitil"],
+["𐌲𐌰𐍃𐌰𐌹𐍈𐌹𐌸","gasaiƕiþ","veréis","","","gasèjwith"],
+["𐌼𐌹𐌺","mik","a mí/me","","","mik"],
+["𐌼𐌰𐌿𐍂𐌲𐌹𐌽𐌰","maurgina","mañana (con «a»)","","","mòrguina"],
+["𐌲𐌰𐍃𐍅𐌹𐌻𐍄𐌰𐌼","gaswiltam","morimos","","","gaswíltam"]],
+"p":[
+["𐌾𐌰𐌷 𐌰𐍆𐍄𐍂𐌰 𐌻𐌴𐌹𐍄𐌹𐌻 𐌾𐌰𐌷 𐌲𐌰𐍃𐌰𐌹𐍈𐌹𐌸 𐌼𐌹𐌺","jah aftra leitil jah gasaiƕiþ mik","Y otro poco, y me veréis",[],"yaj áftra líitil yaj gasèjwith mik"],
+["𐌿𐌽𐍄𐌴 𐌳𐌿 𐌼𐌰𐌿𐍂𐌲𐌹𐌽𐌰 𐌲𐌰𐍃𐍅𐌹𐌻𐍄𐌰𐌼","unte du maurgina gaswiltam","Porque mañana morimos",[],"úntee du mòrguina gaswíltam"]],
+"g":["¿Ayer o mañana?","𐌲𐌹𐍃𐍄𐍂𐌰𐌳𐌰𐌲𐌹𐍃 (gistradagis) se parece al inglés yesterday, pero en la Biblia gótica traduce «mañana». Quizá valía para «el otro día», hacia atrás o hacia delante, o quizá Wulfila se equivocó: se sigue discutiendo.",[1]]},
+
+{"n":"No entiendo",
+"w":[
+["𐍅𐌹𐍄𐌰𐌽","witan","saber","w i t a n","","wítan"],
+["𐍆𐍂𐌰𐌸𐌾𐌰𐌽","fraþjan","entender","f r a th y a n","","fráthyan"],
+["𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌽","fraihnan","preguntar","f r è muda j n a n","","frèjnan"],
+["𐌳𐌿𐍈𐌴","duƕe","por qué","d u jw ee","","dujwée"],
+["𐍃𐌿𐌽𐌾𐌰","sunja","verdad","s u n y a","","súnya"],
+["𐍅𐌰𐌿𐍂𐌳","waurd","palabra","w ò muda r d","","wòrd"]],
+"f":[
+["𐌺𐌰𐌽𐌽","kann","sé/conozco","","","kann"],
+["𐌵𐌹𐌸𐌹𐍃","qiþis","dices","","","kwíthis"],
+["𐍃𐌻𐌰𐌷𐌹𐍃","slahis","pegas","","","sláhis"],
+["𐍃𐌰","sa","el","","","sa"],
+["𐍅𐌹𐌲𐍃","wigs","camino","","","wigs"],
+["𐌻𐌹𐌱𐌰𐌹𐌽𐍃","libains","vida","","","lívèns"]],
+"p":[
+["𐌽𐌹 𐌺𐌰𐌽𐌽 𐍈𐌰 𐌸𐌿 𐌵𐌹𐌸𐌹𐍃","ni kann ƕa þu qiþis","No sé qué dices",[],"ni kann jwa thu kwíthis"],
+["𐌳𐌿𐍈𐌴 𐌼𐌹𐌺 𐍃𐌻𐌰𐌷𐌹𐍃?","duƕe mik slahis?","¿Por qué me pegas?",["𐌳𐌿𐍈𐌴 𐍃𐌻𐌰𐌷𐌹𐍃 𐌼𐌹𐌺"],"dujwée mik sláhis"],
+["𐌹𐌺 𐌹𐌼 𐍃𐌰 𐍅𐌹𐌲𐍃 𐌾𐌰𐌷 𐍃𐌿𐌽𐌾𐌰 𐌾𐌰𐌷 𐌻𐌹𐌱𐌰𐌹𐌽𐍃","ik im sa wigs jah sunja jah libains","Yo soy el camino, la verdad y la vida",[],"ik im sa wigs yaj súnya yaj lívèns"]],
+"g":["Ni kann","No sé se dice 𐌽𐌹 𐌺𐌰𐌽𐌽 (ni kann) o 𐌽𐌹 𐍅𐌰𐌹𐍄 (ni wait). 𐍃𐌿𐌽𐌾𐌰 (sunja) es verdad; de ahí viene 𐍃𐌿𐌽𐌾𐌴𐌹𐌽𐍃 (sunjeins), verdadero. El artículo el, la, lo es 𐍃𐌰 (sa), 𐍃𐍉 (so), 𐌸𐌰𐍄𐌰 (þata): 𐍃𐌰 𐍅𐌹𐌲𐍃 (sa wigs), el camino; 𐍃𐍉 𐍃𐌿𐌽𐌾𐌰 (so sunja), la verdad.",[0,2]]},
+
+{"n":"Comprar y ayudar",
+"w":[
+["𐌱𐌿𐌲𐌾𐌰𐌽","bugjan","comprar","b u g y a n","","búgyan"],
+["𐍆𐍂𐌰𐌱𐌿𐌲𐌾𐌰𐌽","frabugjan","vender","f r a v u g y a n","","frabúgyan"],
+["𐌲𐌹𐌱𐌰𐌽","giban","dar","g i v a n","","guívan"],
+["𐌲𐌹𐌱𐌰","giba","regalo","g i v a","También es el nombre de la letra 𐌲 (g).","guíva"],
+["𐌷𐌹𐌻𐍀𐌰𐌽","hilpan","ayudar","h i l p a n","","hílpan"],
+["𐌻𐌴𐌺𐌴𐌹𐍃","lekeis","médico","l ee k ii muda s","","léekiis"]],
+"f":[
+["𐍆𐌹𐌻𐌿","filu","mucho","","","fílu"],
+["𐍃𐌺𐌰𐌻𐍄","skalt","debes","","","skalt"],
+["𐌱𐌿𐌲𐌾𐌰𐌼","bugjam","compraremos","","","búgyam"],
+["𐌰𐌽𐌰𐌱𐌿𐍃𐌽","anabusn","mandamiento","","","ánavusn"],
+["𐌲𐌹𐌱𐌰","giba","doy","","","guíva"],
+["𐌹𐌶𐍅𐌹𐍃","izwis","a vosotros/os","","","ízwis"]],
+"p":[
+["𐍈𐌰𐌽 𐍆𐌹𐌻𐌿 𐍃𐌺𐌰𐌻𐍄?","ƕan filu skalt?","¿Cuánto debes?",[],"jwan fílu skalt"],
+["𐍈𐌰𐌸𐍂𐍉 𐌱𐌿𐌲𐌾𐌰𐌼 𐌷𐌻𐌰𐌹𐌱𐌰𐌽𐍃","ƕaþro bugjam hlaibans","De dónde compraremos panes",[],"jwáthroo búgyam hlèvans"],
+["𐌰𐌽𐌰𐌱𐌿𐍃𐌽 𐌽𐌹𐌿𐌾𐌰 𐌲𐌹𐌱𐌰 𐌹𐌶𐍅𐌹𐍃","anabusn niuja giba izwis","Os doy un mandamiento nuevo",[],"ánavusn níuya guíva ízwis"]],
+"g":["Fra-","𐌱𐌿𐌲𐌾𐌰𐌽 (bugjan) es comprar, y con fra- delante, 𐍆𐍂𐌰𐌱𐌿𐌲𐌾𐌰𐌽 (frabugjan), vender: comprar al revés. 𐌷𐌹𐌻𐍀𐌰𐌽 (hilpan), es ayudar, como el inglés help.",[1]]},
+
+{"n":"Las armas",
+"w":[
+["𐌷𐌰𐌹𐍂𐌿𐍃","hairus","espada","h è muda r u s","También 𐌼𐌴𐌺𐌹 (meki).","hèrus"],
+["𐍃𐌺𐌹𐌻𐌳𐌿𐍃","skildus","escudo","s k i l d u s","","skíldus"],
+["𐌷𐌹𐌻𐌼𐍃","hilms","casco","h i l m s","","hilms"],
+["𐌱𐍂𐌿𐌽𐌾𐍉","brunjo","coraza","b r u n y oo","","brúnyoo"],
+["𐍃𐌰𐍂𐍅𐌰","sarwa","armas","s a r w a","Es un plural.","sárwa"],
+["𐌲𐌰𐌳𐍂𐌰𐌿𐌷𐍄𐍃","gadrauhts","soldado","g a d r ò muda j t s","","gadròjts"]],
+"f":[
+["𐌻𐌰𐌲𐌴𐌹","lagei","mete/pon","","","láguii"],
+["𐌸𐌰𐌽𐌰","þana","lo (complemento directo)/la","","","thána"],
+["𐌷𐌰𐌹𐍂𐌿","hairu","espada (complemento directo)","","","hèru"],
+["𐍆𐍉𐌳𐍂","fodr","vaina","","","foodr"]],
+"p":[
+["𐌻𐌰𐌲𐌴𐌹 𐌸𐌰𐌽𐌰 𐌷𐌰𐌹𐍂𐌿 𐌹𐌽 𐍆𐍉𐌳𐍂","lagei þana hairu in fodr","Mete la espada en la vaina",[],"láguii thána hèru in foodr"],
+["𐍃𐍅𐌴 𐌲𐍉𐌳𐍃 𐌲𐌰𐌳𐍂𐌰𐌿𐌷𐍄𐍃","swe gods gadrauhts","Como un buen soldado",[],"swee goods gadròjts"]],
+"g":["Un pueblo guerrero","Los godos vencieron a Roma en Adrianópolis en el 378 y la saquearon en el 410. Yelmo es la misma palabra que 𐌷𐌹𐌻𐌼𐍃 (hilms). Cuentan que Wulfila no quiso traducir los Libros de los Reyes: sus godos ya eran bastante aficionados a la guerra.",[0]]},
+
+{"n":"Guerra y paz",
+"w":[
+["𐌷𐌰𐍂𐌾𐌹𐍃","harjis","ejército","h a r y i s","","háryis"],
+["𐍅𐌴𐌹𐌷𐌰𐌽","weihan","luchar","w ii muda h a n","","wíihan"],
+["𐍃𐌹𐌲𐌹𐍃","sigis","victoria","s i g i s","","síguis"],
+["𐌲𐌰𐍅𐌰𐌹𐍂𐌸𐌹","gawairþi","paz","g a w è muda r th i","","gawèrthi"],
+["𐌸𐌹𐌿𐌳𐌰","þiuda","pueblo","th i u dh a","","thíudha"],
+["𐌰𐌲𐌹𐍃","agis","miedo","a g i s","","águis"]],
+"f":[
+["𐌻𐌰𐌲𐌾𐌰𐌽","lagjan","traer/poner","","","lágyan"],
+["𐌸𐌴𐌹","þei","para que","","","thii"],
+["𐌰𐌹𐌲𐌴𐌹𐌸","aigeiþ","tengáis","","","èguiith"]],
+"p":[
+["𐍈𐌰𐍂 𐌹𐍃𐍄 𐍃𐌹𐌲𐌹𐍃 𐌸𐌴𐌹𐌽","ƕar ist sigis þein","Dónde está tu victoria",[],"jwar ist síguis thiin"],
+["𐌽𐌹 𐌵𐌰𐌼 𐌻𐌰𐌲𐌾𐌰𐌽 𐌲𐌰𐍅𐌰𐌹𐍂𐌸𐌹","ni qam lagjan gawairþi","No he venido a traer paz",[],"ni kwam lágyan gawèrthi"],
+["𐌸𐌴𐌹 𐌹𐌽 𐌼𐌹𐍃 𐌲𐌰𐍅𐌰𐌹𐍂𐌸𐌹 𐌰𐌹𐌲𐌴𐌹𐌸","þei in mis gawairþi aigeiþ","Para que tengáis paz en mí",[],"thii in mis gawèrthi èguiith"]],
+"g":["Nombres de guerra","Con 𐍃𐌹𐌲𐌹𐍃 (sigis), victoria, se formó Sigismundo; con 𐌸𐌹𐌿𐌳𐌰 (þiuda), pueblo, Teodorico, 𐌸𐌹𐌿𐌳𐌰𐍂𐌴𐌹𐌺𐍃 (þiudareiks), el rey del pueblo; con 𐌷𐌰𐍂𐌾𐌹𐍃 (harjis), ejército, Gualterio. Los nombres godos eran casi todos de guerra, de fama o de poder.",[0]]},
+
+{"n":"Días y fiestas",
+"w":[
+["𐍃𐌰𐌱𐌱𐌰𐍄𐍉","sabbato","sábado","s a b b a t oo","","sábbatoo"],
+["𐍀𐌰𐍂𐌰𐍃𐌺𐌰𐌹𐍅𐌴","paraskaiwe","viernes","p a r a s k è muda w ee","Del griego: la víspera del sábado.","páraskèwee"],
+["𐌳𐌿𐌻𐌸𐍃","dulþs","fiesta","d u l th s","","dulths"],
+["𐌾𐌴𐍂","jer","año","y ee r","","yeer"],
+["𐌼𐌴𐌽𐍉𐌸𐍃","menoþs","mes","m ee n oo th s","","méenooths"],
+["𐍀𐌰𐍃𐌺𐌰","paska","Pascua","p a s k a","","páska"]],
+"f":[
+["𐍅𐌹𐍄𐌿𐌸","wituþ","sabéis","","","wítuth"],
+["𐌸𐌰𐍄𐌴𐌹","þatei","que","","","thátii"],
+["𐍅𐌰𐌹𐍂𐌸𐌹𐌸","wairþiþ","será/llega","","","wèrthith"],
+["𐌲𐌰𐌻𐌴𐌹𐌸𐌹𐌸","galeiþiþ","id","","","galíithith"],
+["𐌳𐌿𐌻𐌸","dulþ","fiesta (con «a»)","","","dulth"],
+["𐌸𐍉","þo","esa/la","","","thoo"]],
+"p":[
+["𐍅𐌹𐍄𐌿𐌸 𐌸𐌰𐍄𐌴𐌹 𐌰𐍆𐌰𐍂 𐍄𐍅𐌰𐌽𐍃 𐌳𐌰𐌲𐌰𐌽𐍃 𐍀𐌰𐍃𐌺𐌰 𐍅𐌰𐌹𐍂𐌸𐌹𐌸","wituþ þatei afar twans dagans paska wairþiþ","Sabéis que después de dos días será la Pascua",[],"wítuth thátii áfar twans dágans páska wèrthith"],
+["𐌾𐌿𐍃 𐌲𐌰𐌻𐌴𐌹𐌸𐌹𐌸 𐌹𐌽 𐌳𐌿𐌻𐌸 𐌸𐍉","jus galeiþiþ in dulþ þo","Id vosotros a esa fiesta",[],"yus galíithith in dulth thoo"]],
+"g":["Lo que no sabemos","De los días de la semana solo han llegado los que salen en la Biblia. Como casi todos los textos son religiosos, hay huecos en lo más corriente: no sabemos cómo se decía lunes, ni muchas palabras de la casa o de la cocina.",[]]},
+
+{"n":"La ropa",
+"w":[
+["𐍅𐌰𐍃𐍄𐌹","wasti","vestido","w a s t i","","wásti"],
+["𐍀𐌰𐌹𐌳𐌰","paida","túnica","p è muda dh a","","pèdha"],
+["𐍃𐌺𐍉𐌷𐍃","skohs","zapato","s k oo j s","","skoojs"],
+["𐌲𐌰𐌹𐍂𐌳𐌰","gairda","cinturón","g è muda r d a","","gèrda"],
+["𐍃𐌽𐌰𐌲𐌰","snaga","manto","s n a g a","","snága"]],
+"f":[
+["𐌷𐌰𐌱𐌰𐌽𐌳𐍃","habands","que tiene","","","hávands"],
+["𐍄𐍅𐍉𐍃","twos","dos (con femenino)","","","twoos"],
+["𐍀𐌰𐌹𐌳𐍉𐍃","paidos","túnicas","","","pèdhoos"],
+["𐍅𐌰𐍃𐌾𐌰𐌹𐌸","wasjaiþ","os vistáis","","","wásyèth"],
+["𐍄𐍅𐌰𐌹𐌼","twaim","con dos","","","twèm"],
+["𐍀𐌰𐌹𐌳𐍉𐌼","paidom","con túnicas","","","pèdhoom"]],
+"p":[
+["𐍃𐌰 𐌷𐌰𐌱𐌰𐌽𐌳𐍃 𐍄𐍅𐍉𐍃 𐍀𐌰𐌹𐌳𐍉𐍃","sa habands twos paidos","El que tiene dos túnicas",[],"sa hávands twoos pèdhoos"],
+["𐌾𐌰𐌷 𐌽𐌹 𐍅𐌰𐍃𐌾𐌰𐌹𐌸 𐍄𐍅𐌰𐌹𐌼 𐍀𐌰𐌹𐌳𐍉𐌼","jah ni wasjaiþ twaim paidom","Y no os vistáis con dos túnicas",[],"yaj ni wásyèth twèm pèdhoom"]],
+"g":["Ropa","La propia palabra ropa parece venir del gótico: de raupa, botín, lo que se le quita a otro. También se consideran godas ganso y espía. No son muchas, porque los visigodos de Hispania se pasaron pronto al latín.",[1,0]]},
+
+{"n":"Verbos de cada día",
+"w":[
+["𐌼𐌰𐍄𐌾𐌰𐌽","matjan","comer","m a t y a n","","mátyan"],
+["𐌳𐍂𐌹𐌲𐌺𐌰𐌽","drigkan","beber","d r i n k a n","","drínkan"],
+["𐍃𐌻𐌴𐍀𐌰𐌽","slepan","dormir","s l ee p a n","","sléepan"],
+["𐍅𐌰𐌿𐍂𐌺𐌾𐌰𐌽","waurkjan","trabajar/hacer","w ò muda r k y a n","","wòrkyan"],
+["𐌿𐍃𐍃𐌹𐌲𐌲𐍅𐌰𐌽","ussiggwan","leer","u s s i n g w a n","Es cantar, 𐍃𐌹𐌲𐌲𐍅𐌰𐌽 (siggwan), con us-: leer era recitar.","ussíngwan"],
+["𐌼𐌴𐌻𐌾𐌰𐌽","meljan","escribir","m ee l y a n","","méelyan"]],
+"f":[
+["𐍈𐌰𐌹𐍅𐌰","ƕaiwa","cómo","","","jwèwa"],
+["𐌿𐍃𐍃𐌹𐌲𐌲𐍅𐌹𐍃","ussiggwis","lees","","","ussíngwis"],
+["𐌲𐌹𐌱𐌹𐌸","gibiþ","dad","","","guívith"],
+["𐌹𐌼","im","a ellos/les","","","im"],
+["𐌼𐌰𐌲","mag","puede","","","mag"]],
+"p":[
+["𐍈𐌰𐌹𐍅𐌰 𐌿𐍃𐍃𐌹𐌲𐌲𐍅𐌹𐍃?","ƕaiwa ussiggwis?","¿Cómo lees?",[],"jwèwa ussíngwis"],
+["𐌲𐌹𐌱𐌹𐌸 𐌹𐌼 𐌾𐌿𐍃 𐌼𐌰𐍄𐌾𐌰𐌽","gibiþ im jus matjan","Dad vosotros de comer a ellos",[],"guívith im yus mátyan"],
+["𐌽𐌹 𐌼𐌰𐌽𐌽𐌰 𐌼𐌰𐌲 𐍅𐌰𐌿𐍂𐌺𐌾𐌰𐌽","ni manna mag waurkjan","Ningún hombre puede trabajar",[],"ni mánna mag wòrkyan"]],
+"g":["Las terminaciones","Así va 𐌼𐌰𐍄𐌾𐌰𐌽 (matjan), comer: 𐌼𐌰𐍄𐌾𐌰 (matja), como; 𐌼𐌰𐍄𐌾𐌹𐍃 (matjis), comes; 𐌼𐌰𐍄𐌾𐌹𐌸 (matjiþ), come; 𐌼𐌰𐍄𐌾𐌰𐌼 (matjam), comemos; 𐌼𐌰𐍄𐌾𐌹𐌸 (matjiþ), coméis; 𐌼𐌰𐍄𐌾𐌰𐌽𐌳 (matjand), comen. No hace falta poner 𐌹𐌺 (ik) ni 𐌸𐌿 (þu): la terminación ya lo dice, como en español.",[0,1]]},
+
+{"n":"Poder, querer, ir",
+"w":[
+["𐌼𐌰𐌲𐌰𐌽","magan","poder","m a g a n","","mágan"],
+["𐍅𐌹𐌻𐌾𐌰𐌽","wiljan","querer","w i l y a n","","wílyan"],
+["𐍃𐌺𐌿𐌻𐌰𐌽","skulan","deber/tener que","s k u l a n","","skúlan"],
+["𐌲𐌰𐌲𐌲𐌰𐌽","gaggan","andar","g a n g a n","","gángan"],
+["𐌵𐌹𐌼𐌰𐌽","qiman","venir","kw i m a n","","kwíman"],
+["𐌲𐌰𐌻𐌴𐌹𐌸𐌰𐌽","galeiþan","ir/marcharse","g a l ii muda th a n","","galíithan"]],
+"f":[
+["𐌸𐍂𐌹𐌳𐌾𐍉","þridjo","por tercera vez","","","thrídyoo"],
+["𐌵𐌹𐌼𐌰","qima","vengo","","","kwíma"],
+["𐌰𐍄","at","junto a","","","at"],
+["𐍃𐌺𐌰𐌻","skal","debo/tengo que","","","skal"]],
+"p":[
+["𐌸𐍂𐌹𐌳𐌾𐍉 𐌸𐌰𐍄𐌰 𐌵𐌹𐌼𐌰 𐌰𐍄 𐌹𐌶𐍅𐌹𐍃","þridjo þata qima at izwis","Por tercera vez vengo a vosotros",[],"thrídyoo tháta kwíma at ízwis"],
+["𐌹𐌺 𐍃𐌺𐌰𐌻 𐍅𐌰𐌿𐍂𐌺𐌾𐌰𐌽","ik skal waurkjan","Yo tengo que trabajar",[],"ik skal wòrkyan"]],
+"g":["Mag, wiljau, skal","Puedo es 𐌼𐌰𐌲 (mag); quiero, 𐍅𐌹𐌻𐌾𐌰𐌿 (wiljau), y debo, 𐍃𐌺𐌰𐌻 (skal). Son los mismos verbos que en inglés may, will y shall. No hay futuro: 𐌵𐌹𐌼𐌰 (qima) es vengo y vendré.",[1]]},
+
+{"n":"Lo que ha pasado",
+"w":[
+["𐌵𐌰𐌸","qaþ","dijo","kw a th","","kwath"],
+["𐌲𐌰𐍃𐌰𐍈","gasaƕ","vio","g a s a jw","","gasájw"],
+["𐌵𐌰𐌼","qam","llegó/vino","kw a m","","kwam"],
+["𐌲𐌰𐍆","gaf","dio","g a f","","gaf"],
+["𐍅𐌰𐍃","was","era/estaba","w a s","","was"],
+["𐌹𐌳𐌳𐌾𐌰","iddja","fue/iba","i d d y a","","íddya"]],
+"f":[
+["𐌱𐍉𐌺𐌰𐍂𐌴𐌹𐍃","bokareis","escriba","","","bóokariis"],
+["𐍄𐍅𐌰","twa","dos (con neutro)","","","twa"],
+["𐍃𐌺𐌹𐍀𐌰","skipa","barcas","","","skípa"],
+["𐌲𐌰𐍃𐍄𐍃","gasts","forastero","","","gasts"]],
+"p":[
+["𐌾𐌰𐌷 𐌵𐌰𐌸 𐌳𐌿 𐌹𐌼𐌼𐌰 𐍃𐌰 𐌱𐍉𐌺𐌰𐍂𐌴𐌹𐍃","jah qaþ du imma sa bokareis","Y le dijo el escriba",[],"yaj kwath du ímma sa bóokariis"],
+["𐌾𐌰𐌷 𐌲𐌰𐍃𐌰𐍈 𐍄𐍅𐌰 𐍃𐌺𐌹𐍀𐌰","jah gasaƕ twa skipa","Y vio dos barcas",[],"yaj gasájw twa skípa"],
+["𐌲𐌰𐍃𐍄𐍃 𐍅𐌰𐍃","gasts was","Era forastero",[],"gasts was"]],
+"g":["Repetir para el pasado","Muchos verbos cambian la vocal: 𐌵𐌹𐌸𐌰𐌽 (qiþan), decir, 𐌵𐌰𐌸 (qaþ), dijo; 𐌲𐌹𐌱𐌰𐌽 (giban), dar, 𐌲𐌰𐍆 (gaf), dio. Otros repiten el principio, cosa que las demás lenguas germánicas han perdido: 𐌻𐌴𐍄𐌰𐌽 (letan), dejar, 𐌻𐌰𐌹𐌻𐍉𐍄 (lailot), dejó; 𐌷𐌰𐌹𐍄𐌰𐌽 (haitan), llamar, 𐌷𐌰𐌹𐌷𐌰𐌹𐍄 (haihait), llamó.",[0,1]]},
+
+{"n":"Encontrar el camino",
+"w":[
+["𐍅𐌹𐌲𐍃","wigs","camino","w i g s","","wigs"],
+["𐌽𐌴𐍈𐌰","neƕa","cerca","n ee jw a","","néejwa"],
+["𐍆𐌰𐌹𐍂𐍂𐌰","fairra","lejos","f è muda r r a","","fèrra"],
+["𐍄𐌰𐌹𐌷𐍃𐍅𐌰","taihswa","derecha","t è muda j s w a","","tèjswa"],
+["𐌷𐌻𐌴𐌹𐌳𐌿𐌼𐌰","hleiduma","izquierda","h l ii muda dh u m a","","hlíidhuma"],
+["𐍃𐌺𐌹𐍀","skip","barco","s k i p","","skip"]],
+"f":[
+["𐌰𐍆𐌻𐌴𐌹𐌸𐌹𐌸","afleiþiþ","apartaos","","","aflíithith"],
+["𐌺𐌿𐌽𐌽𐌿𐌸","kunnuþ","conocéis/sabéis","","","kúnnuth"],
+["𐌰𐍃𐌰𐌽𐍃","asans","verano/cosecha","","","ásans"],
+["𐍅𐌰𐌹𐌷𐍄","waiht","nada","","","wèjt"],
+["𐌽𐌹𐌼𐌰𐌹𐌸","nimaiþ","toméis","","","nímèth"],
+["𐍅𐌹𐌲","wig","el camino (con «en»)","","","wig"]],
+"p":[
+["𐌰𐍆𐌻𐌴𐌹𐌸𐌹𐌸 𐍆𐌰𐌹𐍂𐍂𐌰 𐌼𐌹𐍃","afleiþiþ fairra mis","Apartaos de mí",[],"aflíithith fèrra mis"],
+["𐌺𐌿𐌽𐌽𐌿𐌸 𐌸𐌰𐍄𐌴𐌹 𐌽𐌴𐍈𐌰 𐌹𐍃𐍄 𐌰𐍃𐌰𐌽𐍃","kunnuþ þatei neƕa ist asans","Sabéis que el verano está cerca",[],"kúnnuth thátii néejwa ist ásans"],
+["𐌽𐌹 𐍅𐌰𐌹𐌷𐍄 𐌽𐌹𐌼𐌰𐌹𐌸 𐌹𐌽 𐍅𐌹𐌲","ni waiht nimaiþ in wig","No toméis nada en el camino",[],"ni wèjt nímèth in wig"]],
+"g":["El largo viaje de los godos","Según su tradición, salieron de Escandinavia. Del Vístula bajaron al mar Negro y al Danubio, y de allí unos fueron a Italia, los ostrogodos, y otros a la Galia y a Hispania, los visigodos, con capital en Toledo.",[2,1]]},
+
+{"n":"El cuerpo",
+"w":[
+["𐌷𐌰𐌿𐌱𐌹𐌸","haubiþ","cabeza","h ò muda v i th","","hòvith"],
+["𐌰𐌿𐌲𐍉","augo","ojo","ò muda g oo","","ògoo"],
+["𐌰𐌿𐍃𐍉","auso","oreja","ò muda s oo","","òsoo"],
+["𐌼𐌿𐌽𐌸𐍃","munþs","boca","m u n th s","","munths"],
+["𐌷𐌰𐌽𐌳𐌿𐍃","handus","mano","h a n d u s","","hándus"],
+["𐍆𐍉𐍄𐌿𐍃","fotus","pie","f oo t u s","","fóotus"]],
+"f":[
+["𐌿𐌽𐌳","und","a cambio de","","","und"],
+["𐌰𐌿𐌲𐌹𐌽","augin","ojo (con «por»)","","","òguin"],
+["𐌻𐌿𐌺𐌰𐍂𐌽","lukarn","lámpara","","","lúkarn"],
+["𐌻𐌴𐌹𐌺𐌹𐍃","leikis","del cuerpo","","","líikis"]],
+"p":[
+["𐌰𐌿𐌲𐍉 𐌿𐌽𐌳 𐌰𐌿𐌲𐌹𐌽","augo und augin","Ojo por ojo",[],"ògoo und òguin"],
+["𐌻𐌿𐌺𐌰𐍂𐌽 𐌻𐌴𐌹𐌺𐌹𐍃 𐌹𐍃𐍄 𐌰𐌿𐌲𐍉","lukarn leikis ist augo","El ojo es la lámpara del cuerpo",[],"lúkarn líikis ist ògoo"]],
+"g":["Augo und augin","Dos casos de la misma palabra: 𐌰𐌿𐌲𐍉 (augo), ojo; 𐌰𐌿𐌲𐌹𐌽 (augin), a un ojo. Ojo, oreja y corazón son neutros en gótico: 𐌸𐌰𐍄𐌰 𐌰𐌿𐌲𐍉 (þata augo), 𐌸𐌰𐍄𐌰 𐌰𐌿𐍃𐍉 (þata auso), 𐌸𐌰𐍄𐌰 𐌷𐌰𐌹𐍂𐍄𐍉 (þata hairto).",[0,1]]},
+
+{"n":"Las estaciones y el cielo",
+"w":[
+["𐌰𐍃𐌰𐌽𐍃","asans","verano","a s a n s","También la cosecha.","ásans"],
+["𐍅𐌹𐌽𐍄𐍂𐌿𐍃","wintrus","invierno","w i n t r u s","Los años se contaban por inviernos.","wíntrus"],
+["𐌷𐌹𐌼𐌹𐌽𐍃","himins","cielo","h i m i n s","","hímins"],
+["𐌼𐌴𐌽𐌰","mena","luna","m ee n a","","méena"],
+["𐍃𐍄𐌰𐌹𐍂𐌽𐍉","stairno","estrella","s t è muda r n oo","","stèrnoo"]],
+"f":[
+["𐍂𐌰𐌹𐌷𐍄𐌹𐍃","raihtis","en verdad","","","rèjtis"],
+["𐌼𐌰𐌽𐌰𐌲𐌰","managa","mucha","","","mánaga"],
+["𐍅𐌴𐌹𐌷𐌽𐌰𐌹","weihnai","santificado sea","","","wíijnè"]],
+"p":[
+["𐌾𐌰𐌷 𐍅𐌹𐌽𐍄𐍂𐌿𐍃 𐍅𐌰𐍃","jah wintrus was","Y era invierno",[],"yaj wíntrus was"],
+["𐌰𐍃𐌰𐌽𐍃 𐍂𐌰𐌹𐌷𐍄𐌹𐍃 𐌼𐌰𐌽𐌰𐌲𐌰","asans raihtis managa","La cosecha, en verdad, es mucha",[],"ásans rèjtis mánaga"],
+["𐍅𐌴𐌹𐌷𐌽𐌰𐌹 𐌽𐌰𐌼𐍉 𐌸𐌴𐌹𐌽","weihnai namo þein","Santificado sea tu nombre",[],"wíijnè námoo thiin"]],
+"g":["El final de los godos","El gótico se apagó en Italia y en Hispania entre los siglos VI y VIII, pero en Crimea quedó gente que hablaba una lengua parecida al menos hasta el siglo XVI: un embajador flamenco apuntó allí unas ochenta palabras. Has llegado al final del A1. 𐌷𐌰𐌹𐌻𐍃 (hails)!",[0,2]]}]}

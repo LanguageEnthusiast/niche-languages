@@ -1,0 +1,561 @@
+{"niveles":[
+["First tablets","Read cuneiform syllable by syllable, eat bread and drink water, the family, the house, the sky and the body."],
+["The land of Hatti","Kings, wars, laws, gods who get angry and a king's wedding told by himself."]],
+
+"lecciones":[
+{"n":"Letter greetings",
+"w":[
+["greeting","ah-ssool","It is the one sent in letters. From the same family as 𒀀𒀸𒋗𒍑 (āššuš).","ahs soo ool"],
+["good/dear","AH-ssoos","","ah ahs soo oos"],
+["friend","AH-rahs","","ah rah ahs"],
+["not/no","naht-tah","They nearly always wrote it in Akkadian, 𒌑𒌌 (ul), and read it natta.","nah aht tah"],
+["and/well then","noo","It opens nearly every sentence.","noo"],
+["now","kee-noon","","kee noo oon"]],
+"f":[
+["with you","kaht-tee-tee"],
+["everything","KHOO-mahn"],
+["well","seeg-een"],
+["may it be","AYS-doo"],
+["not (other signs)","naht-tah","The same word, written another way."]],
+"p":[
+["May everything be well with you","kaht-tee-tee KHOO-mahn seeg-een AYS-doo"],
+["It is not well","naht-tah seeg-een"]],
+"g":["How the lessons are set out","Hittite is the oldest written Indo-European language. It was written in cuneiform, taken from Mesopotamia: each sign is a syllable. Underneath is the scholars' transcription and then more or less how it sounded: š was probably an s; ḫ, the ch in loch, written kh; z, ts. We don't know where the stress fell. Some words they wrote in Sumerian or Akkadian and read in Hittite, just as we write & and read “and”. We don't know the “hello” of the street: this greeting is from letters between scribes, from around 1400 BC."]},
+
+{"n":"Questions",
+"w":[
+["who/whoever","kwees","It is a cousin of “who”.","koo ees"],
+["what/that which","kweet","","koo eet"],
+["where/when","koo-wah-pee","","koo wah pee"],
+["where from","kwayts","","koo eh ets"],
+["how/as","MAH-khahn","","mah ahkh khah ahn"],
+["thus/so","kee-ssahn","","kee ees sah ahn"]],
+"f":[
+["and this","KEE-mah"],
+["you all have done","ee-yaht-ten"],
+["and they make","ee-yahn-tsee-mah"],
+["I said","meh-mah-khoon"],
+["thus (other signs)","kee-ssahn","The same word, written another way."]],
+"p":[
+["What is this that you all have done?","KEE-mah kweet ee-yaht-ten"],
+["And where do they make them?","ee-yahn-tsee-mah koo-wah-pee"],
+["Thus I said","kee-ssahn meh-mah-khoon"]],
+"g":["Words that stick on","Hittite sticks very short words onto the end of the first word of the sentence. With -ma you say “but” or “and”: iyanzi, they make; iyanzima, and they make. With -wa you show that someone is speaking, like quotation marks: kinunawa, “now”."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","ook","When it receives the action, 𒄠𒈬𒊌 (ammuk).","oo ook"],
+["you","tseek","When it receives the action, 𒌅𒊌 (tuk).","tsee eek"],
+["he/she/that one","ah-PAHS","Man or woman, it is the same.","ah pah ah ahs"],
+["we","ways","","oo eh es"],
+["you (plural)/you all","soo-mes","","soo meh es"],
+["this (one)","kahs","","kah ah ahs"]],
+"f":[
+["you (quoting)","tsee-kwah"],
+["wolf","oor-bah-rrah"],
+["you have become","kee-saht"],
+["and you (direct object)","noot-tah"],
+["the gods","see-wah-nes"],
+["may they protect","pahkh-sahn-dah-roo"]],
+"p":[
+["You have become a wolf","tsee-kwah oor.bahr.rah kee-saht"],
+["May the gods protect you","noot-tah see-wah-nes pahkh-sahn-dah-roo"]],
+"g":["Neither he nor she","In Hittite there is no masculine or feminine. There are things that are alive or move, and things that are still. The first sentence is from the laws: it is what is said to someone who abducts a woman and causes deaths; he is outside the law, like a wolf. In capitals is what they wrote in Sumerian when we aren't sure how they read it: UR.BAR.RA is wolf."]},
+
+{"n":"The family",
+"w":[
+["father","aht-tahs","","aht tah ahs"],
+["mother","ah-nahs","","ahn nah ahs"],
+["grandfather","khoo-khahs","","khoo ookh khah ahs"],
+["son/child","doo-moo-ahs","We don't know how they read it.","doo-moo ahs"],
+["daughter/girl","doo-moo.moo-noos","“Child” and “woman”. The reading isn't known either.","doo-moo moo-noos"],
+["brother","neg-nahs","It is written with the Sumerian sign for brother.","eh ahs"]],
+"f":[
+["mothers","ah-noos"],
+["fathers","aht-toos"],
+["did/treated as","yayt"],
+["and the mother","ah-nah-ssah"]],
+"p":[
+["He treated them as mothers and fathers","ah-noos aht-toos yayt"],
+["The father and the mother","aht-tahs ah-nah-ssah"]],
+"g":["Mum and dad","Attaš and annaš come from children's speech, like dada and nana. “And” can be stuck on behind: annašša, and the mother. Several people receiving the action end in -uš: attuš, annuš. The first sentence is by King Anitta, who boasts of having treated the defeated well."]},
+
+{"n":"People",
+"w":[
+["person","ahn-too-wah-khahs","","ahn too wah ahkh khah ahs"],
+["man/husband","pees-nahs","","loo ahs"],
+["owner/lord","ees-KHAHS","","ees khah ah ahs"],
+["lady/mistress","ees-khah-ssah-rahs","It is worked out from 𒅖𒄩𒀀𒀸 (išḫāš) with -ššaraš, which makes the feminine.","ees khah ahs sah rah ahs"],
+["merchant","oo-naht-tahl-lahs","","oo nah aht tahl lah ahs"],
+["in-law","gah-eh-nahs","","gah eh nah ahs"]],
+"f":[
+["and it (direct object)","nahn"],
+["to its owner","ees-khee-ssee"],
+["back","AHP-pah"],
+["gives","py"],
+["child (direct object)","doo-moo-lahn"],
+["you called","khahl-tseh-sses-tah"]],
+"p":[
+["And he gives it back to its owner","nahn ees-khee-ssee AHP-pah py"],
+["You called me a child","doo-moo-lahn khahl-tseh-sses-tah"]],
+"g":["Kingly insults","The second sentence is from a letter by King Mursili II to the king of Arzawa, who mocked him for being young. “You called me a child”, he writes, “now come and let us fight”. And he won the war."]},
+
+{"n":"Eating",
+"w":[
+["bread","neen-dah-ahs","It is written with the Sumerian sign for bread.","neen-dah ahs"],
+["grain/barley","khahl-kees","","khahl kee ees"],
+["coarse flour","meh-mahl","","meh mah ahl"],
+["apple","sah-mah-loo","","sah mah loo"],
+["hunger","KAHS-tsah","","kah ah ahs tsah"],
+["eats","AY-tsah-tsee","Like Latin edere, to eat, and like eat itself.","eh ets tsah ahts tsee"]],
+"f":[
+["bread (direct object)","neen-dah-ahn"],
+["you eat/you will eat","AY-tsaht-teh-nee"],
+["ate (they)","eh-ter"],
+["they","neh"],
+["had their fill","ees-pee-yer"]],
+"p":[
+["And you will eat bread","noo neen-dah-ahn AY-tsaht-teh-nee"],
+["They ate and did not have their fill","eh-ter neh naht-tah ees-pee-yer"]],
+"g":["The sentence that cracked it","In 1915 nobody understood Hittite. Bedřich Hrozný knew that the first sign was “bread” in Sumerian, saw after it ezzatteni, which reminded him of Latin edere and German essen, and then wātar. He understood: “now you will eat bread and drink water”. That is how it became known that it was an Indo-European language. The second half is in the next lesson."]},
+
+{"n":"Drinking",
+"w":[
+["water","WAH-tahr","Like English water.","wah ah tahr"],
+["wine","wee-yah-nahs","It is related to “wine”.","geh-teen ahs"],
+["beer","SYAY-ssahr","","see ee eh es sahr"],
+["bowl","KHOOP-pahr","","khoo oo oop pahr"],
+["offers a drink to a god","see-pahn-tee","From the same root comes “sponsor”.","see pah ahn tee"],
+["drinks","eh-koo-tsee","","eh koo tsee"]],
+"f":[
+["and water","WAH-tahr-mah"],
+["you drink/you will drink","eh-koot-teh-nee"],
+["wine (direct object)","wee-yah-nahn"],
+["says","meh-my"]],
+"p":[
+["And you will drink water","WAH-tahr-mah eh-koot-teh-nee"],
+["He offers wine and says","noo wee-yah-nahn see-pahn-tee noo meh-my"]],
+"g":["A toast","Wine, beer and water were poured on the ground or into a cup for the gods, and that is šipanti. At festivals the king and queen “drank to the gods”, one by one, to the music of the lyre."]},
+
+{"n":"The house",
+"w":[
+["house","payr","It is often written 𒂍𒅕 (É-er).","peh eh er"],
+["hearth","KHAH-ssahs","","khah ahs sah ah ahs"],
+["window","loot-tighs","","loo oot tah ees"],
+["gate/street","AHS-kahs","","ah ahs kah ahs"],
+["fire","pah-khoor","Like Greek pyr and English fire.","pah ahkh khoor"],
+["altar","ees-tah-nah-nahs","","ees tah nah nah ahs"]],
+"f":[
+["windows","loot-TOWS"],
+["mist","kah-mah-RAHS"],
+["took hold of/took","AYP-tah"],
+["smoke","too-khwees"],
+["house (other signs)","payr","The same word, written another way."]],
+"p":[
+["Mist took hold of the windows","loot-TOWS kah-mah-RAHS AYP-tah"],
+["Smoke took hold of the house","payr too-khwees AYP-tah"]],
+"g":["Signs you don't read","Before some words there is a sign that only warns you what they are: 𒄑 (GIŠ) for what is made of wood, 𒌷 (URU) for cities, 𒀭 (D) for gods. They aren't pronounced. That is why the first sentence starts with the wood one and the transcription doesn't."]},
+
+{"n":"Counting",
+"w":[
+["one","1-ees","We don't know how they read it.","1 ees"],
+["two","2-oos","It isn't known for sure. Tān, for the second time, gives a clue.","2 oos"],
+["three","teh-RYAYS","","3 eh es"],
+["four","mee-yah-wahs","It is the odd one out: it looks like no other in the family, except the one in Luwian.","mee eh wah ahs"],
+["once","AHN-kee","","ah ahn kee"],
+["a second time/again","tahn","","tah ah ahn"]],
+"f":[
+["five","5"],
+["his brothers","neg-neh-sses"],
+["four (in figures)","4"],
+["heads/people","sahg-doo"]],
+"p":[
+["His five brothers","5 neg-neh-sses"],
+["He gives four people","4 sahg.doo py"]],
+"g":["Numbers with no name","The Hittites wrote numbers in figures: one wedge, one; two wedges, two. As they hardly ever wrote them in letters, for many of them we don't know how they sounded. They spoke themselves of “the thousand gods of Hatti”: they adopted those of all their neighbours."]},
+
+{"n":"The sky",
+"w":[
+["sky/heaven","NAY-pees","It is a cousin of “nebula”.","neh pee ees"],
+["sun/Sun god","ees-tah-noos","","d oo-too oos"],
+["moon","ahr-mahs","","ahr mah ahs"],
+["star","khahs-ter-tsah","A cousin of “star”, like Greek astér, as in “astronomy”.","khah ahs teh er tsah"],
+["wind","khoo-wahn-tsah","As much a cousin of “wind” as it looks.","khoo oo wah ahn tsah"],
+["cloud","ahl-pahs","","ahl pah ahs"]],
+"f":[
+["the great","sahl-lees-tsah"],
+["feast (direct object)","eh-zen-ahn"],
+["thunderbolt (direct object)","kahl-mee-sah-nahn"],
+["hurled","see-YIGHT"]],
+"p":[
+["The great Sun god gave a feast","sahl-lees-tsah ees-tah-noos eh-zen-ahn yayt"],
+["And he hurled a thunderbolt","noo kahl-mee-sah-nahn see-YIGHT"]],
+"g":["The storm god","The chief god was that of the storm, who carried a thunderbolt in his hand and rode in a chariot drawn by bulls. King Anitta curses whoever resettles Hattusa: “may the storm god of heaven strike him”. It is from one of the oldest surviving Indo-European texts. Nobody paid any attention, and Hattusa became the capital."]},
+
+{"n":"Days and years",
+"w":[
+["night","ees-pahn-tsah","","ees pah ahn tsah"],
+["day","see-wahts","From the same root as Latin dies and deus.","ood ahts"],
+["winter","gee-mahn-tsah","From the same root as “hibernate” and “Himalaya”.","gee eem mah ahn tsah"],
+["before/already","kah-ROO","","kah roo oo"],
+["then/besides","nah-mah","","nahm mah"],
+["year","wet-tahn-tsah","From the same root as “veteran”.","moo kahm tsah"]],
+"f":[
+["in Hattusa/to Hattusa","khaht-too-see"],
+["I came","oo-wah-noon"],
+["I spent the winter","gee-mahn-dah-ree-yah-noon"],
+["by night","ees-pahn-dee"],
+["by force","nahk-keet"],
+["took","dahs"]],
+"p":[
+["Then I came to Hattusa","nah-mah khaht-too-see oo-wah-noon"],
+["And I spent the winter in Hattusa","noo khaht-too-see gee-mahn-dah-ree-yah-noon"],
+["He took it by night, by force","ees-pahn-dee nahk-keet dahs"]],
+"g":["Hattusa","The capital was in the centre of today's Turkey, about a thousand metres up, with six kilometres of walls and gates with stone lions and sphinxes. Some thirty thousand pieces of tablets turned up in its archives. With the ending -i you say “in”: Ḫattuši, in Hattusa; išpandi, at night."]},
+
+{"n":"The earth",
+"w":[
+["earth","TAY-kahn","","teh eh kahn"],
+["wood/tree","TAH-roo","Like English tree.","tah ah roo"],
+["sea","ah-roo-nahs","","ah roo nah ahs"],
+["meadow","wel-loos","","oo eh el loo oos"],
+["country","oot-NAY","","oot neh eh"],
+["mud","poo-root","","poo roo oot"]],
+"f":[
+["pastures","WAY-sah-es"],
+["dried up","KHAH-ter"],
+["and then","nahs-tah"],
+["shoots","pahrs-doos"],
+["comes up/comes","weh-tsee"]],
+"p":[
+["The pastures dried up","WAY-sah-es KHAH-ter"],
+["And then no shoots come up","nahs-tah pahrs-doos naht-tah weh-tsee"]],
+"g":["When the god gets angry","These sentences are from the myth of Telipinu, the god of crops. One day he gets angry, puts his shoes on the wrong feet and leaves. Everything dries up. The gods send an eagle to look for him and it can't find him; in the end a bee wakes him up, with a sting."]},
+
+{"n":"Animals",
+"w":[
+["eagle","KHAH-rahs","","khah ah rah ahs"],
+["bear","khahr-tahg-gahs","Like Greek árktos, as in “arctic”.","khahr tahg gah ahs"],
+["cow","goo-oos","","goo oos"],
+["sheep","oo-doo-oos","","oo-doo oos"],
+["dog","koo-wahs","Like “hound” and “canine”.","koo wah ahs"],
+["snake","moo-ahs","Perhaps they read it illuyankaš, which is also the dragon in their myths.","moo ahs"]],
+"f":[
+["the sheep, on its part","oo-doo-oos-tsah"],
+["its lamb","see-lah-zoo"],
+["rejected","mee-mahs"],
+["and the cow","goo-mah"],
+["its calf","ah-mahr-oo"]],
+"p":[
+["The sheep rejected its lamb","oo-doo-oos-tsah see-lah-zoo mee-mahs"],
+["The cow rejected its calf","goo-mah ah-mahr-oo mee-mahs"]],
+"g":["Killing a snake","A law said that if someone kills a snake and at the same time says another person's name, he pays a fine in silver, because it is witchcraft. The names of farm animals always went in Sumerian, and that is why we don't quite know how they said them."]},
+
+{"n":"The body",
+"w":[
+["head","khahr-sahr","","khah ahr sah ahr"],
+["mouth","eyes","From the same root as “oral”.","ah ee ees"],
+["tongue","LAH-lahs","Also speech.","lah ah lah ahs"],
+["hand","keh-ssahr","Like Greek kheir, as in “chiropractor”.","kee es sahr"],
+["foot","pah-tahs","From the same root as “foot” and “pedal”.","gìr ahs"],
+["tooth","gah-GAHS","","gah gah ah ahs"]],
+"f":[
+["my lady","ees-khah-ssah-rahs-mees"],
+["by the hand","kee-ssah-rahts"],
+["and they, before me","naht-moo"],
+["down","kaht-tahn"],
+["knelt","KHAH-lee-yer"],
+["foot (other signs)","pah-tahs","The same word, written another way."]],
+"p":[
+["My lady took me by the hand","ees-khah-ssah-rahs-mees kee-ssah-rahts AYP-tah"],
+["And they knelt down at my feet","naht-moo pah-tahs kaht-tahn KHAH-lee-yer"]],
+"g":["A clue in each word","Often they wrote the Sumerian sign and after it only the Hittite ending, to know in which form to read it: 𒄊𒀸 (GÌR-aš) is pataš, the foot. It is like writing 1st and reading “first”."]},
+
+{"n":"Health",
+"w":[
+["blood","AYS-khahr","","eh es khahr"],
+["heart","kayr","From the same root as “heart” and “cardiac”.","ah er"],
+["bone","khahs-TY","From the same root as “osteopath”.","khah ahs tah ee"],
+["alive","khwee-swahn-tsah","","khoo ees wah ahn tsah"],
+["plague/death","kheen-kahn","","khee een kahn"],
+["tears","ees-khah-khroo","","ees khah ahkh roo"]],
+"f":[
+["until he","kweet-MAH-nahs"],
+["gets well","LAH-tsyaht-tah"],
+["of my heart","kahr-dahts-mah"],
+["anguish","lah-khlah-khee-mahn"],
+["I can overcome","tahrkh-mee"]],
+"p":[
+["Until he gets well","kweet-MAH-nahs LAH-tsyaht-tah"],
+["I cannot overcome the anguish of my heart","kahr-dahts-mah lah-khlah-khee-mahn naht-tah tahrkh-mee"]],
+"g":["The plague prayer","Mursili II reigned through twenty years of plague. The prayers in which he asks the gods to stop have survived: “What is this that you have done?”, he asks them. With the ending -az you say “from” or “because of”: ḫinganaz, because of the plague."]},
+
+{"n":"What it is like",
+"w":[
+["white","khahr-kees","From the same root as Argentina, land of silver.","khahr kee ees"],
+["black/dark","dahn-kwees","","dah ahn koo ees"],
+["big/great","sahl-lees","","sahl lee ees"],
+["small/little","TAY-poos","","teh eh poo oos"],
+["new","NAY-wahs","","neh eh wah ahs"],
+["high","pahr-koos","","pahr koo oos"]],
+"f":[
+["and I","noo-tsah"],
+["of all","KHOO-mahn-dahs-paht"],
+["the last/the youngest","ahp-peh-tsees"],
+["I was","eh-soon"],
+["years","moo-kah-myah"],
+["short","mah-neen-koo-wahn-tes"]],
+"p":[
+["I was the youngest child of all","noo-tsah KHOO-mahn-dahs-paht ahp-peh-tsees doo-moo-ahs eh-soon"],
+["The years are short","moo.kahm.ee.ah mah-neen-koo-wahn-tes"]],
+"g":["White, new, wine","Four thousand years on, they still look alike: nēwaš and new, wiyanaš and wine, pataš and foot, kēr and heart, wātar and water. Ešun is “I was”, from ēšzi, is: the same root as “is”."]},
+
+{"n":"On the road",
+"w":[
+["road","pahl-sahs","","kahs-kahl ahs"],
+["border","eer-khahs","","eer khah ahs"],
+["city","khahp-pee-rahs","","oo-roo ahs"],
+["goes","py-tsee","","pah eets tsee"],
+["comes","wee-tsee","","oo eets tsee"],
+["flows","ahrs-tsee","","ahr ahs tsee"]],
+"f":[
+["and Telipinu","teh-leh-pee-noo-sah"],
+["away","ahr-khah"],
+["left","ee-yah-nees"],
+["then she","nah-mahs"],
+["to the spring","sah-koo-nee-yah"]],
+"p":[
+["And Telipinu went away","teh-leh-pee-noo-sah ahr-khah ee-yah-nees"],
+["Then she goes to the spring","nah-mahs sah-koo-nee-yah py-tsee"]],
+"g":["Rivals of Egypt","The Hittites and the Egyptians fought at Kadesh around 1274 BC, with thousands of chariots. Years later Hattusili III and Ramesses II signed a peace: it is the oldest peace treaty surviving from both sides."]},
+
+{"n":"The king",
+"w":[
+["king","khah-ssoos","","loo-gahl oos"],
+["queen","khah-ssoo-ssah-rahs","It is king with -ššaraš, the feminine.","moo-noos loo-gahl ahs"],
+["assembly/all","pahn-koos","The council that could judge even the king.","pah ahn koo oos"],
+["treaty","ees-KHYOOL","","ees khee oo ool"],
+["oath","leen-gighs","","lee een gah ees"],
+["has","khahr-tsee","","khahr tsee"]],
+"f":[
+["let him become","kee-sah-roo"],
+["of me","ah-mel"],
+["after","AHP-pahn"],
+["becomes","KEE-sah-ree"],
+["council","too-lee-yahn"],
+["I summoned","khahl-tsee-khoon"]],
+"p":[
+["Let that one become king","noo khah-ssoos ah-PAHS kee-sah-roo"],
+["Whoever becomes king after me","kwees ah-mel AHP-pahn khah-ssoos KEE-sah-ree"],
+["I summoned the council","too-lee-yahn khahl-tsee-khoon"]],
+"g":["Putting things in order","The first sentence is by King Telipinu, who had the same name as the god. Tired of people at court killing each other for the throne, he set down in writing who inherited: the son of first rank; if there was none, that of second; if not, the eldest daughter's husband."]},
+
+{"n":"War",
+"w":[
+["battle","tsah-khighs","","tsah ahkh khah ees"],
+["army","too-tsees","","too oots tsee ees"],
+["strikes/attacks","wah-lahkh-tsee","","wah ahl ahkh tsee"],
+["defeats","tahrkh-tsee","","tahr ahkh tsee"],
+["kills","kwen-tsee","","koo en tsee"],
+["protects","pahkh-sah-ree","","pah ahkh sah ree"]],
+"f":[
+["and (quoting)","noo-wah"],
+["let us fight","tsah-khee-yah-wahs-tah-tee"],
+["and him","nahn-kahn"],
+["killed (they)","kweh-neer"],
+["thunderbolt","kahl-mee-sah-nahs"],
+["went","pight"]],
+"p":[
+["And let us fight","noo-wah tsah-khee-yah-wahs-tah-tee"],
+["And they killed him","nahn-kahn kweh-neer"],
+["And the thunderbolt went","noo kahl-mee-sah-nahs pight"]],
+"g":["A prince for Egypt","“And they killed him”: a widowed queen of Egypt, perhaps Tutankhamun's, wrote to the Hittite king asking for a son to marry. He sent Prince Zannanza, who died on the way. There was war, and with the prisoners came the plague."]},
+
+{"n":"The gods",
+"w":[
+["god","see-oos","From the same root as Latin deus and Zeus.","see ee oo oos"],
+["storm god","tahr-khoo-nahs","","d ee-koor ahs"],
+["sin/guilt","wahs-tool","","wah ahs tool"],
+["omen","sah-GIGHS","","sah gah ah ees"],
+["offering","SEES-koor","In Sumerian.","SEES-koor"],
+["awe/respect","nahkh-sah-rahts","","nah ahkh sah rah ahts"]],
+"f":[
+["any","kweet-kee"],
+["was left","AHS-tah"],
+["and he, for me (quoting)","noo-wah-rahs-moo"],
+["priest","sahn-koo-nees"]],
+"p":[
+["No guilt at all was left","wahs-tool naht-tah kweet-kee AHS-tah"],
+["Let him be my priest","noo-wah-rahs-moo sahn-koo-nees AYS-doo"]],
+"g":["River mud","In a healing ritual, a wise woman speaks to the goddess of the riverbank. She takes mud from the bank and the spring, rubs the sick person with it and asks the goddess to carry the evil away. Many of these healers have a name on the tablets."]},
+
+{"n":"The myth of Telipinu",
+"w":[
+["mist","kah-mah-RAHS","","kahm mah rah ah ahs"],
+["smoke","too-khwees","","tookh khoo ees"],
+["marsh","mahr-mah-rrahs","","mahr mahr rah ahs"],
+["plenty/fullness","ees-pee-yah-tahr","","ees pee yah tahr"],
+["courtyard","KHEE-lahs","","khee ee lah ahs"],
+["pregnant","ahr-mah-wahn-tsah","","ahr mah oo wah ahn tsah"]],
+"f":[
+["in the marsh","mahr-mah-rree"],
+["inside","ahn-dahn"],
+["hid himself","oo-lees-tah"],
+["in the country","oot-nee-yah"],
+["there was","KEE-sah-tee"]],
+"p":[
+["He hid himself inside the marsh","mahr-mah-rree ahn-dahn oo-lees-tah"],
+["And in the country there was hunger","noo oot-nee-yah ahn-dahn KAHS-tsah KEE-sah-tee"]],
+"g":["The god returns","With honey, oil and words, a goddess calms Telipinu. The mist lets go of the windows, the smoke lets go of the house, and the sheep loves its lamb again. The same sentences from the beginning are repeated the other way round: that is how the world was put right."]},
+
+{"n":"What is done",
+"w":[
+["is","AYS-tsee","From the same root as “is”.","eh es tsee"],
+["does/makes","ee-yah-tsee","","ee yah tsee"],
+["says","meh-my","","meh mah ee"],
+["gives","py","","pah ah ee"],
+["takes","dy","","dah ah ee"],
+["sees","ows-tsee","","ah oos tsee"]],
+"f":[
+["don't (to forbid)","lay"],
+["anyone","kween-kee"],
+["kill","kwen-tee"],
+["a/one","1"],
+["thin bread","neen-dah-seeg"],
+["breaks","pahr-see-yah"]],
+"p":[
+["Do not kill anyone","lay kween-kee kwen-tee"],
+["He breaks one thin bread","noo 1 neen-dah.seeg pahr-see-yah"]],
+"g":["Forbidding","There are two words for no: natta is “not” and lē, “don't do it”. Lē goes with the verb in the present: lē kuenti, don't kill. Verbs end in -mi or -ḫi when it is I, and in -zi or -i when it is he: those two families of verbs have given linguists many a headache."]},
+
+{"n":"The laws",
+"w":[
+["if (in the laws)","tahk-koo","It only appears in the old texts. Later they used 𒈠𒀀𒀭 (mān).","tahk koo"],
+["price/fee","koo-ssahn","","koo oos sah ahn"],
+["compensation","sahr-neek-tseel","","sahr nee eek tsee eel"],
+["steals","TAH-yeh-tsee","","tah ah ee ets tsee"],
+["finds","weh-myeh-tsee","","oo eh mee ets tsee"],
+["if/when","mahn","","mah ah ahn"]],
+"f":[
+["and the doctor's","LOO-ah-zoo-yah"],
+["he himself","ah-PAHS-paht"],
+["and he","nahs"],
+["thief","LOO-NEE-zoo-ahs"],
+["turns into/becomes","KEE-sah"]],
+"p":[
+["And the doctor's fee he himself gives","loo.ah.zoo-yah koo-ssahn ah-PAHS-paht py"],
+["And he becomes a thief","nahs loo.nee.zoo-ahs KEE-sah"]],
+"g":["Paying instead of taking revenge","The Hittite laws, from around 1650 to 1500 BC, nearly always order compensation: so much silver, so many people to work. Whoever injures another provides a substitute in his house and pays the doctor. They all begin with takku, if."]},
+
+{"n":"Saying and writing",
+"w":[
+["tablet","toop-pee","It comes from Sumerian, by way of Akkadian.","toop pee"],
+["name","LAH-mahn","It is the same word as “name”, with the n changed.","lah ah mah ahn"],
+["matter/word","oot-tahr","","oot tahr"],
+["saying","meh-mee-yahs","","meh mee yah ahs"],
+["message","khah-loo-gahs","","khah loo gah ahs"],
+["love","AH-ssee-yah-tahr","From 𒀀𒀸𒋗𒍑 (āššuš), dear.","ah ahs see yah tahr"]],
+"f":[
+["and to him","noo-ssee"],
+["I wrote","khah-TRAH-noon"],
+["and you all","noos-mahs"],
+["thousand","leem"],
+["lovingly","ah-ssoo-lee"]],
+"p":[
+["I wrote to him","noo-ssee khah-TRAH-noon"],
+["May the thousand gods lovingly protect you all","noos-mahs leem see-wah-nes ah-ssoo-lee pahkh-sahn-dah-roo"]],
+"g":["Puduhepa","Hattusili III tells that the goddess gave him and his wife, Puduhepa, āššiyatar, love. She, a priest's daughter, was one of the most powerful queens of the age: she signed treaties with her own seal and corresponded with Ramesses II."]}],
+
+"alfabeto":{"texto":"Cuneiform isn't an alphabet. It was written by pressing a cut reed into soft clay, and each sign stands for a syllable; some, also for a whole word. The Hittites took it from Syria and Babylonia around 1650 BC and used some 375 signs. Here are 44 of the most useful. The names in capitals are the ones scholars use, and an accent only tells apart signs that sound the same. The shape is that of today's printed signs, which imitate an older cuneiform than that of Hattusa. Tap a sign to see an example.",
+"letras":[
+["","a","The most used of all. It lengthens the a of another sign: wa-a-tar."],
+["","e","It only stands for this syllable in the course."],
+["","i","It only stands for this syllable in the course."],
+["","u","A single slanting wedge. It also stands for ten."],
+["","u","It sounds like the one before: the sign changes, not the sound."],
+["","as","A single wedge lying down, and the most useful: it is the end of “father”, “moon” and nearly everything that does the action."],
+["","is","The other common ending, that of “white” or “great”."],
+["","us","The third ending, that of “good” or “high”."],
+["","es","Three slanting wedges."],
+["","an","It was a star. On its own it is “god”, and it goes before the names of gods."],
+["","un","It only stands for this syllable in the course."],
+["","wa","It only stands for this syllable in the course."],
+["","tsa","Many words end in -an-za."],
+["","tsi","The ending of “he does”, “he goes”, “he is”."],
+["","ma","It only stands for this syllable in the course."],
+["","me","It only stands for this syllable in the course."],
+["","mi","On its own it is “dark”."],
+["","na","It only stands for this syllable in the course."],
+["","ne","It only stands for this syllable in the course."],
+["","nu","All by itself it is the word “and”, with which nearly everything begins."],
+["","ta","It only stands for this syllable in the course."],
+["","te","It only stands for this syllable in the course."],
+["","tar","The end of “water” and of “love”."],
+["","sa","It only stands for this syllable in the course."],
+["","si","It only stands for this syllable in the course."],
+["","ka","It only stands for this syllable in the course."],
+["","ki","It also stands for ke."],
+["","ku","It only stands for this syllable in the course."],
+["","kan","It only stands for this syllable in the course."],
+["","la","It only stands for this syllable in the course."],
+["","li","It also stands for le."],
+["","lu","On its own it is “sheep”."],
+["","pa","It only stands for this syllable in the course."],
+["","ra","It only stands for this syllable in the course."],
+["","ru","It only stands for this syllable in the course."],
+["","ya","It only stands for this syllable in the course."],
+["","kha","The Hittite kh, a sound that nearly all its relatives lost."],
+["","khar","It only stands for this syllable in the course."],
+["","akh","It only stands for this syllable in the course."],
+["","ut","The rising sun. On its own it is “day”."],
+["","khassus","King. In Sumerian, “big man”."],
+["","DUMU","Son, child. We don't know how they read it in Hittite."],
+["","khappiras","City. It also goes before the names of cities, without being read."],
+["","mu","In 𒈬𒄰𒍝 it is “year”."]],
+"grupos":[
+"The vowels. There are two signs for u.",
+"Vowel and consonant. 𒀸 is a single wedge and 𒌍, three.",
+"wa, tsa, tsi and those with m.",
+"With n and with t.",
+"With s and with k. The š was probably read s.",
+"With l, p, r and y.",
+"The Hittite kh, and ut.",
+"One sign, one word."],
+"ejemplos":["friend","drinks","does","bowl","I","greeting","owner","two","we","mother","now","water","battle","you","if","coarse flour","four","not","sky","and","a second time","earth","defeats","apple","offers a drink to a god","this","hand","who","plague","tongue","oath","window","goes","eagle","before","plenty","head","has","fire","matter","king","son","city","year"],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Indo-European",
+"Anatolian"
+],
+"hablantes": "Nobody for some three thousand years",
+"detalle": "It is the oldest written Indo-European language. Its speakers called it nešili, the language of Nesha, their first city. It had close relatives, such as Luwian, which lasted a few centuries longer.",
+"historia": [
+"The kingdom of Hatti dominated Anatolia between the 17th and the 12th centuries BC, and rivalled Egypt and Babylon. Around 1180 it collapsed, Hattusa was abandoned and the language stopped being written. For three thousand years hardly anyone remembered they had existed.",
+"In 1906 the royal archives turned up in Hattusa: some thirty thousand pieces of clay tablets. In 1915 the Czech Bedřich Hrozný read in one of them “now you will eat bread and drink water” and proved that the language was related to those of Europe.",
+"Its great archive holds laws, myths, treaties, rituals and even a manual for training horses. It preserves sounds that linguists had deduced without ever having seen them, such as ḫ."
+],
+"fuentes": [
+[
+"Wikipedia: Bedřich Hrozný",
+"https://en.wikipedia.org/wiki/Bed%C5%99ich_Hrozn%C3%BD"
+],
+[
+"Hittite Online, Universidad de Texas",
+"https://lrc.la.utexas.edu/eieol/hitol"
+],
+[
+"Wikipedia: Hittite language",
+"https://en.wikipedia.org/wiki/Hittite_language"
+],
+[
+"Wikipedia: Hattusa",
+"https://en.wikipedia.org/wiki/Hattusa"
+]
+]
+},
+
+"arte":"The Lion Gate of Hattusa, with two stone lions on either side and walls with battlements. Through the arch you can see the mountains of Anatolia under a storm. Above, the winged sun disc. Underneath it says, in cuneiform, assus, good",
+
+"creditos":"# Sources of the Hittite course\n\nSentences: none is made up. They are quotations, or a continuous piece of one, from ten Hittite texts of the 17th to 13th centuries BC, read on [Hittite Online](https://lrc.la.utexas.edu/eieol/hitol), by the University of Texas at Austin. The translation was written for the course, with the help of theirs and of the word-by-word analysis. The greetings come from letters found at Maşat Höyük, ancient Tapikka, read in Harry A. Hoffner, [Letters from the Hittite Kingdom](https://www.sbl-site.org/wp-content/uploads/2024/11/Hoffner_printerfile_SBL.pdf) (2009). The sentence about bread and water is the one Bedřich Hrozný used to decipher the language, as given by [Wikipedia](https://en.wikipedia.org/wiki/Bed%C5%99ich_Hrozn%C3%BD).\n\n**The cuneiform has been recomposed.** The texts were read transcribed in Latin letters, and the signs were put in from that transcription with a table checked against [Hittite cuneiform](https://en.wikipedia.org/wiki/Hittite_cuneiform) and the [Hittite vocabulary in Wiktionary](https://en.wiktionary.org/wiki/Category:Hittite_lemmas). They haven't been copied from photos of tablets. The internet source doesn't always tell which of the signs that sound the same the scribe used (pi or pí, tak or ták): the usual one has been put. The letterform is a modern typeface, of an older shape than that of Hattusa.\n\nWords: mostly from the Wiktionary vocabulary and the glossary of Hittite Online. A few dictionary forms (šiēššar, luttaiš, āškaš, armaš, šiwaz, gimmanza, nēwaš, welluš, marmarraš, naḫšaraz, unattallaš) were not found written like that in either, and come from what is known by heart from the handbooks.\n\n**What is missing.** The Hittites wrote many everyday words with Sumerian or Akkadian signs, and for several we don't know how they read them: son, daughter, bread, cow, sheep, wolf, and the numbers one and two. In the course they are in capitals, without making up a reading. When the reading is known or very likely (king, queen, heart, foot, wine, storm god), the transcription gives it even if the sign is Sumerian. That is why the course has 24 lessons and not 32. The only greeting known is the one in letters.\n\nPronunciation guide: approximate. š is read s and z, ts, as most believe; no stress is marked, because it isn't known for sure.\n\nEtymologies, grammar and history: common knowledge from handbooks, written from memory and partly checked against Hittite Online. A specialist should review them.\n\nFlag: made up. It bears the winged sun disc, which Hittite kings put above their name, because they had themselves called “My Sun”, between two borders of triangles like those on Anatolian rugs. Cover (the Lion Gate of Hattusa) and border (the plait on the seals): drawn for the app.\n\nNot all of these sentences still appear whole in the lessons: since the revision of December 2026 only a part is used, sometimes a continuous piece, so that none contains words that have not been taught before. The list below is that of the original quotations, in full.\n\n## Letter greetings\n- kattiti ḫūman SIG₅-in ēšdu (letter from Hattusili to Himmuili, HKM 52)\n- nutta šiwanneš paḫšandaru (letter from Shanda to Uzzu, HKM 21)\n- ammelkan aššul PANI Pulli ḫalzai (letter from Shanda to Uzzu, HKM 21)\n- kinunawa eḫu (Annals of Mursili II)\n- natta SIG₅-in (Proclamation of Telipinu)\n\n## Questions\n- kīma kuit iyatten (Plague prayers of Mursili II)\n- iyanzima kuwapi (Ritual of Tunnawi)\n- kiššan memaḫḫun (Annals of Mursili II)\n\n## I, you, he, she\n- zikwa UR.BAR.RA kišat (Hittite Laws)\n- kāša āppa tuk uwanun (Ritual of Tunnawi)\n- nuwatta ammuk āppan tiyanun (Annals of Mursili II)\n\n## The family\n- nu attaš annašša šarninkanzi (Hittite Laws)\n- nunnaš DUMU.NITA.MEŠ DUMU.MUNUS.MEŠ iyawen (Apology of Hattusili III)\n- annuš attuš iēt (Proclamation of Anitta)\n- numu attašmiš DUMU-an šarā dāš (Apology of Hattusili III)\n\n## People\n- nan išḫišši āppa pāi (Hittite Laws)\n- nuwamuza DUMU-lan ḫalzeššešta (Annals of Mursili II)\n- nat DUMU.NAM.LÚ.U₁₉.LU-aš ištamašdu (Apology of Hattusili III)\n\n## Eating\n- nu NINDA-an ēzzatteni (Hrozný's sentence)\n- nuwaza azzikkandu akkuškandu (Proclamation of Telipinu)\n- eter ne natta išpiyer (Myth of Telipinu)\n\n## Drinking\n- wātarma ekutteni (Hrozný's sentence)\n- ekuyerma neza natta ḫaššikker (Myth of Telipinu)\n- nu wiyanan šipanti nu memai (Ritual of Tunnawi)\n\n## The house\n- luttāuš kammarāš ēpta (Myth of Telipinu)\n- pēr tuḫḫuiš ēpta (Myth of Telipinu)\n- āškaz udai ḫaššui pāi (KI.LAM festival)\n\n## Counting\n- 5 negneššeš (Proclamation of Telipinu)\n- nuza 1 LĪM šiwannešša ḫalzaiš (Myth of Telipinu)\n- 4 SAG.DU pāi (Hittite Laws)\n\n## The sky\n- nu kalmišanan šiyāit (Annals of Mursili II)\n- nēpišaš Tarḫunnaš ḫazziēttu (Proclamation of Anitta)\n- šallišza ištanuš EZEN₄-an iēt (Myth of Telipinu)\n\n## Days and years\n- išpandi nakkit dāš (Proclamation of Anitta)\n- nu Ḫattuši gimmandariyanun (Annals of Mursili II)\n- namma Ḫattuši uwanun (Annals of Mursili II)\n\n## The earth\n- wēšaeš ḫāter (Myth of Telipinu)\n- našta paršduš natta wezzi (Myth of Telipinu)\n- gimri wellui marmaraš andan Telepinuša pait (Myth of Telipinu)\n\n## Animals\n- UDU-ušza SILA₄-ZU mimmaš (Myth of Telipinu)\n- GU₄-ma AMAR-ŠU mimmaš (Myth of Telipinu)\n- takku LÚ ELLAM MUŠ-an kuenzi (Hittite Laws)\n\n## The body\n- natmu pataš kattan ḫāliyer (Annals of Mursili II)\n- nuzakan ḫaššuš ḫaššuššaraš keššaruš arranzi (KI.LAM festival)\n- išḫaššaraš-miš kiššaraz ēpta (Apology of Hattusili III)\n\n## Health\n- kuitmānaš lāzziatta (Hittite Laws)\n- ammukmaz kardazma laḫlaḫḫiman natta tarḫmi (Plague prayers of Mursili II)\n- nuwa utnē Ḫatti ḫinganaz arumma mekki tamaštat (Plague prayers of Mursili II)\n\n## What it is like\n- numu wettanza kuit šēr tepawēššanza ēšta (Annals of Mursili II)\n- nuza ḫūmandašpat appezziš DUMU-aš ešun (Apology of Hattusili III)\n- MU.KAM.ḪI.A maninkuwanteš (Apology of Hattusili III)\n\n## On the road\n- nu Mizri walaḫta (Plague prayers of Mursili II)\n- Telepinuša arḫa iyanniš (Myth of Telipinu)\n- nammaš šakuniya paizzi (Ritual of Tunnawi)\n\n## The king\n- nu ḫaššuš apāš kišaru (Proclamation of Telipinu)\n- kuiš ammel āppan ḫaššuš kīšari (Proclamation of Anitta)\n- nu Ḫuzziyaš ḫaššuēt (Proclamation of Telipinu)\n- tuliyan ḫalziḫḫun (Proclamation of Telipinu)\n\n## War\n- nuwa zaḫḫiyawaštati (Annals of Mursili II)\n- nankan kuennir (Plague prayers of Mursili II)\n- nu šallašpat ḫaššannaš ēšḫar pangariyattati (Proclamation of Telipinu)\n- nu kalmišanaš pait (Annals of Mursili II)\n\n## The gods\n- nuwarašmu šankunniš ēšdu (Apology of Hattusili III)\n- waštul natta kuitki āšta (Treaty with Kurunta)\n- wappuwaš Ḫannaḫannaš kāša āppa tuk uwanun (Ritual of Tunnawi)\n\n## The myth of Telipinu\n- marmarri andan ulišta (Myth of Telipinu)\n- nu utniya andan kāšza kīšati (Myth of Telipinu)\n- ištananaš anda šiwanneš wišuriyantati (Myth of Telipinu)\n- nu namma ḫalkiš ZÍZ-tar natta māi (Myth of Telipinu)\n\n## What is done\n- idālumašmaškan lē kuiški taggašši (Proclamation of Telipinu)\n- lē kuinki kuenti (Proclamation of Telipinu)\n- nu 1 NINDA.SIG paršiya (Ritual of Tunnawi)\n\n## The laws\n- takku unattallan Ḫatti kuiški kuenzi (Hittite Laws)\n- takkuan nattama pāi naš LÚ.NÍ.ZU-aš kīša (Hittite Laws)\n- LÚ.A.ZU-ya kuššan apāšpat pāi (Hittite Laws)\n\n## Saying and writing\n- nušši ḫatrānun (Annals of Mursili II)\n- kīwa ēšnaš uttar tuppiaz au (Proclamation of Telipinu)\n- ŠA LÚ.MUDI DAM āššiyatar pešta (Apology of Hattusili III)\n- idalu natta iyami (Proclamation of Telipinu)\n- nušmaš LĪM šiwanneš aššuli paḫšandaru (letter to Pallanna and Manni, HKM 60)\n"}

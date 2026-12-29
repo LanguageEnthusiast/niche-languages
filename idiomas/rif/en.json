@@ -1,0 +1,536 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself, talk about your family and home, and ask for what you need."],
+["Everyday life","Talk about days, work, travelling, clothes and family."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello","ah-zool","A modern Amazigh greeting. In the street you will also hear the Arabic one, “ssalamu ʿalikum”.","ah z oo l"],
+["yes","wah","","w ah h"],
+["no","lah","","l l ah"],
+["please","ah-fahk","It comes from Moroccan Arabic.","ʿ ah f ah k"],
+["thank you/thanks","thah-neh-myahth","A modern Amazigh word.","th ah n eh m m ee silent th"],
+["good/well/fine","mleeh","","m l ee hh"]],
+"p":[
+["Hello, how are you?","ah-zool mah-mesh theh-jeedh"],
+["All right, thank you","wahkh-khah thah-neh-myahth"],
+["Yes, a little","wah shwighth"]],
+"g":["How to read the lessons","The words are in Tifinagh, from left to right, and underneath you can see how they sound. If you don't know the letters yet, start with the alphabet section. In the guide, th is the th in think; dh, the th in this; zh, the s in pleasure; kh, the ch in loch; gh, a French r; hh, a strong, breathy h; and ʿ, a squeeze in the throat. A double vowel is long."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","nesh","","n eh sh sh"],
+["you (to a man)/you","shekk","","sh eh k k"],
+["you (to a woman)/you","shem","","sh eh m m"],
+["he","net-tah","","n eh t t ah"],
+["she","net-tahth","","n eh t t ah th"],
+["we","ness-heen","","n eh sh sh ee n"]],
+"p":[
+["I am Riffian","nesh dh ah-ree-fee"],
+["You are Amazigh","shekk dh ah-mah-zeegh"],
+["She is Amazigh","net-tahth dh thah-mah-zeeghth"],
+["We are Amazigh","ness-heen dh ee-mah-zee-ghen"]],
+"g":["ⴷ: am, are, is","There is no need for a verb to be: you put ⴷ between the two words and it does for everyone. ⵏⴻⵛⵛ ⴷ ⴰⵔⵉⴼⵉ (nesh dh arifi) is word for word “I be Riffian”."]},
+
+{"n":"Name and language",
+"w":[
+["name","ee-sem","","ee s eh m"],
+["Riffian","ah-ree-fee","A woman is ⵜⴰⵔⵉⴼⴻⵛⵜ (tharifeshth) or ⵜⴰⵔⵉⴼⵉⵜ (tharifith).","ah r ee f ee"],
+["Amazigh/Berber","ah-mah-zeegh","The plural is ⵉⵎⴰⵣⵉⵖⴻⵏ (imazighen).","ah m ah z ee gh"],
+["Amazigh language/Berber","thah-mah-zeeghth","It is also an Amazigh woman.","th ah m ah z ee gh th"],
+["word/speech","ah-wahr","","ah w ah r"],
+["country/land","thah-mwahth","","th ah m m oo silent th"]],
+"p":[
+["What is your name?","mah-mesh dh ahsh kkah-ren"],
+["My name is Tom","nesh kkah-ren-ah-yee tom"],
+["Do you speak Amazigh?","mah theh-ssah-wah-redh thah-mah-zeeghth"],
+["I speak Spanish","sseew-regh thahs-pah-nyooth"]],
+"g":["What is your name","ⵇⵇⴰⵔⴻⵏ (qqaren) is “they say” or “they call”. The question is really “how do they call you?”, and you answer ⵇⵇⴰⵔⴻⵏ-ⴰⵢⵉ (qqaren-ayi), they call me. To a woman you say ⴰⵎ (am) instead of ⴰⵛ (ash). And ⵎⴰ (ma) at the start of a sentence turns it into a yes or no question."]},
+
+{"n":"The family",
+"w":[
+["father/my father/dad","bah-bah","","b ah b ah"],
+["mother/my mother/mum","yeh-mah","","y eh m m ah"],
+["brother/my brother","oo-mah","","oo m ah"],
+["sister/my sister","ooch-mah","","oo ch m ah"],
+["son/my son","mee","","m m ee"],
+["daughter/my daughter","yeh-jee","","y eh dy ee"]],
+"p":[
+["This is my father","wah dh bah-bah"],
+["This is my brother","wah dh oo-mah"],
+["This is my sister","thah dh ooch-mah"],
+["I have a brother","ghah-ee oo-mah"]],
+"g":["My father, my sister","Family words already contain “my”: ⴱⴰⴱⴰ (baba) is father and also my father. ⵡⴰ (wa) is this for a man and ⵜⴰ (tha), for a woman: in Riffian feminine words usually start with ⵜ."]},
+
+{"n":"People",
+"w":[
+["man/husband","AH-yahz","","ah silent y ah z"],
+["woman/wife","thahm-GHAHTH","","th ah m gh ah silent th"],
+["boy/child","ah-hen-zhyah","","ah hh eh n zh ee silent"],
+["girl","thah-hen-zhyahth","","th ah hh eh n zh ee silent th"],
+["friend","ah-med-doo-ker","","ah m eh d d oo k eh r"],
+["people","eew-dhahn","","ee w dh ah n"]],
+"p":[
+["Where is the boy?","mah-nee yeh-jah ooh-hen-zhyah"],
+["Who is in the house?","wee yeh-jahn dhee thahd-DAHTH"],
+["You are not our friend","shekk wah-jee dh ah-med-doo-ker-negh"]],
+"g":["Masculine and feminine","Masculine nouns usually start with ⴰ, and feminine ones have a ⵜ in front and another behind: ⴰⵃⴻⵏⵊⵉⵔ (ahhenzhia), boy; ⵜⴰⵃⴻⵏⵊⵉⵔⵜ (thahhenzhiath), girl. In some positions the first ⴰ turns into ⵓ, as in this example: ⵓⵃⴻⵏⵊⵉⵔ (uhhenzhia)."]},
+
+{"n":"Eating",
+"w":[
+["water","ah-mahn","It is a plural word.","ah m ah n"],
+["bread","ahgh-room","","ah gh r oo m"],
+["meat","eye-soom","","ah y s oo m"],
+["fish","ah-srem","","ah s r eh m"],
+["egg","thah-meh-jahch","The plural is ⵜⵉⵎⴻⴵⴰⵔⵉⵏ (thimejarin).","th ah m eh dy ah ch"],
+["tea","ah-thy","","ah th ah y"]],
+"p":[
+["Do you want water?","mah thekh-sedh ah-mahn"],
+["I drink water","seh-ssegh ah-mahn"],
+["We eat eggs","net-teth thee-meh-jah-reen"],
+["We have eaten meat","ness-hah eye-soom"]]},
+
+{"n":"More food and drink",
+"w":[
+["milk","ah-ghee","In some areas of the Rif it is buttermilk.","ah gh ee"],
+["coffee","rkeh-hwah","It is also a café.","r k eh h w ah"],
+["honey","thah-ment","","th ah m m eh n t"],
+["oil","zzeshth","","z z eh sh th"],
+["salt","thah-meh-jahhth","","th ah m eh dy ah hh th"]],
+"p":[
+["What do you want?","meen thekh-sedh"],
+["I want hot water","AH-zoogh ah-mahn eeh-mahn"],
+["I do not want to","wah AH-zoogh shah"],
+["I want to eat","khsegh ahdh sshegh"]],
+"g":["Saying no","To say no, put ⵡⴰⵔ (waa) before the verb and, often, ⵛⴰ (sha) after it: ⴰⵔⵣⵓⵖ (aazugh), I want; ⵡⴰⵔ ⴰⵔⵣⵓⵖ ⵛⴰ (waa aazugh sha), I don't want. Wanting is said with two verbs, ⵅⵙⴻⵖ (khsegh) and ⴰⵔⵣⵓⵖ (aazugh)."]},
+
+{"n":"The house",
+"w":[
+["house/home","thahd-DAHTH","","th ah d d ah silent th"],
+["door","thahw-wwahth","","th ah w w oo silent th"],
+["window","rkah-zee","","r k ah z ee"],
+["bed","kah-mah","","k ah m ah"],
+["chair","rkwah-see","","r k oo silent s ee"],
+["table","mee-ssah","","m ee s s ah"]],
+"p":[
+["Open the door","AH-zem thahw-wwahth"],
+["Close the door","kken thahw-wwahth"],
+["That house is big","thahd-DAHTH-nee them-GHAH"],
+["He is at home","kah-th dhee thahd-DAHTH"]]},
+
+{"n":"Animals",
+"w":[
+["dog","eye-dhee","","ah y dh ee"],
+["cat","moosh","","m oo sh sh"],
+["horse","yees","","y ee s"],
+["donkey","ah-ghyoor","","ah gh y oo r"],
+["cow","thah-foo-nahst","","th ah f oo n ah s t"],
+["bird","ahzh-dheedh","","ah zh dh ee dh"]],
+"p":[
+["He has a dog","ghah-s eye-dhee"],
+["My brother has a dog","oo-mah ghah-s eye-dhee"],
+["We have a white cat","ghah-negh moosh dh ah-shem-rahr"]],
+"g":["To have","There is no verb to have: you use ⵖⴰⵔ (ghaa), “at the place of”, with an ending: ⵖⴰⵔ-ⵉ (ghaa-i), I have; ⵖⴰⵔ-ⵙ (ghaa-s), he has; ⵖⴰⵔ-ⵏⴻⵖ (ghaa-negh), we have. And there is no word for a: ⵖⴰⵔ-ⵙ ⴰⵢⴷⵉ (ghaa-s aydhi), he has dog."]},
+
+{"n":"Places",
+"w":[
+["city","thahn-deent","","th ah n d ee n t"],
+["mountain","ah-DHRAH","","ah dh r ah silent"],
+["sea/beach","rebh-HAH","","r eh b hh ah silent"],
+["river","eegh-ZAH","","ee gh z ah silent"],
+["road/way","ah-breedh","","ah b r ee dh"],
+["market","ssook","","s s oo k"]],
+"p":[
+["Where is the road?","mah-nee yeh-lah oo-breedh"],
+["Where do you live?","mah-nee thzedd-ghedh"],
+["He lives in Tangier","net-tah ee-zed-degh dhee TAHN-zhah"],
+["He went to the river","ee-rooh ghah yegh-ZAH"]],
+"g":["In and towards","ⴷⵉ (dhi) is in. ⵖⴰⵔ (ghaa), which you know from “to have”, is also to or towards. After them the first letter of the noun changes: ⵉⵖⵣⴰⵔ (ighzaa), river, becomes ⵢⴻⵖⵣⴰⵔ (yeghzaa)."]},
+
+{"n":"The sky and the weather",
+"w":[
+["sun","thfooshth","","th f oo sh th"],
+["moon/month","ywah","","y oo silent"],
+["star","ee-three","","ee th r ee"],
+["rain","ahn-ZAH","","ah n z ah silent"],
+["snow","ahdh-fer","","ah dh f eh r"],
+["cold/cold wind","ah-seh-meedh","","ah s eh m m ee dh"]],
+"p":[
+["It is raining","eess-hahth ahn-ZAH"],
+["It is raining a lot","eess-hahth ahn-ZAH aht-tahs"],
+["It is very cold today","ah-seh-meedh aht-tahs ahss-ah"]],
+"g":["The rain strikes","To say it is raining, you say that the rain strikes: ⵉⵛⵛⴰⵜ ⴰⵏⵥⴰⵔ (isshath anzaa). ⴰⵟⵟⴰⵙ (attas), a lot, goes after."]},
+
+{"n":"Numbers 1 to 5",
+"w":[
+["one","eezh-zhen","","ee zh zh eh n"],
+["two","thnah-yen","","th n ah y eh n"],
+["three","thrah-thah","","th r ah th ah"],
+["four","ah-reh-bah","","ah r eh b ʿ ah"],
+["five","khem-sah","","kh eh m s ah"]],
+"p":[
+["I have one brother","ghah-ee eezh-zhen oo-mah"],
+["Once, please","eezh-zhen thwah-lah ah-fahk"],
+["All frogs have four legs","kkah ee-ZHAH-wahn ghah-sen ah-reh-bah ee-dhah-ren"]],
+"g":["Borrowed numbers","Only ⵉⵊⵊⴻⵏ (izhzhen), one, is an Amazigh number. From two on, Riffian uses the Arabic numbers, and the noun after them goes in the plural: ⴰⵔⴻⴱⵄⴰ ⵉⴹⴰⵔⴻⵏ (arebʿa idharen), four legs."]},
+
+{"n":"Numbers 6 to 10",
+"w":[
+["six","set-tah","","s eh t t ah"],
+["seven","seh-bah","","s eh b ʿ ah"],
+["eight","thmeh-nyah","","th m eh n y ah"],
+["nine","theh-sah","","th eh s ʿ ah"],
+["ten","eh-shrah","","ʿ eh sh r ah"],
+["hour/clock","thah-ssah-eth","","th ah s s ah ʿ eh th"]],
+"p":[
+["What time is it?","mesh-hahr thah-ssah-eth"],
+["I am twenty years old","ghah-ee ee-shreen ee-seg-gwoo-sah"],
+["How many days are there in a week?","shhahl n woo-ssahn yeh-lahn dhee see-mah-nah"]]},
+
+{"n":"The body",
+"w":[
+["head","ah-zeh-jeef","","ah z eh dy ee f"],
+["hand/arm","foos","","f oo s"],
+["eye","theett","The plural is ⵜⵉⵟⵟⴰⵡⵉⵏ (thittawin).","th ee t t"],
+["mouth","ah-keh-moom","","ah k eh m m oo m"],
+["ear","ah-mez-zoogh","","ah m eh z z oo gh"],
+["foot/leg","dhah","The plural is ⵉⴹⴰⵔⴻⵏ (idharen).","dh ah silent"]],
+"p":[
+["My belly hurts","ee-kess-ah-yee ah-ed-dees"],
+["She closed her eyes","thek-ken theet-tah-ween-nes"],
+["I have ears, you know?","ghah-ee ee-mez-zoo-ghen thess-nedh"]],
+"g":["My, your, his","The possessive goes after the noun: -ⵉⵏⵓ (-inu), my; -ⵏⵏⴻⴽ (-nnek), your, to a man; -ⵏⵏⴻⵎ (-nnem), your, to a woman; -ⵏⵏⴻⵙ (-nnes), his or her. Her eyes is ⵜⵉⵟⵟⴰⵡⵉⵏ-ⵏⵏⴻⵙ (thittawin-nnes)."]},
+
+{"n":"What things are like",
+"w":[
+["big","ah-mekk-rahn","","ah m eh k k r ah n"],
+["small/little/young","ah-mez-zyahn","","ah m eh z z y ah n"],
+["new","zhzhdheedh","","zh zh dh ee dh"],
+["old","ah-weh-SSAH","Of people.","ah w eh s s ah silent"],
+["is pretty/pretty/is good","yesh-nah","It is a verb. Feminine, ⵜⴻⵛⵏⴰ (theshna).","y eh sh n ah"],
+["ugly/bad","ah-ef-fahn","","ah ʿ eh f f ah n"]],
+"p":[
+["This one is pretty","wah yesh-nah"],
+["That house is big","thahd-DAHTH-nee dh thah-mekk-rahnt"],
+["I have a new car","ghah-ee eezh-zhen ttoo-moo-been dh zhzhdheedh"],
+["He has a small car","ghah-s ttoo-noo-beel dh ah-mez-zyahn"]],
+"g":["Adjectives agree","Just like nouns, adjectives become feminine with two ⵜ: ⴰⵎⴻⵇⵇⵔⴰⵏ (ameqqran), big; ⵜⴰⵎⴻⵇⵇⵔⴰⵏⵜ (thameqqrant), feminine. They often have the ⴷ of “to be” in front."]},
+
+{"n":"Colours",
+"w":[
+["white","ah-shem-rahr","","ah sh eh m r ah r"],
+["black","ah-BAH-shahn","","ah b ah silent sh ah n"],
+["red","ah-zeg-gwahgh","The small sign ⵯ adds a very short w to the g.","ah z eh g g w ah gh"],
+["blue/green","ah-zee-zah","It does for both colours.","ah z ee z ah"],
+["yellow/pale","ahw-rahgh","","ah w r ah gh"]],
+"p":[
+["The earth is red","shahr dh ah-zeg-gwahgh"],
+["My dog is white","eye-dhee-ee-noo dh ah-shem-rahr"],
+["He has a black jumper","ghah-s tree-KOO dh ah-BAH-shahn"]]},
+
+{"n":"Questions",
+"w":[
+["who","wee","","w ee"],
+["what","meen","","m ee n"],
+["where/where to","mah-nee","","m ah n ee"],
+["when","mer-mee","","m eh r m ee"],
+["how","mah-mesh","","m ah m eh sh"],
+["why","mah-yeh-mee","","m ah y eh m m ee"]],
+"p":[
+["Who has come?","wee dh yoo-seen"],
+["What are you doing?","meen tteg-gedh"],
+["Where are you?","mah-nee kah-shekk"],
+["Where are you going now?","mah-nee theg-goo-redh rekh-khoo"]]},
+
+{"n":"What I do and what I want",
+"w":[
+["I want/I love/I like","khsegh","","kh s eh gh"],
+["I know","ssnegh","","s s n eh gh"],
+["I eat","thet-tegh","","th eh t t eh gh"],
+["I drink","seh-ssegh","","s eh s s eh gh"],
+["I work","khedd-megh","","kh eh d d m eh gh"]],
+"p":[
+["I love you (to a woman)","khsegh-shem"],
+["I love my mother and my father","ttekh-segh yeh-mah dh bah-bah"],
+["Where do you work?","mah-nee thkhedd-medh"],
+["Do you like it?","mah theh-zheb-ahsh"]],
+"g":["I and you in the verb","The ending says who does the action. With I it is ⵖ: ⵅⴻⴷⴷⵎⴻⵖ (kheddmegh), I work. With you, ⵜ in front and ⴷ behind: ⵜⵅⴻⴷⴷⵎⴻⴷ (thkheddmedh), you work. That is why the pronoun is hardly ever needed."]},
+
+{"n":"Come, sit down, wait",
+"w":[
+["come","ahs-dh","","ah s - dh"],
+["sit down/stay","kkeem","","k k ee m"],
+["stop/stand up","bedd","","b eh d d"],
+["wait","rah-zhah","","r ah zh ah"],
+["take/bring","ah-wee","","ah w ee"],
+["speak/talk","ssee-wer","","s s ee w eh r"]],
+"p":[
+["Come to me","ahs-dh ghah-ee"],
+["Wait for us here","rah-zhah-ah-negh dhah"],
+["Stay with me","kkeem keedh-ee"],
+["Speak in Amazigh","ssee-wer s thmah-zeeghth"]]},
+
+{"n":"Today, yesterday, tomorrow",
+"w":[
+["today","ahss-ah","Literally “this day”. You can also say ⵏⵀⴰⵔ-ⴰ (nhaa-a).","ah s s - ah"],
+["yesterday","ee-dheh-nahdh","","ee dh eh n n ah dh"],
+["tomorrow","thee-wess-hah","","th ee w eh sh sh ah"],
+["now","rekh-khoo","","r eh kh kh oo"],
+["night","jee-reth","","dy ee r eh th"],
+["evening","thah-med-deeth","","th ah m eh d d ee th"]],
+"p":[
+["I came today","oo-seegh-dh ahss-ah"],
+["Today is Wednesday","nhah-ah dh RAH-beh"],
+["Tomorrow is Wednesday","thee-wess-hah dh RAH-beh"],
+["Now it is raining","eess-hahth ahn-ZAH rekh-khoo"]]},
+
+{"n":"Sorry, I don't understand",
+"w":[
+["understand/to understand","fhem","","f h eh m"],
+["know/to know","ssen","","s s eh n"],
+["a little","shwighth","","sh w ah y th"],
+["a lot/much/very","aht-tahs","","ah t t ah s"],
+["nothing","wah-loo","","w ah l oo"],
+["all right/OK","wahkh-khah","","w ah kh kh ah"]],
+"p":[
+["I do not know","wah ssee-negh"],
+["I do not understand","nesh wah feh-megh"],
+["Speak slowly, please","ssee-wer dhroos dhroos ah-fahk"],
+["Do you know English?","mah thess-nedh thah-gleen-zeeth"]],
+"g":["Little by little","Repeating a word gives it another shade: ⴷⵔⵓⵙ (dhrus) is little, and ⴷⵔⵓⵙ ⴷⵔⵓⵙ (dhrus dhrus), little by little, slowly."]},
+
+{"n":"Shopping and asking for help",
+"w":[
+["how much/how many","mesh-hahr","You also hear ⵛⵃⴰⵍ (shhhal).","m eh sh hh ah r"],
+["money","ttmeh-nyahth","","t t m eh n y ah th"],
+["coins/money","reh-froos","","r eh f r oo s"],
+["doctor","ahdh-beeb","","ah dh b ee b"],
+["medicine","ddwah","","d d w ah"],
+["hospital","sbee-TAH","","s b ee t ah silent"]],
+"p":[
+["How much is that?","s mesh-hahr weh-nee"],
+["Today I went to the doctor","ahss-ah rah-hegh ghah oodh-beeb"],
+["I got lost in New York","wed-dah-regh weh-breedh dhee nyoo york"]],
+"g":["Asking the price","ⵙ ⵎⴻⵛⵃⴰⵔ (s meshhhar) is “for how much”: the whole question is “for how much is that?”. ⵡⴻⵏⵏⵉ (wenni) is that."]},
+
+{"n":"The days of the week",
+"w":[
+["Monday","reth-nah-yen","","r eh th n ah y eh n"],
+["Tuesday","ttrah-thah","","t t r ah th ah"],
+["Wednesday","RAH-beh","","r ah silent b eh ʿ"],
+["Thursday","rekh-mees","","r eh kh m ee s"],
+["Friday","zhzheh-mah","The day of prayer at the mosque.","zh zh eh m ʿ ah"],
+["week","see-mah-nah","It comes from Spanish.","s ee m ah n ah"]],
+"p":[
+["Today is Monday","nhah-ah dh reth-nah-yen"],
+["Today is Tuesday","nhah-ah dh ttrah-thah"],
+["Today is Thursday","nhah-ah dh rekh-mees"],
+["Come on Monday","ahs-dh reth-nah-yen"]],
+"g":["Days with numbers inside","The names come from Arabic and count the days from Sunday. That is why they look like the numbers: ⵔⴻⵜⵏⴰⵢⴻⵏ (rethnayen) like ⵜⵏⴰⵢⴻⵏ (thnayen), two; ⵜⵜⵔⴰⵜⴰ (ttratha) like ⵜⵔⴰⵜⴰ (thratha), three; ⵔⴰⵔⴱⴻⵄ (raabeʿ) like ⴰⵔⴻⴱⵄⴰ (arebʿa), four, and ⵔⴻⵅⵎⵉⵙ (rekhmis) like ⵅⴻⵎⵙⴰ (khemsa), five."]},
+
+{"n":"The weekend",
+"w":[
+["Saturday","ssefth","","s s eh f th"],
+["Sunday","rhhedd","","r hh eh d d"],
+["day","nhah","ⵏⵀⴰⵔ-ⴰ (nhaa-a), this day, is today, just like ⴰⵙⵙ-ⴰ (ass-a).","n h ah silent"],
+["year","ah-seg-gwahs","","ah s eh g g w ah s"],
+["wedding","oo-RAH","","oo r ah silent"]],
+"p":[
+["Today is Friday","nhah-ah dh zhzheh-mah"],
+["Today is Saturday","nhah-ah dh ssefth"],
+["Today is Sunday","nhah-ah dh rhhedd"]]},
+
+{"n":"Going in, going out, coming back",
+"w":[
+["walk/go away","oo-ywah","","oo y oo silent"],
+["go","rahh","","r ah hh"],
+["come in","ah-dhef","","ah dh eh f"],
+["go out/to go out","ffegh","","f f eh gh"],
+["come back/return","dhwer","","dh w eh r"]],
+"p":[
+["Come to our house","ahs-dh ghah-negh"],
+["I went back home","dhew-regh ghah thahd-DAHTH"],
+["Bilal went to school","ee-rahh bee-lahl ghah lmeh-dhrah-sah"]],
+"g":["The order is the root","The shortest form of the verb is the order: ⴷⵡⴻⵔ (dhwer), come back. The others are made from it. With ⴻⵖ behind, it is I: ⴷⴻⵡⵔⴻⵖ (dhewregh), I went back. With ⵉ or ⵢ in front, he: ⵉⵔⴰⵃ (irahh), he went."]},
+
+{"n":"Work and papers",
+"w":[
+["work/the work","rkhedh-meth","","r kh eh dh m eh th"],
+["book","rkee-thahb","","r k ee th ah b"],
+["letter","thah-brahth","","th ah b r ah th"],
+["school","lmeh-dhrah-sah","","l m eh dh r ah s ah"],
+["write/to write","ah-ree","","ah r ee"],
+["finish/to finish","keh-mer","","k eh m m eh r"]],
+"p":[
+["I have finished my work","kem-regh rkhedh-meth-ee-noo"],
+["Have you finished the work?","mah thkem-redh rkhedh-meth"],
+["What work do you do?","meen theh-nah rkhedh-meth-nem"],
+["I am reading a letter","nesh kkah-regh thah-brahth"]],
+"g":["Mine, yours, his","The owner is stuck on behind: ⵔⵅⴻⴷⵎⴻⵜ-ⵉⵏⵓ (rkhedhmeth-inu), my work; ⵔⵅⴻⴷⵎⴻⵜ-ⵏⵏⴻⵎ (rkhedhmeth-nnem), your work, if you are speaking to a woman; to a man it would be ⵔⵅⴻⴷⵎⴻⵜ-ⵏⵏⴻⴽ (rkhedhmeth-nnek)."]},
+
+{"n":"Always, never, again",
+"w":[
+["always","reb-dhah","","r eh b dh ah"],
+["never","eh-MAHS","","ʿ eh m m ah silent s"],
+["sometimes","shah n mah-rrahth"],
+["early","zeesh","","z ee sh"],
+["again","ah-wedh","","ʿ ah w eh dh"],
+["all/everything","mah-rrah","","m ah r r ah"]],
+"p":[
+["It is raining again","eess-hahth ahn-ZAH ah-wedh"],
+["My mother gets up early","yeh-mah thett-nek-KAH zeesh"],
+["Tom is always waiting","tom reb-dhah yet-trah-zhah"]]},
+
+{"n":"Travelling",
+"w":[
+["car","ttoo-moo-been","","t t oo m oo b ee n"],
+["bus","ttoo-bees","The one between cities is ⵔⴽⴰⵔ (rkaa).","t t oo b ee s"],
+["train","mah-shee-nah","","m ah sh ee n ah"],
+["plane","ttee-yah-rah","","t t ee y ah r ah"],
+["ship","ah-ghah-rrah-boo","","ah gh ah r r ah b oo"],
+["small boat","floo-kah","","f l oo k ah"]],
+"p":[
+["I have no car","wah ghah-ee boo ttoo-moo-been"],
+["I can drive a car","ssnegh ahdh ndhegh ttoo-moo-been"],
+["I cannot drive a bus","wah zeh-mah-regh ahdh ndhegh ttoo-bees"],
+["This road is long","ah-breedh-ah dh ah-zeey-RAH"]],
+"g":["I haven't got","To say you don't have something, ⵡⴰⵔ (waa) goes in front and ⴱⵓ (bu), right before the thing: ⵡⴰⵔ ⵖⴰⵔ-ⵉ ⴱⵓ ⵟⵟⵓⵎⵓⴱⵉⵏ (waa ghaa-i bu ttumubin). And to know how or be able to do something, the second verb takes ⴰⴷ (adh): ⵙⵙⵏⴻⵖ ⴰⴷ ⵏⴷⵀⴻⵖ (ssnegh adh ndhegh), I can drive."]},
+
+{"n":"Clothes",
+"w":[
+["clothes","ah-rroodh","","ah r r oo dh"],
+["shirt","thahk-meezh-zhahth","","th ah k m ee zh zh ah th"],
+["trousers","SSAH-wahr","","s s ah silent w ah r"],
+["socks/sock","ttkah-shyah","","t t k ah sh ee silent"],
+["cap/hat","thshahss-heshth","","th sh ah sh sh eh sh th"],
+["wool","thah-dhoofth","","th ah dh oo f th"]],
+"p":[
+["I bought a woollen cap","sgheegh thshahss-heshth n thah-dhoofth"],
+["He has a woollen cap","ghah-s thshahss-heshth n thah-dhoofth"],
+["We took off our clothes","nek-kes ah-rroodh-negh"]],
+"g":["Of wool, of the house","ⵏ is “of”. It does for the material, ⵜⵛⴰⵛⵛⴻⵛⵜ ⵏ ⵜⴰⴹⵓⴼⵜ (thshassheshth n thadhufth), cap of wool, and also for the owner or the amount."]},
+
+{"n":"The seasons and the countryside",
+"w":[
+["spring","ahrr-bee","","ah r r b ee ʿ"],
+["summer","ah-neb-dhoo","It is also the summer harvest.","ah n eh b dh oo"],
+["autumn","reh-khreef","","r eh kh r ee f"],
+["winter","rmesh-thah","","r m eh sh th ah"],
+["tree","ssezh-ZHAHTH","","s s eh zh zh ah silent th"],
+["fig/figs","thah-ZAHTH","","th ah z ah silent th"]],
+"p":[
+["Summer is hot","ah-neb-dhoo yeh-mah"],
+["In Canada it is very cold","dhee kah-nah-dhah ah-seh-meedh aht-tahs"],
+["Yanni ate a lot of figs","yah-nee yess-hah aht-tahs n thah-ZAHTH"]]},
+
+{"n":"More family",
+"w":[
+["grandfather/my grandfather","zhed-dee","","zh eh d d ee"],
+["grandmother/my grandmother","hheh-nah","","hh eh n n ah"],
+["uncle/my uncle","zee-zee","The father's brother.","ʿ z ee z ee"],
+["children (one's own)/offspring","THAH-wah","","th ah silent w ah"],
+["family","fah-mee-lyah","","f ah m ee l y ah"]],
+"p":[
+["My grandfather has a dog","zhed-dee ghah-s eye-dhee"],
+["He has no children","wah-loo ghah-s THAH-wah"],
+["Taziri is my brother's daughter","thah-zee-ree dh yeh-jees n oo-mah"],
+["I know nothing about his family","wah ssee-negh shah kh fah-mee-lyah-nes"]],
+"g":["My grandfather, with no my","Family words already contain “my”: ⵊⴻⴷⴷⵉ (zheddi) is grandfather and also my grandfather, like ⴱⴰⴱⴰ (baba) and ⵢⴻⵎⵎⴰ (yemma). ⴼⴰⵎⵉⵍⵢⴰ (familya), which comes from Spanish, isn't like that: it needs -ⵏⵏⴻⵙ (-nnes) to say “his family”."]},
+
+{"n":"Expensive, cheap, full, empty",
+"w":[
+["is expensive/expensive","yegh-rah","","y eh gh r ah"],
+["is cheap/cheap","YAH-khes","","y ah silent kh eh s"],
+["is full/full","yess-hwah","","y eh sh sh oo silent"],
+["is empty/empty","yeh-khwah","","y eh kh w ah"],
+["is happy/happy","yeh-freh","","y eh f r eh hh"],
+["is tired/tired","yooh-her","","y oo hh eh r"]],
+"p":[
+["It is very expensive","yegh-rah aht-tahs"],
+["Meat is expensive","eye-soom yegh-rah"],
+["He is very happy","yeh-freh aht-tahs"],
+["The bus is full","yess-hwah rkah"]],
+"g":["Qualities that are verbs","Many qualities aren't adjectives but verbs: ⵢⴻⵖⵔⴰ (yeghra) is “it is expensive”, in a single word. That is why they take no ⴷ. The ⵢ at the start is “he” or “it”."]}],
+
+"alfabeto":{"texto":"Tifinagh is the script of the Amazigh people, heir to signs that were already carved in stone more than two thousand years ago. It is written from left to right and has no capitals. It is the script of all the lessons, so it is best to start here. Tap a letter to see its example.",
+"letras":[
+["","a","The a in father."],
+["","r","A light tap of the tongue, like the tt in American “butter”. It often falls silent before a consonant or at the end, and then it makes the vowel longer: there you will see “silent”."],
+["","s","The s in sun."],
+["","b","The b in bed."],
+["","h","The h in house."],
+["","n","The n in net."],
+["","l","The l in leaf."],
+["","i","The ee in see."],
+["","zh","The s in pleasure."],
+["","w","The w in we."],
+["","m","The m in man."],
+["","t, th","The t, or the th in think, which is the more usual one when it stands alone."],
+["yakh","kh","The ch in Scottish loch."],
+["","z","It buzzes, as in zoo."],
+["","g","The g in get, always."],
+["","f","The f in fun."],
+["","d, dh","The d, or the th in this."],
+["","hh","A strong h, as when you breathe on a mirror."],
+["","ʿ","A squeeze in the throat."],
+["","gh","The French r."],
+["","y","The y in yes."],
+["","u","The oo in moon."],
+["","e","A very short uh, almost silent."],
+["","sh","The sh in show."],
+["","k","The k in kit."],
+["","q","A k at the back of the throat."],
+["","deep r","A deeper r, with the tongue drawn back."],
+["","deep s","A deep s."],
+["","deep t","A deep t."],
+["","deep d","A deep d. On its own it nearly always sounds like dh."],
+["","deep z","A deep z."],
+["yaj","j","The j in jeans."],
+["","ch","The ch in church."]],
+"grupos":[
+"They are all circles. ⴰ is small and ⵔ, big. ⵙ has a dot; ⴱ, a line lying down, and ⵀ, a line standing up.",
+"Made of straight lines. ⵏ is a single stroke and ⵍ, two joined. ⵊ has stops at top and bottom, and ⵡ looks like a square u.",
+"With crosses. ⵣ is the symbol of the Amazigh people: it is in the centre of their flag.",
+"With legs and angles. ⴷ is an arrowhead; ⵄ looks down and ⵖ, up.",
+"ⵓ is two little circles and ⴻ, the same ones with a line between them. ⴽ and ⵇ look alike: ⵇ closes at the bottom.",
+"The first five are deep: you say them like r, s, t, d and z, but with your tongue drawn back. The last two, ⴵ, an hourglass, and ⵞ, a ⵛ with a cross inside, aren't in the official Moroccan alphabet; they are used here for two very Riffian sounds."],
+"ejemplos":["water","man","six","road","yes","I","no","star","one","who","cat","sun","five","oil","English","hand","house","boy","ten","bread","moon","brother","name","you (to a woman)","you (to a man)","bed","go","to be pretty","Tangier","bird","rain","daughter","sister"],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Afroasiatic",
+"Berber",
+"Northern Berber",
+"Zenati"
+],
+"hablantes": "About 1.2 million in Morocco",
+"detalle": "In the Moroccan census of 2024 it is used by 3.2% of the population; the number is our own calculation from that percentage. It is also spoken in Melilla and among Riffian emigrants in Europe, whom that census does not count.",
+"historia": [
+"It is one of the Amazigh or Berber languages, which were already spoken in North Africa before Latin and Arabic arrived. It has been handed down above all by word of mouth.",
+"Between 1921 and 1926 the Rif was an independent republic, led by Abd el-Krim, which stood up to Spain and France.",
+"In 2003 Morocco chose the Tifinagh alphabet for writing Amazigh, and since the Constitution of 2011 Amazigh has been an official language alongside Arabic."
+],
+"fuentes": [
+[
+"Le Desk: datos del censo de 2024",
+"https://ledesk.ma/datadesk/capital-humain-logements-etablissements-economiques-les-principales-donnees-du-rgph-2024/"
+],
+[
+"Wikipedia: Tarifit",
+"https://en.wikipedia.org/wiki/Tarifit"
+],
+[
+"Wikipedia: Republic of the Rif",
+"https://en.wikipedia.org/wiki/Republic_of_the_Rif"
+],
+[
+"Le Desk: figures from the 2024 census (in French)",
+"https://ledesk.ma/datadesk/capital-humain-logements-etablissements-economiques-les-principales-donnees-du-rgph-2024/"
+]
+]
+},
+
+"arte":"An Amazigh rug of diamonds and triangles with the letter yaz in the centre, and the greeting azul, hello, in Tifinagh and in Latin letters",
+
+"creditos":"# Sources of the Riffian course\n\nVariety: the Riffian of the Nador area, in the Latin spelling used by linguists (that of Wiktionary).\n\nWords: checked against Maarten Kossmann's vocabulary, [Tarifiyt Berber vocabulary](https://wold.clld.org/vocabulary/6), in the World Loanword Database ([CC BY 3.0 DE](https://creativecommons.org/licenses/by/3.0/de/)), and [Wiktionary](https://en.wiktionary.org/wiki/Category:Tarifit_lemmas) (CC BY-SA 4.0). Only on Tatoeba: ɛafak, tanemmirt, mliḥ, cwayt, waxxa and xeddmeɣ. The approximate pronunciation follows Kossmann's phonetics.\n\nSentences: from - [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). We cannot tell whether all its authors are native speakers. and from the examples in Wiktionary. **The authors write in different spellings and dialects, so they have been made uniform**: the original sentence is always given in square brackets. The lessons are in Tifinagh; here each sentence is followed by its form in Latin letters. They have been put into Tifinagh by rule, following the tables on [Wikipedia](https://en.wikipedia.org/wiki/Berber_Latin_alphabet) (CC BY-SA 4.0), with ⵔ for ř, ⴵ for ǧ, ⵞ for č and ⵯ for ʷ. The translations, the notes and the grammar were written for the course.\n\nAmazigh flag, rug and borders: drawn for the app.\n=etiquetas\n\n## Hello and thank you\n- ⴰⵣⵓⵍ, ⵎⴰⵎⴻⵛ ⵜⴻⴵⵉⴷ? · Azul, mamec teǧid? (Tatoeba [5868024](https://tatoeba.org/en/sentences/show/5868024), Amgaray) [Azul! Mamec tejjid?]\n- ⵡⴰⵅⵅⴰ, ⵜⴰⵏⴻⵎⵎⵉⵔⵜ · Waxxa, tanemmirt (Tatoeba [13523488](https://tatoeba.org/en/sentences/show/13523488), Abdaresrif) [Waxxa, tanemmirt.]\n- ⵡⴰⵀ, ⵛⵡⴰⵢⵜ · Wah, cwayt (Tatoeba [4743159](https://tatoeba.org/en/sentences/show/4743159), doemaar14) [Wa, cwayt.]\n\n## I, you, he, she\n- ⵏⴻⵛⵛ ⴷ ⴰⵔⵉⴼⵉ · Necc d arifi (Tatoeba [13779444](https://tatoeba.org/en/sentences/show/13779444), Rifabdares) [Necc ḏ arifi.]\n- ⵛⴻⴽⴽ ⴷ ⴰⵎⴰⵣⵉⵖ · Cekk d amaziɣ (Tatoeba [13821532](https://tatoeba.org/en/sentences/show/13821532), Rifabdares) [Cekk ḏ amaziɣ.]\n- ⵏⴻⵜⵜⴰⵜ ⴷ ⵜⴰⵎⴰⵣⵉⵖⵜ · Nettat d tamaziɣt (Tatoeba [13821528](https://tatoeba.org/en/sentences/show/13821528), Rifabdares) [Nettaṯ ḏ tamaziɣṯ.]\n- ⵏⴻⵛⵛⵉⵏ ⴷ ⵉⵎⴰⵣⵉⵖⴻⵏ · Neccin d imaziɣen (Tatoeba [13821537](https://tatoeba.org/en/sentences/show/13821537), Rifabdares) [Neccin ḏ imaziɣen.]\n\n## Name and language\n- ⵎⴰⵎⴻⵛ ⴷ ⴰⵛ ⵇⵇⴰⵔⴻⵏ? · Mamec d ac qqaren? (Tatoeba [12535687](https://tatoeba.org/en/sentences/show/12535687), Tamazirifyt) [Mamec d-ac qqaren]\n- ⵏⴻⵛⵛ ⵇⵇⴰⵔⴻⵏ-ⴰⵢⵉ ⵜⵓⵎ · Necc qqaren-ayi Tom (Tatoeba [4743160](https://tatoeba.org/en/sentences/show/4743160), doemaar14) [Necc kkaren ayi Tom.]\n- ⵎⴰ ⵜⴻⵙⵙⴰⵡⴰⵔⴻⴷ ⵜⴰⵎⴰⵣⵉⵖⵜ? · Ma tessawařed tamaziɣt? (Tatoeba [13537694](https://tatoeba.org/en/sentences/show/13537694), Amazighnarif) [Ma ṯessawareḏ ṯamaziɣṯ.]\n- ⵙⵙⵉⵡⵔⴻⵖ ⵜⴰⵙⵒⴰⵏⵢⵓⵜ · Ssiwřeɣ taspanyut (Tatoeba [8461139](https://tatoeba.org/en/sentences/show/8461139), doemaar14) [Ssiwřeɣ Taspanyut.]\n\n## The family\n- ⵡⴰ ⴷ ⴱⴰⴱⴰ · Wa d baba (Tatoeba [13534154](https://tatoeba.org/en/sentences/show/13534154), Amazighnarif) [Wa ḏ baba.]\n- ⵡⴰ ⴷ ⵓⵎⴰ · Wa d uma (Tatoeba [13513137](https://tatoeba.org/en/sentences/show/13513137), Amazighnarif) [Wa ḏ uma.]\n- ⵜⴰ ⴷ ⵓⵞⵎⴰ · Ta d učma (Tatoeba [13513139](https://tatoeba.org/en/sentences/show/13513139), Amazighnarif) [Ṯa ḏ utcma.]\n- ⵖⴰⵔ-ⵉ ⵓⵎⴰ · Ɣar-i uma (Tatoeba [13515250](https://tatoeba.org/en/sentences/show/13515250), Amazighnarif) [Ɣari uma.]\n\n## People\n- ⵎⴰⵏⵉ ⵢⴻⴵⴰ ⵓⵃⴻⵏⵊⵉⵔ? · Mani yeǧa uḥenjir? (Tatoeba [13517092](https://tatoeba.org/en/sentences/show/13517092), Abdaresrif) [Mani yeǧa uḥanjir]\n- ⵡⵉ ⵢⴻⴵⴰⵏ ⴷⵉ ⵜⴰⴷⴷⴰⵔⵜ? · Wi yeǧan di taddart? (Tatoeba [13517112](https://tatoeba.org/en/sentences/show/13517112), Abdaresrif) [Wi yeǧan gi taddart?]\n- ⵛⴻⴽⴽ ⵡⴰⴵⵉ ⴷ ⴰⵎⴻⴷⴷⵓⴽⴻⵔ-ⵏⵏⴻⵖ · Cekk waǧi d ameddukeř-nneɣ (Tatoeba [13517065](https://tatoeba.org/en/sentences/show/13517065), Abdaresrif) [Cek waǧi d-ameddukkeř-neɣ]\n\n## Eating\n- ⵎⴰ ⵜⴻⵅⵙⴻⴷ ⴰⵎⴰⵏ? · Ma texsed aman? (Tatoeba [13506772](https://tatoeba.org/en/sentences/show/13506772), Amazighnarif) [Ma ṯexseḏ aman?]\n- ⵙⴻⵙⵙⴻⵖ ⴰⵎⴰⵏ · Sesseɣ aman (Tatoeba [13519684](https://tatoeba.org/en/sentences/show/13519684), Amazighnarif) [Sesseɣ aman.]\n- ⵏⴻⵜⵜⴻⵜ ⵜⵉⵎⴻⴵⴰⵔⵉⵏ · Nettet timeǧařin (Tatoeba [8454047](https://tatoeba.org/en/sentences/show/8454047), doemaar14) [Nettet timeǧařin.]\n- ⵏⴻⵛⵛⴰ ⴰⵢⵙⵓⵎ · Necca aysum (Tatoeba [13772253](https://tatoeba.org/en/sentences/show/13772253), Rifabdares) [Necca aysum.]\n\n## More food and drink\n- ⵎⵉⵏ ⵜⴻⵅⵙⴻⴷ? · Min texsed? (Tatoeba [13835446](https://tatoeba.org/en/sentences/show/13835446), Rifabdares) [Min ṯexseḏ?]\n- ⴰⵔⵣⵓⵖ ⴰⵎⴰⵏ ⵉⵃⵎⴰⵏ · Arzuɣ aman iḥman (Tatoeba [4732134](https://tatoeba.org/en/sentences/show/4732134), doemaar14) [Arzuɣ aman iḥman.]\n- ⵡⴰⵔ ⴰⵔⵣⵓⵖ ⵛⴰ · War arzuɣ ca (Tatoeba [4736804](https://tatoeba.org/en/sentences/show/4736804), doemaar14) [War arzuɣ ca.]\n- ⵅⵙⴻⵖ ⴰⴷ ⵛⵛⴻⵖ · Xseɣ ad cceɣ (Tatoeba [13451417](https://tatoeba.org/en/sentences/show/13451417), Amazighnarif) [Xseɣ aḏ cceɣ.]\n\n## The house\n- ⴰⵔⵥⴻⵎ ⵜⴰⵡⵡⵓⵔⵜ · Arẓem tawwurt (Tatoeba [13517719](https://tatoeba.org/en/sentences/show/13517719), Amazighnarif) [Arẓem ṯawwarṯ.]\n- ⵇⵇⴻⵏ ⵜⴰⵡⵡⵓⵔⵜ · Qqen tawwurt (Tatoeba [13517546](https://tatoeba.org/en/sentences/show/13517546), Amazighnarif) [Qqen ṯawwarṯ.]\n- ⵜⴰⴷⴷⴰⵔⵜ-ⵏⵏⵉ ⵜⴻⵎⵖⴰⵔ · Taddart-nni temɣar (Tatoeba [8447416](https://tatoeba.org/en/sentences/show/8447416), doemaar14) [Taddart nni temɣar.]\n- ⵇⴰ-ⵜ ⴷⵉ ⵜⴰⴷⴷⴰⵔⵜ · Qa-t di taddart (Tatoeba [13833242](https://tatoeba.org/en/sentences/show/13833242), Rifabdares) [Qa-t di taddart.]\n\n## Animals\n- ⵖⴰⵔ-ⵙ ⴰⵢⴷⵉ · Ɣar-s aydi (Tatoeba [13517756](https://tatoeba.org/en/sentences/show/13517756), Amazighnarif) [Ɣares ayḏi.]\n- ⵓⵎⴰ ⵖⴰⵔ-ⵙ ⴰⵢⴷⵉ · Uma ɣar-s aydi (Tatoeba [13829567](https://tatoeba.org/en/sentences/show/13829567), Rifabdares) [Uma ɣer-s aydi.]\n- ⵖⴰⵔ-ⵏⴻⵖ ⵎⵓⵛⵛ ⴷ ⴰⵛⴻⵎⵔⴰⵔ · Ɣar-neɣ mucc d acemřař (Tatoeba [13518107](https://tatoeba.org/en/sentences/show/13518107), Abdaresrif) [Ɣer-neɣ mucc d-acmřař.]\n\n## Places\n- ⵎⴰⵏⵉ ⵢⴻⵍⵍⴰ ⵓⴱⵔⵉⴷ? · Mani yella ubrid? (Tatoeba [13825074](https://tatoeba.org/en/sentences/show/13825074), Rifabdares) [Mani yella ubrid.]\n- ⵎⴰⵏⵉ ⵜⵣⴻⴷⴷⵖⴻⴷ? · Mani tzeddɣed? (Tatoeba [13507377](https://tatoeba.org/en/sentences/show/13507377), Amazighnarif) [Mani ṯzeddɣeḏ?]\n- ⵏⴻⵜⵜⴰ ⵉⵣⴻⴷⴷⴻⵖ ⴷⵉ ⵟⴰⵏⵊⴰ · Netta izeddeɣ di Ṭanja (Tatoeba [13537624](https://tatoeba.org/en/sentences/show/13537624), Abdaresrif) [Netta izeddeɣ di Ṭanja.]\n- ⵉⵔⵓⵃ ⵖⴰⵔ ⵢⴻⵖⵣⴰⵔ · Iruḥ ɣar yeɣzar (Wiktionary)\n\n## The sky and the weather\n- ⵉⵛⵛⴰⵜ ⴰⵏⵥⴰⵔ · Iccat anẓar (Tatoeba [8449708](https://tatoeba.org/en/sentences/show/8449708), doemaar14) [Iccat anẓar.]\n- ⵉⵛⵛⴰⵜ ⴰⵏⵥⴰⵔ ⴰⵟⵟⴰⵙ · Iccat anẓar aṭṭas (Tatoeba [8449717](https://tatoeba.org/en/sentences/show/8449717), doemaar14) [Iccat anẓar aṭṭas.]\n- ⴰⵙⴻⵎⵎⵉⴹ ⴰⵟⵟⴰⵙ ⴰⵙⵙ-ⴰ · Asemmiḍ aṭṭas ass-a (Tatoeba [13784123](https://tatoeba.org/en/sentences/show/13784123), Rifabdares) [Asemmiḍ aṭṭas ass-a.]\n\n## Numbers 1 to 5\n- ⵖⴰⵔ-ⵉ ⵉⵊⵊⴻⵏ ⵓⵎⴰ · Ɣar-i ijjen uma (Tatoeba [13879397](https://tatoeba.org/en/sentences/show/13879397), Rifabdares) [Ɣer-i ijjen uma.]\n- ⵉⵊⵊⴻⵏ ⵜⵡⴰⵍⴰ ⵄⴰⴼⴰⴽ · Ijjen twala ɛafak (Tatoeba [13522084](https://tatoeba.org/en/sentences/show/13522084), Abdaresrif) [Ijjen twala ɛafak.]\n- ⵇⵇⴰⵄ ⵉⵊⴰⵔⵡⴰⵏ ⵖⴰⵔ-ⵙⴻⵏ ⴰⵔⴻⴱⵄⴰ ⵉⴹⴰⵔⴻⵏ · Qqaɛ ijarwan ɣar-sen arebɛa iḍaren (Tatoeba [13517742](https://tatoeba.org/en/sentences/show/13517742), Amazighnarif) [Qqaɛ ijarwan ɣarsen arebɛa iḍaṛen.]\n\n## Numbers 6 to 10\n- ⵎⴻⵛⵃⴰⵔ ⵜⴰⵙⵙⴰⵄⴻⵜ? · Mecḥař tassaɛet? (Tatoeba [13524537](https://tatoeba.org/en/sentences/show/13524537), Amazighnarif) [Mcḥar tassaɛet?]\n- ⵖⴰⵔ-ⵉ ⵄⵉⵛⵔⵉⵏ ⵉⵙⴻⴳⴳⵯⵓⵙⴰ · Ɣar-i ɛicrin iseggʷusa (Tatoeba [13515272](https://tatoeba.org/en/sentences/show/13515272), Amazighnarif) [Ɣari ɛicrin iseggʷusa.]\n- ⵛⵃⴰⵍ ⵏ ⵡⵓⵙⵙⴰⵏ ⵢⴻⵍⵍⴰⵏ ⴷⵉ ⵙⵉⵎⴰⵏⴰ? · Cḥal n wussan yellan di simana? (Tatoeba [13541710](https://tatoeba.org/en/sentences/show/13541710), Abdaresrif) [Cḥal n ussan yellan di simana?]\n\n## The body\n- ⵉⵇⴻⵚⵚ-ⴰⵢⵉ ⴰⵄⴻⴷⴷⵉⵙ · Iqeṣṣ-ayi aɛeddis (Tatoeba [8447393](https://tatoeba.org/en/sentences/show/8447393), doemaar14) [Iqeṣṣ ayi aɛeddis.]\n- ⵜⴻⵇⵇⴻⵏ ⵜⵉⵟⵟⴰⵡⵉⵏ-ⵏⵏⴻⵙ · Teqqen tiṭṭawin-nnes (Tatoeba [13527537](https://tatoeba.org/en/sentences/show/13527537), Amazighnarif) [Ṯeqqen ṯiṭṭawin nnes.]\n- ⵖⴰⵔ-ⵉ ⵉⵎⴻⵥⵥⵓⵖⴻⵏ, ⵜⴻⵙⵙⵏⴻⴷ · Ɣar-i imeẓẓuɣen, tessned (Tatoeba [13527536](https://tatoeba.org/en/sentences/show/13527536), Amazighnarif) [Ɣari imẓẓuɣen, ṯessneḏ.]\n\n## What things are like\n- ⵡⴰ ⵢⴻⵛⵏⴰ · Wa yecna (Tatoeba [13517101](https://tatoeba.org/en/sentences/show/13517101), Abdaresrif) [Wa Yecna, ula d-win yecna]\n- ⵜⴰⴷⴷⴰⵔⵜ-ⵏⵏⵉ ⴷ ⵜⴰⵎⴻⵇⵇⵔⴰⵏⵜ · Taddart-nni d tameqqrant (Tatoeba [8447430](https://tatoeba.org/en/sentences/show/8447430), doemaar14) [Taddart nni d tameqqrant.]\n- ⵖⴰⵔ-ⵉ ⵉⵊⵊⴻⵏ ⵟⵟⵓⵎⵓⴱⵉⵏ ⴷ ⵊⵊⴷⵉⴷ · Ɣar-i ijjen ṭṭumubin d jjdid (Wiktionary)\n- ⵖⴰⵔ-ⵙ ⵟⵟⵓⵏⵓⴱⵉⵍ ⴷ ⴰⵎⴻⵥⵥⵢⴰⵏ · Ɣar-s ṭṭunubil d ameẓẓyan (Wiktionary)\n\n## Colours\n- ⵛⴰⵔ ⴷ ⴰⵣⴻⴳⴳⵯⴰⵖ · Cař d azeggʷaɣ (Wiktionary)\n- ⴰⵢⴷⵉ-ⵉⵏⵓ ⴷ ⴰⵛⴻⵎⵔⴰⵔ · Aydi-inu d acemřař (Tatoeba [13884012](https://tatoeba.org/en/sentences/show/13884012), Rifabdares) [Aydi-inu d acemlal.]\n- ⵖⴰⵔ-ⵙ ⵜⵔⵉⴽⵓ ⴷ ⴰⴱⴰⵔⵛⴰⵏ · Ɣar-s triku d abarcan (Tatoeba [13518133](https://tatoeba.org/en/sentences/show/13518133), Abdaresrif) [Ɣer-s triku d-abarcan.]\n\n## Questions\n- ⵡⵉ ⴷ ⵢⵓⵙⵉⵏ? · Wi d yusin? (Tatoeba [13506746](https://tatoeba.org/en/sentences/show/13506746), Amazighnarif) [Wi d yussin?]\n- ⵎⵉⵏ ⵜⵜⴻⴳⴳⴻⴷ? · Min ttegged? (Tatoeba [13451418](https://tatoeba.org/en/sentences/show/13451418), Amazighnarif) [Min ttegged?]\n- ⵎⴰⵏⵉ ⵇⴰ-ⵛⴻⴽⴽ? · Mani qa-cekk? (Tatoeba [13823322](https://tatoeba.org/en/sentences/show/13823322), Rifabdares) [Mani qa-cek?]\n- ⵎⴰⵏⵉ ⵜⴻⴳⴳⵓⵔⴻⴷ ⵔⴻⵅⵅⵓ? · Mani teggured řexxu? (Tatoeba [12557461](https://tatoeba.org/en/sentences/show/12557461), Tamazirifyt) [Mani teggurd řexxu?]\n\n## What I do and what I want\n- ⵅⵙⴻⵖ-ⵛⴻⵎⵎ · Xseɣ-cemm (Tatoeba [12554204](https://tatoeba.org/en/sentences/show/12554204), ZakariaHard) [Xseɣ cem!]\n- ⵜⵜⴻⵅⵙⴻⵖ ⵢⴻⵎⵎⴰ ⴷ ⴱⴰⴱⴰ · Ttexseɣ yemma d baba (Tatoeba [13515263](https://tatoeba.org/en/sentences/show/13515263), Amazighnarif) [Ttexseɣ imma ḏ baba.]\n- ⵎⴰⵏⵉ ⵜⵅⴻⴷⴷⵎⴻⴷ? · Mani txeddmed? (Tatoeba [13537709](https://tatoeba.org/en/sentences/show/13537709), Amazighnarif) [Mani ṯxeddmeḏ?]\n- ⵎⴰ ⵜⴻⵄⵊⴻⴱ-ⴰⵛ? · Ma teɛjeb-ac? (Tatoeba [8450617](https://tatoeba.org/en/sentences/show/8450617), doemaar14) [Teɛjeb ac?]\n\n## Come, sit down, wait\n- ⴰⵙ-ⴷ ⵖⴰⵔ-ⵉ · As-d ɣar-i (Tatoeba [12549581](https://tatoeba.org/en/sentences/show/12549581), Tamazirifyt) [As-dd ɣar-i]\n- ⵔⴰⵊⴰ-ⴰⵏⴻⵖ ⴷⴰ · Raja-aneɣ da (Tatoeba [13523904](https://tatoeba.org/en/sentences/show/13523904), Amazighnarif) [Raja aneɣ da!]\n- ⵇⵇⵉⵎ ⴽⵉⴷ-ⵉ · Qqim kid-i (Tatoeba [12553042](https://tatoeba.org/en/sentences/show/12553042), Tamazirifyt) [qqim kid-i]\n- ⵙⵙⵉⵡⴻⵔ ⵙ ⵜⵎⴰⵣⵉⵖⵜ · Ssiweř s tmaziɣt (Tatoeba [13510329](https://tatoeba.org/en/sentences/show/13510329), Amazighnarif) [Ssiwel s tmaziɣt.]\n\n## Today, yesterday, tomorrow\n- ⵓⵙⵉⵖ-ⴷ ⴰⵙⵙ-ⴰ · Usiɣ-d ass-a (Tatoeba [11827589](https://tatoeba.org/en/sentences/show/11827589), Amzir) [Usiɣ-dd ass-a.]\n- ⵏⵀⴰⵔ-ⴰ ⴷ ⵔⴰⵔⴱⴻⵄ · Nhar-a d řarbeɛ (Wiktionary)\n- ⵜⵉⵡⴻⵛⵛⴰ ⴷ ⵔⴰⵔⴱⴻⵄ · Tiwecca d řarbeɛ (Tatoeba [13528199](https://tatoeba.org/en/sentences/show/13528199), Abdaresrif) [Tiwecca d-řarbeɛ.]\n- ⵉⵛⵛⴰⵜ ⴰⵏⵥⴰⵔ ⵔⴻⵅⵅⵓ · Iccat anẓar řexxu (Tatoeba [8449727](https://tatoeba.org/en/sentences/show/8449727), doemaar14) [Iccat anẓar řexxu.]\n\n## Sorry, I don't understand\n- ⵡⴰⵔ ⵙⵙⵉⵏⴻⵖ · War ssineɣ (Tatoeba [11827472](https://tatoeba.org/en/sentences/show/11827472), Amzir) [Ur ssineɣ.]\n- ⵏⴻⵛⵛ ⵡⴰⵔ ⴼⴻⵀⵎⴻⵖ · Necc war fehmeɣ (Tatoeba [13768839](https://tatoeba.org/en/sentences/show/13768839), Rifabdares) [Necc war fehmeɣ.]\n- ⵙⵙⵉⵡⴻⵔ ⴷⵔⵓⵙ ⴷⵔⵓⵙ, ⵄⴰⴼⴰⴽ · Ssiweř drus drus, ɛafak (Tatoeba [12535882](https://tatoeba.org/en/sentences/show/12535882), Tamazirifyt) [Siweř drus drus, ɛafak]\n- ⵎⴰ ⵜⴻⵙⵙⵏⴻⴷ ⵜⴰⴳⵍⵉⵏⵣⵉⵜ? · Ma tessned taglinzit? (Tatoeba [13506717](https://tatoeba.org/en/sentences/show/13506717), Amazighnarif) [Ma ṯessneḏ ṯaglinziṯ?]\n\n## Shopping and asking for help\n- ⵙ ⵎⴻⵛⵃⴰⵔ ⵡⴻⵏⵏⵉ? · S mecḥař wenni? (Tatoeba [12535897](https://tatoeba.org/en/sentences/show/12535897), Tamazirifyt) [S-mecḥař weni?]\n- ⴰⵙⵙ-ⴰ ⵔⴰⵃⴻⵖ ⵖⴰⵔ ⵓⴹⴱⵉⴱ · Ass-a raḥeɣ ɣar uḍbib (Tatoeba [13522720](https://tatoeba.org/en/sentences/show/13522720), Amazighnarif) [Assa, ṛaḥeɣ ɣer uḍbib.]\n- ⵡⴻⴷⴷⴰⵔⴻⵖ ⵡⴻⴱⵔⵉⴷ ⴷⵉ ⵏⵢⵓ ⵢⵓⵔⴽ · Weddareɣ webrid di New York (Tatoeba [8447489](https://tatoeba.org/en/sentences/show/8447489), doemaar14) [Weddareɣ webrid di New York.]\n\n## The days of the week\n- ⵏⵀⴰⵔ-ⴰ ⴷ ⵔⴻⵜⵏⴰⵢⴻⵏ · Nhar-a d řetnayen (Wiktionary)\n- ⵏⵀⴰⵔ-ⴰ ⴷ ⵜⵜⵔⴰⵜⴰ · Nhar-a d ttřata (Wiktionary)\n- ⵏⵀⴰⵔ-ⴰ ⴷ ⵔⴻⵅⵎⵉⵙ · Nhar-a d řexmis (Wiktionary)\n- ⴰⵙ-ⴷ ⵔⴻⵜⵏⴰⵢⴻⵏ · As-d řetnayen (Tatoeba [13520170](https://tatoeba.org/en/sentences/show/13520170), Amazighnarif) [As d retnayen.]\n\n## The weekend\n- ⵏⵀⴰⵔ-ⴰ ⴷ ⵊⵊⴻⵎⵄⴰ · Nhar-a d jjemɛa (Wiktionary)\n- ⵏⵀⴰⵔ-ⴰ ⴷ ⵙⵙⴻⴼⵜ · Nhar-a d sseft (Wiktionary)\n- ⵏⵀⴰⵔ-ⴰ ⴷ ⵔⵃⴻⴷⴷ · Nhar-a d řḥedd (Wiktionary)\n\n## Going in, going out, coming back\n- ⴰⵙ-ⴷ ⵖⴰⵔ-ⵏⴻⵖ · As-d ɣar-neɣ (Tatoeba [12549583](https://tatoeba.org/en/sentences/show/12549583), Tamazirifyt) [As-dd ɣar-neɣ]\n- ⴷⴻⵡⵔⴻⵖ ⵖⴰⵔ ⵜⴰⴷⴷⴰⵔⵜ · Dewřeɣ ɣar taddart (Tatoeba [13825483](https://tatoeba.org/en/sentences/show/13825483), Rifabdares) [Dewleɣ ar taddart.]\n- ⵉⵔⴰⵃ ⴱⵉⵍⴰⵍ ⵖⴰⵔ ⵍⵎⴻⴷⵔⴰⵙⴰ · Iraḥ Bilal ɣar lmedrasa (Tatoeba [13517095](https://tatoeba.org/en/sentences/show/13517095), Abdaresrif) [Iraḥ Bilal ɣer lmdrasa]\n\n## Work and papers\n- ⴽⴻⵎⵎⵔⴻⵖ ⵔⵅⴻⴷⵎⴻⵜ-ⵉⵏⵓ · Kemmřeɣ řxedmet-inu (Tatoeba [13537715](https://tatoeba.org/en/sentences/show/13537715), Amazighnarif) [Kemreɣ rxedmet inu.]\n- ⵎⴰ ⵜⴽⴻⵎⵎⵔⴻⴷ ⵔⵅⴻⴷⵎⴻⵜ? · Ma tkemmřed řxedmet? (Tatoeba [13537714](https://tatoeba.org/en/sentences/show/13537714), Amazighnarif) [Ma tkemred rxedmet?]\n- ⵎⵉⵏ ⵜⴻⵄⵏⴰ ⵔⵅⴻⴷⵎⴻⵜ-ⵏⵏⴻⵎ? · Min teɛna řxedmet-nnem? (Tatoeba [13537711](https://tatoeba.org/en/sentences/show/13537711), Amazighnarif) [Min teɛna rxedmet nnem?]\n- ⵏⴻⵛⵛ ⵇⵇⴰⵔⴻⵖ ⵜⴰⴱⵔⴰⵜ · Necc qqareɣ tabrat (Tatoeba [13770977](https://tatoeba.org/en/sentences/show/13770977), Rifabdares) [Necc qqariɣ tabrat.]\n\n## Always, never, again\n- ⵉⵛⵛⴰⵜ ⴰⵏⵥⴰⵔ ⵄⴰⵡⴻⴷ · Iccat anẓar ɛawed (Tatoeba [8449713](https://tatoeba.org/en/sentences/show/8449713), doemaar14) [Iccat anẓar ɛawed.]\n- ⵢⴻⵎⵎⴰ ⵜⴻⵜⵜⵏⴻⴽⴽⴰⵔ ⵣⵉⵛ · Yemma tettnekkar zic (Tatoeba [13525568](https://tatoeba.org/en/sentences/show/13525568), Amazighnarif) [Imma tettnekkar zik.]\n- ⵜⵓⵎ ⵔⴻⴱⴷⴰ ⵢⴻⵜⵜⵔⴰⵊⴰ · Tom řebda yettraja (Tatoeba [13523462](https://tatoeba.org/en/sentences/show/13523462), Abdaresrif) [Tom lebda yetarja.]\n\n## Travelling\n- ⵡⴰⵔ ⵖⴰⵔ-ⵉ ⴱⵓ ⵟⵟⵓⵎⵓⴱⵉⵏ · War ɣar-i bu ṭṭumubin (Tatoeba [8447490](https://tatoeba.org/en/sentences/show/8447490), doemaar14) [War ɣari bu tumubin.]\n- ⵙⵙⵏⴻⵖ ⴰⴷ ⵏⴷⵀⴻⵖ ⵟⵟⵓⵎⵓⴱⵉⵏ · Ssneɣ ad ndheɣ ṭṭumubin (Tatoeba [8447476](https://tatoeba.org/en/sentences/show/8447476), doemaar14) [Ssneɣ ad ndhaɣ tumubin.]\n- ⵡⴰⵔ ⵣⴻⵎⵎⴰⵔⴻⵖ ⴰⴷ ⵏⴷⵀⴻⵖ ⵟⵟⵓⴱⵉⵙ · War zemmareɣ ad ndheɣ ṭṭubis (Tatoeba [8447466](https://tatoeba.org/en/sentences/show/8447466), doemaar14) [War zemmareɣ ad ndhaɣ tobis.]\n- ⴰⴱⵔⵉⴷ-ⴰ ⴷ ⴰⵣⵉⵢⵔⴰⵔ · Abrid-a d aziyrar (Tatoeba [12552386](https://tatoeba.org/en/sentences/show/12552386), ZakariaHard) [Abrid-a d azirar.]\n\n## Clothes\n- ⵙⵖⵉⵖ ⵜⵛⴰⵛⵛⴻⵛⵜ ⵏ ⵜⴰⴹⵓⴼⵜ · Sɣiɣ tcaccect n taḍuft (Tatoeba [13878663](https://tatoeba.org/en/sentences/show/13878663), Rifabdares) [Sɣiɣ tacacit n taḍuft.]\n- ⵖⴰⵔ-ⵙ ⵜⵛⴰⵛⵛⴻⵛⵜ ⵏ ⵜⴰⴹⵓⴼⵜ · Ɣar-s tcaccect n taḍuft (Tatoeba [13878659](https://tatoeba.org/en/sentences/show/13878659), Rifabdares) [Ɣer-s tacacit n taḍuft.]\n- ⵏⴻⴽⴽⴻⵙ ⴰⵔⵔⵓⴹ-ⵏⵏⴻⵖ · Nekkes arruḍ-nneɣ (Tatoeba [13770919](https://tatoeba.org/en/sentences/show/13770919), Rifabdares) [Nekkes arruḍ-neɣ.]\n\n## The seasons and the countryside\n- ⴰⵏⴻⴱⴷⵓ ⵢⴻⵃⵎⴰ · Anebdu yeḥma (Tatoeba [13784092](https://tatoeba.org/en/sentences/show/13784092), Rifabdares) [Anebdu yeḥma.]\n- ⴷⵉ ⴽⴰⵏⴰⴷⴰ ⴰⵙⴻⵎⵎⵉⴹ ⴰⵟⵟⴰⵙ · Di Kanada asemmiḍ aṭṭas (Tatoeba [13768775](https://tatoeba.org/en/sentences/show/13768775), Rifabdares) [Di Kanada asemmiḍ aṭṭas.]\n- ⵢⴰⵏⵏⵉ ⵢⴻⵛⵛⴰ ⴰⵟⵟⴰⵙ ⵏ ⵜⴰⵣⴰⵔⵜ · Yanni yecca aṭṭas n tazart (Tatoeba [13812935](https://tatoeba.org/en/sentences/show/13812935), Rifabdares) [Yanni yecca aṭṭas n tazart.]\n\n## More family\n- ⵊⴻⴷⴷⵉ ⵖⴰⵔ-ⵙ ⴰⵢⴷⵉ · Jeddi ɣar-s aydi (Tatoeba [13829309](https://tatoeba.org/en/sentences/show/13829309), Rifabdares) [Jeddi ɣer-s aydi.]\n- ⵡⴰⵍⵓ ⵖⴰⵔ-ⵙ ⵜⴰⵔⵡⴰ · Walu ɣar-s tarwa (Tatoeba [13825943](https://tatoeba.org/en/sentences/show/13825943), Rifabdares) [Walu ɣer-s tarwa.]\n- ⵜⴰⵣⵉⵔⵉ ⴷ ⵢⴻⴵⵉⵙ ⵏ ⵓⵎⴰ · Taziri d yeǧis n uma (Tatoeba [13832123](https://tatoeba.org/en/sentences/show/13832123), Rifabdares) [Taziri d yellis n uma.]\n- ⵡⴰⵔ ⵙⵙⵉⵏⴻⵖ ⵛⴰ ⵅ ⴼⴰⵎⵉⵍⵢⴰ-ⵏⵏⴻⵙ · War ssineɣ ca x familya-nnes (Tatoeba [10006938](https://tatoeba.org/en/sentences/show/10006938), hakim1bal) [Ur ssineɣ ca x familya-nnes.]\n\n## Expensive, cheap, full, empty\n- ⵢⴻⵖⵔⴰ ⴰⵟⵟⴰⵙ · Yeɣřa aṭṭas (Tatoeba [13773749](https://tatoeba.org/en/sentences/show/13773749), Rifabdares) [Yeɣla aṭṭas.]\n- ⴰⵢⵙⵓⵎ ⵢⴻⵖⵔⴰ · Aysum yeɣřa (Tatoeba [13772240](https://tatoeba.org/en/sentences/show/13772240), Rifabdares) [Aysum yeɣla.]\n- ⵢⴻⴼⵔⴻⵃ ⴰⵟⵟⴰⵙ · Yefreḥ aṭṭas (Tatoeba [13773739](https://tatoeba.org/en/sentences/show/13773739), Rifabdares) [Yefreḥ aṭṭas.]\n- ⵢⴻⵛⵛⵓⵔ ⵔⴽⴰⵔ · Yeccur řkar (Tatoeba [13812882](https://tatoeba.org/en/sentences/show/13812882), Rifabdares) [Yeccur lkar.]\n"}

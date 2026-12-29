@@ -1,0 +1,694 @@
+{"niveles":[
+["First steps","Say hello, ask questions, talk about your family and home, count, shop at the bazaar and say what the weather is like."],
+["On the road to Kashgar","Days, clothes, music, trips and health, coming and going, and saying what you need."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello","yahkh-shee-moo-seez","Word for word, “are you well?”."],
+["thank you/thanks","reh-meht"],
+["yes","heh"],
+["no","yahk","As an answer. Inside a sentence the no is stuck to the verb."],
+["goodbye/well","khosh","It also means “all right”."],
+["excuse me/sorry","keh-chü-rüng"]],
+"f":[
+["a lot/very much","köp"],
+["you have come (polite)","kehl-deen-geez"],
+["I can do it","kee-lah-ly-mehn"]],
+"p":[
+["Thank you very much!","köp reh-meht"],
+["Welcome (well have you come)","khosh kehl-deen-geez"],
+["Yes, I can do it","heh kee-lah-ly-mehn"]],
+"g":["How the lessons are set out","Uyghur is spoken by more than ten million people, nearly all in Xinjiang, which many of them call East Turkestan. It is a Turkic language, related to Turkish and above all to Uzbek. It is written from right to left in an alphabet that comes from Arabic but, unlike Arabic, writes all the vowels. Underneath you have the same letters in Latin Uyghur and then how it sounds: kh is the ch in loch; gh, a very soft g in the throat; è is open, as in bet; and ö and ü, as in German. The stressed syllable is in capitals."]},
+
+{"n":"Questions",
+"w":[
+["who","keem"],
+["what","neh-meh"],
+["where","keh-yehr-deh"],
+["when","kah-chahn"],
+["why","neh-meesh-kah"],
+["how","kahn-dahk"]],
+"f":[
+["table","üs-tehl"],
+["this","boo"],
+["for","ü-chün"],
+["your state (polite)","eh-hwah-leen-geez"]],
+"p":[
+["Where is the table?","üs-tehl keh-yehr-deh"],
+["What is this for?","boo neh-meh ü-chün"],
+["How are you? (how is your state?)","kahn-dahk eh-hwah-leen-geez"]],
+"g":["No verb to be","“The table, where”: to say is you need no verb at all. Question words go where the answer will be, not at the start: بۇ نېمە ئۈچۈن (bu nëme üchün), “this what for”. The question mark faces the other way: ؟."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","mehn"],
+["you","sehn","To someone close. With respect, سىز (siz)."],
+["he/she/that","oo","No difference between he and she."],
+["we","beez"],
+["you (plural)/you all","see-lehr"],
+["they","oo-lahr"]],
+"f":[
+["I was not","eh-mehs-teem"],
+["and you","sehn-choo"]],
+"p":[
+["Who am I?","mehn keem"],
+["Who are we?","beez keem"],
+["That was not me","oo mehn eh-mehs-teem"],
+["And you, how are you?","sehn-choo kahn-dahk sehn"]],
+"g":["Neither he nor she","Uyghur, like Turkish and Persian, has no masculine or feminine: ئۇ (u) is he, she, that or it. Nor are there any articles."]},
+
+{"n":"How you feel",
+"w":[
+["good/well/fine","yahkh-shee"],
+["bad","yah-mahn"],
+["happy/pleased","khoo-shahl"],
+["tired","hahr-gheen"],
+["hungry/open","ahch"],
+["ill/sick","keh-sehl"]],
+"f":[
+["very","nah-hah-yee-tee"],
+["happy? (asking)","khoo-shahl-moo"]],
+"p":[
+["You are good","sehn yahkh-shee"],
+["I am fine. And you?","mehn yahkh-shee sehn-choo"],
+["Are you happy?","sehn khoo-shahl-moo"],
+["I am ill","mehn keh-sehl"],
+["Very well","nah-hah-yee-tee yahkh-shee"]],
+"g":["Asking yes or no","To ask something that is answered yes or no you add -mu at the end: خۇشال (xushal), happy; خۇشالمۇ (xushalmu), happy? That is also where the greeting comes from: ياخشىمۇسىز (yaxshimusiz), “well are you?”."]},
+
+{"n":"Name and language",
+"w":[
+["name","ee-seem"],
+["language/tongue","teel"],
+["Uyghur","wee-ghoor"],
+["in Uyghur","wee-ghoor-cheh"],
+["friend","dost"],
+["word","söz"]],
+"f":[
+["your name (polite)","ees-meen-geez"],
+["I speak","söz-lehy-mehn"],
+["he speaks/she speaks","söz-lehy-doo"]],
+"p":[
+["What is your name?","ees-meen-geez neh-meh"],
+["I am Uyghur","mehn wee-ghoor"],
+["I speak in Uyghur","mehn wee-ghoor-cheh söz-lehy-mehn"],
+["We are friends","beez dost"],
+["He speaks well in Uyghur","oo wee-ghoor-cheh yahkh-shee söz-lehy-doo"]],
+"g":["Sticking on little pieces","Uyghur builds words by sticking pieces on the end. ئۇيغۇر (uyghur), Uyghur, plus -che, gives ئۇيغۇرچە (uyghurche), in Uyghur. سۆز (söz), word, plus -le-, gives to speak: سۆزلەيمەن (sözleymen), I speak; سۆزلەيدۇ (sözleydu), he or she speaks. The person always goes last."]},
+
+{"n":"The family",
+"w":[
+["father","dah-dah"],
+["mother","ah-nah","Also ئاپا (apa)."],
+["older brother","ah-kah","The younger one is ئۇكا (uka)."],
+["older sister","ah-chah","The younger one is سىڭىل (singil)."],
+["son/boy","oh-ghool"],
+["daughter/girl","keez"]],
+"f":[
+["one/a","beer"],
+["my father","dah-dahm"],
+["is coming","keh-lee-wah-tee-doo"],
+["father and mother","ah-tah-ah-nah"]],
+"p":[
+["Where is the father?","dah-dah keh-yehr-deh"],
+["I am a girl","mehn beer keez"],
+["My father is coming","dah-dahm keh-lee-wah-tee-doo"],
+["We are father and mother","beez ah-tah-ah-nah"]],
+"g":["My, your, his","The owner is stuck on the end: دادا (dada), father; دادام (dadam), my father; داداڭ (dadang), your father; دادىسى (dadisi), his or her father. Age matters: there is no word for brother without saying whether he is older or younger than you."]},
+
+{"n":"People",
+"w":[
+["person/man","ah-dehm","It is the same word as Adam."],
+["woman","ah-yahl"],
+["man (male)/husband","ehr"],
+["child","bah-lah"],
+["teacher","oh-koot-koo-chee"],
+["student","oh-koo-ghoo-chee"]],
+"f":[
+["is reading","oh-koo-wah-tee-doo"]],
+"p":[
+["He is a teacher","oo oh-koot-koo-chee"],
+["I am a student","mehn oh-koo-ghoo-chee"],
+["Who is that man?","oo ah-dehm keem"],
+["The woman is reading","ah-yahl oh-koo-wah-tee-doo"],
+["Who is that boy?","oo oh-ghool bah-lah keem"]],
+"g":["Reading and teaching","ئوقۇ- (oqu-) is to read or to study. With -ghuchi, “the one who does”, you get ئوقۇغۇچى (oqughuchi), student. And with a -t- in the middle, “to make someone do”, ئوقۇتقۇچى (oqutquchi), the one who makes others read: the teacher."]},
+
+{"n":"Eating",
+"w":[
+["bread","nahn","The flat round bread from the clay oven. It comes from Persian, like the naan of India."],
+["meat","gösh"],
+["pilaf","poh-loh","Rice with carrot and lamb, the festive dish."],
+["apple","ahl-mah"],
+["grape","ü-züm","Those of Turpan are famous."],
+["egg","too-khoom"]],
+"f":[
+["I am eating","yeh-wah-tee-mehn"],
+["I do not eat","yeh-mehy-mehn"],
+["how many/how much","kahn-cheh"]],
+"p":[
+["I am eating bread","mehn nahn yeh-wah-tee-mehn"],
+["I do not eat meat","mehn gösh yeh-mehy-mehn"],
+["How many apples?","kahn-cheh ahl-mah"]],
+"g":["The verb, at the end","The order is who, what, verb: مەن نان يەۋاتىمەن (men nan yewatimen), “I bread am eating”. To say no, you slip -me- or -may- in before the person: يېمەيمەن (yëmeymen), I don't eat."]},
+
+{"n":"Drinking",
+"w":[
+["water","soo"],
+["tea","chy"],
+["milk","süt"],
+["coffee","keh-hweh"],
+["beer","pee-wah"],
+["salt","tooz"]],
+"f":[
+["drink (order)","eech"],
+["I drink","ee-chee-mehn"],
+["let's drink","ee-chehy-lee"]],
+"p":[
+["Drink tea","chy eech"],
+["I drink water","soo ee-chee-mehn"],
+["Let's drink tea","chy ee-chehy-lee"],
+["This is salt","boo tooz"]],
+"g":["Drink, I drink, let's drink","The bare root is an order: ئىچ (ich), drink. With -imen, I: ئىچىمەن (ichimen), I drink. With -eyli, “let's”: ئىچەيلى (icheyli), let's drink. In a Uyghur home, the first thing you are given is tea."]},
+
+{"n":"The house",
+"w":[
+["house/home/room","öy"],
+["door","ee-sheek"],
+["window","deh-ree-zeh"],
+["chair","oh-roon-dook"],
+["bed","kah-ree-waht"],
+["carpet/rug","gee-lehm","Those of Hotan have been woven by hand for centuries."]],
+"f":[
+["at home","öy-deh"],
+["in bed","kah-ree-waht-tah"],
+["closed/shut","tah-kahk"]],
+"p":[
+["I am at home","mehn öy-deh"],
+["I am in bed","mehn kah-ree-waht-tah"],
+["The window is closed","deh-ree-zeh tah-kahk"]],
+"g":["In","“In” is stuck on behind: -de or -da and, after a voiceless consonant, -te or -ta. ئۆي (öy), house; ئۆيدە (öyde), at home; كارىۋات (kariwat), bed; كارىۋاتتا (kariwatta), in bed. The vowel copies those of the word: this is called vowel harmony."]},
+
+{"n":"Animals",
+"w":[
+["dog","eet"],
+["cat","mü-shük"],
+["horse","aht"],
+["sheep","koy"],
+["camel","tö-geh","The one with two humps, that of the Taklamakan caravans."],
+["bird","koosh"]],
+"f":[
+["is not","eh-mehs"],
+["of the dog","eet-teen"],
+["is afraid","kor-kee-doo"],
+["went away","keht-tee"]],
+"p":[
+["That is not a cat, it is a dog","oo mü-shük eh-mehs eet"],
+["The cat is afraid of the dog","mü-shük eet-teen kor-kee-doo"],
+["The dog went away","eet keht-tee"]],
+"g":["It isn't","ئەمەس (emes) goes after what you are denying: مۈشۈك ئەمەس (müshük emes), it isn't a cat. And -tin or -din is “from”: ئىتتىن (ittin), from the dog, of the dog."]},
+
+{"n":"What it is like",
+"w":[
+["big","chong"],
+["small/little","kee-cheek"],
+["new","yen-gee"],
+["old","koh-nah"],
+["pretty/beautiful","chee-ry-leek","From چىراي (chiray), face, with -liq, “having”."],
+["long","oo-zoon"]],
+"f":[
+["my older sister","ah-chahm"],
+["than you/from you","sehn-deen"],
+["book","kee-tahb"]],
+"p":[
+["They are small","oo-lahr kee-cheek"],
+["My older sister is pretty","ah-chahm chee-ry-leek"],
+["This book is small","boo kee-tahb kee-cheek"],
+["I am prettier than you","mehn sehn-deen chee-ry-leek"]],
+"g":["More than","You don't need to say “more”: just put -din, from, after the other person. مەن سەندىن چىرايلىق (men sendin chirayliq): “I, from you, pretty”."]},
+
+{"n":"Colours",
+"w":[
+["white","ahk"],
+["black","kah-rah"],
+["red","kee-zeel"],
+["blue","kök","It is also the colour of the sky. The blue flag is called كۆك بايراق (kök bayraq)."],
+["green","yeh-sheel"],
+["yellow","seh-reek"]],
+"f":[
+["sky","ahs-mahn"],
+["birds","koo-shlahr"]],
+"p":[
+["The table is green","üs-tehl yeh-sheel"],
+["This table is white","boo üs-tehl ahk"],
+["The sky is blue","ahs-mahn kök"],
+["The birds are red","koo-shlahr kee-zeel"]],
+"g":["Several","The plural is -lar or -ler: قۇش (qush), bird; قۇشلار (qushlar), birds. The adjective never changes: قىزىل (qizil) does for one, for many, for him and for her."]},
+
+{"n":"Numbers 1 to 6",
+"w":[
+["two","eek-kee"],
+["three","üch"],
+["four","töt"],
+["five","behsh"],
+["six","ahl-teh"],
+["number","sahn"]],
+"f":[
+["there is/I have","bahr"],
+["our children","bah-lee-meez"],
+["his","oo-neeng"],
+["his children","bah-lee-see"]],
+"p":[
+["You are a pretty girl","sehn chee-ry-leek beer keez"],
+["I am eating an apple","beer ahl-mah yeh-wah-tee-mehn"],
+["We have two children","eek-kee bah-lee-meez bahr"],
+["He has three children","oo-neeng üch bah-lee-see bahr"]],
+"g":["To have","There is no verb to have. You say “our two child there is”: ئىككى بالىمىز بار (ikki balimiz bar). After a number there is no plural: two child, not two children. One, بىر (bir), you already know."]},
+
+{"n":"From 7 to 100",
+"w":[
+["seven","yeht-teh"],
+["eight","sehk-keez"],
+["nine","tok-kooz"],
+["ten","on"],
+["twenty","yee-geer-meh"],
+["hundred","yüz","It also means face."]],
+"f":[
+["than eight","sehk-keez-deen"],
+["to the age of","yahsh-kah"],
+["I entered","keer-deem"],
+["has entered","keer-gehn"]],
+"p":[
+["Five is smaller than eight","behsh sehk-keez-deen kee-cheek"],
+["I have turned sixteen (I entered the age of sixteen)","on ahl-teh yahsh-kah keer-deem"],
+["She started at the age of eight","oo sehk-keez yahsh-kah keer-gehn"]],
+"g":["Turning an age","You don't “be” an age: you go into it. ئون ئالتە ياشقا كىردىم (on alte yashqa kirdim), “into age sixteen I entered”. Sixteen is ten six, ئون ئالتە (on alte), and that's all."]},
+
+{"n":"The city",
+"w":[
+["city","sheh-hehr"],
+["road/street/way","yol"],
+["market/bazaar","bah-zahr","That of Kashgar is one of the oldest in Central Asia."],
+["school","mehk-tehp"],
+["shop","doo-kahn"],
+["mosque","mehs-cheet","Id Kah, in Kashgar, is the biggest in the region."]],
+"f":[
+["at school","mehk-tehp-teh"],
+["I study/I read","oh-kwee-mehn"],
+["to the shop","doo-kahng-hah"]],
+"p":[
+["This is a road","boo beer yol"],
+["I study at school","mehn mehk-tehp-teh oh-kwee-mehn"],
+["Go to the shop","doo-kahng-hah bahr"]],
+"g":["To the shop","“To” is -gha, -ge, -qa or -ke, depending on the word: دۇكان (dukan), shop; دۇكانغا (dukangha), to the shop. In دۇكانغا بار (dukangha bar), بار (bar) isn't “there is” but “go”: two words that are spelt the same."]},
+
+{"n":"Nature",
+"w":[
+["mountain","tahgh"],
+["river","deh-ryah","The Tarim crosses the desert and never reaches the sea."],
+["lake","köl"],
+["tree","deh-rehkh"],
+["desert","chöl"],
+["flower","gül","Many people have it in their name: Gulnar, Aygul."]],
+"f":[
+["I bought","seh-tee-wahl-deem"],
+["sells","sah-tee-doo"],
+["along","boy-lahp"],
+["I walked","mahng-deem"]],
+"p":[
+["I bought flowers","mehn gül seh-tee-wahl-deem"],
+["She sells flowers","oo gül sah-tee-doo"],
+["I walked along the river","deh-ryah boy-lahp mahng-deem"]],
+"g":["What I did","The past with I ends in -dim: سېتىۋالدىم (sëtiwaldim), I bought; ماڭدىم (mangdim), I walked. The verb already says who, so مەن (men) can be left out."]},
+
+{"n":"What the weather is like",
+"w":[
+["weather/air","hah-wah"],
+["rain","yahm-ghoor"],
+["snow","kahr"],
+["wind","shah-mahl"],
+["hot/heat","ee-sseek"],
+["cold","soh-ghook"]],
+"f":[
+["is falling","yeh-ghee-wah-tee-doo"],
+["got stronger","kü-chehy-dee"]],
+"p":[
+["The weather is hot","hah-wah ee-sseek"],
+["The rain is falling","yahm-ghoor yeh-ghee-wah-tee-doo"],
+["The wind got stronger","shah-mahl kü-chehy-dee"],
+["The room is hot","öy ee-sseek"]],
+"g":["It is happening","-watidu says that something is going on now, like English -ing: يېغىۋاتىدۇ (yëghiwatidu), is falling; كېلىۋاتىدۇ (këliwatidu), is coming. With -watimen, it's me: يەۋاتىمەن (yewatimen), I am eating."]},
+
+{"n":"When",
+"w":[
+["today","bü-gün"],
+["tomorrow","eh-teh"],
+["yesterday","tü-nü-gün"],
+["now","hah-zeer"],
+["day/sun","kün"],
+["night","keh-cheh"]],
+"f":[
+["you work","ee-shlehm-sehn"],
+["we worked","ee-shlee-dook"],
+["was","ee-dee"],
+["I am busy","ahl-dee-rahsh-mehn"]],
+"p":[
+["Are you working today?","bü-gün ee-shlehm-sehn"],
+["We worked yesterday","beez tü-nü-gün ee-shlee-dook"],
+["It was a cold night","soh-ghook keh-cheh ee-dee"],
+["I am busy now","hah-zeer ahl-dee-rahsh-mehn"]],
+"g":["Was","ئىدى (idi) is “was” and goes at the end: سوغۇق كېچە ئىدى (soghuq këche idi), “cold night was”. كۈن (kün) is both the day and the sun, as in nearly all Turkic languages."]},
+
+{"n":"Knowing",
+"w":[
+["question","soh-ahl"],
+["answer","jah-wahb"],
+["truth/true","rahst"],
+["knowledge","bee-leem"],
+["letter","kheht"],
+["pencil/pen","keh-lehm"]],
+"f":[
+["I am reading","oh-koo-wah-tee-mehn"],
+["wrote","yahz-dee"]],
+"p":[
+["Good question","yahkh-shee soh-ahl"],
+["Good answer","yahkh-shee jah-wahb"],
+["This is not true","boo rahst eh-mehs"],
+["I am reading a book","kee-tahb oh-koo-wah-tee-mehn"],
+["Who wrote the letter?","keem kheht yahz-dee"]],
+"g":["Travelling words","Many words of learning come from Arabic and Persian, through Islam and the old madrasas: كىتاب (kitab), book; جاۋاب (jawab), answer; قەلەم (qelem), pen. بىلىم (bilim), knowledge, is Turkic: from بىل- (bil-), to know. Hence بىلمەيمەن (bilmeymen), I don't know."]},
+
+{"n":"Shopping",
+"w":[
+["money","pool"],
+["price","bah-hah"],
+["expensive/dear","kee-meht"],
+["cheap","ehr-zahn"],
+["gift/present","sow-ghaht"],
+["hand","kol"]],
+"f":[
+["to me","mahn-gah"],
+["is needed","keh-rehk"],
+["his money","poo-lee"]],
+"p":[
+["I need money","mahn-gah pool keh-rehk"],
+["This is not expensive","boo kee-meht eh-mehs"],
+["This is a gift","boo beer sow-ghaht"],
+["He has a lot of money (his money is a lot)","oo-neeng poo-lee köp"]],
+"g":["I need","كېرەك (kërek) is “is needed”, and whoever needs it takes -a: ماڭا پۇل كېرەك (manga pul kërek), “to me money is needed”. At the bazaar, haggling is part of the deal."]},
+
+{"n":"The body",
+"w":[
+["head","bahsh"],
+["eye","köz"],
+["ear","koo-lahk"],
+["foot","poot"],
+["heart","yü-rehk"],
+["mouth","eh-gheez"]],
+"f":[
+["my eyes","köz-lee-reem"],
+["my foot","poo-toom"],
+["hurts","ahgh-ree-wah-tee-doo"],
+["your head (direct object)","beh-sheeng-nee"],
+["down","tö-wehn"],
+["keep/hold","toot"]],
+"p":[
+["My eyes are blue","köz-lee-reem kök"],
+["My foot hurts","poo-toom ahgh-ree-wah-tee-doo"],
+["Keep your head down","beh-sheeng-nee tö-wehn toot"]],
+"g":["The a that turns into ë","When something is stuck on, the a or e of a short word sometimes changes: باش (bash), head, but بېشىڭ (bëshing), your head. It is a very Uyghur trait, found neither in Turkish nor in Uzbek."]},
+
+{"n":"The days",
+"w":[
+["week","hehp-teh"],
+["Monday","dü-shehn-beh"],
+["Thursday","pehy-shehn-beh"],
+["Friday","jü-meh","The day of communal prayer."],
+["Saturday","shehn-beh"],
+["Sunday","yehks-hehn-beh"]],
+"f":[
+["Friday (another spelling)","joo-meh"],
+["the day of","kü-nee"]],
+"p":[
+["Today is Saturday","bü-gün shehn-beh"],
+["Tomorrow is Sunday","eh-teh yehks-hehn-beh"],
+["Yesterday was Thursday","tü-nü-gün pehy-shehn-beh ee-dee"],
+["Today is Friday","bü-gün joo-meh"],
+["Tomorrow is the day of Sunday","eh-teh yehks-hehn-beh kü-nee"]],
+"g":["Counting from Saturday","The names come from Persian and count the days from Saturday, شەنبە (shenbe): يەكشەنبە (yekshenbe), one, Sunday; دۈشەنبە (düshenbe), two, Monday; سەيشەنبە (seyshenbe), three, Tuesday; چارشەنبە (charshenbe), four, Wednesday; پەيشەنبە (peyshenbe), five, Thursday."]},
+
+{"n":"Clothes",
+"w":[
+["clothes","kee-yeem"],
+["embroidered cap","dop-pah","With four corners, square. Its festival is on the 5th of May."],
+["shirt/dress","köng-lehk"],
+["trousers","eesh-tahn"],
+["shoe","ah-yahgh"],
+["coloured silk","eh-tlehs","Silk dyed in wavy stripes, for festive dresses."]],
+"f":[
+["is necessary","lah-zeem"],
+["my shoes (direct object)","ah-yahgh-lee-reem-nee"],
+["I wore out","ehs-kee-reet-teem"]],
+"p":[
+["I need new shoes","mahn-gah yen-gee ah-yahgh lah-zeem"],
+["I wore out my shoes","ah-yahgh-lee-reem-nee ehs-kee-reet-teem"]],
+"g":["The direct object","What receives the action takes -ni: ئاياغلىرىم (ayaghlirim), my shoes; ئاياغلىرىمنى (ayaghlirimni), my shoes, when I wear them out. See how it is built: ayagh-lir-im-ni, shoe, plural, my, object."]},
+
+{"n":"Every day",
+"w":[
+["eat/to eat","yeh-mehk"],
+["drink/to drink","eech-mehk"],
+["sleep/to sleep","oo-khlee-mahk"],
+["work/to work","ee-shlee-mehk"],
+["read/study/to read","oh-koo-mahk"],
+["write/to write","yahz-mahk"]],
+"f":[
+["we eat/shall we eat?","yehm-dook"],
+["sleep (polite order)","oo-khlahng"],
+["writes","yah-zee-doo"],
+["in Arabic","eh-rehb-cheh"]],
+"p":[
+["Shall we eat now?","hah-zeer yehm-dook"],
+["Sleep well","yahkh-shee oo-khlahng"],
+["He writes in Arabic","oo eh-rehb-cheh yah-zee-doo"]],
+"g":["-maq and -mek","A verb is named with -maq, if its vowels are back ones (a, o, u), or with -mek, if they are front ones (e, ö, ü): يازماق (yazmaq), to write; ئىچمەك (ichmek), to drink. In sentences you will hardly ever see it like that."]},
+
+{"n":"Coming and going",
+"w":[
+["go/to go","bahr-mahk"],
+["come/to come","kehl-mehk"],
+["walk/to walk","mahng-mahk"],
+["go in/enter/to go in","keer-mehk"],
+["go out/to go out","cheek-mahk"],
+["return/to return","kight-mahk"]],
+"f":[
+["has he come?","kehl-dee-moo"],
+["you did not come","kehl-mee-deeng"],
+["will return/returns","ky-tee-doo"]],
+"p":[
+["Has he come?","oo kehl-dee-moo"],
+["Why did you not come?","neh-meesh-kah kehl-mee-deeng"],
+["When will he return?","kah-chahn ky-tee-doo"]],
+"g":["He came, he didn't come","كەلدى (keldi), he came; كەلدىمۇ (keldimu), did he come?; كەلمىدى (kelmidi), he didn't come. The question goes at the end and the no, in the middle. There is no separate future: قايتىدۇ (qaytidu) is he returns and he will return."]},
+
+{"n":"Wanting and being able",
+"w":[
+["there is no/there is not","yok"],
+["possible","moom-keen"],
+["help","yahr-dehm"],
+["want/to want","khah-lee-mahk"],
+["do/make/to do","keel-mahk"],
+["time (on the clock)","wah-keet"]],
+"f":[
+["you want (polite)","khah-ly-seez"],
+["how much (money)","nehch-cheh"]],
+"p":[
+["It is not possible","moom-keen eh-mehs"],
+["I need help","mahn-gah yahr-dehm keh-rehk"],
+["How much money do you want?","nehch-cheh pool khah-ly-seez"]],
+"g":["There is and there isn't","بار (bar) is there is and يوق (yoq), there isn't. With what something is, you use ئەمەس (emes), isn't: مۇمكىن ئەمەس (mumkin emes), it isn't possible. With what is needed, كېرەك (kërek): ياردەم كېرەك (yardem kërek), help is needed."]},
+
+{"n":"Music",
+"w":[
+["song","nahkh-shah"],
+["dance (a)","oo-ssool"],
+["music","moo-zee-kah"],
+["dutar","doo-tahr","A long-necked lute with two strings: in Persian, “du tar”."],
+["muqam","moo-kahm","The great Uyghur classical music: twelve suites with song, dance and orchestra."],
+["meshrep","meh-shrehp","The gathering of neighbours with music, games and advice."]],
+"f":[
+["I listen","ahng-ly-mehn"],
+["I learn","ö-gee-nee-mehn"],
+["cannot sing","ay-tahl-my-doo"]],
+"p":[
+["That is a song","oo beer nahkh-shah"],
+["I listen to music","moo-zee-kah ahng-ly-mehn"],
+["I am learning music","mehn moo-zee-kah ö-gee-nee-mehn"],
+["She cannot sing songs","oo nahkh-shah ay-tahl-my-doo"]],
+"g":["The twelve muqam","The twelve muqam in full last about twenty hours. They were recorded in the middle of the 20th century thanks to the master Turdi Akhun, who knew them by heart. Unesco recognises them as heritage of humanity."]},
+
+{"n":"The journey",
+"w":[
+["right","ong"],
+["left","sol"],
+["far","yee-rahk"],
+["near","yeh-keen"],
+["train","poh-yeez"],
+["airport","eye-roh-drom"]],
+"f":[
+["bank (for money)","bahn-kah"],
+["on the side","teh-rehp-teh"],
+["from the place","yehr-deen"],
+["hand (direct object)","kol-nee"],
+["raise","kö-tür"]],
+"p":[
+["Where is the airport?","eye-roh-drom keh-yehr-deh"],
+["The bank is on the right side","bahn-kah ong teh-rehp-teh"],
+["It is not far from this place","boo yehr-deen yee-rahk eh-mehs"],
+["Raise your left hand","sol kol-nee kö-tür"]],
+"g":["From here","بۇ يەردىن يىراق ئەمەس (bu yerdin yiraq emes): “this place-from far isn't”. The little pieces do what prepositions do in English: -de, in; -din, from; -ge, to."]},
+
+{"n":"Health",
+"w":[
+["doctor","dokh-toor"],
+["medicine","doh-rah"],
+["hospital","dokh-toor-khah-nah","Doctor plus -xana, “house” in Persian."],
+["pain","ahgh-reek"],
+["healthy","sahgh-lahm"],
+["life","hah-yaht"]],
+"f":[
+["in the hospital","dokh-toor-khah-nee-dah"],
+["call (polite order)","chah-kee-reeng"]],
+"p":[
+["I am a doctor","mehn dokh-toor"],
+["Drink the medicine","doh-rah eech"],
+["I am in the hospital","mehn dokh-toor-khah-nee-dah"],
+["Call a doctor","dokh-toor chah-kee-reeng"]],
+"g":["The house of books","-xana, house, makes names of places: دوختۇرخانا (doxturxana), hospital; كۇتۇپخانا (kutupxana), library, the house of books; ئاشخانا (ashxana), kitchen or restaurant. You “drink” medicine, even if it is pills."]},
+
+{"n":"The sky and the seasons",
+"w":[
+["spring","bah-hahr"],
+["summer","yahz"],
+["autumn","küz"],
+["winter","keesh"],
+["moon/month","eye"],
+["star","yool-tooz"]],
+"f":[
+["became/it is now","bol-dee"],
+["is shining","chahk-nee-wah-tee-doo"],
+["where (in what place)","neh-deh"]],
+"p":[
+["Now it is autumn","hah-zeer küz bol-dee"],
+["Where is spring?","bah-hahr neh-deh"],
+["The sun is shining","kün chahk-nee-wah-tee-doo"]],
+"g":["Moon and month","ئاي (ay) is the moon and also the month, just as كۈن (kün) is the sun and the day. بولدى (boldi) comes from بولماق (bolmaq), to become: “now autumn became”."]},
+
+{"n":"One's own land",
+"w":[
+["homeland","yoort"],
+["world","doo-nyah"],
+["love","moo-hehb-beht"],
+["hope","ü-meed"],
+["people (a nation)","khehlk"],
+["freedom","ah-zah-dleek"]],
+"f":[
+["hello (greetings)","sah-lahm"],
+["hard","kaht-teek"],
+["my homeland","yoor-toom"],
+["beautiful (also this way)","gü-zehl"],
+["is there?","bahr-moo"]],
+"p":[
+["Hello, world","sah-lahm doo-nyah"],
+["Life is hard","hah-yaht kaht-teek"],
+["My homeland is very beautiful","yoor-toom nah-hah-yee-tee gü-zehl"],
+["Is there love?","moo-hehb-beht bahr-moo"]],
+"g":["A language that stands its ground","In the schools of Xinjiang Uyghur has been losing ground to Chinese, and today it is taught and published far less. It is kept alive by families and by the communities in Kazakhstan, Uzbekistan, Turkey, Germany or the United States. You have reached the end of A1. خوش (xosh)!"]}],
+
+"alfabeto":{"texto":"The Uyghur alphabet has 32 letters. It comes from Arabic, through Persian, and is written from right to left, with the letters joined. The best thing about it is that it writes all the vowels, so you read it just as it is: that is why it is best to start here. When a word starts with a vowel it has a hook in front, ئ, which is silent. Each letter changes a little depending on whether it is at the start, in the middle or at the end. Tap one to see its forms and an example.",
+"letras":[
+["","a","The a in father. At the start of a word it has a hook in front, ئا, which is silent."],
+["","è","A very open e, almost the a in cat. At the start, ئە. It doesn't join the next letter."],
+["","b","The b in bed. One dot below."],
+["","p","Three dots below."],
+["","t","Two dots above."],
+["","j","The j in John. One dot inside."],
+["","ch","The ch in church. Three dots inside."],
+["","kh","The ch in Scottish loch. One dot above."],
+["","d","The d in dog."],
+["","r","A light tap of the tongue, like the tt in American “butter”."],
+["","z","It buzzes like a bee: the z in zoo."],
+["","zh","The s in pleasure. Very rare, nearly always in borrowed words."],
+["","s","The s in sun."],
+["","sh","The sh in show."],
+["","gh","A very soft g in the throat, like the French r."],
+["","f","The f in fun. Only in borrowed words; many people say p."],
+["","q","A k very far back, in the throat. Two dots."],
+["","k","The k in kit."],
+["","g","The g in get, always."],
+["","ng","A single sound, the ng in sing. Three dots above."],
+["","l","The l in leaf."],
+["","m","The m in man."],
+["","n","The n in net."],
+["","h","A puff of breath, the h in house."],
+["","o","The o in more. At the start, ئو."],
+["","u","The oo in moon. At the start, ئۇ."],
+["","ö","An e with your lips rounded for oh, as in German."],
+["","ü","An ee with your lips rounded for oo, the French u."],
+["","w","The w in we, or almost a v."],
+["","e","The ay in say, but short. Two dots below, one above the other."],
+["","i","The ee in see. No dots."],
+["","y","The y in yes. Two dots below, side by side."]],
+"grupos":[
+"The two a's. ە is the open one; here the vowels are written, unlike in Arabic and Persian.",
+"The same shape with different dots: one below, b; three below, p; two above, t.",
+"Another family: one dot inside, j; three inside, ch; one above, the kh of loch.",
+"None of them joins the next letter. ر drops below the line; with a dot it is z, and with three, zh.",
+"The three dots turn s into sh. غ has its dot above.",
+"ف has one dot and ق, two. گ differs from ك by an extra stroke, and ڭ, by three dots.",
+"ل is a tall hook; م, a little ball; ن, a bowl with a dot; ھ, a loop with two eyes.",
+"Four vowels with the same shape: the mark on top tells you everything. They don't join the next one.",
+"ۋ is the one with three dots. ې, ى and ي only differ in the dots below."],
+"ejemplos":["magazine","physics"],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Turkic",
+"Karluk"
+],
+"hablantes": "More than 10 million",
+"detalle": "Nearly all live in Xinjiang, in the west of China. It is the language of the Uyghurs and its closest relative is Uzbek: a Uyghur and an Uzbek understand each other quite well. It does not descend from the Old Uyghur of Turpan, though it bears its name, but from the language of the Karakhanids.",
+"historia": [
+"The Uyghurs settled in the oases of the Taklamakan, right on the Silk Road. Kashgar, Hotan, Yarkand or Turpan were Buddhist, Manichaean and Christian before they were Muslim, and to this day their musicians play the twelve muqam, one of the great classical musics of Asia.",
+"For centuries the language was written in Arabic letters, those of Chagatai, the learned language of Central Asia. In the 20th century it tried the Latin alphabet and, in the Soviet Union, the Cyrillic. Since the 1980s it has used the present one, Arabic but with all the vowels.",
+"In recent decades Uyghur has lost ground to Chinese in the schools of Xinjiang, and since 2017 many of its writers, publishers and teachers have been detained, according to the UN and human rights organisations. The diaspora keeps up schools, books and music."
+],
+"fuentes": [
+[
+"Wikipedia: Uyghur alphabets",
+"https://en.wikipedia.org/wiki/Uyghur_alphabets"
+],
+[
+"Unesco: el muqam uigur",
+"https://ich.unesco.org/es/RL/el-muqam-uigur-de-xinjiang-00109"
+],
+[
+"Wikipedia: Uyghur language",
+"https://en.wikipedia.org/wiki/Uyghur_language"
+],
+[
+"Wikipedia: Uyghurs",
+"https://en.wikipedia.org/wiki/Uyghurs"
+],
+[
+"Unesco: the Uyghur muqam",
+"https://ich.unesco.org/en/RL/uyghur-muqam-of-xinjiang-00109"
+]
+]
+},
+
+"arte":"Kashgar: the gate of a mosque with tiles and two towers among poplars, with the snowy mountains behind. In front, an embroidered doppa cap and a dutar, the two-stringed lute. Underneath it says yaxshimusiz, hello, in Uyghur letters",
+
+"creditos":"# Sources of the Uyghur course\n\nVariety: the standard Uyghur of Xinjiang, in its official alphabet, derived from Arabic (UEY). The second line is the Uyghur Latin transcription (ULY), worked out letter by letter.\n\nSentences: from - [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). We cannot tell whether all its authors are native speakers.. They are literal; only spaces and punctuation have been corrected. They were read through its public API. The translations were written for the course, close to the words on the cards, and checked against those on Tatoeba. We cannot tell whether all their authors are native speakers.\n\nWords: 176 of the 192 have been checked in [Wiktionary](https://en.wiktionary.org/wiki/Category:Uyghur_lemmas) (CC BY-SA 4.0). Another ten have no entry there, but are used on Tatoeba. Six were found in neither and were written from memory: harghin (tired), polo (pilaf), meschit (mosque), saghlam (healthy), azadliq (freedom) and the spelling könglek (shirt), which only appears once.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course.\n\nPronunciation: approximate, for English speakers, from the spelling. Grammar and culture notes: written for the course, from memory. A speaker should review them.\n\nFlag: our own drawing of the Kök Bayraq, “blue flag”, that of the First East Turkestan Republic (1933-1934). Today it is used by Uyghur communities in exile and the independence movement, and it is banned in China. Cover and etles silk border: drawn for the app.\n=etiquetas\n\n## Hello and thank you\n- كۆپ رەھمەت! — Thank you very much! ([399056](https://tatoeba.org/en/sentences/show/399056), FeuDRenais)\n- خوش كەلدىڭىز! — Welcome (well have you come) ([806711](https://tatoeba.org/en/sentences/show/806711), tarim222)\n- ھەئە، قىلالايمەن. — Yes, I can do it ([397511](https://tatoeba.org/en/sentences/show/397511), porfiriy)\n\n## Questions\n- ئۈستەل قەيەردە؟ — Where is the table? ([13812395](https://tatoeba.org/en/sentences/show/13812395), Uyghur10)\n- بۇ نېمە ئۈچۈن؟ — What is this for? ([2335956](https://tatoeba.org/en/sentences/show/2335956), tarim222)\n- قانداق ئەھۋالىڭىز? — How are you? (how is your state?) ([13798735](https://tatoeba.org/en/sentences/show/13798735), Uyghur10)\n\n## I, you, he, she\n- مەن كىم؟ — Who am I? ([3289241](https://tatoeba.org/en/sentences/show/3289241), ksuyghur)\n- بىز كىم؟ — Who are we? ([3289239](https://tatoeba.org/en/sentences/show/3289239), ksuyghur)\n- ئۇ مەن ئەمەستىم. — That was not me ([2195966](https://tatoeba.org/en/sentences/show/2195966), tarim222)\n- سەنچۇ؟ قانداق سەن؟ — And you, how are you? ([673817](https://tatoeba.org/en/sentences/show/673817), FeuDRenais)\n\n## How you feel\n- سەن ياخشى. — You are good ([2000200](https://tatoeba.org/en/sentences/show/2000200), tarim222)\n- مەن ياخشى. سەنچۇ؟ — I am fine. And you? ([2353576](https://tatoeba.org/en/sentences/show/2353576), tarim222)\n- سەن خۇشالمۇ؟ — Are you happy? ([435347](https://tatoeba.org/en/sentences/show/435347), FeuDRenais)\n- مەن كېسەل. — I am ill ([1989786](https://tatoeba.org/en/sentences/show/1989786), tarim222)\n- ناھايىتى ياخشى. — Very well ([13847297](https://tatoeba.org/en/sentences/show/13847297), Uyghur10)\n\n## Name and language\n- ئىسمىڭىز نېمە؟ — What is your name? ([408299](https://tatoeba.org/en/sentences/show/408299), FeuDRenais)\n- مەن ئۇيغۇر — I am Uyghur ([2513987](https://tatoeba.org/en/sentences/show/2513987), kokbora0903)\n- مەن ئۇيغۇرچە سۆزلەيمەن. — I speak in Uyghur ([11671936](https://tatoeba.org/en/sentences/show/11671936), enebi)\n- بىز دوست. — We are friends ([10476565](https://tatoeba.org/en/sentences/show/10476565), koala)\n- ئۇ ئۇيغۇرچە ياخشى سۆزلەيدۇ. — He speaks well in Uyghur ([13822946](https://tatoeba.org/en/sentences/show/13822946), Uyghur10)\n\n## The family\n- دادا قەيەردە؟ — Where is the father? ([13806319](https://tatoeba.org/en/sentences/show/13806319), Uyghur10)\n- مەن بىر قىز. — I am a girl ([12894602](https://tatoeba.org/en/sentences/show/12894602), rdgscratch)\n- دادام كېلىۋاتىدۇ. — My father is coming ([13806287](https://tatoeba.org/en/sentences/show/13806287), Uyghur10)\n- بىز ئاتا-ئانا. — We are father and mother ([13847309](https://tatoeba.org/en/sentences/show/13847309), Uyghur10)\n\n## People\n- ئۇ ئوقۇتقۇچى. — He is a teacher ([810678](https://tatoeba.org/en/sentences/show/810678), tarim222)\n- مەن ئوقۇغۇچى. — I am a student ([478750](https://tatoeba.org/en/sentences/show/478750), FeuDRenais)\n- ئۇ ئادەم كىم؟ — Who is that man? ([2192447](https://tatoeba.org/en/sentences/show/2192447), tarim222)\n- ئايال ئوقۇۋاتىدۇ. — The woman is reading ([396832](https://tatoeba.org/en/sentences/show/396832), porfiriy)\n- ئۇ ئوغۇل بالا كىم؟ — Who is that boy? ([423331](https://tatoeba.org/en/sentences/show/423331), FeuDRenais)\n\n## Eating\n- مەن نان يەۋاتىمەن. — I am eating bread ([13833634](https://tatoeba.org/en/sentences/show/13833634), Uyghur10)\n- مەن گۆش يېمەيمەن. — I do not eat meat ([11065567](https://tatoeba.org/en/sentences/show/11065567), janTuki)\n- قانچە ئالما؟ — How many apples? ([411392](https://tatoeba.org/en/sentences/show/411392), FeuDRenais)\n\n## Drinking\n- چاي ئىچ. — Drink tea ([13825041](https://tatoeba.org/en/sentences/show/13825041), Uyghur10)\n- سۇ ئىچىمەن. — I drink water ([4865473](https://tatoeba.org/en/sentences/show/4865473), boyhero)\n- چاي ئىچەيلى. — Let's drink tea ([3355324](https://tatoeba.org/en/sentences/show/3355324), FeuDRenais)\n- بۇ تۇز. — This is salt ([13846570](https://tatoeba.org/en/sentences/show/13846570), Uyghur10)\n\n## The house\n- مەن ئۆيدە. — I am at home ([448463](https://tatoeba.org/en/sentences/show/448463), porfiriy)\n- مەن كارىۋاتتا. — I am in bed ([2309718](https://tatoeba.org/en/sentences/show/2309718), FeuDRenais)\n- دېرىزە تاقاق. — The window is closed ([2298321](https://tatoeba.org/en/sentences/show/2298321), tarim222)\n\n## Animals\n- ئۇ مۈشۈك ئەمەس، ئىت. — That is not a cat, it is a dog ([475761](https://tatoeba.org/en/sentences/show/475761), FeuDRenais)\n- مۈشۈك ئىتتىن قورقىدۇ. — The cat is afraid of the dog ([2911570](https://tatoeba.org/en/sentences/show/2911570), FeuDRenais)\n- ئىت كەتتى. — The dog went away ([396128](https://tatoeba.org/en/sentences/show/396128), FeuDRenais)\n\n## What it is like\n- ئۇلار كىچىك. — They are small ([13799601](https://tatoeba.org/en/sentences/show/13799601), Uyghur10)\n- ئاچام چىرايلىق. — My older sister is pretty ([536649](https://tatoeba.org/en/sentences/show/536649), FeuDRenais)\n- بۇ كىتاب كىچىك. — This book is small ([838681](https://tatoeba.org/en/sentences/show/838681), FeuDRenais)\n- مەن سەندىن چىرايلىق. — I am prettier than you ([406249](https://tatoeba.org/en/sentences/show/406249), FeuDRenais)\n\n## Colours\n- ئۈستەل يېشىل. — The table is green ([13812448](https://tatoeba.org/en/sentences/show/13812448), Uyghur10)\n- بۇ ئۈستەل ئاق. — This table is white ([13812436](https://tatoeba.org/en/sentences/show/13812436), Uyghur10)\n- ئاسمان كۆك. — The sky is blue ([430770](https://tatoeba.org/en/sentences/show/430770), FeuDRenais)\n- قۇشلار قىزىل — The birds are red ([3631504](https://tatoeba.org/en/sentences/show/3631504), hsilver)\n\n## Numbers 1 to 6\n- سەن چىرايلىق بىر قىز. — You are a pretty girl ([2675719](https://tatoeba.org/en/sentences/show/2675719), FeuDRenais)\n- بىر ئالما يەۋاتىمەن. — I am eating an apple ([2353522](https://tatoeba.org/en/sentences/show/2353522), tarim222)\n- ئىككى بالىمىز بار. — We have two children ([408164](https://tatoeba.org/en/sentences/show/408164), FeuDRenais)\n- ئۇنىڭ ئۈچ بالىسى بار. — He has three children ([2204935](https://tatoeba.org/en/sentences/show/2204935), FeuDRenais)\n\n## From 7 to 100\n- بەش سەككىزدىن كىچىك. — Five is smaller than eight ([398894](https://tatoeba.org/en/sentences/show/398894), FeuDRenais)\n- ئون ئالتە ياشقا كىردىم. — I have turned sixteen (I entered the age of sixteen) ([517008](https://tatoeba.org/en/sentences/show/517008), FeuDRenais)\n- ئۇ سەككىز ياشقا كىرگەن. — She started at the age of eight ([4037751](https://tatoeba.org/en/sentences/show/4037751), FeuDRenais)\n\n## The city\n- بۇ بىر يول. — This is a road ([13812367](https://tatoeba.org/en/sentences/show/13812367), Uyghur10)\n- مەن مەكتەپتە ئوقۇيمەن. — I study at school ([407046](https://tatoeba.org/en/sentences/show/407046), FeuDRenais)\n- دۇكانغا بار. — Go to the shop ([2040768](https://tatoeba.org/en/sentences/show/2040768), tarim222)\n\n## Nature\n- مەن گۈل سېتىۋالدىم. — I bought flowers ([13827159](https://tatoeba.org/en/sentences/show/13827159), Uyghur10)\n- ئۇ گۈل ساتىدۇ. — She sells flowers ([2172152](https://tatoeba.org/en/sentences/show/2172152), tarim222)\n- دەريا بويلاپ ماڭدىم. — I walked along the river ([414420](https://tatoeba.org/en/sentences/show/414420), FeuDRenais)\n\n## What the weather is like\n- ھاۋا ئىسسىق. — The weather is hot ([2211831](https://tatoeba.org/en/sentences/show/2211831), tarim222)\n- يامغۇر يېغىۋاتىدۇ. — The rain is falling ([405712](https://tatoeba.org/en/sentences/show/405712), FeuDRenais)\n- شامال كۈچەيدى. — The wind got stronger ([1012218](https://tatoeba.org/en/sentences/show/1012218), tarim222)\n- ئۆي ئىسسىق. — The room is hot ([2198032](https://tatoeba.org/en/sentences/show/2198032), tarim222)\n\n## When\n- بۈگۈن ئىشلەمسەن؟ — Are you working today? ([13808344](https://tatoeba.org/en/sentences/show/13808344), Uyghur10)\n- بىز تۈنۈگۈن ئىشلىدۇق. — We worked yesterday ([13808526](https://tatoeba.org/en/sentences/show/13808526), Uyghur10)\n- سوغۇق كېچە ئىدى. — It was a cold night ([8960449](https://tatoeba.org/en/sentences/show/8960449), gheyret)\n- ھازىر ئالدىراشمەن. — I am busy now ([743680](https://tatoeba.org/en/sentences/show/743680), FeuDRenais)\n\n## Knowing\n- ياخشى سوئال. — Good question ([396087](https://tatoeba.org/en/sentences/show/396087), FeuDRenais)\n- ياخشى جاۋاب! — Good answer ([13847295](https://tatoeba.org/en/sentences/show/13847295), Uyghur10)\n- بۇ راست ئەمەس. — This is not true ([409220](https://tatoeba.org/en/sentences/show/409220), FeuDRenais)\n- كىتاب ئوقۇۋاتىمەن. — I am reading a book ([8781515](https://tatoeba.org/en/sentences/show/8781515), gheyret)\n- كىم خەت يازدى؟ — Who wrote the letter? ([410151](https://tatoeba.org/en/sentences/show/410151), FeuDRenais)\n\n## Shopping\n- ماڭا پۇل كېرەك. — I need money ([10477834](https://tatoeba.org/en/sentences/show/10477834), koala)\n- بۇ قىممەت ئەمەس. — This is not expensive ([401766](https://tatoeba.org/en/sentences/show/401766), FeuDRenais)\n- بۇ بىر سوۋغات. — This is a gift ([13813864](https://tatoeba.org/en/sentences/show/13813864), Uyghur10)\n- ئۇنىڭ پۇلى كۆپ. — He has a lot of money (his money is a lot) ([806762](https://tatoeba.org/en/sentences/show/806762), FeuDRenais)\n\n## The body\n- كۆزلىرىم كۆك. — My eyes are blue ([3892152](https://tatoeba.org/en/sentences/show/3892152), turklehceleri)\n- پۇتۇم ئاغرىۋاتىدۇ. — My foot hurts ([2034379](https://tatoeba.org/en/sentences/show/2034379), qilich_omer)\n- بېشىڭنى تۆۋەن تۇت. — Keep your head down ([13845022](https://tatoeba.org/en/sentences/show/13845022), Uyghur10)\n\n## The days\n- بۈگۈن شەنبە. — Today is Saturday ([661756](https://tatoeba.org/en/sentences/show/661756), FeuDRenais)\n- ئەتە يەكشەنبە. — Tomorrow is Sunday ([409407](https://tatoeba.org/en/sentences/show/409407), FeuDRenais)\n- تۈنۈگۈن پەيشەنبە ئىدى. — Yesterday was Thursday ([13808518](https://tatoeba.org/en/sentences/show/13808518), Uyghur10)\n- بۈگۈن جۇمە. — Today is Friday ([13808339](https://tatoeba.org/en/sentences/show/13808339), Uyghur10)\n- ئەتە يەكشەنبە كۈنى. — Tomorrow is the day of Sunday ([506465](https://tatoeba.org/en/sentences/show/506465), FeuDRenais)\n\n## Clothes\n- ماڭا يېڭى ئاياغ لازىم. — I need new shoes ([3355679](https://tatoeba.org/en/sentences/show/3355679), FeuDRenais)\n- ئاياغلىرىمنى ئەسكىرىتتىم. — I wore out my shoes ([2048309](https://tatoeba.org/en/sentences/show/2048309), tarim222)\n\n## Every day\n- ھازىر يەمدۇق؟ — Shall we eat now? ([13833631](https://tatoeba.org/en/sentences/show/13833631), Uyghur10)\n- ياخشى ئۇخلاڭ. — Sleep well ([8738672](https://tatoeba.org/en/sentences/show/8738672), gheyret)\n- ئۇ ئەرەبچە يازىدۇ. — He writes in Arabic ([722961](https://tatoeba.org/en/sentences/show/722961), FeuDRenais)\n\n## Coming and going\n- ئۇ كەلدىمۇ؟ — Has he come? ([2211912](https://tatoeba.org/en/sentences/show/2211912), tarim222)\n- نېمىشقا كەلمىدىڭ؟ — Why did you not come? ([426596](https://tatoeba.org/en/sentences/show/426596), FeuDRenais)\n- قاچان قايتىدۇ؟ — When will he return? ([410834](https://tatoeba.org/en/sentences/show/410834), FeuDRenais)\n\n## Wanting and being able\n- مۇمكىن ئەمەس! — It is not possible ([663989](https://tatoeba.org/en/sentences/show/663989), FeuDRenais)\n- ماڭا ياردەم كېرەك. — I need help ([3293279](https://tatoeba.org/en/sentences/show/3293279), ksuyghur)\n- نەچچە پۇل خالايسىز؟ — How much money do you want? ([775878](https://tatoeba.org/en/sentences/show/775878), FeuDRenais)\n\n## Music\n- ئۇ بىر ناخشا. — That is a song ([2195937](https://tatoeba.org/en/sentences/show/2195937), tarim222)\n- مۇزىكا ئاڭلايمەن. — I listen to music ([405960](https://tatoeba.org/en/sentences/show/405960), FeuDRenais)\n- مەن مۇزىكا ئۆگىنىمەن. — I am learning music ([398025](https://tatoeba.org/en/sentences/show/398025), FeuDRenais)\n- ئۇ ناخشا ئېيتالمايدۇ. — She cannot sing songs ([2195267](https://tatoeba.org/en/sentences/show/2195267), tarim222)\n\n## The journey\n- ئايرودروم قەيەردە؟ — Where is the airport? ([13811792](https://tatoeba.org/en/sentences/show/13811792), Uyghur10)\n- بانكا ئوڭ تەرەپتە. — The bank is on the right side ([10476595](https://tatoeba.org/en/sentences/show/10476595), koala)\n- بۇ يەردىن يىراق ئەمەس. — It is not far from this place ([407301](https://tatoeba.org/en/sentences/show/407301), FeuDRenais)\n- سول قولنى كۆتۈر — Raise your left hand ([806646](https://tatoeba.org/en/sentences/show/806646), tarim222)\n\n## Health\n- مەن دوختۇر. — I am a doctor ([2377344](https://tatoeba.org/en/sentences/show/2377344), FeuDRenais)\n- دورا ئىچ. — Drink the medicine ([817686](https://tatoeba.org/en/sentences/show/817686), tarim222)\n- مەن دوختۇرخانىدا. — I am in the hospital ([13819215](https://tatoeba.org/en/sentences/show/13819215), Uyghur10)\n- دوختۇر چاقىرىڭ. — Call a doctor ([2309537](https://tatoeba.org/en/sentences/show/2309537), tarim222)\n\n## The sky and the seasons\n- ھازىر كۈز بولدى. — Now it is autumn ([503751](https://tatoeba.org/en/sentences/show/503751), FeuDRenais)\n- باھار نەدە؟ — Where is spring? ([2350868](https://tatoeba.org/en/sentences/show/2350868), FeuDRenais)\n- كۈن چاقنىۋاتىدۇ. — The sun is shining ([400040](https://tatoeba.org/en/sentences/show/400040), FeuDRenais)\n\n## One's own land\n- سالام دۇنيا! — Hello, world ([867561](https://tatoeba.org/en/sentences/show/867561), FeuDRenais)\n- ھايات قاتتىق. — Life is hard ([2261798](https://tatoeba.org/en/sentences/show/2261798), tarim222)\n- يۇرتۇم ناھايىتى گۈزەل. — My homeland is very beautiful ([474081](https://tatoeba.org/en/sentences/show/474081), FeuDRenais)\n- مۇھەببەت بارمۇ؟ — Is there love? ([2195220](https://tatoeba.org/en/sentences/show/2195220), tarim222)\n"}

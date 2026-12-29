@@ -1,0 +1,5 @@
+/* Identidad del curso de persa: tonos exactos, titulares Lalezar (solo tiene un peso) y numeros en estrella de azulejo */
+:root{--fw:400}
+.curso{--bg:light-dark(#fff,#0c1740);--ink:light-dark(#12235e,#eef4ff);--soft:light-dark(#e2f6f5,#17275f);--line:light-dark(#b5dedd,#34488c);--main:light-dark(#12235e,#45c8c4);--onmain:light-dark(#fff,#0c1740);--red:light-dark(#c01736,#ff8296);--roce:#d9f5f3;--ac2:#a01029}
+.num::before,.num::after{content:"";position:absolute;inset:3px;border-radius:0;background:var(--soft);z-index:-1}.num::after{transform:rotate(45deg)}
+.done .num::before,.done .num::after{background:var(--tq)}

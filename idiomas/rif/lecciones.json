@@ -1,0 +1,453 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, presentarte, hablar de tu familia y de tu casa, y pedir lo que necesitas.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","Lo cotidiano","Hablar de los días, el trabajo, los viajes, la ropa y la familia.",[22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["ⴰⵣⵓⵍ","azul","hola","a z u l","Saludo amazigh moderno. En la calle oirás también el saludo árabe, «ssalamu ʿalikum»."],
+["ⵡⴰⵀ","wah","sí","w a h",""],
+["ⵍⵍⴰ","lla","no","l l a",""],
+["ⵄⴰⴼⴰⴽ","ʿafak","por favor","ʿ a f a k","Viene del árabe marroquí."],
+["ⵜⴰⵏⴻⵎⵎⵉⵔⵜ","thanemmiath","gracias","th a n e m m i muda th","Palabra amazigh moderna."],
+["ⵎⵍⵉⵃ","mlihh","bien/bueno","m l i hh",""]],
+"p":[
+["ⴰⵣⵓⵍ, ⵎⴰⵎⴻⵛ ⵜⴻⴵⵉⴷ?","azul mamesh thedyidh","Hola, ¿cómo estás?",[]],
+["ⵡⴰⵅⵅⴰ, ⵜⴰⵏⴻⵎⵎⵉⵔⵜ","wajja thanemmiath","Vale, gracias",[]],
+["ⵡⴰⵀ, ⵛⵡⴰⵢⵜ","wah shwayth","Sí, un poco",[]]],
+"g":["Cómo leer las lecciones","Las palabras van en tifinagh, de izquierda a derecha, y debajo tienes cómo suenan. Si aún no conoces las letras, empieza por la sección del alfabeto. En la pronunciación, th es la z de España; dh, la d de «cada»; sh, la de show; zh, la j francesa; gh, una r francesa; hh, una h fuerte, y ʿ, un apretón en la garganta. La z zumba como una abeja, la j es la nuestra y la vocal doble es larga.",[0,1]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["ⵏⴻⵛⵛ","nesh","yo","n e sh sh",""],
+["ⵛⴻⴽⴽ","shekk","tú (a un hombre)/tú","sh e k k",""],
+["ⵛⴻⵎⵎ","shemm","tú (a una mujer)/tú","sh e m m",""],
+["ⵏⴻⵜⵜⴰ","netta","él","n e t t a",""],
+["ⵏⴻⵜⵜⴰⵜ","nettath","ella","n e t t a th",""],
+["ⵏⴻⵛⵛⵉⵏ","nesshin","nosotros/nosotras","n e sh sh i n",""]],
+"p":[
+["ⵏⴻⵛⵛ ⴷ ⴰⵔⵉⴼⵉ","nesh dh arifi","Soy rifeño",[]],
+["ⵛⴻⴽⴽ ⴷ ⴰⵎⴰⵣⵉⵖ","shekk dh amazigh","Eres amazigh",[]],
+["ⵏⴻⵜⵜⴰⵜ ⴷ ⵜⴰⵎⴰⵣⵉⵖⵜ","nettath dh thamazighth","Ella es amazigh",[]],
+["ⵏⴻⵛⵛⵉⵏ ⴷ ⵉⵎⴰⵣⵉⵖⴻⵏ","nesshin dh imazighen","Somos amazighes",[]]],
+"g":["ⴷ: soy, eres, es","No hace falta un verbo ser: se pone ⴷ entre las dos palabras y vale para todas las personas. ⵏⴻⵛⵛ ⴷ ⴰⵔⵉⴼⵉ (nesh dh arifi) es, palabra por palabra, «yo ser rifeño».",[0,1]]},
+
+{"n":"Nombre y lengua",
+"w":[
+["ⵉⵙⴻⵎ","isem","nombre","i s e m",""],
+["ⴰⵔⵉⴼⵉ","arifi","rifeño","a r i f i","Una mujer es ⵜⴰⵔⵉⴼⴻⵛⵜ (tharifeshth) o ⵜⴰⵔⵉⴼⵉⵜ (tharifith)."],
+["ⴰⵎⴰⵣⵉⵖ","amazigh","amazigh/bereber","a m a z i gh","El plural es ⵉⵎⴰⵣⵉⵖⴻⵏ (imazighen)."],
+["ⵜⴰⵎⴰⵣⵉⵖⵜ","thamazighth","lengua amazigh/bereber","th a m a z i gh th","También es una mujer amazigh."],
+["ⴰⵡⴰⵔ","awar","palabra/habla","a w a r",""],
+["ⵜⴰⵎⵎⵓⵔⵜ","thammuath","país/tierra","th a m m u muda th",""]],
+"p":[
+["ⵎⴰⵎⴻⵛ ⴷ ⴰⵛ ⵇⵇⴰⵔⴻⵏ?","mamesh dh ash qqaren","¿Cómo te llamas?",[]],
+["ⵏⴻⵛⵛ ⵇⵇⴰⵔⴻⵏ-ⴰⵢⵉ ⵜⵓⵎ","nesh qqaren-ayi tom","Me llamo Tom",[]],
+["ⵎⴰ ⵜⴻⵙⵙⴰⵡⴰⵔⴻⴷ ⵜⴰⵎⴰⵣⵉⵖⵜ?","ma thessawaredh thamazighth","¿Hablas amazigh?",[]],
+["ⵙⵙⵉⵡⵔⴻⵖ ⵜⴰⵙⵒⴰⵏⵢⵓⵜ","ssiwregh thaspanyuth","Hablo español",[]]],
+"g":["Cómo te llamas","ⵇⵇⴰⵔⴻⵏ (qqaren) es «dicen» o «llaman». La pregunta es, en realidad, «¿cómo te llaman?», y se responde ⵇⵇⴰⵔⴻⵏ-ⴰⵢⵉ (qqaren-ayi), me llaman. A una mujer se le dice ⴰⵎ (am) en vez de ⴰⵛ (ash). Y ⵎⴰ (ma) al principio de una frase la convierte en pregunta de sí o no.",[0,2]]},
+
+{"n":"La familia",
+"w":[
+["ⴱⴰⴱⴰ","baba","padre/mi padre/papá","b a b a",""],
+["ⵢⴻⵎⵎⴰ","yemma","madre/mi madre/mamá","y e m m a",""],
+["ⵓⵎⴰ","uma","hermano/mi hermano","u m a",""],
+["ⵓⵞⵎⴰ","uchma","hermana/mi hermana","u ch m a",""],
+["ⵎⵎⵉ","mmi","hijo/mi hijo","m m i",""],
+["ⵢⴻⴵⵉ","yedyi","hija/mi hija","y e dy i",""]],
+"p":[
+["ⵡⴰ ⴷ ⴱⴰⴱⴰ","wa dh baba","Este es mi padre",[]],
+["ⵡⴰ ⴷ ⵓⵎⴰ","wa dh uma","Este es mi hermano",[]],
+["ⵜⴰ ⴷ ⵓⵞⵎⴰ","tha dh uchma","Esta es mi hermana",[]],
+["ⵖⴰⵔ-ⵉ ⵓⵎⴰ","ghaa-i uma","Tengo un hermano",[]]],
+"g":["Mi padre, mi hermana","Los nombres de la familia ya llevan dentro el «mi»: ⴱⴰⴱⴰ (baba) es padre y también mi padre. ⵡⴰ (wa) es este y ⵜⴰ (tha), esta: en rifeño lo femenino suele empezar por ⵜ.",[0,2]]},
+
+{"n":"Personas",
+"w":[
+["ⴰⵔⵢⴰⵣ","aayaz","hombre/marido","a muda y a z",""],
+["ⵜⴰⵎⵖⴰⵔⵜ","thamghaath","mujer/esposa","th a m gh a muda th",""],
+["ⴰⵃⴻⵏⵊⵉⵔ","ahhenzhia","niño/chico","a hh e n zh i muda",""],
+["ⵜⴰⵃⴻⵏⵊⵉⵔⵜ","thahhenzhiath","niña/chica","th a hh e n zh i muda th",""],
+["ⴰⵎⴻⴷⴷⵓⴽⴻⵔ","amedduker","amigo","a m e d d u k e r",""],
+["ⵉⵡⴷⴰⵏ","iwdhan","gente/personas","i w dh a n",""]],
+"p":[
+["ⵎⴰⵏⵉ ⵢⴻⴵⴰ ⵓⵃⴻⵏⵊⵉⵔ?","mani yedya uhhenzhia","¿Dónde está el niño?",[]],
+["ⵡⵉ ⵢⴻⴵⴰⵏ ⴷⵉ ⵜⴰⴷⴷⴰⵔⵜ?","wi yedyan dhi thaddaath","¿Quién está en la casa?",[]],
+["ⵛⴻⴽⴽ ⵡⴰⴵⵉ ⴷ ⴰⵎⴻⴷⴷⵓⴽⴻⵔ-ⵏⵏⴻⵖ","shekk wadyi dh amedduker-nnegh","Tú no eres nuestro amigo",[]]],
+"g":["Masculino y femenino","Los nombres masculinos suelen empezar por ⴰ, y los femeninos llevan una ⵜ delante y otra detrás: ⴰⵃⴻⵏⵊⵉⵔ (ahhenzhia), niño; ⵜⴰⵃⴻⵏⵊⵉⵔⵜ (thahhenzhiath), niña. En algunas posiciones la ⴰ del principio pasa a ⵓ, como en este ejemplo: ⵓⵃⴻⵏⵊⵉⵔ (uhhenzhia).",[0]]},
+
+{"n":"Comer",
+"w":[
+["ⴰⵎⴰⵏ","aman","agua","a m a n","Es una palabra plural."],
+["ⴰⵖⵔⵓⵎ","aghrum","pan","a gh r u m",""],
+["ⴰⵢⵙⵓⵎ","aysum","carne","a y s u m",""],
+["ⴰⵙⵔⴻⵎ","asrem","pescado/pez","a s r e m",""],
+["ⵜⴰⵎⴻⴵⴰⵞ","thamedyach","huevo","th a m e dy a ch","El plural es ⵜⵉⵎⴻⴵⴰⵔⵉⵏ (thimedyarin)."],
+["ⴰⵜⴰⵢ","athay","té","a th a y",""]],
+"p":[
+["ⵎⴰ ⵜⴻⵅⵙⴻⴷ ⴰⵎⴰⵏ?","ma thejsedh aman","¿Quieres agua?",[]],
+["ⵙⴻⵙⵙⴻⵖ ⴰⵎⴰⵏ","sessegh aman","Bebo agua",[]],
+["ⵏⴻⵜⵜⴻⵜ ⵜⵉⵎⴻⴵⴰⵔⵉⵏ","netteth thimedyarin","Comemos huevos",[]],
+["ⵏⴻⵛⵛⴰ ⴰⵢⵙⵓⵎ","nessha aysum","Hemos comido carne",[]]]},
+
+{"n":"Más comida y bebida",
+"w":[
+["ⴰⵖⵉ","aghi","leche","a gh i","En algunas zonas del Rif es el suero de leche."],
+["ⵔⵇⴻⵀⵡⴰ","rqehwa","café","r q e h w a","También la cafetería."],
+["ⵜⴰⵎⵎⴻⵏⵜ","thamment","miel","th a m m e n t",""],
+["ⵣⵣⴻⵛⵜ","zzeshth","aceite","z z e sh th",""],
+["ⵜⴰⵎⴻⴵⴰⵃⵜ","thamedyahhth","sal","th a m e dy a hh th",""]],
+"p":[
+["ⵎⵉⵏ ⵜⴻⵅⵙⴻⴷ?","min thejsedh","¿Qué quieres?",[]],
+["ⴰⵔⵣⵓⵖ ⴰⵎⴰⵏ ⵉⵃⵎⴰⵏ","aazugh aman ihhman","Quiero agua caliente",[]],
+["ⵡⴰⵔ ⴰⵔⵣⵓⵖ ⵛⴰ","waa aazugh sha","No quiero",[]],
+["ⵅⵙⴻⵖ ⴰⴷ ⵛⵛⴻⵖ","jsegh adh sshegh","Quiero comer",[]]],
+"g":["Decir que no","Para negar se pone ⵡⴰⵔ (waa) delante del verbo y, a menudo, ⵛⴰ (sha) detrás: ⴰⵔⵣⵓⵖ (aazugh), quiero; ⵡⴰⵔ ⴰⵔⵣⵓⵖ ⵛⴰ (waa aazugh sha), no quiero. Querer se dice con dos verbos, ⵅⵙⴻⵖ (jsegh) y ⴰⵔⵣⵓⵖ (aazugh).",[2,1]]},
+
+{"n":"La casa",
+"w":[
+["ⵜⴰⴷⴷⴰⵔⵜ","thaddaath","casa","th a d d a muda th",""],
+["ⵜⴰⵡⵡⵓⵔⵜ","thawwuath","puerta","th a w w u muda th",""],
+["ⵔⴽⴰⵣⵉ","rkazi","ventana","r k a z i",""],
+["ⵇⴰⵎⴰ","qama","cama","q a m a",""],
+["ⵔⴽⵓⵔⵙⵉ","rkuasi","silla","r k u muda s i",""],
+["ⵎⵉⵙⵙⴰ","missa","mesa","m i s s a",""]],
+"p":[
+["ⴰⵔⵥⴻⵎ ⵜⴰⵡⵡⵓⵔⵜ","aazem thawwuath","Abre la puerta",[]],
+["ⵇⵇⴻⵏ ⵜⴰⵡⵡⵓⵔⵜ","qqen thawwuath","Cierra la puerta",[]],
+["ⵜⴰⴷⴷⴰⵔⵜ-ⵏⵏⵉ ⵜⴻⵎⵖⴰⵔ","thaddaath-nni themghaa","Esa casa es grande",[]],
+["ⵇⴰ-ⵜ ⴷⵉ ⵜⴰⴷⴷⴰⵔⵜ","qa-th dhi thaddaath","Él está en casa",[]]]},
+
+{"n":"Animales",
+"w":[
+["ⴰⵢⴷⵉ","aydhi","perro","a y dh i",""],
+["ⵎⵓⵛⵛ","mush","gato","m u sh sh",""],
+["ⵢⵉⵙ","yis","caballo","y i s",""],
+["ⴰⵖⵢⵓⵔ","aghyur","burro","a gh y u r",""],
+["ⵜⴰⴼⵓⵏⴰⵙⵜ","thafunast","vaca","th a f u n a s t",""],
+["ⴰⵊⴹⵉⴹ","azhdhidh","pájaro","a zh dh i dh",""]],
+"p":[
+["ⵖⴰⵔ-ⵙ ⴰⵢⴷⵉ","ghaa-s aydhi","Tiene un perro",[]],
+["ⵓⵎⴰ ⵖⴰⵔ-ⵙ ⴰⵢⴷⵉ","uma ghaa-s aydhi","Mi hermano tiene un perro",[]],
+["ⵖⴰⵔ-ⵏⴻⵖ ⵎⵓⵛⵛ ⴷ ⴰⵛⴻⵎⵔⴰⵔ","ghaa-negh mush dh ashemrar","Tenemos un gato blanco",[]]],
+"g":["Tener","No hay un verbo tener: se usa ⵖⴰⵔ (ghaa), «en casa de», con una terminación: ⵖⴰⵔ-ⵉ (ghaa-i), tengo; ⵖⴰⵔ-ⵙ (ghaa-s), tiene; ⵖⴰⵔ-ⵏⴻⵖ (ghaa-negh), tenemos. Y no se dice un ni una: ⵖⴰⵔ-ⵙ ⴰⵢⴷⵉ (ghaa-s aydhi), tiene perro.",[0,2]]},
+
+{"n":"Lugares",
+"w":[
+["ⵜⴰⵏⴷⵉⵏⵜ","thandint","ciudad","th a n d i n t",""],
+["ⴰⴷⵔⴰⵔ","adhraa","montaña","a dh r a muda",""],
+["ⵔⴻⴱⵃⴰⵔ","rebhhaa","mar/playa","r e b hh a muda",""],
+["ⵉⵖⵣⴰⵔ","ighzaa","río","i gh z a muda",""],
+["ⴰⴱⵔⵉⴷ","abridh","camino/carretera","a b r i dh",""],
+["ⵙⵙⵓⵇ","ssuq","mercado","s s u q",""]],
+"p":[
+["ⵎⴰⵏⵉ ⵢⴻⵍⵍⴰ ⵓⴱⵔⵉⴷ?","mani yella ubridh","¿Dónde está el camino?",[]],
+["ⵎⴰⵏⵉ ⵜⵣⴻⴷⴷⵖⴻⴷ?","mani thzeddghedh","¿Dónde vives?",[]],
+["ⵏⴻⵜⵜⴰ ⵉⵣⴻⴷⴷⴻⵖ ⴷⵉ ⵟⴰⵏⵊⴰ","netta izeddegh dhi tánzha","Él vive en Tánger",[]],
+["ⵉⵔⵓⵃ ⵖⴰⵔ ⵢⴻⵖⵣⴰⵔ","iruhh ghaa yeghzaa","Fue al río",[]]],
+"g":["En y hacia","ⴷⵉ (dhi) es en. ⵖⴰⵔ (ghaa), que ya conoces de «tener», es también a o hacia. Detrás de ellas cambia la primera letra del nombre: ⵉⵖⵣⴰⵔ (ighzaa), río, pasa a ⵢⴻⵖⵣⴰⵔ (yeghzaa).",[2,3]]},
+
+{"n":"El cielo y el tiempo",
+"w":[
+["ⵜⴼⵓⵛⵜ","thfushth","sol","th f u sh th",""],
+["ⵢⵓⵔ","yua","luna/mes","y u muda",""],
+["ⵉⵜⵔⵉ","ithri","estrella","i th r i",""],
+["ⴰⵏⵥⴰⵔ","anzaa","lluvia","a n z a muda",""],
+["ⴰⴷⴼⴻⵔ","adhfer","nieve","a dh f e r",""],
+["ⴰⵙⴻⵎⵎⵉⴹ","asemmidh","frío/viento frío","a s e m m i dh",""]],
+"p":[
+["ⵉⵛⵛⴰⵜ ⴰⵏⵥⴰⵔ","isshath anzaa","Está lloviendo",[]],
+["ⵉⵛⵛⴰⵜ ⴰⵏⵥⴰⵔ ⴰⵟⵟⴰⵙ","isshath anzaa attas","Llueve mucho",[]],
+["ⴰⵙⴻⵎⵎⵉⴹ ⴰⵟⵟⴰⵙ ⴰⵙⵙ-ⴰ","asemmidh attas ass-a","Hoy hace mucho frío",[]]],
+"g":["La lluvia golpea","Para decir que llueve se dice que la lluvia golpea: ⵉⵛⵛⴰⵜ ⴰⵏⵥⴰⵔ (isshath anzaa). ⴰⵟⵟⴰⵙ (attas), mucho, va detrás.",[0,1]]},
+
+{"n":"Números del 1 al 5",
+"w":[
+["ⵉⵊⵊⴻⵏ","izhzhen","uno","i zh zh e n",""],
+["ⵜⵏⴰⵢⴻⵏ","thnayen","dos","th n a y e n",""],
+["ⵜⵔⴰⵜⴰ","thratha","tres","th r a th a",""],
+["ⴰⵔⴻⴱⵄⴰ","arebʿa","cuatro","a r e b ʿ a",""],
+["ⵅⴻⵎⵙⴰ","jemsa","cinco","j e m s a",""]],
+"p":[
+["ⵖⴰⵔ-ⵉ ⵉⵊⵊⴻⵏ ⵓⵎⴰ","ghaa-i izhzhen uma","Tengo un hermano",[]],
+["ⵉⵊⵊⴻⵏ ⵜⵡⴰⵍⴰ ⵄⴰⴼⴰⴽ","izhzhen thwala ʿafak","Una vez, por favor",[]],
+["ⵇⵇⴰⵄ ⵉⵊⴰⵔⵡⴰⵏ ⵖⴰⵔ-ⵙⴻⵏ ⴰⵔⴻⴱⵄⴰ ⵉⴹⴰⵔⴻⵏ","qqaʿ izhaawan ghaa-sen arebʿa idharen","Todas las ranas tienen cuatro patas",[]]],
+"g":["Números prestados","Solo ⵉⵊⵊⴻⵏ (izhzhen), uno, es un número amazigh. A partir del dos, el rifeño usa los números árabes, y el nombre que va detrás se pone en plural: ⴰⵔⴻⴱⵄⴰ ⵉⴹⴰⵔⴻⵏ (arebʿa idharen), cuatro patas.",[0,2]]},
+
+{"n":"Números del 6 al 10",
+"w":[
+["ⵙⴻⵜⵜⴰ","setta","seis","s e t t a",""],
+["ⵙⴻⴱⵄⴰ","sebʿa","siete","s e b ʿ a",""],
+["ⵜⵎⴻⵏⵢⴰ","thmenya","ocho","th m e n y a",""],
+["ⵜⴻⵙⵄⴰ","thesʿa","nueve","th e s ʿ a",""],
+["ⵄⴻⵛⵔⴰ","ʿeshra","diez","ʿ e sh r a",""],
+["ⵜⴰⵙⵙⴰⵄⴻⵜ","thassaʿeth","hora/reloj","th a s s a ʿ e th",""]],
+"p":[
+["ⵎⴻⵛⵃⴰⵔ ⵜⴰⵙⵙⴰⵄⴻⵜ?","meshhhar thassaʿeth","¿Qué hora es?",[]],
+["ⵖⴰⵔ-ⵉ ⵄⵉⵛⵔⵉⵏ ⵉⵙⴻⴳⴳⵯⵓⵙⴰ","ghaa-i ʿishrin iseggwusa","Tengo veinte años",[]],
+["ⵛⵃⴰⵍ ⵏ ⵡⵓⵙⵙⴰⵏ ⵢⴻⵍⵍⴰⵏ ⴷⵉ ⵙⵉⵎⴰⵏⴰ?","shhhal n wussan yellan dhi simana","¿Cuántos días hay en una semana?",[]]]},
+
+{"n":"El cuerpo",
+"w":[
+["ⴰⵣⴻⴵⵉⴼ","azedyif","cabeza","a z e dy i f",""],
+["ⴼⵓⵙ","fus","mano/brazo","f u s",""],
+["ⵜⵉⵟⵟ","thitt","ojo","th i t t","El plural es ⵜⵉⵟⵟⴰⵡⵉⵏ (thittawin)."],
+["ⴰⵇⴻⵎⵎⵓⵎ","aqemmum","boca","a q e m m u m",""],
+["ⴰⵎⴻⵥⵥⵓⵖ","amezzugh","oreja/oído","a m e z z u gh",""],
+["ⴹⴰⵔ","dhaa","pie/pierna","dh a muda","El plural es ⵉⴹⴰⵔⴻⵏ (idharen)."]],
+"p":[
+["ⵉⵇⴻⵚⵚ-ⴰⵢⵉ ⴰⵄⴻⴷⴷⵉⵙ","iqess-ayi aʿeddis","Me duele la barriga",[]],
+["ⵜⴻⵇⵇⴻⵏ ⵜⵉⵟⵟⴰⵡⵉⵏ-ⵏⵏⴻⵙ","theqqen thittawin-nnes","Ella cerró los ojos",[]],
+["ⵖⴰⵔ-ⵉ ⵉⵎⴻⵥⵥⵓⵖⴻⵏ, ⵜⴻⵙⵙⵏⴻⴷ","ghaa-i imezzughen thessnedh","Tengo oídos, ¿sabes?",[]]],
+"g":["Mi, tu, su","El posesivo va detrás del nombre: -ⵉⵏⵓ (-inu), mi; -ⵏⵏⴻⴽ (-nnek), tu, a un hombre; -ⵏⵏⴻⵎ (-nnem), tu, a una mujer; -ⵏⵏⴻⵙ (-nnes), su. Sus ojos es ⵜⵉⵟⵟⴰⵡⵉⵏ-ⵏⵏⴻⵙ (thittawin-nnes).",[1]]},
+
+{"n":"Cómo son las cosas",
+"w":[
+["ⴰⵎⴻⵇⵇⵔⴰⵏ","ameqqran","grande","a m e q q r a n",""],
+["ⴰⵎⴻⵥⵥⵢⴰⵏ","amezzyan","pequeño/joven","a m e z z y a n",""],
+["ⵊⵊⴷⵉⴷ","zhzhdhidh","nuevo/nueva","zh zh dh i dh",""],
+["ⴰⵡⴻⵙⵙⴰⵔ","awessaa","viejo/anciano","a w e s s a muda","De personas."],
+["ⵢⴻⵛⵏⴰ","yeshna","es bonito/bonito/es bueno","y e sh n a","Es un verbo. En femenino, ⵜⴻⵛⵏⴰ (theshna)."],
+["ⴰⵄⴻⴼⴼⴰⵏ","aʿeffan","feo/malo","a ʿ e f f a n",""]],
+"p":[
+["ⵡⴰ ⵢⴻⵛⵏⴰ","wa yeshna","Este es bonito",[]],
+["ⵜⴰⴷⴷⴰⵔⵜ-ⵏⵏⵉ ⴷ ⵜⴰⵎⴻⵇⵇⵔⴰⵏⵜ","thaddaath-nni dh thameqqrant","Esa casa es grande",[]],
+["ⵖⴰⵔ-ⵉ ⵉⵊⵊⴻⵏ ⵟⵟⵓⵎⵓⴱⵉⵏ ⴷ ⵊⵊⴷⵉⴷ","ghaa-i izhzhen ttumubin dh zhzhdhidh","Tengo un coche nuevo",[]],
+["ⵖⴰⵔ-ⵙ ⵟⵟⵓⵏⵓⴱⵉⵍ ⴷ ⴰⵎⴻⵥⵥⵢⴰⵏ","ghaa-s ttunubil dh amezzyan","Tiene un coche pequeño",[]]],
+"g":["El adjetivo concuerda","Igual que los nombres, los adjetivos se ponen en femenino con dos ⵜ: ⴰⵎⴻⵇⵇⵔⴰⵏ (ameqqran), grande; ⵜⴰⵎⴻⵇⵇⵔⴰⵏⵜ (thameqqrant), en femenino. Muchas veces llevan delante la ⴷ de «ser».",[1,3]]},
+
+{"n":"Colores",
+"w":[
+["ⴰⵛⴻⵎⵔⴰⵔ","ashemrar","blanco","a sh e m r a r",""],
+["ⴰⴱⴰⵔⵛⴰⵏ","abaashan","negro","a b a muda sh a n",""],
+["ⴰⵣⴻⴳⴳⵯⴰⵖ","azeggwagh","rojo","a z e g g w a gh","El signo pequeño ⵯ añade una u muy corta a la g."],
+["ⴰⵣⵉⵣⴰ","aziza","azul/verde","a z i z a","Sirve para los dos colores."],
+["ⴰⵡⵔⴰⵖ","awragh","amarillo/pálido","a w r a gh",""]],
+"p":[
+["ⵛⴰⵔ ⴷ ⴰⵣⴻⴳⴳⵯⴰⵖ","shar dh azeggwagh","La tierra es roja",[]],
+["ⴰⵢⴷⵉ-ⵉⵏⵓ ⴷ ⴰⵛⴻⵎⵔⴰⵔ","aydhi-inu dh ashemrar","Mi perro es blanco",[]],
+["ⵖⴰⵔ-ⵙ ⵜⵔⵉⴽⵓ ⴷ ⴰⴱⴰⵔⵛⴰⵏ","ghaa-s trikú dh abaashan","Tiene un jersey negro",[]]]},
+
+{"n":"Preguntas",
+"w":[
+["ⵡⵉ","wi","quién","w i",""],
+["ⵎⵉⵏ","min","qué","m i n",""],
+["ⵎⴰⵏⵉ","mani","dónde/adónde","m a n i",""],
+["ⵎⴻⵔⵎⵉ","mermi","cuándo","m e r m i",""],
+["ⵎⴰⵎⴻⵛ","mamesh","cómo","m a m e sh",""],
+["ⵎⴰⵢⴻⵎⵎⵉ","mayemmi","por qué","m a y e m m i",""]],
+"p":[
+["ⵡⵉ ⴷ ⵢⵓⵙⵉⵏ?","wi dh yusin","¿Quién ha venido?",[]],
+["ⵎⵉⵏ ⵜⵜⴻⴳⴳⴻⴷ?","min tteggedh","¿Qué haces?",[]],
+["ⵎⴰⵏⵉ ⵇⴰ-ⵛⴻⴽⴽ?","mani qa-shekk","¿Dónde estás?",[]],
+["ⵎⴰⵏⵉ ⵜⴻⴳⴳⵓⵔⴻⴷ ⵔⴻⵅⵅⵓ?","mani thegguredh rejju","¿Adónde vas ahora?",[]]]},
+
+{"n":"Lo que hago y lo que quiero",
+"w":[
+["ⵅⵙⴻⵖ","jsegh","quiero/amo/me gusta","j s e gh",""],
+["ⵙⵙⵏⴻⵖ","ssnegh","sé/conozco","s s n e gh",""],
+["ⵜⴻⵜⵜⴻⵖ","thettegh","como (de comer)/como","th e t t e gh",""],
+["ⵙⴻⵙⵙⴻⵖ","sessegh","bebo","s e s s e gh",""],
+["ⵅⴻⴷⴷⵎⴻⵖ","jeddmegh","trabajo","j e d d m e gh",""]],
+"p":[
+["ⵅⵙⴻⵖ-ⵛⴻⵎⵎ","jsegh-shemm","Te quiero (a una mujer)",[]],
+["ⵜⵜⴻⵅⵙⴻⵖ ⵢⴻⵎⵎⴰ ⴷ ⴱⴰⴱⴰ","ttejsegh yemma dh baba","Quiero a mi madre y a mi padre",[]],
+["ⵎⴰⵏⵉ ⵜⵅⴻⴷⴷⵎⴻⴷ?","mani thjeddmedh","¿Dónde trabajas?",[]],
+["ⵎⴰ ⵜⴻⵄⵊⴻⴱ-ⴰⵛ?","ma theʿzheb-ash","¿Te gusta?",[]]],
+"g":["Yo y tú en el verbo","La terminación dice quién hace la acción. Con yo es ⵖ: ⵅⴻⴷⴷⵎⴻⵖ (jeddmegh), trabajo. Con tú, ⵜ delante y ⴷ detrás: ⵜⵅⴻⴷⴷⵎⴻⴷ (thjeddmedh), trabajas. Por eso el pronombre casi nunca hace falta.",[2,0]]},
+
+{"n":"Ven, siéntate, espera",
+"w":[
+["ⴰⵙ-ⴷ","as-dh","ven","a s - dh",""],
+["ⵇⵇⵉⵎ","qqim","siéntate/quédate","q q i m",""],
+["ⴱⴻⴷⴷ","bedd","párate/ponte de pie/levántate","b e d d",""],
+["ⵔⴰⵊⴰ","razha","espera","r a zh a",""],
+["ⴰⵡⵉ","awi","coge/llévate/lleva","a w i",""],
+["ⵙⵙⵉⵡⴻⵔ","ssiwer","habla","s s i w e r",""]],
+"p":[
+["ⴰⵙ-ⴷ ⵖⴰⵔ-ⵉ","as-dh ghaa-i","Ven hacia mí",[]],
+["ⵔⴰⵊⴰ-ⴰⵏⴻⵖ ⴷⴰ","razha-anegh dha","Espéranos aquí",[]],
+["ⵇⵇⵉⵎ ⴽⵉⴷ-ⵉ","qqim kidh-i","Quédate conmigo",[]],
+["ⵙⵙⵉⵡⴻⵔ ⵙ ⵜⵎⴰⵣⵉⵖⵜ","ssiwer s thmazighth","Habla en amazigh",[]]]},
+
+{"n":"Hoy, ayer, mañana",
+"w":[
+["ⴰⵙⵙ-ⴰ","ass-a","hoy","a s s - a","Literalmente «este día». También se dice ⵏⵀⴰⵔ-ⴰ (nhaa-a)."],
+["ⵉⴹⴻⵏⵏⴰⴹ","idhennadh","ayer","i dh e n n a dh",""],
+["ⵜⵉⵡⴻⵛⵛⴰ","thiwessha","mañana","th i w e sh sh a",""],
+["ⵔⴻⵅⵅⵓ","rejju","ahora","r e j j u",""],
+["ⴵⵉⵔⴻⵜ","dyireth","noche","dy i r e th",""],
+["ⵜⴰⵎⴻⴷⴷⵉⵜ","thameddith","tarde/atardecer","th a m e d d i th",""]],
+"p":[
+["ⵓⵙⵉⵖ-ⴷ ⴰⵙⵙ-ⴰ","usigh-dh ass-a","He venido hoy",[]],
+["ⵏⵀⴰⵔ-ⴰ ⴷ ⵔⴰⵔⴱⴻⵄ","nhaa-a dh raabeʿ","Hoy es miércoles",[]],
+["ⵜⵉⵡⴻⵛⵛⴰ ⴷ ⵔⴰⵔⴱⴻⵄ","thiwessha dh raabeʿ","Mañana es miércoles",[]],
+["ⵉⵛⵛⴰⵜ ⴰⵏⵥⴰⵔ ⵔⴻⵅⵅⵓ","isshath anzaa rejju","Ahora está lloviendo",[]]]},
+
+{"n":"Perdón, no entiendo",
+"w":[
+["ⴼⵀⴻⵎ","fhem","entender","f h e m",""],
+["ⵙⵙⴻⵏ","ssen","saber/conocer","s s e n",""],
+["ⵛⵡⴰⵢⵜ","shwayth","un poco","sh w a y th",""],
+["ⴰⵟⵟⴰⵙ","attas","mucho/muy","a t t a s",""],
+["ⵡⴰⵍⵓ","walu","nada","w a l u",""],
+["ⵡⴰⵅⵅⴰ","wajja","vale/de acuerdo","w a j j a",""]],
+"p":[
+["ⵡⴰⵔ ⵙⵙⵉⵏⴻⵖ","waa ssinegh","No sé",[]],
+["ⵏⴻⵛⵛ ⵡⴰⵔ ⴼⴻⵀⵎⴻⵖ","nesh waa fehmegh","No entiendo",[]],
+["ⵙⵙⵉⵡⴻⵔ ⴷⵔⵓⵙ ⴷⵔⵓⵙ, ⵄⴰⴼⴰⴽ","ssiwer dhrus dhrus ʿafak","Habla despacio, por favor",[]],
+["ⵎⴰ ⵜⴻⵙⵙⵏⴻⴷ ⵜⴰⴳⵍⵉⵏⵣⵉⵜ?","ma thessnedh thaglinzith","¿Sabes inglés?",[]]],
+"g":["Poco a poco","Repetir una palabra le da otro matiz: ⴷⵔⵓⵙ (dhrus) es poco, y ⴷⵔⵓⵙ ⴷⵔⵓⵙ (dhrus dhrus), poco a poco, despacio.",[2]]},
+
+{"n":"Comprar y pedir ayuda",
+"w":[
+["ⵎⴻⵛⵃⴰⵔ","meshhhar","cuánto/cuántos","m e sh hh a r","También se oye ⵛⵃⴰⵍ (shhhal)."],
+["ⵜⵜⵎⴻⵏⵢⴰⵜ","ttmenyath","dinero","t t m e n y a th",""],
+["ⵔⴻⴼⵔⵓⵙ","refrus","monedas/dinero","r e f r u s",""],
+["ⴰⴹⴱⵉⴱ","adhbib","médico","a dh b i b",""],
+["ⴷⴷⵡⴰ","ddwa","medicina/medicamento","d d w a",""],
+["ⵙⴱⵉⵟⴰⵔ","sbitaa","hospital","s b i t a muda",""]],
+"p":[
+["ⵙ ⵎⴻⵛⵃⴰⵔ ⵡⴻⵏⵏⵉ?","s meshhhar wenni","¿Cuánto cuesta eso?",[]],
+["ⴰⵙⵙ-ⴰ ⵔⴰⵃⴻⵖ ⵖⴰⵔ ⵓⴹⴱⵉⴱ","ass-a rahhegh ghaa udhbib","Hoy he ido al médico",[]],
+["ⵡⴻⴷⴷⴰⵔⴻⵖ ⵡⴻⴱⵔⵉⴷ ⴷⵉ ⵏⵢⵓ ⵢⵓⵔⴽ","weddaregh webridh dhi niu york","Me perdí en Nueva York",[]]],
+"g":["Pedir el precio","ⵙ ⵎⴻⵛⵃⴰⵔ (s meshhhar) es «por cuánto»: la pregunta entera es «¿por cuánto es eso?». ⵡⴻⵏⵏⵉ (wenni) es ese o eso.",[0]]},
+
+{"n":"Los días de la semana",
+"w":[
+["ⵔⴻⵜⵏⴰⵢⴻⵏ","rethnayen","lunes","r e th n a y e n",""],
+["ⵜⵜⵔⴰⵜⴰ","ttratha","martes","t t r a th a",""],
+["ⵔⴰⵔⴱⴻⵄ","raabeʿ","miércoles","r a muda b e ʿ",""],
+["ⵔⴻⵅⵎⵉⵙ","rejmis","jueves","r e j m i s",""],
+["ⵊⵊⴻⵎⵄⴰ","zhzhemʿa","viernes","zh zh e m ʿ a","El día de la oración en la mezquita."],
+["ⵙⵉⵎⴰⵏⴰ","simana","semana","s i m a n a","Viene del español."]],
+"p":[
+["ⵏⵀⴰⵔ-ⴰ ⴷ ⵔⴻⵜⵏⴰⵢⴻⵏ","nhaa-a dh rethnayen","Hoy es lunes",[]],
+["ⵏⵀⴰⵔ-ⴰ ⴷ ⵜⵜⵔⴰⵜⴰ","nhaa-a dh ttratha","Hoy es martes",[]],
+["ⵏⵀⴰⵔ-ⴰ ⴷ ⵔⴻⵅⵎⵉⵙ","nhaa-a dh rejmis","Hoy es jueves",[]],
+["ⴰⵙ-ⴷ ⵔⴻⵜⵏⴰⵢⴻⵏ","as-dh rethnayen","Ven el lunes",[]]],
+"g":["Días con números dentro","Los nombres vienen del árabe y cuentan los días desde el domingo. Por eso se parecen a los números: ⵔⴻⵜⵏⴰⵢⴻⵏ (rethnayen) a ⵜⵏⴰⵢⴻⵏ (thnayen), dos; ⵜⵜⵔⴰⵜⴰ (ttratha) a ⵜⵔⴰⵜⴰ (thratha), tres; ⵔⴰⵔⴱⴻⵄ (raabeʿ) a ⴰⵔⴻⴱⵄⴰ (arebʿa), cuatro, y ⵔⴻⵅⵎⵉⵙ (rejmis) a ⵅⴻⵎⵙⴰ (jemsa), cinco.",[0,1]]},
+
+{"n":"El fin de semana",
+"w":[
+["ⵙⵙⴻⴼⵜ","ssefth","sábado","s s e f th",""],
+["ⵔⵃⴻⴷⴷ","rhhedd","domingo","r hh e d d",""],
+["ⵏⵀⴰⵔ","nhaa","día","n h a muda","ⵏⵀⴰⵔ-ⴰ (nhaa-a), este día, es hoy, igual que ⴰⵙⵙ-ⴰ (ass-a)."],
+["ⴰⵙⴻⴳⴳⵯⴰⵙ","aseggwas","año","a s e g g w a s",""],
+["ⵓⵔⴰⵔ","uraa","boda","u r a muda",""]],
+"p":[
+["ⵏⵀⴰⵔ-ⴰ ⴷ ⵊⵊⴻⵎⵄⴰ","nhaa-a dh zhzhemʿa","Hoy es viernes",[]],
+["ⵏⵀⴰⵔ-ⴰ ⴷ ⵙⵙⴻⴼⵜ","nhaa-a dh ssefth","Hoy es sábado",[]],
+["ⵏⵀⴰⵔ-ⴰ ⴷ ⵔⵃⴻⴷⴷ","nhaa-a dh rhhedd","Hoy es domingo",[]]]},
+
+{"n":"Entrar, salir, volver",
+"w":[
+["ⵓⵢⵓⵔ","uyua","anda/camina/vete","u y u muda",""],
+["ⵔⴰⵃ","rahh","ve/vete","r a hh",""],
+["ⴰⴷⴻⴼ","adhef","entra","a dh e f",""],
+["ⴼⴼⴻⵖ","ffegh","sal fuera/sal/salir","f f e gh",""],
+["ⴷⵡⴻⵔ","dhwer","vuelve/regresa","dh w e r",""]],
+"p":[
+["ⴰⵙ-ⴷ ⵖⴰⵔ-ⵏⴻⵖ","as-dh ghaa-negh","Ven a nuestra casa",[]],
+["ⴷⴻⵡⵔⴻⵖ ⵖⴰⵔ ⵜⴰⴷⴷⴰⵔⵜ","dhewregh ghaa thaddaath","Volví a casa",[]],
+["ⵉⵔⴰⵃ ⴱⵉⵍⴰⵍ ⵖⴰⵔ ⵍⵎⴻⴷⵔⴰⵙⴰ","irahh bilal ghaa lmedhrasa","Bilal fue a la escuela",[]]],
+"g":["La orden es la raíz","La forma más corta del verbo es la orden: ⴷⵡⴻⵔ (dhwer), vuelve. A partir de ella se forman las demás. Con ⴻⵖ detrás hablo yo: ⴷⴻⵡⵔⴻⵖ (dhewregh), volví. Con ⵉ o ⵢ delante, él: ⵉⵔⴰⵃ (irahh), fue.",[1,2]]},
+
+{"n":"El trabajo y los papeles",
+"w":[
+["ⵔⵅⴻⴷⵎⴻⵜ","rjedhmeth","trabajo (el)/trabajo","r j e dh m e th",""],
+["ⵔⴽⵉⵜⴰⴱ","rkithab","libro","r k i th a b",""],
+["ⵜⴰⴱⵔⴰⵜ","thabrath","carta","th a b r a th",""],
+["ⵍⵎⴻⴷⵔⴰⵙⴰ","lmedhrasa","escuela","l m e dh r a s a",""],
+["ⴰⵔⵉ","ari","escribe/escribir","a r i",""],
+["ⴽⴻⵎⵎⴻⵔ","kemmer","termina/acaba/terminar","k e m m e r",""]],
+"p":[
+["ⴽⴻⵎⵎⵔⴻⵖ ⵔⵅⴻⴷⵎⴻⵜ-ⵉⵏⵓ","kemmregh rjedhmeth-inu","He terminado mi trabajo",[]],
+["ⵎⴰ ⵜⴽⴻⵎⵎⵔⴻⴷ ⵔⵅⴻⴷⵎⴻⵜ?","ma thkemmredh rjedhmeth","¿Has terminado el trabajo?",[]],
+["ⵎⵉⵏ ⵜⴻⵄⵏⴰ ⵔⵅⴻⴷⵎⴻⵜ-ⵏⵏⴻⵎ?","min theʿna rjedhmeth-nnem","¿En qué trabajas?",[]],
+["ⵏⴻⵛⵛ ⵇⵇⴰⵔⴻⵖ ⵜⴰⴱⵔⴰⵜ","nesh qqaregh thabrath","Leo una carta",[]]],
+"g":["Mío, tuyo, suyo","El dueño va pegado detrás: ⵔⵅⴻⴷⵎⴻⵜ-ⵉⵏⵓ (rjedhmeth-inu), mi trabajo; ⵔⵅⴻⴷⵎⴻⵜ-ⵏⵏⴻⵎ (rjedhmeth-nnem), tu trabajo, si hablas con una mujer; con un hombre sería ⵔⵅⴻⴷⵎⴻⵜ-ⵏⵏⴻⴽ (rjedhmeth-nnek).",[0,2]]},
+
+{"n":"Siempre, nunca, otra vez",
+"w":[
+["ⵔⴻⴱⴷⴰ","rebdha","siempre","r e b dh a",""],
+["ⵄⴻⵎⵎⴰⵔⵙ","ʿemmaas","nunca/jamás","ʿ e m m a muda s",""],
+["ⵛⴰ ⵏ ⵎⴰⵔⵔⴰⵜ","sha n marrath","a veces","",""],
+["ⵣⵉⵛ","zish","temprano","z i sh",""],
+["ⵄⴰⵡⴻⴷ","ʿawedh","otra vez/de nuevo","ʿ a w e dh",""],
+["ⵎⴰⵔⵔⴰ","marra","todo/todos","m a r r a",""]],
+"p":[
+["ⵉⵛⵛⴰⵜ ⴰⵏⵥⴰⵔ ⵄⴰⵡⴻⴷ","isshath anzaa ʿawedh","Está lloviendo otra vez",[]],
+["ⵢⴻⵎⵎⴰ ⵜⴻⵜⵜⵏⴻⴽⴽⴰⵔ ⵣⵉⵛ","yemma thettnekkaa zish","Mi madre se levanta temprano",[]],
+["ⵜⵓⵎ ⵔⴻⴱⴷⴰ ⵢⴻⵜⵜⵔⴰⵊⴰ","tom rebdha yettrazha","Tom siempre está esperando",[]]]},
+
+{"n":"Viajar",
+"w":[
+["ⵟⵟⵓⵎⵓⴱⵉⵏ","ttumubin","coche","t t u m u b i n",""],
+["ⵟⵟⵓⴱⵉⵙ","ttubis","autobús","t t u b i s","El de línea, entre ciudades, es ⵔⴽⴰⵔ (rkaa)."],
+["ⵎⴰⵛⵉⵏⴰ","mashina","tren","m a sh i n a",""],
+["ⵟⵟⵉⵢⴰⵔⴰ","ttiyara","avión","t t i y a r a",""],
+["ⴰⵖⴰⵔⵔⴰⴱⵓ","agharrabu","barco","a gh a r r a b u",""],
+["ⴼⵍⵓⴽⴰ","fluka","barca","f l u k a",""]],
+"p":[
+["ⵡⴰⵔ ⵖⴰⵔ-ⵉ ⴱⵓ ⵟⵟⵓⵎⵓⴱⵉⵏ","waa ghaa-i bu ttumubin","No tengo coche",[]],
+["ⵙⵙⵏⴻⵖ ⴰⴷ ⵏⴷⵀⴻⵖ ⵟⵟⵓⵎⵓⴱⵉⵏ","ssnegh adh ndhegh ttumubin","Sé conducir un coche",[]],
+["ⵡⴰⵔ ⵣⴻⵎⵎⴰⵔⴻⵖ ⴰⴷ ⵏⴷⵀⴻⵖ ⵟⵟⵓⴱⵉⵙ","waa zemmaregh adh ndhegh ttubis","No puedo conducir un autobús",[]],
+["ⴰⴱⵔⵉⴷ-ⴰ ⴷ ⴰⵣⵉⵢⵔⴰⵔ","abridh-a dh aziyraa","Este camino es largo",[]]],
+"g":["No tengo","Para decir que no tienes algo, ⵡⴰⵔ (waa) va delante y ⴱⵓ (bu), justo antes de la cosa: ⵡⴰⵔ ⵖⴰⵔ-ⵉ ⴱⵓ ⵟⵟⵓⵎⵓⴱⵉⵏ (waa ghaa-i bu ttumubin). Y para saber hacer o poder hacer algo, el segundo verbo lleva ⴰⴷ (adh): ⵙⵙⵏⴻⵖ ⴰⴷ ⵏⴷⵀⴻⵖ (ssnegh adh ndhegh), sé conducir.",[0,1]]},
+
+{"n":"La ropa",
+"w":[
+["ⴰⵔⵔⵓⴹ","arrudh","ropa","a r r u dh",""],
+["ⵜⴰⵇⵎⵉⵊⵊⴰⵜ","thaqmizhzhath","camisa","th a q m i zh zh a th",""],
+["ⵙⵙⴰⵔⵡⴰⵔ","ssaawar","pantalones/pantalón","s s a muda w a r",""],
+["ⵜⵜⵇⴰⵛⵉⵔ","ttqashia","calcetines/calcetín","t t q a sh i muda",""],
+["ⵜⵛⴰⵛⵛⴻⵛⵜ","thshassheshth","gorro/gorra/sombrero","th sh a sh sh e sh th",""],
+["ⵜⴰⴹⵓⴼⵜ","thadhufth","lana","th a dh u f th",""]],
+"p":[
+["ⵙⵖⵉⵖ ⵜⵛⴰⵛⵛⴻⵛⵜ ⵏ ⵜⴰⴹⵓⴼⵜ","sghigh thshassheshth n thadhufth","Compré un gorro de lana",[]],
+["ⵖⴰⵔ-ⵙ ⵜⵛⴰⵛⵛⴻⵛⵜ ⵏ ⵜⴰⴹⵓⴼⵜ","ghaa-s thshassheshth n thadhufth","Tiene un gorro de lana",[]],
+["ⵏⴻⴽⴽⴻⵙ ⴰⵔⵔⵓⴹ-ⵏⵏⴻⵖ","nekkes arrudh-nnegh","Nos quitamos la ropa",[]]],
+"g":["De lana, de casa","ⵏ es nuestro «de». Sirve para la materia, ⵜⵛⴰⵛⵛⴻⵛⵜ ⵏ ⵜⴰⴹⵓⴼⵜ (thshassheshth n thadhufth), gorro de lana, y también para el dueño o la cantidad.",[0,1]]},
+
+{"n":"Las estaciones y el campo",
+"w":[
+["ⴰⵔⵔⴱⵉⵄ","arrbiʿ","primavera","a r r b i ʿ",""],
+["ⴰⵏⴻⴱⴷⵓ","anebdhu","verano","a n e b dh u","También es la cosecha de verano."],
+["ⵔⴻⵅⵔⵉⴼ","rejrif","otoño","r e j r i f",""],
+["ⵔⵎⴻⵛⵜⴰ","rmeshtha","invierno","r m e sh th a",""],
+["ⵙⵙⴻⵊⵊⴰⵔⵜ","ssezhzhaath","árbol","s s e zh zh a muda th",""],
+["ⵜⴰⵣⴰⵔⵜ","thazaath","higo/higos","th a z a muda th",""]],
+"p":[
+["ⴰⵏⴻⴱⴷⵓ ⵢⴻⵃⵎⴰ","anebdhu yehhma","El verano es caluroso",[]],
+["ⴷⵉ ⴽⴰⵏⴰⴷⴰ ⴰⵙⴻⵎⵎⵉⴹ ⴰⵟⵟⴰⵙ","dhi kanadha asemmidh attas","En Canadá hace mucho frío",[]],
+["ⵢⴰⵏⵏⵉ ⵢⴻⵛⵛⴰ ⴰⵟⵟⴰⵙ ⵏ ⵜⴰⵣⴰⵔⵜ","yanni yessha attas n thazaath","Yanni comió muchos higos",[]]]},
+
+{"n":"Más familia",
+"w":[
+["ⵊⴻⴷⴷⵉ","zheddi","abuelo/mi abuelo","zh e d d i",""],
+["ⵃⴻⵏⵏⴰ","hhenna","abuela/mi abuela","hh e n n a",""],
+["ⵄⵣⵉⵣⵉ","ʿzizi","tío/mi tío/tío paterno","ʿ z i z i","El hermano del padre."],
+["ⵜⴰⵔⵡⴰ","thaawa","hijos/descendencia","th a muda w a",""],
+["ⴼⴰⵎⵉⵍⵢⴰ","familya","familia","f a m i l y a",""]],
+"p":[
+["ⵊⴻⴷⴷⵉ ⵖⴰⵔ-ⵙ ⴰⵢⴷⵉ","zheddi ghaa-s aydhi","Mi abuelo tiene un perro",[]],
+["ⵡⴰⵍⵓ ⵖⴰⵔ-ⵙ ⵜⴰⵔⵡⴰ","walu ghaa-s thaawa","No tiene hijos",[]],
+["ⵜⴰⵣⵉⵔⵉ ⴷ ⵢⴻⴵⵉⵙ ⵏ ⵓⵎⴰ","thaziri dh yedyis n uma","Taziri es la hija de mi hermano",[]],
+["ⵡⴰⵔ ⵙⵙⵉⵏⴻⵖ ⵛⴰ ⵅ ⴼⴰⵎⵉⵍⵢⴰ-ⵏⵏⴻⵙ","waa ssinegh sha j familya-nnes","No sé nada de su familia",[]]],
+"g":["Mi abuelo, sin mi","Las palabras de familia ya llevan dentro el «mi»: ⵊⴻⴷⴷⵉ (zheddi) es abuelo y también mi abuelo, como ⴱⴰⴱⴰ (baba) y ⵢⴻⵎⵎⴰ (yemma). ⴼⴰⵎⵉⵍⵢⴰ (familya), que viene del español, no: necesita -ⵏⵏⴻⵙ (-nnes) para decir «su familia».",[0,3]]},
+
+{"n":"Caro, barato, lleno, vacío",
+"w":[
+["ⵢⴻⵖⵔⴰ","yeghra","es caro/caro/está caro","y e gh r a",""],
+["ⵢⴰⵔⵅⴻⵚ","yaajes","es barato/barato","y a muda j e s",""],
+["ⵢⴻⵛⵛⵓⵔ","yesshua","está lleno/lleno","y e sh sh u muda",""],
+["ⵢⴻⵅⵡⴰ","yejwa","está vacío/vacío","y e j w a",""],
+["ⵢⴻⴼⵔⴻⵃ","yefrehh","está contento/contento","y e f r e hh",""],
+["ⵢⵓⵃⴻⵔ","yuhher","está cansado/cansado","y u hh e r",""]],
+"p":[
+["ⵢⴻⵖⵔⴰ ⴰⵟⵟⴰⵙ","yeghra attas","Es muy caro",[]],
+["ⴰⵢⵙⵓⵎ ⵢⴻⵖⵔⴰ","aysum yeghra","La carne está cara",[]],
+["ⵢⴻⴼⵔⴻⵃ ⴰⵟⵟⴰⵙ","yefrehh attas","Está muy contento",[]],
+["ⵢⴻⵛⵛⵓⵔ ⵔⴽⴰⵔ","yesshua rkaa","El autobús está lleno",[]]],
+"g":["Cualidades que son verbos","Muchas cualidades no son adjetivos, sino verbos: ⵢⴻⵖⵔⴰ (yeghra) es «es caro», en una sola palabra. Por eso no llevan ⴷ. La ⵢ del principio es «él».",[0,3]]}]}

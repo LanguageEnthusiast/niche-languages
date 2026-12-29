@@ -1,0 +1,57 @@
+{"titulo":"Poemas",
+"texto":"Una fábula y dos poemas del primer libro que se publicó en mirandés, explicados palabra por palabra. Toca cada verso para ver qué dice.",
+
+"poemas":[
+{"a":"La Fontaine",
+"n":"La checharra i la formiga",
+"d":"Fábula, en versión mirandesa",
+"c":"La cigarra ha cantado todo el verano y, cuando llega el invierno, no tiene nada que comer. Va a pedirle a la hormiga. Entre los seis primeros versos y los cuatro últimos nos saltamos un trozo.",
+"v":[
+["Ũa checharra feliç","úna chechárra felís","Una cigarra feliz",[["ũa","úna","una"],["checharra","chechárra","cigarra"],["feliç","felís","feliz"]]],
+["passou l berano se dibertindo,","pasóu l beráno se dibertíndo","pasó el verano divirtiéndose,",[["passou","pasóu","pasó"],["berano","beráno","verano"],["dibertindo","dibertíndo","divirtiendo"]]],
+["i ne l purmeiro die de ambierno","i ne l purméiro díe de ambiérno","y en el primer día de invierno",[["ne","ne","en"],["purmeiro","purméiro","primer"],["die","díe","día"],["ambierno","ambiérno","invierno"]]],
+["biu que staba faminta:","biu que stába famínta","vio que estaba hambrienta:",[["biu","biu","vio"],["staba","stába","estaba"],["faminta","famínta","hambrienta"]]],
+["de chicha i pan","de chícha i pan","de carne y pan",[["chicha","chícha","carne"],["pan","pan","pan"]]],
+["nanhun pedaço tenie!","nañún pedáso teníe","¡ningún pedazo tenía!",[["nanhun","nañún","ningún"],["pedaço","pedáso","pedazo"],["tenie","teníe","tenía"]]],
+["Cumo passou l berano?","cúmo pasóu l beráno","¿Cómo pasó el verano?",[["cumo","cúmo","cómo"]]],
+["Cantando l berano passei.","cantándo l beráno paséi","Cantando el verano pasé.",[["cantando","cantándo","cantando"],["passei","paséi","pasé"]]],
+["Bocé cantaba?","bosé cantába","¿Usted cantaba?",[["bocé","bosé","usted"],["cantaba","cantába","cantaba"]]],
+["Agora terás que beilar.","agóra terás que beilár","Ahora tendrás que bailar.",[["agora","agóra","ahora"],["terás","terás","tendrás"],["beilar","beilár","bailar"]]]],
+"q":[
+["¿Qué hizo la cigarra en verano?","Cantar","Trabajar","Dormir"],
+["¿Qué le falta en invierno?","Comida","Una casa","Amigos"],
+["¿Qué le dice al final la hormiga?","Que ahora baile","Que vuelva mañana","Que le da pan"]]},
+
+{"a":"José Leite de Vasconcelos",
+"n":"Mariê",
+"d":"Flores mirandesas, 1884",
+"c":"Leite de Vasconcelos estudiaba medicina en Oporto cuando descubrió el mirandés, oyendo a un compañero que era de allí. Este fue el primer libro en la lengua. La ortografía está puesta en la actual.",
+"v":[
+["La lhuna, cumo un queiso,","la llúna cúmo un quéizo","La luna, como un queso,",[["lhuna","llúna","luna"],["queiso","quéizo","queso"]]],
+["n'aire se bei arguida:","náire se bei arguída","en el aire se ve levantada:",[["n'aire","náire","en el aire"],["bei","bei","ve"],["arguida","arguída","levantada"]]],
+["dá-me na boca un beiso...","dá-me na bóca un béizo","dame en la boca un beso...",[["dá-me","dá-me","dame"],["boca","bóca","boca"],["beiso","béizo","beso"]]],
+["cu'el me darás la bida!","cuel me darás la bída","¡con él me darás la vida!",[["cu'el","cuel","con él"],["darás","darás","darás"],["bida","bída","vida"]]],
+["Antre las brimes berdes","ántre las brímes bérdes","Entre los mimbres verdes",[["antre","ántre","entre"],["brimes","brímes","mimbres"],["berdes","bérdes","verdes"]]],
+["passa cantando l riu:","pása cantándo l riu","pasa cantando el río:",[["passa","pása","pasa"],["cantando","cantándo","cantando"],["riu","riu","río"]]],
+["cumigo nun te perdes,","cumígo nun te pérdes","conmigo no te pierdes,",[["cumigo","cumígo","conmigo"],["perdes","pérdes","pierdes"]]],
+["amor miu, amor miu!","amór miu amór miu","¡amor mío, amor mío!",[["amor","amór","amor"],["miu","miu","mío"]]]],
+"q":[
+["¿A qué se parece la luna?","A un queso","A una moneda","A un ojo"],
+["¿Qué pide?","Un beso","Un queso","Una flor"],
+["¿Quién pasa cantando?","El río","El viento","Un pastor"]]},
+
+{"a":"José Leite de Vasconcelos",
+"n":"La lhéngua mirandesa",
+"d":"Flores mirandesas, 1884",
+"c":"El poeta se asombra de que en unos valles perdidos viviera una lengua que nadie conocía. La compara con la jara de la sierra. La ortografía está puesta en la actual.",
+"v":[
+["Quien dirie qu'antre ls matos eiriçados,","quien diríe kuántre ls mátos eirisádos","Quién diría que entre los matorrales erizados,",[["dirie","diríe","diría"],["qu'antre","kuántre","que entre"],["matos","mátos","matorrales"],["eiriçados","eirisádos","erizados"]]],
+["las ourrietas i ls rius desta tierra,","las ourriétas i ls rius désta tiérra","los valles y los ríos de esta tierra,",[["ourrietas","ourriétas","valles pequeños"],["rius","rius","ríos"],["desta","désta","de esta"],["tierra","tiérra","tierra"]]],
+["bibie, cumo l chaguarço de la sierra,","bibíe cúmo l chaguárso de la siérra","vivía, como la jara de la sierra,",[["bibie","bibíe","vivía"],["chaguarço","chaguárso","jara"],["sierra","siérra","sierra"]]],
+["ũa lhéngua de sons tan bariados?","úna lléngua de sons tan bariádos","una lengua de sonidos tan variados?",[["lhéngua","lléngua","lengua"],["sons","sons","sonidos"],["bariados","bariádos","variados"]]],
+["Mostre-se i fale-se essa lhéngua, filha","móstre-se i fále-se ésa lléngua fílla","Muéstrese y háblese esa lengua, hija",[["mostre-se","móstre-se","muéstrese"],["fale-se","fále-se","háblese"],["filha","fílla","hija"]]],
+["dun pobo que ten neilha l choro i l canto!","dun póbo que ten néilla l chóro i l cánto","¡de un pueblo que tiene en ella el llanto y el canto!",[["pobo","póbo","pueblo"],["neilha","néilla","en ella"],["choro","chóro","llanto"],["canto","cánto","canto"]]]],
+"q":[
+["¿Dónde vivía la lengua?","Entre montes y valles","En la ciudad","En los libros"],
+["¿Con qué la compara?","Con una planta","Con un río","Con un pájaro"],
+["¿Qué pide el poeta?","Que se hable","Que se olvide","Que se traduzca"]]}]}

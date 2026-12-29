@@ -1,0 +1,665 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, preguntar, la familia, la casa, los animales, contar y el tiempo que hace.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]],
+["A1","El filandón","Coplas de pandero, hogueras de San Juan, oficios y cuentos junto al fuego.",[16,17,18,19,20,21,22,23]],
+["A2","Más leonés","Despedidas, caza, juegos y comida, hasta poder leer la copla y el cuento enteros.",[24,25,26,27,28,29,30,31,32,33]]],
+
+"lecciones":[
+{"n":"Buenos días",
+"w":[
+["güenos días","güénos días","buenos días","",""],
+["adiós","adiós","adiós","",""],
+["sí","sí","sí","",""],
+["non","non","no","","Para contestar. Delante de un verbo, nun."],
+["bien","bien","bien","",""],
+["tamién","tamién","también","",""]],
+"f":[
+["Pedrolo","pedrólo","Pedrolo (Pedro)","",""],
+["diz","diz","dice","",""],
+["que","que","que","",""],
+["él","él","él","",""],
+["dicía","dicía","decía","",""]],
+"p":[
+["Adiós, Pedrolo","adiós pedrólo","Adiós, Pedrolo",[]],
+["Diz que sí","diz que sí","Dice que sí",[]],
+["Él dicía que non","él dicía que non","Él decía que no",[]]],
+"g":["Qué leonés es este","El leonés, el asturiano y el mirandés son ramas de la misma lengua. No hay un leonés único ni una ortografía aceptada por todos: cada valle tiene su forma. Aquí van frases reales de la Maragatería, Astorga, Palacios del Sil y Laciana, escritas todas con el mismo criterio. Se lee casi como el castellano. La x suena como la sh de «show», y la h no suena. Debajo de cada palabra tienes una guía, con una tilde en la sílaba fuerte.",[]]},
+
+{"n":"Yo, tú, ella",
+"w":[
+["you","you","yo","",""],
+["tu","tu","tú","","Sin tilde."],
+["ella","élla","ella","",""],
+["nosoutros","nosóutros","nosotros","",""],
+["vosoutros","bosóutros","vosotros","",""],
+["quién","quién","quién","",""]],
+"f":[
+["tráila","tráila","tráela","",""],
+["nun","nun","no (con verbo)","",""],
+["puedo","puédo","puedo","",""],
+["contestóu","contestóu","contestó","",""]],
+"p":[
+["Tráila tu, que you nun puedo","tráila tu que you nun puédo","Tráela tú, que yo no puedo",[]],
+["Ella contestóu que sí","élla contestóu que sí","Ella contestó que sí",[]]],
+"g":["You, outro, contestóu","Lo más leonés es el diptongo ou: you, yo; nosoutros, nosotros; cousa, cosa; poucu, poco. Y donde el castellano dice cantó o contestó, aquí se dice cantóu, contestóu. El otro diptongo es ei: queixo, queso; lleite, leche.",[0,1]]},
+
+{"n":"Preguntas",
+"w":[
+["qué","qué","qué","",""],
+["onde","ónde","dónde","",""],
+["cuándo","cuándo","cuándo","",""],
+["cómo","cómo","cómo","",""],
+["por qué","por qué","por qué","",""],
+["cuánto","cuánto","cuánto","",""]],
+"f":[
+["faces","fáces","haces","",""],
+["ende","énde","ahí","",""],
+["cabrina","cabrína","cabrita","",""],
+["sodes","sódes","sois","",""],
+["perezousas","perezóusas","perezosas","",""]],
+"p":[
+["¿Qué faces ende, cabrina?","qué fáces énde cabrína","¿Qué haces ahí, cabrita?",[]],
+["¿Por qué sodes perezousas?","por qué sódes perezóusas","¿Por qué sois perezosas?",[]]],
+"g":["Faces, facer, fame","El leonés guarda la f del latín que el castellano perdió: facer, hacer; fiyu, hijo; fame, hambre. Y en la Maragatería los mayores aún decían sodes, «sois», con la d antigua. La primera pregunta se la hace un lobo a una cabra subida a una peña. Quiere que baje.",[0,1]]},
+
+{"n":"Ser y tener",
+"w":[
+["ye","ye","es","","En Laciana, yía."],
+["son","son","son","",""],
+["tien","tien","tiene","",""],
+["tiengo","tiéngo","tengo","",""],
+["hai","ai","hay","",""],
+["val","bal","vale","",""]],
+"f":[
+["fame","fáme","hambre","",""],
+["y","i","y","",""],
+["sede","séde","sed","",""],
+["nada","náda","nada","",""],
+["remediu","remédiu","remedio","",""]],
+"p":[
+["Tiengo fame y sede","tiéngo fáme i séde","Tengo hambre y sed",[]],
+["Nun val nada","nun bal náda","No vale nada",[]],
+["Nun hai remediu","nun ai remédiu","No hay remedio",[]]],
+"g":["Val, quier, diz, tien","Muchos verbos pierden la vocal del final: val, vale; quier, quiere; diz, dice; tien, tiene; pon, pone. La cabra contesta que tiene hambre y sed. El lobo jura que no le hará nada, y ella baja. «Cuando hay hambre no hay remedio», dice él después.",[0,2]]},
+
+{"n":"La familia",
+"w":[
+["padre","pádre","padre","","También pai."],
+["madre","mádre","madre","","También mai."],
+["hermanu","ermánu","hermano","",""],
+["fiyu","fíyu","hijo","",""],
+["güelu","güélu","abuelo","",""],
+["tíu","tíu","tío","",""]],
+"f":[
+["la","la","la","",""],
+["muyer","muyér","mujer","",""],
+["del","del","del","",""],
+["mieu","mieu","mi","",""],
+["soi","soi","soy","",""],
+["nieta","niéta","nieta","",""]],
+"p":[
+["La muyer del mieu hermanu","la muyér del mieu ermánu","La mujer de mi hermano (del mi hermano)",[]],
+["Soi nieta del mieu güelu","soi niéta del mieu güélu","Soy nieta de mi abuelo (del mi abuelo)",[]]],
+"g":["El mieu, el tou, el sou","Delante de mi, tu y su va el artículo: el mieu hermanu, «el mi hermano»; el tou padre; la sua casa. En femenino, la mía, la tua, la sua. En muchos pueblos de León se dice todavía en castellano: «la mi madre».",[0,1]]},
+
+{"n":"La gente",
+"w":[
+["rapaz","rapáz","chico","",""],
+["rapaza","rapáza","chica","",""],
+["mozu","mózu","joven/mozo","",""],
+["vieyu","biéyu","viejo","",""],
+["xente","shénte","gente","",""],
+["amu","ámu","amo/dueño","",""]],
+"f":[
+["l'home","lóme","el hombre","",""],
+["chegóu","chegóu","llegó","",""],
+["a","a","a","",""],
+["casa","cása","casa","",""],
+["d'aonde","daónde","de dónde","",""],
+["mozos","mózos","mozos","",""]],
+"p":[
+["L'home chegóu a casa","lóme chegóu a cása","El hombre llegó a casa",[]],
+["¿D'aonde sodes, mozos?","daónde sódes mózos","¿De dónde sois, mozos?",[]]],
+"g":["Chegar, llegar","Al oeste de León, muchas palabras que en castellano empiezan por ll llevan ch: chegar, llegar; chover, llover; chamar, llamar. Más al este se dice llegar, llover. La segunda frase es el principio de una copla que se cantaba en Astorga. Los mozos contestan que son de Antoñán del Valle.",[0,1]]},
+
+{"n":"La casa",
+"w":[
+["puerta","puérta","puerta","",""],
+["llume","llúme","fuego/lumbre","",""],
+["escañu","escáñu","banco de madera","","El asiento largo de las cocinas y las tabernas."],
+["payar","payár","pajar","",""],
+["navaja","nabája","navaja","",""],
+["llámpara","llámpara","lámpara","",""]],
+"f":[
+["sabes","sábes","sabes","",""],
+["dicir","dicír","decir","",""]],
+"p":[
+["You navaja nun la tiengo","you nabája nun la tiéngo","Yo navaja no la tengo",[]],
+["Nun sabes dicir llume","nun sábes dicír llúme","No sabes decir «llume»",[]]],
+"g":["Decir llume en Laciana","La segunda frase es una broma: «no sabes decir llume, y eso que eres de Laciana». En Laciana y en Palacios del Sil esa ll se dice de otra manera, parecida a una ch o a «ts», y se suele escribir ḷḷ, con puntos debajo: ḷḷume, ḷḷobu. Es su seña de identidad. Aquí la escribimos siempre ll.",[1]]},
+
+{"n":"Comer",
+"w":[
+["pan","pan","pan","",""],
+["agua","água","agua","",""],
+["vinu","bínu","vino","",""],
+["lleite","lléite","leche","",""],
+["fugaza","fugáza","hogaza","",""],
+["carne","cárne","carne","",""]],
+"f":[
+["toma","tóma","toma","",""],
+["beber","bebér","beber","",""],
+["fría","fría","fría","",""],
+["gallina","gallína","gallina","",""],
+["pon","pon","pone","",""],
+["güevos","güébos","huevos","",""]],
+"p":[
+["Toma pan","tóma pan","Toma pan",[]],
+["Beber del agua fría","bebér del água fría","Beber del agua fría",[]],
+["La gallina pon güevos","la gallína pon güébos","La gallina pone huevos",[]]],
+"g":["Güevos, güei, güerta","Donde el castellano empieza por hue, el leonés pone güe: güevos, huevos; güerta, huerta; güesu, hueso. La hogaza, fugaza, era un pan redondo y grande que se hacía en casa y duraba muchos días.",[2]]},
+
+{"n":"Animales de casa",
+"w":[
+["cabra","cábra","cabra","",""],
+["ouveya","oubéya","oveja","","En la Maragatería, ugüeya."],
+["vaca","báca","vaca","",""],
+["gatu","gátu","gato","",""],
+["burru","búrru","burro","",""],
+["gochu","góchu","cerdo","",""]],
+"f":[
+["mocha","mócha","sin cuernos","",""],
+["cuernos","cuérnos","cuernos","",""],
+["ciega","ciéga","ciega","",""],
+["güeyos","güéyos","ojos","",""],
+["vieno'l","biénol","vino el","",""],
+["comiéume","comiéume","me comió","",""]],
+"p":[
+["Cabra mocha nun tien cuernos","cábra mócha nun tien cuérnos","Cabra sin cuernos no tiene cuernos",[]],
+["Cabra ciega nun tien güeyos","cábra ciéga nun tien güéyos","Cabra ciega no tiene ojos",[]],
+["Vieno'l gatu y comiéume","biénol gátu i comiéume","Vino el gato y me comió",[]]],
+"g":["Vacas, no vaques","En asturiano central el plural de vaca es vaques. En leonés es vacas, como en castellano: cabras, ouveyas, rapazas. El artículo el se pega a la vocal que tiene delante: vieno'l gatu. Y el «me» va detrás del verbo: comiéume, «comiome».",[2]]},
+
+{"n":"El lobo y el monte",
+"w":[
+["llobu","llóbu","lobo","",""],
+["osu","ósu","oso","",""],
+["raposa","rapósa","zorra","",""],
+["xabaril","shabaríl","jabalí","",""],
+["melandru","melándru","tejón","",""],
+["cordeiru","cordéiru","cordero","",""]],
+"f":[
+["quedóu","quedóu","quedó","",""],
+["de","de","de","",""],
+["mala","mála","mala","",""],
+["gana","gána","gana","",""],
+["contestóulle","contestóulle","le contestó","",""],
+["el","el","el","",""]],
+"p":[
+["El llobu quedóu de mala gana","el llóbu quedóu de mála gána","El lobo quedó de mala gana",[]],
+["Contestóulle el llobu","contestóulle el llóbu","Le contestó el lobo",[]]],
+"g":["El corral de los lobos","En los montes de León los lobos se cazaban en común, empujándolos hacia un corral de piedra con forma de embudo, el chorco. El de Valdeón, en los Picos de Europa, todavía se puede visitar. Lle, detrás del verbo, es «le»: contestóulle, le contestó.",[1]]},
+
+{"n":"La tierra",
+"w":[
+["monte","mónte","monte","",""],
+["ríu","ríu","río","",""],
+["peña","péña","peña","",""],
+["yerba","yérba","hierba","",""],
+["camín","camín","camino","",""],
+["tierra","tiérra","tierra","",""]],
+"f":[
+["vos","bos","os","",""],
+["lleve","llébe","lleve","",""],
+["abajo","abájo","abajo","",""],
+["traya","tráya","traiga","",""],
+["arriba","arríba","arriba","",""]],
+"p":[
+["Que vos lleve monte abajo","que bos llébe mónte abájo","Que os lleve monte abajo",[]],
+["Que vos traya monte arriba","que bos tráya mónte arríba","Que os traiga monte arriba",[]]],
+"g":["Adiós a las ovejas","Son versos del Cantar de pastores de Rabanal Viejo. El pastor acaba su año de trabajo por San Juan, se despide de sus ovejas y les desea un amo mejor, que las lleve monte abajo y las traiga monte arriba, a beber agua fría.",[0,1]]},
+
+{"n":"El tiempo que hace",
+"w":[
+["sol","sol","sol","",""],
+["nieve","niébe","nieve","",""],
+["fríu","fríu","frío","",""],
+["vientu","biéntu","viento","",""],
+["lluna","llúna","luna","",""],
+["nublina","nublína","niebla","",""]],
+"f":[
+["faía","faía","hacía","",""],
+["muitu","muítu","mucho","",""],
+["sal","sal","sale","",""],
+["debaxo","debásho","debajo de","",""]],
+"p":[
+["Faía muitu fríu","faía muítu fríu","Hacía mucho frío",[]],
+["El sol que sal debaxo la nublina","el sol que sal debásho la nublína","El sol que sale debajo de la niebla",[]]],
+"g":["Muitu fríu","En leonés occidental, mucho es muitu, casi como en portugués; en otras zonas, mucho o munchu. La segunda frase es el comienzo de un refrán: ese sol, el que sale por debajo de la niebla, saca al buey del yugo. Es decir, trae agua y no deja arar.",[0,1]]},
+
+{"n":"Contar",
+"w":[
+["un","un","uno/un","",""],
+["dous","dous","dos","","En femenino, duas."],
+["trés","trés","tres","",""],
+["cuatro","cuátro","cuatro","",""],
+["cinco","cínco","cinco","",""],
+["seis","seis","seis","",""]],
+"f":[
+["yía","yía","es (en Laciana)","",""],
+["carta","cárta","carta","",""],
+["menos","ménos","menos","",""],
+["credos","crédos","credos","",""],
+["penitencia","peniténcia","penitencia","",""]],
+"p":[
+["El cuatro yía la carta que menos val","el cuátro yía la cárta que ménos bal","El cuatro es la carta que menos vale",[]],
+["Dous credos de penitencia","dous crédos de peniténcia","Dos credos de penitencia",[]]],
+"g":["Dous y duas","En la Maragatería el dos cambiaba según lo que se contara: dous homes, dos hombres; duas muyeres, dos mujeres. En la segunda frase, una rapaza va a confesarse y el cura siempre le manda lo mismo.",[1]]},
+
+{"n":"Contar más",
+"w":[
+["siete","siéte","siete","",""],
+["ocho","ócho","ocho","",""],
+["nueve","nuébe","nueve","",""],
+["diez","diez","diez","",""],
+["vente","bénte","veinte","",""],
+["trenta","trénta","treinta","",""]],
+"f":[
+["nos","nos","nos","",""],
+["ajuntábanos","ajuntábanos","juntábamos","",""],
+["l'hanega","lanéga","la fanega","",""],
+["quier","quier","quiere","",""],
+["cuarenta","cuarénta","cuarenta","",""],
+["rales","ráles","reales","",""]],
+"p":[
+["Nos ajuntábanos trenta","nos ajuntábanos trénta","Nos juntábamos treinta",[]],
+["Por l'hanega quier cuarenta rales","por lanéga quier cuarénta ráles","Por la fanega quiere cuarenta reales",[]]],
+"g":["Contar por duros","Cuenta un libro de 1909 que los viejos de la comarca no decían «tengo sesenta y ocho años», sino «tengo tres duros y ocho reales». Un duro eran veinte reales: tres por veinte, sesenta, y ocho más. Se entendían mejor con el dinero que con los números grandes.",[1]]},
+
+{"n":"El cuerpo",
+"w":[
+["tiesta","tiésta","cabeza","",""],
+["güeyu","güéyu","ojo","",""],
+["manu","mánu","mano","",""],
+["boca","bóca","boca","",""],
+["corazón","corazón","corazón","",""],
+["barriga","barríga","barriga","",""]],
+"f":[
+["allegra","allégra","alegra","",""],
+["los","los","los","",""],
+["corazones","corazónes","corazones","",""],
+["este","éste","este","",""],
+["llevo","llébo","llevo","",""],
+["na","na","en la","",""]],
+"p":[
+["Allegra los corazones","allégra los corazónes","Alegra los corazones",[]],
+["Y este que llevo na manu","i éste que llébo na mánu","Y este que llevo en la mano",[]]],
+"g":["Na, nel, cona, pola","Las palabras pequeñas se juntan: na, en la; nel, en el; cona, con la; pola, por la. En la segunda frase, lo que lleva en la mano es un pandero. Verás la copla entera en la lección de la música.",[1]]},
+
+{"n":"Los colores",
+"w":[
+["blancu","bláncu","blanco","",""],
+["negru","négru","negro","",""],
+["verde","bérde","verde","",""],
+["encarnáu","encarnáu","rojo","",""],
+["mariellu","mariéllu","amarillo","",""],
+["azul","azúl","azul","",""]],
+"f":[
+["lluego","lluégo","luego","",""],
+["mi","mi","mi (en versos)","",""],
+["niñez","niñéz","niñez","",""],
+["negra","négra","negra","",""],
+["curta","cúrta","corta","",""],
+["vejez","bejéz","vejez","",""]],
+"p":[
+["Verde lluego mi niñez","bérde lluégo mi niñéz","Verde luego mi niñez",[]],
+["Negra mi curta vejez","négra mi cúrta bejéz","Negra mi corta vejez",[]]],
+"g":["Una adivinanza","Son dos versos de una adivinanza de la Maragatería: blanco fue mi nacimiento, verde luego mi niñez, mi juventud encarnada, negra mi corta vejez. ¿Qué es? La mora: flor blanca, fruto verde, después rojo y al final negro.",[0,1]]},
+
+{"n":"Cantar y bailar",
+"w":[
+["cantare","cantáre","cantar","",""],
+["baillare","bailláre","bailar","",""],
+["toucare","toucáre","tocar","",""],
+["falare","faláre","hablar","",""],
+["facere","facére","hacer","",""],
+["dire","díre","ir","",""]],
+"f":[
+["mándanme","mándanme","me mandan","",""],
+["sei","sei","sé","",""],
+["tampoucu","tampóucu","tampoco","",""],
+["eso","éso","eso","",""],
+["poucu","póucu","poco","",""]],
+"p":[
+["Mándanme cantare, nun sei","mándanme cantáre nun sei","Me mandan cantar, no sé",[]],
+["Mándanme baillare, tampoucu","mándanme bailláre tampóucu","Me mandan bailar, tampoco",[]],
+["Y eso sí que sei un poucu","i éso sí que sei un póucu","Y eso sí que sé un poco",[]]],
+"g":["La -e de cantare","En buena parte de León los verbos no acaban en r, sino en re: cantare, falare, facere. En otros pueblos es una i: beberi, saliri. Lo que sí sabe hacer un poco es tocar el pandero.",[0,1]]},
+
+{"n":"La música",
+"w":[
+["pandeiru","pandéiru","pandero","",""],
+["gaita","gáita","gaita","",""],
+["tamborín","tamborín","tambor/tamboril","",""],
+["compañeira","compañéira","compañera","",""],
+["gracia","grácia","gracia","",""],
+["pena","péna","pena","",""]],
+"f":[
+["toco","tóco","toco","",""],
+["toca","tóca","toca","",""],
+["agora","agóra","ahora","",""],
+["canto","cánto","canto","",""],
+["más","más","más","",""],
+["acabóuseme","acabóuseme","se me acabó","",""]],
+"p":[
+["Este pandeiru que toco","éste pandéiru que tóco","Este pandero que toco",[]],
+["Toca, compañeira, toca","tóca compañéira tóca","Toca, compañera, toca",[]],
+["Agora nun canto más","agóra nun cánto más","Ahora no canto más",[]],
+["Acabóuseme la gracia","acabóuseme la grácia","Se me acabó la gracia",[]]],
+"g":["El pandeiru cuadráu","El pandero cuadrado se toca en León con las dos manos y un palo, y casi siempre lo tocaban mujeres. La copla empieza: «este pandeiru que toco, y este que llevo na manu, ye de la mía cuñadina, la muyer del mieu hermanu». Ya la puedes leer entera.",[0,1]]},
+
+{"n":"La fiesta",
+"w":[
+["fiesta","fiésta","fiesta","",""],
+["fugueira","fuguéira","hoguera","",""],
+["aguinaldu","aguináldu","aguinaldo","",""],
+["pastor","pastór","pastor","",""],
+["estrella","estrélla","estrella","",""],
+["baille","báille","baile","",""]],
+"f":[
+["fui","fui","fui","",""],
+["brinquei","brínquei","salté","",""],
+["l'astrella","lastrélla","la estrella","",""],
+["guía","guía","guía","",""],
+["Dios","dios","Dios","",""],
+["outru","óutru","otro","",""]],
+"p":[
+["You fui la que la brinquei","you fui la que la brínquei","Yo fui la que la saltó (salté)",[]],
+["L'astrella nos guía","lastrélla nos guía","La estrella nos guía",[]],
+["Dios vos traya outru pastor","dios bos tráya óutru pastór","Dios os traiga otro pastor",[]]],
+"g":["Brincar la hoguera","La noche de San Juan se salta la hoguera, la fugueira. Yo salté se dice you brinquei: en leonés, el pasado de yo acaba en -ei. La estrella es la de los Reyes: los pastores la nombraban al ir de casa en casa pidiendo el aguinaldo.",[0,1]]},
+
+{"n":"Trabajar el campo",
+"w":[
+["güei","güei","buey","",""],
+["carru","cárru","carro","",""],
+["centeno","centéno","centeno","",""],
+["trigu","trígu","trigo","",""],
+["prau","prau","prado","",""],
+["arada","aráda","tierra arada","",""]],
+"f":[
+["tou","tou","tuyo/tu","",""],
+["rial","rial","real","",""]],
+"p":[
+["El mieu güei nun ye tou","el mieu güei nun ye tou","Mi buey no es tuyo (el mi buey)",[]],
+["Quier un rial","quier un rial","Quiere un real",[]]],
+"g":["Mío, tuyo, suyo","Las mismas palabras valen para «mi» y para «mío»: el mieu güei, mi buey; nun ye mieu, no es mío. En la Maragatería, sin embargo, quien no iba al campo era arriero: llevaba pescado y mercancías de Galicia a Madrid con sus mulas.",[0]]},
+
+{"n":"Lo que pasó",
+"w":[
+["fixo","físho","hizo","",""],
+["dixo","dísho","dijo","",""],
+["foi","foi","fue","",""],
+["vieno","biéno","vino (de venir)","",""],
+["salíu","salíu","salió","",""],
+["morríu","morríu","murió","",""]],
+"f":[
+["baxóu","bashóu","bajó","",""],
+["rascóu","rascóu","rascó","",""],
+["lo","lo","lo","",""],
+["que-y","que-i","que le","",""]],
+"p":[
+["Baxóu la cabrina","bashóu la cabrína","Bajó la cabrita",[]],
+["Rascóu lo que-y vieno bien","rascóu lo que-i biéno bien","Rascó lo que le vino bien",[]]],
+"g":["Baxóu, salíu","Así es el pasado de él y de ella: los verbos en -ar acaban en -óu, baxóu, rascóu; los demás, en -íu o en -éu: salíu, comíu o comiéu. El de la segunda frase es un barbero muy malo de la Ribera del Órbigo, de un cuento de Cayetano Bardón de 1907: afeita con una nuez dentro de la boca del cliente.",[0,1]]},
+
+{"n":"Dónde",
+"w":[
+["equí","equí","aquí","",""],
+["allí","allí","allí","",""],
+["acá","acá","acá","",""],
+["cerca","cérca","cerca","",""],
+["dientro","diéntro","dentro","",""],
+["fuera","fuéra","fuera","",""]],
+"f":[
+["acunchégate","acunchégate","arrímate","",""],
+["Pedru","pédru","Pedro","",""],
+["dicimos","dicímos","decimos","",""],
+["p'acullá","pacullá","para acullá","",""]],
+"p":[
+["Acunchégate acá, Pedru","acunchégate acá pédru","Arrímate acá, Pedro",[]],
+["Equí tamién dicimos allí p'acullá","equí tamién dicímos allí pacullá","Aquí también decimos allí para acullá",[]]],
+"g":["Acunchégate","Acunchegarse es arrimarse, ponerse cerquita de alguien, por frío o por cariño. La copla sigue: «acunchégate allá, Juan». Se cantaba en los bailes de la Maragatería.",[0]]},
+
+{"n":"Los oficios",
+"w":[
+["molineiru","molinéiru","molinero","",""],
+["barberu","barbéru","barbero","",""],
+["ferreiru","ferréiru","herrero","",""],
+["zapateiru","zapatéiru","zapatero","",""],
+["carpinteiru","carpintéiru","carpintero","",""],
+["segador","segadór","segador","",""]],
+"f":[
+["cuando","cuándo","cuando","",""],
+["pola","póla","por la","",""],
+["mañana","mañána","mañana","",""],
+["enfadóuse'l","enfadóusel","se enfadó el","",""]],
+"p":[
+["Cuando vieno'l molineiru pola mañana","cuándo biénol molinéiru póla mañána","Cuando vino el molinero por la mañana",[]],
+["Enfadóuse'l barberu","enfadóusel barbéru","Se enfadó el barbero",[]]],
+"g":["De -ero a -eiru","Lo que en castellano acaba en -ero, aquí acaba en -eiru: ferreiru, herrero; cordeiru, cordero; dineiru, dinero. El molinero se encontró el molino parado, y el barbero se enfadó porque un cliente se había comido la nuez.",[0,1]]},
+
+{"n":"El filandón",
+"w":[
+["filandón","filandón","velada para hilar y contar cuentos","",""],
+["cuentu","cuéntu","cuento","",""],
+["cuntare","cuntáre","contar","",""],
+["nueite","nuéite","noche","",""],
+["iviernu","ibiérnu","invierno","",""],
+["lluz","lluz","luz","",""]],
+"f":[
+["paríume","paríume","me parió","",""],
+["nuna","núna","en una","",""],
+["escudiella","escudiélla","escudilla","",""],
+["cuntando","cuntándo","contando","",""],
+["yera","yéra","era","",""],
+["morciella","morciélla","morcilla","",""]],
+"p":[
+["Paríume nuna escudiella","paríume núna escudiélla","Me parió en una escudilla",[]],
+["Cuntando que yera morciella","cuntándo que yéra morciélla","Contando (creyendo) que era morcilla",[]]],
+"g":["Has llegado al final","En las noches de invierno, los vecinos se juntaban en una cocina, junto al fuego, a hilar y a contar historias: eso era el filandón. Se contaban coplas de risa como esta: mi madre me parió en una escudilla; vino el gato y me comió, contando que era morcilla. Has llegado al final del A1.",[0,1]]},
+
+{"n":"Despedirse",
+"w":[
+["compaña","compáña","compañía","",""],
+["amigu","amígu","amigo","",""],
+["palabra","palábra","palabra","",""],
+["nome","nóme","nombre","",""],
+["pueblu","puéblu","pueblo","",""],
+["llingua","llíngua","lengua","",""]],
+"f":[
+["con","con","con","",""],
+["Juan","juan","Juan","",""],
+["quedáivos","quedáibos","quedaos","",""],
+["veyo","béyo","veo","",""]],
+"p":[
+["Con Dios, Juan y la compaña","con dios juan i la compáña","Con Dios, Juan y la compañía",[]],
+["Quedáivos ende","quedáibos énde","Quedaos ahí",[]],
+["Bien vos veyo","bien bos béyo","Bien os veo",[]]],
+"g":["Con Dios y la compaña","Era la despedida de siempre: a uno se le decía su nombre, y a los que iban con él, «y la compaña». Quedaos es quedáivos, con el vos entero.",[0,1]]},
+
+{"n":"Ayer",
+"w":[
+["ayeri","ayéri","ayer","",""],
+["tarde","tárde","tarde","",""],
+["ratu","rátu","rato","",""],
+["siempre","siémpre","siempre","",""],
+["nunca","núnca","nunca","",""],
+["endenantes","endenántes","antes","",""]],
+"f":[
+["péme","péme","me parece","",""],
+["vi","bi","vi","",""],
+["vengo","béngo","vengo","",""],
+["vervos","bérbos","veros","",""]],
+"p":[
+["Péme que lo vi ayeri","péme que lo bi ayéri","Me parece que lo vi ayer",[]],
+["Péme que non","péme que non","Me parece que no",[]],
+["Vengo a vervos","béngo a bérbos","Vengo a veros",[]]],
+"g":["Péme","En la Maragatería, «paréceme» se ha encogido tanto que queda en péme: péme que sí, péme que non. Y no se dice «lo he visto», sino «lo vi», aunque sea de hoy mismo.",[0,1]]},
+
+{"n":"Los niños",
+"w":[
+["nenu","nénu","niño","",""],
+["nena","néna","niña","",""],
+["vecín","becín","vecino","",""],
+["sobrín","sobrín","sobrino","",""],
+["xenru","shénru","yerno","",""],
+["cuñada","cuñáda","cuñada","",""]],
+"f":[
+["diañe","diáñe","diablo","",""],
+["nel","nel","en el","",""],
+["cuerpo","cuérpo","cuerpo","",""],
+["ven","ben","ven a","",""],
+["ver","ber","ver","",""]],
+"p":[
+["Este rapaz tien el diañe nel cuerpo","éste rapáz tien el diáñe nel cuérpo","Este chico tiene el diablo en el cuerpo",[]],
+["Ven ver tou padre","ben ber tou pádre","Ven a ver a tu padre",[]]],
+"g":["El diañe","Diañe es una manera de decir diablo sin nombrarlo del todo. Se usa para los niños revoltosos y para asustarse: ¡diañe con él! En la segunda frase faltan las dos «a»: ven ver tou padre.",[0,1]]},
+
+{"n":"¿De quién es?",
+"w":[
+["pilleyu","pilléyu","piel/pellejo","",""],
+["cousa","cóusa","cosa","",""],
+["piedra","piédra","piedra","",""],
+["quilma","quílma","saco","",""],
+["llana","llána","lana","",""],
+["pelo","pélo","pelo","",""]],
+"f":[
+["aquellos","aquéllos","aquellos","",""],
+["güeis","güeis","bueyes","",""],
+["mieus","mieus","míos","",""],
+["d'ouveya","doubéya","de oveja","",""]],
+"p":[
+["¿De quién son aquellos güeis?","de quién son aquéllos güeis","¿De quién son aquellos bueyes?",[]],
+["Son mieus","son mieus","Son míos",[]],
+["Ye de pilleyu d'ouveya","ye de pilléyu doubéya","Es de piel de oveja",[]]],
+"g":["El pandero otra vez","La tercera frase habla del pandero: «este pandeiru que toco ye de pilleyu d'ouveya; ayer birraba nu monte, güei toca que ritumbiella». Es de piel de oveja: ayer balaba en el monte y hoy toca que retumba.",[2]]},
+
+{"n":"Cazar",
+"w":[
+["escopeta","escopéta","escopeta","",""],
+["trampa","trámpa","trampa","",""],
+["cazador","cazadór","cazador","",""],
+["perru","pérru","perro","",""],
+["llazu","llázu","lazo","",""],
+["pluma","plúma","pluma","",""]],
+"f":[
+["cazábase","cazábase","se cazaba","",""],
+["ya","ya","y (en Laciana)","",""],
+["rapacín","rapacín","niño pequeño","",""],
+["llevánonme","llebánonme","me llevaron","",""],
+["cazar","cazár","cazar","",""],
+["al","al","al","",""]],
+"p":[
+["Cazábase con escopeta ya perru","cazábase con escopéta ya pérru","Se cazaba con escopeta y perro",[]],
+["De rapacín llevánonme a cazar al osu","de rapacín llebánonme a cazár al ósu","De niño me llevaron a cazar al oso",[]]],
+"g":["Hablan en Palacios del Sil","Estas frases son de cazadores del valle del Sil, que cuentan cómo era antes. Allí «y» se dice ya, y ellos hicieron acaba en -non: llevánonme, me llevaron. Hoy el oso está protegido, y verlo es la razón por la que mucha gente visita esos montes.",[0,1]]},
+
+{"n":"Lo que se comía",
+"w":[
+["queisu","quéisu","queso","",""],
+["llardo","llárdo","tocino","",""],
+["butiellu","butiéllu","botillo","","Tripa rellena de costilla y rabo adobados."],
+["castaña","castáña","castaña","",""],
+["miel","miel","miel","",""],
+["nuez","nuez","nuez","",""]],
+"f":[
+["comíenlu","comíenlu","lo comían","",""],
+["dicen","dícen","dicen","",""],
+["sabía","sabía","sabía","",""],
+["mui","mui","muy","",""],
+["heis","eis","habéis","",""],
+["comido","comído","comido","",""]],
+"p":[
+["Al melandru comíenlu ya dicen que sabía mui bien","al melándru comíenlu ya dícen que sabía mui bien","Al tejón lo comían y dicen que sabía muy bien",[]],
+["¿Heis comido?","eis comído","¿Habéis comido?",[]]],
+"g":["El botillo","El plato más famoso del Bierzo se llama botillo, y en la Maragatería, butiellu: una tripa rellena de costilla y rabo de cerdo adobados, que se cuece con berza y patatas. El cocido maragato se come al revés: primero la carne y al final la sopa.",[]]},
+
+{"n":"Preguntar por algo",
+"w":[
+["tabierna","tabiérna","taberna","",""],
+["mercáu","mercáu","mercado","",""],
+["llave","llábe","llave","",""],
+["camisa","camísa","camisa","",""],
+["zapatu","zapátu","zapato","",""],
+["galocha","galócha","zueco","",""]],
+"f":[
+["l'has","las","lo has","",""],
+["ponido","ponído","puesto","",""],
+["quiés","quiés","quieres","",""],
+["ou","ou","o","",""],
+["vistis","bístis","visteis","",""]],
+"p":[
+["¿Onde l'has ponido?","ónde las ponído","¿Dónde lo has puesto?",[]],
+["¿Quiés ou nun quiés?","quiés ou nun quiés","¿Quieres o no quieres?",[]],
+["¿Vistis al mieu tíu?","bístis al mieu tíu","¿Visteis a mi tío? (al mi tío)",[]]],
+"g":["¿Vistis al mieu tíu?","Vosotros visteis es vistis; cantasteis, cantestis; vinisteis, venistis. A la pregunta del tío, en el libro de 1909 contestan: «estará na tabierna cono mieu», estará en la taberna con el mío.",[2]]},
+
+{"n":"Dos mujeres",
+"w":[
+["vida","bída","vida","",""],
+["amor","amór","amor","",""],
+["alegría","alegría","alegría","",""],
+["suerte","suérte","suerte","",""],
+["mundo","múndo","mundo","",""],
+["paz","paz","paz","",""]],
+"f":[
+["vinieron","biniéron","vinieron","",""],
+["las","las","las","",""],
+["duas","duas","dos (mujeres, vacas...)","",""],
+["muyeres","muyéres","mujeres","",""],
+["digan","dígan","digan","",""],
+["tenemos","tenémos","tenemos","",""]],
+"p":[
+["Vinieron las duas muyeres","biniéron las duas muyéres","Vinieron las dos mujeres",[]],
+["Que nun digan que tenemos pena","que nun dígan que tenémos péna","Que no digan que tenemos pena",[]]],
+"g":["Que nun digan","Es la segunda estrofa de la copla del pandero: «toca, compañeira, toca, y allegra los corazones, que nun digan que tenemos pena por outros amores». La puedes leer entera más abajo.",[1]]},
+
+{"n":"Juegos",
+"w":[
+["xuegu","shuégu","juego","",""],
+["corru","córru","corro","",""],
+["pelota","pelóta","pelota","",""],
+["bolos","bólos","bolos","",""],
+["plaza","pláza","plaza","",""],
+["aire","áire","aire","",""]],
+"f":[
+["nenas","nénas","niñas","",""],
+["yera'l","yéral","era el","",""],
+["piedras","piédras","piedras","",""],
+["barrigas","barrígas","barrigas","",""],
+["llenas","llénas","llenas","",""],
+["d'aire","dáire","de aire","",""]],
+"p":[
+["Outru xuegu de nenas yera'l de las piedras","óutru shuégu de nénas yéral de las piédras","Otro juego de niñas era el de las piedras",[]],
+["Las barrigas llenas d'aire","las barrígas llénas dáire","Las barrigas llenas de aire",[]]],
+"g":["De Antoñán del Valle","¿Te acuerdas de «¿d'aonde sodes, mozos?»? La copla sigue: «De Antoñán del Valle. ¿Qué traedes d'ende? Las barrigas llenas d'aire». Iban a la ciudad sin haber comido.",[1]]},
+
+{"n":"La pouca que me queda",
+"w":[
+["cuadru","cuádru","cuadro","",""],
+["güerta","güérta","huerta","",""],
+["molín","molín","molino","",""],
+["calle","cálle","calle","",""],
+["xatu","shátu","ternero","",""],
+["pita","píta","gallina (también así)","",""]],
+"f":[
+["pouca","póuca","poca","",""],
+["me","me","me","",""],
+["queda","quéda","queda","",""],
+["vou","bou","voy a","",""],
+["deixala","deishála","dejarla","",""],
+["pa","pa","para","",""]],
+"p":[
+["La pouca que me queda","la póuca que me quéda","La poca que me queda",[]],
+["Vou deixala pa mieu casa","bou deishála pa mieu cása","Voy a dejarla para mi casa",[]]],
+"g":["Has llegado al final del A2","Así acaba la copla: «y agora nun canto más, acabóuseme la gracia, y la pouca que me queda vou deixala pa mieu casa». Más abajo tienes la copla entera, el adiós del pastor y el cuento de la cabra y el lobo.",[0,1]]}]}

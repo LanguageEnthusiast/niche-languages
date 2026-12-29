@@ -1,0 +1,35 @@
+{"titulo":"Inscripciones",
+"texto":"Dos inscripciones para leer casi seguidas, explicadas palabra por palabra. Toca cada línea para ver qué dice.",
+
+"poemas":[
+{"a":"Tabnit, rey de Sidón",
+"n":"La maldición",
+"d":"Hacia el 500 a. C. KAI 13",
+"c":"Está grabada a los pies de su ataúd, que hoy se ve en Estambul. Casi todas las palabras las conoces ya.",
+"v":[
+["𐤀𐤍𐤊 𐤕𐤁𐤍𐤕 𐤊𐤄𐤍 𐤏𐤔𐤕𐤓𐤕 𐤌𐤋𐤊 𐤑𐤃𐤍𐤌","ʾnk tbnt khn ʿštrt mlk ṣdnm","Yo, Tabnit, sacerdote de Astarté, rey de los sidonios,",[["𐤀𐤍𐤊","ʾnk","yo"],["𐤊𐤄𐤍","khn","sacerdote"],["𐤏𐤔𐤕𐤓𐤕","ʿštrt","Astarté"],["𐤌𐤋𐤊","mlk","rey"],["𐤑𐤃𐤍𐤌","ṣdnm","de los sidonios"]],"anóki tabnít kohén ashtárt milk tsidoním"],
+["𐤔𐤊𐤁 𐤁𐤀𐤓𐤍 𐤆","škb bʾrn z","yazgo en este ataúd.",[["𐤔𐤊𐤁","škb","acostado"],["𐤁𐤀𐤓𐤍","bʾrn","en el ataúd"],["𐤆","z","este"]],"shokéb ba'arón ze"],
+["𐤌𐤉 𐤀𐤕 𐤊𐤋 𐤀𐤃𐤌 𐤀𐤔 𐤕𐤐𐤒 𐤀𐤉𐤕 𐤄𐤀𐤓𐤍 𐤆","my ʾt kl ʾdm ʾš tpq ʾyt hʾrn z","Seas quien seas, hombre que encuentres este ataúd,",[["𐤌𐤉","my","quien"],["𐤀𐤕","ʾt","tú"],["𐤊𐤋","kl","todo"],["𐤀𐤃𐤌","ʾdm","hombre"],["𐤕𐤐𐤒","tpq","encuentres"],["𐤄𐤀𐤓𐤍","hʾrn","el ataúd"]],"mi et kul adóm esh tapík iyát ha-arón ze"],
+["𐤀𐤋 𐤀𐤋 𐤕𐤐𐤕𐤇 𐤏𐤋𐤕𐤉 𐤅𐤀𐤋 𐤕𐤓𐤂𐤆𐤍","ʾl ʾl tptḥ ʿlty wʾl trgzn","no, no abras lo que me cubre y no me molestes,",[["𐤀𐤋","ʾl","no"],["𐤕𐤐𐤕𐤇","tptḥ","abras"],["𐤏𐤋𐤕𐤉","ʿlty","lo que me cubre"],["𐤕𐤓𐤂𐤆𐤍","trgzn","me molestes"]],"al al taptáj alotíya we-al targuizéni"],
+["𐤊 𐤀𐤉 𐤀𐤓 𐤋𐤍 𐤊𐤎𐤐 𐤀𐤉 𐤀𐤓 𐤋𐤍 𐤇𐤓𐤑","k ʾy ʾr ln ksp ʾy ʾr ln ḥrṣ","pues no hay reunida conmigo plata, no hay reunido conmigo oro.",[["𐤊","k","pues"],["𐤀𐤉","ʾy","no hay"],["𐤊𐤎𐤐","ksp","plata"],["𐤇𐤓𐤑","ḥrṣ","oro"]],"ki i arú láni kasp i arú láni jarúts"],
+["𐤊 𐤕𐤏𐤁𐤕 𐤏𐤔𐤕𐤓𐤕 𐤄𐤃𐤁𐤓 𐤄𐤀","k tʿbt ʿštrt hdbr hʾ","Pues abominación para Astarté es esa cosa.",[["𐤕𐤏𐤁𐤕","tʿbt","abominación"],["𐤄𐤃𐤁𐤓","hdbr","la cosa"],["𐤄𐤀","hʾ","esa"]],"ki to'ebót ashtárt ha-dabár hu"],
+["𐤀𐤋 𐤉𐤊𐤍 𐤋𐤊 𐤆𐤓𐤏 𐤁𐤇𐤉𐤌 𐤕𐤇𐤕 𐤔𐤌𐤔","ʾl ykn lk zrʿ bḥym tḥt šmš","Que no haya para ti descendencia en la vida bajo el sol",[["𐤉𐤊𐤍","ykn","haya"],["𐤆𐤓𐤏","zrʿ","descendencia"],["𐤁𐤇𐤉𐤌","bḥym","en la vida"],["𐤕𐤇𐤕","tḥt","bajo"],["𐤔𐤌𐤔","šmš","sol"]],"al yakún laká zar' ba-jayím tajt shamsh"],
+["𐤅𐤌𐤔𐤊𐤁 𐤀𐤕 𐤓𐤐𐤀𐤌","wmškb ʾt rpʾm","ni lecho junto a los difuntos.",[["𐤅𐤌𐤔𐤊𐤁","wmškb","y lecho"],["𐤀𐤕","ʾt","con"],["𐤓𐤐𐤀𐤌","rpʾm","los difuntos"]],"u-mishkób et rapa'ím"]],
+"q":[
+["¿Qué dice que no hay en el ataúd?","Plata ni oro","Un cuerpo","Letras"],
+["¿Qué le pasará al que lo abra?","No tendrá descendencia","Perderá su barco","Será rey"]]},
+
+{"a":"Kilamuwa, rey de Samal",
+"n":"Padre, madre y hermano",
+"d":"Hacia el 825 a. C. KAI 24",
+"c":"Un trozo de la estela en la que el rey cuenta lo bien que lo hizo.",
+"v":[
+["𐤉𐤔𐤁𐤕 𐤏𐤋 𐤊𐤎𐤀 𐤀𐤁𐤉","yšbt ʿl ksʾ ʾby","Me senté sobre el trono de mi padre.",[["𐤉𐤔𐤁𐤕","yšbt","me senté"],["𐤏𐤋","ʿl","sobre"],["𐤊𐤎𐤀","ksʾ","trono"],["𐤀𐤁𐤉","ʾby","mi padre"]],"yashábti al kissé abíya"],
+["𐤅𐤀𐤍𐤊 𐤋𐤌𐤉 𐤊𐤕 𐤀𐤁 𐤅𐤋𐤌𐤉 𐤊𐤕 𐤀𐤌","wʾnk lmy kt ʾb wlmy kt ʾm","Y yo para el uno fui padre, y para el otro fui madre,",[["𐤅𐤀𐤍𐤊","wʾnk","y yo"],["𐤊𐤕","kt","fui"],["𐤀𐤁","ʾb","padre"],["𐤀𐤌","ʾm","madre"]],"we-anóki le-mí kóti ab we-le-mí kóti im"],
+["𐤅𐤋𐤌𐤉 𐤊𐤕 𐤀𐤇","wlmy kt ʾḥ","y para el otro fui hermano.",[["𐤀𐤇","ʾḥ","hermano"]],"we-le-mí kóti aj"],
+["𐤅𐤌𐤉 𐤁𐤋 𐤇𐤆 𐤐𐤍 𐤔 𐤔𐤕𐤉 𐤁𐤏𐤋 𐤏𐤃𐤓","wmy bl ḥz pn š šty bʿl ʿdr","Y al que no vio la cara de una oveja, lo hice dueño de un rebaño,",[["𐤁𐤋","bl","no"],["𐤇𐤆","ḥz","vio"],["𐤐𐤍","pn","cara"],["𐤔","š","oveja"],["𐤏𐤃𐤓","ʿdr","rebaño"]],"u-mí bal jazó pané she shatíya ba'l edr"],
+["𐤅𐤌𐤉 𐤁𐤋 𐤇𐤆 𐤐𐤍 𐤀𐤋𐤐 𐤔𐤕𐤉 𐤁𐤏𐤋 𐤁𐤒𐤓","wmy bl ḥz pn ʾlp šty bʿl bqr","y al que no vio la cara de un buey, lo hice dueño de ganado,",[["𐤀𐤋𐤐","ʾlp","buey"],["𐤔𐤕𐤉","šty","lo hice"],["𐤁𐤏𐤋","bʿl","dueño"],["𐤁𐤒𐤓","bqr","ganado"]],"u-mí bal jazó pané alp shatíya ba'l bakár"],
+["𐤅𐤁𐤏𐤋 𐤊𐤎𐤐 𐤅𐤁𐤏𐤋 𐤇𐤓𐤑","wbʿl ksp wbʿl ḥrṣ","y dueño de plata y dueño de oro.",[["𐤊𐤎𐤐","ksp","plata"],["𐤇𐤓𐤑","ḥrṣ","oro"]],"u-bá'l kasp u-bá'l jarúts"]],
+"q":[
+["¿Qué tuvo quien nunca había visto una oveja?","Un rebaño","Un barco","Un templo"],
+["¿Dónde se sentó Kilamuwa?","En el trono de su padre","En un barco","En el altar"]]}]}

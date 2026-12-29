@@ -1,0 +1,54 @@
+{"titulo":"Kantes",
+"texto":"Tres cantos tradicionales sefardíes, explicados palabra por palabra. Toca cada verso para ver qué dice.",
+
+"poemas":[
+{"a":"Tradicional",
+"n":"Kuando el rey Nimrod",
+"d":"Versión de Tánger, hacia 1890",
+"c":"El principio y el estribillo de la canción sefardí más conocida. Nimrod, rey y astrólogo, ve en las estrellas que va a nacer Abraham.",
+"v":[
+["Kuando el rey Nimrod al kampo saliya","kuándo el rey nimród al kámpo salía","Cuando el rey Nimrod al campo salía",[["kampo","kámpo","campo"],["saliya","salía","salía"]]],
+["mirava en el syelo i en la estreyeriya","mirába en el syélo i en la estreyería","miraba en el cielo y en el cielo estrellado",[["syelo","syélo","cielo"],["estreyeriya","estreyería","conjunto de estrellas"]]],
+["vido una luz santa en la djuderia","bído úna lus sánta en la dyudería","vio una luz santa en la judería",[["vido","bído","vio"],["djuderia","dyudería","barrio judío"]]],
+["ke avia de naser Abraham Avinu.","ke ábia de nasér abrajám abínu","que había de nacer Abraham, nuestro padre.",[["naser","nasér","nacer"],["Avinu","abínu","nuestro padre (hebreo)"]]],
+["Abraham Avinu, padre kerido,","abrajám abínu pádre kerído","Abraham, nuestro padre, padre querido,",[["kerido","kerído","querido"]]],
+["padre bendicho, luz de Israel.","pádre bendícho lus de israél","padre bendito, luz de Israel.",[["bendicho","bendícho","bendito"],["luz","lus","luz"]]]],
+"q":[
+["¿Dónde miraba el rey?","En el cielo","En un libro","En el mar"],
+["¿Dónde estaba la luz?","En la judería","En el palacio","En la montaña"],
+["¿Quién iba a nacer?","Abraham","Nimrod","Moisés"]]},
+
+{"a":"Tradicional",
+"n":"Por una ninya",
+"d":"Recogida en Sofía, Bulgaria",
+"c":"Un canto de amor desgraciado. Simit es una rosca de pan turca, y Selanik, Salónica.",
+"v":[
+["Por una ninya tan fermoza","por úna níña tan fermósa","Por una niña tan hermosa",[["ninya","níña","niña"],["fermoza","fermósa","hermosa"]]],
+["l'alma yo la vo a dar","l'álma yo la bo a dar","el alma yo la voy a dar",[["alma","álma","alma"],["vo","bo","voy"]]],
+["un kuchilyo de dos kortes","un kuchílyo de dos kórtes","un cuchillo de dos filos",[["kuchilyo","kuchílyo","cuchillo"],["kortes","kórtes","filos"]]],
+["en el korason entro.","en el korasón éntro","en el corazón entró.",[["korason","korasón","corazón"],["entro","éntro","entró"]]],
+["No me mires ke sto kantando","no me míres ke sto kantándo","No me mires que estoy cantando,",[["mires","míres","mires"],["kantando","kantándo","cantando"]]],
+["es lyorar ke kero yo","es lyorár ke kéro yo","es llorar lo que quiero yo;",[["lyorar","lyorár","llorar"],["kero","kéro","quiero"]]],
+["los mis males son muy grandes","los mis máles son muy grándes","los mis males son muy grandes,",[["males","máles","males"],["grandes","grándes","grandes"]]],
+["no los puedo somportar.","no los puédo somportár","no los puedo soportar.",[["puedo","puédo","puedo"],["somportar","somportár","soportar"]]]],
+"q":[
+["¿Qué quiere hacer el que canta?","Llorar","Dormir","Bailar"],
+["¿Qué le entró en el corazón?","Un cuchillo","Una flecha","La luz"],
+["¿Cómo son sus males?","Muy grandes","Pequeños","Viejos"]]},
+
+{"a":"Tradicional",
+"n":"Non komo muestro Dio",
+"d":"Canto de la sinagoga",
+"c":"Es la versión en ladino del himno hebreo Ein Keloheinu. Se canta al acabar el rezo del sábado, y los niños se lo aprenden enseguida.",
+"v":[
+["Non komo muestro Dio,","non kómo muéstro dio","No hay como nuestro Dios,",[["muestro","muéstro","nuestro"],["Dio","dio","Dios"]]],
+["non komo muestro Sinyor,","non kómo muéstro siñór","no hay como nuestro Señor,",[["Sinyor","siñór","Señor"]]],
+["non komo muestro Rey,","non kómo muéstro rey","no hay como nuestro Rey,",[["Rey","rey","Rey"]]],
+["non komo muestro Salvador.","non kómo muéstro salbadór","no hay como nuestro Salvador.",[["Salvador","salbadór","Salvador"]]],
+["Ken komo muestro Dio,","ken kómo muéstro dio","Quién como nuestro Dios,",[["Ken","ken","quién"]]],
+["ken komo muestro Sinyor,","ken kómo muéstro siñór","quién como nuestro Señor,",[]],
+["ken komo muestro Rey,","ken kómo muéstro rey","quién como nuestro Rey,",[]],
+["ken komo muestro Salvador.","ken kómo muéstro salbadór","quién como nuestro Salvador.",[]]],
+"q":[
+["¿Dónde se canta?","En la sinagoga","En las bodas","En el puerto"],
+["¿Cuál de estos no sale?","Padre","Rey","Señor"]]}]}

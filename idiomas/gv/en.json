@@ -1,0 +1,429 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself, family, food, counting, the weather and the body."],
+["The Isle of Man","Roads, the sea, work, love, the night of Hop-tu-Naa and proverbs."]],
+
+"lecciones":[
+{"w":[
+["good morning","MAW-ruh my"],
+["good afternoon/good evening","FASS-ter my"],
+["good night","ay vy"],
+["thank you/thanks","GOO-ruh my ed"],
+["goodbye","slayn lyat"],
+["welcome","faylch"]],
+"f":[],
+"p":[
+["Good morning.","MAW-ruh my"],
+["Good afternoon.","FASS-ter my"],
+["Good night.","ay vy"],
+["Thank you!","GOO-ruh my ed"],
+["Goodbye.","slayn lyat"]],
+"g":["The language that came back","Manx is the Gaelic of the Isle of Man, between Ireland and Great Britain. Ned Maddrell, the last person to learn it at home as a child, died in 1974. But he had been recorded, others had learnt it from him, and today there is a whole school taught in Manx."]},
+
+{"w":[
+["how","kiss"],
+["you are","tow"],
+["I am","tay mee"],
+["very well","BREH-oo"],
+["and","uss"],
+["you","oo"]],
+"f":[],
+"p":[
+["How are you?","kiss tow"],
+["I am very well.","tay mee BREH-oo"],
+["Very well, thank you.","BREH-oo GOO-ruh my ed"]],
+"g":["Gaelic in English spelling","It sounds a lot like Irish and Scottish Gaelic, but on paper you would never guess: clergymen wrote it down in the 17th century using the habits of English and Welsh. Ta mee is the Irish tá mé."]},
+
+{"w":[
+["name","EN-um"],
+["what","kreh"],
+["is","tay"],
+["is not","kha nel"],
+["me (stressed)/I (stressed)","mish"],
+["who","kway"]],
+"f":[
+["which is the/what is the","kren"],
+["that is on you","tort"],
+["Lily","LIL-ee"],
+["from","vosh"]],
+"p":[
+["What is the name that is on you?","kren EN-um tort"],
+["I am Lily.","tay mee LIL-ee"],
+["Where are you from?","kreh vosh tow"]],
+"g":["You wear your name","In Manx your name is “on” you, like a coat: cre'n ennym t'ort. You answer ta'n ennym orrym, the name on me, and then your name. Many surnames on the island begin with Q or K: Quayle, Quilliam, Kelly. That is what is left of Mac."]},
+
+{"w":[
+["Manx","gilg"],
+["English","bayrl"],
+["understand/understanding","TIG-ul"],
+["much/a lot","MUN-uh"],
+["with me/at me","em"],
+["learn","IN-suh-khuh"]],
+"f":[
+["I","mee"],
+["is…?","vel"]],
+"p":[
+["I do not understand.","kha nel mee TIG-ul"],
+["Do you understand?","vel oo TIG-ul"],
+["Do you speak English?","vel bayrl ed"],
+["I do not know much Manx.","kha nel MUN-uh gilg em"]],
+"g":["Ta, vel, cha nel","The verb to be has three faces: ta, is; vel, is…?; cha nel, is not. There is no yes or no: you answer ta or cha nel. And you do not know a language, you have it with you, as in the other two Gaelic languages."]},
+
+{"w":[
+["Isle of Man","MAN-in"],
+["island","EL-yan"],
+["town/village","BAL-yuh"],
+["house","ty"],
+["beautiful/lovely","AY-lin"],
+["sea","KEE-un"]],
+"f":[
+["it is","shee"],
+["Douglas","DOO-lish"],
+["capital","PREE-oo-VAL-yuh"],
+["of Man","VAN-in"],
+["the … is","tayn"],
+["this","shoh"]],
+"p":[
+["Douglas is the capital of Man.","shee DOO-lish PREE-oo-VAL-yuh VAN-in"],
+["This house is beautiful.","tayn ty shoh AY-lin"]],
+"g":["Not England, not the UK","The island belongs to the British Crown but is not part of the United Kingdom. It has its own parliament, Tynwald, founded by the Vikings and proud of being over a thousand years old. Every 5 July the laws are read out in the open air, in English and in Manx."]},
+
+{"w":[
+["father","AY-ur"],
+["mother","mohr"],
+["brother","brayr"],
+["sister","SHOO-ur"],
+["son","mak"],
+["daughter/girl","in-EEN"]],
+"f":[
+["our","ayn"],
+["who is in","tenss"],
+["heaven","NYAH-oo"],
+["how many","kooch"],
+["child/children","PAT-chuh"],
+["you have","TEH-oo"]],
+"p":[
+["Our Father who is in heaven.","AY-ur ayn tenss NYAH-oo"],
+["How many children do you have?","kooch PAT-chuh TEH-oo"]],
+"g":["Ç with a tail","Çh is the ch of church. Plain ch, with no tail, is the ch of Scottish loch. The first book printed in Manx, a catechism, came out in 1707, and the whole Bible in 1775. The oldest recordings, on wax cylinders, are from 1909."]},
+
+{"w":[
+["door","DORR-iss"],
+["fire","ile"],
+["bed","LYAV-ee"],
+["room","SHAY-mer"],
+["table","boord"],
+["chair","stool"]],
+"f":[
+["close/shut","jay"],
+["the","in"],
+["he/him","eh"],
+["under the","fon"],
+["table (changed)","voord"]],
+"p":[
+["Close the door!","jay in DORR-iss"],
+["Who is he under the table?","kway eh fon voord"]],
+"g":["Boayrd, voayrd","The start of a word softens depending on what comes before it: boayrd, voayrd; Mannin, Vannin. This is mutation, the hallmark of all the Celtic languages. Here the changed form gets its own card."]},
+
+{"w":[
+["food","bee"],
+["bread","ARR-un"],
+["milk","BAN-yuh"],
+["water","USH-tyuh"],
+["meat","fayl"],
+["fish","yeess"]],
+"f":[
+["clean/pure","glen"],
+["give","kur"],
+["to us","DOO-in"],
+["our (before a noun)","nin"],
+["today","joo"],
+["boil","bry"]],
+"p":[
+["The water is clean.","tayn USH-tyuh glen"],
+["Give us our bread today.","kur DOO-in nin ARR-un joo"],
+["Boil the water.","bry in USH-tyuh"]],
+"g":["Herring","The island's dish was potatoes with herring: spuds an' herrin'. Kippers are still smoked over oak in Peel. The second sentence is from the Lord's Prayer."]},
+
+{"w":[
+["one","nayn"],
+["two","jeess"],
+["three","tree"],
+["four","kayr"],
+["five","kweg"],
+["six","shay"]],
+"f":[
+["twenty","feed"]],
+"p":[
+["Twenty-one.","nayn uss feed"],
+["Twenty-two.","jeess uss feed"],
+["Sixty-one.","tree feed uss nayn"]],
+"g":["One and twenty","You count in twenties, like the old “three score and ten”: nane as feed, one and twenty; tree feed, three twenties, sixty. Shepherds counted their sheep this way."]},
+
+{"w":[
+["seven","shakht"],
+["eight","hokht"],
+["nine","nay"],
+["ten","jay"],
+["hundred","KEE-ud"],
+["thousand","TOW-zun"]],
+"f":[
+["eleven","nayn-JAYG"],
+["two (before a noun)","day"],
+["hundred (changed)","KHEE-ud"]],
+"p":[
+["Eleven.","nayn-JAYG"],
+["Two hundred.","day KHEE-ud"],
+["Five thousand.","kweg TOW-zun"]],
+"g":["A week of racing","Every June the island fills with motorbikes. The Tourist Trophy, first held in 1907, is run on ordinary roads, 37 miles a lap between houses and stone walls."]},
+
+{"w":[
+["weather","EM-sher"],
+["rain","flay"],
+["sun","green"],
+["wind","ghee"],
+["snow","SHNAKH-tuh"],
+["day","lay"]],
+"f":[
+["was","vay"],
+["there/in it","un"],
+["yesterday","jay"],
+["moon","ayss"],
+["shining","SEL-shun"]],
+"p":[
+["It was a beautiful day yesterday.","vay lay AY-lin un jay"],
+["The moon is shining.","tayn ayss SEL-shun"]],
+"g":["Manannán's cloak","Manannán mac Lir, god of the sea, gave the island its name. When enemy ships came he hid it under his cloak of mist. His rent was paid in green rushes on Midsummer's Eve, and they are still spread on Tynwald Day."]},
+
+{"w":[
+["eye","sool"],
+["head","kyown"],
+["hand","LAY-oo"],
+["foot/leg","kahss"],
+["heart","kree"],
+["mouth","BEE-ul"]],
+"f":[
+["eyes","SOOL-yun"],
+["brown","gon"],
+["hay fever","STRAY-rakht HOW-ree"],
+["helping","KOO-nuh"],
+["with me (to me)/me","lyam"]],
+"p":[
+["You do not have brown eyes.","kha nel SOOL-yun gon ed"],
+["I have hay fever.","tay STRAY-rakht HOW-ree em"],
+["Are you helping me?","vel oo KOO-nuh lyam"]],
+"g":["Three legs","Ny Tree Cassyn, the three legs, have been the island's emblem since the 13th century. The Latin motto says: “whichever way you throw it, it will stand”. They say Manannán used to roll along on his three legs like that."]},
+
+{"w":[
+["road/way","rayd"],
+["bus","buh-ROOSS"],
+["car","GLESH-tun"],
+["shop","shap"],
+["boat","BAY-tuh"],
+["bridge","DROKH-ud"]],
+"f":[
+["where","kred"],
+["toilet","PREM-ee"],
+["hotel","oh-TEL"],
+["do not enter","nuh jig shtyakh"]],
+"p":[
+["Where is the toilet?","kred tayn PREM-ee"],
+["Where is the good hotel?","kred tayn oh-TEL my"],
+["Do not enter!","nuh jig shtyakh"]],
+"g":["Say hello to the fairies","On the road from Douglas to Castletown is the Fairy Bridge. You are supposed to greet them as you cross, and many people do: if you don't, don't complain later. On the island you do not call them fairies but mooinjer veggey, the little people."]},
+
+{"w":[
+["river","OW-in"],
+["mountain","shlyoo"],
+["rock","kreg"],
+["beach","try"],
+["ship","long"],
+["bird","UZH-ag"]],
+"f":[
+["islands","EL-yan-un"],
+["in","unss"],
+["open sea","AYR-kuh"],
+["he is","teh"],
+["living","KUM-ul"],
+["England","SOSS-tun"]],
+"p":[
+["There are islands in the open sea.","tay EL-yan-un unss in AYR-kuh"],
+["He is living in England.","teh KUM-ul unss SOSS-tun"]],
+"g":["Snaefell, snow mountain","The highest mountain, at 621 metres, has a Viking name: Snaefell. They say you can see seven kingdoms from the top: Man, England, Scotland, Ireland, Wales, the kingdom of the sea and the kingdom of heaven."]},
+
+{"w":[
+["work","OB-er"],
+["working","GOB-ruh-khuh"],
+["teacher","IN-suh-der"],
+["book","LEE-or"],
+["read","lay"],
+["write","SKREE-oo"]],
+"f":[
+["in his/the (plural)","nuh"],
+["worker","OB-ree"],
+["isn't it…?","nakh"],
+["what (thing)","kred"],
+["doing","JIN-oo"]],
+"p":[
+["He is a very good worker, isn't he?","teh nuh OB-ree BREH-oo nakh vel"],
+["What are you doing today?","kred tow JIN-oo joo"]],
+"g":["To be doing","Almost everything is said with ta and the verb: ta mee gobbraghey, I am working, I work. Edward Faragher, a fisherman, wrote poems and put Aesop's fables into Manx around 1900."]},
+
+{"w":[
+["go","gol"],
+["come","cheet"],
+["tomorrow","MAY-rukh"],
+["now","nish"],
+["year","blayn"],
+["week","SHAKH-tin"]],
+"f":[
+["I have to/I must","SHAY-gin dow"],
+["to the","diss uh"],
+["toilet (changed)","FREM-ee"],
+["is good","smy"],
+["speak/speaking","LOO-urt"],
+["French","RANG-gish"]],
+"p":[
+["I have to go to the toilet.","SHAY-gin dow gol diss uh FREM-ee"],
+["I like speaking French.","smy lyam LOO-urt in RANG-gish"]],
+"g":["It is good with me","To like something is “it is good with me”: s'mie lhiam. And I must is “it is a must for me”: shegin dou. Traa dy liooar, “time enough”, is the island's motto for not rushing."]},
+
+{"w":[
+["love","gry"],
+["woman/wife","ben"],
+["man","DUN-yuh"],
+["happy","MAN-ruh"],
+["friends","KAYR-jun"],
+["song","uh-RAYN"]],
+"f":[
+["greetings","BAN-ukh-tun"],
+["foreign","JAW-ree"],
+["all","OOL-yuh"],
+["women","mrayn"],
+["looking","JEE-khun"],
+["on me/at me","ORR-um"]],
+"p":[
+["I am in love.","tay mee unss gry"],
+["Greetings, foreign man.","BAN-ukh-tun DUN-yuh JAW-ree"],
+["All the women were looking at me.","vay OOL-yuh nuh mrayn JEE-khun ORR-um"]],
+"g":["First to vote","In 1881 Tynwald became the first national parliament to give women the vote, as long as they owned property. Graih my chree, love of my heart, is a term of endearment."]},
+
+{"w":[
+["night","ay"],
+["old","shen"],
+["November","SOW-in"],
+["fairy","FERR-ish"],
+["witch","butch"],
+["hen","kyark"]],
+"f":[
+["of November (Halloween)","HOW-nyuh"],
+["run/ran","ray"],
+["up to the/to the","giss uh"],
+["well (for water)","CHIB-er"],
+["did","ren"],
+["away","er-SOOL"]],
+"p":[
+["This is the old night of November.","shoh shen ay HOW-nyuh"],
+["I ran to the well.","ray mee giss uh CHIB-er"],
+["And I ran away.","uss ren mee ray er-SOOL"]],
+"g":["Halloween, but older","31 October is Hop-tu-Naa, the Celtic new year's eve. Children go from house to house with a hollowed-out turnip and a candle inside, and they sing this song. Pumpkins are an American idea. You will find it in “Poems”."]},
+
+{"w":[
+["word","FOK-ul"],
+["better","shayr"],
+["cow","BOO-uh"],
+["dog","MAW-thuh"],
+["cat","ket"],
+["horse","KAH-bul"]],
+"f":[
+["is (when negated)","nee"],
+["cow (changed)","WOO-uh"],
+["most/more","smoo"],
+["that lows","AY-uss"],
+["that gives milk","VLYOO-nuss"],
+["on my","er muh"]],
+"p":[
+["It is not the cow that lows most that gives the most milk.","kha nee in WOO-uh smoo AY-uss smoo VLYOO-nuss"],
+["On my way home.","er muh rayd ty"]],
+"g":["Cats without tails","Manx cats are born with no tail. They say Noah was in a hurry and shut the door of the ark on it. And Peel Castle has the Moddey Dhoo, a ghostly black dog that used to frighten the guards."]},
+
+{"w":[
+["ever/always","brakh"],
+["freedom","SAYRSS-nuss"],
+["peace","shee"],
+["king","ree"],
+["big","moor"],
+["small","beg"]],
+"f":[
+["praise","MAW-luh"],
+["to you","get"],
+["Manx (changed)","gilg"],
+["easy","AY-shukh"],
+["enough/plenty","duh LYOO-ur"]],
+"p":[
+["Congratulations!","MAW-luh get"],
+["Manx is quite easy enough!","tayn gilg AY-shukh duh LYOO-ur"]],
+"g":["You have reached the end","“Gyn çhengey, gyn çheer”, no language, no country, say the people who brought it back. In 2009 Unesco declared it extinct, and the children of the school wrote to them in Manx: if it is extinct, what language are we writing in? Unesco changed it."]}],
+
+"poemas":{"texto":"The song children sing from door to door on Hop-tu-Naa, and the island’s anthem, explained word by word. Tap a line to see what it says.",
+"poemas":[
+{"a":"Traditional",
+"d":"Collected by A. W. Moore in the 19th century",
+"c":"The song of 31 October. It starts by asking for supper and ends with a grinning witch’s cat. After every line people sing “Hop-tu-naa” or “Trol-la-laa”; most of those have been left out here.",
+"v":[
+["This is the old night of November; Hop-tu-naa","shoh shen ay HOW-nyuh hop-too-NAY",[["old","shen"],["night","ay"],["of Samhain, November","HOW-nyuh"]]],
+["The moon is shining; Trol-la-laa.","ten ayss SEL-shun trol-la-LAY",[["moon","ayss"],["shining","SEL-shun"]]],
+["Give us, give us.","kur DOO-in kur DOO-in",[["give","kur"],["to us","DOO-in"]]],
+["I tasted the broth,","hayst mee in an-VRY",[["tasted","hayst"],["broth","an-VRY"]]],
+["I scalded my tongue,","skohld mee muh HING-uh",[["scalded","skohld"],["tongue","HING-uh"]]],
+["I ran to the well,","ray mee giss uh CHIB-er",[["ran","ray"],["well","CHIB-er"]]],
+["and I drank my fill.","uss joo mee muh hy",[["drank","joo"],["fill","hy"]]],
+["On my way home","er muh rayd ty",[["way, road","rayd"],["home, house","ty"]]],
+["I met a witch cat;","veet mee ket-VUTCH",[["met","veet"],["cat","ket"],["witch","vutch"]]],
+["the cat was grinning,","vay in khet SKRISS-uh",[["cat","khet"],["grinning","SKRISS-uh"]]],
+["and I ran away.","uss ren mee ray er-SOOL",[["did","ren"],["run","ray"],["away","er-SOOL"]]]],
+"q":[
+["What got burnt?","The tongue","The hand","The house"],
+["Where did the singer run next?","To the well","To the sea","To the castle"],
+["Who did the singer meet on the way home?","A witch cat","A dog","A father"]]},
+
+{"a":"John J. Kneen",
+"d":"1907",
+"c":"The first verse of the national anthem. W. H. Gill wrote it in English to a folk tune, and Kneen put it into Manx. The translation here follows the Manx word for word; the English anthem says it differently. Barrool is the mountain where, according to legend, Manannán lived.",
+"v":[
+["O land of our birth,","oh huh-LOO nin ghee",[["land","huh-LOO"],["our","nin"],["place of birth","ghee"]]],
+["O jewel, the fairest","oh khlig-EEN nuh sbway",[["jewel","khlig-EEN"],["fairest","sbway"]]],
+["to be found on God’s lovely earth,","ree GED-un er OO-er AY-lin yee",[["find","GED-un"],["earth","OO-er"],["lovely","AY-lin"],["of God","yee"]]],
+["your throne of home rule stands","tay t ARD-stool rayl ty",[["throne","ARD-stool"],["rule","rayl"],["home","ty"]]],
+["like Barrule in its seat","mer buh-ROOL er nuh hay",[["like","mer"],["seat, sitting","hay"]]],
+["to keep us in freedom and peace.","duh rayl shin unss SAYRSS-nuss uss shee",[["keep","rayl"],["us","shin"],["freedom","SAYRSS-nuss"],["peace","shee"]]]],
+"q":[
+["What is the throne compared to?","A mountain","A ship","A jewel"],
+["In what does it keep them?","Freedom and peace","War","Silence"]]}]},
+
+"info":{
+"familia": [
+"Indo-European",
+"Celtic",
+"Insular Celtic",
+"Goidelic"
+],
+"hablantes": "About 2,000",
+"detalle": "These are the people who say they know some Manx in the island’s censuses; far fewer speak it fluently. Almost all of them learnt it as adults or at school. It is one of the few cases of a language that lost its native speakers and has children speaking it again.",
+"historia": [
+"It arrived from Ireland around the 5th century. Between the 9th and 13th centuries the Vikings ruled the island, and left behind its parliament, Tynwald, and names such as Snaefell.",
+"It was first written in the 17th century, with English-style spelling. In the 19th, with tourism and emigration, parents stopped teaching it: they said you would never earn a penny from Manx.",
+"Ned Maddrell, the last traditional native speaker, died in 1974. Tynwald has recognised the language since 1985, and in 2001 the Bunscoill Ghaelgagh opened, a primary school where everything is taught in Manx."
+],
+"fuentes": [
+[
+"Wikipedia: Manx language",
+"https://en.wikipedia.org/wiki/Manx_language"
+],
+[
+"Wikipedia: Hop-tu-Naa",
+"https://en.wikipedia.org/wiki/Hop-tu-Naa"
+]
+]
+},
+
+"creditos":"# Sources of the Manx course\n\nVariety: revived Manx, in the usual spelling.\n\nSentences: none of them is made up. The course is shorter than the other living-language courses, 20 lessons, because there are few sentences with a free translation.\n\n- [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). We do not know whether its authors speak Manx fluently.\n- The [Wikivoyage](https://en.wikivoyage.org/wiki/Manx_Gaelic_phrasebook) phrasebook, including its numbers, and a proverb from [Wikiquote](https://en.wikiquote.org/wiki/Manx_proverbs), CC BY-SA.\n- The Lord’s Prayer, from the article [Manx language](https://en.wikipedia.org/wiki/Manx_language), and the [Hop-tu-Naa](https://en.wikipedia.org/wiki/Hop-tu-Naa) song, collected by A. W. Moore and John Clague.\n\nWords: chosen from memory. They have not been checked one by one against a dictionary; many of them also appear in the sentences.\n\nPronunciation: written word by word. About eighty words follow the phonetic transcription in Wikipedia, taken from the last speakers; the rest are approximate. The English version was adapted from the Spanish one.\n\nSongs: Hop-tu-Naa, traditional, shortened, and the first verse of [Arrane Ashoonagh dy Vannin](https://en.wikipedia.org/wiki/Arrane_Ashoonagh_dy_Vannin), in the Manx version by John J. Kneen (1873-1939).\n\nRule of the course: no sentence contains a word that has not been taught before. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them.\n\nFlag: the three legs of the Isle of Man, drawn for the app. It is not the official drawing. Cover and border: drawn for the app.\n\n## Moghrey mie\n- Moghrey mie. — Good morning. ([Tatoeba 10574962](https://tatoeba.org/en/sentences/show/10574962), SteCymru14)\n- Fastyr mie. — Good afternoon. (Wikivoyage. Original: «Fastye mie.»)\n- Oie vie. — Good night. (Wikivoyage)\n- Gura mie ayd! — Thank you! ([Tatoeba 7769270](https://tatoeba.org/en/sentences/show/7769270), SteCymru14)\n- Slane lhiat. — Goodbye. ([Tatoeba 8115172](https://tatoeba.org/en/sentences/show/8115172), SteCymru14)\n\n## Kys t'ou?\n- Kys t'ou? — How are you? ([Tatoeba 7769267](https://tatoeba.org/en/sentences/show/7769267), SteCymru14)\n- Ta mee braew. — I am very well. ([Tatoeba 7771043](https://tatoeba.org/en/sentences/show/7771043), SteCymru14. Original: «Ta mee breaw.»)\n- Braew, gura mie ayd. — Very well, thank you. (Wikivoyage)\n\n## Cre'n ennym?\n- Cre'n ennym t'ort? — What is the name that is on you? (Wikivoyage)\n- Ta mee Lily. — I am Lily. ([Tatoeba 14103251](https://tatoeba.org/en/sentences/show/14103251), opalandwoof)\n- Cre voish t'ou? — Where are you from? ([Tatoeba 8117943](https://tatoeba.org/en/sentences/show/8117943), SteCymru14)\n\n## Gaelg\n- Cha nel mee toiggal. — I do not understand. (Wikivoyage)\n- Vel oo toiggal? — Do you understand? ([Tatoeba 8117896](https://tatoeba.org/en/sentences/show/8117896), SteCymru14)\n- Vel Baarle ayd? — Do you speak English? (Wikivoyage)\n- Cha nel monney Gaelg aym. — I do not know much Manx. (Wikivoyage)\n\n## Mannin\n- She Doolish preeu-valley Vannin. — Douglas is the capital of Man. ([Tatoeba 8176703](https://tatoeba.org/en/sentences/show/8176703), SadeceTurkce)\n- Ta'n thie shoh aalin. — This house is beautiful. ([Tatoeba 14099073](https://tatoeba.org/en/sentences/show/14099073), Lily_at_School)\n\n## Yn lught-thie\n- Ayr ain t'ayns niau. — Our Father who is in heaven. (Lord’s Prayer)\n- Quoid paitçhey t'eu? — How many children do you have? ([Tatoeba 8115184](https://tatoeba.org/en/sentences/show/8115184), SteCymru14)\n\n## Yn thie\n- Jeigh yn dorrys! — Close the door! ([Tatoeba 8117839](https://tatoeba.org/en/sentences/show/8117839), SteCymru14)\n- Quoi eh fo'n voayrd? — Who is he under the table? ([Tatoeba 14099082](https://tatoeba.org/en/sentences/show/14099082), Lily_at_School)\n\n## Bee as jough\n- Ta'n ushtey glen. — The water is clean. ([Tatoeba 2986373](https://tatoeba.org/en/sentences/show/2986373), SteCymru14)\n- Cur dooin nyn arran jiu. — Give us our bread today. (Lord’s Prayer. Original: «Cur dooin nyn arran jiu as gagh laa,»)\n- Broie yn ushtey. — Boil the water. ([Tatoeba 8117902](https://tatoeba.org/en/sentences/show/8117902), SteCymru14)\n\n## Nane, jees, tree\n- Nane as feed. — Twenty-one. (Wikivoyage)\n- Jees as feed. — Twenty-two. (Wikivoyage)\n- Tree feed as nane. — Sixty-one. (Wikivoyage)\n\n## Shiaght, hoght\n- Nane-jeig. — Eleven. (Wikivoyage)\n- Daa cheead. — Two hundred. (Wikivoyage)\n- Queig tousane. — Five thousand. (Wikivoyage)\n\n## Yn emshyr\n- Va laa aalin ayn jea. — It was a beautiful day yesterday. ([Tatoeba 8115192](https://tatoeba.org/en/sentences/show/8115192), SteCymru14)\n- Ta'n eayst soilshean. — The moon is shining. (Hop-tu-Naa song. Original: «T'an eayst soilshean; Trol-la-laa.»)\n\n## Yn corp\n- Cha nel sooillyn dhone ayd. — You do not have brown eyes. ([Tatoeba 3176256](https://tatoeba.org/en/sentences/show/3176256), SteCymru14)\n- Ta streighyraght houree aym. — I have hay fever. ([Tatoeba 8098168](https://tatoeba.org/en/sentences/show/8098168), SteCymru14)\n- Vel oo cooney lhiam? — Are you helping me? ([Tatoeba 14102280](https://tatoeba.org/en/sentences/show/14102280), Lily_at_School)\n\n## Yn raad\n- C'raad ta'n premmee? — Where is the toilet? (Wikivoyage)\n- C'raad ta'n otel mie? — Where is the good hotel? ([Tatoeba 14102363](https://tatoeba.org/en/sentences/show/14102363), Lily_at_School)\n- Ny jig stiagh! — Do not enter! ([Tatoeba 8117921](https://tatoeba.org/en/sentences/show/8117921), SteCymru14)\n\n## Yn keayn\n- Ta ellanyn ayns yn aarkey. — There are islands in the open sea. ([Tatoeba 3718866](https://tatoeba.org/en/sentences/show/3718866), SteCymru14)\n- T'eh cummal ayns Sostyn. — He is living in England. ([Tatoeba 3176253](https://tatoeba.org/en/sentences/show/3176253), SteCymru14)\n\n## Obbyr\n- T'eh ny obbree braew, nagh vel? — He is a very good worker, isn't he? ([Tatoeba 14103788](https://tatoeba.org/en/sentences/show/14103788), Lily_at_School)\n- C'red t'ou jannoo jiu? — What are you doing today? ([Tatoeba 8117833](https://tatoeba.org/en/sentences/show/8117833), SteCymru14)\n\n## Goll as çheet\n- Shegin dou goll dys y phremmee. — I have to go to the toilet. ([Tatoeba 3626689](https://tatoeba.org/en/sentences/show/3626689), SteCymru14)\n- S'mie lhiam looyrt yn Rangish. — I like speaking French. ([Tatoeba 8118026](https://tatoeba.org/en/sentences/show/8118026), SteCymru14)\n\n## Graih\n- Ta mee ayns graih. — I am in love. ([Tatoeba 14104342](https://tatoeba.org/en/sentences/show/14104342), Lily_at_School)\n- Bannaghtyn, dooinney joaree. — Greetings, foreign man. ([Tatoeba 8117923](https://tatoeba.org/en/sentences/show/8117923), SteCymru14)\n- Va ooilley ny mraane jeeaghyn orrym. — All the women were looking at me. ([Tatoeba 14103815](https://tatoeba.org/en/sentences/show/14103815), Lily_at_School)\n\n## Hop-tu-Naa\n- Shoh shenn oie Houiney. — This is the old night of November. (Hop-tu-Naa song. Original: «Shoh shenn oie Houiney; Hop-tu-naa»)\n- Roie mee gys y chibbyr. — I ran to the well. (Hop-tu-Naa song. Original: «Hop! ta'n oie. Roie mee gys y chibbyr.»)\n- As ren mee roie ersooyl. — And I ran away. (Hop-tu-Naa song. Original: «As ren mee roie ersooyl. Trol-la-laa.»)\n\n## Raaghyn\n- Cha nee yn wooa smoo eieys smoo vlieaunys. — It is not the cow that lows most that gives the most milk. (proverb. Original: «''Cha nee yn wooa smoo eieys smoo vlieaunys.''»)\n- Er my raad thie. — On my way home. (Hop-tu-Naa song. Original: «Er my raad thie, Hop-tu-naa.»)\n\n## Mannin dy bragh\n- Moylley dhyt! — Congratulations! ([Tatoeba 8115164](https://tatoeba.org/en/sentences/show/8115164), SteCymru14)\n- Ta'n Ghaelg aashagh dy liooar! — Manx is quite easy enough! ([Tatoeba 8115199](https://tatoeba.org/en/sentences/show/8115199), SteCymru14)\n"}

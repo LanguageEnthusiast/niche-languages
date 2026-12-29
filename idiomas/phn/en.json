@@ -1,0 +1,407 @@
+{"niveles":[
+["Sidon and Byblos","Read the sarcophagi and stelae of kings: who I am, do not open, father and mother, the Lady of Byblos."],
+["From Malta to Carthage","Melqart, Tanit, numbers, cattle, ships, the gold tablets and a Roman comedy."]],
+
+"lecciones":[
+{"n":"I, Tabnit",
+"w":[
+["I","ah-NOH-kee"],
+["king","meelk"],
+["son","been"],
+["priest","koh-HEN"],
+["Astarte","ahsh-TAHRT","Goddess of love and war."],
+["man/person","ah-DOM"]],
+"f":[
+["Tabnit","tahb-NEET"],
+["of the Sidonians","tsee-doh-NEEM"],
+["Eshmunazar","esh-moo-nah-ZAHR"]],
+"p":[
+["I, Tabnit, priest of Astarte, king of the Sidonians","ah-NOH-kee tahb-NEET koh-HEN ahsh-TAHRT meelk tsee-doh-NEEM"],
+["Son of King Tabnit, king of the Sidonians","been meelk tahb-NEET meelk tsee-doh-NEEM"],
+["King Eshmunazar, king of the Sidonians","meelk esh-moo-nah-ZAHR meelk tsee-doh-NEEM"]],
+"g":["From Byblos to Cádiz","Phoenician was spoken on the coast of Lebanon from before the year 1000 BC. The ships of Tyre and Sidon took it to Cyprus, Malta, Sardinia, Ibiza and Cádiz, and to Carthage, where it is called Punic. It was written without vowels. The pronunciation guide has those reconstructed by scholars: it is a proposal, not a recording. What is left are inscriptions, and with them you will learn."]},
+
+{"n":"In this coffin",
+"w":[
+["coffin/box","ah-RON"],
+["this","zeh"],
+["lie/lying","shoh-KEB"],
+["resting place","meesh-KOB"],
+["tomb","kahbr"],
+["on/over","ahl"]],
+"f":[
+["in the coffin","bah-ah-RON"],
+["and I lie","weh-shoh-KEB"],
+["in the box (of stone)","bee-khah-LYOT"],
+["and in the tomb","weh-bee-KAHBR"]],
+"p":[
+["I, lying in this coffin","ah-NOH-kee shoh-KEB bah-ah-RON zeh"],
+["And I lie in this box and in this tomb","weh-shoh-KEB ah-NOH-kee bee-khah-LYOT zeh weh-bee-KAHBR zeh"]],
+"g":["Letters that are a word","In, and, to, like: those little words are a single letter stuck onto the next word. 𐤁 is “in”, 𐤅 is “and”, 𐤋 is “to” or “for”, 𐤊 is “like” or “for, because”. The verb to be isn't said."]},
+
+{"n":"Do not open",
+"w":[
+["open/to open","pah-TOKH"],
+["silver","kahsp"],
+["gold","khah-ROOTS"],
+["all/every","kool"],
+["name","shem"],
+["offspring/seed","zahr"]],
+"f":[
+["do not/these","ahl"],
+["you open","tahp-TAHKH"],
+["what covers me","ah-loh-TEE-yah"],
+["and do not","weh-ahl"],
+["you disturb me","tahr-gee-ZEH-nee"],
+["and if","weh-eem"]],
+"p":[
+["Do not, do not open what covers me and do not disturb me","ahl ahl tahp-TAHKH ah-loh-TEE-yah weh-ahl tahr-gee-ZEH-nee"],
+["And if opening, you open what covers me…","weh-eem pah-TOKH tahp-TAHKH ah-loh-TEE-yah"]],
+"g":["The king who wanted no visitors","Tabnit was king of Sidon around 500 BC. He was buried in a second-hand Egyptian coffin: it still has the hieroglyphs of the general who used it first. When it was opened in 1887 the king was almost whole, floating in a liquid."]},
+
+{"n":"Under the sun",
+"w":[
+["day/sea","yom"],
+["sun","shahmsh"],
+["life","khah-YEEM"],
+["under","tahkht"],
+["month/moon","yahrkh"],
+["star","kahk-KAHB"]],
+"f":[
+["may there be","yah-KOON"],
+["for you","lah-KAH"],
+["in life","bah-khah-YEEM"],
+["there is no","ee"],
+["gathered","ah-ROO"],
+["with me","LAH-nee"]],
+"p":[
+["May there be no offspring for you in life under the sun","ahl yah-KOON lah-KAH zahr bah-khah-YEEM tahkht shahmsh"],
+["There is no silver gathered with me","ee ah-ROO LAH-nee kahsp"]],
+"g":["Cousins of Hebrew","Phoenician and Hebrew speakers could understand each other almost effortlessly: yom, shemesh, melek, bayit are day, sun, king and house in both. The curse is a warning to thieves: there is nothing to steal here, and whoever opens it will be left with no children."]},
+
+{"n":"Father and mother",
+"w":[
+["father","ahb"],
+["mother/if","eem"],
+["brother","ahkh"],
+["house/daughter","bet"],
+["throne/chair","kee-SSEH"],
+["servant","ahbd"]],
+"f":[
+["and I","weh-ah-NOH-kee"],
+["to one","leh-mee"],
+["I was","KOH-tee"],
+["and to another","weh-leh-mee"],
+["I sat","yah-SHAHB-tee"],
+["my father","ah-BEE-yah"]],
+"p":[
+["And I to one was a father","weh-ah-NOH-kee leh-mee KOH-tee ahb"],
+["And to another I was a mother, and to another I was a brother","weh-leh-mee KOH-tee eem weh-leh-mee KOH-tee ahkh"],
+["I sat on the throne of my father","yah-SHAHB-tee ahl kee-SSEH ah-BEE-yah"]],
+"g":["Kilamuwa boasts","Kilamuwa reigned around 825 BC in Samal, today in Turkey. He wasn't Phoenician, but wrote in Phoenician because it was the language of prestige. He says that his ancestors did nothing, and that he was father, mother and brother to his people."]},
+
+{"n":"The Lady of Byblos",
+"w":[
+["lady","rahb-BAHT"],
+["voice","kol"],
+["god","ah-LON"],
+["favour/grace","khen"],
+["place","mah-KOM"],
+["altar","meez-BEKH"]],
+"f":[
+["and I call","weh-kah-ROH"],
+["to (someone)/with","et"],
+["my lady","rahb-bah-TEE"],
+["the mistress of","bah-ah-LAHT"],
+["Byblos","goobl"],
+["and she hears","weh-shah-MOH"]],
+"p":[
+["And I call to my lady, the mistress of Byblos","weh-kah-ROH ah-NOH-kee et rahb-bah-TEE bah-ah-LAHT goobl"],
+["And she hears my voice","weh-shah-MOH kol"]],
+"g":["Byblos and Bible","The goddess of the city was called Baalat Gebal, the mistress of Gebal. The Greeks bought papyrus there, and called the city Byblos; hence the Greek for book, bibliography and Bible."]},
+
+{"n":"A just king",
+"w":[
+["good","nom"],
+["just","tsah-DEEK"],
+["the (before an object)","ee-YAHT"],
+["year","shah-NAHT"],
+["land/earth","ahrts"],
+["people","ahm"]],
+"f":[
+["for/like","kee"],
+["he/she","hoo"],
+["and did","weh-pah-OL"],
+["to me","LEE-yah"],
+["may she bless","teh-bah-REK"],
+["Yehawmilk","yeh-khahw-MEELK"]],
+"p":[
+["For he is a just king","kee meelk tsah-DEEK hoo"],
+["And she did good to me","weh-pah-OL LEE-yah nom"],
+["May the mistress of Byblos bless Yehawmilk","teh-bah-REK bah-ah-LAHT goobl ee-YAHT yeh-khahw-MEELK"]],
+"g":["Who does what","The verb usually goes in front: bless the mistress of Byblos Yehawmilk. The king had made the goddess a bronze altar and a golden bird, and in return he asks for years and a good name."]},
+
+{"n":"Ahiram's coffin",
+"w":[
+["writing/inscription","seepr"],
+["army","mah-khah-NET"],
+["governor","soh-KEN"],
+["staff","khootr"],
+["peace","nahkht"],
+["eternity","oh-LOM"]],
+"f":[
+["among kings","bee-meel-KEEM"],
+["and peace","weh-nahkht"],
+["will flee","tee-BRAHKH"],
+["for Ahiram","leh-ah-khee-ROM"],
+["his father","ah-BEE-hoo"]],
+"p":[
+["A king among kings","meelk bee-meel-KEEM"],
+["And peace will flee from over Byblos","weh-nahkht tee-BRAHKH ahl goobl"],
+["For Ahiram, his father","leh-ah-khee-ROM ah-BEE-hoo"]],
+"g":["The grandfather of our letters","Around the year 1000 BC a son had this carved on his father's coffin. It is the oldest long inscription in the Phoenician alphabet. From it came the Greek and the Latin ones, and so the letters you are reading; also the Hebrew and the Arabic."]},
+
+{"n":"Melqart in Malta",
+"w":[
+["lord","ah-DON"],
+["owner/lord of","bahl"],
+["vowed","nah-DOR"],
+["bless/to bless","bah-ROK"],
+["heard/hear","shah-MOH"],
+["hand","yahd"]],
+"f":[
+["to our lord","lah-ah-doh-NEN"],
+["to Melqart","leh-meel-KAHRT"],
+["Tyre","tsoor"],
+["that which/that","esh"],
+["may he bless them","yeh-bah-reh-KOM"]],
+"p":[
+["To our lord, to Melqart, lord of Tyre","lah-ah-doh-NEN leh-meel-KAHRT bahl tsoor"],
+["That which he vowed","esh nah-DOR"],
+["May he bless them","yeh-bah-reh-KOM"]],
+"g":["The Rosetta Stone of Phoenician","Two brothers from Tyre left in Malta two identical pillars with the same vow in Phoenician and in Greek. Thanks to them, the abbé Barthélemy deciphered the script in 1758. Melqart means “king of the city”, and he had his great temple in Cádiz; the Romans took him for Hercules."]},
+
+{"n":"Tanit and Baal",
+"w":[
+["Tanit","tee-NEET"],
+["face","pah-NEH"],
+["city","kahrt"],
+["new","khah-DAHSH"],
+["safe/in peace","shah-LOM"],
+["stone","ahbn"]],
+"f":[
+["to the lord","lah-DOON"],
+["to Baal","lee-bahl"],
+["Hammon","khah-MOON"],
+["and to our lady","oo-lee-ree-bah-TON"],
+["his voice","koo-LOH"],
+["blessed him","bah-rah-KOH"]],
+"p":[
+["To the lord, to Baal Hammon","lah-DOON lee-bahl khah-MOON"],
+["And to our lady Tanit, face of Baal","oo-lee-ree-bah-TON tee-NEET pah-NEH bahl"],
+["He heard his voice, blessed him","shah-MOH koo-LOH bah-rah-KOH"]],
+"g":["New city","Carthage is 𐤒𐤓𐤕 𐤇𐤃𐤔, qart hadasht, new city; Cartagena, the Romans' Cartago Nova, was also called that. Thousands of stones in Carthage bear this same dedication to Tanit and Baal. This one survives written in Greek letters, and that is how we know how it sounded."]},
+
+{"n":"The year fourteen",
+"w":[
+["one","ekh-KHAHD"],
+["two","shnem"],
+["three","shah-LOOSH"],
+["four","ahr-BAH"],
+["five","khah-MESH"],
+["six","shesh"]],
+"f":[
+["in the month of","bee-yahrkh"],
+["Bul/did not","bool","With the meaning “did not” it was read bal."],
+["in the year","bee-shah-NOT"],
+["ten","ahsr"],
+["and four","weh-ahr-BAH"]],
+"p":[
+["Year three","shah-NAHT shah-LOOSH"],
+["In the month of Bul, in the year ten and four","bee-yahrkh bool bee-shah-NOT ahsr weh-ahr-BAH"]],
+"g":["The month of rains","Bul fell between October and November. Years were counted by kings: “the fourteenth year of my reign”. Numbers were also written with strokes: 𐤗 is ten and each 𐤖 is one."]},
+
+{"n":"Oxen and sheep",
+"w":[
+["seven","SHEH-bah"],
+["eight/oil","shah-MOO-neh"],
+["nine","TEH-shah"],
+["hundred","meet"],
+["ox/thousand","ahlp"],
+["sheep","sheh"]],
+"f":[
+["and whoever","oo-mee"],
+["seen","khah-ZOH"],
+["I made him","shah-TEE-yah"],
+["cattle","bah-KAHR"],
+["flock","edr"],
+["and owner of","oo-bahl"]],
+"p":[
+["And whoever had not seen the face of a sheep, I made him owner of a flock","oo-mee bahl khah-ZOH pah-NEH sheh shah-TEE-yah bahl edr"],
+["And whoever had not seen the face of an ox, I made him owner of cattle","oo-mee bahl khah-ZOH pah-NEH ahlp shah-TEE-yah bahl bah-KAHR"],
+["And owner of silver and owner of gold","oo-bahl kahsp oo-bahl khah-ROOTS"]],
+"g":["The A is an ox","ʾlp, ox, is the name of the first letter, 𐤀: a head with horns. Turn it round and you have our A. The second, 𐤁, is bet, house. Alphabet means “ox-house”."]},
+
+{"n":"Towards Tarshish",
+"w":[
+["Sardinia/Sardinians","shahr-DON"],
+["Tarshish","tahr-SHEESH","Many believe it is Tartessos, in Andalusia. Others look for it in Sardinia."],
+["Cádiz/wall","gah-DEER"],
+["ship","oh-NEE"],
+["troop","tsah-BOH"],
+["sailor/salt","mah-LOKH"]],
+"f":[
+["in Sardinia","beh-shahr-DON"]],
+"p":[
+["In Sardinia, he is safe","beh-shahr-DON shah-LOM hoo"],
+["Safe is his troop","shah-LOM tsah-BOH"]],
+"g":["Cádiz, the fortress","Gadir means walled enclosure. According to the ancients it was founded around 1100 BC; the oldest things dug up are from the 9th century. The Nora stone is from that time and names Tarshish and Sardinia. Specialists dispute nearly every word of it: this is Cross's reading."]},
+
+{"n":"The gold tablets",
+"w":[
+["holy/sacred","kah-DOSH"],
+["site","ahshr"],
+["offering/gift","maht-tah-NOH"],
+["divinity","eh-LEEM"],
+["sacrifice","zebkh"],
+["just like","kah-MOH"]],
+"f":[
+["to the lady","lah-rahb-BAHT"],
+["to Astarte","leh-ahsh-TAHRT"],
+["this (long form)","ez-DEH"],
+["the stars","hah-kahk-kah-BEEM"]],
+"p":[
+["To the lady, to Astarte","lah-rahb-BAHT leh-ahsh-TAHRT"],
+["This site is holy","ahshr kah-DOSH ez-DEH"],
+["Years, just like these stars","shah-NAHT kah-MOH hah-kahk-kah-BEEM ahl"]],
+"g":["Etruscans and Phoenicians","In 1964 there turned up in Pyrgi, the port of an Etruscan city near Rome, three rolled-up sheets of gold, with their nails. Around 500 BC an Etruscan king dedicates a temple to Astarte and says so in both languages. He ends by asking for as many years as there are stars."]},
+
+{"n":"Orphan, son of a widow",
+"w":[
+["orphan","yah-TOOM"],
+["widow","ahl-MAHTT"],
+["time","et"],
+["spoke/word","dah-BAHR"],
+["work","mah-lah-KOT"],
+["eye","en"]],
+"f":[
+["I was snatched away","nahg-ZAHL-tee"],
+["my time","eet-TEE-yah"]],
+"p":[
+["I was snatched away, not at my time","nahg-ZAHL-tee bahl eet-TEE-yah"],
+["Orphan, son of a widow","yah-TOOM been ahl-MAHTT"],
+["King Eshmunazar spoke","dah-BAHR meelk esh-moo-nah-ZAHR"]],
+"g":["Tabnit's son","Eshmunazar, the son of the king in the first chapter, inherited the throne as a child and died after fourteen years of reign. His mother ruled with him. His coffin is in the Louvre and has the longest Phoenician inscription from Phoenicia."]},
+
+{"n":"A Carthaginian at the theatre",
+"w":[
+["gods","ah-loh-NEEM"],
+["goddesses","ah-loh-NOOT"],
+["Carthage","kahrt-khah-DAHSHT"],
+["suffete/judge","shoo-FET"],
+["chief/great","rahb"],
+["merchant","soh-KHER"]],
+"f":[
+["and goddesses","oo-ah-loh-NOOT"],
+["I invoke/I remember","see-koh-RAH-tee"],
+["the place/the city","hah-mah-KOM"],
+["this (in Punic)","seet"]],
+"p":[
+["The gods and goddesses I invoke","et ah-loh-NEEM oo-ah-loh-NOOT see-koh-RAH-tee"],
+["This city","hah-mah-KOM seet"]],
+"g":["Plautus laughs, and does us a favour","In “The Little Carthaginian”, from around 190 BC, old Hanno comes on stage speaking Punic: “Yth alonim ualonuth sicorathi”. The audience understood nothing, and that was the joke. Today it is the only conversation in Punic with vowels. Hannibal, by the way, is “Baal is my favour”: 𐤇𐤍 and 𐤁𐤏𐤋, which you already know."]}],
+
+"poemas":{"titulo":"Inscriptions","texto":"Two inscriptions to read almost straight through, explained word by word. Tap a line to see what it says.",
+"poemas":[
+{"a":"Tabnit, king of Sidon",
+"n":"The curse",
+"d":"Around 500 BC. KAI 13",
+"c":"It is carved at the foot of his coffin, which can now be seen in Istanbul. You already know nearly all the words.",
+"v":[
+["I, Tabnit, priest of Astarte, king of the Sidonians,","ah-NOH-kee tahb-NEET koh-HEN ahsh-TAHRT meelk tsee-doh-NEEM",[["I",""],["priest",""],["Astarte",""],["king",""],["of the Sidonians",""]]],
+["lie in this coffin.","shoh-KEB bah-ah-RON zeh",[["lying",""],["in the coffin",""],["this",""]]],
+["Whoever you are, any man who finds this coffin,","mee et kool ah-DOM esh tah-PEEK ee-YAHT hah-ah-RON zeh",[["whoever",""],["you",""],["every",""],["man",""],["you find",""],["the coffin",""]]],
+["do not, do not open what covers me and do not disturb me,","ahl ahl tahp-TAHKH ah-loh-TEE-yah weh-ahl tahr-gee-ZEH-nee",[["do not",""],["you open",""],["what covers me",""],["you disturb me",""]]],
+["for there is no silver gathered with me, there is no gold gathered with me.","kee ee ah-ROO LAH-nee kahsp ee ah-ROO LAH-nee khah-ROOTS",[["for",""],["there is no",""],["silver",""],["gold",""]]],
+["For an abomination to Astarte is that thing.","kee toh-eh-BOT ahsh-TAHRT hah-dah-BAHR hoo",[["abomination",""],["the thing",""],["that",""]]],
+["May there be no offspring for you in life under the sun","ahl yah-KOON lah-KAH zahr bah-khah-YEEM tahkht shahmsh",[["may there be",""],["offspring",""],["in life",""],["under",""],["sun",""]]],
+["nor resting place with the dead.","oo-meesh-KOB et rah-pah-EEM",[["and resting place",""],["with",""],["the dead",""]]]],
+"q":[
+["What does he say there isn't in the coffin?","Silver or gold","A body","Letters"],
+["What will happen to whoever opens it?","He will have no offspring","He will lose his ship","He will be king"]]},
+
+{"a":"Kilamuwa, king of Samal",
+"n":"Father, mother and brother",
+"d":"Around 825 BC. KAI 24",
+"c":"A piece of the stele in which the king tells how well he did.",
+"v":[
+["I sat on the throne of my father.","yah-SHAHB-tee ahl kee-SSEH ah-BEE-yah",[["I sat",""],["on",""],["throne",""],["my father",""]]],
+["And I to one was a father, and to another I was a mother,","weh-ah-NOH-kee leh-mee KOH-tee ahb weh-leh-mee KOH-tee eem",[["and I",""],["I was",""],["father",""],["mother",""]]],
+["and to another I was a brother.","weh-leh-mee KOH-tee ahkh",[["brother",""]]],
+["And whoever had not seen the face of a sheep, I made him owner of a flock,","oo-mee bahl khah-ZOH pah-NEH sheh shah-TEE-yah bahl edr",[["not",""],["seen",""],["face",""],["sheep",""],["flock",""]]],
+["and whoever had not seen the face of an ox, I made him owner of cattle,","oo-mee bahl khah-ZOH pah-NEH ahlp shah-TEE-yah bahl bah-KAHR",[["ox",""],["I made him",""],["owner",""],["cattle",""]]],
+["and owner of silver and owner of gold.","oo-bahl kahsp oo-bahl khah-ROOTS",[["silver",""],["gold",""]]]],
+"q":[
+["What did someone who had never seen a sheep get?","A flock","A ship","A temple"],
+["Where did Kilamuwa sit?","On his father's throne","On a ship","On the altar"]]}]},
+
+"alfabeto":{"texto":"There are 22 letters, all of them consonants, and they are written from right to left, without joining up. Vowels aren't written: the reader puts them in. Each letter began as a drawing, and its name says of what: ox, house, door, eye. The Greeks took them around the 9th century BC, used some of them for vowels, and from there came our alphabet. Tap a letter to see its name and an example.",
+"letras":[
+["","catch in the voice","Ox. A knock in the throat, almost silent, like the catch in uh-oh. It is our A lying on its side."],
+["","b","House. B comes from here."],
+["gimel","g","Perhaps camel. C and G come from here."],
+["","d","Door. D comes from here."],
+["","soft h","The h in house. The Greeks made it a vowel: it is E."],
+["","w, u","Nail. F, U, V, W and Y come from here."],
+["","z","Weapon. A z that buzzes. Z comes from here."],
+["","kh","Fence. A raspy kh. H comes from here."],
+["","t","A t with the throat tightened."],
+["","y","Hand. I and J come from here."],
+["","k","Palm of the hand. K comes from here."],
+["","l","Shepherd's staff. L comes from here."],
+["","m","Water. M comes from here."],
+["","n","Snake or fish. N comes from here."],
+["","s","Post. The s in sun."],
+["","squeeze in the throat","Eye. A sound English doesn't have; it is written ʿ. The Greeks made it a vowel: it is O."],
+["","p","Mouth. P comes from here."],
+["","ts","An s with the throat tightened; here, ts."],
+["","k at the back","A k said in the throat. Q comes from here."],
+["","r","Head. R comes from here."],
+["","sh","Tooth. S comes from here."],
+["","t","Mark. T comes from here, which was a cross."]],
+"grupos":[
+"The first five are our A, B, C, D and E, turned round: they were written the other way.",
+"From 𐤅 came five of our letters. 𐤇 is the origin of H.",
+"K, L, M, N: the same order as today, three thousand years later.",
+"𐤏 is an eye, and ended up as O. At the end, Q, R, S and T, also in their place."],
+"ejemplos":[],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Afroasiatic",
+"Semitic",
+"Canaanite"
+],
+"hablantes": "Nobody for some fifteen hundred years",
+"detalle": "Some ten thousand inscriptions are left, nearly all very short: vows, tombs, accounts. Of its books not one remains. The Phoenician of Carthage and the West is called Punic. It is a sister of ancient Hebrew, and the two are very alike.",
+"historia": [
+"The cities of Byblos, Sidon and Tyre lived off the sea, cedar wood and purple, a dye they got from a sea snail. Around 1000 BC they already used the alphabet from which came the Greek, the Latin, the Hebrew and the Arabic.",
+"Tyre founded Cádiz and, according to tradition in 814 BC, Carthage, which ended up ruling half the Mediterranean. After three wars Rome destroyed it in 146 BC.",
+"In North Africa it went on being spoken long afterwards: Saint Augustine, in the 5th century, tells that the farmers of his land said in Punic that they were Canaanites. Barthélemy deciphered the script in 1758 thanks to the Malta pillars."
+],
+"fuentes": [
+[
+"Wikipedia: Phoenician language",
+"https://en.wikipedia.org/wiki/Phoenician_language"
+],
+[
+"Wikipedia: Punic language",
+"https://en.wikipedia.org/wiki/Punic_language"
+]
+]
+},
+
+"arte":"A Phoenician ship with a horse's prow and a purple sail enters the round harbour of Carthage at sunset; a stele with the sign of Tanit, amphorae and murex shells",
+
+"creditos":"# Sources of the Phoenician and Punic course\n\nVariety: the Phoenician of Sidon and Byblos and that written in Samal, with three lessons of Punic and the Pyrgi tablets. Each sentence says which inscription it comes from.\n\nSentences: none is made up. They are pieces of inscriptions, read on the English Wikipedia (CC BY-SA): [Tabnit](https://en.wikipedia.org/wiki/Tabnit_sarcophagus), [Eshmunazar II](https://en.wikipedia.org/wiki/Sarcophagus_of_Eshmunazar_II), [Ahiram](https://en.wikipedia.org/wiki/Ahiram_sarcophagus), [Yehawmilk](https://en.wikipedia.org/wiki/Yehawmilk_Stele), [Kilamuwa](https://en.wikipedia.org/wiki/Kilamuwa_Stela), [Cippi of Melqart](https://en.wikipedia.org/wiki/Cippi_of_Melqart), [Nora](https://en.wikipedia.org/wiki/Nora_Stone), [Pyrgi](https://en.wikipedia.org/wiki/Pyrgi_Tablets) and, for [Punic](https://en.wikipedia.org/wiki/Punic_language), the vow of Sosipatros and Plautus's “Poenulus”. KAI is the numbering of Donner and Röllig.\n\n- The Nora stele is disputed almost word by word: F. M. Cross's reading is given. In Pyrgi it reads “like these stars”; there are other proposals.\n- The vow of Sosipatros is in Greek letters, and that of Plautus, in Latin ones: the Phoenician letters are the scholars' reconstruction.\n- The originals have no spaces, or dots; here there are spaces.\n\nWords: chosen from memory, not checked one by one against a dictionary; almost half appear in the sentences. The numbers follow the article on Punic.\n\nName: it isn't known for sure what they called their language. “Canaanite” is what they said they were, according to Saint Augustine; the form Kanaʿni is reconstructed.\n\nPronunciation guide: reconstructed vowels, written word by word. They follow, where there are any, the proposals of Haelewyck and Krahmalkov gathered on Wikipedia and the Greek and Latin transcriptions; the rest were put in by the course by comparison with Hebrew.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. Translations, pronunciation, grammar and culture notes were written for the course. No specialist has reviewed them.\n\nFlag: our own drawing for the Carthaginian empire: sign of Tanit, crescent with disc and palm trees, in gold on purple. No flag of Carthage survives. Cover and border: drawn for the app.\n\n## I, Tabnit\n- ʾnk tbnt khn ʿštrt mlk ṣdnm — I, Tabnit, priest of Astarte, king of the Sidonians (Sarcophagus of Tabnit, KAI 13)\n- bn mlk tbnt mlk ṣdnm — Son of King Tabnit, king of the Sidonians (Sarcophagus of Eshmunazar II, KAI 14)\n- mlk ʾšmnʿzr mlk ṣdnm — King Eshmunazar, king of the Sidonians (Sarcophagus of Eshmunazar II, KAI 14)\n\n## In this coffin\n- ʾnk škb bʾrn z — I, lying in this coffin (Sarcophagus of Tabnit, KAI 13)\n- wškb ʾnk bḥlt z wbqbr z — And I lie in this box and in this tomb (Sarcophagus of Eshmunazar II, KAI 14)\n\n## Do not open\n- ʾl ʾl tptḥ ʿlty wʾl trgzn — Do not, do not open what covers me and do not disturb me (Sarcophagus of Tabnit, KAI 13)\n- wʾm ptḥ tptḥ ʿlty — And if opening, you open what covers me… (Sarcophagus of Tabnit, KAI 13)\n\n## Under the sun\n- ʾl ykn lk zrʿ bḥym tḥt šmš — May there be no offspring for you in life under the sun (Sarcophagus of Tabnit, KAI 13)\n- ʾy ʾr ln ksp — There is no silver gathered with me (Sarcophagus of Tabnit, KAI 13)\n\n## Father and mother\n- wʾnk lmy kt ʾb — And I to one was a father (Stele of Kilamuwa, KAI 24)\n- wlmy kt ʾm wlmy kt ʾḥ — And to another I was a mother, and to another I was a brother (Stele of Kilamuwa, KAI 24)\n- yšbt ʿl ksʾ ʾby — I sat on the throne of my father (Stele of Kilamuwa, KAI 24)\n\n## The Lady of Byblos\n- wqrʾ ʾnk ʾt rbty bʿlt gbl — And I call to my lady, the mistress of Byblos (Stele of Yehawmilk, KAI 10)\n- wšmʿ ql — And she hears my voice (Stele of Yehawmilk, KAI 10)\n\n## A just king\n- k mlk ṣdq hʾ — For he is a just king (Stele of Yehawmilk, KAI 10)\n- wpʿl ly nʿm — And she did good to me (Stele of Yehawmilk, KAI 10)\n- tbrk bʿlt gbl ʾyt yḥwmlk — May the mistress of Byblos bless Yehawmilk (Stele of Yehawmilk, KAI 10)\n\n## Ahiram's coffin\n- mlk bmlkm — A king among kings (Sarcophagus of Ahiram, KAI 1)\n- wnḥt tbrḥ ʿl gbl — And peace will flee from over Byblos (Sarcophagus of Ahiram, KAI 1)\n- lʾḥrm ʾbh — For Ahiram, his father (Sarcophagus of Ahiram, KAI 1)\n\n## Melqart in Malta\n- lʾdnn lmlqrt bʿl ṣr — To our lord, to Melqart, lord of Tyre (Cippi of Melqart, KAI 47)\n- ʾš ndr — That which he vowed (Cippi of Melqart, KAI 47)\n- ybrkm — May he bless them (Cippi of Melqart, KAI 47)\n\n## Tanit and Baal\n- lʾdn lbʿl ḥmn — To the lord, to Baal Hammon (Vow of Sosipatros, in Greek letters, KAI 175)\n- wlrbtn tnt pn bʿl — And to our lady Tanit, face of Baal (Vow of Sosipatros, in Greek letters, KAI 175)\n- šmʿ qlʾ brkʾ — He heard his voice, blessed him (Vow of Sosipatros, in Greek letters, KAI 175)\n\n## The year fourteen\n- šnt šlš — Year three (Pyrgi Tablets, KAI 277)\n- byrḥ bl bšnt ʿsr wʾrbʿ — In the month of Bul, in the year ten and four (Sarcophagus of Eshmunazar II, KAI 14)\n\n## Oxen and sheep\n- wmy bl ḥz pn š šty bʿl ʿdr — And whoever had not seen the face of a sheep, I made him owner of a flock (Stele of Kilamuwa, KAI 24)\n- wmy bl ḥz pn ʾlp šty bʿl bqr — And whoever had not seen the face of an ox, I made him owner of cattle (Stele of Kilamuwa, KAI 24)\n- wbʿl ksp wbʿl ḥrṣ — And owner of silver and owner of gold (Stele of Kilamuwa, KAI 24)\n\n## Towards Tarshish\n- bšrdn šlm hʾ — In Sardinia, he is safe (Nora Stone, KAI 46, after F. M. Cross)\n- šlm ṣbʾ — Safe is his troop (Nora Stone, KAI 46, after F. M. Cross)\n\n## The gold tablets\n- lrbt lʿštrt — To the lady, to Astarte (Pyrgi Tablets, KAI 277)\n- ʾšr qdš ʾz — This site is holy (Pyrgi Tablets, KAI 277)\n- šnt km hkkbm ʾl — Years, just like these stars (Pyrgi Tablets, KAI 277)\n\n## Orphan, son of a widow\n- ngzlt bl ʿty — I was snatched away, not at my time (Sarcophagus of Eshmunazar II, KAI 14)\n- ytm bn ʾlmt — Orphan, son of a widow (Sarcophagus of Eshmunazar II, KAI 14)\n- dbr mlk ʾšmnʿzr — King Eshmunazar spoke (Sarcophagus of Eshmunazar II, KAI 14)\n\n## A Carthaginian at the theatre\n- ʾt ʾlnm wʾlnt zkrt — The gods and goddesses I invoke (Hanno's speech, in Plautus's “Poenulus”)\n- hmqm st — This city (Hanno's speech, in Plautus's “Poenulus”)\n"}

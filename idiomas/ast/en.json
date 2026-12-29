@@ -1,0 +1,1070 @@
+{"niveles":[
+["First steps","Say hello, talk about your family and home, eat in the cider house, count, and say what the weather is like."],
+["On the road","Days, clothes, trips, school, work and health, say what you like and read proverbs and legends."],
+["More Asturian","The city, the time, love, work, the countryside and memories, and giving your opinion."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello","OH-lah"],
+["thank you/thanks","GRAH-kyes"],
+["yes","see"],
+["no","non","As an answer. Before a verb you say nun."],
+["well/fine","byen"],
+["goodbye/bye","ah-DYOS"]],
+"f":[
+["many","MOON-ches"],
+["friend (she)","ah-MEE-gah"],
+["I think it is","pah-ETH-meh"]],
+"p":[
+["Hello, my friend!","OH-lah ah-MEE-gah"],
+["Thank you very much!","MOON-ches GRAH-kyes"],
+["I think it is fine, yes","pah-ETH-meh byen see"]],
+"g":["How to read it","Asturian, also called bable, comes from Latin, like Spanish. X is the sh in show: xente, people, is SHEN-teh. Ll is the lli in million, and h is silent. Many words end in -u where Spanish has -o: perru, dog; amigu, friend. And many feminine plurals end in -es: gracies, cases. Under each word there is a guide, with the stressed syllable in capitals."]},
+
+{"n":"Greetings",
+"w":[
+["good morning","BOH-nos DEE-es"],
+["good afternoon","BOH-nes TAHR-des"],
+["good night","BOH-nes NWEH-ches"],
+["see you later","AHS-tah lywehw"],
+["please","por fah-BOR"],
+["congratulations","noh-rah-BOH-nah"]],
+"f":[
+["sleep (order, plural)","dor-MEE"],
+["to","ah"],
+["all the","TOH-los"],
+["passengers","pah-sah-SHEH-ros"],
+["happy","feh-LEETH"],
+["birthday","koom-pleh-AH-nyos"]],
+"p":[
+["Good night, sleep well","BOH-nes NWEH-ches dor-MEE byen"],
+["Good morning to all the passengers","BOH-nos DEE-es ah TOH-los pah-sah-SHEH-ros"],
+["Happy birthday!","feh-LEETH koom-pleh-AH-nyos"]],
+"g":["All in one","Tolos is “all the” in a single word; tolos díes, every day. For feminine words, toles. Asturian likes to run its little words together, and you will see it in every lesson."]},
+
+{"n":"Questions",
+"w":[
+["who","kyen"],
+["what","keh"],
+["where","ON-deh"],
+["when","KWAHN-doh"],
+["how","KOH-moh"],
+["why","por keh"]],
+"f":[
+["you do","FAH-es"],
+["not (with a verb)","noon"],
+["it","loh"],
+["you said","dee-SHEES-tee"],
+["himself/herself","seh"],
+["calls","LYAH-mah"]],
+"p":[
+["What are you doing?","keh FAH-es"],
+["What is he called?","KOH-moh seh LYAH-mah"],
+["Why did you not say it?","por keh noon loh dee-SHEES-tee"]],
+"g":["Non and nun","There are two noes: non, for answering, and nun, in front of a verb. And look at faes, you do: Asturian keeps the f of Latin, which Spanish lost. Facer, to do; falar, to speak; fíu, son, as in filial; fame, hunger, as in famine."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","yoh"],
+["you","too","With no accent."],
+["he","EH-lyee","You will also hear él."],
+["she","EH-lyah"],
+["we","nos","Also nosotros and nosotres."],
+["you (plural)/you all","bos","Also vosotros and vosotres."]],
+"f":[
+["I am","soy"],
+["that one","EH-see"],
+["is (state)","tah"],
+["sad (she)","ah-moor-NYAH-dah"],
+["made/used to make","fah-KEE-ah"],
+["beer","ker-BEH-thah"]],
+"p":[
+["It is me","soy yoh"],
+["Yes, that one is me","see EH-see soy yoh"],
+["She is sad","EH-lyah tah ah-moor-NYAH-dah"],
+["He made beer","EH-lyee fah-KEE-ah ker-BEH-thah"]],
+"g":["Ser and tar","There are two verbs for to be. Ser, for what you are: soi, yes, ye, somos, sois, son. And tar, for how or where you are: toi, tas, ta, tamos, tais, tán."]},
+
+{"n":"How are you?",
+"w":[
+["pleased/happy","kon-TEN-too"],
+["tired","kahn-SOW"],
+["calm","trahn-KEE-loo"],
+["fed up","FAHR-too"],
+["alone","SOH-loo"],
+["bad/ill","MAH-loo","The opposite is bonu, good."]],
+"f":[
+["I am (state)","toy"],
+["very","mwee"],
+["with you","kon-TEE-goh"],
+["of","deh"],
+["telling you","dee-KEE-teh"],
+["that","keh"]],
+"p":[
+["I am tired","toy kahn-SOW"],
+["I am very pleased with you","toy mwee kon-TEN-too kon-TEE-goh"],
+["I am fed up of telling you no","toy FAHR-too deh dee-KEE-teh keh non"]],
+"g":["The ending -áu","English -ed after a tiring day is -áu here: cansáu, tired; casáu, married. The feminine is -ada: cansada. Other verbs make -íu: perdíu, lost."]},
+
+{"n":"Name and language",
+"w":[
+["name","NOH-meh"],
+["language/tongue","LYEEN-gwah"],
+["word","pah-LYAH-brah"],
+["Asturian","ahs-too-RYAH-noo"],
+["friend","ah-MEE-goo"],
+["speak/to speak","fah-LAHR"]],
+"f":[
+["has","tyen"],
+["you are","yes"],
+["to (in order to)/for","pah"],
+["I have","TEN-goh"],
+["a","oon"],
+["Chinese","CHEE-noo"]],
+"p":[
+["What name does he have?","keh NOH-meh tyen"],
+["Who are you to speak?","kyen yes too pah fah-LAHR"],
+["I have a Chinese friend","TEN-goh oon ah-MEE-goo CHEE-noo"]],
+"g":["The ll at the start","Many words that start with l in Latin, and in English borrowings, start with ll here: llingua, language; lleche, milk, as in lactose; llobu, wolf, as in lupine; llibru, book, as in library. It is one of the marks of Asturian."]},
+
+{"n":"The family",
+"w":[
+["dad/father","pah","Also padre."],
+["mum/mother","mah","Also madre."],
+["brother","er-MAH-noo"],
+["sister","er-MAH-nah"],
+["son","fyoo"],
+["daughter","FEE-ah"]],
+"f":[
+["is","yeh"],
+["the (feminine)","lah"],
+["my","myoh"],
+["is the","yel"],
+["your","toh"],
+["genius","SHEH-nyoo"]],
+"p":[
+["She is not my sister","EH-lyah noon yeh lah myoh er-MAH-nah"],
+["Who is your dad?","kyen yel toh pah"],
+["My dad is a genius","myoh pah yeh oon SHEH-nyoo"]],
+"g":["The my house","Asturian puts “the” before my, your and his: la mio casa, “the my house”; el to perru, “the your dog”. With close family you can leave it out: mio pá, to ma. And the article el sticks to a vowel in front of it: ye el is written ye'l."]},
+
+{"n":"People",
+"w":[
+["man","OH-meh"],
+["woman","moo-YER"],
+["child","NEH-nyoo","Also nenu."],
+["people","SHEN-teh"],
+["old man/old","BYEH-yoo"],
+["young man/lad","MOH-thoo"]],
+"f":[
+["seems/looks like","pah-ETH"],
+["was","YEH-rah"],
+["a (feminine)","OO-nah"],
+["intelligent","een-teh-lee-SHEN-teh"],
+["there is/there are","eye"],
+["lost","per-DYOO"]],
+"p":[
+["He looks like a man","pah-ETH oon OH-meh"],
+["She was an intelligent woman","YEH-rah OO-nah moo-YER een-teh-lee-SHEN-teh"],
+["There is a lost child","eye oon NEH-nyoo per-DYOO"]],
+"g":["X and y instead of j","The throaty j of Spanish does not belong to Asturian. Where Spanish has gente or inteligente, there is an x here: xente, intelixente. And where it has mujer or viejo, a y: muyer, vieyu."]},
+
+{"n":"The house",
+"w":[
+["house/home","KAH-sah"],
+["room","KWAHR-too"],
+["key","LYAH-beh"],
+["bed","KAH-mah"],
+["window","ben-TAH-nah"],
+["table","MEH-sah"]],
+"f":[
+["where is/where are","oo"],
+["the (feminine plural)","les"],
+["keys","LYAH-bes"],
+["in the (masculine)","nel"],
+["I feel","SYEN-toh-meh"],
+["in the (feminine)","nah"]],
+"p":[
+["Where are the keys?","oo les LYAH-bes"],
+["I am alone in the room","toy SOH-loo nel KWAHR-too"],
+["I feel alone in the house","SYEN-toh-meh SOH-loo nah KAH-sah"]],
+"g":["Nel and na","In joins up with the article: nel, na, nos, nes, in the. And to ask where something is, ú is enough, with no verb: ¿ú les llaves? Look at siéntome too: the “me” comes after the verb, as in English I feel myself."]},
+
+{"n":"Eating",
+"w":[
+["bread","pahn"],
+["water","AH-gwah"],
+["milk","LYEH-cheh"],
+["egg","GWEH-boo"],
+["cheese","KEH-soo"],
+["have lunch/to have lunch","sheen-TAHR","To eat, in general, is comer."]],
+"f":[
+["new","NWEH-boo"],
+["and","ee"],
+["without","en-SEEN"],
+["bad (cheese, water…)","MAH-loh"],
+["having lunch","sheen-TAHN-doh"],
+["pasta","PAHS-tah"]],
+"p":[
+["I am having pasta for lunch","toy sheen-TAHN-doh PAHS-tah"],
+["A new lad, bread and egg","MOH-thoo NWEH-boo pahn ee GWEH-boo"],
+["Cheese without bread is bad","KEH-soo en-SEEN pahn yeh MAH-loh"]],
+"g":["Malu, mala, malo","Asturian has something almost no other language has: a mass neuter. Things you cannot count, such as cheese, milk, water or people, take an adjective in -o, whatever their gender. Un quesu malu is one bad cheese; quesu malo is bad cheese in general. English does something similar with many and much. That is why you say lleche frío and agua fresco."]},
+
+{"n":"In the cider house",
+"w":[
+["cider house/bar","CHEE-greh"],
+["cider","SEE-drah"],
+["bean stew","fah-BAH-dah","It is made with fabes, big white beans."],
+["apple","mah-THAH-nah"],
+["fish","PEH-sheh"],
+["meat","KAHR-neh"]],
+"f":[
+["cheap (meat, bread…)","bah-RAH-toh"],
+["we ate","koh-MEE-mos"],
+["apples","mah-THAH-nes"],
+["Asturian (feminine)","ahs-too-RYAH-nah"],
+["best/better","meh-YOR"]],
+"p":[
+["Meat is cheap","lah KAHR-neh yeh bah-RAH-toh"],
+["We ate the apples","koh-MEE-mos les mah-THAH-nes"],
+["The Asturian bean stew is the best","lah fah-BAH-dah ahs-too-RYAH-nah yeh lah meh-YOR"]],
+"g":["La carne ye barato","It is not a mistake: you cannot count meat, so the adjective is neuter, barato, even though carne is feminine. In the chigre, cider is escanciada: poured from up high into the glass, a splash at a time, and drunk in one go."]},
+
+{"n":"Farmyard animals",
+"w":[
+["dog","PEH-rroo"],
+["cat","GAH-too"],
+["cow","BAH-kah"],
+["sheep","oh-BEH-yah"],
+["pig","GOH-choo"],
+["donkey","BOO-rroo"]],
+"f":[
+["the","el"],
+["bites","MWER-deh"],
+["I am worth","BAHL-goh"],
+["more","mahs"],
+["let the … die","MWEH-rrahl"],
+["let it die","MWEH-rrah"]],
+"p":[
+["Does your dog bite?","el toh PEH-rroo MWER-deh"],
+["As a donkey I am worth more than you","yoh pah BOO-rroo BAHL-goh mahs keh too"],
+["Let the cat die, let it die full","MWEH-rrahl GAH-too MWEH-rrah FAHR-too"]],
+"g":["Perros, not perrus","The -u is only for the singular. In the plural the o comes back: perru, perros; gatu, gatos; gochu, gochos. And feminine words in -a make their plural in -es: vaca, vaques; oveya, oveyes."]},
+
+{"n":"Counting",
+"w":[
+["one","oon","Before a noun, un."],
+["two","dos"],
+["three","tres","Before a noun it is written without an accent: tres díes."],
+["four","KWAH-troh"],
+["five","KEEN-koh"],
+["six","says"]],
+"f":[
+["Japanese","shah-poh-NES"],
+["vowels","boh-KAH-les"],
+["there are … left","KEH-den"],
+["only/just","nah-MAHS"],
+["pages","PAH-shee-nes"]],
+"p":[
+["One, two, three, four, five, six","oon dos tres KWAH-troh KEEN-koh says"],
+["Japanese has five vowels","el shah-poh-NES tyen KEEN-koh boh-KAH-les"],
+["There are only two pages left","KEH-den nah-MAHS keh dos PAH-shee-nes"]],
+"g":["Namás","Namás is “nothing more”, and people use it all the time for just or only. You can also say namái."]},
+
+{"n":"Counting more",
+"w":[
+["seven","SYEH-teh"],
+["eight","OH-choh"],
+["nine","NWEH-beh"],
+["ten","dyeth"],
+["hundred","kyen"],
+["thousand","meel"]],
+"f":[
+["wake me up","des-PYER-tah-meh"],
+["you have been/you take","LYEH-bes"],
+["years","AH-nyos"],
+["in","en"],
+["Japan","shah-PON"]],
+"p":[
+["Wake me up at eight","des-PYER-tah-meh ah les OH-choh"],
+["You have been ten years in Japan","LYEH-bes dyeth AH-nyos en shah-PON"],
+["Seven, eight, nine, ten","SYEH-teh OH-choh NWEH-beh dyeth"]],
+"g":["Lleves, faes, tienes","The a of many endings turns into e when an s or an n follows: tu lleves, you take; elles lleven, they take. It is the same thing that happens in cases and in vaques."]},
+
+{"n":"Colours",
+"w":[
+["white","BLAHN-koo"],
+["black","NEH-groo"],
+["red","koh-loh-ROW","Also roxu, which can be reddish or blond."],
+["green","BER-deh"],
+["blue","ah-THOOL"],
+["yellow","mah-RYEH-lyoo"]],
+"f":[
+["the ocean","loh-KEH-ah-noo"],
+["big","GRAHN-deh"],
+["colour","koh-LOR"],
+["primary","pree-MAH-ryoo"],
+["pretty/beautiful","GWAH-pah"]],
+"p":[
+["The ocean is very big and blue","loh-KEH-ah-noo yeh mwee GRAHN-deh ee ah-THOOL"],
+["Red is a primary colour","el koh-loh-ROW yeh oon koh-LOR pree-MAH-ryoo"],
+["She was very pretty","YEH-rah mwee GWAH-pah"]],
+"g":["Blancu, blanca, blanco","Colours have all three forms. Un perru blancu, una vaca blanca and, for what you cannot count, -o: lleche blanco, ñeve blanco. Blue and yellow are the colours of the flag: a yellow cross on blue."]},
+
+{"n":"The body",
+"w":[
+["eye","GWEH-yoo"],
+["hand","MAH-noh"],
+["head","kah-BEH-thah"],
+["mouth","BOH-kah"],
+["finger","dehw"],
+["hair","PEH-loh"]],
+"f":[
+["look at his/look at him","MEE-rah-ee"],
+["the (masculine plural)","los"],
+["eyes","GWEH-yos"],
+["they look at his","MEE-ren-ee"],
+["I move","MWEH-boh"],
+["side","lyow"]],
+"p":[
+["Look at his eyes","MEE-rah-ee los GWEH-yos"],
+["They look at his finger","MEE-ren-ee el dehw"],
+["I move my head to one side","MWEH-boh lah kah-BEH-thah ah oon lyow"]],
+"g":["Güeyu, güevu, güei","Where Latin had a short o, Asturian often has güe: güeyu, eye, as in ocular; güevu, egg, as in oval; güei, today. And “to him, to her” is -y, tied to the verb with a hyphen: míra-y. “To them” is -yos."]},
+
+{"n":"The land",
+"w":[
+["mountain/hill","MON-teh"],
+["river","ryoo"],
+["sea","mahr"],
+["tree","AHR-bol"],
+["woods/forest","BYES-kah"],
+["path/way","kah-MEEN"]],
+"f":[
+["comes","byen"],
+["from the/of the","del"],
+["go down","BAH-shah"],
+["along the/by the","pel"],
+["climb/to climb","soo-BEER"],
+["to the","ahl"]],
+"p":[
+["The fish comes from the river","el PEH-sheh byen del ryoo"],
+["Go down along the path","BAH-shah pel kah-MEEN"],
+["I have to climb the tree","TEN-goh deh soo-BEER ahl AHR-bol"]],
+"g":["Tengo de subir","To say you have to do something you use tener que or tener de: tengo que subir, tengo de subir. And por also joins the article: pel camín, along the path; pela viesca, through the woods."]},
+
+{"n":"Wild animals",
+"w":[
+["bear","OH-soo"],
+["wolf","LYOH-boo"],
+["fox","rah-POH-soo"],
+["roe deer","KOR-thoo"],
+["wild boar","shah-bah-REEL"],
+["bird","PAH-shah-roo"]],
+"f":[
+["are","son"],
+["goats","KAH-bres"],
+["it is worth","bahl"],
+["give it","DAH-loh"],
+["than to the","kwahl"],
+["terrible","teh-RREE-bleh"]],
+"p":[
+["What are six goats to a wolf?","keh son says KAH-bres pah oon LYOH-boo"],
+["Better give it to the wolf than to the fox","bahl mahs DAH-loh ahl LYOH-boo kwahl rah-POH-soo"],
+["It is terrible","yeh teh-RREE-bleh"]],
+"g":["The bear of Asturias","Most of the brown bears in the Iberian Peninsula live in the mountains of Asturias. The osu turns up in many tales, and according to the chronicle one killed King Favila, Pelayo's son, in the year 739."]},
+
+{"n":"The weather",
+"w":[
+["sun","sol"],
+["drizzle","or-BAH-yoo","The fine rain of Asturias. Orbayar is to drizzle."],
+["snow","NYEH-beh"],
+["wind","BYEN-too"],
+["cold","fryoo"],
+["heat","kah-LOR","It is feminine: la calor."]],
+"f":[
+["in the (feminine plural)","nes"],
+["streets","kighs"],
+["worker","oh-BREH-roo"],
+["form","FOR-mah"],
+["of energy","deh-ner-SHEE-ah"]],
+"p":[
+["There is snow in the streets","eye NYEH-beh nes kighs"],
+["The sun is the best worker","el sol yel meh-YOR oh-BREH-roo"],
+["Heat is a form of energy","lah kah-LOR yeh OO-nah FOR-mah deh-ner-SHEE-ah"]],
+"g":["The apostrophe","Asturian drops vowels when speaking and also when writing. De enerxía is d'enerxía; la agua, l'agua; que había, qu'había. And the article el, after a vowel, is just 'l: ye'l meyor."]},
+
+{"n":"When?",
+"w":[
+["today","gway"],
+["tomorrow","mah-NYAH-nah"],
+["yesterday","ah-YEH-ree"],
+["now","ah-GOH-rah"],
+["always","SYEM-preh"],
+["never","en-shah-MAHS","Also nunca."]],
+"f":[
+["day","DEE-ah"],
+["it rains/it is raining","LYWEH-beh"],
+["jugfuls","shah-RRAH-os"],
+["fire","fwehw"],
+["dangerous","peh-lee-GROH-soo"]],
+"p":[
+["Today is my day","gway yel myoh DEE-ah"],
+["It is pouring with rain today","gway LYWEH-beh ah shah-RRAH-os"],
+["Fire is always dangerous","el fwehw SYEM-preh yeh peh-lee-GROH-soo"]],
+"g":["Raining jugs","A xarráu is a full jug, so llover a xarraos is raining jugfuls: bucketing down. The opposite is orbayar, when the rain is so fine it hardly seems to wet you."]},
+
+{"n":"The seasons",
+"w":[
+["spring","pree-mah-BEH-rah"],
+["summer","BRAH-noo"],
+["autumn","seh-RON-dah"],
+["winter","ee-BYER-noo"],
+["month","mes"],
+["year","AH-nyoo"]],
+"f":[
+["January","shee-NEH-roo"],
+["all the (time)","tol"],
+["cycle","KEE-kloo"],
+["season/station","es-tah-KYON"],
+["variable/changeable","bah-RYAH-bleh"]],
+"p":[
+["It is the cycle of spring","yel KEE-kloo deh lah pree-mah-BEH-rah"],
+["Autumn is a very changeable season","lah seh-RON-dah yeh OO-nah es-tah-KYON mwee bah-RYAH-bleh"],
+["January summer, winter all year","shee-NEH-roo BRAH-noo ee-BYER-noo tol AH-nyoo"]],
+"g":["Weather lore","The last sentence is a proverb: if January feels like summer, the cold will last all year. Nearly all the country sayings are about months: xineru, febreru, marzu, abril, mayu, xunu, xunetu, agostu, setiembre, ochobre, payares, avientu."]},
+
+{"n":"Here and there",
+"w":[
+["here","eh-KEE"],
+["there","eh-LYEE"],
+["up/above","ah-RREE-bah"],
+["down/below","ah-BAH-shoh"],
+["inside","DYEN-troh"],
+["outside","FWEH-rah"]],
+"f":[
+["you stay","KEH-des"],
+["I am going to","boy"],
+["stay/to stay","keh-DAHR"],
+["with","kon"],
+["I saw","bee"],
+["someone","dah-KYEN"]],
+"p":[
+["Are you staying here?","KEH-des eh-KEE"],
+["I am going to stay here with you all","boy keh-DAHR eh-KEE kon bos"],
+["I saw someone outside","bee ah dah-KYEN FWEH-rah"]],
+"g":["Voi quedar","To say what you are going to do you need nothing in between: voi quedar, I am going to stay; vamos ganar, we are going to win. You have reached the end of A0."]},
+
+{"n":"The week",
+"w":[
+["Monday","LYOO-nes"],
+["Thursday","SHWEH-bes"],
+["Friday","BYEN-res"],
+["Saturday","SAH-bah-doo"],
+["Sunday","doh-MEEN-goo"],
+["week","sel-MAH-nah"]],
+"f":[
+["see each other/we will see each other","BEH-moh-nos"],
+["Sunday (going out)","doh-meen-GEH-roo"],
+["wants","kyer"],
+["be/to be","ser"]],
+"p":[
+["See you next week","BEH-moh-nos lah sel-MAH-nah keh byen"],
+["A Sunday lad does not want Mondays","MOH-thoo doh-meen-GEH-roo noon kyer LYOO-nes"],
+["Every day, except Thursdays and Fridays","TOH-los DEE-es ah noon ser los SHWEH-bes ee BYEN-res"]],
+"g":["The seven days","Tuesday and Wednesday are missing: martes and miércoles, the same as in Spanish. Vémonos, “we'll see each other”: the pronoun goes after the verb when the sentence starts with it. If nun or a question word comes first, it jumps in front: nun nos vemos."]},
+
+{"n":"Clothes",
+"w":[
+["clothes","ROH-pah"],
+["shoe","thah-PAH-too"],
+["wooden clog","mah-DREH-nyah","Worn over your shoe for walking in mud."],
+["dress","bees-TYOO"],
+["jacket","chah-KEH-tah"],
+["umbrella","pah-RAH-gwes"]],
+"f":[
+["that (feminine)","EH-sah"],
+["there (near you)","eh-EE"],
+["that (thing)","EH-soh"]],
+"p":[
+["My clothes are there","lah myoh ROH-pah tah eh-EE"],
+["That jacket is mine","EH-sah chah-KEH-tah yeh deh myoh"],
+["Is that a new dress?","EH-soh yeh oon bees-TYOO NWEH-boo"]],
+"g":["Ye de mio","“It is mine” is ye de mio or ye mio; “it is yours”, ye de to. Madreñes, made of birch, chestnut or beech, have three pegs underneath so that you don't sink into the mud. They are still worn in the villages."]},
+
+{"n":"On a trip",
+"w":[
+["train","tren"],
+["car","KOH-cheh"],
+["trip/journey","BYAH-sheh"],
+["arrive/to arrive","lyeh-GAHR"],
+["go/to go","deer"],
+["leave/to leave","koh-LAHR"]],
+"f":[
+["took me","lyeh-BOH-meh"],
+["we are going to/let's","BAH-mos"],
+["you want","kyes"],
+["something","dah-KEH"],
+["makes/does","fy"],
+["need/lack","FAHL-tah"]],
+"p":[
+["Let's go","BAH-mos koh-LAHR"],
+["The trip took me two days","el BYAH-sheh lyeh-BOH-meh dos DEE-es"],
+["And I am going to go with you","ee yoh boy deer kon-TEE-goh"],
+["There is no need to go","noon fy FAHL-tah deer"],
+["Do you want to go and have something for lunch?","kyes deer ah sheen-TAHR dah-KEH"]],
+"g":["To go is dir","The verb to go is dir. It goes voi, vas, va, vamos, vais, van. Colar is to leave, and you hear it a lot: ¡colamos!, we're off!"]},
+
+{"n":"At school",
+"w":[
+["school","es-KWEH-lah"],
+["teacher","mah-ES-troo"],
+["book","LYEE-broo"],
+["read/to read","lyayr"],
+["write/to write","es-kree-BEER"],
+["learn/to learn","deh-pren-DER","Also to teach."]],
+"f":[
+["this (thing)","ES-toh"],
+["you have","TYEH-nes"],
+["some/any","dahl-GOON"],
+["already/any more","yah"],
+["I write","es-KREE-boh"],
+["so much","TAHN-toh"]],
+"p":[
+["That is my school","EH-sah yeh lah myoh es-KWEH-lah"],
+["My dad is a teacher","myoh pah yeh mah-ES-troo"],
+["I have to write this","TEN-goh keh es-kree-BEER ES-toh"],
+["Do you have any book to read?","TYEH-nes dahl-GOON LYEE-broo pah lyayr"],
+["I do not write so much any more","yah noon es-KREE-boh TAHN-toh"]],
+"g":["Something, someone, some","These words start with d: daqué or dalgo, something; daquién, someone; dalgún, some; dalguna vegada, sometime. In schools in Asturias, Asturian has been an optional subject since 1984."]},
+
+{"n":"To want and to be able",
+"w":[
+["want/to want","keh-RER"],
+["can/be able","poh-DER"],
+["know/to know","sah-BER"],
+["do/make/to do","fah-KER"],
+["say/to say","dee-KEER"],
+["come/to come","beh-NEER"]],
+"f":[
+["is going to","bah"],
+["I know","seh"],
+["if","see"],
+["are going to","bahn"],
+["they","EH-lyos"],
+["they know","SAH-ben"]],
+"p":[
+["I have to do this","TEN-goh keh fah-KER ES-toh"],
+["He is not going to come today","EH-lyee noon bah beh-NEER gway"],
+["I do not know if they are going to come","noon seh see bahn beh-NEER"],
+["They do not know where he is","EH-lyos noon SAH-ben ON-deh tah"]],
+"g":["I want, I can, I know","Querer: quiero, quies, quier. Poder: puedo or pueo, pues, pue. Saber: sé, sabes, sabe. Facer: fago, faes, fai. Dicir: digo, dices, diz. Many he and she forms lose their last vowel: quier, tien, vien, diz."]},
+
+{"n":"Work and money",
+"w":[
+["work/job","trah-BAH-yoo"],
+["work (to do it)/to work","trah-bah-YAHR"],
+["money","PEH-rres","A perra was a five or ten cent coin."],
+["buy/to buy","mer-KAHR"],
+["shop","TYEN-dah"],
+["pay/to pay","pah-GAHR"]],
+"f":[
+["I want","KYEH-roh"],
+["still/yet","EEN-dah"],
+["I found","ah-toh-PEH"],
+["they fall","KAH-yen"],
+["sky/heaven","KYEH-loo"]],
+"p":[
+["I do not want to work tomorrow","noon KYEH-roh trah-bah-YAHR mah-NYAH-nah"],
+["I have not found work yet","EEN-dah noon ah-toh-PEH trah-BAH-yoo"],
+["Money does not fall from the sky","les PEH-rres noon KAH-yen del KYEH-loo"]],
+"g":["One past for everything","Traditional Asturian has no “I have found”: it says atopé, I found, whether it was yesterday or a minute ago, rather like American English does with did you eat yet?"]},
+
+{"n":"What you like",
+"w":[
+["be nice/to please","pres-TAHR"],
+["play/to play","shoo-GAHR"],
+["dream/to dream","swah-NYAHR"],
+["sing/to sing","kahn-TAHR"],
+["music","MOO-see-kah"],
+["party","FYES-tah"]],
+"f":[
+["I like","PRES-tah-meh"],
+["football","FOOT-bol"],
+["can (he)","pweh"],
+["men","OH-mes"],
+["they like","PRES-tah-yos"]],
+"p":[
+["I like playing football","PRES-tah-meh shoo-GAHR ahl FOOT-bol"],
+["A man can dream, can't he?","oon OH-meh pweh swah-NYAHR non"],
+["All men like talking","ah TOH-los OH-mes PRES-tah-yos fah-LAHR"]],
+"g":["¡Prestóme!","Prestar is one of the best-loved words in Asturias. In Spanish it is to lend, but here it is to give pleasure: préstame, I like it, it does me good; prestóme, I loved it; prestosu, delightful. You also hear it when Asturians speak Spanish."]},
+
+{"n":"Health",
+"w":[
+["health","sah-LOO","It is also said as a toast."],
+["doctor","MEH-dee-koo"],
+["hunger","FAH-meh"],
+["thirst","SEH-deh"],
+["hurt/to hurt (someone)","mahn-KAHR"],
+["sleep/to sleep","dor-MEER"]],
+"f":[
+["you can","pwes"],
+["I find it hard","KWES-tah-meh"],
+["a lot/much","MOON-choh"],
+["through the","PEH-lah"],
+["night","NWEH-cheh"],
+["I am off","MAHR-choh"]],
+"p":[
+["I am hungry","TEN-goh FAH-meh"],
+["Why can you not sleep?","por keh noon pwes dor-MEER"],
+["I find it very hard to sleep at night","KWES-tah-meh MOON-choh dor-MEER PEH-lah NWEH-cheh"],
+["I am off to bed, I am tired","MAHR-choh pah lah KAH-mah toy kahn-SOW"]],
+"g":["Mancar","Mancar is to hurt: manquéme, I hurt myself; esti zapatu máncame, this shoe hurts me. Another word that Asturians also use in Spanish."]},
+
+{"n":"Fairies and goblins",
+"w":[
+["spring fairy/fairy","SHAH-nah"],
+["house goblin/goblin","TRAHS-goo"],
+["winged serpent/dragon","KWEH-leh-breh"],
+["lord of the clouds","noo-BEH-roo"],
+["old vampire woman","GWAH-shah","It is also the barn owl."],
+["legend","LYAYN-dah"]],
+"f":[
+["in that","nah-KEL"],
+["valley","BAH-lyeh"],
+["old (people)","BYEH-yoh"],
+["said/used to say","dee-KEE-ah"],
+["that there was","kwah-BEE-ah"],
+["he said/she said","DEE-shoh"]],
+"p":[
+["In that valley the old people used to say that there was a spring fairy","nah-KEL BAH-lyeh lah SHEN-teh BYEH-yoh dee-KEE-ah kwah-BEE-ah OO-nah SHAH-nah"],
+["I know what the Guaxa said","yah seh loh keh DEE-shoh lah GWAH-shah"],
+["I do not know who it is","noon seh kyen yeh"]],
+"g":["Beings of myth","The xana lives in springs and caves, and combs her long fair hair with a golden comb. The trasgu wears a red cap, limps and turns the house upside down at night. The cuélebre guards treasure. The nuberu brings storms. The guaxa comes in through the keyhole to suck your blood. And notice la xente vieyo: the mass neuter again."]},
+
+{"n":"Proverbs",
+"w":[
+["proverb","reh-FRAHN"],
+["be worth/to be worth","bah-LEER"],
+["less","MEH-nos"],
+["win/to win","gah-NAHR"],
+["lose/to lose","per-DER"],
+["get up early/to get up early","mah-droo-GAHR"]],
+"f":[
+["beans","FAH-bes"],
+["a little cider","see-DREE-nah"],
+["petrol","gah-soh-LEE-nah"],
+["chokes","ah-FWEH-gah"],
+["makes you fat/fattens","en-GOR-dah"]],
+"p":[
+["With beans and a little cider there is no need for petrol","kon FAH-bes ee see-DREE-nah noon fy FAHL-tah gah-soh-LEE-nah"],
+["What does not choke you makes you fat","loh keh noon ah-FWEH-gah en-GOR-dah"],
+["You cannot lose it","noon lah pwes per-DER"]],
+"g":["You have reached the end","The ending -ín, -ina makes things small and dear: sidrina, a drop of cider; guapina; poquiñín. It is the most Asturian of diminutives. You have reached the end of A1. ¡Puxa Asturies!, up with Asturias!"]},
+
+{"n":"The city",
+"w":[
+["street","ky"],
+["city","kyoo-DAH"],
+["village","PWEH-bloo"],
+["church","ee-LEH-syah"],
+["neighbourhood","BAH-rryoo"],
+["council district","kon-KEH-yoo","Also the meeting of neighbours."]],
+"f":[
+["this","ES-tee"],
+["café","kah-FEH"],
+["noble","NOH-bleh"],
+["things","KOH-ses"]],
+"p":[
+["This is the way home","ES-tee yel kah-MEEN AHS-tah KAH-sah"],
+["Is there a café there?","eye oon kah-FEH eh-LYEE"],
+["It was a noble village","YEH-rah oon PWEH-bloo NOH-bleh"],
+["How are things going?","KOH-moh bahn les KOH-ses"]],
+"g":["The conceyu","Asturias is divided into conceyos: there are seventy-eight. The word comes from the meeting where the neighbours decided together on the work of the village. Communal work is called sestaferia, because it was done on Fridays, the sixth day."]},
+
+{"n":"Thinking",
+"w":[
+["think/to think","pen-SAHR"],
+["believe/to believe","kreh-YER"],
+["truth","ber-DAH"],
+["lie","men-TEE-rah"],
+["idea","ee-DEH-ah"],
+["reason","rah-THON"]],
+"f":[
+["new (feminine)","NWEH-bah"],
+["you believe","krays"],
+["possible","poh-SEE-bleh"]],
+"p":[
+["It is the truth","yeh lah ber-DAH"],
+["The idea is not new","lah ee-DEH-ah noon yeh NWEH-bah"],
+["Do you believe it is possible?","krays keh yeh poh-SEE-bleh"],
+["That is what you have to think","EH-soh yeh loh keh TYEH-nes keh pen-SAHR"]],
+"g":["Verdá, ciudá, salú","The final d of truth, city and health is not written because it is not said: verdá, ciudá, salú. In the plural an e turns up: verdaes, ciudaes."]},
+
+{"n":"The time",
+"w":[
+["hour","OH-rah"],
+["half","MEH-dyah"],
+["minute","mee-NOO-too"],
+["moment","moh-MEN-too"],
+["time","TYEM-poo"],
+["hurry","PRYEH-sah"]],
+"f":[
+["me (after a)","meen"],
+["arrive somewhere/to arrive somewhere","ah-por-TAHR"]],
+"p":[
+["I will be there in half an hour","en MEH-dyah OH-rah toy eh-EE"],
+["It took me some time","ah meen lyeh-BOH-meh oon TYEM-poo"],
+["I am in no hurry to arrive","noon TEN-goh PRYEH-sah por ah-por-TAHR"]],
+"g":["A min, a ti","To me is a min, with an n, like English mine. To you is a ti. Aportar is to arrive, like a ship reaching port."]},
+
+{"n":"Love",
+"w":[
+["love","ah-MOR"],
+["in love","nah-moh-ROW"],
+["kiss","BEH-soo"],
+["marry/to marry","kah-SAHR"],
+["life","BEE-dah"],
+["longing","seh-nyahl-DAH","Missing your homeland, someone or a time gone by."]],
+"f":[
+["the love","lah-MOR"],
+["cure","KOO-rah"],
+["hear/feel","sen-TEER"],
+["voice","both"],
+["be (state)/to be","tahr"]],
+"p":[
+["Love is the cure","lah-MOR yeh lah KOO-rah"],
+["I am really in love","toy byen nah-moh-ROW"],
+["I like being with you","PRES-tah-meh tahr kon-TEE-goh"],
+["I really like hearing your voice","PRES-tah-meh MOON-choh sen-TEER lah toh both"]],
+"g":["Sentir and señaldá","Sentir is to feel and also to hear: siéntote, I can hear you. Señaldá is a sweet sadness for what is far away. It has no exact translation, like Portuguese saudade or Galician morriña."]},
+
+{"n":"It hurts",
+"w":[
+["ache/to ache","doh-LER"],
+["knee","roh-DEE-yah"],
+["blood","SAHNG-reh"],
+["foot","pyeh"],
+["stomach","es-TOH-mah-goo"],
+["poorly (she)","mah-LEE-nah","For a man, malín. It is bad in a small, tender way."]],
+"f":[
+["oh","eye"],
+["hurts/aches","dwel"],
+["everything/all","toh"],
+["bleeding","sahng-RAHN-doh-meh"]],
+"p":[
+["Oh, how poorly I am!","eye keh mah-LEE-nah toy"],
+["Out here everything hurts","eh-KEE FWEH-rah dwel toh"],
+["My knee is bleeding","tah sahng-RAHN-doh-meh lah roh-DEE-yah"]],
+"g":["Duel, quier, tien","Doler makes duel, without the final e. It is the same rule as quier, tien, vien and diz. Too is “all”; feminine, toa; plural, toos and toes."]},
+
+{"n":"Seeing and looking",
+"w":[
+["see/to see","ber"],
+["look/to look","mee-RAHR"],
+["listen/to listen","es-koo-CHAHR"],
+["photo","seh-MEH-yah","Also likeness."],
+["light","lyooth"],
+["portrait","reh-TRAH-too"]],
+"f":[
+["I see","BEH-oh"],
+["they turned off","ah-pah-GAH-ron"]],
+"p":[
+["What a pretty photo!","keh seh-MEH-yah mahs GWAH-pah"],
+["Yes, I see it now","see yah lah BEH-oh"],
+["They turned off the light","ah-pah-GAH-ron lah lyooth"],
+["Let's see what he can do","ah ber keh pweh fah-KER"]],
+"g":["Semeya","A semeya is something that resembles, a semblance: that is why it is the word for photo. Facer una semeya, to take a photo."]},
+
+{"n":"Languages",
+"w":[
+["English","eeng-LES"],
+["French","frahn-KES"],
+["Spanish","kahs-teh-LYAH-noo"],
+["understand/to understand","en-ten-DER"],
+["question","en-TROO-gah"],
+["answer","rem-PWES-tah"]],
+"f":[
+["are spoken","FAH-len-seh"],
+["languages","LYEEN-gwes"],
+["I speak","FAH-loh"],
+["I know (someone, something)","koh-NOH-thoh"]],
+"p":[
+["Many languages are spoken here","eh-KEE FAH-len-seh MOON-ches LYEEN-gwes"],
+["I do not speak Spanish","noon FAH-loh kahs-teh-LYAH-noo"],
+["I know the answer","yoh koh-NOH-thoh lah rem-PWES-tah"],
+["Your French is terrible","el toh frahn-KES yeh teh-RREE-bleh"]],
+"g":["Three languages","Asturias has three languages: Asturian, Spanish and, between the rivers Navia and Eo, Eonavian, very close to Galician. Verbs in -cer make conozo, I know; merezo, I deserve."]},
+
+{"n":"At the table",
+"w":[
+["plate","PLAH-too"],
+["glass","BAH-soo"],
+["spoon","koo-YAHR"],
+["salt","sahl"],
+["sugar","ah-THOO-kreh"],
+["bottle","boh-TEH-lyah"]],
+"f":[
+["I drink","BEH-boh"],
+["you pass me","ah-POO-rres-meh"],
+["spoons","koo-YAH-res"],
+["bring me","TRY-meh"],
+["eats/eat","KOH-meh"],
+["grows/grow","MEH-drah"]],
+"p":[
+["I do not drink coffee","noon BEH-boh kah-FEH"],
+["Will you pass me the spoons?","ah-POO-rres-meh les koo-YAH-res"],
+["Bring me that glass of milk","TRY-meh EH-see BAH-soo LYEH-cheh"],
+["If you do not eat, you do not grow","see noon seh KOH-meh noon seh MEH-drah"]],
+"g":["Un vasu lleche","Between two nouns, “of” is often dropped: un vasu lleche, “a glass milk”; la casa conceyu, the council house; el cuartu los neños, the children's room. Apurrir is to pass someone something by hand."]},
+
+{"n":"Things around the house",
+"w":[
+["box","KAH-shah"],
+["on top of","en-REE-bah"],
+["underneath/under","deh-BAH-shoh"],
+["chair","SYEH-lyah"],
+["kitchen","koh-KEE-nah"],
+["mirror","es-PEH-yoo"]],
+"f":[
+["came out","sah-LYOH"],
+["basket","KES-too"],
+["cosy","ah-fah-yah-DEE-thoo"],
+["that (over there)","ah-KEL"]],
+"p":[
+["The box is on top of the table","lah KAH-shah tah en-REE-bah lah MEH-sah"],
+["The cat came out of the basket","el GAH-too sah-LYOH del KES-too"],
+["How cosy that room was!","keh ah-fah-yah-DEE-thoo YEH-rah ah-KEL KWAHR-too"]],
+"g":["Enriba la mesa","Enriba, debaxo, delantre and tres need no “of”: enriba la mesa, on top of the table; tres la puerta, behind the door. Afayadizu is a place where you feel at ease. From it comes ¡afáyate!, make yourself at home."]},
+
+{"n":"Jobs",
+"w":[
+["boss","SHEH-feh"],
+["sailor","mah-ree-NEH-roo"],
+["cook","koh-kee-NEH-roo"],
+["farmer","lyah-brah-DOR"],
+["miner","mee-NEH-roo"],
+["neighbour","beh-KEEN"]],
+"f":[
+["you could tell","noh-TAH-bah-seh"],
+["busy","oh-koo-POW"],
+["sword","es-PAH-dah"],
+["knows","SAH-beh"]],
+"p":[
+["You could tell he was a very busy man","noh-TAH-bah-seh keh YEH-rah oon OH-meh mwee oh-koo-POW"],
+["My neighbour has a sword at home","el myoh beh-KEEN tyen OO-nah es-PAH-dah en KAH-sah"],
+["People do not know what they are doing","lah SHEN-teh noon SAH-beh loh keh fy"]],
+"g":["Miners and sailors","Mining marked Asturias for a century and a half. “Santa Bárbara bendita”, the miners' song, is still sung at parties. On the coast, the ports lived off tuna, sardines and whales."]},
+
+{"n":"Travelling",
+"w":[
+["ship","BAHR-koo"],
+["plane","ah-BYON"],
+["bus","ow-toh-BOOS"],
+["beach","PLAH-yah"],
+["ticket","bee-LYEH-teh"],
+["suitcase","mah-LEH-tah"]],
+"f":[
+["you use","OO-ses"],
+["catch/grab/to catch","gah-RRAHR"],
+["the bus","low-toh-BOOS"],
+["me","meh"],
+["Paris","pah-REES"]],
+"p":[
+["Where is the ship?","ON-deh yel BAHR-koo"],
+["Why do you not use my plane?","por keh noon OO-ses el myoh ah-BYON"],
+["You have to catch the bus","TYEH-nes deh gah-RRAHR low-toh-BOOS"],
+["Tomorrow I am off to Paris by car","mah-NYAH-nah meh boy ah pah-REES en KOH-cheh"]],
+"g":["Garrar","To catch or take is garrar or coyer: garrar l'autobús, garrar un taxi, garrar fríu, to catch cold."]},
+
+{"n":"The countryside",
+"w":[
+["meadow","prow"],
+["grass","YER-bah"],
+["vegetable garden","GWER-tah"],
+["wheat","TREE-goo"],
+["flower","flor"],
+["raised granary","OH-rroo","The wooden barn on four legs."]],
+"f":[
+["sows","SEH-mah"],
+["reaps","reh-KWEH-yeh"],
+["allergy","ah-LER-shah"],
+["bacon","toh-KEEN"],
+["from sheep/of sheep","doh-BEH-yah"]],
+"p":[
+["He who sows something reaps","el keh SEH-mah dah-KEH reh-KWEH-yeh"],
+["I have an allergy to wheat","TEN-goh ah-LER-shah ahl TREE-goo"],
+["Bacon does not come from sheep","el toh-KEEN noon yeh doh-BEH-yah"]],
+"g":["L'horru","The horru stands on four pillars of stone or wood, with a slab on top of each one so that mice cannot climb up. Inside go the maize, the potatoes and the hams. The panera is the same, but bigger and with more legs."]},
+
+{"n":"Helping",
+"w":[
+["help/to help","ah-yoo-DAHR"],
+["let/to let/leave","deh-SHAHR"],
+["wait/to wait","es-peh-RAHR"],
+["choose/to choose","es-koh-YER"],
+["have/to have","teh-NER"],
+["promise/to promise","proh-meh-TER"]],
+"f":[
+["I help you","ah-YOO-doh-teh"],
+["us","nos"],
+["wait (do not)","es-PEH-res"],
+["I promised","proh-meh-TEE"]],
+"p":[
+["If you want, I will help you","see kyes ah-YOO-doh-teh yoh"],
+["Please do not wait for us","por fah-BOR noon nos es-PEH-res"],
+["Your dad cannot choose","toh pah noon pweh es-koh-YER"],
+["That is not what I promised to do","EH-soh noon yeh loh keh yoh proh-meh-TEE fah-KER"]],
+"g":["Ayúdote, nun nos esperes","The pronoun goes after the verb, as in English: ayúdote, I help you; préstame. But after nun, que, si or a question word it jumps in front: nun nos esperes, do not wait for us; why are you calling me, ¿por qué me llames?"]},
+
+{"n":"The world",
+"w":[
+["world","MOON-doo"],
+["country","pah-EES"],
+["war","GEH-rrah"],
+["peace","pahth"],
+["law","lyay"],
+["person","per-SOH-nah"]],
+"f":[
+["official","oh-fee-KYAHL"],
+["complicated","kom-plee-KAH-dah"],
+["another","OH-trah"]],
+"p":[
+["It is the official language of the world","yeh lah LYEEN-gwah oh-fee-KYAHL del MOON-doo"],
+["It is a complicated war","yeh OO-nah GEH-rrah kom-plee-KAH-dah"],
+["Away from home he is another person","FWEH-rah deh KAH-sah EH-lyee yeh OH-trah per-SOH-nah"],
+["You are the best person I know","yes lah meh-YOR per-SOH-nah keh koh-NOH-thoh"]],
+"g":["An official language?","Asturian is not official in Asturias. A law of 1998 lets people use it with the administration and study it at school, and for years people have been shouting ¡oficialidá! in the streets."]},
+
+{"n":"Memories",
+"w":[
+["when (at the time)","KWAHN-doh"],
+["before","eh-NAHN-tes"],
+["after","deh-PWES"],
+["dream (a)/sleep","SWAH-nyoo"],
+["forget/to forget","es-kah-eh-KER"],
+["remember/to remember","ahl-kor-DAH-seh"]],
+"f":[
+["the same","ee-GWAHL"],
+["you were","YEH-res"],
+["I cry","LYOH-roh"],
+["I lived","bee-BEE"]],
+"p":[
+["You are the same as your dad when he was young","yes ee-GWAHL keh toh pah KWAHN-doh YEH-rah MOH-thoo"],
+["Who were you before you came here?","kyen YEH-res eh-NAHN-tes deh beh-NEER eh-KEE"],
+["I lived there for a time","yoh bee-BEE eh-LYEE oon TYEM-poo"],
+["At night, after sleeping, I cry","nah NWEH-cheh deh-PWES deh dor-MEER LYOH-roh"]],
+"g":["Yes and yeres","Present: soi, yes, ye. Past: yera, yeres, yera. Yes is not English yes: it is you are. And yeres is you were."]},
+
+{"n":"Living",
+"w":[
+["live/to live","bee-BEER"],
+["finish/to finish","ah-kah-BAHR"],
+["begin/to begin","en-tah-MAHR"],
+["easy","FAH-keel"],
+["difficult/hard","dee-FEE-keel"],
+["end","fee-NAHL"]],
+"f":[
+["is begun","sen-TAH-mah"],
+["is finished","sah-KAH-bah"],
+["cries","LYOH-rah"],
+["suckles","MAH-mah"],
+["word (also this way)","pah-LAH-brah"]],
+"p":[
+["You must work to live, not live to work","eye keh trah-bah-YAHR pah bee-BEER non bee-BEER pah trah-bah-YAHR"],
+["What is not begun is not finished","loh keh noon sen-TAH-mah noon sah-KAH-bah"],
+["He who does not cry does not suckle","el keh noon LYOH-rah noon MAH-mah"],
+["There is no better word than the one unsaid","noon eye meh-YOR pah-LAH-brah keh lah por dee-KEER"]],
+"g":["You have reached the end of A2","Four proverbs to finish. There is much more Asturian to read: below you have some songs from over a century ago and the start of the first poem by a known author, from 1639."]}],
+
+"poemas":{"titulo":"Songs and poems","texto":"Asturian from more than a century ago, and even from 1639, explained word by word. You will see old forms, such as non for nun or utru for otru. Start whenever you like: tap a line to see what it says.",
+"poemas":[
+{"d":"Cantares, 1887",
+"c":"A love song. The speaker sees his Pepina washing at the spring and does not recognise her: she looks to him like a xana, the fairy of the springs. It says non where people now write nun.",
+"v":[
+["By the spring, washing","KAH-oh lah FON-teh lyah-BAHN-doh",[["by","KAH-oh"],["spring","FON-teh"],["washing","lyah-BAHN-doh"]]],
+["in the morning,","POH-lah mah-NYAH-nah",[["in the","POH-lah"],["morning","mah-NYAH-nah"]]],
+["you are not my Pepina,","non yes lah myoh peh-PEE-nah",[["you are","yes"],["my","myoh"]]],
+["you are a xana.","yes OO-nah SHAH-nah",[["spring fairy","SHAH-nah"]]]],
+"q":[
+["Where is the girl?","At the spring","In the kitchen","On the hill"],
+["What does she look like to the singer?","A fairy","A mermaid","A witch"]]},
+
+{"d":"Cantares, 1887",
+"c":"A walk around Asturias: from Gijón to the Pajares pass, north to south, and from Llanes to Castropol, east to west. The second verse says what is best in each place, and ends with a compliment to the girls of Oviedo.",
+"v":[
+["From Gijón to Pajares,","DEN-deh shee-SHON ah pah-YAH-res",[["from","DEN-deh"],["Gijón","shee-SHON"]]],
+["from Llanes to Castropol,","deh LYAH-nes ah kahs-troh-POL"],
+["there is nobody but my Lina,","non eye mahs keh lah myoh LEE-nah",[["there is","eye"],["more","mahs"]]],
+["cheerful as the sun.","ah-loh-YEH-rah KOH-mol sol",[["cheerful","ah-loh-YEH-rah"],["like the","KOH-mol"]]],
+["For cider, Villaviciosa;","pah SEE-dreh bee-lyah-bee-KYOH-sah",[["for","pah"],["cider","SEE-dreh"]]],
+["for coal, go to Langreo;","pah kahr-BOH-nes ah lyahng-REH-oh",[["coal","kahr-BOH-nes"]]],
+["for hams, Avilés;","pah per-NEE-les ah-bee-LES",[["hams","per-NEE-les"]]],
+["for pretty girls, go to Oviedo.","pah GWAH-pes NEH-nyes ah oo-BYEH-oh",[["pretty","GWAH-pes"],["girls","NEH-nyes"]]]],
+"q":[
+["What is Lina compared to?","The sun","The moon","The sea"],
+["What do you look for in Villaviciosa?","Cider","Hams","Coal"],
+["Where do you go for hams?","Avilés","Langreo","Oviedo"]]},
+
+{"d":"1887",
+"c":"Acebal was born in Oviedo and lived from 1815 to 1895. They called him the prince of the poets in bable. Here he looks at a spring in the Sueve mountains. The glass is the water, leaping from the rock.",
+"v":[
+["How softly it runs!","keh SWAH-beh KEH-lyah KWEH-rreh",[["soft","SWAH-beh"],["runs","KWEH-rreh"]]],
+["How clean the water flows!","keh LYEEM-pyah SOOR-teh LAH-gwah",[["clean","LYEEM-pyah"],["flows out","SOOR-teh"],["the water","LAH-gwah"]]],
+["What a curve is made by the glass","keh KOM-bah fy el BEE-droo",[["curve","KOM-bah"],["makes","fy"],["glass","BEE-droo"]]],
+["that leaps from the rock!","keh deh lah PEH-nyah SAHL-tah",[["rock","PEH-nyah"],["leaps","SAHL-tah"]]],
+["And how the bubbles","ee KOH-moh les boor-BOO-yes",[["bubbles","boor-BOO-yes"]]],
+["bubble up in the spring!","reh-BOO-lyen nah fon-TAH-nah",[["bubble up","reh-BOO-lyen"],["spring","fon-TAH-nah"]]]],
+"q":[
+["What is the glass?","The water","A bottle","The ice"],
+["Where does it leap from?","The rock","The roof","The tree"]]},
+
+{"d":"Pleitu ente Uviéu y Mérida, 1639",
+"c":"It is the opening of the oldest literary text in Asturian by a known author. Oviedo and Mérida were fighting over the remains of Saint Eulalia. The poet, a priest from Carreño, says the saint is like a bee that left her old hive to look for a better one.",
+"v":[
+["When the bees swarm","KWAHN-doh eh-SHAH-men les ah-BEH-yes",[["swarm","eh-SHAH-men"],["bees","ah-BEH-yes"]]],
+["and settle on flower after flower,","ee POH-sen deh flor en flor",[["settle","POH-sen"],["flower","flor"]]],
+["if you drive them off, they take fright,","see les es-KOO-rren ses-PAHN-ten",[["drive off","es-KOO-rren"],["take fright","ses-PAHN-ten"]]],
+["they leave and do no work,","BAHN-seh ee non FAH-ken lyah-BOR",[["they leave","BAHN-seh"],["do","FAH-ken"],["work","lyah-BOR"]]],
+["leaving the old hive","deh-SHAHN-doh el kah-SHEH-lyoh BYEH-yoh",[["leaving","deh-SHAHN-doh"],["hive","kah-SHEH-lyoh"],["old","BYEH-yoh"]]],
+["to look for a better one.","pah boos-KAHR OH-troh meh-YOR",[["look for","boos-KAHR"],["better","meh-YOR"]]]],
+"q":[
+["What do the bees do if you frighten them?","They leave","They sting","They make honey"],
+["What are they looking for?","A better hive","A flower","Water"],
+["Who is the bee in the poem?","A saint","A queen","The poet's mother"]]}]},
+
+"info":{
+"familia": [
+"Indo-European",
+"Italic",
+"Romance"
+],
+"hablantes": "About 250,000",
+"detalle": "In the 2017 survey one in four people in Asturias said they spoke it, and many more that they understood it. With Leonese and the Mirandese of Portugal it forms the Astur-Leonese group. It is also called bable.",
+"historia": [
+"The Kingdom of Asturias was born in the 8th century, after the battle of Covadonga, with Pelayo as its first king. Its court settled in Oviedo, and from that time we still have Santa María del Naranco and the Victory Cross. The Latin spoken in those valleys became Asturian.",
+"In the Middle Ages it was used in documents and laws, such as the Fuero de Avilés, from the 12th century. Later Spanish took over writing, and Asturian lived on in the streets and the countryside. Its first known writer is Antón de Marirreguera, from the 17th century.",
+"The Academia de la Llingua Asturiana was founded in 1980, and fixed the spelling and the dictionary. It can be studied at school and a law of 1998 protects its use, but it is still not an official language."
+],
+"fuentes": [
+[
+"Academia de la Llingua Asturiana",
+"https://alladixital.org"
+],
+[
+"Wikipedia: Asturian language",
+"https://en.wikipedia.org/wiki/Asturian_language"
+],
+[
+"Wikipedia: Kingdom of Asturias",
+"https://en.wikipedia.org/wiki/Kingdom_of_Asturias"
+]
+]
+},
+
+"arte":"The Kingdom of Asturias: the palace of Santa María del Naranco among green hills, with the snowy Picos de Europa behind. On the left, the Victory Cross with alpha and omega; on the right, a yew and a brown bear. Underneath it says puxa Asturies, up with Asturias",
+
+"creditos":"# Sources of the Asturian course\n\nVariety: central Asturian, the standard of the Academia de la Llingua Asturiana. Western Asturian (with ḷḷ) and Eonavian are not taught.\n\nSentences: none of them is made up.\n\n- 93 are from Mozilla's [Common Voice](https://github.com/common-voice/common-voice/tree/main/server/data/ast): sentences in Asturian given by volunteers to the public domain (CC0).\n- 69 are from [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). We cannot tell whether all its authors are native speakers.\n\nOnly punctuation has been adjusted, a few long sentences shortened and two spellings brought into line with the standard; in those cases the original is given. The translations were written for the course and stay close to the words on the cards.\n\nWords: all 288 were looked up in the [Diccionariu de la Llingua Asturiana](https://diccionariu.alladixital.org) (DALLA), by the Academy. The dictionary has its rights reserved: it was used for checking, without copying its definitions or examples.\n\nSongs and poems: by Xuan Francisco Fernández Flórez, Xuan María Acebal (1815-1895) and Antón de Marirreguera (17th century), in the 1887 edition found in [Wikisource](https://wikisource.org/wiki/Category:Ast_Asturianu_(Asturian)). They are in the public domain. Only accents and punctuation have been adjusted.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them. The pronunciation was adapted from the Spanish version of the course.\n\nFlag: our own drawing of the flag of Asturias, with a simplified Victory Cross. Cover and border: drawn for the app, after Santa María del Naranco and the stone lattices and rope carvings of Asturian art.\n\n## Hello and thank you\n- ¡Hola, amiga! — Hello, my friend! ([Tatoeba 9728792](https://tatoeba.org/en/sentences/show/9728792), mialiesperantistas)\n- ¡Munches gracies! — Thank you very much! ([Tatoeba 877736](https://tatoeba.org/en/sentences/show/877736), Duernu)\n- Paezme bien, sí — I think it is fine, yes (Common Voice)\n\n## Greetings\n- Bones nueches, dormíi bien — Good night, sleep well (Common Voice)\n- Bonos díes a tolos pasaxeros — Good morning to all the passengers (Common Voice)\n- ¡Feliz cumpleaños! — Happy birthday! ([Tatoeba 12622416](https://tatoeba.org/en/sentences/show/12622416), Fueyes)\n\n## Questions\n- ¿Qué faes? — What are you doing? (Common Voice)\n- ¿Cómo se llama? — What is he called? ([Tatoeba 12681497](https://tatoeba.org/en/sentences/show/12681497), enolp)\n- ¿Por qué nun lo dixisti? — Why did you not say it? (Common Voice)\n\n## I, you, he, she\n- Soi yo — It is me ([Tatoeba 9730764](https://tatoeba.org/en/sentences/show/9730764), mialiesperantistas)\n- Sí, esi soi yo — Yes, that one is me (Common Voice)\n- Ella ta amurniada — She is sad ([Tatoeba 902015](https://tatoeba.org/en/sentences/show/902015), Duernu)\n- Elli facía cerveza — He made beer ([Tatoeba 11976775](https://tatoeba.org/en/sentences/show/11976775), Fueyes)\n\n## How are you?\n- Toi cansáu — I am tired (Common Voice. Original: «Marcho pa la cama, toi cansáu»)\n- Toi mui contentu contigo — I am very pleased with you ([Tatoeba 11976759](https://tatoeba.org/en/sentences/show/11976759), Fueyes)\n- Toi fartu de dicite que non — I am fed up of telling you no (Common Voice)\n\n## Name and language\n- ¿Qué nome tien? — What name does he have? ([Tatoeba 12681495](https://tatoeba.org/en/sentences/show/12681495), enolp)\n- ¿Quién yes tu pa falar? — Who are you to speak? (Common Voice)\n- Tengo un amigu chinu — I have a Chinese friend ([Tatoeba 12253152](https://tatoeba.org/en/sentences/show/12253152), Fueyes)\n\n## The family\n- Ella nun ye la mio hermana — She is not my sister (Common Voice)\n- ¿Quién ye'l to pá? — Who is your dad? ([Tatoeba 12937830](https://tatoeba.org/en/sentences/show/12937830), Fueyes)\n- Mio pá ye un xeniu — My dad is a genius (Common Voice. Original: «Mio pá ye un xeniu de los inventos.»)\n\n## People\n- Paez un home — He looks like a man ([Tatoeba 12253121](https://tatoeba.org/en/sentences/show/12253121), Fueyes. Original: «María paez un home.»)\n- Yera una muyer intelixente — She was an intelligent woman (Common Voice)\n- Hai un neñu perdíu — There is a lost child ([Tatoeba 11976787](https://tatoeba.org/en/sentences/show/11976787), Fueyes)\n\n## The house\n- ¿Ú les llaves? — Where are the keys? (Common Voice)\n- Toi solu nel cuartu — I am alone in the room (Common Voice)\n- Siéntome solu na casa — I feel alone in the house (Common Voice)\n\n## Eating\n- Toi xintando pasta — I am having pasta for lunch ([Tatoeba 3349127](https://tatoeba.org/en/sentences/show/3349127), andrmene)\n- Mozu nuevu, pan y güevu — A new lad, bread and egg (Common Voice)\n- Quesu ensin pan ye malo — Cheese without bread is bad (Common Voice)\n\n## In the cider house\n- La carne ye barato — Meat is cheap ([Tatoeba 12937890](https://tatoeba.org/en/sentences/show/12937890), Fueyes)\n- Comimos les mazanes — We ate the apples ([Tatoeba 12021733](https://tatoeba.org/en/sentences/show/12021733), enolp)\n- La fabada asturiana ye la meyor — The Asturian bean stew is the best ([Tatoeba 1332550](https://tatoeba.org/en/sentences/show/1332550), txoriburu)\n\n## Farmyard animals\n- ¿El to perru muerde? — Does your dog bite? ([Tatoeba 12603364](https://tatoeba.org/en/sentences/show/12603364), Fueyes)\n- Yo pa burru valgo más que tu — As a donkey I am worth more than you (Common Voice)\n- Muerra'l gatu, muerra fartu — Let the cat die, let it die full (Common Voice)\n\n## Counting\n- Un, dos, trés, cuatro, cinco, seis — One, two, three, four, five, six ([Tatoeba 12603394](https://tatoeba.org/en/sentences/show/12603394), Fueyes. Original: «Un, dos, trés, cuatro, cinco, seis, siete, ocho, nueve, diez.»)\n- El xaponés tien cinco vocales — Japanese has five vowels (Common Voice)\n- Queden namás que dos páxines — There are only two pages left (Common Voice)\n\n## Counting more\n- Despiértame a les ocho — Wake me up at eight ([Tatoeba 3350006](https://tatoeba.org/en/sentences/show/3350006), andrmene)\n- Lleves diez años en Xapón — You have been ten years in Japan (Common Voice)\n- Siete, ocho, nueve, diez — Seven, eight, nine, ten ([Tatoeba 12603394](https://tatoeba.org/en/sentences/show/12603394), Fueyes. Original: «Un, dos, trés, cuatro, cinco, seis, siete, ocho, nueve, diez.»)\n\n## Colours\n- L'océanu ye mui grande y azul — The ocean is very big and blue ([Tatoeba 12021754](https://tatoeba.org/en/sentences/show/12021754), enolp)\n- El coloráu ye un color primariu — Red is a primary colour (Common Voice)\n- Yera mui guapa — She was very pretty (Common Voice)\n\n## The body\n- Míra-y los güeyos — Look at his eyes (Common Voice)\n- Míren-y el deu — They look at his finger (Common Voice)\n- Muevo la cabeza a un llau — I move my head to one side (Common Voice)\n\n## The land\n- El pexe vien del ríu — The fish comes from the river (Common Voice)\n- Baxa pel camín — Go down along the path ([Tatoeba 871162](https://tatoeba.org/en/sentences/show/871162), Duernu)\n- Tengo de subir al árbol — I have to climb the tree ([Tatoeba 3349076](https://tatoeba.org/en/sentences/show/3349076), andrmene)\n\n## Wild animals\n- ¿Qué son seis cabres pa un llobu? — What are six goats to a wolf? (Common Voice)\n- Val más dalo al llobu qu'al raposu — Better give it to the wolf than to the fox (Common Voice)\n- Ye terrible — It is terrible (Common Voice)\n\n## The weather\n- Hai ñeve nes cais — There is snow in the streets (Common Voice)\n- El sol ye'l meyor obreru — The sun is the best worker (Common Voice)\n- La calor ye una forma d'enerxía — Heat is a form of energy ([Tatoeba 12603356](https://tatoeba.org/en/sentences/show/12603356), Fueyes)\n\n## When?\n- Güei ye'l mio día — Today is my day (Common Voice)\n- Güei llueve a xarraos — It is pouring with rain today (Common Voice)\n- El fueu siempre ye peligrosu — Fire is always dangerous ([Tatoeba 3799401](https://tatoeba.org/en/sentences/show/3799401), mialiesperantistas)\n\n## The seasons\n- Ye'l ciclu de la primavera — It is the cycle of spring (Common Voice)\n- La seronda ye una estación mui variable — Autumn is a very changeable season (Common Voice)\n- Xineru branu, iviernu tol añu — January summer, winter all year (Common Voice)\n\n## Here and there\n- ¿Quedes equí? — Are you staying here? (Common Voice)\n- Voi quedar equí con vós — I am going to stay here with you all (Common Voice)\n- Vi a daquién fuera — I saw someone outside (Common Voice)\n\n## The week\n- Vémonos la selmana que vien — See you next week ([Tatoeba 5167047](https://tatoeba.org/en/sentences/show/5167047), Silvestre)\n- Mozu domingueru nun quier llunes — A Sunday lad does not want Mondays (Common Voice)\n- Tolos díes, a nun ser los xueves y vienres — Every day, except Thursdays and Fridays ([Tatoeba 5167039](https://tatoeba.org/en/sentences/show/5167039), Silvestre. Original: «Tolos díes, a nun ser los xueves y vienres, axuntábase colos amigos na tertulia.»)\n\n## Clothes\n- La mio ropa ta ehí — My clothes are there ([Tatoeba 11976673](https://tatoeba.org/en/sentences/show/11976673), Fueyes. Original: «La mio ropa tá ehí.»)\n- Esa chaqueta ye de mio — That jacket is mine (Common Voice)\n- ¿Eso ye un vistíu nuevu? — Is that a new dress? ([Tatoeba 12253131](https://tatoeba.org/en/sentences/show/12253131), Fueyes)\n\n## Travelling\n- Vamos colar — Let's go (Common Voice)\n- El viaxe llevóme dos díes — The trip took me two days (Common Voice)\n- Y yo voi dir contigo — And I am going to go with you (Common Voice)\n- Nun fai falta dir — There is no need to go ([Tatoeba 856631](https://tatoeba.org/en/sentences/show/856631), Duernu)\n- ¿Quies dir a xintar daqué? — Do you want to go and have something for lunch? (Common Voice)\n\n## At school\n- Esa ye la mio escuela — That is my school ([Tatoeba 11976670](https://tatoeba.org/en/sentences/show/11976670), Fueyes)\n- Mio pá ye maestru — My dad is a teacher ([Tatoeba 11976779](https://tatoeba.org/en/sentences/show/11976779), Fueyes. Original: «Mio pá ye mayestru.»)\n- Tengo que escribir esto — I have to write this ([Tatoeba 13363058](https://tatoeba.org/en/sentences/show/13363058), ninefi)\n- ¿Tienes dalgún llibru pa lleer? — Do you have any book to read? ([Tatoeba 909265](https://tatoeba.org/en/sentences/show/909265), Duernu)\n- Yá nun escribo tanto — I do not write so much any more (Common Voice)\n\n## To want and to be able\n- Tengo que facer esto — I have to do this ([Tatoeba 13362942](https://tatoeba.org/en/sentences/show/13362942), ninefi)\n- Elli nun va venir güei — He is not going to come today ([Tatoeba 11976655](https://tatoeba.org/en/sentences/show/11976655), Fueyes)\n- Nun sé si van venir — I do not know if they are going to come (Common Voice)\n- Ellos nun saben ónde ta — They do not know where he is (Common Voice)\n\n## Work and money\n- Nun quiero trabayar mañana — I do not want to work tomorrow ([Tatoeba 8714310](https://tatoeba.org/en/sentences/show/8714310), Balamax)\n- Inda nun atopé trabayu — I have not found work yet ([Tatoeba 5491456](https://tatoeba.org/en/sentences/show/5491456), Mouguias)\n- Les perres nun cayen del cielu — Money does not fall from the sky ([Tatoeba 11976679](https://tatoeba.org/en/sentences/show/11976679), Fueyes. Original: «Les perres nun cayen del cielu. Tiense de ganase equí, na Tierra.»)\n\n## What you like\n- Préstame xugar al fútbol — I like playing football ([Tatoeba 3771407](https://tatoeba.org/en/sentences/show/3771407), mialiesperantistas)\n- Un home pue suañar, ¿non? — A man can dream, can't he? (Common Voice)\n- A tolos homes présta-yos falar — All men like talking (Common Voice)\n\n## Health\n- Tengo fame — I am hungry ([Tatoeba 856637](https://tatoeba.org/en/sentences/show/856637), Duernu)\n- ¿Por qué nun pues dormir? — Why can you not sleep? (Common Voice)\n- Cuéstame muncho dormir pela nueche — I find it very hard to sleep at night (Common Voice)\n- Marcho pa la cama, toi cansáu — I am off to bed, I am tired (Common Voice)\n\n## Fairies and goblins\n- Naquel valle la xente vieyo dicía qu'había una xana — In that valley the old people used to say that there was a spring fairy (Common Voice)\n- Yá sé lo que dixo la Guaxa — I know what the Guaxa said (Common Voice. Original: «Yá sé lo que dixo la Guaxa, mamá.»)\n- Nun sé quién ye — I do not know who it is ([Tatoeba 12020565](https://tatoeba.org/en/sentences/show/12020565), enolp)\n\n## Proverbs\n- Con fabes y sidrina nun fai falta gasolina — With beans and a little cider there is no need for petrol ([Tatoeba 1332489](https://tatoeba.org/en/sentences/show/1332489), txoriburu)\n- Lo que nun afuega engorda — What does not choke you makes you fat (Common Voice)\n- Nun la pues perder — You cannot lose it (Common Voice)\n\n## The city\n- Esti ye'l camín hasta casa — This is the way home (Common Voice)\n- ¿Hai un café ellí? — Is there a café there? ([Tatoeba 12603534](https://tatoeba.org/en/sentences/show/12603534), Fueyes)\n- Yera un pueblu noble — It was a noble village (Common Voice)\n- ¿Cómo van les coses? — How are things going? ([Tatoeba 12937925](https://tatoeba.org/en/sentences/show/12937925), Fueyes)\n\n## Thinking\n- Ye la verdá — It is the truth ([Tatoeba 897164](https://tatoeba.org/en/sentences/show/897164), Duernu)\n- La idea nun ye nueva — The idea is not new ([Tatoeba 3351387](https://tatoeba.org/en/sentences/show/3351387), andrmene)\n- ¿Crees que ye posible? — Do you believe it is possible? ([Tatoeba 3349095](https://tatoeba.org/en/sentences/show/3349095), andrmene)\n- Eso ye lo que tienes que pensar — That is what you have to think (Common Voice)\n\n## The time\n- En media hora toi ehí — I will be there in half an hour (Common Voice)\n- A min llevóme un tiempu — It took me some time (Common Voice)\n- Nun tengo priesa por aportar — I am in no hurry to arrive (Common Voice)\n\n## Love\n- L'amor ye la cura — Love is the cure ([Tatoeba 12253096](https://tatoeba.org/en/sentences/show/12253096), Fueyes)\n- Toi bien namoráu — I am really in love ([Tatoeba 3349143](https://tatoeba.org/en/sentences/show/3349143), andrmene)\n- Préstame tar contigo — I like being with you ([Tatoeba 892998](https://tatoeba.org/en/sentences/show/892998), Duernu)\n- Préstame muncho sentir la to voz — I really like hearing your voice (Common Voice)\n\n## It hurts\n- ¡Ai, qué malina toi! — Oh, how poorly I am! (Common Voice)\n- Equí fuera duel too — Out here everything hurts (Common Voice)\n- Ta sangrándome la rodiya — My knee is bleeding ([Tatoeba 3349113](https://tatoeba.org/en/sentences/show/3349113), andrmene)\n\n## Seeing and looking\n- ¡Qué semeya más guapa! — What a pretty photo! ([Tatoeba 886545](https://tatoeba.org/en/sentences/show/886545), Duernu. Original: «¡Que semeya más guapa!»)\n- Sí, yá la veo — Yes, I see it now (Common Voice)\n- Apagaron la lluz — They turned off the light (Common Voice)\n- A ver qué pue facer — Let's see what he can do (Common Voice)\n\n## Languages\n- Equí fálense munches llingües — Many languages are spoken here (Common Voice)\n- Nun falo castellanu — I do not speak Spanish ([Tatoeba 1361355](https://tatoeba.org/en/sentences/show/1361355), txoriburu)\n- Yo conozo la rempuesta — I know the answer ([Tatoeba 12622318](https://tatoeba.org/en/sentences/show/12622318), Fueyes)\n- El to francés ye terrible — Your French is terrible ([Tatoeba 12937960](https://tatoeba.org/en/sentences/show/12937960), Fueyes)\n\n## At the table\n- Nun bebo café — I do not drink coffee ([Tatoeba 12020581](https://tatoeba.org/en/sentences/show/12020581), enolp)\n- ¿Apúrresme les cuyares? — Will you pass me the spoons? (Common Voice)\n- Traime esi vasu lleche — Bring me that glass of milk ([Tatoeba 862810](https://tatoeba.org/en/sentences/show/862810), Duernu)\n- Si nun se come, nun se medra — If you do not eat, you do not grow (Common Voice)\n\n## Things around the house\n- La caxa ta enriba la mesa — The box is on top of the table ([Tatoeba 12021744](https://tatoeba.org/en/sentences/show/12021744), enolp)\n- El gatu salió del cestu — The cat came out of the basket ([Tatoeba 3349131](https://tatoeba.org/en/sentences/show/3349131), andrmene)\n- ¡Qué afayadizu yera aquel cuartu! — How cosy that room was! (Common Voice)\n\n## Jobs\n- Notábase que yera un home mui ocupáu — You could tell he was a very busy man (Common Voice)\n- El mio vecín tien una espada en casa — My neighbour has a sword at home ([Tatoeba 12937986](https://tatoeba.org/en/sentences/show/12937986), Fueyes)\n- La xente nun sabe lo que fai — People do not know what they are doing (Common Voice)\n\n## Travelling\n- ¿Ónde ye'l barcu? — Where is the ship? ([Tatoeba 11976820](https://tatoeba.org/en/sentences/show/11976820), Fueyes)\n- ¿Por qué nun uses el mio avión? — Why do you not use my plane? (Common Voice)\n- Tienes de garrar l'autobús — You have to catch the bus ([Tatoeba 3349088](https://tatoeba.org/en/sentences/show/3349088), andrmene)\n- Mañana me voi a París en coche — Tomorrow I am off to Paris by car ([Tatoeba 11976770](https://tatoeba.org/en/sentences/show/11976770), Fueyes. Original: «Mañana me voi a Paris en coche.»)\n\n## The countryside\n- El que sema daqué recueye — He who sows something reaps (Common Voice)\n- Tengo alerxa al trigu — I have an allergy to wheat ([Tatoeba 12021780](https://tatoeba.org/en/sentences/show/12021780), enolp)\n- El tocín nun ye d'oveya — Bacon does not come from sheep (Common Voice)\n\n## Helping\n- Si quies, ayúdote yo — If you want, I will help you (Common Voice)\n- Por favor, nun nos esperes — Please do not wait for us ([Tatoeba 12603564](https://tatoeba.org/en/sentences/show/12603564), Fueyes)\n- To pá nun pue escoyer — Your dad cannot choose (Common Voice)\n- Eso nun ye lo que yo prometí facer — That is not what I promised to do ([Tatoeba 12603411](https://tatoeba.org/en/sentences/show/12603411), Fueyes)\n\n## The world\n- Ye la llingua oficial del mundu — It is the official language of the world (Common Voice)\n- Ye una guerra complicada — It is a complicated war (Common Voice)\n- Fuera de casa elli ye otra persona — Away from home he is another person ([Tatoeba 11976776](https://tatoeba.org/en/sentences/show/11976776), Fueyes)\n- Yes la meyor persona que conozo — You are the best person I know (Common Voice)\n\n## Memories\n- Yes igual que to pá cuando yera mozu — You are the same as your dad when he was young (Common Voice)\n- ¿Quién yeres enantes de venir equí? — Who were you before you came here? (Common Voice)\n- Yo viví ellí un tiempu — I lived there for a time (Common Voice)\n- Na nueche, depués de dormir, lloro — At night, after sleeping, I cry (Common Voice)\n\n## Living\n- Hai que trabayar pa vivir, non vivir pa trabayar — You must work to live, not live to work (Common Voice)\n- Lo que nun s'entama nun s'acaba — What is not begun is not finished (Common Voice)\n- El que nun llora nun mama — He who does not cry does not suckle (Common Voice)\n- Nun hai meyor palabra que la por dicir — There is no better word than the one unsaid (Common Voice)\n"}

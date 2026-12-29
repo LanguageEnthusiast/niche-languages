@@ -1,0 +1,613 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, preguntar, hablar de tu familia, de tu casa y del tiempo, y ver nacer las palabras del español.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","El reino de Toledo","Armas, fe, ropa, verbos y mar, y leer refranes y frases de Petronio, de Egeria y de San Isidoro.",[22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["ave","áve","hola","",""],
+["vale","vále","adiós","","Quiere decir «ten salud»."],
+["gratias","grátsyas","gracias","","Dar las gracias es gratias agere."],
+["sic","sik","sí/así","","Primero fue «así». Para decir que sí se repetía el verbo o se decía sic."],
+["non","non","no","",""],
+["bene","bène","bien","",""]],
+"f":[
+["Gai","gái","Gayo (al llamarlo)","",""],
+["et","et","y","",""],
+["dicens","dítsens","diciendo","",""],
+["discessit","distsèset","se fue","",""],
+["agentes","ayéntes","dando","",""],
+["Deo","dèo","a Dios","",""]],
+"p":[
+["Ave Gai","áve gái","Hola, Gayo",[]],
+["et vale dicens discessit","et vále dítsens distsèset","Y diciendo adiós, se fue",[]],
+["gratias agentes Deo","grátsyas ayéntes dèo","Dando gracias a Dios",[]]],
+"g":["Cómo están las lecciones","El latín vulgar es el que hablaba la gente, y casi nadie lo escribía a propósito. Lo conocemos por cartas, novelas, viajeras, monjes y maestros que apuntaban los «errores». Aquí las frases son de esos textos, y debajo va cómo las leería, más o menos, alguien de la Hispania visigoda hacia el año 600. La è y la ò son abiertas; la y, como en «yo»; ts, una t y una s juntas; l-l, dos eles, no una elle.",[]]},
+
+{"n":"Preguntas",
+"w":[
+["quis","kes","quién","",""],
+["quid","ked","qué","",""],
+["ubi","óve","dónde","","De aquí viene el antiguo «o» y, con de, «do»."],
+["unde","ónde","de dónde","","De unde, y luego de unde, viene donde."],
+["quomodo","kómodo","cómo","","En las inscripciones ya sale acortado: quomo."],
+["quando","kwándo","cuándo","",""]],
+"f":[
+["tu","tu","tú","",""],
+["scis","ístses","sabes","",""],
+["est","est","es/está","",""],
+["pater","páter","padre","",""],
+["hic","ik","este","",""],
+["iuvenis","yóvenes","joven","",""]],
+"p":[
+["et tu unde scis","et tu ónde ístses","¿Y tú de dónde lo sabes?",[]],
+["et ubi est pater","et óve est páter","¿Y dónde está el padre?",[]],
+["quis est hic iuvenis","kes est ik yóvenes","¿Quién es este joven?",["quis est iuvenis hic"]]],
+"g":["Preguntar","No había signos de interrogación. La segunda persona acaba en -s y la tercera en -t: scis, sabes; est, es. La -t final todavía se escribía en Hispania siglos después. Las tres frases son de la «Historia de Apolonio, rey de Tiro», la novela de aventuras más leída de la época.",[0,1]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["ego","ègo","yo","","En el siglo VI ya aparece escrito eo."],
+["tu","tu","tú","",""],
+["ille","él-le","él","","Era «aquel». De ille e illa salen también el y la."],
+["illa","él-la","ella","",""],
+["nos","nos","nosotros/nosotras","","El «otros» se le pegó mucho después."],
+["vos","vos","vosotros/vosotras","","También en singular, para el respeto: el vos."]],
+"f":[
+["ergo","èrgo","entonces/así que","",""],
+["Tyrius","tíryos","de Tiro","",""],
+["es","es","eres","",""],
+["homines","òmenes","personas/hombres","",""],
+["sumus","sómos","somos","",""]],
+"p":[
+["ergo tu Tyrius es","èrgo tu tíryos es","Entonces, tú eres de Tiro",["ergo tu es Tyrius"]],
+["et nos homines sumus","et nos òmenes sómos","Y nosotros somos personas",[]]],
+"g":["De aquel hombre a el hombre","El latín clásico no tenía artículos. La gente empezó a poner ille o ipse, «aquel» y «ese mismo», delante o detrás de los nombres. Egeria escribe montes illi, y ahí está naciendo «los montes». El verbo ser: so, es, est, somos, estes, son.",[1]]},
+
+{"n":"Cómo te sientes",
+"w":[
+["laetus","lètos","contento","",""],
+["tristus","trístos","triste","","«tristis, no tristus», corregía el maestro del Appendix Probi. La gente decía tristus."],
+["lassus","lásos","cansado","","De aquí vienen laso y lasitud."],
+["sanus","sános","sano","",""],
+["infirmus","enfírmos","enfermo","",""],
+["fortis","fòrtes","fuerte","",""]],
+"f":[
+["frater","fráter","hermano","",""],
+["eius","éyos","de él/su","",""],
+["fuit","fóet","fue","",""],
+["gaudet","gáudet","se alegra","",""],
+["rex","res","rey","",""]],
+"p":[
+["frater eius fortis fuit","fráter éyos fòrtes fóet","Su hermano fue fuerte",[]],
+["gaudet rex","gáudet res","El rey se alegra",[]]],
+"g":["El Appendix Probi","Es una lista de 227 correcciones, del tipo «di esto, no aquello», copiada hacia el año 700. El maestro quería salvar el latín bueno y, sin querer, nos dejó escrito cómo hablaba la gente: speclum, oclus, oricla. En las notas de este curso saldrá muchas veces.",[]]},
+
+{"n":"Nombre y lengua",
+"w":[
+["nomen","nómen","nombre","",""],
+["lingua","léngwa","lengua/idioma","",""],
+["parabola","parávola","palabra","","Era «comparación», como en las parábolas del Evangelio. De ahí, palabra."],
+["fabulare","favoláre","hablar","","Era contar fábulas. Con la f perdida, hablar."],
+["amicus","amíkos","amigo","",""],
+["verbum","vèrvo","dicho/verbo","",""]],
+"f":[
+["tamen","támen","sin embargo","",""],
+["malae","mále","mala","",""],
+["linguae","léngwe","de lengua","",""],
+["sed","sed","pero","",""],
+["narra","nárra","cuenta","",""],
+["mihi","mi","me/a mí","",""]],
+"p":[
+["est tamen malae linguae","est támen mále léngwe","Sin embargo, es de mala lengua",[]],
+["sed narra tu mihi","sed nárra tu mi","Pero cuéntame tú",[]]],
+"g":["Se pierden los casos","En clásico, cada palabra cambiaba según su papel: amicus, amici, amico, amicum. Al hablar, los finales sonaban ya casi igual, y se arregló con preposiciones: de, ad, cum. Al final quedó una sola forma, la que venía de amicum: amigo.",[]]},
+
+{"n":"La familia",
+"w":[
+["pater","páter","padre","",""],
+["mater","máter","madre","",""],
+["frater","fráter","hermano","","En Hispania se decía frater germanus, hermano verdadero. De germanus viene hermano."],
+["soror","sóror","hermana","",""],
+["filius","fílyos","hijo","",""],
+["filia","fílya","hija","",""]],
+"f":[
+["amita","ámeta","tía","",""],
+["patris","pátres","del padre","",""],
+["is","es","ese/él","",""],
+["habuit","ávwet","tuvo","",""],
+["unam","úna","una","",""],
+["filiam","fílya","hija (complemento directo)","",""]],
+"p":[
+["amita est soror patris","ámeta est sóror pátres","La tía es la hermana del padre",["amita soror patris est"]],
+["is habuit unam filiam","es ávwet úna fílya","Él tuvo una hija",[]]],
+"g":["Tía y tío","Isidoro de Sevilla distingue amita, la hermana del padre, de matertera, la de la madre. En Hispania ganaron otras dos palabras, thius y thia, que venían del griego: tío y tía. Isidoro también las conocía.",[0]]},
+
+{"n":"Personas",
+"w":[
+["homo","òmo","hombre/persona","","Al hablar, homine. En plural, homines."],
+["mulier","molyèr","mujer","",""],
+["infans","énfas","niño/niña","","«El que no habla». De aquí viene infante."],
+["poella","poèl-la","muchacha","","«puella, no poella», dice el Appendix."],
+["rex","res","rey","",""],
+["populus","pòpolos","pueblo/gente","",""]],
+"f":[
+["inter","énter","entre","",""],
+["sum","son","soy","",""],
+["orant","órant","rezan","",""],
+["omnes","òmnes","todos","",""]],
+"p":[
+["homo inter homines sum","òmo énter òmenes son","Soy un hombre entre los hombres",["inter homines homo sum"]],
+["et sic orant omnes","et sik órant òmnes","Y así rezan todos",["et omnes sic orant"]]],
+"g":["Hablan los libertos","Muchas frases son de la «Cena de Trimalción», de Petronio, del siglo I. Se burla de antiguos esclavos que se han hecho ricos, y para eso imita cómo hablan: es la mejor grabación que tenemos del latín de la calle.",[0]]},
+
+{"n":"Comer",
+"w":[
+["panis","pánes","pan","",""],
+["carnis","kárnes","carne","","Así escribe el médico Antimo. En clásico, caro."],
+["piscis","pístses","pez/pescado","",""],
+["caseus","kásyos","queso","",""],
+["ova","òva","huevos","",""],
+["mel","mel","miel","",""]],
+"f":[
+["fasianina","fasyanína","de faisán","",""],
+["bona","bòna","buenos","",""],
+["sunt","sont","son/hay","",""],
+["in","en","en","",""],
+["intingere","entényere","mojar","",""],
+["bonum","bòno","bueno (en general)","",""]],
+"p":[
+["fasianina ova bona sunt","fasyanína òva bòna sont","Los huevos de faisán son buenos",["ova fasianina bona sunt"]],
+["in mel intingere bonum est","en mel entényere bòno est","Mojar en miel es bueno",["bonum est in mel intingere"]]],
+"g":["La carta de un médico","Antimo era un médico griego que hacia el año 520 escribió a un rey franco una carta sobre qué comer. No sabía latín de escuela, solo el de la calle, y así lo escribió. Por eso pone carnis y no caro. Los huevos de faisán le parecían buenos, pero mejores los de gallina.",[0,1]]},
+
+{"n":"Beber",
+"w":[
+["acqua","ákkwa","agua","","«aqua, no acqua», dice el Appendix."],
+["vinus","vínos","vino","","En clásico era neutro, vinum. En la calle, masculino."],
+["lacte","lákte","leche","","En clásico, lac."],
+["bibere","vévere","beber","",""],
+["calda","kálda","agua caliente/vino caliente","","«calida, no calda». De ahí, caldo."],
+["oleum","òlyo","aceite","","De aquí viene óleo. Aceite vino después, del árabe."]],
+"f":[
+["cerebrum","tserèvro","cerebro/cabeza","",""],
+["abiit","ávyet","se marchó","",""],
+["si","si","si (condición)","",""],
+["vultis","vóltes","queréis","",""],
+["videre","vedére","ver","",""],
+["aquam","ákkwa","agua (complemento directo)","",""]],
+"p":[
+["vinus mihi in cerebrum abiit","vínos mi en tserèvro ávyet","El vino se me marchó a la cabeza",[]],
+["si vultis videre aquam","si vóltes vedére ákkwa","Si queréis ver el agua",[]]],
+"g":["El neutro se cae","El clásico tenía masculino, femenino y neutro. El neutro fue desapareciendo: vinum pasó a vinus, como dice en la primera frase un invitado algo borracho. Muchos plurales neutros en -a se tomaron por femeninos: folia, hojas, dio la hoja.",[0]]},
+
+{"n":"La casa",
+"w":[
+["casa","kása","casa","","Era una cabaña. Acabó sustituyendo a domus."],
+["osteum","òstyo","puerta","","«ostium, no osteum»."],
+["focus","fòkos","fuego","","Era el hogar, el sitio de la lumbre. Sustituyó a ignis."],
+["lectus","lèktos","cama","",""],
+["mesa","mésa","mesa","","«mensa, no mesa». La n ya no se oía."],
+["fenestra","fenèstra","ventana","","De ahí el antiguo finiestra. Ventana es la que deja pasar el viento."]],
+"f":[
+["nuda","núda","desnuda/vacía","",""],
+["domus","dòmos","casa (la palabra culta)","",""],
+["antequam","ántekwa","antes de que","",""],
+["tollatur","tol-látor","se quite","",""],
+["de","de","de","",""],
+["foco","fòko","el fuego (tras «de»)","",""]],
+"p":[
+["ubi nuda domus est","óve núda dòmos est","Donde la casa está vacía",[]],
+["antequam tollatur de foco","ántekwa tol-látor de fòko","Antes de quitarlo del fuego",[]]],
+"g":["Palabras nuevas para cosas de siempre","Isidoro explica que casa es una vivienda del campo, de palos y ramas. La gente fue prefiriendo la palabra humilde a la elegante: casa y no domus, focus y no ignis, caballus y no equus. El español heredó casi siempre la humilde.",[1]]},
+
+{"n":"Animales",
+"w":[
+["canis","kánes","perro","","De aquí viene can. Perro no se sabe de dónde salió."],
+["cattus","káttos","gato","","Isidoro escribe catus y dice que es palabra del pueblo."],
+["caballus","kavál-los","caballo","","Isidoro dice que viene de cavare, porque cava la tierra con el casco. No es así, pero es bonito."],
+["porcus","pòrkos","cerdo","",""],
+["ovicla","ovíkla","oveja","","Diminutivo de ovis. Con el tiempo, oveja."],
+["gallus","gál-los","gallo","",""]],
+"f":[
+["asinus","ásenos","burro","",""],
+["tegulis","tégoles","las tejas","",""],
+["pasco","pásko","doy de comer a","",""],
+["canem","káne","perro (complemento directo)","",""]],
+"p":[
+["asinus in tegulis","ásenos en tégoles","Un burro en el tejado",[]],
+["pasco et canem","pásko et káne","Doy de comer a un perro",[]]],
+"g":["San Isidoro, el de las etimologías","Isidoro, obispo de Sevilla, reunió hacia el año 630 todo el saber de su tiempo en veinte libros, las «Etimologías». Explica cada cosa por su nombre, a veces con mucha imaginación, y de paso apunta cómo la llamaba el pueblo.",[]]},
+
+{"n":"Cómo son las cosas",
+"w":[
+["grandis","grándes","grande","","Sustituyó a magnus."],
+["pisinnus","pesínnos","pequeño","","«pusillus, no pisinnus»."],
+["novus","nòvos","nuevo","",""],
+["veclus","vèklos","viejo","","«vetulus, no veclus». De ahí, viejo."],
+["bonus","bònos","bueno","",""],
+["malus","málos","malo","",""]],
+"f":[
+["satis","sátes","bastante","",""],
+["duo","dúo","dos (con neutro)","",""],
+["vitia","vítsya","defectos","",""],
+["habet","ávet","tiene","",""]],
+"p":[
+["non satis grandis est","non sátes grándes est","No es muy grande",["non est satis grandis"]],
+["duo tamen vitia habet","dúo támen vítsya ávet","Sin embargo, tiene dos defectos",["duo vitia tamen habet"]]],
+"g":["Diminutivos que crecieron","El pueblo prefería las palabras cariñosas y largas: vetulus, viejecito, por vetus; auricula, orejita, por auris; ovicula, ovejita, por ovis. Al hablar rápido se comían una vocal, y de veclus, oricla y ovicla salieron viejo, oreja y oveja.",[]]},
+
+{"n":"Colores y luz",
+"w":[
+["albus","álvos","blanco","","De aquí vienen alba y albino. Blanco es germánico."],
+["nigrus","négros","negro","","En clásico, niger."],
+["russeus","rósyos","rojo","","De aquí viene rojo."],
+["virdis","vérdes","verde","","«viridis, no virdis»."],
+["lux","lus","luz","",""],
+["umbra","ómbra","sombra","",""]],
+"f":[
+["tunica","túneka","túnica","",""],
+["vestitum","vestíto","vestido (complemento directo)","",""],
+["russea","rósya","roja","",""],
+["luna","lúna","luna","",""],
+["lucebat","lutsévat","brillaba","",""]],
+"p":[
+["tunica vestitum russea","túneka vestíto rósya","Vestido con una túnica roja",["vestitum tunica russea"]],
+["luna lucebat","lúna lutsévat","La luna brillaba",[]]],
+"g":["El hombre lobo","La segunda frase es del cuento de miedo de Nicerote, en Petronio. Va de noche con un soldado, brilla la luna, y el soldado se convierte en lobo. Nicerote sale corriendo con la espada en la mano, dando tajos a las sombras.",[1]]},
+
+{"n":"Números del 1 al 5",
+"w":[
+["unus","únos","uno","","También empieza a servir para «un»."],
+["duos","dúos","dos","",""],
+["tres","tres","tres","",""],
+["quattor","kwáttor","cuatro","","Así, sin la última u, sale en inscripciones."],
+["cinque","tsínkwe","cinco","","En clásico, quinque. La gente lo decía ya con c."],
+["primus","prímos","primero","","De su derivado primarius viene primero."]],
+"f":[
+["dabo","dávo","daré","",""],
+["tibi","ti","te/a ti","",""],
+["aureos","áuryos","monedas de oro","",""],
+["quinque","tsínkwe","cinco (la forma culta)","",""]],
+"p":[
+["dabo tibi duos aureos","dávo ti dúos áuryos","Te daré dos monedas de oro",[]],
+["sunt quinque","sont tsínkwe","Son cinco",[]]],
+"g":["El futuro que no se oía","Dabo, daré, se confundía con otras formas, y la gente empezó a decir dare habeo, «he de dar». Todo junto dio dar-é. En español todavía se nota: haré es hacer más he.",[0]]},
+
+{"n":"Números del 6 al 10",
+"w":[
+["sex","ses","seis","",""],
+["septem","sète","siete","",""],
+["octo","òkto","ocho","",""],
+["novem","nòve","nueve","",""],
+["decem","dètse","diez","",""],
+["centum","tsènto","cien","",""]],
+"f":[
+["hora","óra","hora","",""],
+["decima","dètsema","décima","",""],
+["erat","èrat","era","",""],
+["iam","ya","ya","",""],
+["partes","pártes","partes","",""]],
+"p":[
+["hora decima erat iam","óra dètsema èrat ya","Ya era la hora décima",["iam hora decima erat"]],
+["partes septem sunt","pártes sète sont","Son siete partes",[]]],
+"g":["La hora décima","El día de luz se partía en doce horas, así que la décima caía hacia las cuatro de la tarde. La primera frase es de Egeria, que viajó sola a Jerusalén hacia el año 381, seguramente desde Galicia, y se lo contó por carta a sus amigas.",[0]]},
+
+{"n":"La ciudad",
+"w":[
+["civitas","tsívetas","ciudad","","Al hablar, civitate."],
+["vicus","víkos","aldea/barrio","",""],
+["via","vía","camino","",""],
+["porta","pòrta","puerta de la ciudad","",""],
+["platea","plátya","plaza/calle ancha","",""],
+["ecclesia","eklésya","iglesia","","En inscripciones, eclesia. Es palabra griega: asamblea."]],
+"f":[
+["eamus","eámos","vamos","",""],
+["nunc","nonk","ahora","",""],
+["ad","ad","a/hacia","",""],
+["portam","pòrta","la puerta (tras «a»)","",""],
+["quod","kod","lo que/que","",""],
+["dicimus","dítsemos","llamamos/decimos","",""]],
+"p":[
+["eamus nunc ad portam","eámos nonk ad pòrta","Vamos ahora a la puerta",["nunc eamus ad portam"]],
+["quod nos dicimus vicus","kod nos dítsemos víkos","Lo que nosotros llamamos aldea",[]]],
+"g":["Lo que nosotros decimos","Egeria va explicando a sus amigas las palabras del lugar: «lo que nosotros llamamos vicus». Al ver las cosas señala con ecce, mira, he aquí. De eccum iste sale este refuerzo tan español: aqueste; y de eccum ille, aquel.",[1]]},
+
+{"n":"La naturaleza",
+"w":[
+["montes","móntes","montes/montañas","",""],
+["rius","ríos","río","","«rivus, no rius»."],
+["mare","máre","mar","",""],
+["arbor","árvor","árbol","",""],
+["terra","tèrra","tierra","",""],
+["petra","pètra","piedra","","Del griego. Sustituyó a lapis."]],
+"f":[
+["se","se","se","",""],
+["aperiebant","aperyévant","abrían","",""],
+["quae","ke","la que","",""],
+["fluit","flóet","mana","",""]],
+"p":[
+["ubi se montes aperiebant","óve se móntes aperyévant","Donde se abrían los montes",[]],
+["quae fluit de petra","ke flóet de pètra","Que mana de la piedra",[]]],
+"g":["Se abrían los montes","Fíjate en la primera frase: se aperiebant, «se abrían». El clásico habría usado la pasiva, aperiebantur. La gente la dejó de lado y empezó a decirlo con se, igual que nosotros.",[0]]},
+
+{"n":"El tiempo",
+"w":[
+["sol","sol","sol","",""],
+["luna","lúna","luna","",""],
+["ventus","vèntos","viento","",""],
+["pluvia","plóvya","lluvia","",""],
+["nix","nes","nieve","","Al hablar, nive."],
+["frigdus","frídos","frío","","«frigida, no fricda», dice el Appendix de la forma femenina."]],
+"f":[
+["oriens","òryens","al salir","",""],
+["diem","díe","día (complemento directo)","",""],
+["facit","fátset","hace","",""],
+["ubique","ovíkwe","en todas partes","",""],
+["medius","mèdyos","en medio","",""],
+["caelus","tsèlos","cielo","",""]],
+"p":[
+["sol oriens diem facit","sol òryens díe fátset","El sol, al salir, hace el día",["sol diem facit oriens"]],
+["ubique medius caelus est","ovíkwe mèdyos tsèlos est","En todas partes el cielo está en medio",[]]],
+"g":["El cielo está en medio","El refrán de la última frase quiere decir que en todas partes cuecen habas. El liberto dice caelus, en masculino, y no caelum: otra vez el neutro perdido. Luego añade que, si estuvieras en otro sitio, dirías que aquí los cerdos andan ya guisados.",[1]]},
+
+{"n":"Cuándo",
+"w":[
+["hodie","òdye","hoy","",""],
+["cras","kras","mañana","","En español antiguo todavía se decía cras. En sardo se sigue diciendo."],
+["heri","èri","ayer","",""],
+["nunc","nonk","ahora","","Ahora viene de hac hora, a esta hora."],
+["dies","díes","día","",""],
+["nocte","nòkte","noche","","En clásico, nox."]],
+"f":[
+["erit","èret","será","",""],
+["usque","óskwe","hasta","",""],
+["ostenditur","osténdetor","se enseña","",""]],
+"p":[
+["quod hodie non est, cras erit","kod òdye non est kras èret","Lo que hoy no es, mañana será",[]],
+["usque hodie ostenditur","óskwe òdye osténdetor","Se enseña hasta hoy",[]]],
+"g":["Mañana será otro día","La primera frase sigue: sic vita truditur, así va tirando la vida. Mañana, el día siguiente, viene de maneana, «tempranito», y es una idea solo de Hispania: los demás romances hacen lo mismo con otras palabras o conservan cras.",[0]]},
+
+{"n":"Saber",
+"w":[
+["sapere","sapére","saber","","Era tener sabor. En la calle pasó a saber y sustituyó a scire."],
+["audire","audíre","oír","",""],
+["interrogare","enterrogáre","preguntar","",""],
+["veritas","vèretas","verdad","","Al hablar, veritate."],
+["liber","líver","libro","",""],
+["schola","iskòla","escuela","","La i del principio ya se escribía: iscola."]],
+"f":[
+["librum","lívro","libro (complemento directo)","",""],
+["ab","ab","desde/a","",""],
+["oculo","òkolo","el ojo (tras «a»)","",""],
+["legit","lèyet","lee","",""],
+["audi","áudi","oye","",""]],
+"p":[
+["librum ab oculo legit","lívro ab òkolo lèyet","Lee un libro a ojo",["legit librum ab oculo"]],
+["audi nunc","áudi nonk","Oye ahora",[]]],
+"g":["Escuela con e","A la gente se le hacía difícil empezar una palabra por s y otra consonante, y ponía una i delante: iscola, ispiritu, istare. Las lápidas de Hispania están llenas. Es la misma e de escuela, espíritu y estar, y la que se nos escapa al decir «estop».",[]]},
+
+{"n":"Comprar y vender",
+"w":[
+["comparare","komparáre","comprar","","Era preparar, conseguir."],
+["vendere","véndere","vender","",""],
+["pretium","prètsyo","precio","",""],
+["aurum","áuro","oro","",""],
+["solidus","sòledos","sueldo/moneda de oro","","De aquí viene sueldo."],
+["donum","dóno","regalo/don","",""]],
+"f":[
+["emo","èmo","compro","",""],
+["vendo","véndo","vendo","",""],
+["nemini","némene","a nadie","",""],
+["debeo","dévyo","debo","",""]],
+"p":[
+["bene emo, bene vendo","bène èmo bène véndo","Compro bien y vendo bien",[]],
+["nemini debeo","némene dévyo","No le debo a nadie",[]]],
+"g":["Los nuevos ricos","Bene emo, bene vendo es el secreto de Trimalción, según él mismo. Nació esclavo, se hizo rico con los barcos y no debe un céntimo. El solidus, la moneda de oro de Constantino, siguió corriendo entre los visigodos: con ella se pagaba a los soldados, y de ahí soldado y sueldo.",[1,0]]},
+
+{"n":"Salud y ayuda",
+"w":[
+["medicus","mèdekos","médico","",""],
+["sanitas","sánetas","salud","","Al hablar, sanitate: sanidad."],
+["dolor","dólor","dolor","",""],
+["timor","tímor","miedo","",""],
+["mors","mors","muerte","","Al hablar, morte."],
+["adiutare","ayutáre","ayudar","",""]],
+"f":[
+["nec","nek","ni","",""],
+["medici","mèdetsi","médicos","",""],
+["inveniunt","envènyont","encuentran","",""],
+["habeo","ávyo","tengo","",""],
+["auxilium","auksílyo","ayuda","",""]],
+"p":[
+["nec medici se inveniunt","nek mèdetsi se envènyont","Ni los médicos se encuentran",[]],
+["habeo auxilium","ávyo auksílyo","Tengo ayuda",[]]],
+"g":["Curar el alma","En la cena de Trimalción, Seleuco vuelve de un entierro y dice que el médico no es más que un consuelo del alma: nihil aliud est quam animi consolatio. De aliud, otra cosa, salió la palabra al, que todavía usaba Cervantes.",[]]},
+
+{"n":"Las armas de los godos",
+"w":[
+["spata","ispáta","espada","","Larga, de dos filos. Sustituyó a gladius."],
+["lancia","lántsya","lanza","","«lancea, no lancia»."],
+["scutus","iskútos","escudo","",""],
+["sagitta","sayítta","flecha/saeta","",""],
+["arma","árma","arma","","Era un plural, las armas. Acabó en singular."],
+["helmus","élmos","yelmo/casco","","Palabra germánica. El latín la tomó de los soldados."]],
+"f":[
+["gladium","gládyo","espada (la palabra culta)","",""],
+["strinxi","istrénsi","saqué","",""],
+["hastisque","astískwe","y con las lanzas","",""],
+["scuta","iskúta","escudos","",""],
+["concrepuit","konkrèpwet","hizo sonar","",""]],
+"p":[
+["gladium tamen strinxi","gládyo támen istrénsi","Sin embargo, saqué la espada",[]],
+["hastisque scuta concrepuit","astískwe iskúta konkrèpwet","E hizo sonar los escudos con las lanzas",[]]],
+"g":["Palabras que trajeron los godos","Los visigodos se pasaron pronto al latín, pero dejaron palabras de guerra y de casa: yelmo, espuela, guardia, ropa, ganso. Muchas entraron antes de que llegaran, por los germanos que servían en el ejército romano.",[]]},
+
+{"n":"Guerra y paz",
+"w":[
+["pugna","póña","batalla/pelea","",""],
+["pax","pas","paz","","Al hablar, pace."],
+["hostis","òstes","enemigo/ejército","","Acabó siendo la hueste."],
+["milex","míles","soldado","","«miles, no milex»."],
+["victoria","viktórya","victoria","",""],
+["inimicus","enemíkos","adversario/enemigo","",""]],
+"f":[
+["tranquilla","trankíl-la","tranquila","",""],
+["libertas","levèrtas","libertad","",""],
+["pacem","pátse","paz (complemento directo)","",""],
+["fecimus","fétsemos","hicimos","",""]],
+"p":[
+["pax est tranquilla libertas","pas est trankíl-la levèrtas","La paz es la libertad tranquila",["pax tranquilla libertas est"]],
+["pacem fecimus","pátse fétsemos","Hicimos la paz",[]]],
+"g":["Alarico en Roma","Isidoro cuenta que Alarico, el rey godo que saqueó Roma en el año 410, mandó devolver a San Pedro los vasos sagrados: había hecho la guerra a los romanos, dijo, no a los apóstoles. Guerra era bellum, que sonaba igual que bellus, bonito, y se perdió: se quedó el germánico werra, guerra.",[]]},
+
+{"n":"La fe",
+"w":[
+["Deus","dèos","Dios","",""],
+["oratio","orátsyo","oración","","Al hablar, oratione."],
+["anima","ánema","alma","",""],
+["sanctus","sántos","santo","",""],
+["martyr","márter","mártir","","Del griego, testigo."],
+["abbas","ábas","abad","","Del arameo abba, padre."]],
+"f":[
+["primum","prímo","en primer lugar","",""],
+["aguntur","agóntor","se dan","",""],
+["gratiae","grátsye","gracias (que se dan)","",""],
+["facta","fákta","hecha","",""],
+["ibi","ívi","allí","",""]],
+"p":[
+["primum aguntur gratiae Deo","prímo agóntor grátsye dèo","Primero se dan gracias a Dios",[]],
+["et facta est ibi oratio","et fákta est ívi orátsyo","Y hecha está allí la oración",[]]],
+"g":["Fue hecha","Egeria dice facta est oratio, «fue hecha una oración», con el verbo ser y el participio. Es la pasiva que ha llegado al español. La antigua, de una sola palabra, como interponuntur, solo la usaba ya quien escribía.",[1]]},
+
+{"n":"La ropa",
+"w":[
+["vestitus","vestítos","vestido","",""],
+["camisia","kamísya","camisa","","Seguramente palabra gala. San Jerónimo ya la cita como cosa de soldados."],
+["tunica","túneka","túnica","",""],
+["calcius","káltsyos","zapato","","«calceus, no calcius». De aquí viene calzado."],
+["anellus","anèl-los","anillo","","Diminutivo de anulus."],
+["corona","koróna","corona","",""]],
+"f":[
+["Reccesvinthus","retsesvéntos","Recesvinto","",""],
+["offeret","ofèret","ofrece","",""],
+["qui","ki","el que","",""]],
+"p":[
+["Reccesvinthus rex offeret","retsesvéntos res ofèret","El rey Recesvinto la ofrece",[]],
+["qui erat vestitus","ki èrat vestítos","El que era vestido",[]]],
+"g":["La corona de Recesvinto","La primera frase no viene de un libro, sino de una joya. De la corona de oro que el rey Recesvinto regaló a una iglesia de Toledo hacia el año 660 cuelgan sus letras, una a una: RECCESVINTHVS REX OFFERET. No era para ponérsela, sino para colgarla ante el altar. Es del tesoro de Guarrazar.",[0]]},
+
+{"n":"Cada día",
+"w":[
+["manducare","mandukáre","comer","","Era masticar. En Hispania se usó más comedere, y de ahí comer."],
+["dormire","dormíre","dormir","",""],
+["laborare","lavoráre","trabajar","","Trabajar viene de tripalium, un instrumento de tortura."],
+["ambulare","amboláre","andar/caminar","","De una forma suya vulgar parece que sale andar."],
+["facere","fátsere","hacer","",""],
+["videre","vedére","ver","",""]],
+"f":[
+["vult","volt","quiere","",""],
+["semel","sèmel","una vez","",""],
+["die","díe","el día (tras «en»)","",""],
+["manducant","mandúkant","comen","",""]],
+"p":[
+["sed non vult laborare","sed non volt lavoráre","Pero no quiere trabajar",[]],
+["semel in die manducant","sèmel en díe mandúkant","Comen una vez al día",["in die semel manducant"]]],
+"g":["Yo, tú, él","Así era cantar en presente: canto, cantas, cantat, cantamos, cantates, cantant. Compáralo con canto, cantas, canta, cantamos, cantáis, cantan. Es la parte del latín que menos ha cambiado en dos mil años.",[1,0]]},
+
+{"n":"Querer y poder",
+"w":[
+["volere","volére","querer/desear","","En clásico, velle. Volere se deduce de los romances. En Hispania ganó quaerere."],
+["potere","potére","poder","","En clásico, posse. También se deduce de los romances."],
+["habere","avére","tener/haber","",""],
+["debere","devére","deber","",""],
+["amare","amáre","amar","",""],
+["quaerere","kèrere","buscar/querer","",""]],
+"f":[
+["effugere","efúyere","escapar","",""],
+["potest","pòtest","puede","",""],
+["assem","áse","un as (moneda)","",""],
+["habeas","ávyas","ten","",""],
+["valeas","vályas","vale (que valgas)","",""]],
+"p":[
+["sed effugere non potest","sed efúyere non pòtest","Pero no puede escapar",["sed non potest effugere"]],
+["assem habeas, assem valeas","áse ávyas áse vályas","Ten un as, vale un as",[]]],
+"g":["Verbos arreglados","Velle y posse eran raros: volo, vis, vult; possum, potes, potest. El pueblo los regularizó en volere y potere, como los niños que dicen «rompido». De potere viene poder. Los refranes de Petronio siguen vivos en español con otras palabras.",[0,1]]},
+
+{"n":"Ir y venir",
+"w":[
+["vadere","vádere","ir","","De aquí vienen voy, vas, va."],
+["venire","veníre","venir","",""],
+["intrare","entráre","entrar","",""],
+["exire","eksíre","salir","","En español antiguo, exir."],
+["caminus","kamínos","sendero/camino","","Palabra celta que entró en el latín de Hispania."],
+["currere","kórrere","correr","",""]],
+"f":[
+["vade","váde","ve","",""],
+["civitatem","tsivetáte","ciudad (adonde se va)","",""],
+["ipso","éso","la misma/el mismo","",""],
+["fonte","fònte","fuente","",""],
+["venit","vènet","viene","",""]],
+"p":[
+["et vade in civitatem","et váde en tsivetáte","Y ve a la ciudad",[]],
+["de ipso fonte venit","de éso fònte vènet","Viene de la misma fuente",[]]],
+"g":["Ir está hecho de tres verbos","Ire era tan corto que se perdía: eo, is, it. La gente lo fue sustituyendo por vadere en presente y mezclando el pasado con ser. Por eso decimos ir, voy y fui, que vienen de tres verbos distintos. En la primera frase ya se dice vade.",[0]]},
+
+{"n":"El mar",
+"w":[
+["navis","náves","nave/barco","",""],
+["portus","pòrtos","puerto","",""],
+["unda","ónda","ola","","De aquí viene onda."],
+["insula","énsola","isla","",""],
+["ripa","rípa","orilla/ribera","","De aquí vienen ribera y arriba."],
+["nauta","náuta","marinero","",""]],
+"f":[
+["quia","kía","porque","",""],
+["portum","pòrto","puerto (complemento directo)","",""],
+["nautae","náute","marineros","",""],
+["vero","véro","en verdad","",""],
+["servi","sèrvi","siervos","",""],
+["Apollonii","apol-lónyi","de Apolonio","",""]],
+"p":[
+["quia non habet portum","kía non ávet pòrto","Porque no tiene puerto",["quia portum non habet"]],
+["nautae vero et servi Apollonii","náute véro et sèrvi apol-lónyi","Y los marineros y los siervos de Apolonio",[]]],
+"g":["Apolonio de Tiro","El rey Apolonio naufraga, pierde a su mujer y a su hija, y las recupera años después. Los visigodos ya leían la novela, y en el siglo XIII se puso en verso en castellano, el «Libro de Apolonio». Shakespeare sacó de ella su «Pericles».",[]]},
+
+{"n":"El cuerpo",
+"w":[
+["testa","tèsta","cabeza","","Era un cacharro de barro. Al principio, una broma."],
+["oclus","òklos","ojo","","«oculus, no oclus»."],
+["oricla","oríkla","oreja/oído","","«auris, no oricla»."],
+["bucca","bókka","boca","","Era el carrillo."],
+["manus","mános","mano","",""],
+["pes","pes","pie","","Al hablar, pede."]],
+"f":[
+["manum","máno","mano (complemento directo)","",""],
+["lavat","lávat","lava","",""],
+["lumen","lúmen","lumbre/luz","",""],
+["oculorum","okolóro","de los ojos","",""],
+["meorum","meóro","míos","",""]],
+"p":[
+["manus manum lavat","mános máno lávat","Mano lava mano",["manum manus lavat"]],
+["tu es lumen oculorum meorum","tu es lúmen okolóro meóro","Tú eres la luz de mis ojos",[]]],
+"g":["Cabeza de cacharro","Testa era una vasija, y la gente empezó a llamar así a la cabeza en broma, como nosotros decimos coco o melón. En italiano y en francés se quedó: testa, tête. En Hispania venció capitia, de caput: cabeza.",[0,1]]},
+
+{"n":"El reino de Toledo",
+"w":[
+["Hispania","ispánya","Hispania/España","",""],
+["Gothi","gòti","los godos","",""],
+["regnum","réño","reino","",""],
+["lex","les","ley","",""],
+["patria","pátrya","patria/tierra natal","",""],
+["Toletum","toléto","Toledo","","Capital del reino desde mediados del siglo VI hasta 711."]],
+"f":[
+["gentiumque","yentsyónkwe","y de pueblos","",""],
+["eris","ères","serás","",""],
+["recte","rèkte","rectamente","",""],
+["facies","fátsyes","harás","",""],
+["facias","fátsyas","hicieras","",""]],
+"p":[
+["gentiumque mater Hispania","yentsyónkwe máter ispánya","Y madre de pueblos, Hispania",[]],
+["rex eris si recte facies","res ères si rèkte fátsyes","Serás rey si haces rectamente",["si recte facies rex eris"]],
+["si non facias, non eris","si non fátsyas non ères","Si no haces, no serás",["non eris si non facias"]]],
+"g":["Rey serás si obras bien","Las dos últimas frases son un refrán que cita Isidoro: ser rey no es un título, es portarse como tal. La primera abre su alabanza de España, que pone al frente de la «Historia de los godos». Hacia el año 1000, unos monjes de la Rioja anotarían un libro latino con palabras de la calle, y eso que escribieron ya no era latín.",[1,2]]}]}

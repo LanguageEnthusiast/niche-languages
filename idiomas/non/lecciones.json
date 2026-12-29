@@ -1,0 +1,601 @@
+{"niveles":[
+["A0","Primeros pasos","Presentarte, hablar de tu familia, de tu casa y del tiempo, y entender frases cortas de las sagas.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","Hacia las sagas","Días, ropa, viajes y barcos, y leer versos y diálogos de las Eddas y las sagas.",[22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["heill","ᚼᛂᛁᛚᛚ","hola","h e i l l","Quiere decir sano, entero. A una mujer, heil.","heil"],
+["þǫkk","ᚦᚮᚴᚴ","gracias","th ò k k","","thòkk"],
+["já","ᛁᛆ","sí","y aa","","yaa"],
+["nei","ᚿᛂᛁ","no","n e i","","nei"],
+["vel","ᚢᛂᛚ","bien","v e l","","vel"],
+["eigi","ᛂᛁᚵᛁ","no (con un verbo)/no","e i g i","Va con el verbo. También ekki.","éigui"]],
+"f":[
+["sé","ᛋᛂ","que estés/seas","","","see"],
+["þú","ᚦᚢ","tú","","","thuu"],
+["er","ᛂᚱ","es/está","","","er"],
+["drukkit","ᛑᚱᚢᚴᚴᛁᛐ","bebido","","","drúkkit"]],
+"p":[
+["Heill sé þú!","ᚼᛂᛁᛚᛚ ᛋᛂ ᚦᚢ","¡Hola! (Que estés sano)",[],"heil see thuu"],
+["Vel er drukkit","ᚢᛂᛚ ᛂᚱ ᛑᚱᚢᚴᚴᛁᛐ","Bien bebido",[],"vel er drúkkit"]],
+"g":["Cómo están las lecciones","El texto va en letras latinas, que es como nos han llegado las sagas y los poemas. Debajo, en «En runas», tienes lo mismo con las runas que se usaban en ese tiempo, el siglo XIII. Esa versión en runas es una adaptación hecha para este curso. Las frases son reales: las escribieron hace unos ochocientos años.",[]]},
+
+{"n":"Preguntas y despedidas",
+"w":[
+["far heill","ᚠᛆᚱ ᚼᛂᛁᛚᛚ","adiós","","Ve sano. A una mujer, far heil.","far heil"],
+["hvat","ᚼᚢᛆᛐ","qué","h v a t","","hvat"],
+["hvaðan","ᚼᚢᛆᚦᛆᚿ","de dónde","h v a dh a n","","hvádhan"],
+["ok","ᚮᚴ","y","o k","","ok"],
+["dagr","ᛑᛆᚵᚱ","día","d a g r","","dagr"],
+["nótt","ᚿᚮᛐᛐ","noche","n oo t t","También nátt.","noott"]],
+"f":[
+["nú","ᚿᚢ","ahora","","","nuu"],
+["Þórr","ᚦᚮᚱᚱ","Thor","","","thoor"],
+["kømr","ᚴᚯᛘᚱ","vienes","","","kömr"],
+["heil","ᚼᛂᛁᛚ","sana (a una mujer)","","","heil"]],
+"p":[
+["Hvat er nú, Þórr?","ᚼᚢᛆᛐ ᛂᚱ ᚿᚢ ᚦᚮᚱᚱ","¿Qué es esto ahora, Thor?",[],"hvat er nuu thoor"],
+["Hvaðan kømr þú?","ᚼᚢᛆᚦᛆᚿ ᚴᚯᛘᚱ ᚦᚢ","¿De dónde vienes?",[],"hvádhan kömr thuu"],
+["Far þú nú heil ok vel","ᚠᛆᚱ ᚦᚢ ᚿᚢ ᚼᛂᛁᛚ ᚮᚴ ᚢᛂᛚ","Adiós, y que estés bien",[],"far thuu nuu heil ok vel"]],
+"g":["Cómo suena","No sabemos con total seguridad cómo sonaba, pero sí bastante. Debajo de cada palabra y de cada frase, en «Se lee», tienes cómo se dice, para que lo leas como en español. La fuerza va siempre en la primera sílaba. En esa línea, th es la z de España (þ) y dh, la d de «cada» (ð); la ü es una i con labios de u; la ö, una e con labios de o; ò y è son muy abiertas; la h es un soplo, y una vocal doble es larga.",[]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["ek","ᛂᚴ","yo","e k","","ek"],
+["þú","ᚦᚢ","tú","th uu","","thuu"],
+["hann","ᚼᛆᚿᚿ","él","h a n n","","hann"],
+["hon","ᚼᚮᚿ","ella","h o n","","hon"],
+["vér","ᚢᛂᚱ","nosotros/nosotras","v ee r","Si son solo dos, vit.","veer"],
+["þér","ᚦᛂᚱ","vosotros/vosotras","th ee r","Si son solo dos, þit o it.","theer"]],
+"f":[
+["hverr","ᚼᚢᛂᚱᚱ","quién","","","hver"],
+["ertu","ᛂᚱᛐᚢ","eres tú/eres","","","értu"],
+["sterkastr","ᛋᛐᛂᚱᚴᛆᛋᛐᚱ","el más fuerte","","","stérkastr"],
+["ert","ᛂᚱᛐ","eres","","","ert"],
+["Ásaþórr","ᛆᛋᛆᚦᚮᚱᚱ","Thor de los Ases","","","áasathoor"]],
+"p":[
+["Hverr ertu?","ᚼᚢᛂᚱᚱ ᛂᚱᛐᚢ","¿Quién eres?",[],"hver értu"],
+["Hann er sterkastr","ᚼᛆᚿᚿ ᛂᚱ ᛋᛐᛂᚱᚴᛆᛋᛐᚱ","Es el más fuerte",[],"hann er stérkastr"],
+["Þú ert Ásaþórr","ᚦᚢ ᛂᚱᛐ ᛆᛋᛆᚦᚮᚱᚱ","Tú eres Thor, de los Ases",[],"thuu ert áasathoor"]],
+"g":["Em, ert, er","Ser y estar es vera: ek em, soy; þú ert, eres; hann er, es; vér erum, somos; þér eruð, sois; þeir eru, son. En los textos más antiguos, es en vez de er. ¿Quién eres? junta las dos palabras: hverr ert þú, hverr ertu.",[0]]},
+
+{"n":"Cómo te sientes",
+"w":[
+["reiðr","ᚱᛂᛁᚦᚱ","enfadado","r e i dh r","","reidhr"],
+["hræddr","ᚼᚱᛅᛑᛑᚱ","asustado","h r èè d d r","","hrèèddr"],
+["þyrstr","ᚦᛦᚱᛋᛐᚱ","sediento","th ü r s t r","","thürstr"],
+["latr","ᛚᛆᛐᚱ","perezoso","l a t r","","latr"],
+["dauðr","ᛑᛆᚢᚦᚱ","muerto","d a u dh r","","daudhr"],
+["sæll","ᛋᛅᛚᛚ","feliz","s èè l l","","sèèl"]],
+"f":[
+["em","ᛂᛘ","soy/estoy","","","em"],
+["fell","ᚠᛂᛚᛚ","cayó","","","fel"],
+["mjǫk","ᛘᛁᚮᚴ","muy/mucho","","","myòk"]],
+"p":[
+["Ek em latr","ᛂᚴ ᛂᛘ ᛚᛆᛐᚱ","Soy perezoso",[],"ek em latr"],
+["Nú em ek reiðr","ᚿᚢ ᛂᛘ ᛂᚴ ᚱᛂᛁᚦᚱ","Ahora estoy enfadado",["Ek em reiðr nú"],"nuu em ek reidhr"],
+["Ok fell hann dauðr","ᚮᚴ ᚠᛂᛚᛚ ᚼᛆᚿᚿ ᛑᛆᚢᚦᚱ","Y cayó muerto",[],"ok fel hann daudhr"],
+["Hann er mjǫk þyrstr","ᚼᛆᚿᚿ ᛂᚱ ᛘᛁᚮᚴ ᚦᛦᚱᛋᛐᚱ","Está muy sediento",[],"hann er myòk thürstr"]],
+"g":["La -r del final","Muchas palabras masculinas acaban en -r cuando son el sujeto: reiðr, dauðr, Þórr. En femenino la -r se va: reið, dauð. Muy es mjǫk. El que cae muerto en la tercera frase es el dios Balder.",[3,2]]},
+
+{"n":"Nombre y lengua",
+"w":[
+["nafn","ᚿᛆᚠᚿ","nombre","n a v n","","navn"],
+["heita","ᚼᛂᛁᛐᛆ","llamarse","h e i t a","","héita"],
+["tunga","ᛐᚢᚿᚵᛆ","lengua/idioma","t u n g a","","túnga"],
+["vinr","ᚢᛁᚿᚱ","amigo","v i n r","","vinr"],
+["hverr","ᚼᚢᛂᚱᚱ","quién","h v e r r","","hver"],
+["mæla","ᛘᛅᛚᛆ","hablar","m èè l a","","mèèla"]],
+"f":[
+["heiti","ᚼᛂᛁᛐᛁ","me llamo","","","héiti"],
+["Ásgerðr","ᛆᛋᚵᛂᚱᚦᚱ","Ásgerd (nombre de mujer)","","","áasguerdhr"],
+["góðr","ᚵᚮᚦᚱ","buen","","","goodhr"],
+["spurði","ᛋᛔᚢᚱᚦᛁ","preguntó","","","spúrdhi"]],
+"p":[
+["Ek heiti Ásgerðr","ᛂᚴ ᚼᛂᛁᛐᛁ ᛆᛋᚵᛂᚱᚦᚱ","Me llamo Ásgerðr",[],"ek héiti áasguerdhr"],
+["Góðr vinr","ᚵᚮᚦᚱ ᚢᛁᚿᚱ","Buen amigo",[],"goodhr vinr"],
+["Hon spurði hann","ᚼᚮᚿ ᛋᛔᚢᚱᚦᛁ ᚼᛆᚿᚿ","Ella le preguntó",[],"hon spúrdhi hann"]],
+"g":["La lengua danesa","Los propios nórdicos llamaban a su idioma dǫnsk tunga, lengua danesa, aunque fueran noruegos o islandeses. También norrœnt mál, habla del norte. Me llamo es ek heiti.",[0]]},
+
+{"n":"La familia",
+"w":[
+["faðir","ᚠᛆᚦᛁᚱ","padre","f a dh i r","","fádhir"],
+["móðir","ᛘᚮᚦᛁᚱ","madre","m oo dh i r","","móodhir"],
+["bróðir","ᛒᚱᚮᚦᛁᚱ","hermano","b r oo dh i r","","bróodhir"],
+["systir","ᛋᛦᛋᛐᛁᚱ","hermana","s ü s t i r","","sǘstir"],
+["sonr","ᛋᚮᚿᚱ","hijo","s o n r","También son.","sonr"],
+["dóttir","ᛑᚮᛐᛐᛁᚱ","hija","d oo t t i r","","dóottir"]],
+"f":[
+["Óðins","ᚮᚦᛁᚿᛋ","de Odín","","","óodhins"],
+["Baldr","ᛒᛆᛚᛑᚱ","Balder","","","baldr"],
+["hefndi","ᚼᛂᚠᚿᛑᛁ","vengó/se vengó","","","hévndi"],
+["fǫður","ᚠᚮᚦᚢᚱ","a su padre","","","fòdhur"],
+["síns","ᛋᛁᚿᛋ","su/suyo","","","siins"]],
+"p":[
+["Sonr Óðins er Baldr","ᛋᚮᚿᚱ ᚮᚦᛁᚿᛋ ᛂᚱ ᛒᛆᛚᛑᚱ","Balder es hijo de Odín",[],"sonr óodhins er baldr"],
+["Hann hefndi fǫður síns","ᚼᛆᚿᚿ ᚼᛂᚠᚿᛑᛁ ᚠᚮᚦᚢᚱ ᛋᛁᚿᛋ","Vengó a su padre",[],"hann hévndi fòdhur siins"]],
+"g":["Hijo de, hija de","No había apellidos: se decía de quién eras hijo. Óðins sonr, hijo de Odín; Njarðar dóttir, hija de Njörd. En Islandia sigue siendo así. Y una muestra de los casos: faðir es el padre; fǫður, al padre.",[0,1]]},
+
+{"n":"Personas",
+"w":[
+["maðr","ᛘᛆᚦᚱ","hombre/persona","m a dh r","En plural, menn.","madhr"],
+["kona","ᚴᚮᚿᛆ","mujer","k o n a","","kóna"],
+["barn","ᛒᛆᚱᚿ","niño","b a r n","En plural, bǫrn.","barn"],
+["mær","ᛘᛅᚱ","muchacha","m èè r","","mèèr"],
+["konungr","ᚴᚮᚿᚢᚿᚵᚱ","rey","k o n u n g r","","kónungr"],
+["bóndi","ᛒᚮᚿᛑᛁ","granjero","b oo n d i","","bóondi"]],
+"f":[
+["hve","ᚼᚢᛂ","cómo de","","","hve"],
+["gamall","ᚵᛆᛘᛆᛚᛚ","viejo","","","gámal"],
+["manns","ᛘᛆᚿᚿᛋ","del hombre","","","manns"],
+["gaman","ᚵᛆᛘᛆᚿ","alegría","","","gáman"],
+["Íslenzkr","ᛁᛋᛚᛂᚿᛋᚴᚱ","islandés","","","íislentskr"]],
+"p":[
+["Hve gamall maðr ertu?","ᚼᚢᛂ ᚵᛆᛘᛆᛚᛚ ᛘᛆᚦᚱ ᛂᚱᛐᚢ","¿Cómo de viejo eres?",[],"hve gámal madhr értu"],
+["Maðr er manns gaman","ᛘᛆᚦᚱ ᛂᚱ ᛘᛆᚿᚿᛋ ᚵᛆᛘᛆᚿ","El hombre es la alegría del hombre",[],"madhr er manns gáman"],
+["Ek em Íslenzkr maðr","ᛂᚴ ᛂᛘ ᛁᛋᛚᛂᚿᛋᚴᚱ ᛘᛆᚦᚱ","Soy islandés",[],"ek em íislentskr madhr"]],
+"g":["La runa del hombre","La runa ᛘ se llamaba maðr, hombre, y a veces los escribas la dibujaban sola en un libro para no escribir la palabra entera. Maðr er manns gaman es un verso del Hávamál, los consejos de Odín.",[1]]},
+
+{"n":"Comer",
+"w":[
+["matr","ᛘᛆᛐᚱ","comida","m a t r","","matr"],
+["brauð","ᛒᚱᛆᚢᚦ","pan","b r a u dh","","braudh"],
+["fiskr","ᚠᛁᛋᚴᚱ","pez/pescado","f i s k r","","fiskr"],
+["slátr","ᛋᛚᛆᛐᚱ","carne","s l aa t r","","slaatr"],
+["korn","ᚴᚮᚱᚿ","grano","k o r n","","korn"],
+["epli","ᛂᛔᛚᛁ","manzana","e p l i","","épli"]],
+"f":[
+["nam","ᚿᛆᛘ","empezó a","","","nam"],
+["eta","ᛂᛐᛆ","comer","","","éta"],
+["mat","ᛘᛆᛐ","comida (complemento directo)","","","mat"],
+["drykk","ᛑᚱᛦᚴᚴ","bebida (complemento directo)","","","drükk"]],
+"p":[
+["Hann nam eta","ᚼᛆᚿᚿ ᚿᛆᛘ ᛂᛐᛆ","Empezó a comer",[],"hann nam éta"],
+["Mat ok drykk","ᛘᛆᛐ ᚮᚴ ᛑᚱᛦᚴᚴ","Comida y bebida",[],"mat ok drükk"]],
+"g":["Thor vestido de novia","Mat y drykk son matr y drykkr cuando reciben la acción: pierden la -r. En el poema Þrymskviða, un gigante le ha robado el martillo a Thor y pide a cambio casarse con Freyja. Thor se presenta a la boda disfrazado de novia y se come él solo un buey y ocho salmones.",[]]},
+
+{"n":"Beber",
+"w":[
+["ǫl","ᚮᛚ","cerveza","ò l","","òl"],
+["mjǫðr","ᛘᛁᚮᚦᚱ","hidromiel","m y ò dh r","Vino de miel.","myòdhr"],
+["vatn","ᚢᛆᛐᚿ","agua","v a t n","","vatn"],
+["vín","ᚢᛁᚿ","vino","v ii n","","viin"],
+["horn","ᚼᚮᚱᚿ","cuerno","h o r n","Sirve para beber y para tocarlo.","horn"],
+["drykkr","ᛑᚱᛦᚴᚴᚱ","bebida/trago","d r ü k k r","","drükkr"]],
+"f":[
+["lítr","ᛚᛁᛐᚱ","mira","","","liitr"],
+["á","ᛆ","en/a","","","aa"],
+["hornit","ᚼᚮᚱᚿᛁᛐ","el cuerno","","","hórnit"],
+["annarr","ᛆᚿᚿᛆᚱᚱ","otro","","","ánnar"],
+["endir","ᛂᚿᛑᛁᚱ","extremo","","","éndir"],
+["hornsins","ᚼᚮᚱᚿᛋᛁᚿᛋ","del cuerno","","","hórnsins"]],
+"p":[
+["Þórr lítr á hornit","ᚦᚮᚱᚱ ᛚᛁᛐᚱ ᛆ ᚼᚮᚱᚿᛁᛐ","Thor mira el cuerno",[],"thoor liitr aa hórnit"],
+["Annarr endir hornsins","ᛆᚿᚿᛆᚱᚱ ᛂᚿᛑᛁᚱ ᚼᚮᚱᚿᛋᛁᚿᛋ","El otro extremo del cuerno",[],"ánnar éndir hórnsins"]],
+"g":["El artículo va detrás","El, la, los no van delante, sino pegados al final: horn, cuerno; hornit, el cuerno. Hestr, caballo; hestrinn, el caballo. Kona, mujer; konan, la mujer. Un cuerno se dice horn, sin nada.",[0,1]]},
+
+{"n":"La casa",
+"w":[
+["hús","ᚼᚢᛋ","casa","h uu s","","huus"],
+["dyrr","ᛑᛦᚱᚱ","puerta","d ü r r","Se usa en plural.","dür"],
+["eldr","ᛂᛚᛑᚱ","fuego","e l d r","","eldr"],
+["borð","ᛒᚮᚱᚦ","mesa","b o r dh","También la borda de un barco.","bordh"],
+["bekkr","ᛒᛂᚴᚴᚱ","banco","b e k k r","","bekkr"],
+["rekkja","ᚱᛂᚴᚴᛁᛆ","cama","r e k k y a","","rékkya"]],
+"f":[
+["suðr","ᛋᚢᚦᚱ","al sur","","","sudhr"],
+["horfðu","ᚼᚮᚱᚠᚦᚢ","miraban","","","hórvdhu"],
+["skalf","ᛋᚴᛆᛚᚠ","tembló","","","skalv"],
+["húsit","ᚼᚢᛋᛁᛐ","la casa","","","húusit"]],
+"p":[
+["Suðr horfðu dyrr","ᛋᚢᚦᚱ ᚼᚮᚱᚠᚦᚢ ᛑᛦᚱᚱ","La puerta miraba al sur",[],"sudhr hórvdhu dür"],
+["Ok skalf húsit","ᚮᚴ ᛋᚴᛆᛚᚠ ᚼᚢᛋᛁᛐ","Y tembló la casa",[],"ok skalv húusit"]],
+"g":["El verbo, segundo","El verbo va casi siempre en segundo lugar, y lo primero puede ser cualquier cosa: suðr horfðu dyrr, al sur miraba la puerta. Al contar una historia, a menudo el verbo abre la frase. Dyrr, puerta, va siempre en plural: por eso el verbo es «miraban».",[0]]},
+
+{"n":"Animales",
+"w":[
+["hundr","ᚼᚢᚿᛑᚱ","perro","h u n d r","","hundr"],
+["kǫttr","ᚴᚮᛐᛐᚱ","gato","k ò t t r","","kòttr"],
+["hestr","ᚼᛂᛋᛐᚱ","caballo","h e s t r","","hestr"],
+["kýr","ᚴᛦᚱ","vaca","k üü r","","küür"],
+["úlfr","ᚢᛚᚠᚱ","lobo","uu l v r","","uulvr"],
+["hrafn","ᚼᚱᛆᚠᚿ","cuervo","h r a v n","","hravn"]],
+"f":[
+["kǫttrinn","ᚴᚮᛐᛐᚱᛁᚿᚿ","el gato","","","kòttrinn"],
+["heldr","ᚼᛂᛚᛑᚱ","bastante","","","heldr"],
+["mikill","ᛘᛁᚴᛁᛚᛚ","grande","","","míkil"],
+["Sleipnir","ᛋᛚᛂᛁᛔᚿᛁᚱ","Sleipnir","","","sléipnir"]],
+"p":[
+["Kǫttrinn er heldr mikill","ᚴᚮᛐᛐᚱᛁᚿᚿ ᛂᚱ ᚼᛂᛚᛑᚱ ᛘᛁᚴᛁᛚᛚ","El gato es bastante grande",[],"kòttrinn er heldr míkil"],
+["Sleipnir, hestr Óðins","ᛋᛚᛂᛁᛔᚿᛁᚱ ᚼᛂᛋᛐᚱ ᚮᚦᛁᚿᛋ","Sleipnir, el caballo de Odín",[],"sléipnir hestr óodhins"]],
+"g":["Los cuervos de Odín","Huginn, pensamiento, y Muninn, memoria, salen cada mañana a volar por el mundo y vuelven a contarle a Odín lo que han visto. El cuervo iba en los estandartes de algunos jefes vikingos: por eso está en la bandera de este curso.",[]]},
+
+{"n":"Cómo son las cosas",
+"w":[
+["mikill","ᛘᛁᚴᛁᛚᛚ","grande","m i k i l l","","míkil"],
+["lítill","ᛚᛁᛐᛁᛚᛚ","pequeño","l ii t i l l","","líitil"],
+["ungr","ᚢᚿᚵᚱ","joven","u n g r","","ungr"],
+["gamall","ᚵᛆᛘᛆᛚᛚ","viejo","g a m a l l","","gámal"],
+["fagr","ᚠᛆᚵᚱ","bonito","f a g r","","fagr"],
+["illr","ᛁᛚᛚᚱ","malo","i l l r","","ilr"]],
+"f":[
+["hárr","ᚼᛆᚱᚱ","canoso","","","haar"],
+["áin","ᛆᛁᚿ","el río","","","aain"],
+["var","ᚢᛆᚱ","era/estaba","","","var"],
+["mikil","ᛘᛁᚴᛁᛚ","grande (femenino)","","","míkil"]],
+"p":[
+["Gamall ok hárr","ᚵᛆᛘᛆᛚᛚ ᚮᚴ ᚼᛆᚱᚱ","Viejo y canoso",[],"gámal ok haar"],
+["Áin var mikil","ᛆᛁᚿ ᚢᛆᚱ ᛘᛁᚴᛁᛚ","El río era grande",[],"aain var míkil"]],
+"g":["Tres géneros","Hay masculino, femenino y neutro: mikill, grande para un hombre; mikil, para el río, que es femenino; mikit, para el barco, que es neutro.",[1]]},
+
+{"n":"Los colores",
+"w":[
+["hvítr","ᚼᚢᛁᛐᚱ","blanco","h v ii t r","","hviitr"],
+["svartr","ᛋᚢᛆᚱᛐᚱ","negro","s v a r t r","","svartr"],
+["rauðr","ᚱᛆᚢᚦᚱ","rojo","r a u dh r","","raudhr"],
+["blár","ᛒᛚᛆᚱ","azul","b l aa r","También un negro azulado, como el del cuervo.","blaar"],
+["grœnn","ᚵᚱᚯᚿᚿ","verde","g r öö n n","","gröönn"],
+["grár","ᚵᚱᛆᚱ","gris","g r aa r","","graar"]],
+"f":[
+["hinn","ᚼᛁᚿᚿ","el","","","hinn"],
+["rauði","ᚱᛆᚢᚦᛁ","rojo (con «el»)","","","ráudhi"],
+["deilir","ᛑᛂᛁᛚᛁᚱ","distingue","","","déilir"],
+["litr","ᛚᛁᛐᚱ","el color","","","litr"],
+["kosti","ᚴᚮᛋᛐᛁ","las calidades","","","kósti"]],
+"p":[
+["Úlfr hinn rauði","ᚢᛚᚠᚱ ᚼᛁᚿᚿ ᚱᛆᚢᚦᛁ","Ulf (Lobo) el Rojo",[],"uulvr hinn ráudhi"],
+["Eigi deilir litr kosti","ᛂᛁᚵᛁ ᛑᛂᛁᛚᛁᚱ ᛚᛁᛐᚱ ᚴᚮᛋᛐᛁ","El color no distingue las calidades",[],"éigui déilir litr kósti"]],
+"g":["Yggdrasil","Lo que está siempre verde es Yggdrasil, el fresno que sostiene los nueve mundos. Junto a él, en el pozo de Urd, tres mujeres deciden el destino. El verso es de la Vǫluspá, la visión de la adivina.",[]]},
+
+{"n":"Números del 1 al 5",
+"w":[
+["einn","ᛂᛁᚿᚿ","uno/un","e i n n","","einn"],
+["tveir","ᛐᚢᛂᛁᚱ","dos","t v e i r","","tveir"],
+["þrír","ᚦᚱᛁᚱ","tres","th r ii r","","thriir"],
+["fjórir","ᚠᛁᚮᚱᛁᚱ","cuatro","f y oo r i r","","fyóorir"],
+["fimm","ᚠᛁᛘᛘ","cinco","f i m m","","fimm"]],
+"f":[
+["á","ᛆ","tiene","","","aa"],
+["hafra","ᚼᛆᚠᚱᛆ","machos cabríos","","","hávra"],
+["tvá","ᛐᚢᛆ","dos (complemento directo)","","","tvaa"],
+["feðgar","ᚠᛂᚦᚵᛆᚱ","padre e hijo","","","fédhgar"]],
+"p":[
+["Þórr á hafra tvá","ᚦᚮᚱᚱ ᛆ ᚼᛆᚠᚱᛆ ᛐᚢᛆ","Thor tiene dos machos cabríos",[],"thoor aa hávra tvaa"],
+["Feðgar tveir","ᚠᛂᚦᚵᛆᚱ ᛐᚢᛂᛁᚱ","Padre e hijo",[],"fédhgar tveir"]],
+"g":["Los tesoros de Thor","Son el martillo Mjǫllnir, un cinturón que le dobla la fuerza y unos guantes de hierro. Los números del uno al cuatro cambian según con quién van: tveir, tvær, tvau; þrír, þrjár, þrjú.",[0]]},
+
+{"n":"Números del 6 al 10",
+"w":[
+["sex","ᛋᛂᚴᛋ","seis","s e ks","","seks"],
+["sjau","ᛋᛁᛆᚢ","siete","s y a u","","syau"],
+["átta","ᛆᛐᛐᛆ","ocho","aa t t a","","áatta"],
+["níu","ᚿᛁᚢ","nueve","n ii u","","niiu"],
+["tíu","ᛐᛁᚢ","diez","t ii u","","tiiu"],
+["stund","ᛋᛐᚢᚿᛑ","hora/rato","s t u n d","","stund"]],
+"f":[
+["hafði","ᚼᛆᚠᚦᛁ","tenía/llevaba","","","hávdhi"],
+["skip","ᛋᚴᛁᛔ","barco","","","skip"],
+["reið","ᚱᛂᛁᚦ","cabalgó","","","reidh"],
+["nætr","ᚿᛅᛐᚱ","noches","","","nèètr"]],
+"p":[
+["Ok hafði tíu skip","ᚮᚴ ᚼᛆᚠᚦᛁ ᛐᛁᚢ ᛋᚴᛁᛔ","Y tenía diez barcos",[],"ok hávdhi tiiu skip"],
+["Hann reið níu nætr","ᚼᛆᚿᚿ ᚱᛂᛁᚦ ᚿᛁᚢ ᚿᛅᛐᚱ","Cabalgó nueve noches",[],"hann reidh niiu nèètr"]],
+"g":["El nueve","El nueve es el número sagrado: hay nueve mundos, y Odín colgó nueve noches del árbol para aprender las runas. En la segunda frase, Hermóðr cabalga nueve noches hasta el reino de los muertos para pedir que devuelvan a Balder.",[1]]},
+
+{"n":"Sitios",
+"w":[
+["borg","ᛒᚮᚱᚵ","fortaleza","b o r g","","borg"],
+["hǫll","ᚼᚮᛚᛚ","salón","h ò l l","Valhǫll es el salón de los caídos.","hòl"],
+["heimr","ᚼᛂᛁᛘᚱ","mundo","h e i m r","","heimr"],
+["garðr","ᚵᛆᚱᚦᚱ","corral","g a r dh r","También cercado o recinto.","gardhr"],
+["hér","ᚼᛂᚱ","aquí","h ee r","","heer"],
+["þar","ᚦᛆᚱ","allí","th a r","","thar"]],
+"f":[
+["hans","ᚼᛆᚿᛋ","su (de él)","","","hans"],
+["heitir","ᚼᛂᛁᛐᛁᚱ","se llama","","","héitir"],
+["Bilskírnir","ᛒᛁᛚᛋᚴᛁᚱᚿᛁᚱ","el salón de Thor","","","bílskiirnir"],
+["bíð","ᛒᛁᚦ","espera","","","biidh"],
+["mín","ᛘᛁᚿ","a mí","","","miin"]],
+"p":[
+["Hǫll hans heitir Bilskírnir","ᚼᚮᛚᛚ ᚼᛆᚿᛋ ᚼᛂᛁᛐᛁᚱ ᛒᛁᛚᛋᚴᛁᚱᚿᛁᚱ","Su salón se llama Bilskírnir",[],"hòl hans héitir bílskiirnir"],
+["Bíð þú mín hér","ᛒᛁᚦ ᚦᚢ ᛘᛁᚿ ᚼᛂᚱ","Espérame aquí",[],"biidh thuu miin heer"]],
+"g":["Garðr","Con garðr se hacían muchos nombres: Ásgarðr, el recinto de los dioses; Miðgarðr, el de en medio, donde vivimos los humanos; Miklagarðr, la gran ciudad, que era Constantinopla.",[0]]},
+
+{"n":"La naturaleza",
+"w":[
+["fjall","ᚠᛁᛆᛚᛚ","montaña","f y a l l","","fyal"],
+["sær","ᛋᛅᚱ","mar","s èè r","También sjór.","sèèr"],
+["á","ᛆ","río","aa","","aa"],
+["tré","ᛐᚱᛂ","árbol","t r ee","También madera.","tree"],
+["skógr","ᛋᚴᚮᚵᚱ","bosque","s k oo g r","","skoogr"],
+["steinn","ᛋᛐᛂᛁᚿᚿ","piedra","s t e i n n","","steinn"]],
+"f":[
+["fellr","ᚠᛂᛚᛚᚱ","cae","","","felr"],
+["vara","ᚢᛆᚱᛆ","no había","","","vára"],
+["sandr","ᛋᛆᚿᛑᚱ","arena","","","sandr"],
+["né","ᚿᛂ","ni","","","nee"]],
+"p":[
+["Eigi fellr tré","ᛂᛁᚵᛁ ᚠᛂᛚᛚᚱ ᛐᚱᛂ","No cae el árbol",[],"éigui felr tree"],
+["Vara sandr né sær","ᚢᛆᚱᛆ ᛋᛆᚿᛑᚱ ᚿᛂ ᛋᛅᚱ","No había arena ni mar",[],"vára sandr nee sèèr"]],
+"g":["Al principio","Vara sandr né sær: así empieza el mundo en la Vǫluspá, cuando no había nada, ni arena, ni mar. La -a de vara es otra forma de decir no: var, había; vara, no había.",[1]]},
+
+{"n":"Qué tiempo hace",
+"w":[
+["sól","ᛋᚮᛚ","sol","s oo l","","sool"],
+["regn","ᚱᛂᚵᚿ","lluvia","r e g n","","regn"],
+["snjór","ᛋᚿᛁᚮᚱ","nieve","s n y oo r","También snær.","snyoor"],
+["vindr","ᚢᛁᚿᛑᚱ","viento","v i n d r","","vindr"],
+["íss","ᛁᛋᛋ","hielo","ii s s","","iiss"],
+["kaldr","ᚴᛆᛚᛑᚱ","frío","k a l d r","","kaldr"]],
+"f":[
+["hagall","ᚼᛆᚵᛆᛚᛚ","granizo","","","hágal"],
+["kaldastr","ᚴᛆᛚᛑᛆᛋᛐᚱ","el más frío","","","káldastr"],
+["korna","ᚴᚮᚱᚿᛆ","de los granos","","","kórna"],
+["af","ᛆᚠ","de/por","","","av"],
+["kulda","ᚴᚢᛚᛑᛆ","el frío","","","kúlda"]],
+"p":[
+["Hagall er kaldastr korna","ᚼᛆᚵᛆᛚᛚ ᛂᚱ ᚴᛆᛚᛑᛆᛋᛐᚱ ᚴᚮᚱᚿᛆ","El granizo es el más frío de los granos",[],"hágal er káldastr kórna"],
+["Hann var dauðr mjǫk af kulda","ᚼᛆᚿᚿ ᚢᛆᚱ ᛑᛆᚢᚦᚱ ᛘᛁᚮᚴ ᛆᚠ ᚴᚢᛚᛑᛆ","Estaba muy muerto de frío",[],"hann var daudhr myòk av kúlda"]],
+"g":["Los poemas de las runas","Para recordar las runas se recitaban versos. Hagall er kaldastr korna es el de la runa ᚼ, que se llama hagall, granizo. En la sección del alfabeto tienes el nombre de cada una.",[0]]},
+
+{"n":"Lo que tengo",
+"w":[
+["gull","ᚵᚢᛚᛚ","oro","g u l l","","gul"],
+["silfr","ᛋᛁᛚᚠᚱ","plata","s i l v r","","silvr"],
+["fé","ᚠᛂ","ganado/dinero","f ee","La riqueza se medía en ganado.","fee"],
+["sverð","ᛋᚢᛂᚱᚦ","espada","s v e r dh","","sverdh"],
+["bók","ᛒᚮᚴ","libro","b oo k","","book"],
+["hringr","ᚼᚱᛁᚿᚵᚱ","anillo","h r i n g r","","hringr"]],
+"f":[
+["deyr","ᛑᛂᛦᚱ","muere","","","döir"],
+["deyja","ᛑᛂᛦᛁᛆ","mueren","","","döiya"],
+["frændr","ᚠᚱᛅᚿᛑᚱ","los parientes","","","frèèndr"],
+["saknar","ᛋᛆᚴᚿᛆᚱ","echa de menos","","","sáknar"],
+["hringsins","ᚼᚱᛁᚿᚵᛋᛁᚿᛋ","del anillo","","","hríngsins"]],
+"p":[
+["Deyr fé, deyja frændr","ᛑᛂᛦᚱ ᚠᛂ ᛑᛂᛦᛁᛆ ᚠᚱᛅᚿᛑᚱ","Muere el ganado, mueren los parientes",[],"döir fee döiya frèèndr"],
+["Saknar hann hringsins","ᛋᛆᚴᚿᛆᚱ ᚼᛆᚿᚿ ᚼᚱᛁᚿᚵᛋᛁᚿᛋ","Echa de menos el anillo",[],"sáknar hann hríngsins"]],
+"g":["Deyr fé","Son los versos más famosos del Hávamál. Todo muere, dicen, menos una cosa: la fama que uno deja. La encontrarás en la última lección.",[0]]},
+
+{"n":"Ayer, hoy, mañana",
+"w":[
+["í dag","ᛁ ᛑᛆᚵ","hoy","","","ii dag"],
+["í gær","ᛁ ᚵᛅᚱ","ayer","","También mañana, en algún texto.","ii guèèr"],
+["á morgun","ᛆ ᛘᚮᚱᚵᚢᚿ","mañana (el día siguiente)/mañana","","","aa mórgun"],
+["morginn","ᛘᚮᚱᚵᛁᚿᚿ","mañana (parte del día)/mañana","m o r g i n n","","mórguinn"],
+["nú","ᚿᚢ","ahora","n uu","","nuu"],
+["aldri","ᛆᛚᛑᚱᛁ","nunca","a l d r i","","áldri"]],
+"f":[
+["hefi","ᚼᛂᚠᛁ","he","","","hévi"],
+["flýit","ᚠᛚᛦᛁᛐ","huido","","","flüüit"],
+["lýkr","ᛚᛦᚴᚱ","termina","","","lüükr"],
+["sǫgunni","ᛋᚮᚵᚢᚿᚿᛁ","la historia","","","sògunni"]],
+"p":[
+["Ek hefi aldri flýit","ᛂᚴ ᚼᛂᚠᛁ ᛆᛚᛑᚱᛁ ᚠᛚᛦᛁᛐ","Nunca he huido",[],"ek hévi áldri flüüit"],
+["Lýkr þar nú sǫgunni","ᛚᛦᚴᚱ ᚦᛆᚱ ᚿᚢ ᛋᚮᚵᚢᚿᚿᛁ","Termina allí ahora la historia",[],"lüükr thar nuu sògunni"]],
+"g":["Saga","Sǫgunni viene de saga, que quiere decir lo que se cuenta: es de la misma familia que segja, decir. Lýkr þar nú sǫgunni es una forma clásica de cerrar una. La primera la dice el rey Ólaf Tryggvason en su última batalla.",[0,1]]},
+
+{"n":"No entiendo",
+"w":[
+["vita","ᚢᛁᛐᛆ","saber","v i t a","","víta"],
+["skilja","ᛋᚴᛁᛚᛁᛆ","entender","s k i l y a","","skílya"],
+["spyrja","ᛋᛔᛦᚱᛁᛆ","preguntar","s p ü r y a","","spǘrya"],
+["hví","ᚼᚢᛁ","por qué","h v ii","","hvii"],
+["sannr","ᛋᛆᚿᚿᚱ","verdadero","s a n n r","","sannr"],
+["orð","ᚮᚱᚦ","palabra","o r dh","","ordh"]],
+"f":[
+["veitat","ᚢᛂᛁᛐᛆᛐ","no sabe","","","véitat"],
+["mik","ᛘᛁᚴ","me/a mí","","","mik"],
+["fýsir","ᚠᛦᛋᛁᚱ","apetece","","","fǘüsir"],
+["at","ᛆᛐ","a/de","","","at"]],
+"p":[
+["Hann veitat","ᚼᛆᚿᚿ ᚢᛂᛁᛐᛆᛐ","Él no lo sabe",[],"hann véitat"],
+["Mik fýsir at spyrja","ᛘᛁᚴ ᚠᛦᛋᛁᚱ ᛆᛐ ᛋᛔᛦᚱᛁᛆ","Me apetece preguntar",[],"mik fǘüsir at spǘrya"]],
+"g":["Veitat","Al verbo se le podía pegar -at o -a para decir no: hann veit, él sabe; hann veitat, él no sabe. Mik fýsir es «me apetece»: quien tiene las ganas no hace la acción, le llega, como en español.",[0]]},
+
+{"n":"Comprar y regalar",
+"w":[
+["kaupa","ᚴᛆᚢᛔᛆ","comprar","k a u p a","","káupa"],
+["selja","ᛋᛂᛚᛁᛆ","vender","s e l y a","","sélya"],
+["gjǫf","ᚵᛁᚮᚠ","regalo","g y ò v","","gyòv"],
+["penningr","ᛔᛂᚿᚿᛁᚿᚵᚱ","moneda","p e n n i n g r","","pénningr"],
+["hjálp","ᚼᛁᛆᛚᛔ","ayuda","h y aa l p","","hyaalp"],
+["læknir","ᛚᛅᚴᚿᛁᚱ","médico","l èè k n i r","","lèèknir"]],
+"f":[
+["gjalda","ᚵᛁᛆᛚᛑᛆ","pagar","","","gyálda"],
+["við","ᚢᛁᚦ","con/por","","","vidh"],
+["vil","ᚢᛁᛚ","quiero","","","vil"],
+["þér","ᚦᛂᚱ","a ti","","","theer"],
+["gefa","ᚵᛂᚠᛆ","regalar/dar","","","guéva"]],
+"p":[
+["Gjalda gjǫf við gjǫf","ᚵᛁᛆᛚᛑᛆ ᚵᛁᚮᚠ ᚢᛁᚦ ᚵᛁᚮᚠ","Pagar regalo con regalo",[],"gyálda gyòv vidh gyòv"],
+["Vil ek þér gefa","ᚢᛁᛚ ᛂᚴ ᚦᛂᚱ ᚵᛂᚠᛆ","Yo quiero regalarte a ti",[],"vil ek theer guéva"]],
+"g":["La historia de Auðun","Auðun es un islandés pobre que gasta cuanto tiene en un oso blanco para regalárselo al rey de Dinamarca. El rey de Noruega quiere comprárselo y él se niega. Regalar obligaba a corresponder: por eso el rey danés le da un barco.",[1]]},
+
+{"n":"De lunes a viernes",
+"w":[
+["vika","ᚢᛁᚴᛆ","semana","v i k a","","víka"],
+["mánadagr","ᛘᛆᚿᛆᛑᛆᚵᚱ","lunes","m aa n a d a g r","","máanadagr"],
+["týsdagr","ᛐᛦᛋᛑᛆᚵᚱ","martes","t üü s d a g r","","tǘüsdagr"],
+["óðinsdagr","ᚮᚦᛁᚿᛋᛑᛆᚵᚱ","miércoles","oo dh i n s d a g r","","óodhinsdagr"],
+["þórsdagr","ᚦᚮᚱᛋᛑᛆᚵᚱ","jueves","th oo r s d a g r","","thóorsdagr"],
+["frjádagr","ᚠᚱᛁᛆᛑᛆᚵᚱ","viernes","f r y aa d a g r","","fryáadagr"]],
+"f":[
+["Týr","ᛐᛦᚱ","Tyr","","","tüür"],
+["einhendr","ᛂᛁᚿᚼᛂᚿᛑᚱ","manco","","","éinhendr"],
+["ása","ᛆᛋᛆ","de los Ases","","","áasa"],
+["annan","ᛆᚿᚿᛆᚿ","otro (complemento directo)","","","ánnan"],
+["hvern","ᚼᚢᛂᚱᚿ","cada","","","hvern"]],
+"p":[
+["Týr er einhendr ása","ᛐᛦᚱ ᛂᚱ ᛂᛁᚿᚼᛂᚿᛑᚱ ᛆᛋᛆ","Tyr es el manco de los Ases",[],"tüür er éinhendr áasa"],
+["Annan hvern dag","ᛆᚿᚿᛆᚿ ᚼᚢᛂᚱᚿ ᛑᛆᚵ","Cada otro día",[],"ánnan hvern dag"]],
+"g":["Los días de los dioses","Mánadagr es el día de la luna; týsdagr, el de Tyr; óðinsdagr, el de Odín; þórsdagr, el de Thor, y frjádagr, el de Frigg. En inglés siguen ahí: Tuesday, Wednesday, Thursday, Friday.",[0]]},
+
+{"n":"Fiestas",
+"w":[
+["laugardagr","ᛚᛆᚢᚵᛆᚱᛑᛆᚵᚱ","sábado","l a u g a r d a g r","El día del baño.","láugardagr"],
+["sunnudagr","ᛋᚢᚿᚿᚢᛑᛆᚵᚱ","domingo","s u n n u d a g r","","súnnudagr"],
+["jól","ᛁᚮᛚ","Navidad","y oo l","Antes, la fiesta pagana del invierno.","yool"],
+["veizla","ᚢᛂᛁᛋᛚᛆ","fiesta","v e i ts l a","Un banquete.","véitsla"],
+["ár","ᛆᚱ","año","aa r","","aar"],
+["brúðlaup","ᛒᚱᚢᚦᛚᛆᚢᛔ","boda","b r uu dh l a u p","","brúudhlaup"]],
+"f":[
+["síðan","ᛋᛁᚦᛆᚿ","desde/después","","","síidhan"],
+["laugardaginn","ᛚᛆᚢᚵᛆᚱᛑᛆᚵᛁᚿᚿ","el sábado","","","láugardaguinn"],
+["þigg","ᚦᛁᚵᚵ","acepta","","","thigg"],
+["Ásum","ᛆᛋᚢᛘ","los Ases","","","áasum"]],
+"p":[
+["Síðan laugardaginn","ᛋᛁᚦᛆᚿ ᛚᛆᚢᚵᛆᚱᛑᛆᚵᛁᚿᚿ","Desde el sábado",[],"síidhan láugardaguinn"],
+["Þigg þú at Ásum ǫl!","ᚦᛁᚵᚵ ᚦᚢ ᛆᛐ ᛆᛋᚢᛘ ᚮᛚ","¡Acepta la cerveza de los Ases!",[],"thigg thuu at áasum òl"]],
+"g":["Laugardagr","Laug es baño: el sábado era el día de lavarse, y los nórdicos tenían fama de hacerlo más a menudo que sus vecinos. Jól pasó a ser la Navidad con el cristianismo, y sigue en los nombres de hoy: jul, jól.",[0]]},
+
+{"n":"La ropa",
+"w":[
+["skyrta","ᛋᚴᛦᚱᛐᛆ","camisa","s k ü r t a","","skǘrta"],
+["brœkr","ᛒᚱᚯᚴᚱ","pantalones","b r öö k r","","bröökr"],
+["kyrtill","ᚴᛦᚱᛐᛁᛚᛚ","túnica","k ü r t i l l","","kǘrtil"],
+["skikkja","ᛋᚴᛁᚴᚴᛁᛆ","capa","s k i k k y a","","skíkkya"],
+["hattr","ᚼᛆᛐᛐᚱ","sombrero","h a t t r","También hǫttr.","hattr"],
+["skór","ᛋᚴᚮᚱ","zapato","s k oo r","","skoor"]],
+"f":[
+["klæddi","ᚴᛚᛅᛑᛑᛁ","vistió","","","klèèddi"],
+["sik","ᛋᛁᚴ","se","","","sik"],
+["rauðan","ᚱᛆᚢᚦᛆᚿ","roja (la túnica)","","","ráudhan"],
+["kyrtil","ᚴᛦᚱᛐᛁᛚ","túnica (complemento directo)","","","kǘrtil"]],
+"p":[
+["Ok klæddi sik","ᚮᚴ ᚴᛚᛅᛑᛑᛁ ᛋᛁᚴ","Y se vistió",[],"ok klèèddi sik"],
+["Hann hafði rauðan kyrtil","ᚼᛆᚿᚿ ᚼᛆᚠᚦᛁ ᚱᛆᚢᚦᛆᚿ ᚴᛦᚱᛐᛁᛚ","Llevaba una túnica roja",[],"hann hávdhi ráudhan kǘrtil"]],
+"g":["La -sk","Klæða es vestir, y con sik, «se», vestirse. Con el tiempo ese sik se pegó al verbo: klæðask, vestirse; gleðjask, alegrarse. Y ojo con los cascos: los vikingos no los llevaban con cuernos, eso es un invento del siglo XIX.",[]]},
+
+{"n":"Verbos de cada día",
+"w":[
+["eta","ᛂᛐᛆ","comer","e t a","","éta"],
+["drekka","ᛑᚱᛂᚴᚴᛆ","beber","d r e k k a","","drékka"],
+["sofa","ᛋᚮᚠᛆ","dormir","s o v a","","sóva"],
+["vinna","ᚢᛁᚿᚿᛆ","trabajar","v i n n a","También ganar.","vínna"],
+["lesa","ᛚᛂᛋᛆ","leer","l e s a","","lésa"],
+["rita","ᚱᛁᛐᛆ","escribir","r i t a","Grabar runas es rísta.","ríta"]],
+"f":[
+["vill","ᚢᛁᛚᛚ","quiere","","","vil"],
+["meira","ᛘᛂᛁᚱᛆ","más","","","méira"],
+["svaf","ᛋᚢᛆᚠ","dormía","","","svav"]],
+"p":[
+["Ok vill eigi drekka meira","ᚮᚴ ᚢᛁᛚᛚ ᛂᛁᚵᛁ ᛑᚱᛂᚴᚴᛆ ᛘᛂᛁᚱᛆ","Y no quiere beber más",[],"ok vil éigui drékka méira"],
+["Hann svaf","ᚼᛆᚿᚿ ᛋᚢᛆᚠ","Dormía",[],"hann svav"],
+["Lesa á bók","ᛚᛂᛋᛆ ᛆ ᛒᚮᚴ","Leer un libro",[],"lésa aa book"]],
+"g":["Cambios de vocal","Muchos verbos cambian la vocal en el pasado: sofa, dormir, svaf, dormía; eta, comer, át, comió; drekka, beber, drakk, bebió. Es lo mismo que el inglés drink, drank.",[1]]},
+
+{"n":"Poder, querer, ir",
+"w":[
+["mega","ᛘᛂᚵᛆ","poder","m e g a","","méga"],
+["vilja","ᚢᛁᛚᛁᛆ","querer","v i l y a","","vílya"],
+["skulu","ᛋᚴᚢᛚᚢ","tener que/deber","s k u l u","","skúlu"],
+["ganga","ᚵᛆᚿᚵᛆ","andar","g a n g a","","gánga"],
+["koma","ᚴᚮᛘᛆ","venir","k o m a","","kóma"],
+["fara","ᚠᛆᚱᛆ","viajar/ir","f a r a","","fára"]],
+"f":[
+["má","ᛘᛆ","puedo","","","maa"],
+["þat","ᚦᛆᛐ","eso","","","that"],
+["villtu","ᚢᛁᛚᛚᛐᚢ","quieres","","","víltu"],
+["þá","ᚦᛆ","entonces","","","thaa"]],
+"p":[
+["Suðr vil ek ganga","ᛋᚢᚦᚱ ᚢᛁᛚ ᛂᚴ ᚵᛆᚿᚵᛆ","Quiero andar al sur",["Ek vil ganga suðr"],"sudhr vil ek gánga"],
+["Eigi má ek þat vita","ᛂᛁᚵᛁ ᛘᛆ ᛂᚴ ᚦᛆᛐ ᚢᛁᛐᛆ","No puedo saber eso",[],"éigui maa ek that víta"],
+["Hvat villtu þá?","ᚼᚢᛆᛐ ᚢᛁᛚᛚᛐᚢ ᚦᛆ","¿Qué quieres, entonces?",[],"hvat víltu thaa"]],
+"g":["Vil, má, skal","Quiero es ek vil; quieres, þú vill, y en pregunta villtu? Puedo es ek má, y debo, ek skal. Auðun quiere ir al sur porque peregrina a Roma, que está a miles de kilómetros.",[0,1,2]]},
+
+{"n":"Lo que ha pasado",
+"w":[
+["gørt","ᚵᚯᚱᛐ","hecho","g ö r t","También gǫrt.","gört"],
+["sét","ᛋᛂᛐ","visto","s ee t","","seet"],
+["sagt","ᛋᛆᚵᛐ","dicho","s a g t","","sagt"],
+["farit","ᚠᛆᚱᛁᛐ","ido","f a r i t","","fárit"],
+["komit","ᚴᚮᛘᛁᛐ","venido","k o m i t","","kómit"],
+["gefit","ᚵᛂᚠᛁᛐ","dado","g e v i t","","guévit"]],
+"f":[
+["ágætliga","ᛆᚵᛅᛐᛚᛁᚵᛆ","magníficamente","","","áaguèètliga"],
+["svá","ᛋᚢᛆ","así","","","svaa"],
+["kvæðum","ᚴᚢᛅᚦᚢᛘ","los poemas","","","kvèèdhum"],
+["mælt","ᛘᛅᛚᛐ","hablado","","","mèèlt"]],
+"p":[
+["Þat var ágætliga gørt","ᚦᛆᛐ ᚢᛆᚱ ᛆᚵᛅᛐᛚᛁᚵᛆ ᚵᚯᚱᛐ","Eso estaba magníficamente hecho",[],"that var áaguèètliga gört"],
+["Svá er sagt í kvæðum","ᛋᚢᛆ ᛂᚱ ᛋᛆᚵᛐ ᛁ ᚴᚢᛅᚦᚢᛘ","Así está dicho en los poemas",[],"svaa er sagt ii kvèèdhum"],
+["Vel var þat mælt","ᚢᛂᛚ ᚢᛆᚱ ᚦᛆᛐ ᛘᛅᛚᛐ","Bien hablado estaba eso",[],"vel var that mèèlt"]],
+"g":["Hefi, hefir","He hecho es ek hefi gørt; has visto, þú hefir sét. Hel es a la vez el reino de los muertos y la diosa que lo gobierna. De ahí viene el inglés hell.",[0]]},
+
+{"n":"Encontrar el camino",
+"w":[
+["norðr","ᚿᚮᚱᚦᚱ","norte","n o r dh r","","nordhr"],
+["suðr","ᛋᚢᚦᚱ","sur","s u dh r","","sudhr"],
+["austr","ᛆᚢᛋᛐᚱ","este","a u s t r","","austr"],
+["vestr","ᚢᛂᛋᛐᚱ","oeste","v e s t r","","vestr"],
+["vegr","ᚢᛂᚵᚱ","camino","v e g r","","vegr"],
+["langr","ᛚᛆᚿᚵᚱ","largo","l a n g r","","langr"]],
+"f":[
+["stefni","ᛋᛐᛂᚠᚿᛁ","id/dirigíos","","","stévni"],
+["en","ᛂᚿ","pero/y","","","en"],
+["niðr","ᚿᛁᚦᚱ","hacia abajo","","","nidhr"],
+["liggr","ᛚᛁᚵᚵᚱ","está/yace","","","liggr"],
+["helvegr","ᚼᛂᛚᚢᛂᚵᚱ","el camino de Hel","","","hélvegr"]],
+"p":[
+["Þá stefni þér í austr","ᚦᛆ ᛋᛐᛂᚠᚿᛁ ᚦᛂᚱ ᛁ ᛆᚢᛋᛐᚱ","Dirigíos entonces al este",[],"thaa stévni theer ii austr"],
+["En niðr ok norðr liggr helvegr","ᛂᚿ ᚿᛁᚦᚱ ᚮᚴ ᚿᚮᚱᚦᚱ ᛚᛁᚵᚵᚱ ᚼᛂᛚᚢᛂᚵᚱ","Hacia abajo y al norte está el camino de Hel",[],"en nidhr ok nordhr liggr hélvegr"]],
+"g":["Norvegr","Norðvegr, el camino del norte, es de donde viene Noruega. Al este estaba Garðaríki, las tierras de los ríos de Rusia; al oeste, Islandia, Groenlandia y Vínland, en América, adonde llegaron hacia el año mil.",[1]]},
+
+{"n":"El barco",
+"w":[
+["skip","ᛋᚴᛁᛔ","barco","s k i p","","skip"],
+["segl","ᛋᛂᚵᛚ","vela","s e g l","","segl"],
+["haf","ᚼᛆᚠ","océano","h a v","","hav"],
+["land","ᛚᛆᚿᛑ","tierra","l a n d","","land"],
+["sigla","ᛋᛁᚵᛚᛆ","navegar","s i g l a","","sígla"],
+["hǫfn","ᚼᚮᚠᚿ","puerto","h ò v n","","hòvn"]],
+"f":[
+["Hringhorni","ᚼᚱᛁᚿᚵᚼᚮᚱᚿᛁ","el barco de Balder","","","hrínghorni"],
+["hét","ᚼᛂᛐ","se llamaba","","","heet"],
+["Baldrs","ᛒᛆᛚᛑᚱᛋ","de Balder","","","baldrs"],
+["þrǫngt","ᚦᚱᚮᚿᚵᛐ","apretado","","","thròngt"],
+["skipinu","ᛋᚴᛁᛔᛁᚿᚢ","el barco (con «en»)","","","skípinu"]],
+"p":[
+["Hringhorni hét skip Baldrs","ᚼᚱᛁᚿᚵᚼᚮᚱᚿᛁ ᚼᛂᛐ ᛋᚴᛁᛔ ᛒᛆᛚᛑᚱᛋ","El barco de Balder se llamaba Hringhorni",["Skip Baldrs hét Hringhorni"],"hrínghorni heet skip baldrs"],
+["Þrǫngt var á skipinu","ᚦᚱᚮᚿᚵᛐ ᚢᛆᚱ ᛆ ᛋᚴᛁᛔᛁᚿᚢ","Estaba apretado en el barco",[],"thròngt var aa skípinu"]],
+"g":["El funeral de Balder","Hringhorni era el barco más grande de todos. En él quemaron los dioses a Balder, con su mujer, su caballo y un anillo de oro. Los nórdicos enterraban o quemaban a sus jefes en barcos: algunos se han conservado, como los de Oseberg y Gokstad.",[0]]},
+
+{"n":"El cuerpo",
+"w":[
+["hǫfuð","ᚼᚮᚠᚢᚦ","cabeza","h ò v u dh","","hòvudh"],
+["auga","ᛆᚢᚵᛆ","ojo","a u g a","","áuga"],
+["munnr","ᛘᚢᚿᚿᚱ","boca","m u n n r","","munnr"],
+["hǫnd","ᚼᚮᚿᛑ","mano","h ò n d","En plural, hendr.","hònd"],
+["fótr","ᚠᚮᛐᚱ","pie/pierna","f oo t r","","footr"],
+["hjarta","ᚼᛁᛆᚱᛐᛆ","corazón","h y a r t a","","hyárta"]],
+"f":[
+["hjǫrr","ᚼᛁᚮᚱᚱ","espada (en los poemas)","","","hyòr"],
+["hneit","ᚼᚿᛂᛁᛐ","tocó","","","hneit"],
+["dofinn","ᛑᚮᚠᛁᚿᚿ","dormido","","","dóvinn"],
+["mér","ᛘᛂᚱ","me (a mí)","","","meer"],
+["minn","ᛘᛁᚿᚿ","mi","","","minn"]],
+"p":[
+["Hjǫrr hneit við hjarta","ᚼᛁᚮᚱᚱ ᚼᚿᛂᛁᛐ ᚢᛁᚦ ᚼᛁᛆᚱᛐᛆ","La espada tocó el corazón",[],"hyòr hneit vidh hyárta"],
+["Dofinn er mér fótr minn","ᛑᚮᚠᛁᚿᚿ ᛂᚱ ᛘᛂᚱ ᚠᚮᛐᚱ ᛘᛁᚿᚿ","Se me ha dormido el pie",[],"dóvinn er meer footr minn"]],
+"g":["Una bellota","El pie dormido es dofinn, entumecido: nada que ver con sofa, dormir. En otra historia, un gigante dormido pregunta si le ha caído una bellota en la cabeza. Lo que le ha caído es un martillazo de Thor, dado con todas sus fuerzas.",[]]},
+
+{"n":"Las estaciones y el cielo",
+"w":[
+["vár","ᚢᛆᚱ","primavera","v aa r","","vaar"],
+["sumar","ᛋᚢᛘᛆᚱ","verano","s u m a r","","súmar"],
+["haust","ᚼᛆᚢᛋᛐ","otoño","h a u s t","","haust"],
+["vetr","ᚢᛂᛐᚱ","invierno","v e t r","Los años se contaban por inviernos.","vetr"],
+["máni","ᛘᛆᚿᛁ","luna","m aa n i","Es masculina.","máani"],
+["stjarna","ᛋᛐᛁᛆᚱᚿᛆ","estrella","s t y a r n a","","styárna"]],
+"f":[
+["veit","ᚢᛂᛁᛐ","sé","","","veit"],
+["at","ᛆᛐ","que/a","","","at"],
+["aldrigi","ᛆᛚᛑᚱᛁᚵᛁ","jamás","","","áldrigui"],
+["hlýtk","ᚼᛚᛦᛐᚴ","me toca","","","hlüütk"],
+["ríða","ᚱᛁᚦᛆ","cabalgar","","","ríidha"]],
+"p":[
+["Ek veit einn, at aldrigi deyr","ᛂᚴ ᚢᛂᛁᛐ ᛂᛁᚿᚿ ᛆᛐ ᛆᛚᛑᚱᛁᚵᛁ ᛑᛂᛦᚱ","Sé de uno que jamás muere",[],"ek veit einn at áldrigui döir"],
+["Í haust hlýtk at ríða","ᛁ ᚼᛆᚢᛋᛐ ᚼᛚᛦᛐᚴ ᛆᛐ ᚱᛁᚦᛆ","En otoño me toca cabalgar",[],"ii haust hlüütk at ríidha"]],
+"g":["La fama","Aquí tienes el final de los versos de deyr fé: lo único que no muere es lo que se dirá de ti. Has llegado al final del A1. Heill sé þú, y far heill.",[0]]}]}

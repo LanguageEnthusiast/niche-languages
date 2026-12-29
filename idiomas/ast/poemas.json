@@ -1,0 +1,65 @@
+{"titulo":"Coplas y poemas",
+"texto":"Asturiano de hace más de un siglo, y hasta de 1639, explicado palabra por palabra. Verás formas antiguas, como non por nun o utru por otru. Puedes empezar cuando quieras: toca cada verso para ver qué dice.",
+
+"poemas":[
+{"a":"Xuan Francisco Fernández Flórez",
+"n":"Yes una xana",
+"d":"Cantares, 1887",
+"c":"Una copla de amor. El que habla ve a su Pepina lavando en la fuente y no la reconoce: le parece una xana, el hada de las fuentes. Dice non donde hoy se escribe nun.",
+"v":[
+["Cao la fonte llavando","cáo la fónte llabándo","Junto a la fuente, lavando",[["cao","cáo","junto a"],["fonte","fónte","fuente"],["llavando","llabándo","lavando"]]],
+["pola mañana,","póla mañána","por la mañana,",[["pola","póla","por la"],["mañana","mañána","mañana"]]],
+["non yes la mio Pepina,","non yes la mio pepína","no eres mi Pepina,",[["yes","yes","eres"],["mio","mio","mi"]]],
+["yes una xana.","yes úna shána","eres una xana.",[["xana","shána","hada de las fuentes"]]]],
+"q":[
+["¿Dónde está la muchacha?","En la fuente","En la cocina","En el monte"],
+["¿Qué le parece al que canta?","Un hada","Una sirena","Una bruja"]]},
+
+{"a":"Xuan Francisco Fernández Flórez",
+"n":"Dende Xixón a Payares",
+"d":"Cantares, 1887",
+"c":"Un paseo por Asturias: de Gijón al puerto de Pajares, de norte a sur, y de Llanes a Castropol, de este a oeste. La segunda copla dice qué es lo mejor de cada sitio, y acaba con un piropo a las de Oviedo.",
+"v":[
+["Dende Xixón a Payares,","dénde shishón a payáres","Desde Gijón a Pajares,",[["dende","dénde","desde"],["Xixón","shishón","Gijón"]]],
+["de Llanes a Castropol,","de llánes a castropól","de Llanes a Castropol,",[]],
+["non hai más que la mio Lina,","non ai más que la mio lína","no hay más que mi Lina,",[["hai","ai","hay"],["más","más","más"]]],
+["aloyera como'l sol.","aloyéra cómol sol","alegre como el sol.",[["aloyera","aloyéra","alegre"],["como'l","cómol","como el"]]],
+["Pa sidre, Villaviciosa;","pa sídre billabiciósa","Para sidra, Villaviciosa;",[["pa","pa","para"],["sidre","sídre","sidra"]]],
+["pa carbones, a Llangreo;","pa carbónes a llangréo","para carbón, a Langreo;",[["carbones","carbónes","carbones"]]],
+["pa perniles, Avilés;","pa perníles abilés","para jamones, Avilés;",[["perniles","perníles","jamones"]]],
+["pa guapes neñes, a Uvieo.","pa guápes néñes a ubiéo","para niñas guapas, a Oviedo.",[["guapes","guápes","guapas"],["neñes","néñes","niñas"]]]],
+"q":[
+["¿Con qué compara a Lina?","Con el sol","Con la luna","Con el mar"],
+["¿Qué se busca en Villaviciosa?","Sidra","Jamones","Carbón"],
+["¿Adónde hay que ir a por jamones?","A Avilés","A Langreo","A Oviedo"]]},
+
+{"a":"Xuan María Acebal",
+"n":"La fonte de Fascura",
+"d":"1887",
+"c":"Acebal nació en Oviedo y vivió de 1815 a 1895. Le llamaban el príncipe de los poetas en bable. Aquí mira una fuente de la sierra del Sueve. El vidrio es el agua, que salta de la peña.",
+"v":[
+["¡Qué suave qu'ella cuerre!","qué suábe quélla cuérre","¡Qué suave corre!",[["suave","suábe","suave"],["cuerre","cuérre","corre"]]],
+["¡Qué llimpia surte l'agua!","qué llímpia súrte lágua","¡Qué limpia brota el agua!",[["llimpia","llímpia","limpia"],["surte","súrte","brota"],["l'agua","lágua","el agua"]]],
+["¡Qué comba fai el vidru","qué cómba fai el bídru","¡Qué curva hace el vidrio",[["comba","cómba","curva"],["fai","fai","hace"],["vidru","bídru","vidrio"]]],
+["que de la peña salta!","que de la péña sálta","que de la peña salta!",[["peña","péña","peña"],["salta","sálta","salta"]]],
+["Y ¡cómo les burbuyes","i cómo les burbúyes","Y ¡cómo las burbujas",[["burbuyes","burbúyes","burbujas"]]],
+["rebullen na fontana!","rebúllen na fontána","bullen en la fuente!",[["rebullen","rebúllen","bullen"],["fontana","fontána","fuente"]]]],
+"q":[
+["¿Qué es el vidrio?","El agua","Una botella","El hielo"],
+["¿De dónde salta?","De la peña","Del tejado","Del árbol"]]},
+
+{"a":"Antón de Marirreguera",
+"n":"Les abeyes",
+"d":"Pleitu ente Uviéu y Mérida, 1639",
+"c":"Es el comienzo del texto literario más antiguo con autor conocido en asturiano. Oviedo y Mérida se disputaban los restos de santa Eulalia. El poeta, un cura de Carreño, dice que la santa es como una abeja que dejó su colmena vieja para buscar otra mejor.",
+"v":[
+["Cuando examen les abeyes","cuándo eshámen les abéyes","Cuando enjambran las abejas",[["examen","eshámen","enjambran"],["abeyes","abéyes","abejas"]]],
+["y posen de flor en flor,","i pósen de flor en flor","y posan de flor en flor,",[["posen","pósen","posan"],["flor","flor","flor"]]],
+["si les escurren, s'espanten,","si les escúrren sespánten","si las echan, se espantan,",[["escurren","escúrren","echan"],["s'espanten","sespánten","se espantan"]]],
+["vanse y non facen llabor,","bánse i non fácen llabór","se van y no hacen labor,",[["vanse","bánse","se van"],["facen","fácen","hacen"],["llabor","llabór","labor"]]],
+["dexando el caxello vieyo","deshándo el cashéllo biéyo","dejando la colmena vieja",[["dexando","deshándo","dejando"],["caxello","cashéllo","colmena"],["vieyo","biéyo","viejo"]]],
+["pa buscar otro meyor.","pa buscár ótro meyór","para buscar otra mejor.",[["buscar","buscár","buscar"],["meyor","meyór","mejor"]]]],
+"q":[
+["¿Qué hacen las abejas si las espantan?","Se van","Pican","Hacen miel"],
+["¿Qué buscan?","Una colmena mejor","Una flor","Agua"],
+["¿Quién es la abeja del poema?","Una santa","Una reina","La madre del poeta"]]}]}

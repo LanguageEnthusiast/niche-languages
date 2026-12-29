@@ -1,0 +1,489 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, presentarte, hablar de tu familia y de tu casa, y decir qué tienes y qué tiempo hace.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","Lo cotidiano","Quedar un día, comprar ropa, decir qué puedes o quieres hacer y contar lo que has hecho.",[22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["bok","bok","hola/adiós","","Entre amigos. Vale al llegar y al irse."],
+["hvala","jvála","gracias","",""],
+["molim","mólim","por favor","","También se responde a «gracias»: de nada."],
+["da","da","sí","",""],
+["ne","ne","no","",""],
+["dobro","dóbro","bien/bueno","",""]],
+"p":[
+["Bok, kako si?","bok káko si","Hola, ¿cómo estás?",[]],
+["Dobro, hvala","dóbro jvála","Bien, gracias",[]],
+["Hvala lijepo","jvála líyepo","Muchas gracias",[]],
+["Kavu, molim","kávu mólim","Un café, por favor",[]]],
+"g":["Cómo leer la pronunciación","Debajo de cada palabra tienes cómo suena, para leerla como en español. La sh es la de show; zh, la j francesa; dy, la j inglesa, y ts se dice de un golpe. La z zumba, como una abeja, y la v se dice con los dientes en el labio. La tilde marca la sílaba fuerte.",[0,2]]},
+
+{"n":"Saludos del día",
+"w":[
+["dobro jutro","dóbro yútro","buenos días","","Hasta media mañana."],
+["dobar dan","dóbar dan","buenas tardes/buenos días/hola","","El saludo de todo el día."],
+["laku noć","láku noch","buenas noches","","Se dice al despedirse, antes de dormir."],
+["doviđenja","dovidyéña","adiós/hasta luego","","Más formal que bok."],
+["kako","káko","cómo","",""],
+["i","i","y/también","",""]],
+"p":[
+["Kako si?","káko si","¿Cómo estás?",[]],
+["Kako lijepo","káko líyepo","Qué bonito",[]],
+["Kako se zove tvoj prijatelj?","káko se zóve tvoy príyately","¿Cómo se llama tu amigo?",[]],
+["Dobro jutro","dóbro yútro","Buenos días",[]]],
+"g":["La j suena y","La j croata nunca es la nuestra: suena como la y de «yo». Jutro se lee «yútro». Para nuestra j está la h: hvala, «jvála». Y lj y nj son una sola letra cada una: ly y ñ.",[1,2]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["ja","ya","yo","",""],
+["ti","ti","tú","",""],
+["on","on","él","",""],
+["ona","óna","ella","",""],
+["mi","mi","nosotros/nosotras","",""],
+["vi","vi","vosotros/vosotras/usted","","También sirve para hablar de usted."]],
+"p":[
+["Ja sam Marija","ya sam máriya","Soy María",[]],
+["Ti si moja majka","ti si móya máyka","Tú eres mi madre",[]],
+["On je mlad","on ye mlad","Él es joven",[]],
+["Tko je ona?","tko ye óna","¿Quién es ella?",[]],
+["Mi smo brat i sestra","mi smo brat i séstra","Somos hermano y hermana",[]]],
+"g":["Soy, eres, es","Ser y estar son el mismo verbo: sam, soy; si, eres; je, es; smo, somos; ste, sois; su, son. Son palabras sin fuerza y nunca abren la frase: van siempre en segundo lugar.",[0,1,2]]},
+
+{"n":"Cómo te sientes",
+"w":[
+["sretan","srétan","feliz/contento","","Ella: sretna."],
+["umoran","úmoran","cansado","","Ella: umorna."],
+["bolestan","bólestan","enfermo","","Ella: bolesna."],
+["tužan","túzhan","triste","","Ella: tužna."],
+["mlad","mlad","joven","","Ella: mlada."],
+["oženjen","ózheñen","casado","","Solo de un hombre. Una mujer es udana."]],
+"p":[
+["Umoran sam","úmoran sam","Estoy cansado",[]],
+["Bolestan sam","bólestan sam","Estoy enfermo",[]],
+["Tom je sretan","tom ye srétan","Tom es feliz",[]],
+["Da, oženjen sam","da ózheñen sam","Sí, estoy casado",[]]],
+"g":["El verbo, en segundo lugar","Como sam no puede ir el primero, y el «yo» casi siempre sobra, la frase empieza por lo importante: umoran sam, «cansado estoy».",[0,1]]},
+
+{"n":"Nombre y lengua",
+"w":[
+["ime","íme","nombre","",""],
+["jezik","yézik","lengua/idioma","",""],
+["hrvatski","jrvatski","croata","",""],
+["prijatelj","príyately","amigo","","Una amiga es prijateljica."],
+["tko","tko","quién","",""],
+["što","shto","qué/lo que","",""]],
+"p":[
+["Zovem se Tom","zóvem se tom","Me llamo Tom",[]],
+["Kako se zoveš?","káko se zóvesh","¿Cómo te llamas?",[]],
+["Govorim hrvatski","govórim jrvatski","Hablo croata",[]],
+["On je moj prijatelj","on ye moy príyately","Él es mi amigo",[]],
+["Znam tvoje ime","znam tvóye íme","Sé tu nombre",[]]],
+"g":["Me llamo","Zovem se es «me llamo», palabra por palabra pero al revés: el se va detrás. Con tú, la terminación es -š: zoveš se.",[0,1]]},
+
+{"n":"La familia",
+"w":[
+["otac","ótats","padre","","Papá es tata."],
+["majka","máyka","madre","","Mamá es mama."],
+["brat","brat","hermano","",""],
+["sestra","séstra","hermana","",""],
+["sin","sin","hijo","",""],
+["kći","kchi","hija","",""]],
+"p":[
+["Imam brata","ímam bráta","Tengo un hermano",[]],
+["Gdje je tvoja majka?","gdye ye tvóya máyka","¿Dónde está tu madre?",[]],
+["Moj otac rano ustaje","moy ótats ráno ústaye","Mi padre se levanta temprano",[]],
+["Moja starija sestra dobro pjeva","móya stáriya séstra dóbro pyéva","Mi hermana mayor canta bien",[]]],
+"g":["Mi, tu","Mi y tu cambian según la palabra: moj otac, mi padre; moja majka, mi madre. Lo mismo tvoj y tvoja, tu. Casi todos los nombres acabados en -a son femeninos, como en español.",[1,2,3]]},
+
+{"n":"Personas",
+"w":[
+["muškarac","mushkárats","hombre","",""],
+["žena","zhéna","mujer/esposa","",""],
+["dijete","diyéte","niño/niña","","El plural es djeca."],
+["dječak","dyéchak","chico/muchacho","",""],
+["djevojka","dyévoyka","chica/novia","",""],
+["ljudi","lyúdi","gente/personas","",""]],
+"p":[
+["Ja sam žena","ya sam zhéna","Soy una mujer",[]],
+["Djevojka je lijepa","dyévoyka ye líyepa","La chica es guapa",[]],
+["Ljudi žele mir","lyúdi zhéle mir","La gente quiere paz",[]],
+["Dječak kupuje psa","dyéchak kúpuye psa","El niño compra un perro",[]]],
+"g":["Sin el, la ni un","En croata no hay artículos: žena es mujer, una mujer y la mujer. Lo dice el resto de la frase.",[0,1]]},
+
+{"n":"Comer",
+"w":[
+["kruh","kruj","pan","",""],
+["sir","sir","queso","",""],
+["meso","méso","carne","",""],
+["riba","ríba","pescado/pez","",""],
+["jaje","yáye","huevo","","Huevos: jaja."],
+["juha","yúja","sopa","",""]],
+"p":[
+["Juha je vruća","yúja ye vrúcha","La sopa está caliente",[]],
+["Kruh mi se sviđa","kruj mi se svídya","Me gusta el pan",[]],
+["Oni jedu ribu","óni yédu ríbu","Ellos comen pescado",[]],
+["Želim jesti sir","zhélim yésti sir","Quiero comer queso",[]],
+["Jeo je kruh i meso","yéo ye kruj i méso","Comió pan y carne",[]]],
+"g":["Riba, ribu","Los nombres cambian de final según su papel en la frase. Cuando algo es lo que se come, se ve o se quiere, la -a del final pasa a -u: riba, pescado; jedu ribu, comen pescado. Kruh y sir se quedan igual.",[2,3]]},
+
+{"n":"Beber",
+"w":[
+["voda","vóda","agua","",""],
+["mlijeko","mliyéko","leche","",""],
+["kava","káva","café","",""],
+["čaj","chay","té","",""],
+["vino","víno","vino","",""],
+["pivo","pívo","cerveza","",""]],
+"p":[
+["Pijem vodu","píyem vódu","Bebo agua",[]],
+["Kava ili čaj?","káva íli chay","¿Café o té?",["Čaj ili kava"]],
+["Želiš li kavu?","zhélish li kávu","¿Quieres café?",[]],
+["Imamo vino","ímamo víno","Tenemos vino",[]],
+["Pivo, molim","pívo mólim","Una cerveza, por favor",[]]],
+"g":["Preguntar con li","Para preguntar algo que se responde con sí o no, se pone li justo detrás del verbo: želiš, quieres; želiš li?, ¿quieres?",[2]]},
+
+{"n":"La casa",
+"w":[
+["kuća","kúcha","casa","",""],
+["vrata","vráta","puerta","","Es siempre plural, como «las tijeras»."],
+["prozor","prózor","ventana","",""],
+["krevet","krévet","cama","",""],
+["stol","stol","mesa","",""],
+["stolac","stólats","silla","",""]],
+"p":[
+["Idem kući","ídem kúchi","Me voy a casa",[]],
+["Otvori vrata","otvóri vráta","Abre la puerta",[]],
+["To je prozor","to ye prózor","Eso es una ventana",[]],
+["Knjiga je na stolu","kñíga ye na stólu","El libro está en la mesa",[]],
+["Moram ići u krevet","móram íchi u krévet","Tengo que irme a la cama",[]]]},
+
+{"n":"Animales",
+"w":[
+["pas","pas","perro","",""],
+["mačka","máchka","gato/gata","",""],
+["konj","koñ","caballo","",""],
+["krava","kráva","vaca","",""],
+["ptica","ptítsa","pájaro","",""],
+["magarac","mágarats","burro","",""]],
+"p":[
+["Pas je crn","pas ye tsrn","El perro es negro",[]],
+["To je moja mačka","to ye móya máchka","Es mi gato",[]],
+["Ptica može letjeti","ptítsa mózhe létyeti","Un pájaro puede volar",[]],
+["Krave daju mlijeko","kráve dáyu mliyéko","Las vacas dan leche",[]],
+["Kako se zove tvoj konj?","káko se zóve tvoy koñ","¿Cómo se llama tu caballo?",[]]]},
+
+{"n":"Cómo son las cosas",
+"w":[
+["ovo","óvo","esto","",""],
+["velik","vélik","grande","",""],
+["mali","máli","pequeño","",""],
+["nov","nov","nuevo","",""],
+["star","star","viejo","",""],
+["lijep","líyep","bonito/guapo","",""]],
+"p":[
+["Ovo je voda","óvo ye vóda","Esto es agua",[]],
+["Moja knjiga je nova","móya kñíga ye nóva","Mi libro es nuevo",[]],
+["Knjiga je mala","kñíga ye mála","El libro es pequeño",[]],
+["Tvoja kuća je velika","tvóya kúcha ye vélika","Tu casa es grande",[]],
+["Stol je star","stol ye star","La mesa es vieja",[]]],
+"g":["-a para lo femenino","Las cualidades concuerdan. Con un nombre femenino acaban en -a: knjiga, libro, es femenina, y por eso se dice nova y mala. Ojo: no siempre coincide con el español.",[1,2]]},
+
+{"n":"Los colores",
+"w":[
+["bijel","bíyel","blanco","",""],
+["crn","tsrn","negro","",""],
+["crven","tsrven","rojo","",""],
+["plav","plav","azul","","De una persona, rubio."],
+["zelen","zélen","verde","",""],
+["žut","zhut","amarillo","",""]],
+"p":[
+["More je plavo","móre ye plávo","El mar es azul",[]],
+["Njegov auto je crven","ñégov áuto ye tsrven","Su coche es rojo",[]],
+["Trava je zelena","tráva ye zélena","La hierba es verde",[]],
+["Jabuka je žuta","yábuka ye zhúta","La manzana es amarilla",[]],
+["Kuća je crna","kúcha ye tsrna","La casa es negra",[]]],
+"g":["Un tercer género","Además de masculino y femenino hay neutro, que suele acabar en -o o en -e. More, mar, es neutro, y su color también acaba en -o: more je plavo.",[0,2]]},
+
+{"n":"Números del 1 al 5",
+"w":[
+["jedan","yédan","uno/un","","Con lo femenino, jedna."],
+["dva","dva","dos","","Con lo femenino, dvije."],
+["tri","tri","tres","",""],
+["četiri","chétiri","cuatro","",""],
+["pet","pet","cinco","",""]],
+"p":[
+["Imam tri psa","ímam tri psa","Tengo tres perros",[]],
+["Imam dvije mačke","ímam dvíye máchke","Tengo dos gatos",[]],
+["Imam jednog brata","ímam yédnog bráta","Tengo un hermano",[]],
+["Pola četiri je","póla chétiri ye","Son las tres y media",[]]],
+"g":["La media, hacia delante","Para decir y media se piensa en la hora que viene: pola četiri es «media cuatro», media hora para las cuatro. O sea, las tres y media.",[3]]},
+
+{"n":"Números del 6 al 10",
+"w":[
+["šest","shest","seis","",""],
+["sedam","sédam","siete","",""],
+["osam","ósam","ocho","",""],
+["devet","dévet","nueve","",""],
+["deset","déset","diez","",""],
+["sat","sat","hora/reloj","",""]],
+"p":[
+["Koliko je sati?","kolíko ye sáti","¿Qué hora es?",[]],
+["Sedam je sati","sédam ye sáti","Son las siete",[]],
+["Ona je starija od mene šest godina","óna ye stáriya od méne shest gódina","Ella es seis años mayor que yo",[]]]},
+
+{"n":"Sitios",
+"w":[
+["grad","grad","ciudad","",""],
+["ulica","úlitsa","calle","",""],
+["škola","shkóla","escuela","",""],
+["trgovina","trgóvina","tienda","",""],
+["ovdje","óvdye","aquí","",""],
+["gdje","gdye","dónde","",""]],
+"p":[
+["Volim ovaj grad","vólim óvay grad","Me gusta esta ciudad",[]],
+["Moram ići u školu","móram íchi u shkólu","Tengo que ir a la escuela",[]],
+["Gdje je plaža?","gdye ye plázha","¿Dónde está la playa?",[]],
+["Ti si ovdje","ti si óvdye","Estás aquí",[]],
+["Ulica je opasna","úlitsa ye ópasna","La calle es peligrosa",[]]],
+"g":["¿Dónde o adónde?","Gdje pregunta dónde está algo. Para adónde hay otra palabra, kamo: kamo ideš?, ¿adónde vas? Y u, con un sitio, es tanto en como a.",[1,2]]},
+
+{"n":"La naturaleza",
+"w":[
+["planina","planína","montaña","",""],
+["more","móre","mar","",""],
+["rijeka","riyéka","río","",""],
+["drvo","drvo","árbol/madera","",""],
+["cvijet","tsvíyet","flor","",""],
+["polje","pólye","campo","",""]],
+"p":[
+["Rijeka je široka","riyéka ye shíroka","El río es ancho",[]],
+["Planine su prekrasne","planíne su prekrásne","Las montañas son preciosas",[]],
+["Ovaj cvijet lijepo miriše","óvay tsvíyet líyepo mírishe","Esta flor huele bien",[]],
+["Veliko drvo nije zeleno","véliko drvo níye zéleno","El árbol grande no es verde",[]]]},
+
+{"n":"Qué tiempo hace",
+"w":[
+["sunce","súntse","sol","",""],
+["kiša","kísha","lluvia","",""],
+["snijeg","sníyeg","nieve","",""],
+["vjetar","vyétar","viento","",""],
+["hladno","jládno","frío/hace frío","",""],
+["vruće","vrúche","calor/caliente","",""]],
+"p":[
+["Pada kiša","páda kísha","Llueve",["Kiša pada"]],
+["Pada snijeg","páda sníyeg","Está nevando",["Snijeg pada"]],
+["Hladno je","jládno ye","Hace frío",[]],
+["Jako je vruće","yáko ye vrúche","Hace mucho calor",[]],
+["Volim sunce","vólim súntse","Me gusta el sol",[]]],
+"g":["La lluvia cae","No hay un verbo para llover: se dice que cae lluvia, pada kiša, o que cae nieve, pada snijeg. Para el frío y el calor basta je: hladno je.",[0,1,2]]},
+
+{"n":"Tengo hambre",
+"w":[
+["imam","ímam","tengo","",""],
+["gladan","gládan","con hambre/hambriento","","Ella: gladna."],
+["žedan","zhédan","con sed/sediento","","Ella: žedna."],
+["strah","straj","miedo","",""],
+["novac","nóvats","dinero","",""],
+["knjiga","kñíga","libro","",""]],
+"p":[
+["Ja sam gladan","ya sam gládan","Tengo hambre",[]],
+["Žedan sam","zhédan sam","Tengo sed",[]],
+["Imam knjigu","ímam kñígu","Tengo un libro",[]],
+["Koliko novca imaš?","kolíko nóvtsa ímash","¿Cuánto dinero tienes?",[]],
+["Nemam novca","némam nóvtsa","No tengo dinero",[]]],
+"g":["Estoy hambriento","El hambre y la sed no se tienen: se está hambriento o sediento. Ja sam gladan es «yo estoy hambriento». Para lo demás, imam, tengo, y nemam, no tengo.",[0,1,4]]},
+
+{"n":"Ayer, hoy, mañana",
+"w":[
+["danas","dánas","hoy","",""],
+["jučer","yúcher","ayer","",""],
+["sutra","sútra","mañana (el día siguiente)/mañana","",""],
+["jutro","yútro","mañana (parte del día)/mañana","",""],
+["sada","sáda","ahora","",""],
+["uvijek","úviyek","siempre","",""]],
+"p":[
+["Danas je ponedjeljak","dánas ye ponédyelyak","Hoy es lunes",[]],
+["Sutra je Božić","sútra ye bózhich","Mañana es Navidad",[]],
+["Nisam radio jučer","nísam rádio yúcher","Ayer no trabajé",[]],
+["Gdje si sada?","gdye si sáda","¿Dónde estás ahora?",[]],
+["Ti uvijek pjevaš","ti úviyek pyévash","Tú siempre cantas",[]]]},
+
+{"n":"Perdón, no entiendo",
+"w":[
+["oprosti","óprosti","perdón/perdona","","De usted, oprostite."],
+["razumjeti","razúmyeti","entender/comprender","",""],
+["znati","znáti","saber/conocer","",""],
+["malo","málo","un poco/poco","",""],
+["španjolski","shpáñolski","español","",""],
+["zašto","záshto","por qué","",""]],
+"p":[
+["Ne razumijem ovu riječ","ne razúmiyem óvu ríyech","No entiendo esta palabra",[]],
+["Ne znam","ne znam","No sé",[]],
+["Ne govorim engleski","ne govórim éngleski","No hablo inglés",[]],
+["Španjolski je lagan","shpáñolski ye lágan","El español es fácil",[]],
+["Zašto to radiš?","záshto to rádish","¿Por qué haces eso?",[]]],
+"g":["Decir que no","Se pone ne delante del verbo: znam, sé; ne znam, no sé. Solo tres verbos se pegan a él: nisam, no soy; nemam, no tengo, y neću, no quiero.",[0,1,2]]},
+
+{"n":"Comprar y pedir ayuda",
+"w":[
+["koliko","kolíko","cuánto/cuántos","",""],
+["kupiti","kúpiti","comprar","",""],
+["skup","skup","caro","",""],
+["pomoć","pómoch","ayuda","",""],
+["liječnik","líyechnik","médico","",""],
+["bolnica","bólnitsa","hospital","",""]],
+"p":[
+["Koliko to košta?","kolíko to kóshta","¿Cuánto cuesta eso?",[]],
+["Hoću kupiti kruha","jóchu kúpiti krúja","Quiero comprar pan",[]],
+["Trebam pomoć","trébam pómoch","Necesito ayuda",[]],
+["Trebam liječnika","trébam líyechnika","Necesito un médico",[]],
+["Otišao sam u bolnicu","ótishao sam u bólnitsu","Fui al hospital",[]]]},
+
+{"n":"De lunes a viernes",
+"w":[
+["tjedan","tyédan","semana","",""],
+["ponedjeljak","ponédyelyak","lunes","",""],
+["utorak","útorak","martes","",""],
+["srijeda","sriyéda","miércoles","",""],
+["četvrtak","chetvrták","jueves","",""],
+["petak","pétak","viernes","",""]],
+"p":[
+["Danas je utorak","dánas ye útorak","Hoy es martes",[]],
+["Danas je srijeda","dánas ye sriyéda","Hoy es miércoles",[]],
+["Sutra je ponedjeljak","sútra ye ponédyelyak","Mañana es lunes",[]],
+["Sljedeći četvrtak je praznik","slyédechi chetvrták ye práznik","El próximo jueves es fiesta",[]]],
+"g":["Días que se cuentan","La semana empieza el lunes, y algunos días llevan su número dentro: četvrtak, el cuarto, viene de četiri, y petak, el quinto, de pet. Srijeda es la mitad de la semana.",[1,3]]},
+
+{"n":"Fiestas y cumpleaños",
+"w":[
+["subota","súbota","sábado","","Viene de sabbat, como el nuestro."],
+["nedjelja","nédyelya","domingo","",""],
+["rođendan","ródyendan","cumpleaños","","De rođen, nacido, y dan, día."],
+["praznik","práznik","fiesta/día festivo","",""],
+["mjesec","myésets","mes/luna","","Significa las dos cosas."],
+["godina","gódina","año","",""]],
+"p":[
+["Sretan rođendan","srétan ródyendan","Feliz cumpleaños",[]],
+["Koliko godina imaš?","kolíko gódina ímash","¿Cuántos años tienes?",[]],
+["Imam trideset godina","ímam trídeset gódina","Tengo treinta años",[]],
+["Vidim mjesec i zvijezde","vídim myésets i zviyézde","Veo la luna y las estrellas",[]]]},
+
+{"n":"La ropa",
+"w":[
+["košulja","kóshulya","camisa","",""],
+["hlače","jláche","pantalones/pantalón","",""],
+["haljina","jályina","vestido","",""],
+["šešir","shéshir","sombrero","",""],
+["kaput","káput","abrigo","",""],
+["cipela","tsípela","zapato","","Zapatos: cipele."]],
+"p":[
+["To je lijepa košulja","to ye líyepa kóshulya","Es una camisa bonita",[]],
+["To su lijepe hlače","to su líyepe jláche","Son unos pantalones bonitos",[]],
+["Nosila je crni šešir","nósila ye tsrni shéshir","Llevaba un sombrero negro",[]],
+["Prodajem cipele","pródayem tsípele","Vendo zapatos",[]]],
+"g":["Uno y varios","Para el plural, los femeninos en -a cambian a -e: cipela, zapato; cipele, zapatos. Con ellos, je pasa a su, son, y la cualidad también lleva -e: lijepe.",[0,1]]},
+
+{"n":"Verbos de cada día",
+"w":[
+["jesti","yésti","comer","",""],
+["piti","píti","beber","",""],
+["spavati","spávati","dormir","",""],
+["raditi","ráditi","trabajar/hacer","",""],
+["čitati","chítati","leer","",""],
+["pisati","písati","escribir","",""]],
+"p":[
+["Moram raditi","móram ráditi","Tengo que trabajar",[]],
+["Što voliš jesti?","shto vólish yésti","¿Qué te gusta comer?",[]],
+["On pije vodu","on píye vódu","Él bebe agua",[]],
+["Čitam ovu knjigu","chítam óvu kñígu","Estoy leyendo este libro",[]],
+["Pišem pismo Mariji","píshem písmo máriyi","Le escribo una carta a María",[]]],
+"g":["Yo -m, tú -š","El infinitivo acaba en -ti. La terminación dice quién habla: con yo, siempre -m: čitam, leo; pijem, bebo. Con tú, -š: voliš, te gusta. Con él o ella, nada: pije, bebe.",[1,2,3]]},
+
+{"n":"Poder, querer, ir",
+"w":[
+["moći","móchi","poder","",""],
+["htjeti","jtyéti","querer","",""],
+["morati","mórati","tener que/deber","",""],
+["ići","íchi","ir","",""],
+["doći","dóchi","venir/llegar","",""],
+["reći","réchi","decir","",""]],
+"p":[
+["Ne mogu","ne mógu","No puedo",[]],
+["Moraš ići","mórash íchi","Tienes que ir",[]],
+["Kamo ideš?","kámo ídesh","¿Adónde vas?",[]],
+["Sad možeš doći","sad mózhesh dóchi","Ya puedes venir",[]],
+["Što mogu učiniti?","shto mógu uchíniti","¿Qué puedo hacer?",[]]],
+"g":["Puedo, tengo que","Los más útiles cambian un poco: mogu, puedo; možeš, puedes; moram, tengo que; hoću, quiero; idem, voy. El verbo que sigue va en infinitivo, como en español.",[1,3,4]]},
+
+{"n":"Lo que ha pasado",
+"w":[
+["bio","bío","sido/estado","","De una mujer, bila."],
+["imao","ímao","tenido","","De una mujer, imala."],
+["vidio","vídio","visto","","De una mujer, vidjela."],
+["kupio","kúpio","comprado","","De una mujer, kupila."],
+["otišao","ótishao","ido","","De una mujer, otišla."],
+["došao","dóshao","venido/llegado","","De una mujer, došla."]],
+"p":[
+["Bio sam gladan","bío sam gládan","Tenía hambre",[]],
+["Nisam to vidio","nísam to vídio","No lo he visto",[]],
+["Što si kupio?","shto si kúpio","¿Qué has comprado?",[]],
+["Netko je došao","nétko ye dóshao","Ha venido alguien",[]],
+["Bila je noć","bíla ye noch","Era de noche",[]]],
+"g":["Soy visto","El pasado se hace con ser, no con haber: vidio sam, he visto, es «visto soy». Y el participio dice si habla un hombre o una mujer: bio sam, bila sam. Sirve para «he visto», «vi» y «veía».",[0,2,4]]},
+
+{"n":"Encontrar el camino",
+"w":[
+["lijevo","líyevo","a la izquierda/izquierda","",""],
+["desno","désno","a la derecha/derecha","",""],
+["daleko","daléko","lejos","",""],
+["blizu","blízu","cerca/cerca de","",""],
+["kolodvor","kólodvor","estación","","De tren o de autobuses."],
+["crkva","tsrkva","iglesia","",""]],
+"p":[
+["To je daleko","to ye daléko","Eso está lejos",[]],
+["On živi blizu plaže","on zhívi blízu plázhe","Él vive cerca de la playa",[]],
+["Idemo u crkvu večeras","ídemo u tsrkvu vechéras","Esta noche vamos a la iglesia",[]],
+["Je li Boston daleko?","ye li bóston daléko","¿Está lejos Boston?",[]]]},
+
+{"n":"En la mesa",
+"w":[
+["sol","sol","sal","","No te confundas: el sol es sunce."],
+["šećer","shécher","azúcar","",""],
+["ulje","úlye","aceite","",""],
+["jabuka","yábuka","manzana","",""],
+["krumpir","krúmpir","patata","",""],
+["nož","nozh","cuchillo","",""]],
+"p":[
+["Volim jabuke","vólim yábuke","Me gustan las manzanas",[]],
+["Imaš li nož?","ímash li nozh","¿Tienes un cuchillo?",[]],
+["On često jede krumpir","on chésto yéde krúmpir","Él come patatas a menudo",[]],
+["Večera je na stolu","véchera ye na stólu","La cena está en la mesa",[]]]},
+
+{"n":"El cuerpo",
+"w":[
+["glava","gláva","cabeza","",""],
+["oko","óko","ojo","","Ojos: oči."],
+["usta","ústa","boca","","Es siempre plural."],
+["ruka","rúka","mano/brazo","","Vale para el brazo entero."],
+["noga","nóga","pierna/pie","","Vale para la pierna entera."],
+["stopalo","stópalo","pie","",""]],
+"p":[
+["Boli me glava","bóli me gláva","Me duele la cabeza",[]],
+["Svrbi me ruka","svrbi me rúka","Me pica la mano",[]],
+["Ruka ruku mije","rúka rúku míye","Una mano lava la otra",[]],
+["Sjedni i zatvori oči","syédni i zatvóri óchi","Siéntate y cierra los ojos",[]]],
+"g":["Me duele","Boli me es «me duele», en el mismo orden que en español: boli me glava, me duele la cabeza. Igual svrbi me, me pica.",[0,1]]},
+
+{"n":"Las estaciones y el cielo",
+"w":[
+["proljeće","prólyeche","primavera","",""],
+["ljeto","lyéto","verano","",""],
+["jesen","yésen","otoño","",""],
+["zima","zíma","invierno","","También se dice zima je, hace frío."],
+["zvijezda","zviyézda","estrella","",""],
+["nebo","nébo","cielo","",""]],
+"p":[
+["Ljeto je gotovo","lyéto ye gótovo","El verano ha terminado",[]],
+["Uskoro stiže proljeće","úskoro stízhe prólyeche","Pronto llega la primavera",[]],
+["Zašto je nebo plavo?","záshto ye nébo plávo","¿Por qué es azul el cielo?",[]],
+["Ovdje je ljeti jako vruće","óvdye ye lyéti yáko vrúche","Aquí en verano hace mucho calor",[]]]}]}

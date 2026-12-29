@@ -1,0 +1,103 @@
+{"titulo":"Leer a los clásicos",
+"texto":"Versos auténticos que cualquier iraní reconoce, explicados palabra por palabra. Puedes empezar en A2, pero se disfrutan más desde B1.",
+
+"poemas":[
+{"a":"Ferdousí",
+"n":"El saber es poder",
+"d":"Shāhnāme, hacia el año 1010",
+"c":"Verso del prólogo del Libro de los reyes, la gran epopeya persa. Está en escuelas y universidades de todo Irán. Fíjate en بود: aquí no es bud, «era», sino bovad, una forma antigua de «es».",
+"v":[
+["توانا بود هر که دانا بود","tavānā bovad har ke dānā bovad","Poderoso es todo aquel que es sabio;",[["توانا","tavānā","poderoso"],["بود","bovad","es (antiguo)"],["هر که","har ke","todo el que"],["دانا","dānā","sabio"]]],
+["ز دانش دل پیر برنا بود","ze dānesh del-e pir bornā bovad","por el saber, el corazón viejo rejuvenece.",[["ز","ze","de, por (az)"],["دانش","dānesh","saber"],["دل","del","corazón"],["پیر","pir","viejo"],["برنا","bornā","joven"]]]],
+"q":[
+["¿Qué da poder, según el verso?","El conocimiento","La riqueza","La juventud"],
+["¿Qué le ocurre al corazón viejo?","Se vuelve joven","Se cansa","Olvida"]]},
+
+{"a":"Saadi",
+"n":"Los hijos de Adán",
+"d":"Golestān, 1258",
+"c":"El poema más citado fuera de Irán. Saadi lo pone en la historia de un rey injusto que pide consejo. Usa formas cortas que verás en toda la poesía: ز por az, کز por ke az, چو por chon.",
+"v":[
+["بنی‌آدم اعضای یکدیگرند","baniādam aʿzā-ye yekdigarand","Los hijos de Adán son miembros los unos de los otros,",[["بنی‌آدم","baniādam","hijos de Adán"],["اعضا","aʿzā","miembros"],["یکدیگر","yekdigar","unos a otros"]]],
+["که در آفرینش ز یک گوهرند","ke dar āfarinesh ze yek gowharand","pues en la creación proceden de una misma esencia.",[["آفرینش","āfarinesh","creación"],["گوهر","gowhar","esencia, joya"]]],
+["چو عضوی به درد آورد روزگار","cho ozvi be dard āvarad ruzgār","Cuando el destino hace sufrir a un miembro,",[["چو","cho","cuando"],["عضوی","ozvi","un miembro"],["درد","dard","dolor"],["آورد","āvarad","trae"],["روزگار","ruzgār","destino"]]],
+["دگر عضوها را نماند قرار","degar ozvhā rā namānad gharār","a los demás no les queda sosiego.",[["دگر","degar","otro"],["نماند","namānad","no queda"],["قرار","gharār","sosiego"]]],
+["تو کز محنت دیگران بی‌غمی","to kaz mehnat-e digarān bighami","Tú, a quien no apena la desgracia de los demás,",[["کز","kaz","que de"],["محنت","mehnat","desgracia"],["دیگران","digarān","los demás"],["بی‌غمی","bighami","no sientes pena"]]],
+["نشاید که نامت نهند آدمی","nashāyad ke nāmat nahand ādami","no mereces que te llamen ser humano.",[["نشاید","nashāyad","no conviene"],["نامت","nāmat","tu nombre"],["نهند","nahand","pongan"],["آدمی","ādami","ser humano"]]]],
+"q":[
+["¿Con qué compara Saadi a la humanidad?","Con un cuerpo","Con una familia real","Con un árbol"],
+["¿Quién no merece llamarse humano?","Quien no siente el dolor ajeno","Quien no trabaja","Quien no estudia"]]},
+
+{"a":"Jayam",
+"n":"La caravana de la vida",
+"d":"Rubaiyat, siglos XI y XII",
+"c":"Una cuarteta típica: el tiempo se va, disfruta de hoy. Jayam fue ante todo matemático y astrónomo, y no se sabe con certeza cuáles de los poemas que llevan su nombre son suyos.",
+"v":[
+["این قافلهٔ عمر عجب می‌گذرد","in ghāfele-ye omr ajab migozarad","¡Qué extraña pasa esta caravana de la vida!",[["قافله","ghāfele","caravana"],["عمر","omr","vida, edad"],["عجب","ajab","qué extraño"],["می‌گذرد","migozarad","pasa"]]],
+["دریاب دمی که با طرب می‌گذرد","daryāb dami ke bā tarab migozarad","Atrapa el instante que pasa con alegría.",[["دریاب","daryāb","atrapa"],["دمی","dami","un instante"],["طرب","tarab","alegría"]]],
+["ساقی غم فردای حریفان چه خوری","sāghi gham-e fardā-ye harifān che khori","Copero, ¿por qué te apena el mañana de los compañeros?",[["ساقی","sāghi","copero"],["غم","gham","pena"],["فردا","fardā","mañana"],["حریفان","harifān","compañeros"],["چه","che","por qué"]]],
+["پیش آر پیاله را که شب می‌گذرد","pish ār piyāle rā ke shab migozarad","Trae la copa, que la noche se va.",[["پیش آر","pish ār","trae"],["پیاله","piyāle","copa"],["شب","shab","noche"]]]],
+"q":[
+["¿Qué imagen usa para la vida?","Una caravana","Un río","Una vela"],
+["¿Qué aconseja?","Aprovechar el momento","Ahorrar para mañana","Viajar lejos"]]},
+
+{"a":"Jayam",
+"n":"Para qué vine",
+"d":"Rubaiyat, siglos XI y XII",
+"c":"La otra cara de Jayam: ninguna copa, solo la pregunta. وز es va az y کاین es ke in, que en el verso se lee kin.",
+"v":[
+["از آمدنم نبود گردون را سود","az āmadanam nabud gardun rā sud","De mi llegada no sacó provecho el firmamento,",[["آمدنم","āmadanam","mi venida"],["نبود","nabud","no hubo"],["گردون","gardun","firmamento"],["سود","sud","provecho"]]],
+["وز رفتن من جلال و جاهش نفزود","vaz raftan-e man jalāl o jāhash nafzud","ni mi partida aumentó su gloria ni su rango;",[["وز","vaz","y de"],["رفتن","raftan","ir"],["جلال","jalāl","gloria"],["جاه","jāh","rango"],["نفزود","nafzud","no aumentó"]]],
+["وز هیچ کسی نیز دو گوشم نشنود","vaz hich kasi niz do gusham nashnud","y de nadie oyeron jamás mis dos oídos",[["هیچ کسی","hich kasi","nadie"],["نیز","niz","también"],["گوشم","gusham","mi oído"],["نشنود","nashnud","no oyó"]]],
+["کاین آمدن و رفتنم از بهر چه بود","kin āmadan o raftanam az bahr-e che bud","para qué fue este venir y este marcharme.",[["کاین","kin","que este"],["آمدن","āmadan","venir"],["از بهر چه","az bahr-e che","para qué"]]]],
+"q":[
+["¿Qué efecto tuvo su vida en el universo?","Ninguno","Lo hizo más grande","Lo empobreció"],
+["¿Qué es lo que nadie le ha explicado?","El sentido de nacer y morir","Cómo leer las estrellas","Dónde está su casa"]]},
+
+{"a":"Hafez",
+"n":"No te aflijas",
+"d":"Diván, siglo XIV",
+"c":"El estribillo gham makhor, literalmente «no comas pena», se cita cuando alguien lo pasa mal. José, el hijo perdido de Jacob, representa todo lo que se creía perdido.",
+"v":[
+["یوسف گمگشته بازآید به کنعان غم مخور","Yusof-e gomgashte bāzāyad be Kanʿān gham makhor","El José perdido volverá a Canaán, no te aflijas;",[["یوسف","Yusof","José"],["گمگشته","gomgashte","perdido"],["بازآید","bāzāyad","volverá"],["غم مخور","gham makhor","no te aflijas"]]],
+["کلبهٔ احزان شود روزی گلستان غم مخور","kolbe-ye ahzān shavad ruzi golestān gham makhor","la choza de las penas será un día un jardín, no te aflijas.",[["کلبه","kolbe","choza"],["احزان","ahzān","penas"],["شود","shavad","se hará"],["روزی","ruzi","un día"],["گلستان","golestān","jardín de flores"]]],
+["ای دل غمدیده حالت به شود دل بد مکن","ey del-e ghamdide hālat beh shavad del bad makon","Corazón afligido, mejorarás: no pienses lo peor;",[["ای","ey","oh"],["غمدیده","ghamdide","afligido"],["حالت","hālat","tu estado"],["به شود","beh shavad","mejorará"],["مکن","makon","no hagas"]]],
+["وین سر شوریده بازآید به سامان غم مخور","vin sar-e shuride bāzāyad be sāmān gham makhor","y esta cabeza alborotada recobrará la calma, no te aflijas.",[["وین","vin","y este"],["سر","sar","cabeza"],["شوریده","shuride","alborotado"],["سامان","sāmān","orden, calma"]]]],
+"q":[
+["¿Qué tono tiene el poema?","De consuelo","De burla","De enfado"],
+["¿En qué se convertirá la choza de las penas?","En un jardín","En un palacio","En una prisión"]]},
+
+{"a":"Hafez",
+"n":"El amor pareció fácil",
+"d":"Diván, siglo XIV",
+"c":"El primer verso del diván de Hafez. La primera línea está en árabe, algo normal en la poesía culta de entonces; la segunda, en un persa que ya entiendes casi entero.",
+"v":[
+["الا یا ایها الساقی ادر کاسا و ناولها","alā yā ayyohas sāghi ader kaʿsan va nāvelhā","¡Ea, copero! Haz correr la copa y ofrécela,",[["ساقی","sāghi","copero"],["کاسا","kaʿsan","copa (árabe)"],["ناولها","nāvelhā","ofrécela (árabe)"]]],
+["که عشق آسان نمود اول ولی افتاد مشکل‌ها","ke eshgh āsān nemud avval vali oftād moshkelhā","que el amor pareció fácil al principio, pero luego llegaron las dificultades.",[["عشق","eshgh","amor"],["آسان","āsān","fácil"],["نمود","nemud","pareció"],["اول","avval","al principio"],["افتاد","oftād","cayó, ocurrió"],["مشکل‌ها","moshkelhā","dificultades"]]]],
+"q":[
+["¿Qué dice Hafez del amor?","Que engaña: empieza fácil","Que dura poco","Que es solo para jóvenes"],
+["¿Por qué pide la copa?","Por las dificultades del amor","Porque celebra una boda","Porque tiene sed"]]},
+
+{"a":"Saadi",
+"n":"Feliz en el mundo",
+"d":"Siglo XIII",
+"c":"Un verso de alegría religiosa: todo viene de Él, así que todo merece amor. Está hecho de repeticiones, y por eso es de los más fáciles de memorizar.",
+"v":[
+["به جهان خرم از آنم که جهان خرم از اوست","be jahān khorram az ānam ke jahān khorram az ust","Soy feliz en el mundo porque la dicha del mundo viene de Él;",[["جهان","jahān","mundo"],["خرم","khorram","dichoso"],["از آنم که","az ānam ke","es porque"],["اوست","ust","es Él"]]],
+["عاشقم بر همه عالم که همه عالم از اوست","āshegham bar hame ālam ke hame ālam az ust","amo al universo entero porque el universo entero es Suyo.",[["عاشقم","āshegham","estoy enamorado"],["بر","bar","de, sobre"],["همه","hame","todo"],["عالم","ālam","universo"]]]],
+"q":[
+["¿Por qué ama el mundo entero?","Porque todo viene de Dios","Porque ha viajado mucho","Porque es joven"],
+["¿Qué recurso domina el verso?","La repetición","La pregunta","El diálogo"]]},
+
+{"a":"Rumi",
+"n":"La queja de la flauta",
+"d":"Masnavi, siglo XIII",
+"c":"El arranque del Masnavi. La flauta llora porque la cortaron del cañaveral, igual que el alma añora su origen. Los manuscritos difieren: mucha gente se lo sabe como beshnow az ney chon hekāyat mikonad.",
+"v":[
+["بشنو این نی چون شکایت می‌کند","beshnow in ney chon shekāyat mikonad","Escucha cómo se lamenta esta flauta de caña;",[["بشنو","beshnow","escucha"],["نی","ney","flauta de caña"],["چون","chon","cómo"],["شکایت","shekāyat","queja"]]],
+["از جدایی‌ها حکایت می‌کند","az jodāyihā hekāyat mikonad","cuenta la historia de las separaciones:",[["جدایی‌ها","jodāyihā","separaciones"],["حکایت","hekāyat","relato"]]],
+["کز نیستان تا مرا ببریده‌اند","kaz neyestān tā marā bobride-and","«Desde que me cortaron del cañaveral,",[["نیستان","neyestān","cañaveral"],["تا","tā","desde que"],["مرا","marā","a mí"],["ببریده‌اند","bobride-and","han cortado"]]],
+["از نفیرم مرد و زن نالیده‌اند","az nafiram mard o zan nālide-and","con mi clamor han gemido hombres y mujeres».",[["نفیر","nafir","clamor"],["مرد","mard","hombre"],["زن","zan","mujer"],["نالیده‌اند","nālide-and","han gemido"]]]],
+"q":[
+["¿De qué se queja la flauta?","De haber sido separada de su origen","De que nadie la toca","De estar rota"],
+["¿Quién gime con ella?","Hombres y mujeres","Los pájaros","El viento"]]}]}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" role="img" aria-label="Arco de azulejos con la palabra persa salām, hola">
+<defs><pattern id="tile" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#12235e"/><g fill="#45c8c4"><rect x="16" y="16" width="28" height="28"/><rect x="16" y="16" width="28" height="28" transform="rotate(45 30 30)"/></g><circle cx="30" cy="30" r="8" fill="#fff"/><circle cx="30" cy="30" r="3.5" fill="#c01736"/><g fill="#fff"><path d="M0-7 7 0 0 7-7 0Z"/><path d="M60-7 67 0 60 7 53 0Z"/><path d="M0 53 7 60 0 67-7 60Z"/><path d="M60 53 67 60 60 67 53 60Z"/></g></pattern></defs>
+<rect width="480" height="330" fill="url(#tile)"/>
+<path d="M70 330V170C70 100 160 78 240 22 320 78 410 100 410 170V330Z" fill="#fff"/>
+<path d="M84 330V174C84 112 168 90 240 40 312 90 396 112 396 174V330Z" fill="#c01736"/>
+<text x="240" y="232" text-anchor="middle" font-family="Lalezar,Vazirmatn,sans-serif" font-size="118" fill="#fff" lang="fa">سلام</text>
+<text x="240" y="292" text-anchor="middle" font-family="Vazirmatn,sans-serif" font-weight="600" font-size="22" fill="#fff">salām · hola</text>
+</svg>

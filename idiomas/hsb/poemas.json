@@ -1,0 +1,53 @@
+{"titulo":"Basnje",
+"texto":"El himno de los sorabos, un soneto y el padrenuestro, explicados palabra por palabra. Toca cada verso para ver qué dice.",
+
+"poemas":[
+{"a":"Handrij Zejler",
+"n":"Rjana Łužica",
+"d":"1827",
+"c":"La escribió un estudiante que luego fue pastor protestante, y en 1845 le puso música Korla Awgust Kocor. Es el himno de todos los sorabos.",
+"v":[
+["Rjana Łužica,","ryána wúzhitsa,","Hermosa Lusacia,",[["rjana","ryána","hermosa"]]],
+["sprawna, přećelna,","spráwna, pshéchelna,","honrada, amable,",[["sprawna","spráwna","honrada"],["přećelna","pshéchelna","amable"]]],
+["mojich serbskich wótcow kraj,","móij sérbskij wúttsow krái,","tierra de mis padres sorabos,",[["mojich","móij","de mis"],["serbskich","sérbskij","sorabos"],["wótcow","wúttsow","de los padres"],["kraj","krái","tierra"]]],
+["mojich zbóžnych sonow raj,","móij zbúzhnïj sónow rái,","paraíso de mis sueños felices,",[["zbóžnych","zbúzhnïj","felices"],["sonow","sónow","de los sueños"],["raj","rái","paraíso"]]],
+["swjate su mi twoje hona!","swyáte su mi twóye hóna!","¡sagrados me son tus campos!",[["swjate","swyáte","sagrados"],["mi","mi","para mí"],["twoje","twóye","tus"],["hona","hóna","campos"]]],
+["Časo přichodny,","cháso pshíjodnï,","¡Tiempo que vienes,",[["časo","cháso","tiempo"],["přichodny","pshíjodnï","venidero"]]],
+["zakćěj radostny!","zákchiei rádostnï!","florece alegre!",[["zakćěj","zákchiei","florece"],["radostny","rádostnï","alegre"]]],
+["Ow, zo bychu z twojeho","ow, zo býju z twóyeho","¡Ay, que de tu",[["zo bychu","zo býju","ojalá (ellos)"],["twojeho","twóyeho","de tu"]]],
+["klina wušli mužojo,","klína wúshli múzhoyo,","seno salieran hombres,",[["klina","klína","seno, regazo"],["wušli","wúshli","salieran"],["mužojo","múzhoyo","hombres"]]],
+["hódni wěčnoh wopomnjeća!","húdni wiéchno wópomñecha!","dignos de recuerdo eterno!",[["hódni","húdni","dignos"],["wěčnoh","wiéchno","eterno"],["wopomnjeća","wópomñecha","recuerdo"]]]],
+"q":[
+["¿Qué son sagrados?","Los campos","Los ríos","Los libros"],
+["¿Qué le pide al tiempo que viene?","Que florezca","Que pase rápido","Que vuelva atrás"]]},
+
+{"a":"Jakub Bart-Ćišinski",
+"n":"Serbskej zemi",
+"d":"Hacia 1900",
+"c":"«A la tierra soraba». Los tres primeros y los tres últimos versos de un soneto del poeta más admirado de la lengua, un cura católico que se peleó con medio mundo por defenderla.",
+"v":[
+["O zemja serbska! twoju nož chcu chwalić rolu,","o zémya sérbska! twóyu nosh tsu jwálich rólu,","¡Oh, tierra soraba! Tu campo quiero alabar,",[["zemja","zémya","tierra"],["chcu","tsu","quiero"],["chwalić","jwálich","alabar"],["rolu","rólu","campo de labor"]]],
+["chcu chroble sławić twoje městna starodawne","tsu jróble swáwich twóye miéstna stárodawne","quiero celebrar con valor tus ciudades antiguas",[["chroble","jróble","con valor"],["sławić","swáwich","celebrar"],["městna","miéstna","lugares, ciudades"],["starodawne","stárodawne","antiguas"]]],
+["a wožiwjować twojich synow mjena sławne.","a wózhiwyowach twóij sýnow myéna swáwne.","y dar vida a los nombres gloriosos de tus hijos.",[["wožiwjować","wózhiwyowach","dar vida"],["synow","sýnow","de los hijos"],["mjena","myéna","nombres"],["sławne","swáwne","gloriosos"]]],
+["O zemja serbska! nihdy tebje njezabudu!","o zémya sérbska! nídï tébye ñézabudu!","¡Oh, tierra soraba! ¡Nunca te olvidaré!",[["nihdy","nídï","nunca"],["tebje","tébye","a ti"],["njezabudu","ñézabudu","no olvidaré"]]],
+["Twój wobraz widźu w myslenju a wosrjedź sona","twúi wóbras wídzhu w mýsleñu a wósryech sóna","Tu imagen veo al pensar y en medio del sueño,",[["wobraz","wóbras","imagen"],["widźu","wídzhu","veo"],["myslenju","mýsleñu","pensamiento"],["wosrjedź","wósryech","en medio de"],["sona","sóna","sueño"]]],
+["mi twoje mjeno klinči kaž zwuk jasnoh' zwona.","mi twóye myéno klínchi kash zwuk yásno' zwóna.","tu nombre me suena como el son de una campana clara.",[["mjeno","myéno","nombre"],["klinči","klínchi","suena"],["kaž","kash","como"],["zwuk","zwuk","sonido"],["zwona","zwóna","de campana"]]]],
+"q":[
+["¿Qué no hará nunca?","Olvidarla","Volver","Cantar"],
+["¿A qué le suena su nombre?","A una campana","A un río","A un pájaro"]]},
+
+{"a":"Oración",
+"n":"Wótče naš",
+"d":"Tradicional",
+"c":"El padrenuestro, como se reza en las iglesias de Lusacia.",
+"v":[
+["Wótče naš, kiž sy w njebjesach.","wútche nash, kish sï w ñébyesaj.","Padre nuestro, que estás en los cielos.",[["wótče","wútche","padre"],["naš","nash","nuestro"],["kiž","kish","que"],["njebjesach","ñébyesaj","cielos"]]],
+["Swjeć so Twoje mjeno.","swyech so twóye myéno.","Santificado sea tu nombre.",[["swjeć so","swyech so","sea santificado"],["mjeno","myéno","nombre"]]],
+["Přińdź Twoje kralestwo.","pshiñch twóye králestwo.","Venga tu reino.",[["přińdź","pshiñch","venga"],["kralestwo","králestwo","reino"]]],
+["Stań so Twoja wola, kaž na njebju, tak na zemi.","stañ so twóya wóla, kash na ñébyu, tak na zémi.","Hágase tu voluntad, como en el cielo, así en la tierra.",[["stań so","stañ so","hágase"],["wola","wóla","voluntad"],["kaž","kash","como"],["tak","tak","así"],["zemi","zémi","tierra"]]],
+["Wšědny chlěb naš daj nam dźens.","wshiédnï jliep nash dái nam dzhens.","Nuestro pan de cada día dánoslo hoy.",[["wšědny","wshiédnï","de cada día"],["chlěb","jliep","pan"],["daj","dái","da"],["nam","nam","a nosotros"],["dźens","dzhens","hoy"]]],
+["Wodaj nam naše winy, jako my tež wodawamy swojim winikam.","wódai nam náshe wínï, yáko mï tesh wódawamï swóim wínikam.","Perdona nuestras culpas, como también nosotros perdonamos a nuestros deudores.",[["wodaj","wódai","perdona"],["winy","wínï","culpas"],["tež","tesh","también"],["wodawamy","wódawamï","perdonamos"],["winikam","wínikam","a los deudores"]]],
+["A njewjedź nas do spytowanja, ale wumóž nas wot złeho.","a ñéwyech nas do spýtowaña, ále wúmush nas wot zwého.","Y no nos lleves a la tentación, sino líbranos del mal.",[["njewjedź","ñéwyech","no lleves"],["spytowanja","spýtowaña","tentación"],["ale","ále","sino"],["wumóž","wúmush","libra"],["złeho","zwého","mal"]]]],
+"q":[
+["¿Qué se pide para hoy?","El pan","La paz","La lluvia"],
+["¿De qué hay que librarnos?","Del mal","Del frío","Del rey"]]}]}

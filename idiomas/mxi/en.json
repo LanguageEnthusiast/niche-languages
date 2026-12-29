@@ -1,0 +1,409 @@
+{"niveles":[
+["The girls","Understand the lines that the girls of Al-Andalus sang to their mother, their sisters and their beloved."],
+["The tryst","The guardian, the night, the dark-haired one and the morning after, until you can read four whole kharjas."]],
+
+"lecciones":[
+{"w":[
+["mother/mum","mah-mah"],
+["my beloved","khah-bee-bee"],
+["love","ah-moh-reh"],
+["alas/oh","eye"],
+["what (asking)","keh"],
+["I shall do","fah-REH"]],
+"f":[],
+"p":[
+["What shall I do, mother?","keh fah-REH mah-mah"],
+["Mother, oh, my beloved!","mah-mah eye khah-bee-bee"]],
+"g":["The girls' verses","Mozarabic was the Romance language spoken in Al-Andalus. It survives above all in the kharjas: the closing lines of Arabic and Hebrew poems from the 11th to the 13th centuries. It is nearly always a girl speaking, and she is telling her mother."]},
+
+{"n":"So much loving",
+"w":[
+["so much","tahnt"],
+["loving/to love","ah-mah-reh"],
+["eyes","weh-lyosh"],
+["hurt","doh-len"],
+["so","tahn"],
+["badly/ill","mah-leh"]],
+"f":[
+["beloved","khah-beeb"],
+["fell ill","en-fer-mee-ron"],
+["bright","nee-dyosh"],
+["and","eh"]],
+"p":[
+["So much loving, so much loving!","tahnt ah-mah-reh tahnt ah-mah-reh"],
+["Beloved, so much loving!","khah-beeb tahnt ah-mah-reh"],
+["Bright eyes fell ill and hurt so badly.","en-fer-mee-ron weh-lyosh nee-dyosh eh doh-len tahn mah-leh"]],
+"g":["The oldest one","It is by Yosef al-Katib, from before 1042: older than the Song of the Cid. Š is read sh. Welyoš comes from oculos, like Spanish ojos and French yeux; each Romance language changed it in its own way."]},
+
+{"w":[
+["my","mew"],
+["heart","koh-rah-TSON"],
+["me","meeb"],
+["goes away","by-sheh"],
+["ill/sick","en-fer-moh"],
+["when","kahnd"]],
+"f":[
+["from/of","deh"],
+["is","yed"],
+["will heal","shah-nah-rahd"],
+["to me","meh"],
+["hurts","doh-led"],
+["for the","leel"]],
+"p":[
+["My heart goes away from me.","by-sheh mew koh-rah-TSON deh meeb"],
+["So badly it hurts me for the beloved!","tahn mah-leh meh doh-led leel-khah-beeb"],
+["It is ill: when will it heal?","en-fer-moh yed kahnd shah-nah-rahd"]],
+"g":["Two languages in one line","Li-l-habib is Arabic, “for the beloved”, in the middle of a Romance sentence. That is how people spoke: with both languages at once. It is a kharja by Yehuda ha-Levi, a great Jewish poet from Tudela."]},
+
+{"w":[
+["o (calling)","yah"],
+["Lord (God)","rahb"],
+["if","shee"],
+["will return","tor-nah-rahd"],
+["dawn","ahl-bah"],
+["soul","ahl-mah"]],
+"f":[
+["itself","sheh"],
+["radiance","foh-goh-reh"],
+["joy","leh-doh-reh"]],
+"p":[
+["O Lord, will it return to me?","yah rahb shee sheh meh tor-nah-rahd"],
+["Dawn of my radiance!","ahl-bah deh mew foh-goh-reh"],
+["Soul of my joy!","ahl-mah deh mew leh-doh-reh"]],
+"g":["The -d that got lost","Tornarad, sanarad, yed: the he form keeps the -t of Latin, turned into d. Spanish lost it. Ya is Arabic and is used for calling someone."]},
+
+{"n":"The little sisters",
+"w":[
+["tell/say","gah-reed"],
+["you (plural)/you all","bosh"],
+["little sisters","yer-mah-neh-lyahsh"],
+["how/like","koh-moh"],
+["I shall live","bee-breh-yoh"],
+["without","sheen"]],
+"f":[
+["I shall contain","kon-teh-ner-kheh"],
+["the (Arabic)","ahl"],
+["not","non"],
+["where to","ahd ob"],
+["shall I go … him","lee-ray"],
+["seek","deh-mahn-dah-reh"]],
+"p":[
+["Tell me, oh, little sisters!","gah-reed bosh eye yer-mah-neh-lyahsh"],
+["How shall I contain my ill?","koh-moh kon-teh-ner-kheh mew mah-leh"],
+["Without the beloved I shall not live.","sheen ahl-khah-beeb non bee-breh-yoh"],
+["Where shall I go to seek him?","ahd ob lee-ray deh-mahn-dah-reh"]],
+"g":["Little endings in -ello","Hermanilla in Spanish, yermanella here: -ello is the local ending for little, dear things. And the future can still be split in two: kontener-he, “to contain I have”. That is how the Romance future was born."]},
+
+{"n":"The fortune-teller",
+"w":[
+["say (to one)","gah-reh"],
+["fortune-teller","deh-vee-nah"],
+["you are","shosh"],
+["truth","khahkk"],
+["will come","ber-nahd"],
+["my lord","see-dee"]],
+"f":[
+["you foretell","deh-vee-nahsh"],
+["with the","beel"],
+["tell me","gahr-meh"],
+["Isaac","ees-khahk"]],
+"p":[
+["Say, are you a fortune-teller and do you foretell with truth?","gah-reh shosh deh-vee-nah eh deh-vee-nahsh beel-khahkk"],
+["Tell me when my beloved Isaac will come to me.","gahr-meh kahnd meh ber-nahd mew khah-bee-bee ees-khahk"]],
+"g":["Garir, to say","Gare, garid and gar-me are from garir, to speak, a cousin of English garrulous. The h of haqq and habib is breathed out from the throat, softer than the ch in loch."]},
+
+{"n":"My Cidiello",
+"w":[
+["comes","beh-ned"],
+["good","boh-nah"],
+["news","bee-shah-rah"],
+["ray","rah-yoh"],
+["sun","shol"],
+["comes out/rises","yeh-shed"]],
+"f":[
+["since","desh"],
+["Cidello","see-dyeh-lyoh"],
+["in","en"],
+["Guadalajara","wahd ahl-khah-yah-rah"]],
+"p":[
+["Since my Cidello comes, such good news!","desh kahnd mew see-dyeh-lyoh beh-ned tahn boh-nah ahl-bee-shah-rah"],
+["Like a ray of sun he rises in Guadalajara.","koh-moh rah-yoh deh shol yeh-shed en wahd ahl-khah-yah-rah"]],
+"g":["The little Cid","Cidello, “little lord”, was Yosef ben Ferruziel, Jewish doctor to King Alfonso VI. His name is the same word as Cid: sidi, my lord. Wad al-hayara is the river of stones."]},
+
+{"n":"Easter",
+"w":[
+["Easter","pahsh-kah"],
+["he/him","eh-lyeh"],
+["still/yet","ah-OON"],
+["for/by","por"],
+["little son","fee-lee-yoh-loh"],
+["someone else's","ah-lyeh-noh"]],
+"f":[
+["the","lah"],
+["wounding","lah-shrahn-doh"],
+["any more","mahsh"],
+["you sleep","ah-dor-mesh"],
+["on/at","ah"],
+["breast","sheh-noh"]],
+"p":[
+["Easter comes, oh, still without him!","beh-ned lah pahsh-kah eye ah-OON sheen eh-lyeh"],
+["Wounding my heart for him.","lah-shrahn-doh mew koh-rah-TSON por eh-lyeh"],
+["Like someone else's little son, you sleep no more at my breast.","koh-moh shee fee-lee-yoh-loh ah-lyeh-noh non mahsh ah-dor-mesh ah mew sheh-noh"]],
+"g":["Three religions","The kharja speaks of the Christian Easter, the poem is by a Jew and the words are in Arabic or Hebrew letters. Kharjas have no written vowels: each specialist reads them a little differently. Here is one of the readings."]},
+
+{"n":"At the door",
+"w":[
+["door","yah-nah"],
+["this/is","esht"],
+["I wait for","esh-peh-roh"],
+["I shall die","moh-rreh-yoh"],
+["I shall do (I myself)","fah-reh-yoh"],
+["will be","sheh-rahd"]],
+"f":[
+["at/by","ahd"],
+["or","oh"],
+["yourself","teh"],
+["turn away","tol-gahsh"]],
+"p":[
+["My beloved is at the door.","mew ahl-khah-beeb esht ahd yah-nah"],
+["This beloved I wait for: for him I shall die.","esht ahl-khah-beeb esh-peh-roh por eh-lyeh moh-rreh-yoh"],
+["What shall I do, or what will become of me?","keh fah-reh-yoh oh keh sheh-rahd deh meeb"],
+["My beloved, do not turn away from me!","khah-bee-bee non teh tol-gahsh deh meeb"]],
+"g":["Yana, the door","Yana comes from Latin ianua, door, lost in Spanish, whose puerta comes from porta. From the same place come Janus, the god of doors, January and janitor. The -yo of fareyo is “I” stuck onto the verb."]},
+
+{"n":"By night",
+"w":[
+["night","nokh-teh"],
+["name","nwem-neh"],
+["sweet","dol-cheh"],
+["come (order)","ben-teh"],
+["you want","keh-resh"],
+["I shall go","ee-REH-meh"]],
+"f":[
+["mine","myoh"],
+["Ibrahim","ee-brah-kheem"],
+["if not","een non"],
+["you","teeb"],
+["come close to you","leh-gahr-teh"]],
+"p":[
+["My lord Ibrahim, o sweet name!","myoh see-dee ee-brah-kheem yah nwem-neh dol-cheh"],
+["Come to me by night.","ben-teh meeb deh nokh-teh"],
+["If not, if you do not want to, I shall go to you.","een non shee non keh-resh ee-REH-meh teeb"],
+["Tell me where to come close to you.","gahr-meh ahd ob leh-gahr-teh"]],
+"g":["Mib and tib","They come from Latin mihi and tibi, “to me” and “to you”, and need no “to”: bente mib, come to me. Nohte is read with the ch in loch, NOKH-teh: it is halfway between Latin nocte and Spanish noche."]},
+
+{"n":"The spy",
+"w":[
+["guardian","rah-keeb"],
+["I want","keh-roh"],
+["kill/to kill","mah-tah-reh"],
+["handsome","mah-leekh"],
+["mercy","ah-mah-noo"],
+["you (on your own)","too"]],
+"f":[
+["being","esh-tahn-doh"],
+["this (feminine)/this","esh-tah"],
+["o God","yah-lyahkh"]],
+"p":[
+["The guardian not being here, tonight I want love.","non esh-tahn-doh ahl-rah-keeb esh-tah nokh-teh keh-roh ah-moh-reh"],
+["Mercy, mercy, o handsome one!","ah-mah-noo ah-mah-noo yah mah-leekh"],
+["Say, why do you, o God, want to kill me?","gah-reh por keh too meh keh-resh yah-lyahkh mah-tah-reh"]],
+"g":["The one who spoils the tryst","The raqib is a stock character in the poetry of Al-Andalus: the one who watches over lovers. Ya-llah, o God, and law šá lláh, if God wills, lie behind Spanish ojalá, let's hope so."]},
+
+{"n":"The dark one",
+"w":[
+["dark-haired one","ahsh-mahr"],
+["little dark one","shah-mah-reh-lyoh"],
+["little friend","khee-lyeh-lyoh"],
+["will be able","poh-trahd"],
+["bear/to bear","leh-bahr"],
+["absence","gy-bah"]],
+"f":[
+["but/except","ee-lyah"],
+["who","kee"],
+["comfort of the eyes","krraht ah-ly-nighn"]],
+"p":[
+["I do not want, no, little friend, any but the little dark one.","non keh-roh non khee-lyeh-lyoh ee-lyah ahl-shah-mah-reh-lyoh"],
+["O dark-haired one, o comfort of the eyes!","yah ahsh-mahr yah krraht ah-ly-nighn"],
+["Who will be able to bear the absence, my beloved?","kee poh-trahd leh-bahr ahl-gy-bah khah-bee-bee"]],
+"g":["Arabic with a Romance tail","Ašmar is dark in Arabic, and šamarello is the same word with the Romance ending -ello. With jill, friend, it is the same: jillello. Nothing tells better what that Córdoba was like."]},
+
+{"n":"The little mouth",
+"w":[
+["little mouth","boh-keh-lyah"],
+["neck","koh-lyoh"],
+["white","ahl-boh"],
+["little red (one)","khahm-reh-lyah"],
+["little blonde (one)","shah-kreh-lyah"],
+["hair (long)","yoo-meh-lyah"]],
+"f":[
+["under","shoh"],
+["the (masculine)","el"],
+["cherries","khahb ahl-moo-look"]],
+"p":[
+["Under the little blonde hair,","shoh ah-lyoo-meh-lyah shah-kreh-lyah"],
+["the white neck and the little red mouth.","el koh-lyoh ahl-boh eh boh-keh-lyah khahm-reh-lyah"],
+["Little mouth of cherries.","boh-keh-lyah deh khahb ahl-moo-look"]],
+"g":["Grains of kings","Cherries were called habb al-muluk, grains of kings. Hamra is red in Arabic: hence the Alhambra, al-Hamra, the Red One, after the colour of its walls."]},
+
+{"n":"The morning",
+"w":[
+["morning","sah-bahkh"],
+["good (masculine)","boh-noh"],
+["someone else","oh-tree"],
+["you love","ah-mahsh"],
+["I know","seh"],
+["you come","beh-nesh"]],
+"f":[
+["where from","don"],
+["it","lee"],
+["that","keh"]],
+"p":[
+["Good morning, tell me where you come from.","ahl-sah-bahkh boh-noh gahr-meh don beh-nesh"],
+["Now I know that you love someone else.","yah lee seh keh oh-tree ah-mahsh"],
+["Me you do not want.","ah meeb non keh-resh"]],
+"g":["Good morning, with a sting","It is the closest thing to a greeting that is left: this is how she receives the man who turns up at daybreak. There is no hello in the first lesson because none survives. This ya isn't “o” but Spanish ya, already, now: they sound the same."]},
+
+{"n":"The enchantress",
+"w":[
+["sorceress","sah-khah-rah"],
+["come here","ben"],
+["with","kon"],
+["road/way","bee-yah"],
+["shameless one","rah-kee"],
+["faith","nee-yah"]],
+"f":[
+["comes (another form)","beh-neh"],
+["asks for","pee-dee"],
+["go","by"],
+["your","too"],
+["you have","teh-nesh"]],
+"p":[
+["Come here, o sorceress!","ben yah sah-khah-rah"],
+["When he comes, he asks for love.","kahnd beh-neh pee-dee ah-moh-reh"],
+["Go, o shameless one, go on your way!","by yah rah-kee by too bee-yah"],
+["For you have no faith in me.","keh non meh teh-nesh ahl-nee-yah"]],
+"g":["The one who gets angry","It isn't all sighing: in this kharja she throws him out. Biya is Latin via, with b for v as in bene, comes: b and v already sounded alike."]},
+
+{"n":"In Seville",
+"w":[
+["Seville","esh-bee-lyah"],
+["Córdoba","koor-too-bah"],
+["are you all going","by-desh"],
+["merchant","tah-yeer"],
+["jewels","khoo-lee"],
+["out/outside","foh-rah"]],
+"f":[
+["in the clothes of","fee tsy-yee"],
+["will see","beh-rahd"],
+["break (order)","keh-brahd"],
+["mine (plural)","mewsh"]],
+"p":[
+["Are you all going to Seville in the clothes of a merchant?","by-desh ahd esh-bee-lyah fee tsy-yee tah-yeer"],
+["The white neck my lord will see outside.","el koh-lyoh ahl-boh beh-rahd foh-rah mew see-dee"],
+["He will not see the jewels.","non beh-rahd ahl-khoo-lee"],
+["Break, my eyes!","keh-brahd mewsh weh-lyosh"]],
+"g":["From Hispalis to Seville","The name went from Latin Hispalis to Arabic Ešbilya, and from there to Seville. Qurtuba, Córdoba, was in the 10th century one of the biggest cities in the world, with paved and lighted streets."]},
+
+{"w":[
+["I loved","ah-dah-may"],
+["wants","keh-red"],
+["separate/to separate","beh-tah-reh"],
+["his/her","shoo"],
+["girl in love","ah-shee-kah"],
+["necklace","nahts-mah"]],
+"f":[
+["and (before a vowel)","ed"],
+["him","loh"]],
+"p":[
+["For I loved someone else's little son, and he me.","keh ah-dah-may fee-lee-yoh-loh ah-lyeh-noh ed eh-lyeh ah meeb"],
+["His guardian wants to separate him from me.","keh-reh-dloh deh meeb beh-tah-reh shoo ahl-rah-keeb"],
+["O eyes of the girl in love, if you are not here!","yah weh-lyosh deh ah-lah-shee-kah shee non too"]],
+"g":["You have reached the end","With the Christian conquest the Mozarabs gradually took up Spanish, Portuguese or Catalan, and their Romance language died out around the 13th century. It left names of villages and words. Now you can read four whole kharjas under “Poems”."]}],
+
+"poemas":{"titulo":"Kharjas","texto":"Four whole kharjas, the ones you have been reading in pieces. They are the oldest surviving songs in a Romance language of the peninsula. Tap a line to see what it says.",
+"poemas":[
+{"a":"Yosef al-Katib",
+"d":"Before 1042",
+"c":"The oldest that can be dated. It closes a Hebrew poem in honour of two brothers, and one of them died in 1042.",
+"v":[
+["From so much loving, so much loving,","tahnt ah-mah-reh tahnt ah-mah-reh",[["so much","tahnt"],["love","ah-mah-reh"]]],
+["beloved, from so much loving!","khah-beeb tahnt ah-mah-reh",[["beloved","khah-beeb"]]],
+["Bright eyes fell ill","en-fer-mee-ron weh-lyosh nee-dyosh",[["fell ill","en-fer-mee-ron"],["eyes","weh-lyosh"],["bright, healthy","nee-dyosh"]]],
+["and hurt so badly.","eh doh-len tahn mah-leh",[["hurt","doh-len"],["badly","mah-leh"]]]],
+"q":[
+["What has fallen ill?","The eyes","The heart","The mother"],
+["From what?","From loving","From cold","From hunger"]]},
+
+{"a":"Judah ha-Levi",
+"d":"Around 1100",
+"c":"The poet, from Tudela, used several Romance kharjas to end his Hebrew poems. We don't know whether he wrote them or took them from the street.",
+"v":[
+["My heart goes away from me.","by-sheh mew koh-rah-TSON deh meeb",[["goes away","by-sheh"],["my","mew"],["heart","koh-rah-TSON"]]],
+["O Lord, will it return to me?","yah rahb shee sheh meh tor-nah-rahd",[["Lord","rahb"],["will return","tor-nah-rahd"]]],
+["So badly it hurts me for the beloved!","tahn mah-leh meh doh-led leel-khah-beeb",[["hurts","doh-led"],["for the beloved","leel-khah-beeb"]]],
+["It is ill: when will it heal?","en-fer-moh yed kahnd shah-nah-rahd",[["is","yed"],["will heal","shah-nah-rahd"]]]],
+"q":[
+["What is going away from her?","Her heart","Her horse","The night"],
+["Whom is she speaking to?","God","Her mother","A fortune-teller"],
+["What does she ask at the end?","When it will heal","Where he lives","What his name is"]]},
+
+{"a":"Judah ha-Levi",
+"d":"Around 1091",
+"c":"The only one that isn't about love: a welcome in Guadalajara for Yosef ben Ferruziel, the Cidello, doctor to Alfonso VI.",
+"v":[
+["Since my Cidello comes,","desh kahnd mew see-dyeh-lyoh beh-ned",[["little lord","see-dyeh-lyoh"],["comes","beh-ned"]]],
+["what good news!","tahn boh-nah ahl-bee-shah-rah",[["good","boh-nah"],["news","bee-shah-rah"]]],
+["Like a ray of sun he rises","koh-moh rah-yoh deh shol yeh-shed",[["ray","rah-yoh"],["sun","shol"],["rises","yeh-shed"]]],
+["in Guadalajara.","en wahd ahl-khah-yah-rah",[["Guadalajara","wahd ahl-khah-yah-rah"]]]],
+"q":[
+["Who is arriving?","The Cidello","Isaac","The sister"],
+["How does he rise?","Like a ray of sun","Like the moon","Like a river"]]},
+
+{"a":"Ibn Ubada of Málaga",
+"d":"11th century",
+"c":"From the second half of the century, and from a poem in Arabic. She doesn't sit waiting: if he doesn't come, she will go.",
+"v":[
+["My lord Ibrahim,","myoh see-dee ee-brah-kheem",[["my lord","see-dee"]]],
+["o sweet name,","yah nwem-neh dol-cheh",[["name","nwem-neh"],["sweet","dol-cheh"]]],
+["come to me by night.","ben-teh meeb deh nokh-teh",[["come","ben-teh"],["night","nokh-teh"]]],
+["If not, if you do not want to,","een non shee non keh-resh",[["you want","keh-resh"]]],
+["I shall go to you:","ee-REH-meh teeb",[["I shall go","ee-REH-meh"],["to you","teeb"]]],
+["tell me where to come close to you.","gahr-meh ahd ob leh-gahr-teh",[["tell me","gahr-meh"],["where to","ahd ob"],["come close to you","leh-gahr-teh"]]]],
+"q":[
+["When does she want him to come?","By night","At dawn","At Easter"],
+["And if he doesn't want to?","She will go","She will cry","She will look for another"]]}]},
+
+"info":{
+"familia": [
+"Indo-European",
+"Italic",
+"Romance",
+"Ibero-Romance"
+],
+"hablantes": "Nobody for some seven hundred years",
+"detalle": "It is also called Andalusi Romance. It wasn't only for Christians: Muslims and Jews spoke it, along with Arabic. Mozarabic is the name it was given later; in Arabic it was called al-ayamiya, the language of those who aren't Arabs.",
+"historia": [
+"It is the Latin of Visigothic Hispania, which went its own way under Muslim rule from the year 711. In the Córdoba of the caliphate, between 929 and 1031, many people knew both languages.",
+"It was hardly ever written. What is left are the kharjas, some sixty, in Arabic or Hebrew letters and without vowels, and single words in books on plants and in place names.",
+"The kharjas were made known by Samuel Stern in 1948, and changed the history of literature: they were older than anything known in Spanish. The language died out between the 12th and 13th centuries, amid persecutions, moves to the north and the Christian conquest."
+],
+"fuentes": [
+[
+"Alma Wood: Las jarchas mozárabes (copia archivada)",
+"https://web.archive.org/web/20060820072236/http://www.jarchas.net/index-2.html"
+],
+[
+"Wikipedia: Mozarabic language",
+"https://en.wikipedia.org/wiki/Mozarabic_language"
+],
+[
+"Wikipedia: Kharja",
+"https://en.wikipedia.org/wiki/Kharja"
+]
+]
+},
+
+"arte":"Red and white horseshoe arches, like those of the mosque of Córdoba. Through them you can see the Alhambra, the cypresses and the Sierra Nevada at dusk, and a pool with its fountain",
+
+"creditos":"# Sources of the Mozarabic course\n\nVariety: the Andalusi Romance of the kharjas, 11th to 13th centuries.\n\nSentences: none is made up. They are lines from kharjas. The manuscripts are in Arabic or Hebrew letters and almost without vowels, and each specialist reads them differently; the course nearly always follows the readings of Emilio García Gómez (1965), with others by Stern, Menéndez Pidal, Cantera and Armistead. The number is that of the compilation by Alma Wood Rivera, “Las jarchas mozárabes: una compilación de lecturas” (thesis, Monterrey, 1969), read in an [archived copy](https://web.archive.org/web/20060820072236/http://www.jarchas.net/index-2.html), which gathers everyone's readings. [Jarcha](https://es.wikipedia.org/wiki/Jarcha) on the Spanish Wikipedia has also been looked at.\n\nSpelling: made uniform by the course so that each word is always written the same way. That is why kuand goes as kand, mibe and mibi as mib, and el, he, as elle. Š sounds sh. It is not the spelling of any manuscript.\n\nDoubts: for some kharjas it isn't even certain that they are in Romance, and there are lines with five different readings. The course gives only one. The words Qurtuba and nazma, and the single uses of sabah, niya and tayir, are Andalusi Arabic.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. Translations, pronunciation, grammar and history notes were written for the course. No specialist has reviewed them.\n\nFlag: drawn for the app. It stands for the caliphate of Córdoba. None survives; white was the colour of the Umayyads, and the eight-pointed star and the borders are additions by the course. Cover and border: drawn for the app, after the mosque of Córdoba and the Alhambra.\n\n## Mamma\n- Ké faré, mamma? — What shall I do, mother? (kharja14)\n- Mamma, ay habibi! — Mother, oh, my beloved! (kharja35)\n\n## So much loving\n- Tant' amare, tant' amare! — So much loving, so much loving! (kharja18)\n- Habib, tant' amare! — Beloved, so much loving! (kharja18)\n- Enfermiron welyoš nidioš e dolen tan male. — Bright eyes fell ill and hurt so badly. (kharja18)\n\n## Mew qorazón\n- Bay-še mew qorazón de mib. — My heart goes away from me. (kharja9)\n- Tan male me doled li-l-habib! — So badly it hurts me for the beloved! (kharja9)\n- Enfermo yed: kand šanarad? — It is ill: when will it heal? (kharja9)\n\n## Ya Rabb\n- Ya Rabb, ši še me tornarad? — O Lord, will it return to me? (kharja9)\n- Alba de mew fogore! — Dawn of my radiance! (kharja26)\n- Alma de mew ledore! — Soul of my joy! (kharja26)\n\n## The little sisters\n- Garid boš, ay yermanellaš! — Tell me, oh, little sisters! (kharja4)\n- Komo kontener-he mew male? — How shall I contain my ill? (kharja4)\n- Šin al-habib non bibreyo. — Without the beloved I shall not live. (kharja4)\n- Ad ob l'irey demandare? — Where shall I go to seek him? (kharja4)\n\n## The fortune-teller\n- Gare, šoš devina e devinaš bi-l-haqq? — Say, are you a fortune-teller and do you foretell with truth? (kharja2)\n- Gar-me kand me bernad mew habibi Ishaq. — Tell me when my beloved Isaac will come to me. (kharja2)\n\n## My Cidiello\n- Deš kand mew Sidiello bened, tan bona al-bišara! — Since my Cidello comes, such good news! (kharja3)\n- Komo rayo de šol yešed en Wad al-hayara. — Like a ray of sun he rises in Guadalajara. (kharja3)\n\n## Easter\n- Bened la Paška, ay, aún šin elle! — Easter comes, oh, still without him! (kharja5)\n- Lašrando mew qorazón por elle. — Wounding my heart for him. (kharja5)\n- Komo ši filiyolo alyeno, non maš adormeš a mew šeno. — Like someone else's little son, you sleep no more at my breast. (kharja7)\n\n## At the door\n- Mew al-habib ešt' ad yana. — My beloved is at the door. (kharja14)\n- Ešt' al-habib ešpero: por elle morreyo. — This beloved I wait for: for him I shall die. (kharja15)\n- Ké fareyo, o ké šerad de mib? — What shall I do, or what will become of me? (kharja16)\n- Habibi, non te tolgaš de mib! — My beloved, do not turn away from me! (kharja16)\n\n## By night\n- Mio sidi Ibrahim, ya nuemne dolche! — My lord Ibrahim, o sweet name! (kharja23)\n- Bente mib de nohte. — Come to me by night. (kharja23)\n- In non, ši non kereš, iréme tib. — If not, if you do not want to, I shall go to you. (kharja23)\n- Gar-me ad ob legarte. — Tell me where to come close to you. (kharja23)\n\n## The spy\n- Non eštando al-raqib, ešta nohte kero amore. — The guardian not being here, tonight I want love. (kharja26)\n- Amanu, amanu, ya malih! — Mercy, mercy, o handsome one! (kharja27)\n- Gare, por ké tú me kereš, ya-llah, matare? — Say, why do you, o God, want to kill me? (kharja27)\n\n## The dark one\n- Non kero, non, jillello, illa al-šamarello. — I do not want, no, little friend, any but the little dark one. (kharja34)\n- Ya ašmar, ya qurrat al-ainain! — O dark-haired one, o comfort of the eyes! (kharja20)\n- Ki potrad lebar al-gaiba, habibi? — Who will be able to bear the absence, my beloved? (kharja20)\n\n## The little mouth\n- Šo al-yummella šaqrella, — Under the little blonde hair, (kharja35)\n- el kollo albo e bokella hamrella. — the white neck and the little red mouth. (kharja35)\n- Bokella de habb al-muluk. — Little mouth of cherries. (kharja33)\n\n## The morning\n- Al-sabah bono, gar-me d'on beneš. — Good morning, tell me where you come from. (kharja17)\n- Ya l'i sé ke otri amaš. — Now I know that you love someone else. (kharja17)\n- A mib non kereš. — Me you do not want. (kharja17)\n\n## The enchantress\n- Ben, ya sahhara! — Come here, o sorceress! (kharja29)\n- Kand bene, pidi amore. — When he comes, he asks for love. (kharja29)\n- Bay, ya raqi', bay tu biya! — Go, o shameless one, go on your way! (kharja19)\n- Ke non me teneš al-niya. — For you have no faith in me. (kharja19)\n\n## In Seville\n- Baydeš ad Ešbilya fi zayyi tayir? — Are you all going to Seville in the clothes of a merchant? (kharja13)\n- El kollo albo berad fora mew sidi. — The white neck my lord will see outside. (kharja11)\n- Non berad al-huli. — He will not see the jewels. (kharja11)\n- Kebrad, mewš welyoš! — Break, my eyes! (kharja10)\n\n## Šu al-raqib\n- Ke adamey filiyolo alyeno, ed elle a mib. — For I loved someone else's little son, and he me. (kharja21)\n- Kered-lo de mib betare šu al-raqib. — His guardian wants to separate him from me. (kharja21)\n- Ya welyoš de al-ašiqa, ši non tú! — O eyes of the girl in love, if you are not here! (kharja24)\n"}

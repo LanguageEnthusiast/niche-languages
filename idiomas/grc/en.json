@@ -1,0 +1,678 @@
+{"niveles":[
+["First steps","Introduce yourself, talk about your family, your home and the weather, and understand short sentences from ancient texts."],
+["From Sparta to Delphi","Weapons, gods, clothes, verbs and the sea, and reading maxims and famous sayings with no help."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello","KHY-reh","It means “rejoice”, and it is also used for leaving. To several people, χαίρετε (khairete).","kh ah ee r eh"],
+["farewell","EH-rroh-soh","This is how letters ended. It means “be in good health”.","eh rr silent oh s oh"],
+["thanks/grace/favour","KHAH-rees","To thank someone is χάριν ἔχειν (kharin ekhein).","kh ah r ee s"],
+["yes","ny","","n ah ee"],
+["no","oo","Before a vowel, οὐκ (ouk), or οὐχ (oukh) if that vowel has a breath.","oo silent"],
+["well","ehw","It is in euphony and in euphemism.","eh oo"]],
+"f":[
+["lord/sir","KÜ-ryeh"],
+["the","hoh"],
+["king","bah-see-LEHWS"],
+["of the","tohn"],
+["Jews","yoo-DAH-yohn"]],
+"p":[
+["Yes, lord","ny KÜ-ryeh"],
+["Hail, king of the Jews!","KHY-reh hoh bah-see-LEHWS tohn yoo-DAH-yohn"]],
+"g":["How the lessons are set out","The text is in Greek letters, and underneath you have the transliteration and then how it sounds, with the stressed syllable in capitals. If you don't know the letters yet, start with the alphabet section: there are 24 and many will look familiar. The sentences aren't made up: they come from ancient texts, from the sayings of the Spartans to the Gospels."]},
+
+{"n":"Questions",
+"w":[
+["what","tee","Also why.","t ee"],
+["who","tees","With no accent of its own, τις (tis) is “someone” or “a certain”.","t ee s"],
+["where","poo","","p oo silent"],
+["where from","POH-then","","p oh th eh n"],
+["how","pohs","","p oh s"],
+["when","POH-teh","","p oh t eh"]],
+"f":[
+["are","ay"],
+["you","sü"],
+["are (they)","ay-SEEN"],
+["the (plural)","hoy"],
+["enemies","poh-LEH-myoy"]],
+"p":[
+["Where are you from?","POH-then ay sü"],
+["Where are the enemies?","poo ay-SEEN hoy poh-LEH-myoy"]],
+"g":["A semicolon that asks","In Greek the question mark is written like our semicolon. The second sentence is from Sparta: King Agis used to say that the Lacedaemonians don't ask how many the enemies are, but where they are."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","eh-GOH","This is where ego comes from.","eh g oh"],
+["you","sü","","s ü"],
+["he/himself","ow-TOS","It is in automobile and autograph.","ah oo t oh s"],
+["she/herself","ow-TAY","","ah oo t ay"],
+["we","hay-MAYS","","hay m eh ee s"],
+["you (plural)/you all","hü-MAYS","","hü m eh ee s"]],
+"f":[
+["am","ay-mee"],
+["the (feminine)","hay"],
+["door","THÜ-rah"],
+["friends","FEE-loy"],
+["my","moo"],
+["are (you all)","es-TEH"]],
+"p":[
+["I am the door","eh-GOH ay-mee hay THÜ-rah"],
+["You are my friends","hü-MAYS FEE-loy moo es-TEH"]],
+"g":["I am, you are, he is","The verb to be: εἰμί (eimi), I am; εἶ (ei), you are; ἐστί (esti) or ἐστίν (estin), he or she is; ἐσμέν (esmen), we are; ἐστέ (este), you all are; εἰσί (eisi) or εἰσίν (eisin), they are. The verb already says who, so the pronoun is only added for emphasis."]},
+
+{"n":"How you feel",
+"w":[
+["happy/blessed","mah-KAH-ryos","","m ah k ah r ee oh s"],
+["healthy","hü-GYAYS","This is where hygiene comes from.","hü g ee ay s"],
+["strong","ees-khü-ROS","","ee s kh ü r oh s"],
+["I am ill","noh-SOH","From νόσος (nosos), illness.","n oh s oh"],
+["I am hungry","pay-NOH","","p eh ee n oh"],
+["I am thirsty","deep-SOH","It is in polydipsia, excessive thirst, and dipsomaniac.","d ee ps oh"]],
+"f":[
+["do you want/you want","THEH-lays"],
+["become","geh-NES-thy"],
+["comes","ER-kheh-ty"],
+["stronger","ees-khü-ROH-teh-ROS"]],
+"p":[
+["Do you want to become healthy?","THEH-lays hü-GYAYS geh-NES-thy"],
+["He who is stronger than I is coming","ER-kheh-ty hoh ees-khü-ROH-teh-ROS moo"]],
+"g":["A verb is named by “I”","Greek dictionaries don't give the infinitive but the I form: νοσῶ (nosō), I am ill; λέγω (legō), I say. That is how you will see verbs in this course. Nearly all end in -ω."]},
+
+{"n":"Name and language",
+"w":[
+["name","OH-noh-mah","It is in synonym and in anonymous.","oh n oh m ah"],
+["language/tongue","GLOHT-tah","So in Athens. Elsewhere, γλῶσσα (glōssa). It gives glottis, polyglot and glossary.","g l oh t t ah"],
+["word/reason/speech","LOH-gos","Also reason and speech. It is in dialogue and in psychology.","l oh g oh s"],
+["I say/I speak","LEH-goh","","l eh g oh"],
+["friend","FEE-los","It is in philosophy, friendship with wisdom.","f ee l oh s"],
+["I call","kah-LOH","","k ah l oh"]],
+"f":[
+["John","yoh-AH-nays"],
+["is","es-TEE"],
+["the (neuter)","toh"],
+["his","ow-TOO"],
+["to you","soy"],
+["is (also this way)","es-TEEN"]],
+"p":[
+["John is his name","yoh-AH-nays es-TEE toh OH-noh-mah ow-TOO"],
+["What is your name?","tee soy es-TEEN OH-noh-mah"]],
+"g":["Three words for “the”","Greek nouns are masculine, feminine or neuter, and “the” changes with them: ὁ λόγος (ho logos), the word, is masculine; ἡ γλῶσσα (hē glōssa), the tongue, feminine; τὸ ὄνομα (to onoma), the name, neuter. There is no word for “a”."]},
+
+{"n":"The family",
+"w":[
+["father","pah-TAYR","","p ah t ay r"],
+["mother","MAY-tayr","","m ay t ay r"],
+["brother","ah-del-FOS","It means “from the same womb”. Hence the name of Philadelphia, brotherly love.","ah d eh l f oh s"],
+["sister","ah-del-FAY","","ah d eh l f ay"],
+["son","hü-YOS","","hü ee oh s"],
+["daughter","thü-GAH-tayr","","th ü g ah t ay r"]],
+"f":[
+["loves","ah-gah-PAH"],
+["the (direct object)","ton"],
+["son (direct object)","hü-YON"],
+["brothers","ah-del-FOY"]],
+"p":[
+["The father loves the son","hoh pah-TAYR ah-gah-PAH ton hü-YON"],
+["You are brothers","hü-MAYS ah-del-FOY es-teh"]],
+"g":["Words change their ending","The end of a word tells you its part in the sentence: ὁ πατήρ (ho patēr), the father who loves; τὸν πατέρα (ton patera), the father who is loved. English does this only in he and him. That is why the order is so free: “the father loves the son” can start with the son without changing its meaning."]},
+
+{"n":"People",
+"w":[
+["person/human being/man","AHN-throh-pos","It is in anthropology.","ah n th r oh p oh s"],
+["man (male)/husband","ah-NAYR","It is in Andrew, the manly one.","ah n ay r"],
+["woman/wife","gü-NAY","It is in gynaecology.","g ü n ay"],
+["child/boy/girl","pighs","It is in paediatrics and in pedagogue.","p ah ee s"],
+["king","bah-see-LEHWS","Sparta had two at a time. Basilica comes from here, and so does Basil.","b ah s ee l eh oo s"],
+["stranger/foreigner/guest","KSEH-nos","","ks eh n oh s"]],
+"f":[
+["your","soo"],
+["being","ohn"],
+["well-behaved","KOS-myos"],
+["be","EES-thee"],
+["came","AYL-then"]],
+"p":[
+["Your king comes to you","hoh bah-see-LEHWS soo ER-kheh-TY soy"],
+["As a child, be well-behaved","pighs ohn KOS-myos EES-thee"],
+["A man came","AYL-then ah-NAYR"]],
+"g":["Stranger and guest","ξένος (xenos) is both the foreigner and the guest. Welcoming whoever came from afar was a sacred duty, ξενία (xenia), protected by Zeus. The opposite is xenophobia, a modern word made of two Greek pieces."]},
+
+{"n":"Eating",
+"w":[
+["bread","AHR-tos","","ah r t oh s"],
+["cheese","tü-ROS","","t ü r oh s"],
+["meat","KREH-ahs","It is in pancreas, “all meat”.","k r eh ah s"],
+["fish","eekh-THÜS","It is in ichthyology.","ee kh th ü s"],
+["wheat/grain/food","SEE-tos","Also food in general. Parasite comes from here, someone who eats beside another.","s ee t oh s"],
+["fig","SÜ-kon","","s ü k oh n"]],
+"f":[
+["loaves","AHR-toos"],
+["not (before a vowel)","ook"],
+["we have","EH-khoh-men"],
+["lend","KHRAY-SON"],
+["me","moy"],
+["three","trays"]],
+"p":[
+["We have no loaves","AHR-toos ook EH-khoh-men"],
+["Lend me three loaves","KHRAY-SON moy trays AHR-toos"]],
+"g":["The one who shows figs","συκοφάντης (sykophantēs), sycophant, was an informer in Athens before it was a flatterer in English. The word joins σῦκον (sykon), fig, and the verb to show, but even the ancients argued about why."]},
+
+{"n":"Drinking",
+"w":[
+["water","HÜ-dohr","It is in hydraulic.","hü d oh r"],
+["wine","OY-nos","It was drunk mixed with water. It is in oenology.","oh ee n oh s"],
+["milk","GAH-lah","Galaxy comes from here, the circle of milk.","g ah l ah"],
+["olive oil/oil","EH-lah-yon","It is in petroleum, by way of Latin.","eh l ah ee oh n"],
+["vinegar","OH-ksos","","oh ks oh s"],
+["cup","poh-TAY-ryon","","p oh t ay r ee oh n"]],
+"f":[
+["give","dos"],
+["this","TOO-toh"],
+["and","ky"],
+["for/because","gahr"],
+["much","poh-LÜS"],
+["there was/was","ayn"]],
+"p":[
+["Give me this water","dos moy TOO-toh toh HÜ-dohr"],
+["For there was much wine","ky gahr OY-nos poh-LÜS ayn"]],
+"g":["The breath at the start","A vowel at the start of a word always wears a mark. If it opens like a c, ὕδωρ (hydōr), it is said with a breath, a soft h: that is why hydraulic has an h. If it faces the other way, οἶνος (oinos), it is silent."]},
+
+{"n":"The house",
+"w":[
+["house/home","oy-KEE-ah","","oh ee k ee ah"],
+["door","THÜ-rah","","th ü r ah"],
+["fire","pür","It is in pyrotechnics, and it is a cousin of fire itself.","p ü r"],
+["bed/couch","KLEE-nay","It was also used for eating while lying down. Clinic comes from here.","k l ee n ay"],
+["table","TRAH-ped-sah","It has four legs, and hence the name. Trapeze and trapezium come from here.","t r ah p eh ds ah"],
+["lamp","LÜKH-nos","","l ü kh n oh s"]],
+"f":[
+["already/now","AY-day"],
+["is shut","KEH-klays-ty"],
+["take up","AH-RON"],
+["the (feminine, direct object)","tayn"],
+["bed (direct object)","KLEE-nayn"]],
+"p":[
+["The door is already shut","AY-day hay THÜ-rah KEH-klays-ty"],
+["Take up your bed","AH-RON soo tayn KLEE-nayn"]],
+"g":["The rules of the house","οἶκος (oikos) is the house with all that is in it, people and goods. From οἶκος (oikos) and νόμος (nomos), law, comes οἰκονομία (oikonomia), running the house well: our economy. And ecology is the study of everyone's house."]},
+
+{"n":"Animals",
+"w":[
+["dog","KÜ-ohn","From its family is κυνικός (kynikos), cynic, “he who lives like a dog”.","k ü oh n"],
+["horse","HEEP-pos","It is in hippodrome and in hippopotamus, the river horse.","hee p p oh s"],
+["wolf","LÜ-kos","","l ü k oh s"],
+["sheep","PROH-bah-ton","","p r oh b ah t oh n"],
+["cock","ah-LEK-tohr","In Athens people said ἀλεκτρυών (alektryōn) more.","ah l eh k t oh r"],
+["ox/cow","boos","It does for both the ox and the cow.","b oo silent s"]],
+"f":[
+["at once","ehw-THEH-ohs"],
+["crowed","eh-FOH-nay-sen"],
+["other","ahl-lah"],
+["sheep (plural)","PROH-bah-tah"],
+["I have","EH-khoh"]],
+"p":[
+["And at once a cock crowed","ky ehw-THEH-ohs ah-LEK-tohr eh-FOH-nay-sen"],
+["And I have other sheep","ky ahl-lah PROH-bah-tah EH-khoh"]],
+"g":["Fond of horses","Many Greek names tell you something. Φίλιππος (Philippos), Philip, is fond of horses, and Hippolyta and Hippocrates have one inside them too."]},
+
+{"n":"What things are like",
+"w":[
+["big/great","MEH-gahs","It is in megaphone.","m eh g ah s"],
+["small/little","mee-KROS","It is in microphone.","m ee k r oh s"],
+["new/young","NEH-os","","n eh oh s"],
+["old","pah-lah-YOS","It is in palaeolithic.","p ah l ah ee oh s"],
+["good","ah-gah-THOS","Agatha comes from here.","ah g ah th oh s"],
+["bad","kah-KOS","It is in cacophony.","k ah k oh s"]],
+"f":[
+["bursts","RAY-ssay"],
+["the (plural, direct object)","toos"],
+["wineskins","ahs-KOOS"],
+["in the","tay"],
+["stature","hay-lee-KEE-ah"]],
+"p":[
+["New wine bursts the wineskins","RAY-ssay hoh OY-nos hoh NEH-os toos ahs-KOOS"],
+["He was small in stature","tay hay-lee-KEE-ah mee-KROS ayn"]],
+"g":["Good man, good woman, good thing","Most adjectives have three forms: ἀγαθός (agathos), for a man; ἀγαθή (agathē), for a woman; ἀγαθόν (agathon), for a thing. After ε, ι or ρ, the feminine ends in -α: νέα (nea), παλαιά (palaia), μικρά (mikra)."]},
+
+{"n":"Colours and light",
+"w":[
+["white","lehw-KOS","It is in leucocyte and leukaemia.","l eh oo k oh s"],
+["black","MEH-lahs","It is in melancholy, black bile, and in melanin.","m eh l ah s"],
+["red","eh-rü-THROS","It is in erythrocyte.","eh r ü th r oh s"],
+["green","khloh-ROS","The pale green of new leaves. It is in chlorophyll.","kh l oh r oh s"],
+["light","fohs","It is in photography, writing with light.","f oh s"],
+["darkness","SKOH-tos","","s k oh t oh s"]],
+"f":[
+["of the (one)","too"],
+["world","KOS-moo"],
+["true","ah-lay-thee-NON"],
+["on the one hand","men"]],
+"p":[
+["I am the light of the world","fohs ay-mee too KOS-moo"],
+["It was the true light","ayn toh fohs toh ah-lay-thee-NON"],
+["And it was already dark","ky ayn men SKOH-tos AY-day"]],
+"g":["The black broth","Sparta's most famous dish was μέλας ζωμός (melas zōmos), black broth, eaten at the common tables. According to Plutarch it was what the old men liked best, and they left the meat for the young."]},
+
+{"n":"Numbers 1 to 5",
+"w":[
+["one","hays","Feminine, μία (mia), and neuter, ἕν (hen).","heh ee s"],
+["two","DÜ-oh","","d ü oh"],
+["three (people)","trays","Neuter, τρία (tria).","t r eh ee s"],
+["four","TET-tah-res","Outside Athens, τέσσαρες (tessares). It is in tetrahedron.","t eh t t ah r eh s"],
+["five","PEN-teh","It is in pentagon.","p eh n t eh"],
+["first","PROH-tos","It is in protagonist, the first actor.","p r oh t oh s"]],
+"f":[
+["there","en-TOW-thah"],
+["stayed","EH-may-nen"],
+["days","hay-MEH-rahs"],
+["husbands/men","AHN-drahs"],
+["you have had","ES-khes"]],
+"p":[
+["There he stayed for three days","en-TOW-thah EH-may-nen hay-MEH-rahs trays"],
+["For you have had five husbands","PEN-teh gahr AHN-drahs ES-khes"]],
+"g":["Counting with letters","The Greeks wrote numbers with the letters of the alphabet and a little stroke: αʹ is 1, βʹ is 2, γʹ is 3. Numbers one to four change with the gender; from five on they don't."]},
+
+{"n":"Numbers 6 to 12",
+"w":[
+["six","heks","It is in hexagon.","heh ks"],
+["seven","hep-TAH","","heh p t ah"],
+["eight","ok-TOH","Octopus comes from here, eight feet.","oh k t oh"],
+["nine","eh-NEH-ah","","eh n n eh ah"],
+["ten","DEH-kah","It is in decade.","d eh k ah"],
+["twelve","DOH-deh-kah","","d oh d eh k ah"]],
+"f":[
+["so/therefore","oon"],
+["were/there were","AY-sahn"],
+["but/and","deh"]],
+"p":[
+["So there were seven brothers","hep-TAH oon ah-del-FOY AY-sahn"],
+["But the nine, where are they?","hoy deh eh-NEH-ah poo"]],
+"g":["The breath and the s","Where Latin and English keep an s, Greek left only a breath: ἕξ (hex) and six, ἑπτά (hepta) and seven, ὑπέρ (hyper) and super. That is why we say hexagon and six, heptagon and seven."]},
+
+{"n":"The city",
+"w":[
+["city/city-state","POH-lees","It was also the state. It is in politics and in Constantinople.","p oh l ee s"],
+["market/square","ah-goh-RAH","","ah g oh r ah"],
+["road/way","hoh-DOS","It is in method and in exodus.","hoh d oh s"],
+["sanctuary","hyeh-RON","","hee eh r oh n"],
+["city wall","TAY-khos","","t eh ee kh oh s"],
+["country/land/place","KHOH-rah","","kh oh r ah"]],
+"f":[
+["went","AYL-thon"],
+["to/into","ays"],
+["city (direct object)","POH-leen"],
+["one (feminine)","MEE-ah"],
+["towards","pros"]],
+"p":[
+["And they went to the city","ky AYL-thon ays tayn POH-leen"],
+["And there is one road towards this","MEE-ah deh hoh-DOS pros TOO-toh"]],
+"g":["The city with no walls","Sparta had no walls. When King Agesilaus was asked why, he pointed to the armed citizens and said that those were the walls."]},
+
+{"n":"Nature",
+"w":[
+["mountain","OH-ros","It is in orography.","oh r oh s"],
+["sea","THAH-laht-tah","Outside Athens, θάλασσα (thalassa).","th ah l ah t t ah"],
+["river","poh-tah-MOS","It is in Mesopotamia, between rivers.","p oh t ah m oh s"],
+["tree","DEN-dron","It is in rhododendron.","d eh n d r oh n"],
+["stone","LEE-thos","It is in neolithic and in lithography.","l ee th oh s"],
+["earth/land","gay","It is in geography and in George, who works the land.","g ay"]],
+"f":[
+["took away","AY-rahn"],
+["stone (direct object)","LEE-thon"],
+["everything","PAHN-tah"],
+["gives birth to","TEEK-tay"]],
+"p":[
+["So they took away the stone","AY-rahn oon ton LEE-thon"],
+["The sea, the sea!","THAH-laht-tah THAH-laht-tah"],
+["The earth gives birth to everything","gay PAHN-tah TEEK-tay"]],
+"g":["The sea, the sea!","In the year 400 BC some ten thousand Greek mercenaries, led by the Spartan Cheirisophus, were walking back from Babylon through snowy mountains. When at last they saw the Black Sea they began to shout. Xenophon, who was with them, tells it in the Ἀνάβασις (Anabasis)."]},
+
+{"n":"The weather",
+"w":[
+["sun","HAY-lyos","It is in helium and in heliotrope, which turns to the sun.","hay l ee oh s"],
+["rain/downpour","OM-bros","","oh m b r oh s"],
+["snow","khyohn","","kh ee oh n"],
+["wind","AH-neh-mos","It is in anemone.","ah n eh m oh s"],
+["winter/storm","khay-MOHN","Also storm.","kh eh ee m oh n"],
+["cold","PSÜ-khos","","ps ü kh oh s"]],
+"f":[
+["when (at the time)","HOH-teh"],
+["set (the sun)","EH-dü"],
+["dropped","eh-KOH-pah-sen"],
+["because/that","HOH-tee"]],
+"p":[
+["When the sun set","HOH-teh EH-dü hoh HAY-lyos"],
+["And the wind dropped","ky eh-KOH-pah-sen hoh AH-neh-mos"],
+["Because it was cold","HOH-tee PSÜ-khos ayn"],
+["Rain is coming","OM-bros ER-kheh-ty"]],
+"g":["It was, there was","ἦν (ēn) is the past form of to be for he, she or it: was. It also does for “there was” and for the weather: ψῦχος ἦν (psykhos ēn), it was cold. In the plural, ἦσαν (ēsan)."]},
+
+{"n":"When",
+"w":[
+["day","hay-MEH-rah","Ephemeral comes from here, lasting a day.","hay m eh r ah"],
+["night","nüks","","n ü ks"],
+["today","TAY-meh-ron","Outside Athens, σήμερον (sēmeron).","t ay m eh r oh n"],
+["yesterday","khthes","","kh th eh s"],
+["tomorrow","OW-ryon","","ah oo r ee oh n"],
+["now","nün","","n ü n"]],
+"f":[
+["Laconians","LAH-koh-nes"],
+["don't (to forbid)","may"],
+["worry","meh-reem-NAY-say-teh"]],
+"p":[
+["What day is today?","tees es-teen hay-MEH-rah TAY-meh-ron"],
+["Where are the Laconians now?","poo nün ay-SEEN hoy LAH-koh-nes"],
+["So do not worry about tomorrow","may oon meh-reem-NAY-say-teh ays tayn OW-ryon"]],
+"g":["On the one hand, on the other","The Greeks loved to contrast things. μέν (men) marks the first and δέ (de), the second: “the night, on the one hand, rests; the day, on the other, works”. They nearly always go second and often need no translation."]},
+
+{"n":"Knowing",
+"w":[
+["I know","OY-dah","","oh ee d ah"],
+["I learn","mahn-THAH-noh","From its family is mathematics, “what is learnt”.","m ah n th ah n oh"],
+["I ask","eh-roh-TOH","","eh r oh t oh"],
+["I hear/I listen","ah-KOO-oh","It is in acoustics.","ah k oo silent oh"],
+["truth","ah-LAY-theh-yah","","ah l ay th eh ee ah"],
+["wise","soh-FOS","From σοφία (sophia), wisdom. It is in Sophia.","s oh f oh s"]],
+"f":[
+["you all (direct object)","hü-MAHS"],
+["learning","mahn-THAH-nohn"],
+["get tired","KAHM-neh"],
+["will set free","eh-lehw-theh-ROH-say"]],
+"p":[
+["I do not know where you are from","ook OY-dah hü-MAHS POH-then es-TEH"],
+["Do not get tired of learning","mahn-THAH-nohn may KAHM-neh"],
+["And the truth will set you free","ky hay ah-LAY-theh-yah eh-lehw-theh-ROH-say hü-MAHS"]],
+"g":["Philosopher","φιλόσοφος (philosophos) is someone who loves wisdom, not someone who already has it. “I only know that I know nothing” isn't in any text of Plato's in those words: what he tells is that Socrates didn't think he knew what he didn't know."]},
+
+{"n":"Buying and giving",
+"w":[
+["I buy","ah-goh-RAHD-soh","What you do in the ἀγορά (agora).","ah g oh r ah ds oh"],
+["I sell","poh-LOH","It is in monopoly, a single seller.","p oh l oh"],
+["money/silver","ahr-GÜ-ryon","","ah r g ü r ee oh n"],
+["gold","khrü-SOS","It is in chrysanthemum, flower of gold.","kh r ü s oh s"],
+["gift","DOH-ron","It is in Theodore, gift of god.","d oh r oh n"],
+["poor/beggar","ptoh-KHOS","","p t oh kh oh s"]],
+"f":[
+["gold (direct object)","khrü-SON"],
+["frankincense","LEE-bah-non"],
+["myrrh","SMÜR-nahn"],
+["sent","EH-pemp-sen"],
+["to him/him","ow-TOH"],
+["gifts","DOH-rah"]],
+"p":[
+["Gold and frankincense and myrrh","khrü-SON ky LEE-bah-non ky SMÜR-nahn"],
+["So he sent him gifts","EH-pemp-sen oon ow-TOH DOH-rah"]],
+"g":["The speech of Sparta","In Sparta people spoke Doric, not Attic. The clearest sign is a long a where Athens has η: ἁ (ha) for ἡ (hē), the; Σπάρτα (Sparta) for Σπάρτη (Spartē)."]},
+
+{"n":"Asking for help",
+"w":[
+["doctor","yah-TROS","It is in paediatrician and in psychiatrist.","ee ah t r oh s"],
+["medicine/remedy/poison","FAHR-mah-kon","Also poison. Pharmacy comes from here.","f ah r m ah k oh n"],
+["I help","boh-ay-THOH","","b oh ay th oh"],
+["I save","SOHD-soh","","s oh ds oh"],
+["fear","FOH-bos","It is in claustrophobia.","f oh b oh s"],
+["voice/sound","foh-NAY","It is in telephone, a voice from afar.","f oh n ay"]],
+"f":[
+["friends (to the)","FEE-loys"],
+["help (order)","boh-AY-thay"],
+["save (order)","SOH-son"],
+["yourself","seh-ow-TON"],
+["us","hay-MAHS"]],
+"p":[
+["Help your friends","FEE-loys boh-AY-thay"],
+["Save yourself and us","SOH-son seh-ow-TON ky hay-MAHS"]],
+"g":["Giving orders","To ask or order one person to do something, the verb usually ends in -ε or a long vowel: λέγε (lege), say; βοήθει (boēthei), help. Others end in -σον: σῶσον (sōson), save. To forbid, μή (mē) goes in front."]},
+
+{"n":"The hoplite's weapons",
+"w":[
+["hoplite/foot soldier","hoh-PLEE-tays","From ὅπλα (hopla), weapons.","hoh p l ee t ay s"],
+["shield","ahs-PEES","Round, of wood and bronze, nearly a metre across.","ah s p ee s"],
+["spear","DOH-rü","It was the main weapon.","d oh r ü"],
+["sword","KSEE-fos","That of Sparta was famous for being short.","ks ee f oh s"],
+["helmet","KRAH-nos","","k r ah n oh s"],
+["breastplate/chest","THOH-rahks","Also the chest: thorax comes from here.","th oh r ah ks"]],
+"f":[
+["either/or","ay"],
+["this one (the shield)","tahn"],
+["upon/on","eh-PEE"],
+["it (the shield)","tahs"],
+["wounds","tee-TROHS-kay"],
+["body","SOH-mah"]],
+"p":[
+["Either with it or upon it","ay tahn ay eh-PEE tahs"],
+["The sword wounds the body","KSEE-fos tee-TROHS-kay SOH-mah"]],
+"g":["With it or on it","This is what a Spartan mother said on giving her son his shield, according to Plutarch. It is in Doric and so condensed that only the articles are left: “either this, or on this”. It is usually understood like this: come back with your shield, because those who fled threw it away, or dead upon it."]},
+
+{"n":"War and peace",
+"w":[
+["war","POH-leh-mos","It is in polemic.","p oh l eh m oh s"],
+["peace","ay-RAY-nay","Irene comes from here.","eh ee r ay n ay"],
+["victory","NEE-kay","It is also the goddess of victory, Nike.","n ee k ay"],
+["battle/fight","MAH-khay","It is in logomachy, a battle of words.","m ah kh ay"],
+["soldier","strah-TYOH-tays","From στρατός (stratos), army. It is in strategy.","s t r ah t ee oh t ay s"],
+["enemy","poh-LEH-myos","","p oh l eh m ee oh s"]],
+"f":[
+["having come","moh-LOHN"],
+["take","lah-BEH"],
+["Zeus","dsehws"],
+["saviour","soh-TAYR"],
+["of all things","PAHN-tohn"]],
+"p":[
+["Having come, take","moh-LOHN lah-BEH"],
+["Zeus the saviour and victory","dsehws soh-TAYR ky NEE-kay"],
+["War is the father of all things","POH-leh-mos PAHN-tohn men pah-TAYR es-tee"]],
+"g":["Talking like a Laconian","At Thermopylae, in 480 BC, the Persian king Xerxes wrote to Leonidas: send your weapons. The answer, according to Plutarch, was two words: μολὼν λαβέ (molōn labe), “having come, take”, come and get them. Laconic comes from Laconia, the land of Sparta."]},
+
+{"n":"The gods",
+"w":[
+["god","theh-OS","It is in theology. A goddess is θεά (thea).","th eh oh s"],
+["temple","nah-OS","","n ah oh s"],
+["sacrifice/offering","thü-SEE-ah","","th ü s ee ah"],
+["festival/feast","heh-or-TAY","In Sparta, the Carneia and the Hyacinthia.","heh oh r t ay"],
+["soul/life","psü-KHAY","At first, breath. It is in psychology.","ps ü kh ay"],
+["death","THAH-nah-tos","It is in euthanasia, a good death.","th ah n ah t oh s"]],
+"f":[
+["follow","HEH-poo"],
+["the god (after “follow”)","theh-OH"],
+["after","meh-TAH"],
+["these things/this","TOW-tah"]],
+"p":[
+["Follow the god","HEH-poo theh-OH"],
+["After this there was a festival of the Jews","meh-TAH TOW-tah ayn heh-or-TAY tohn yoo-DAH-yohn"]],
+"g":["The maxims of Delphi","In the sanctuary of Apollo at Delphi there were very short pieces of advice carved in stone, and the ancients gathered lists of nearly a hundred and fifty. That is where “follow the god”, “help your friends” and other sentences in this course come from."]},
+
+{"n":"Clothes",
+"w":[
+["cloak/clothes","hee-MAH-tyon","In the plural, clothes in general.","hee m ah t ee oh n"],
+["tunic","khee-TOHN","","kh ee t oh n"],
+["sandal/shoe","hü-POH-day-mah","What is tied underneath.","hü p oh d ay m ah"],
+["ring","dahk-TÜ-lyos","From δάκτυλος (daktylos), finger.","d ah k t ü l ee oh s"],
+["belt","DSOH-nay","Zone comes from here.","ds oh n ay"],
+["crown/wreath","STEH-fah-nos","Of leaves, for winners and festivals. Stephen comes from here.","s t eh f ah n oh s"]],
+"f":[
+["seamless","AH-rrah-fos"],
+["touched","HAYP-sah-toh"],
+["clothes (after “touched”)","hee-mah-TEE-ohn"]],
+"p":[
+["The tunic was seamless","ayn deh hoh khee-TOHN AH-rrah-fos"],
+["Who touched my clothes?","tees moo HAYP-sah-toh tohn hee-mah-TEE-ohn"]],
+"g":["One cloak a year","An ancient quotation tells how Spartan boys were raised from the age of twelve: with no tunic and a single cloak, in cold or heat. Plutarch wrote it, centuries later, so perhaps it is a little embellished."]},
+
+{"n":"Every day",
+"w":[
+["I eat","es-THEE-oh","Past, ἔφαγον (ephagon), I ate. It is in sarcophagus, flesh-eater.","eh s th ee oh"],
+["I drink","PEE-noh","","p ee n oh"],
+["I sleep","kah-THEHW-doh","","k ah th eh oo d oh"],
+["I work","er-GAHD-soh-my","From ἔργον (ergon), work, a cousin of the English word. It is in energy.","eh r g ah ds oh m ah ee"],
+["I write","GRAH-foh","It is in autograph.","g r ah f oh"],
+["I see/I look","BLEH-poh","","b l eh p oh"]],
+"f":[
+["has died","ah-PEH-thah-nen"],
+["but rather","ahl-lah"],
+["sleeps","kah-THEHW-day"],
+["eat","FAH-geh"],
+["drink","PEE-eh"],
+["enjoy yourself","ehw-FRY-noo"]],
+"p":[
+["She has not died, but sleeps","ook ah-PEH-thah-nen ahl-lah kah-THEHW-day"],
+["Eat, drink, enjoy yourself","FAH-geh PEE-eh ehw-FRY-noo"]],
+"g":["I, you, he","This is how a verb changes in the present: γράφω (graphō), I write; γράφεις (grapheis), you write; γράφει (graphei), he or she writes; γράφομεν (graphomen), we write; γράφετε (graphete), you all write; γράφουσι (graphousi), they write. Others, such as ἐργάζομαι (ergazomai), end in -μαι, -ῃ, -ται."]},
+
+{"n":"Want and can",
+"w":[
+["I want/I wish","BOO-loh-my","","b oo silent l oh m ah ee"],
+["I can","DÜ-nah-my","It is in dynamic.","d ü n ah m ah ee"],
+["I have/I hold","EH-khoh","","eh kh oh"],
+["I do/I make","poh-YOH","Poet comes from here, the one who makes.","p oh ee oh"],
+["it is necessary/one must","day","It doesn't change with the person.","d eh ee"],
+["I love","fee-LOH","","f ee l oh"]],
+"f":[
+["practise","AHS-kay"],
+["what (that which)","hoh"],
+["you can","DÜ-nah-sy"]],
+"p":[
+["And I, what do I want?","eh-GOH deh tee BOO-loh-my"],
+["So practise this, what you can","TOO-toh oon AHS-kay hoh DÜ-nah-sy"]],
+"g":["I want to do","After I want, I can or one must comes the infinitive, which usually ends in -ειν or -αι: βούλομαι λέγειν (boulomai legein), I want to say; δεῖ φρονεῖν (dei phronein), one must think. The two sentences in this lesson are by Epictetus, who was a slave before he was a philosopher."]},
+
+{"n":"Going, coming and fleeing",
+"w":[
+["I come/I go","ER-khoh-my","","eh r kh oh m ah ee"],
+["I came/I went","AYL-thon","The past of ἔρχομαι (erkhomai). It is also they went or they came.","ay l th oh n"],
+["I saw","AY-don","Also they saw. Idea is from its family.","eh ee d oh n"],
+["I said","AY-pon","Also they said.","eh ee p oh n"],
+["I flee","FEHW-goh","","f eh oo g oh"],
+["I walk","bah-DEED-soh","","b ah d ee ds oh"]],
+"f":[
+["I conquered","eh-NEE-kay-sah"],
+["come (order)","ER-khes-theh"],
+["see (order)","EE-deh-teh"],
+["he stays/lives","MEH-nay"]],
+"p":[
+["I came, I saw, I conquered","AYL-thon AY-don eh-NEE-kay-sah"],
+["Come and see","ER-khes-theh ky EE-deh-teh"],
+["They went and saw where he was staying","AYL-thon ky AY-don poo MEH-nay"]],
+"g":["Veni, vidi, vici","This is what Julius Caesar wrote, put into Greek by Plutarch. The past nearly always puts an ἐ- in front: φεύγω (pheugō), I flee; ἔφυγον (ephygon), I fled or they fled. I and they end the same way, in -ον, in many verbs; the rest of the sentence makes it clear."]},
+
+{"n":"The sea",
+"w":[
+["ship","nows","It is in nautical and in nausea, seasickness.","n ah oo s"],
+["harbour","lee-MAYN","","l ee m ay n"],
+["wave","KÜ-mah","","k ü m ah"],
+["island","NAY-sos","Πελοπόννησος (Peloponnēsos), where Sparta is, is the island of Pelops. It is in Polynesia.","n ay s oh s"],
+["sailor","NOW-tays","It is in astronaut, sailor of the stars.","n ah oo t ay s"],
+["I sail","PLEH-oh","","p l eh oh"]],
+"f":[
+["contrary","eh-nahn-TEE-os"],
+["the (neuter plural)","tah"],
+["waves","KÜ-mah-tah"],
+["were breaking","eh-PEH-bahl-len"],
+["boat","PLOH-yon"]],
+"p":[
+["For the wind was contrary","ayn gahr eh-nahn-TEE-os hoh AH-neh-mos"],
+["And the waves were breaking into the boat","tah deh KÜ-mah-tah eh-PEH-bahl-len ays toh PLOH-yon"]],
+"g":["Many waves, one singular verb","When the subject is neuter plural, the verb goes in the singular: τὰ κύματα ἐπέβαλλεν (ta kymata epeballen), word for word “the waves was breaking”. It is one of the best-known oddities of Greek."]},
+
+{"n":"The body",
+"w":[
+["head","keh-fah-LAY","It is in encephalitis.","k eh f ah l ay"],
+["eye","of-thahl-MOS","It is in ophthalmologist.","oh f th ah l m oh s"],
+["ear","oos","In the plural, ὦτα (ōta). It is in otitis.","oo silent s"],
+["hand","khayr","It is in chiropractor and, well hidden, in surgeon.","kh eh ee r"],
+["foot","poos","It is in podiatrist and in octopus.","p oo silent s"],
+["heart","kahr-DEE-ah","It is in cardiac.","k ah r d ee ah"]],
+"f":[
+["hands","KHAY-rahs"],
+["has","EH-khay"],
+["hand (direct object)","KHAY-rah"],
+["washes","NEEP-tay"]],
+"p":[
+["The stranger has no hands","hoh KSEH-nos KHAY-rahs ook EH-khay"],
+["One hand washes the other","khayr KHAY-rah NEEP-tay"]],
+"g":["Gorgo","The first sentence was said as a child by Gorgo, daughter of a king of Sparta and later wife of Leonidas, on seeing a servant put on Aristagoras of Miletus's shoes for him. When she was grown up she was asked why only Spartan women ruled their men, and she answered that it was because only they gave birth to men."]},
+
+{"n":"Words to live by",
+"w":[
+["time","KHROH-nos","It is in chronometer.","kh r oh n oh s"],
+["life (one's)/way of life","BEE-os","It is in biography.","b ee oh s"],
+["law/custom","NOH-mos","It is in autonomy, giving yourself your own laws.","n oh m oh s"],
+["virtue/excellence","ah-reh-TAY","Doing very well what you are made for.","ah r eh t ay"],
+["beautiful/fine","kah-LOS","It is in calligraphy.","k ah l oh s"],
+["measure","MEH-tron","It is in metre.","m eh t r oh n"]],
+"f":[
+["nothing","may-DEN"],
+["too much","AH-gahn"],
+["yourself (short)","sow-TON"],
+["time (after “save”)","KHROH-noo"],
+["be sparing with","FAY-doo"]],
+"p":[
+["Nothing too much","may-DEN AH-gahn"],
+["Know yourself","sow-TON EES-thee"],
+["Be sparing with time","KHROH-noo FAY-doo"]],
+"g":["Know yourself","The most famous form of this advice is γνῶθι σεαυτόν (gnōthi seauton), which was written on the temple at Delphi. In the long list of maxims it appears as σαυτὸν ἴσθι (sauton isthi), which says the same with another verb."]}],
+
+"alfabeto":{"texto":"The Greeks took their letters from the Phoenicians around the 8th century BC and added vowels to them. From this alphabet came the Latin, the Cyrillic and the Gothic ones. In antiquity there were only capitals; small letters, accents and spaces came centuries later, but that is how the texts are printed today. A vowel at the start wears a mark: ἁ, like a c, is said with a breath, and ἀ, without it. The accents, ά, ὰ and ᾶ, mark the stressed syllable. We read it the way it is often taught in schools, which isn't exactly how it sounded. Tap a letter to see its name and an example.",
+"letras":[
+["alpha","a","Capital, Α. It is worth 1."],
+["beta","b","Capital, Β. Alpha and beta give alphabet. It is worth 2."],
+["gamma","g, ng","Capital, Γ. Always hard, as in get. Before γ, κ, χ or ξ it sounds like the ng in sing. It is worth 3."],
+["delta","d","Capital, Δ. A river's delta is named after its shape. It is worth 4."],
+["epsilon","e","Capital, Ε. It is a short e. It is worth 5."],
+["zeta","ds","Capital, Ζ. A d and an s together, as in beds. It is worth 7."],
+["eta","ay","Capital, Η. It looks like an n and an H, but it is a long e. It is worth 8."],
+["theta","th","Capital, Θ. It is said like the th in think. In classical Athens it was a t with a puff of breath. It is worth 9."],
+["iota","i","Capital, Ι. Sometimes it sits small under another vowel, ᾳ, and is silent. It is worth 10."],
+["kappa","k","Capital, Κ. It is worth 20."],
+["lambda","l","Capital, Λ. It is the first letter of Lacedaemon, the country of Sparta. It is worth 30."],
+["mu","m","Capital, Μ. The small one looks like a u. It is worth 40."],
+["nu","n","Capital, Ν. The small one looks like a v. It is worth 50."],
+["xi","ks","Capital, Ξ. It is worth 60."],
+["omicron","o","Capital, Ο. It means small o: it is short. It is worth 70."],
+["pi","p","Capital, Π. It is worth 80."],
+["rho","r","Capital, Ρ. It looks like a p. It is worth 100."],
+["sigma","s","Capital, Σ. At the end of a word it is written ς. It is worth 200."],
+["tau","t","Capital, Τ. It is worth 300."],
+["upsilon","ü","Capital, Υ. Round your lips for oo and say ee, like the French u. Next to o, ου, it sounds oo. It is worth 400."],
+["phi","f","Capital, Φ. In classical Athens it was a p with a puff of breath. It is worth 500."],
+["chi","kh","Capital, Χ. It looks like an x, but it is the ch in loch. In classical Athens it was a k with a puff of breath. It is worth 600."],
+["psi","ps","Capital, Ψ. Both are said: ps. It is worth 700."],
+["omega","oh","Capital, Ω. It means big o: it is long. It is worth 800."]],
+"grupos":[
+"The first ones will look familiar. Watch out for γ, which is always hard.",
+"η looks like an n, and μ, like a u. θ is th.",
+"Beware of two that mislead: ν is n, and ρ is r. σ has another shape at the end of a word, ς.",
+"χ is the ch in loch, not an x. ω is the long o and closes the alphabet: hence “the alpha and the omega”."],
+"ejemplos":["person","king","woman","gift","I","belt","day","sea","horse","dog","wolf","mother","island","sword","name","city","mountain","wise","city wall","water","friend","hand","soul","ears"],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Indo-European",
+"Greek or Hellenic"
+],
+"hablantes": "Nobody as a mother tongue",
+"detalle": "It didn't quite die: it kept changing until it became Modern Greek, spoken today by at least 13 million people. The speech of Sparta left a descendant too, Tsakonian, still kept in a few villages of the Peloponnese, and endangered.",
+"historia": [
+"It is the European language with the oldest texts: there are tablets in Mycenaean Greek, written in Linear B, from the 15th century BC. The alphabet came some seven centuries later, taken from the Phoenicians, and from it came the Latin and the Cyrillic ones.",
+"There wasn't just one Greek. In Athens people spoke Attic, that of Plato and the theatre; in Sparta, Doric; on the islands and the coast of Asia Minor, Ionic and Aeolic. With Alexander the Great a common language based on Attic spread, the Koine, which is that of the Gospels.",
+"Sparta left few writings and a great name for saying little: laconic comes from Laconia, its land. English has thousands of words of Greek origin, from telephone and democracy to church."
+],
+"fuentes": [
+[
+"Wikipedia: Greek language",
+"https://en.wikipedia.org/wiki/Greek_language"
+],
+[
+"Wikipedia: Ancient Greek",
+"https://en.wikipedia.org/wiki/Ancient_Greek"
+],
+[
+"Wikipedia: Doric Greek",
+"https://en.wikipedia.org/wiki/Doric_Greek"
+]
+]
+},
+
+"arte":"Two hoplites on either side of an amphora, as on a black-figure Greek vase, under a temple pediment that says khaire, hello",
+
+"creditos":"# Sources of the Ancient Greek course\n\nVariety: words are given in the Attic form (γλῶττα, θάλαττα, τήμερον) when it differs from the common one. The sentences are from different periods, from the 5th century BC to the 2nd AD, so some are in Koine (γλῶσσα, σήμερον) and three Spartan sayings, in Doric.\n\nSentences: none is modern or made up. They are sentences, or a continuous piece of them, from texts in the public domain read on the [Greek Wikisource](https://el.wikisource.org). Only capital letters, punctuation and the odd accent change, because the word is now at the end or because it was missing in the copy. In “ταῦτ' ἐστὶν τὰ Λακεδαιμονίων τείχη” the aside “εἶπε”, he said, has been removed.\n\nThe *One-line sentences* went around under Menander's name, but many are not his, and the *Sayings* attributed to Plutarch are a collection much later than the events: they don't prove that those words were said.\n\nThe translations were written for the course.\n\nWords: checked one by one in [Wiktionary](https://en.wiktionary.org/wiki/Category:Ancient_Greek_lemmas). νοσῶ, πεινῶ and διψῶ, under their uncontracted forms, νοσέω, πεινάω and διψάω.\n\nPronunciation guide: the so-called Erasmian pronunciation, as it is often taught in schools, with long η and ω. It is not the reconstructed one of classical Athens: there θ, φ and χ were t, p and k with a puff of breath, and the accent was one of pitch, not of stress.\n\nFlag: our own invented drawing. Sparta had no flag. The letter Λ, for Λακεδαίμων, on the shields rests on a single ancient quotation, a fragment of the comic poet Eupolis collected by much later authors, and is disputed: [Did Spartan Shields Really Bear the Letter Lambda?](https://talesoftimesforgotten.com/2021/11/24/did-spartan-shields-really-bear-the-letter-lambda/).\n\nCover, fret and wreath: drawn for the app, in the manner of black-figure pottery.\n\nNot all of these sentences still appear whole in the lessons: since the revision of December 2026 only a part is used, sometimes a continuous piece, so that none contains words that have not been taught before. The list below is that of the original quotations, in full.\n\n## Hello and thank you\n- χαῖρε, ὁ βασιλεὺς τῶν Ἰουδαίων (Gospel of John)\n- ναί, κύριε (Gospel of John)\n- οὐκ εἰμὶ ἐγὼ ὁ Χριστός (Gospel of John)\n- καλὸν εὖ λέγε (Delphic maxims)\n\n## Questions\n- πόθεν εἶ σύ; (Gospel of John)\n- ποῦ εἰσὶν οἱ πολέμιοι; (Plutarch, Sayings of Kings and Commanders)\n- τίς ἐστιν ἡ μήτηρ μου; (Gospel of Matthew)\n- σὺ τί λέγεις περὶ αὐτοῦ; (Gospel of John)\n\n## I, you, he, she\n- ἐγώ εἰμι ἡ θύρα (Gospel of John)\n- ὑμεῖς φίλοι μου ἐστέ (Gospel of John)\n- σὺ οἶδας ὅτι φιλῶ σε (Gospel of John)\n- μὴ καὶ ἡμεῖς τυφλοί ἐσμεν; (Gospel of John)\n\n## How you feel\n- μακάριοι οἱ καθαροὶ τῇ καρδίᾳ (Gospel of Matthew)\n- θέλεις ὑγιὴς γενέσθαι; (Gospel of John)\n- ἔρχεται ὁ ἰσχυρότερός μου (Gospel of Mark)\n- ἐάν τις διψᾷ, ἐρχέσθω πρός με (Gospel of John)\n\n## Name and language\n- τί σοι ἐστὶν ὄνομα; (Gospel of Luke)\n- Ἰωάννης ἐστὶ τὸ ὄνομα αὐτοῦ (Gospel of Luke)\n- ἡ γλῶσσα πολλῶν ἐστιν αἰτία κακῶν (Menander, One-line sentences)\n- ἐν ἀρχῇ ἦν ὁ λόγος (Gospel of John)\n\n## The family\n- ὁ πατὴρ ἀγαπᾷ τὸν υἱόν (Gospel of John)\n- ἔχω γὰρ πέντε ἀδελφούς (Gospel of Luke)\n- πάντες δὲ ὑμεῖς ἀδελφοί ἐστε (Gospel of Matthew)\n- μήτηρ ἁπάντων γαῖα καὶ κοινὴ τροφός (Menander, One-line sentences)\n\n## People\n- ὁ βασιλεύς σου ἔρχεταί σοι (Gospel of Matthew)\n- παῖς ὢν κόσμιος ἴσθι (Delphic maxims)\n- ἦλθεν ἀνὴρ ᾧ ὄνομα Ἰάειρος (Gospel of Luke)\n- αἰὼν παῖς ἐστι παίζων πεσσεύων (Heraclitus, fragments)\n\n## Eating\n- τὸν ἄρτον ἡμῶν τὸν ἐπιούσιον δὸς ἡμῖν σήμερον (Gospel of Matthew)\n- ἄρτους οὐκ ἔχομεν (Gospel of Mark)\n- χρῆσόν μοι τρεῖς ἄρτους (Gospel of Luke)\n- τὰ δὲ κρέα αὐτῶν ἥδιστα ἦν (Xenophon, Anabasis, book I)\n- οὐ γὰρ ἦν καιρὸς σύκων (Gospel of Mark)\n\n## Drinking\n- δός μοι τοῦτο τὸ ὕδωρ (Gospel of John)\n- καὶ γὰρ οἶνος πολὺς ἦν (Xenophon, Anabasis, book IV)\n- δότε ἡμῖν ἐκ τοῦ ἐλαίου ὑμῶν (Gospel of Matthew)\n- πίνει τις πολὺν οἶνον (Epictetus, Enchiridion)\n\n## The house\n- ἤδη ἡ θύρα κέκλεισται (Gospel of Luke)\n- ἔνθα δὲ τὸ πῦρ ἐκαίετο (Xenophon, Anabasis, book IV)\n- ἆρόν σου τὴν κλίνην (Gospel of Matthew)\n- ὁ λύχνος τοῦ σώματός ἐστιν ὁ ὀφθαλμός (Gospel of Matthew)\n\n## Animals\n- καὶ ὁ λύκος ἁρπάζει αὐτά (Gospel of John)\n- καὶ εὐθέως ἀλέκτωρ ἐφώνησεν (Gospel of John)\n- καὶ ἄλλα πρόβατα ἔχω (Gospel of John)\n- ζεύγη βοῶν ἠγόρασα πέντε (Gospel of Luke)\n\n## What things are like\n- ἄνθρωπός τις ἐποίησε δεῖπνον μέγα (Gospel of Luke)\n- ῥήσσει ὁ οἶνος ὁ νέος τοὺς ἀσκούς (Gospel of Mark)\n- τῇ ἡλικίᾳ μικρὸς ἦν (Gospel of Luke)\n- νικᾷ παλαιὰς χάριτας ἡ νέα χάρις (Menander, One-line sentences)\n\n## Colours and light\n- λευκὰ λίαν ὡς χιών (Gospel of Mark)\n- ἦν τὸ φῶς τὸ ἀληθινόν (Gospel of John)\n- φῶς εἰμι τοῦ κόσμου (Gospel of John)\n- καὶ ἦν μὲν σκότος ἤδη (Xenophon, Anabasis, book IV)\n\n## Numbers 1 to 5\n- ἀλλ' ἐγὼ ἔχω δύο ἄνδρας (Xenophon, Anabasis, book IV)\n- ἐνταῦθα ἔμεινεν ἡμέρας τρεῖς (Xenophon, Anabasis, book I)\n- πέντε γὰρ ἄνδρας ἔσχες (Gospel of John)\n- εἴ τις θέλει πρῶτος εἶναι (Gospel of Mark)\n\n## Numbers 6 to 12\n- ἑπτὰ οὖν ἀδελφοὶ ἦσαν (Gospel of Mark)\n- οἱ δὲ ἐννέα ποῦ; (Gospel of Luke)\n- ἐπεὶ παρῆλθον αἱ δέκα ἡμέραι (Xenophon, Anabasis, book I)\n- οὐχὶ δώδεκά εἰσιν ὧραι τῆς ἡμέρας; (Gospel of John)\n\n## The city\n- καὶ ἦλθον εἰς τὴν πόλιν (Gospel of Mark)\n- μία δὲ ὁδὸς πρὸς τοῦτο (Epictetus, Enchiridion)\n- ταῦτ' ἐστὶν τὰ Λακεδαιμονίων τείχη (Plutarch, Sayings of Spartans)\n- ἀνὴρ γὰρ ἄνδρα καὶ πόλις σῴζει πόλιν (Menander, One-line sentences)\n\n## Nature\n- βοώντων τῶν στρατιωτῶν θάλαττα θάλαττα (Xenophon, Anabasis, book IV)\n- ἦραν οὖν τὸν λίθον (Gospel of John)\n- βλέπω τοὺς ἀνθρώπους ὡς δένδρα περιπατοῦντας (Gospel of Mark)\n- γῆ πάντα τίκτει καὶ πάλιν κομίζεται (Menander, One-line sentences)\n\n## The weather\n- ὅτε ἔδυ ὁ ἥλιος (Gospel of Mark)\n- καὶ ἐκόπασεν ὁ ἄνεμος (Gospel of Mark)\n- εὐθέως λέγετε ὄμβρος ἔρχεται (Gospel of Luke)\n- γίγνεται τῆς νυκτὸς χιὼν πολλή (Xenophon, Anabasis, book IV)\n- ὅτι ψῦχος ἦν (Gospel of John)\n\n## When\n- νὺξ μὲν ἀναπαύει, ἡμέρα δ' ἔργον ποιεῖ (Menander, One-line sentences)\n- τίς ἐστιν ἡμέρα τήμερον; (Theophrastus, Characters)\n- μὴ οὖν μεριμνήσητε εἰς τὴν αὔριον (Gospel of Matthew)\n- ποῦ νῦν εἰσὶν οἱ Λάκωνες; (Plutarch, Sayings of Spartans)\n\n## Knowing\n- οὐκ οἶδα ὑμᾶς πόθεν ἐστέ (Gospel of Luke)\n- μανθάνων μὴ κάμνε (Delphic maxims)\n- καὶ ἡ ἀλήθεια ἐλευθερώσει ὑμᾶς (Gospel of John)\n- σοφοῖς ὁμιλῶν καὐτὸς ἐκβήσῃ σοφός (Menander, One-line sentences)\n\n## Buying and giving\n- ἐὰν ἀγοράσω σε, χρήσιμος ἔσῃ; (Plutarch, Sayings of Spartans)\n- χρυσὸν καὶ λίβανον καὶ σμύρναν (Gospel of Matthew)\n- ἔπεμψεν οὖν αὐτῷ δῶρα (Plutarch, Sayings of Kings and Commanders)\n- ἁ φιλοχρηματία Σπάρταν ὀλεῖ (Plutarch, Sayings of Spartans)\n\n## Asking for help\n- λύπης ἰατρός ἐστιν ὁ χρηστὸς φίλος (Menander, One-line sentences)\n- φίλοις βοήθει (Delphic maxims)\n- σῶσον σεαυτὸν καὶ ἡμᾶς (Gospel of Luke)\n- ψυχῆς νοσούσης ἐστὶ φάρμακον λόγος (Menander, One-line sentences)\n\n## The hoplite's weapons\n- ἢ τὰν ἢ ἐπὶ τᾶς (Plutarch, Sayings of Spartan Women)\n- κραδάνας τὸ δόρυ εἶπεν (Plutarch, Sayings of Spartans)\n- εἶχον δὲ θώρακας λινοῦς (Xenophon, Anabasis, book IV)\n- ξίφος τιτρώσκει σῶμα, τὸν δὲ νοῦν λόγος (Menander, One-line sentences)\n\n## War and peace\n- μολὼν λαβέ (Plutarch, Sayings of Spartans)\n- πόλεμος πάντων μὲν πατήρ ἐστι (Heraclitus, fragments)\n- εἰρήνη τῷ οἴκῳ τούτῳ (Gospel of Luke)\n- Ζεὺς σωτὴρ καὶ νίκη (Xenophon, Anabasis, book I)\n- ἀνὴρ ὁ φεύγων καὶ πάλιν μαχήσεται (Menander, One-line sentences)\n\n## The gods\n- ἕπου θεῷ (Delphic maxims)\n- ὃν γὰρ θεοὶ φιλοῦσιν ἀποθνήσκει νέος (Menander, One-line sentences)\n- ἔλεον θέλω καὶ οὐ θυσίαν (Gospel of Matthew)\n- μετὰ ταῦτα ἦν ἑορτὴ τῶν Ἰουδαίων (Gospel of John)\n\n## Clothes\n- τίς μου ἥψατο τῶν ἱματίων; (Gospel of Mark)\n- ἓν ἱμάτιον εἰς τὸν ἐνιαυτὸν λαμβάνοντες (Plutarch, Ancient Customs of the Spartans)\n- ἦν δὲ ὁ χιτὼν ἄρραφος (Gospel of John)\n- δότε δακτύλιον εἰς τὴν χεῖρα αὐτοῦ (Gospel of Luke)\n\n## Every day\n- φάγε, πίε, εὐφραίνου (Gospel of Luke)\n- οὐκ ἀπέθανεν, ἀλλὰ καθεύδει (Gospel of Luke)\n- ἔρχεται νύξ, ὅτε οὐδεὶς δύναται ἐργάζεσθαι (Gospel of John)\n- βλέπεις ταύτας τὰς μεγάλας οἰκοδομάς; (Gospel of Mark)\n\n## Want and can\n- βουλόμεθα πλουτεῖν πάντες, ἀλλ' οὐ δυνάμεθα (Menander, One-line sentences)\n- ἐγὼ δὲ τί βούλομαι; (Epictetus, Enchiridion)\n- τοῦτο οὖν ἄσκει, ὃ δύνασαι (Epictetus, Enchiridion)\n- ἄνθρωπον ὄντα δεῖ φρονεῖν τἀνθρώπινα (Menander, One-line sentences)\n\n## Going, coming and fleeing\n- ἦλθον, εἶδον, ἐνίκησα (Plutarch, Sayings of Kings and Commanders)\n- ἔρχεσθε καὶ ἴδετε (Gospel of John)\n- ἦλθον καὶ εἶδον ποῦ μένει (Gospel of John)\n- καὶ ἀφέντες αὐτὸν πάντες ἔφυγον (Gospel of Mark)\n- βάδιζε τὴν εὐθεῖαν, ἵνα δίκαιος ᾖς (Menander, One-line sentences)\n\n## The sea\n- θεοῦ θέλοντος κἂν ἐπὶ ῥιπὸς πλέοις (Menander, One-line sentences)\n- τὰ δὲ κύματα ἐπέβαλλεν εἰς τὸ πλοῖον (Gospel of Mark)\n- λιμὴν ἀτυχίας ἐστὶν ἀνθρώποις τέχνη (Menander, One-line sentences)\n- ἦν γὰρ ἐναντίος ὁ ἄνεμος (Gospel of Matthew)\n\n## The body\n- ὁ ξένος χεῖρας οὐκ ἔχει (Plutarch, Sayings of Spartan Women)\n- χεὶρ χεῖρα νίπτει, δάκτυλοι δὲ δακτύλους (Menander, One-line sentences)\n- ὁ ἔχων ὦτα ἀκούειν ἀκουέτω (Gospel of Matthew)\n- μὴ ταρασσέσθω ὑμῶν ἡ καρδία (Gospel of John)\n\n## Words to live by\n- μηδὲν ἄγαν (Delphic maxims)\n- σαυτὸν ἴσθι (Delphic maxims)\n- χρόνου φείδου (Delphic maxims)\n- χρόνος τὰ κρυπτὰ πάντα πρὸς τὸ φῶς ἄγει (Menander, One-line sentences)\n- ὑγίεια καὶ νοῦς ἀγαθὰ τῷ βίῳ δύο (Menander, One-line sentences)\n"}

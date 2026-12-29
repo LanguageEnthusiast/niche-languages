@@ -1,0 +1,55 @@
+{"titulo":"Canciones de Iparragirre",
+"texto":"José María Iparraguirre (1820-1881) recorrió Europa y América con su guitarra. Sus canciones, en guipuzcoano, se siguen cantando. Aquí van explicadas palabra por palabra: toca cada verso para ver qué dice.",
+
+"poemas":[
+{"a":"José María Iparraguirre",
+"n":"Gernikako arbola",
+"d":"1853",
+"c":"El árbol de Guernica: el roble bajo el que se reunían las juntas de Vizcaya y los señores juraban respetar los fueros. Es casi un himno para los vascos.",
+"v":[
+["Gernikako arbola","guernikako arbola","El árbol de Guernica",[["Gernikako","guernikako","de Guernica"],["arbola","arbola","árbol"]]],
+["da bedeinkatua,","da bedeinkatua","es bendito,",[["bedeinkatua","bedeinkatua","bendito"]]],
+["euskaldunen artean","euskaldunen artean","entre los vascos",[["euskaldunen","euskaldunen","de los vascos"],["artean","artean","entre"]]],
+["guztiz maitatua.","gustis maitatua","muy amado.",[["guztiz","gustis","del todo"],["maitatua","maitatua","amado"]]],
+["Eman ta zabal zazu","eman ta sabal sasu","Da y extiende",[["eman","eman","dar"],["zabal","sabal","extender"]]],
+["munduan frutua,","munduan frutua","por el mundo tu fruto,",[["munduan","munduan","en el mundo"],["frutua","frutua","fruto"]]],
+["adoratzen zaitugu,","adoratsen saitugu","te adoramos,",[["adoratzen","adoratsen","adorando"]]],
+["arbola santua.","arbola santua","árbol santo.",[["santua","santua","santo"]]]],
+"q":[
+["¿De qué árbol habla?","Del roble de Guernica","De un manzano","De un pino"],
+["¿Por dónde quiere que dé su fruto?","Por el mundo","Por el huerto","Por el mar"]]},
+
+{"a":"José María Iparraguirre",
+"n":"Ume eder bat",
+"d":"Siglo XIX",
+"c":"El poeta ve pasar a una muchacha por una calle de San Sebastián y no se atreve a decirle nada. Ume es niño o niña; aquí, muchacha.",
+"v":[
+["Ume eder bat ikusi nuen","ume eder bat ikusi nuen","Vi a una hermosa muchacha",[["ume","ume","muchacha, niña"],["eder","eder","hermosa"],["ikusi","ikusi","ver"]]],
+["Donostiako kalean,","donostiako kalean","en una calle de San Sebastián,",[["Donostiako","donostiako","de San Sebastián"],["kalean","kalean","en la calle"]]],
+["hitz erditxo bat hari esan gabe","its erdicho bat ari esan gabe","sin decirle ni media palabra,",[["hitz","its","palabra"],["erditxo","erdicho","mitad"],["esan","esan","decir"],["gabe","gabe","sin"]]],
+["nola pasatu parean?","nola pasatu parean","¿cómo pasar a su lado?",[["nola","nola","cómo"],["parean","parean","al lado"]]],
+["Gorputza zuen liraina eta","gorputsa suen liraina eta","Tenía el cuerpo esbelto y",[["gorputza","gorputsa","cuerpo"],["liraina","liraina","esbelto"]]],
+["oinak zebiltzan aidean.","oinak sebiltsan aidean","los pies andaban por el aire.",[["oinak","oinak","pies"],["aidean","aidean","en el aire"]]],
+["Politagorik ez det ikusi","politagorik es det ikusi","Más bonita no he visto",[["politagorik","politagorik","más bonita"]]],
+["nere begien aurrean.","nere beguien aurrean","delante de mis ojos.",[["begien","beguien","de los ojos"],["aurrean","aurrean","delante"]]]],
+"q":[
+["¿Dónde la ve?","En San Sebastián","En Bilbao","En Guernica"],
+["¿Por dónde andaban sus pies?","Por el aire","Por el agua","Por la hierba"]]},
+
+{"a":"José María Iparraguirre",
+"n":"Hara nun diran",
+"d":"Siglo XIX",
+"c":"«¡Ahí están!». Vuelve de Francia después de años y, desde Hendaya, ve por fin los montes de su tierra.",
+"v":[
+["Hara nun diran mendi maiteak!","ara nun diran mendi maiteak","¡Ahí están los montes queridos!",[["mendi","mendi","monte"],["maiteak","maiteak","queridos"]]],
+["Hara nun diran zelaiak!","ara nun diran selaiak","¡Ahí están los prados!",[["zelaiak","selaiak","prados"]]],
+["Baserri eder zuri-zuriak,","baserri eder suri suriak","Los hermosos caseríos, blancos, blancos,",[["baserri","baserri","caserío"],["zuri-zuriak","suri suriak","muy blancos"]]],
+["iturri eta ibaiak.","iturri eta ibaiak","las fuentes y los ríos.",[["iturri","iturri","fuente"],["ibaiak","ibaiak","ríos"]]],
+["Hendaian nago zoraturikan,","endaian nago soraturikan","En Hendaya estoy, loco de alegría,",[["Hendaian","endaian","en Hendaya"],["zoraturikan","soraturikan","enloquecido"]]],
+["zabal-zabalik begiak:","sabal sabalik beguiak","con los ojos muy abiertos:",[["zabal-zabalik","sabal sabalik","muy abiertos"],["begiak","beguiak","ojos"]]],
+["hara, Euskal Herri! Lur hoberikan","ara euskal erri lur oberikan","¡ahí, País Vasco! Tierra mejor",[["lur","lur","tierra"],["hoberikan","oberikan","mejor"]]],
+["ez da Europa guztian.","es da europa gustian","no hay en toda Europa.",[["guztian","gustian","en toda"]]]],
+"q":[
+["¿Qué ve primero?","Los montes","El mar","Su casa"],
+["¿Desde dónde mira?","Desde Hendaya","Desde París","Desde Bilbao"],
+["¿De qué color son los caseríos?","Blancos","Rojos","Verdes"]]}]}

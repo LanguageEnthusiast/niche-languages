@@ -1,0 +1,67 @@
+sorabia.svg está dibujada para la app a partir de la bandera de los sorabos.
+copta.svg es un dibujo propio con una cruz copta. No es la bandera de ninguna organización.
+cartago.svg es un dibujo propio con el signo de Tanit y palmeras. No se conserva ninguna bandera de Cartago.
+dalmacia.svg es un dibujo propio a partir del escudo histórico de Dalmacia.
+man.svg es un dibujo propio de las tres piernas de la isla de Man. No es el dibujo oficial.
+irlanda.svg y escocia.svg están dibujadas para la app a partir de las banderas oficiales.
+wiphala.svg es un dibujo propio de la wiphala andina.
+chimalli.svg es un diseño propio para el náhuatl, que no tiene bandera: escudo de plumas. No representa a ninguna comunidad.
+sefarad.svg es un diseño propio para el judeoespañol, que no tiene bandera: llave y granadas. No representa a ninguna institución.
+gales.svg es un dibujo propio del dragón rojo de Gales. No es el dibujo oficial.
+paraguay.svg es un dibujo propio de la bandera de Paraguay, con el escudo simplificado.
+corcega.svg es un dibujo propio de la cabeza de moro, emblema de Córcega.
+lombardia.svg es un dibujo propio a partir de la bandera oficial de Lombardía, con la rosa camuna.
+arvernos.svg es un diseño propio con motivos de las monedas de los arvernos. No representa ninguna enseña histórica.
+omeya.svg es un dibujo propio: el blanco de los omeyas de Córdoba con adornos inventados. No se conserva ninguna enseña del califato.
+falcata.svg es un dibujo propio: una falcata blanca sobre negro. No representa ninguna enseña histórica.
+reino-galicia.svg es un dibujo propio a partir del escudo del Reino de Galicia: cáliz de oro con la hostia entre cruces, sobre azul.
+arrano-beltza.svg es un dibujo propio del águila negra del sello de Sancho VII de Navarra, sobre amarillo.
+miranda.svg es un dibujo propio y una bandera inventada para el curso de mirandés: castillo, palos de los pauliteiros y ondas del Duero.
+reino-leon.svg es un dibujo propio del pendón del Reino de León: el león púrpura coronado sobre blanco.
+asturias.svg es un dibujo propio de la bandera de Asturias, con la Cruz de la Victoria simplificada.
+lobo.svg es un dibujo propio en vectorial a partir de una imagen que dio el usuario, de autor desconocido: cabeza de lobo verde sobre turquesa y la palabra «türk» en letra köktürk. Es una bandera moderna, no una histórica.
+kok-bayraq.svg es un dibujo propio de la bandera de la Primera República del Turquestán Oriental (1933-1934).
+hattusa.svg es un dibujo propio y una bandera inventada para el curso de hitita: el disco solar alado de los reyes hititas. No se conoce ninguna bandera hitita.
+caravana.svg es un dibujo propio y una bandera inventada para el curso de tocario B: una rueda solar y un camello de dos jorobas. No se conoce ninguna bandera de Kucha.
+toledo.svg es un dibujo propio y una bandera inventada para el curso de latín vulgar: una cruz visigoda con alfa y omega sobre verde. El reino visigodo de Toledo no tuvo bandera.
+svastika.svg es un dibujo propio para el curso de sánscrito: la esvástica hindú, símbolo religioso de buena suerte, que mira a la izquierda y lleva cuatro puntos. No tiene relación con la nazi.
+babel.svg es un dibujo propio y una bandera inventada para el curso de acadio: la torre de Babel en blanco sobre beige.
+esparta.svg es un dibujo propio y una bandera inventada para el curso: un escudo de bronce con la letra Λ sobre carmesí. Esparta no tuvo bandera.
+gotica.svg es un dibujo propio y una bandera inventada para el curso: la letra gótica 𐌲 en plata sobre púrpura.
+cuervo.svg es un dibujo propio: un estandarte del cuervo moderno con un vegvísir, a partir de una imagen que dio el usuario.
+sudafrica-1928.svg es un dibujo propio de la bandera de Sudáfrica entre 1928 y 1994, con las tres banderas pequeñas simplificadas.
+cerdena.svg es un dibujo propio de la bandera de Cerdeña, la de los cuatro moros, con las cabezas simplificadas.
+comunidad-valenciana.svg es un dibujo propio de la Real Senyera, la bandera de la Comunitat Valenciana, con la corona simplificada.
+aragon.svg es un dibujo propio de la bandera de Aragón, con el escudo simplificado.
+bretana.svg es un dibujo propio de la Gwenn-ha-Du, la bandera de Bretaña, con los armiños simplificados.
+gitana.svg es un dibujo propio de la bandera del pueblo gitano, con la rueda de dieciséis radios.
+letonia.svg es un dibujo propio de la bandera de Letonia.
+croacia.svg es un dibujo propio de la bandera de Croacia, con el escudo simplificado.
+occitania.svg es un dibujo propio de la bandera occitana, con la cruz de Tolosa y la estrella de siete puntas, que son de dominio público.
+amazigh.svg es un dibujo propio de la bandera amazigh, que es de dominio público.
+frisia.svg es de Wikimedia Commons (File:Frisian flag.svg), de dominio público, ajustada a 4:3.
+cornualles.svg es un dibujo propio de la bandera de San Pirán, que es de dominio público.
+Las demás banderas de esta carpeta (proporción 4:3) son de flag-icons v7.10.0:
+https://github.com/lipis/flag-icons
+
+The MIT License (MIT)
+
+Copyright (c) 2013 Panayiotis Lipiridis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

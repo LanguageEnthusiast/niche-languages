@@ -1,0 +1,631 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, preguntar, la familia, la casa, comer y brindar, contar y el tiempo que hace.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","Del caserío a la plaza","Días, viajes, escuela, trabajo y música, Mari y las lamias, y el deporte vasco.",[22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["kaixo","kaiso","hola","",""],
+["agur","agur","adiós","",""],
+["eskerrik asko","eskerrik asko","gracias","","Muchas gracias, palabra por palabra."],
+["bai","bai","sí","",""],
+["ez","es","no","",""],
+["ondo","ondo","bien","",""]],
+"f":[
+["nago","nago","estoy","",""],
+["mundua","mundua","mundo","",""],
+["argi","argui","claro","",""]],
+"p":[
+["Kaixo mundua!","kaiso mundua","¡Hola, mundo!",[]],
+["Ondo nago","ondo nago","Estoy bien (bien estoy)",[]],
+["Bai, argi","bai argui","Sí, claro",[]]],
+"g":["Una lengua sin familia","El euskera se hablaba aquí antes de que llegaran el latín y las lenguas de casi toda Europa, y no se le conoce ningún pariente vivo. Suena fácil para un hispanohablante: tx es nuestra ch; x, la sh de «show»; z, una s; tz y ts, «ts»; la g suena siempre como en «gato», y la h no se oye. No hay v ni c. El verbo suele ir al final: ondo nago, «bien estoy».",[1]]},
+
+{"n":"Saludos",
+"w":[
+["egun on","egun on","buenos días","","Palabra por palabra, «día bueno»."],
+["arratsalde on","arratsalde on","buenas tardes","",""],
+["gabon","gabon","buenas noches","",""],
+["gero arte","guero arte","hasta luego","",""],
+["mesedez","mesedes","por favor","",""],
+["barkatu","barkatu","perdón","",""]],
+"f":[
+["zer moduz","ser modus","qué tal","",""],
+["beste behin","beste bein","otra vez","",""]],
+"p":[
+["Kaixo! Egun on!","kaiso egun on","¡Hola! ¡Buenos días!",[]],
+["Gabon, zer moduz?","gabon ser modus","Buenas noches, ¿qué tal?",[]],
+["Beste behin, mesedez","beste bein mesedes","Otra vez, por favor",[]]],
+"g":["El adjetivo va detrás","Egun es día y on, bueno: egun on, «día bueno». En euskera el adjetivo va siempre detrás del nombre. Gabon también es la Nochebuena, y Gabonak, las Navidades.",[0]]},
+
+{"n":"Preguntas",
+"w":[
+["nor","nor","quién","",""],
+["zer","ser","qué","",""],
+["non","non","dónde","",""],
+["noiz","nois","cuándo","",""],
+["nola","nola","cómo","",""],
+["zergatik","sergatik","por qué","",""]],
+"f":[
+["da","da","es","",""],
+["hura","ura","aquel/él","",""],
+["zaude","saude","estás","",""],
+["baina","baina","pero","",""],
+["berri","berri","nuevo","",""]],
+"p":[
+["Nor da hura?","nor da ura","¿Quién es aquel?",[]],
+["Non zaude?","non saude","¿Dónde estás?",[]],
+["Baina zergatik?","baina sergatik","¿Pero por qué?",[]],
+["Zer berri?","ser berri","¿Qué hay de nuevo? (¿qué nuevo?)",[]]],
+"g":["N para las personas y los lugares","Fíjate en la n: nor, quién; non, dónde; noiz, cuándo; nola, cómo; nora, adónde. No se dice «él» ni «ella» de forma distinta: el euskera no tiene género, ni masculino ni femenino.",[0,1]]},
+
+{"n":"Yo, tú, ella",
+"w":[
+["ni","ni","yo","",""],
+["zu","su","tú","",""],
+["bera","bera","él/ella","",""],
+["gu","gu","nosotros/nosotras","",""],
+["zuek","suek","vosotros/vosotras","",""],
+["haiek","aiek","ellos/ellas","",""]],
+"f":[
+["naiz","nais","soy","",""],
+["eta","eta","y","",""],
+["lagunak","lagunak","amigos","",""],
+["dira","dira","son","",""],
+["amerikarra","amerikarra","americano/americana","",""]],
+"p":[
+["Ni naiz","ni nais","Soy yo (yo soy)",[]],
+["Ni ondo. Eta zu?","ni ondo eta su","Yo, bien. ¿Y tú?",[]],
+["Haiek lagunak dira","aiek lagunak dira","Ellos son amigos",[]],
+["Bera amerikarra da","bera amerikarra da","Ella es americana",[]]],
+"g":["Ser","El verbo ser, izan: ni naiz, zu zara, bera da, gu gara, zuek zarete, haiek dira. Zu era antes el tratamiento de respeto. El tú de mucha confianza es hi, y tiene sus propios verbos.",[0,2,3]]},
+
+{"n":"Cómo estás",
+"w":[
+["pozik","posik","contento","",""],
+["nekatuta","nekatuta","cansado","",""],
+["triste","triste","triste","",""],
+["gaixorik","gaisorik","enfermo","",""],
+["bakarrik","bakarrik","solo","",""],
+["gose","gose","hambre","",""]],
+"f":[
+["oso","oso","muy","",""]],
+"p":[
+["Oso nekatuta nago","oso nekatuta nago","Estoy muy cansado",[]],
+["Triste nago","triste nago","Estoy triste",[]],
+["Gaixorik zaude?","gaisorik saude","¿Estás enfermo?",[]],
+["Ez naiz gose","es nais gose","No tengo hambre (no soy hambre)",[]]],
+"g":["Ser y estar","Hay dos verbos, como en castellano. Izan, ser: naiz, soy. Egon, estar: nago, estoy; zaude, estás; dago, está. El hambre, en cambio, «se es»: gose naiz, «soy hambre».",[0,3]]},
+
+{"n":"El euskera",
+"w":[
+["izena","isena","nombre","",""],
+["hizkuntza","iskuntsa","lengua/idioma","",""],
+["euskara","euskara","euskera","",""],
+["laguna","laguna","amigo/amiga","",""],
+["hitza","itsa","palabra","",""],
+["ikasi","ikasi","aprender","",""]],
+"f":[
+["duzu","dusu","tienes","",""],
+["maite dut","maite dut","amo/quiero","",""],
+["nire","nire","mi","",""],
+["ikasten ari","ikasten ari","aprendiendo","",""]],
+"p":[
+["Nola duzu izena?","nola dusu isena","¿Cómo te llamas? (¿cómo tienes el nombre?)",[]],
+["Euskara maite dut","euskara maite dut","Amo el euskera",[]],
+["Bera nire laguna da","bera nire laguna da","Él es mi amigo",[]],
+["Euskara ikasten ari naiz","euskara ikasten ari nais","Estoy aprendiendo euskera",[]]],
+"g":["La -a del final","Lagun es amigo, y laguna, «el amigo»: el artículo es esa -a pegada al final, y en plural, -ak: lagunak, los amigos. Los vascos se llaman a sí mismos euskaldunak, «los que tienen el euskera».",[1,2]]},
+
+{"n":"La familia",
+"w":[
+["aita","aita","padre","",""],
+["ama","ama","madre","",""],
+["anaia","anaia","hermano (de un chico)","","De una chica, neba."],
+["arreba","arreba","hermana (de un chico)","","De una chica, ahizpa."],
+["semea","semea","hijo","",""],
+["alaba","alaba","hija","",""]],
+"f":[
+["dago","dago","está","",""],
+["zure","sure","tu","",""],
+["bat","bat","un/una/uno","",""],
+["dut","dut","tengo","",""],
+["bere","bere","su","",""],
+["ikusi","ikusi","visto/ver","",""]],
+"p":[
+["Non dago zure anaia?","non dago sure anaia","¿Dónde está tu hermano?",[]],
+["Alaba bat dut","alaba bat dut","Tengo una hija (hija una tengo)",[]],
+["Gabon, ama","gabon ama","Buenas noches, madre",[]],
+["Bere aita ikusi dut","bere aita ikusi dut","He visto a su padre",[]]],
+"g":["Hermano, ¿de quién?","Hay cuatro palabras para hermano y hermana, según quién hable: el hermano de un chico es anaia, y el de una chica, neba; la hermana de un chico es arreba, y la de una chica, ahizpa.",[0]]},
+
+{"n":"La gente",
+"w":[
+["gizona","guisona","hombre","",""],
+["emakumea","emakumea","mujer","",""],
+["umea","umea","niño/niña","",""],
+["jendea","yendea","gente","",""],
+["neska","neska","chica","",""],
+["mutila","mutila","chico","",""]],
+"f":[
+["zaharra","saarra","viejo","",""],
+["polita","polita","guapa/bonita","",""],
+["zara","sara","eres","",""],
+["ederra","ederra","hermosa","",""]],
+"p":[
+["Gizona zaharra da","guisona saarra da","El hombre es viejo",[]],
+["Mutila bakarrik dago","mutila bakarrik dago","El chico está solo",[]],
+["Neska oso polita zara","neska oso polita sara","Eres una chica muy guapa",[]],
+["Kaixo neska ederra!","kaiso neska ederra","¡Hola, chica hermosa!",[]]],
+"g":["Orden al revés","Neska oso polita zara: «chica muy guapa eres». Primero lo que se dice, y el verbo al final. Con un poco de práctica, el oído se acostumbra.",[2]]},
+
+{"n":"La casa",
+"w":[
+["etxea","echea","casa","",""],
+["atea","atea","puerta","",""],
+["leihoa","leioa","ventana","",""],
+["mahaia","maaia","mesa","",""],
+["ohea","oea","cama","",""],
+["giltza","guiltsa","llave","",""]],
+"f":[
+["hutsik","utsik","vacía","",""],
+["irekita","irekita","abierta","",""],
+["itxi","ichi","cierra","",""],
+["mahai gainean","maai gainean","encima de la mesa","",""]],
+"p":[
+["Etxea hutsik dago","echea utsik dago","La casa está vacía",[]],
+["Leihoa irekita dago","leioa irekita dago","La ventana está abierta",[]],
+["Itxi atea","ichi atea","Cierra la puerta",[]],
+["Giltza mahai gainean dago","guiltsa maai gainean dago","La llave está encima de la mesa",[]]],
+"g":["Etxe, en los apellidos","Etxea está en muchos apellidos: Etxeberria, «la casa nueva», que en castellano dio Echeverría, Chávarri y Javier. En el mundo vasco la casa daba el nombre a la familia, y no al revés.",[0]]},
+
+{"n":"Comer",
+"w":[
+["ogia","oguia","pan","",""],
+["ura","ura","agua","",""],
+["esnea","esnea","leche","",""],
+["sagarra","sagarra","manzana","",""],
+["gazta","gasta","queso","",""],
+["jan","yan","comer","",""]],
+"f":[
+["nik","nik","yo (el que hace algo)","",""],
+["nahi dut","nai dut","quiero","",""],
+["edaten dut","edaten dut","bebo","",""],
+["jaten","yaten","comiendo","",""]],
+"p":[
+["Nik ura nahi dut","nik ura nai dut","Yo quiero agua",[]],
+["Jan nahi dut","yan nai dut","Quiero comer",[]],
+["Esnea edaten dut","esnea edaten dut","Bebo leche",[]],
+["Sagarra jaten ari naiz","sagarra yaten ari nais","Estoy comiendo una manzana",[]]],
+"g":["Ni y nik","Es lo más famoso de la gramática vasca. El que hace algo a otra cosa lleva una -k: nik ura nahi dut, yo quiero agua. Pero si solo es o va, no la lleva: ni naiz, yo soy. Se llama ergativo.",[0]]},
+
+{"n":"Beber y brindar",
+"w":[
+["ardoa","ardoa","vino","",""],
+["sagardoa","sagardoa","sidra","",""],
+["garagardoa","garagardoa","cerveza","",""],
+["arraina","arraina","pescado","",""],
+["haragia","araguia","carne","",""],
+["taberna","taberna","bar/taberna","",""]],
+"f":[
+["bi","bi","dos","",""],
+["garagardo","garagardo","cerveza (sin artículo)","",""],
+["on egin","on eguin","buen provecho","",""],
+["idazleak","idasleak","el escritor (que hace algo)","",""],
+["edan du","edan du","ha bebido","",""]],
+"p":[
+["Bi garagardo, mesedez","bi garagardo mesedes","Dos cervezas, por favor",[]],
+["On egin!","on eguin","¡Buen provecho!",[]],
+["Idazleak ardoa edan du","idasleak ardoa edan du","El escritor ha bebido vino",[]]],
+"g":["Sagardo, vino de manzana","Sagar es manzana y ardo, vino: sagardo, sidra. De enero a abril se bebe en la sagardotegi, directa de la barrica, cuando alguien grita «txotx!».",[0]]},
+
+{"n":"Animales",
+"w":[
+["txakurra","chakurra","perro","",""],
+["katua","katua","gato","",""],
+["behia","beia","vaca","",""],
+["ardia","ardia","oveja","",""],
+["zaldia","saldia","caballo","",""],
+["txoria","choria","pájaro","",""]],
+"f":[
+["zeruan","seruan","en el cielo","",""],
+["ohe azpian","oe aspian","debajo de la cama","",""],
+["katu","katu","gato (sin artículo)","",""],
+["ditut","ditut","tengo (varios)","",""]],
+"p":[
+["Txoria zeruan dago","choria seruan dago","El pájaro está en el cielo",[]],
+["Non dago zure txakurra?","non dago sure chakurra","¿Dónde está tu perro?",[]],
+["Katua ohe azpian dago","katua oe aspian dago","El gato está debajo de la cama",[]],
+["Bi katu ditut","bi katu ditut","Tengo dos gatos",[]]],
+"g":["Dut y ditut","El verbo dice también cuántas cosas son: katu bat dut, tengo un gato; bi katu ditut, tengo dos gatos. Con los números no hace falta plural en el nombre: bi katu, «dos gato».",[3]]},
+
+{"n":"Contar",
+"w":[
+["hiru","iru","tres","",""],
+["lau","lau","cuatro","",""],
+["bost","bost","cinco","",""],
+["sei","sei","seis","",""],
+["zazpi","saspi","siete","",""],
+["zenbat","senbat","cuánto/cuántos","",""]],
+"f":[
+["balio du","balio du","vale","",""],
+["zuk","suk","tú (el que hace algo)","",""],
+["dituzu","ditusu","tienes (varios)","",""]],
+"p":[
+["Bat, bi, hiru, lau, bost","bat bi iru lau bost","Uno, dos, tres, cuatro, cinco",[]],
+["Zenbat balio du?","senbat balio du","¿Cuánto vale?",[]],
+["Zuk hiru katu dituzu","suk iru katu ditusu","Tú tienes tres gatos",[]]],
+"g":["Bost, y chocar la mano","Bost es cinco, y «eman bostekoa», dame los cinco, es chocar la mano. Para saludar o dar ánimos se oye mucho «aupa!».",[0]]},
+
+{"n":"Contar más",
+"w":[
+["zortzi","sortsi","ocho","",""],
+["bederatzi","bederatsi","nueve","",""],
+["hamar","amar","diez","",""],
+["hogei","oguei","veinte","",""],
+["ehun","eun","cien","",""],
+["mila","mila","mil","",""]],
+"f":[
+["esker","esker","gracias (suelto)","",""],
+["liburu","liburu","libro (sin artículo)","",""],
+["dauzka","dauska","tiene (varios)","",""],
+["urte","urte","años","",""]],
+"p":[
+["Mila esker!","mila esker","¡Mil gracias!",[]],
+["Bi mila liburu dauzka","bi mila liburu dauska","Tiene dos mil libros",[]],
+["Hogei urte ditut","oguei urte ditut","Tengo veinte años",[]]],
+"g":["De veinte en veinte","El euskera cuenta por veintenas: hogei, veinte; berrogei, cuarenta, «dos veinte»; hirurogei, sesenta, «tres veinte»; laurogei, ochenta, «cuatro veinte». Treinta es hogeita hamar, «veinte y diez».",[2]]},
+
+{"n":"Los colores",
+"w":[
+["zuria","suria","blanco","",""],
+["beltza","beltsa","negro","",""],
+["gorria","gorria","rojo","",""],
+["berdea","berdea","verde","",""],
+["urdina","urdina","azul","",""],
+["horia","oria","amarillo","",""]],
+"f":[
+["kolore","kolore","color","",""],
+["gogoko dut","gogoko dut","me gusta","",""]],
+"p":[
+["Txakurra zuria da","chakurra suria da","El perro es blanco",[]],
+["Katua beltza da","katua beltsa da","El gato es negro",[]],
+["Kolore urdina gogoko dut","kolore urdina gogoko dut","Me gusta el color azul",[]],
+["Zaldia beltza da","saldia beltsa da","El caballo es negro",[]]],
+"g":["Urdin","Urdin, azul, significaba también gris y verdoso, y todavía se dice ile urdina, «pelo azul», del que tiene canas. La bandera de este curso, el arrano beltza, es un águila negra: arrano, águila; beltza, negro.",[1,2]]},
+
+{"n":"El cuerpo",
+"w":[
+["begia","beguia","ojo","",""],
+["eskua","eskua","mano","",""],
+["burua","burua","cabeza","",""],
+["ahoa","aoa","boca","",""],
+["bihotza","biotsa","corazón","",""],
+["ilea","ilea","pelo","",""]],
+"f":[
+["ireki","ireki","abre","",""],
+["begiak","beguiak","ojos","",""],
+["urdinak","urdinak","azules","",""],
+["buruko mina","buruko mina","dolor de cabeza","",""],
+["daukat","daukat","tengo (también así)","",""]],
+"p":[
+["Ireki begiak!","ireki beguiak","¡Abre los ojos!",[]],
+["Ireki ahoa!","ireki aoa","¡Abre la boca!",[]],
+["Nire begiak urdinak dira","nire beguiak urdinak dira","Mis ojos son azules",[]],
+["Buruko mina daukat","buruko mina daukat","Tengo dolor de cabeza",[]]],
+"g":["Buru","Con buru, cabeza, se hacen muchas cosas: buruz, de memoria; buruz buru, cara a cara; nire burua, «mi cabeza», es «a mí mismo».",[3]]},
+
+{"n":"La tierra",
+"w":[
+["mendia","mendia","monte","",""],
+["ibaia","ibaia","río","",""],
+["itsasoa","itsasoa","mar","",""],
+["zuhaitza","suaitsa","árbol","",""],
+["basoa","basoa","bosque","",""],
+["bidea","bidea","camino","",""]],
+"f":[
+["itsasoan","itsasoan","en el mar","",""],
+["irlak","irlak","islas","",""],
+["daude","daude","están/hay","",""],
+["mutilak","mutilak","chicos","",""],
+["mendira","mendira","al monte","",""],
+["joan dira","yoan dira","han ido","",""]],
+"p":[
+["Itsasoan irlak daude","itsasoan irlak daude","En el mar hay islas",[]],
+["Mutilak mendira joan dira","mutilak mendira yoan dira","Los chicos han ido al monte",[]],
+["Non daude?","non daude","¿Dónde están?",[]]],
+"g":["En, a, de: todo detrás","Lo que en castellano va delante, en euskera se pega detrás: mendi, monte; mendia, el monte; mendian, en el monte; mendira, al monte; menditik, del monte. No hay preposiciones, sino finales.",[0,1]]},
+
+{"n":"Animales del monte",
+"w":[
+["otsoa","otsoa","lobo","",""],
+["hartza","artsa","oso","",""],
+["azeria","aseria","zorro","",""],
+["arranoa","arranoa","águila","",""],
+["untxia","unchia","conejo","",""],
+["basurdea","basurdea","jabalí","","Cerdo del bosque: baso, bosque; urde, cerdo."]],
+"f":[
+["otsoak","otsoak","lobos","",""],
+["txori","chori","pájaro (sin artículo)","",""],
+["txikia","chikia","pequeño","",""],
+["untxi","unchi","conejo (sin artículo)","",""],
+["gaizto","gaisto","malo","",""],
+["zen","sen","era","",""]],
+"p":[
+["Non daude otsoak?","non daude otsoak","¿Dónde están los lobos?",[]],
+["Arranoa ez da txori txikia","arranoa es da chori chikia","El águila no es un pájaro pequeño",[]],
+["Untxi gaizto bat zen","unchi gaisto bat sen","Era un conejo malo",[]]],
+"g":["El arrano beltza","El águila negra sobre amarillo viene del sello de Sancho VII el Fuerte, rey de Navarra, el de la batalla de las Navas de Tolosa. Hoy se usa sobre todo como símbolo político.",[1]]},
+
+{"n":"El tiempo que hace",
+"w":[
+["eguzkia","eguskia","sol","",""],
+["euria","euria","lluvia","",""],
+["elurra","elurra","nieve","",""],
+["haizea","aisea","viento","",""],
+["hotza","otsa","frío","",""],
+["beroa","beroa","calor/caliente","",""]],
+"f":[
+["ari du","ari du","está (cayendo)","",""],
+["egiten du","eguiten du","hace","",""],
+["gelditzen","guelditsen","parando","",""],
+["Erromako zubia","erromako subia","puente de Roma (arco iris)","",""]],
+"p":[
+["Euria ari du","euria ari du","Está lloviendo",[]],
+["Hotza egiten du","otsa eguiten du","Hace frío",[]],
+["Elurra ez da gelditzen","elurra es da guelditsen","La nieve no para",[]],
+["Eguzkia eta euria, Erromako zubia","eguskia eta euria erromako subia","Sol y lluvia, arco iris",[]]],
+"g":["El puente de Roma","El arco iris tiene muchos nombres en euskera, y uno es Erromako zubia, «el puente de Roma». La lluvia fina se llama xirimiri, y de ahí viene el castellano sirimiri.",[0,3]]},
+
+{"n":"Cuándo",
+"w":[
+["gaur","gaur","hoy","",""],
+["bihar","biar","mañana","",""],
+["atzo","atso","ayer","",""],
+["orain","orain","ahora","",""],
+["beti","beti","siempre","",""],
+["inoiz","inois","nunca/alguna vez","",""]],
+"f":[
+["egun","egun","día (sin artículo)","",""],
+["ona","ona","bueno","",""],
+["etorriko","etorriko","vendré","",""],
+["etorri nintzen","etorri nintsen","vine","",""]],
+"p":[
+["Gaur egun ona da","gaur egun ona da","Hoy es un buen día",[]],
+["Bihar etorriko naiz","biar etorriko nais","Mañana vendré",[]],
+["Atzo etorri nintzen","atso etorri nintsen","Ayer vine",[]],
+["Gaur pozik nago","gaur posik nago","Hoy estoy contento",[]],
+["Nekatuta zaude orain?","nekatuta saude orain","¿Estás cansado ahora?",[]]],
+"g":["Etorri, etorriko","El verbo tiene una forma básica, etorri, venir. Con -ko es futuro: etorriko naiz, vendré. Y con el auxiliar en pasado, etorri nintzen, vine.",[1,2]]},
+
+{"n":"Las estaciones",
+"w":[
+["udaberria","udaberria","primavera","",""],
+["uda","uda","verano","",""],
+["udazkena","udaskena","otoño","",""],
+["negua","negua","invierno","",""],
+["eguna","eguna","día","",""],
+["urtea","urtea","año","",""]],
+"f":[
+["neguan","neguan","en invierno","",""],
+["nekatuagoa","nekatuagoa","más cansado","",""],
+["sentitzen","sentitsen","sintiendo","",""],
+["urtarorik beroena","urtarorik beroena","la estación más calurosa","",""],
+["izan","isan","ser/tener","",""]],
+"p":[
+["Neguan, nekatuagoa sentitzen naiz","neguan nekatuagoa sentitsen nais","En invierno me siento más cansado",[]],
+["Urtarorik beroena uda da","urtarorik beroena uda da","La estación más calurosa es el verano",[]],
+["Egun ona izan!","egun ona isan","¡Que tengas un buen día!",[]]],
+"g":["Todo sale de uda","Uda es verano. La primavera es udaberri, «verano nuevo», y el otoño, udazken, «el final del verano». Más se dice con -ago: nekatu, cansado; nekatuago, más cansado. El más, con -en: beroena, el más caluroso.",[0,1]]},
+
+{"n":"Aquí y allí",
+"w":[
+["hemen","emen","aquí","",""],
+["hor","or","ahí","",""],
+["han","an","allí","",""],
+["goian","goian","arriba","",""],
+["behean","beean","abajo","",""],
+["kanpoan","kanpoan","fuera","",""]],
+"f":[
+["egongo","egongo","estaré","",""],
+["taxia","tasia","taxi","",""],
+["zain","sain","esperando","",""]],
+"p":[
+["Ogia hemen dago","oguia emen dago","El pan está aquí",[]],
+["Bai, han","bai an","Sí, allí",[]],
+["Hor egongo naiz","or egongo nais","Ahí estaré",[]],
+["Taxia kanpoan dago zain","tasia kanpoan dago sain","El taxi está fuera esperando",[]]],
+"g":["Has llegado al final del A0","Hemen, aquí, cerca de mí; hor, ahí, cerca de ti; han, allí, lejos de los dos. Igual que en castellano.",[0,1,2]]},
+
+{"n":"La semana",
+"w":[
+["astelehena","asteleena","lunes","",""],
+["osteguna","osteguna","jueves","",""],
+["ostirala","ostirala","viernes","",""],
+["larunbata","larunbata","sábado","",""],
+["igandea","igandea","domingo","",""],
+["astea","astea","semana","",""]],
+"f":[
+["asteartea","asteartea","martes","",""],
+["asteko azken","asteko asken","el último de la semana","",""],
+["astelehenean","asteleenean","el lunes","",""],
+["ikusten","ikusten","viendo","",""],
+["gara","gara","somos/estamos","",""]],
+"p":[
+["Gaur asteartea da","gaur asteartea da","Hoy es martes",[]],
+["Igandea asteko azken eguna da","igandea asteko asken eguna da","El domingo es el último día de la semana",[]],
+["Astelehenean ikusten gara","asteleenean ikusten gara","Nos vemos el lunes",[]]],
+"g":["Una semana de tres días","Astelehena es «el primero de la semana»; asteartea, martes, «el medio», y asteazkena, miércoles, «el último». De ahí se piensa que la semana vasca antigua tenía solo tres días.",[0,1]]},
+
+{"n":"La ropa",
+"w":[
+["arropa","arropa","ropa","",""],
+["zapata","sapata","zapato","",""],
+["soinekoa","soinekoa","vestido","",""],
+["txapela","chapela","boina","",""],
+["aterkia","aterkia","paraguas","",""],
+["gona","gona","falda","",""]],
+"f":[
+["garbitzen","garbitsen","lavando","",""],
+["berria","berria","nueva","",""]],
+"p":[
+["Arropa garbitzen ari naiz","arropa garbitsen ari nais","Estoy lavando ropa",[]],
+["Gona berdea da","gona berdea da","La falda es verde",[]],
+["Gona gorria berria da","gona gorria berria da","La falda roja es nueva",[]]],
+"g":["Txapeldun","El que gana un campeonato, de pelota, de bertsos o de cortar troncos, recibe una boina enorme: se dice que es txapeldun, «el que tiene la txapela».",[]]},
+
+{"n":"De viaje",
+"w":[
+["trena","trena","tren","",""],
+["autoa","autoa","coche","",""],
+["bidaia","bidaia","viaje","",""],
+["joan","yoan","ir","",""],
+["iritsi","iritsi","llegar","",""],
+["etorri","etorri","venir","",""]],
+"f":[
+["nora","nora","adónde","",""],
+["zoaz","soas","vas","",""],
+["hau","au","este/esto","",""],
+["garaiz","garais","a tiempo","",""]],
+"p":[
+["Joan nahi dut","yoan nai dut","Quiero ir",[]],
+["Nora zoaz?","nora soas","¿Adónde vas?",[]],
+["Hau ez da nire autoa","au es da nire autoa","Este no es mi coche",[]],
+["Trena garaiz iritsi zen","trena garais iritsi sen","El tren llegó a tiempo",[]]],
+"g":["Verbos cortos y verbos largos","Casi todos los verbos necesitan un auxiliar: iritsi zen, llegó. Pero unos pocos se conjugan solos: noa, voy; zoaz, vas; doa, va; nago, estoy; daukat, tengo.",[1,3]]},
+
+{"n":"La escuela",
+"w":[
+["eskola","eskola","escuela","",""],
+["irakaslea","irakaslea","profesor/profesora","",""],
+["liburua","liburua","libro","",""],
+["ikaslea","ikaslea","alumno/alumna","",""],
+["irakurri","irakurri","leer","",""],
+["idatzi","idatsi","escribir","",""]],
+"f":[
+["behar dut","bear dut","necesito/tengo que","",""]],
+"p":[
+["Zer moduz eskola?","ser modus eskola","¿Qué tal la escuela?",[]],
+["Ni irakaslea naiz","ni irakaslea nais","Yo soy profesor",[]],
+["Liburua txikia da","liburua chikia da","El libro es pequeño",[]],
+["Hau idatzi behar dut","au idatsi bear dut","Tengo que escribir esto",[]]],
+"g":["Las ikastolas","Ikasi es aprender; ikasle, alumno; irakasle, profesor, e ikastola, la escuela en euskera. Las primeras fueron clandestinas o casi, cuando el franquismo no permitía enseñar en euskera.",[1]]},
+
+{"n":"Hacer y decir",
+"w":[
+["egin","eguin","hacer","",""],
+["esan","esan","decir","",""],
+["jakin","yakin","saber","",""],
+["ahal","aal","poder","",""],
+["ezin","esin","no poder","",""],
+["entzun","entsun","oír/escuchar","",""]],
+"f":[
+["zerbait","serbait","algo","",""],
+["sinetsi","sinetsi","creer","",""],
+["badakigu","badakigu","sabemos","",""],
+["eseri","eseri","sentarse","",""]],
+"p":[
+["Esan zerbait!","esan serbait","¡Di algo!",[]],
+["Ezin dut sinetsi","esin dut sinetsi","No lo puedo creer",[]],
+["Badakigu nola egin","badakigu nola eguin","Sabemos cómo hacerlo",[]],
+["Eseri ahal naiz?","eseri aal nais","¿Puedo sentarme?",[]]],
+"g":["Ezin","Hay una palabra solo para «no poder»: ezin. Ezin dut, no puedo. Y ezina, lo imposible. «Ezina, ekinez egina» es un refrán: lo imposible, a fuerza de insistir, se hace.",[1]]},
+
+{"n":"Trabajo y dinero",
+"w":[
+["lana","lana","trabajo","",""],
+["dirua","dirua","dinero","",""],
+["denda","denda","tienda","",""],
+["erosi","erosi","comprar","",""],
+["saldu","saldu","vender","",""],
+["ordaindu","ordaindu","pagar","",""]],
+"f":[
+["nuen","nuen","(lo hice yo, en pasado)","",""],
+["ezkutatu","eskutatu","esconder/escondido","",""]],
+"p":[
+["Zer moduz lana?","ser modus lana","¿Qué tal el trabajo?",[]],
+["Zer erosi duzu?","ser erosi dusu","¿Qué has comprado?",[]],
+["Liburu bat erosi nuen","liburu bat erosi nuen","Compré un libro",[]],
+["Non ezkutatu duzu dirua?","non eskutatu dusu dirua","¿Dónde has escondido el dinero?",[]]],
+"g":["Erosi dut, erosi nuen","Erosi dut es «he comprado», hoy; erosi nuen es «compré», ayer o antes. La diferencia es la misma que en el castellano de aquí.",[1,2]]},
+
+{"n":"Lo que gusta",
+"w":[
+["musika","musika","música","",""],
+["dantza","dantsa","baile","",""],
+["abestia","abestia","canción","",""],
+["jaia","yaia","fiesta","",""],
+["jolastu","yolastu","jugar","",""],
+["kantatu","kantatu","cantar","",""]],
+"f":[
+["gustatzen","gustatsen","gustando","",""],
+["zaizu","saisu","te (a ti)","",""],
+["katuak","katuak","gatos","",""],
+["zaizkit","saiskit","me (a mí, varios)","",""],
+["jaieguna","yaieguna","día de fiesta","",""],
+["maite zaitut","maite saitut","te quiero","",""]],
+"p":[
+["Musika gustatzen zaizu?","musika gustatsen saisu","¿Te gusta la música?",[]],
+["Katuak gustatzen zaizkit","katuak gustatsen saiskit","Me gustan los gatos",[]],
+["Bihar jaieguna da","biar yaieguna da","Mañana es día de fiesta",[]],
+["Maite zaitut","maite saitut","Te quiero",[]]],
+"g":["Un verbo que lo dice todo","El auxiliar lleva dentro quién, a quién y cuántos. Zaizkit son «ellos a mí»; zaizu, «eso a ti»; zaitut, «yo a ti». Por eso maite zaitut, dos palabras, es «yo te quiero a ti».",[0,1,3]]},
+
+{"n":"La salud",
+"w":[
+["osasuna","osasuna","salud","","También se dice al brindar: topa!"],
+["medikua","medikua","médico","",""],
+["mina","mina","dolor","",""],
+["lo","lo","sueño/dormido","",""],
+["egarri","egarri","sed","",""],
+["ospitalea","ospitalea","hospital","",""]],
+"f":[
+["umore","umore","humor","",""]],
+"p":[
+["Ni medikua naiz","ni medikua nais","Yo soy médico",[]],
+["Lo egin nahi dut","lo eguin nai dut","Quiero dormir (hacer sueño)",[]],
+["Egarri naiz","egarri nais","Tengo sed (soy sed)",[]],
+["Osasuna eta umore ona!","osasuna eta umore ona","¡Salud y buen humor!",[]]],
+"g":["Lo egin","Muchos verbos se hacen con egin, hacer: lo egin, «hacer sueño», dormir; hitz egin, «hacer palabra», hablar; lan egin, «hacer trabajo», trabajar; barre egin, «hacer risa», reír.",[1,2]]},
+
+{"n":"Mari y las lamias",
+"w":[
+["Mari","mari","la dama de Anboto","","La diosa que vive en las cuevas de los montes."],
+["lamia","lamia","lamia","","Mujer con pies de pato que se peina junto al agua."],
+["sorgina","sorguina","bruja","",""],
+["basajauna","basayauna","señor del bosque","",""],
+["Olentzero","olentsero","el carbonero de Navidad","",""],
+["gaua","gaua","noche","",""]],
+"f":[
+["bizi","bisi","vivir/vives","",""],
+["mendietan","mendietan","en los montes","",""],
+["gizon","guison","hombre (sin artículo)","",""],
+["hori","ori","ese","",""],
+["basotik","basotik","por el bosque","",""],
+["galdu","galdu","perder(se)","",""]],
+"p":[
+["Non bizi zara?","non bisi sara","¿Dónde vives?",[]],
+["Mendietan bizi gara","mendietan bisi gara","Vivimos en los montes",[]],
+["Gizon hori basotik galdu zen","guison ori basotik galdu sen","Ese hombre se perdió por el bosque",[]]],
+"g":["Izena duen guztia bada","«Todo lo que tiene nombre existe», dice un viejo dicho vasco. Mari cambia de cueva y trae las tormentas; el basajaun cuida los rebaños y enseñó a los hombres a cultivar el trigo; las lamias construyen puentes por la noche. Y Olentzero baja del monte en Nochebuena con los regalos.",[1,2]]},
+
+{"n":"El caserío y la plaza",
+"w":[
+["baserria","baserria","caserío","",""],
+["herria","erria","pueblo/país","",""],
+["harria","arria","piedra","",""],
+["aizkora","aiskora","hacha","",""],
+["pilota","pilota","pelota","",""],
+["lauburua","lauburua","cruz de cuatro cabezas","","Lau, cuatro; buru, cabeza."]],
+"f":[
+["Bilbo","bilbo","Bilbao","",""],
+["Euskal Herriko","euskal erriko","del País Vasco","",""],
+["hiri","iri","ciudad (sin artículo)","",""],
+["pilotara","pilotara","a la pelota","",""],
+["jolasten","yolasten","jugando","",""],
+["du","du","(lo hace, auxiliar)","",""]],
+"p":[
+["Bilbo Euskal Herriko hiri bat da","bilbo euskal erriko iri bat da","Bilbao es una ciudad del País Vasco",[]],
+["Nire arreba pilotara jolasten du","nire arreba pilotara yolasten du","Mi hermana juega a la pelota",[]],
+["Gabon eta ondo lo egin","gabon eta ondo lo eguin","Buenas noches y a dormir bien",[]]],
+"g":["Has llegado al final","El lauburu está tallado en puertas, tumbas y arcones desde hace siglos. El deporte vasco viene del trabajo: levantar piedras, cortar troncos, segar hierba y remar. Más abajo tienes tres canciones de Iparragirre, el bardo del siglo XIX. Has llegado al final del A1. Agur eta gero arte!",[0,1,2]]}]}

@@ -1,0 +1,304 @@
+{"niveles":[
+["The bronze of Botorrita","Read pieces of the longest law in Celtiberian and the dedication to the god Lug: what is allowed, buildings, roads and fields."],
+["Names, cities and pacts","Read what a Celtiberian was called, numbers, money, the cities on the coins and the hospitality tablets."]],
+
+"lecciones":[
+{"n":"This is valid",
+"w":[
+["this",""],
+["valid/firm",""],
+["of the authority",""],
+["by order",""],
+["silver/money",""],
+["and",""]],
+"f":[
+["enough",""]],
+"p":[
+["This is valid by order of the authority",""],
+["Money enough",""]],
+"g":["What is left of a language","Celtiberian was spoken until the 1st or 2nd century by the peoples of the middle Ebro and the upper Douro and Tagus, in Spain: those of Numantia, Segeda or Bilbilis. It is a Celtic language, a cousin of Gaulish and Irish. Some two hundred inscriptions are left, nearly all very short. Specialists dispute many words: here you have one of the translations proposed, and it says “doubtful” where there is least certainty. No greeting is known. Under each word are its signs."]},
+
+{"n":"In this territory",
+"w":[
+["in/inside",""],
+["in the territory",""],
+["in this",""],
+["of these",""],
+["must give",""],
+["tithe",""]],
+"f":[
+["the tithes",""]],
+"p":[
+["Inside this territory",""],
+["Of these, he must give the tithes",""]],
+"g":["The ending tells you what each word does","Celtiberian has cases, like Latin. The final -ei is “in”: touzei, in the territory. And -tuz is an order: datuz, he must give, let him give. It is the Celtic relative of Latin dato."]},
+
+{"n":"Allowed and forbidden",
+"w":[
+["allowed",""],
+["not allowed",""],
+["nor",""],
+["it was agreed","","Doubtful."],
+["assembly/district","","Doubtful: some take it as a meeting and others as a territory."],
+["and (stuck on behind)","kweh","Like Latin -que."]],
+"f":[
+["burning (doubtful)",""]],
+"p":[
+["It was agreed: it is not allowed",""],
+["Nor is burning allowed",""]],
+"g":["The bronze of Botorrita","These are words from the great bronze that turned up in 1970 in Botorrita, near Zaragoza, ancient Contrebia Belaisca. It looks like a law: it says what may not be done in a place, which was perhaps sacred, and what whoever does it must pay. Some read daunei as to burn and others as to give."]},
+
+{"n":"Fenced and unfenced",
+"w":[
+["fenced",""],
+["unfenced",""],
+["as much … as/both",""],
+["out of/outside",""],
+["stable",""],
+["stone building",""]],
+"f":[
+["or a stable","bohs-toh-mweh"],
+["or a pen (doubtful)","koh-rwee-noh-mweh"],
+["or a mud wall (doubtful)","mah-kah-syah-mweh"],
+["or a stone building","eye-lah-mweh"]],
+"p":[
+["Both fenced and unfenced",""],
+["Or a stable, or a pen","bohs-toh-mweh koh-rwee-noh-mweh"],
+["Or a mud wall, or a stone building","mah-kah-syah-mweh eye-lah-mweh"]],
+"g":["Ve, or; es, out","Ve means “or” and is stuck on behind, like -kue. And es-, in front, takes away: ankios, fenced; es-ankios, unfenced. It is the same as Latin ex-. In boustom there is the Celtic word for cow, bou, a cousin of bovine."]},
+
+{"n":"Building works",
+"w":[
+["path/road","","From a Celtic word like this comes French chemin, by way of Latin."],
+["let him fence",""],
+["must dig",""],
+["must build",""],
+["feet (measure)",""],
+["six",""]],
+"f":[],
+"p":[
+["He must dig a path",""],
+["Six feet",""],
+["Or let him fence a stone building","eye-lah-mweh ahm-bee-dee-seh-tee"]],
+"g":["The word for road","In France, Spain or Italy people say chemin, camino or cammino thanks to the Celts: the Romans took their word, camminus. Here it is in Celtiberian, kamanom. Whoever fenced something off had to leave a passage of six feet."]},
+
+{"n":"Water and land",
+"w":[
+["in Togotis","","A place, or a god."],
+["whoever",""],
+["grants/draws (water)","","Doubtful."],
+["ploughland",""],
+["the tithe",""],
+["favourable days","","Doubtful."]],
+"f":[
+["or for the green (doubtful)","oo-rahm-tyoh-mweh"],
+["or for the ploughland","ah-rah-tee-mweh"]],
+"p":[
+["Whoever in Togotis draws (water) for the green","toh-goy-tay yos oo-rahm-tyoh-mweh ow-theh-tee"],
+["Or for the ploughland, must give the tithe","ah-rah-tee-mweh deh-kah-meh-tahm dah-tooth"]],
+"g":["A water law","The two sentences follow each other on the bronze: whoever draws water for the green or for the ploughland must pay a tenth. This is Patrizia de Bernardo's reading. Others think it isn't about water but about what is left over."]},
+
+{"n":"The god Lug",
+"w":[
+["to Lug","","The Celtic god of arts and crafts."],
+["mountains",""],
+["gardens",""],
+["houses/roofs","toh-gyahs"],
+["fields/furrows",""],
+["we dedicate",""]],
+"f":[
+["stand/are",""],
+["for",""],
+["for ploughing (doubtful)",""]],
+"p":[
+["The mountains, the gardens and the houses are (dedicated) to Lug","oh-krees oh-loh-kahs toh-gyahs sees-taht loo-gay"],
+["To Lug we dedicate the ploughing fields",""]],
+"g":["Peñalba de Villastar","Near Teruel, on a white rock face a kilometre and a half long, the Celtiberians carved hundreds of inscriptions. The biggest is this dedication to Lug, the god who in Ireland is called Lugh and who gave his name to Lyon, Lugdunum. It is written in Latin letters: the signs underneath are put there by this course."]},
+
+{"n":"In Orosis",
+"w":[
+["in Orosis","","A place."],
+["in Equeiso","","Another place."],
+["of the Tigino","tee-gee-noh","Perhaps a river."],
+["in the surroundings","","Doubtful."],
+["memory",""],
+["mine",""]],
+"f":[
+["and in Equeiso","eh-kway-swee-kweh"]],
+"p":[
+["In Orosis and in the surroundings of the Tigino","eh-nee oh-roh-say oo-tah tee-gee-noh tyah-too-nay"],
+["In Orosis and in Equeiso","eh-nee oh-roh-say eh-kway-swee-kweh"]],
+"g":["Two ways of saying and","Uta goes between the two things, like our and. Kue is stuck onto the second: Orosei Ekueisui-kue. Latin did the same with et and -que."]},
+
+{"n":"The family",
+"w":[
+["son (or magistrate)","","Doubtful: some read kentis, son."],
+["descendant","gen-tees"],
+["daughter",""],
+["grandson","","The daughter's son."],
+["man","wee-ros"],
+["neighbour",""]],
+"f":[
+["Letondo",""],
+["of the Litocos",""],
+["of Abulo",""],
+["of the Ubocos",""],
+["of Turo",""]],
+"p":[
+["Letondo, of the Litocos, son of Abulo",""],
+["Letondo, of the Ubocos, son of Turo",""]],
+"g":["What a Celtiberian was called","A full name had three parts: the person's own name, letondu; the family group, ending in -kum, litokum, “of the Litocos”; and the father's name, abulos, “of Abulo”. Duater, daughter, is a cousin of the English word."]},
+
+{"n":"Names",
+"w":[
+["Abulo",""],
+["Lubo",""],
+["Melmo",""],
+["Tirto",""],
+["Useizo",""],
+["Retogenes","reh-too-geh-nos","It means “born according to the law”."]],
+"f":[
+["of the Ayancos",""],
+["of Tauro",""],
+["of the Cunesicos",""],
+["of Melmo",""]],
+"p":[
+["Tirto, of the Ayancos, son of Abulo",""],
+["Abulo, of the Ayancos, son of Tauro",""],
+["Lubo, of the Cunesicos, son of Melmo",""]],
+"g":["Retogenes of Numantia","The bronze ends with a list of men, perhaps those who approved the law. Retugenos was also the name of the Numantine who, according to Appian, crossed the Roman siege lines by night to ask for help, in the year 133 BC. He didn't get it, and Numantia fell."]},
+
+{"n":"Counting",
+"w":[
+["three","","Doubtful."],
+["hundred",""],
+["nine","noh-wahn","It appears inside a name: novantutas, “the nine peoples”."],
+["ten","","Reconstructed from dekameta."],
+["part",""],
+["last",""]],
+"f":[
+["sanclistara (a coin?)",""]],
+"p":[
+["Three favourable days",""],
+["A hundred sanclistara",""]],
+"g":["Family numbers","Tiris, sues, novan, dekam, kantom: three, six, nine, ten, hundred. They look like Latin tres, sex, novem, decem, centum because the two languages come from the same trunk, Indo-European. Nobody knows what a sanclistara was: it is what an offender had to pay."]},
+
+{"n":"Money and debts",
+"w":[
+["silver (the metal)",""],
+["load",""],
+["to settle the debt",""],
+["with them/for them",""],
+["under the obligation",""],
+["and also",""]],
+"f":[
+["for those who are",""],
+["of the Lutoricos",""]],
+"p":[
+["Money enough to settle the debt with them",""],
+["For those of the Lutoricos who are under the obligation",""]],
+"g":["The bronze of Torrijo","It turned up in 1996 in Torrijo del Campo, Teruel. Silabur is the same word as English silver and German Silber: it travelled all over Europe, and nobody knows where it came from. This translation is by Blanca Prósper."]},
+
+{"n":"The cities",
+"w":[
+["Segeda","","Near Calatayud. Over its city wall the war with Rome began in 154 BC."],
+["Bilbilis","","By Calatayud."],
+["Turiaso","","Tarazona."],
+["Segobriga","","Briga is “city on a height”."],
+["Arekorata","","It has been sought in Soria."],
+["Uxama","","Osma, in Soria."]],
+"f":[
+["Bundalos",""],
+["in Cortono",""]],
+"p":[
+["Bundalos, in Cortono",""],
+["In Orosis",""],
+["In Togotis",""]],
+"g":["Coins with a horseman","Many Celtiberian cities minted coins: on the front, a man's head; on the back, a horseman with a spear and the city's name in these signs. Briga, the city on a height, is in Segobriga and, in Portugal, in Conimbriga."]},
+
+{"n":"The pact",
+"w":[
+["pact of hospitality",""],
+["obligatory","","Doubtful."],
+["witness","way-thos","Doubtful."],
+["the highest","wah-mos"],
+["red",""],
+["free",""]],
+"f":[
+["of Turiaso",""]],
+"p":[
+["Pact of hospitality of Turiaso",""],
+["This is valid: (order) of the authority",""]],
+"g":["You have reached the end","When two families or two cities agreed to help each other, they split a bronze tablet in two, the tessera, shaped like joined hands, a boar or a horse. Each side kept its half, and by putting them together they recognised each other. With this you have seen a good part of what is understood of the Celtiberian language."]}],
+
+"alfabeto":{"texto":"The Celtiberians took these signs from their neighbours the Iberians, in the 2nd century BC. There are 26 and they are read from left to right. It is a mixture of alphabet and syllabary: the vowels and l, r, m, n, s, z have one sign each, but k, b and t always go with their vowel, in a single sign. That is why trikantam is written ti-r-i-ka-n-ta-m. This is the eastern variety, that of the bronze of Botorrita. It doesn't exist in any typeface: the signs in this course were drawn for the app. Tap one to see an example.",
+"letras":[
+["","a","A staff with a beak."],
+["","e","A staff with two strokes pointing up."],
+["","i","A staff with a crooked fork."],
+["","o","It looks like our H, but it is an o."],
+["","u, w","An arrow pointing up. It also stands for v, which sounded like the w in we."],
+["","ka, ga","An angle with a little leg inside."],
+["","ke, ge","A point facing left."],
+["","ki, gi","A broken arrow."],
+["","ko, go","An hourglass."],
+["","ku, gu","A diamond with a dot."],
+["","ba","A single stroke. The easiest sign."],
+["","be","A diamond with two crossed feet."],
+["","bi","Half a door."],
+["","bo","An X with a line in the middle."],
+["","bu","A rectangle."],
+["","ta, da","An X."],
+["","te, de","A diamond with strokes inside."],
+["","ti, di","A trident."],
+["","to, do","A comb with three teeth."],
+["","tu, du","A triangle."],
+["","l","An angle, like Greek lambda."],
+["","r","A diamond with a foot."],
+["","m","A staff with two wavy arms."],
+["","n","A staff with a small v."],
+["","s","It looks like an M, but it is an s."],
+["","z","A lightning bolt. It sounded more or less like the th in think."]],
+"grupos":[
+"The five vowels. Watch out for o, which looks like an H.",
+"K and g aren't written on their own: each sign is a syllable, and the same one does for ka and for ga.",
+"The same with b. Celtiberian, like all the Celtic languages, lost the p.",
+"And with t and d: the same sign stands for ta and for da.",
+"These do go on their own, as in our alphabet."],
+"ejemplos":["by order","and (stuck on behind)","in/inside","whoever","and","hundred","descendant","houses/roofs","obligatory","valid/firm","it was agreed","mine","son (or magistrate)","with them/for them","Abulo","must give","as much … as/both","Tirto","for","of Turo","allowed","pact of hospitality","ten","nor","out of/outside","this"],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Indo-European",
+"Celtic",
+"Hispano-Celtic"
+],
+"hablantes": "Nobody for some eighteen hundred years",
+"detalle": "It is the best-known Celtic language of the Iberian Peninsula, and even so very little is left: fewer than two hundred inscriptions, nearly all of a few words. It can be read aloud but is only partly understood. We don't know what its speakers called it: Celtiberians is the name given to them by Greeks and Romans.",
+"historia": [
+"The Celtiberians lived between the middle Ebro and the headwaters of the Douro and the Tagus, in walled cities such as Numantia, Segeda, Bilbilis or Contrebia. In the 2nd century BC they took the script of the Iberians for their own language.",
+"They resisted Rome for decades. Numantia fell in the year 133 BC, after an eleven-month siege by Scipio Aemilianus. The language went on being written after the conquest, in the end in Latin letters, and was lost under the Empire.",
+"The longest of the texts with sentences is the first bronze of Botorrita, found in 1970 near Zaragoza. The third, from 1992, is a list with the names of some 250 people, and nobody knows what it was made for."
+],
+"fuentes": [
+[
+"Wikipedia: Celtiberian language",
+"https://en.wikipedia.org/wiki/Celtiberian_language"
+],
+[
+"Wikipedia: Botorrita plaque",
+"https://en.wikipedia.org/wiki/Botorrita_plaque"
+],
+[
+"Wikipedia: Celtiberian script",
+"https://en.wikipedia.org/wiki/Celtiberian_script"
+]
+]
+},
+
+"equivalencia":{"titulo":"In signs","boton":"Signs","pregunta":"How is it written in Celtiberian signs?"},
+
+"arte":"A walled Celtiberian city on a hill, like Numantia, with snowy Moncayo behind. On the left, a jug painted with a horse; on the right, a round stele with a horseman with spear and shield. Underneath it says, in Celtiberian signs, silabur sazom",
+
+"creditos":"# Sources of the Celtiberian course\n\nVariety: the Celtiberian of the inscriptions, from the 2nd century BC to the 1st or 2nd AD. Fewer than two hundred survive and none is wholly understood for certain.\n\nSentences: none is made up. They are all continuous pieces of real inscriptions, with translations by specialists or made word by word with their glosses:\n\n- First bronze of Botorrita (Zaragoza): transcription by Carlos Jordán, 2004; partial translations by Jordán (2004), Blanca Prósper (2006) and Patrizia de Bernardo (2007). The names on side B are given with the reading “bintis”, which some take as magistrate and others read “gentis” or “kentis”, son.\n- Great inscription of Peñalba de Villastar (Teruel): transcription by Wolfgang Meid, 1994, and translation by Blanca Prósper, 2002. It is in Latin letters; the Celtiberian signs it has in the course are an adaptation.\n- Bronze of Torrijo del Campo (Teruel): transcription and translation by Blanca Prósper, 2015.\n- Bronze of Cortono: only names; “in Cortono” is the course's interpretation from the ending.\n- Tessera of Monte Cildá (Palencia): TVRIASICA CAR, in Latin letters. It was taken from the summary of a search, without seeing the edition. Some do not link it to Turiaso.\n\nEverything has been read as quoted on Wikipedia, under CC BY-SA 4.0, not in the original books: [Celtiberian language](https://en.wikipedia.org/wiki/Celtiberian_language), [Idioma celtíbero](https://es.wikipedia.org/wiki/Idioma_celt%C3%ADbero), [Botorrita plaque](https://en.wikipedia.org/wiki/Botorrita_plaque), [Bronces de Botorrita](https://es.wikipedia.org/wiki/Bronces_de_Botorrita) and [Peñalba de Villastar](https://en.wikipedia.org/wiki/Pe%C3%B1alba_de_Villastar). Also [Wiktionary](https://en.wiktionary.org/wiki/Category:Celtiberian_lemmas).\n\nDoubts: the meanings are proposals, and specialists disagree on many. The most disputed say “doubtful”. “Pen” (korvinom) and “mud wall” (makasiam) are from memory, with no checked source; so are the city names on the coins bilbiliz, turiazu and arekorata, and the claim that the bronze of Botorrita says “Abulo” and “of Abulo” depending on the ending. Dekam, novan, arganto, treba and a few more do not appear on their own in the inscriptions: they are taken from names or derived words.\n\nTranscription: with d, g and v where specialists suppose them, though the script does not tell them apart from t, k and u. The pronunciation guide is approximate.\n\nSigns: eastern variety. They are not in Unicode or in any typeface of the course: all 26 were drawn by hand for the app, looking at the [table of the eastern script](https://commons.wikimedia.org/wiki/File:Un_signari_celtib%C3%A8ric_oriental.jpg) on Wikimedia Commons, and go inside `tema.css` as a small font, in the private use area (U+E000 to U+E019). Copied outside the app they can't be seen. Between words there are spaces instead of the two dots of the original.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. Grammar and history notes were written for the course. No specialist has reviewed them.\n\nFlag: drawn for the app, a white falcata, a curved sword, on black. It is made up: no such ensign is known. The falcata is above all from the Iberian south and south-east; the Celtiberians used straight swords more. Cover and border: drawn for the app, after the pottery of Numantia and the stelae with horsemen.\n\n## This is valid\n- soz augu arestalo damai — This is valid by order of the authority (First bronze of Botorrita, side A)\n- silabur sazom — Money enough (Bronze of Torrijo del Campo)\n\n## In this territory\n- somei eni touzei — Inside this territory (First bronze of Botorrita, side A)\n- saum dekametinas datuz — Of these, he must give the tithes (First bronze of Botorrita, side A)\n\n## Allowed and forbidden\n- kombalkez nelitom — It was agreed: it is not allowed (First bronze of Botorrita, side A)\n- nekue daunei litom — Nor is burning allowed (First bronze of Botorrita, side A)\n\n## Fenced and unfenced\n- iste ankios iste esankios — Both fenced and unfenced (First bronze of Botorrita, side A)\n- boustom-ve korvinom-ve — Or a stable, or a pen (First bronze of Botorrita, side A)\n- makasiam-ve ailam-ve — Or a mud wall, or a stone building (First bronze of Botorrita, side A)\n\n## Building works\n- kamanom usabituz — He must dig a path (First bronze of Botorrita, side A)\n- ozas sues — Six feet (First bronze of Botorrita, side A)\n- ailam-ve ambidiseti — Or let him fence a stone building (First bronze of Botorrita, side A)\n\n## Water and land\n- togoitei ios vramtiom-ve auzeti — Whoever in Togotis draws (water) for the green (First bronze of Botorrita, side A)\n- aratim-ve dekametam datuz — Or for the ploughland, must give the tithe (First bronze of Botorrita, side A)\n\n## The god Lug\n- okris olokas togias sistat Luguei — The mountains, the gardens and the houses are (dedicated) to Lug (Great inscription of Peñalba de Villastar)\n- erekaias to Luguei araianom komeimu — To Lug we dedicate the ploughing fields (Great inscription of Peñalba de Villastar)\n\n## In Orosis\n- eni Orosei uta Tigino tiatunei — In Orosis and in the surroundings of the Tigino (Great inscription of Peñalba de Villastar)\n- eni Orosei Ekueisui-kue — In Orosis and in Equeiso (Great inscription of Peñalba de Villastar)\n\n## The family\n- letondu litokum abulos bintis — Letondo, of the Litocos, son of Abulo (First bronze of Botorrita, side B)\n- letondu ubokum turo bintis — Letondo, of the Ubocos, son of Turo (First bronze of Botorrita, side B)\n\n## Names\n- tirtu aiankum abulos bintis — Tirto, of the Ayancos, son of Abulo (First bronze of Botorrita, side B)\n- abulu aiankum tauro bintis — Abulo, of the Ayancos, son of Tauro (First bronze of Botorrita, side B)\n- lubos kounesikum melmunos bintis — Lubo, of the Cunesicos, son of Melmo (First bronze of Botorrita, side B)\n\n## Counting\n- tiris matus — Three favourable days (First bronze of Botorrita, side A)\n- kantom sanklistara — A hundred sanclistara (First bronze of Botorrita, side A)\n\n## Money and debts\n- silabur sazom ibos esatui — Money enough to settle the debt with them (Bronze of Torrijo del Campo)\n- Lutorikum eisubos adizai — For those of the Lutoricos who are under the obligation (Bronze of Torrijo del Campo)\n\n## The cities\n- bundalos kortonei — Bundalos, in Cortono (Bronze of Cortono)\n- eni Orosei — In Orosis (Great inscription of Peñalba de Villastar)\n- togoitei eni — In Togotis (First bronze of Botorrita, side A)\n\n## The pact\n- turiasika kar — Pact of hospitality of Turiaso (Tessera of Monte Cildá)\n- soz augu arestalo — This is valid: (order) of the authority (First bronze of Botorrita, side A)\n"}

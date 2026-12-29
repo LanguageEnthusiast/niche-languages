@@ -1,0 +1,68 @@
+{"titulo":"Poemas",
+"texto":"Carlo Porta, el gran poeta de Milán, y una sextina de refranes, explicados palabra por palabra. Toca cada verso para ver qué dice.",
+
+"poemas":[
+{"a":"Carlo Porta",
+"n":"I paroll d'on lenguagg",
+"d":"Hacia 1812",
+"c":"Los ocho primeros versos de un soneto contra un italiano que se había burlado del milanés. Porta contesta que ninguna lengua es fea: depende de quién la use.",
+"v":[
+["I paroll d'on lenguagg, car sur Gorell,","i paról dun lengüách kar sür gurél","Las palabras de un lenguaje, querido señor Gorelli,",[["paroll","paról","palabras"],["lenguagg","lengüách","lenguaje"],["car","kar","querido"],["sur","sür","señor"]]],
+["hin ona tavolozza de color,","hin úna tavulúsa de kulúr","son una paleta de colores,",[["hin","hin","son"],["tavolozza","tavulúsa","paleta"],["color","kulúr","colores"]]],
+["che ponn fà el quader brutt, e el ponn fà bell","ke pon fa el kuadér brüt e el pon fa bel","que pueden hacer el cuadro feo, y lo pueden hacer bonito",[["ponn","pon","pueden"],["quader","kuadér","cuadro"],["brutt","brüt","feo"],["bell","bel","bonito"]]],
+["segond la maestria del pittor.","segúnd la maéstria del pitúr","según la maestría del pintor.",[["segond","segúnd","según"],["pittor","pitúr","pintor"]]],
+["Senza idej, senza gust, senza on cervell","sénsa idéy sénsa güst sénsa un chervél","Sin ideas, sin gusto, sin un cerebro",[["senza","sénsa","sin"],["gust","güst","gusto"],["cervell","chervél","cerebro"]]],
+["che regola i paroll in del descor,","ke regúla i paról in del deskúr","que ordene las palabras al hablar,",[["regola","regúla","ordena"],["descor","deskúr","discurrir, hablar"]]],
+["tutt i lenguagg del mond hin come quell","tüt i lengüách del mund hin kúme kuel","todos los lenguajes del mundo son como aquel",[["mond","mund","mundo"],["quell","kuel","aquel"]]],
+["che parla on sò umilissim servitor.","ke párla un so ümilisím servitúr","que habla un humildísimo servidor suyo.",[["umilissim","ümilisím","humildísimo"],["servitor","servitúr","servidor"]]]],
+"q":[
+["¿Con qué compara las palabras?","Con una paleta de colores","Con piedras","Con el vino"],
+["¿De qué depende que el cuadro sea bonito?","Del pintor","Del marco","Del precio"],
+["¿Qué hace falta además de palabras?","Ideas, gusto y cerebro","Dinero","Un diccionario"]]},
+
+{"a":"Carlo Porta",
+"n":"Paracar che scappee de Lombardia",
+"d":"1814",
+"c":"A los soldados franceses que se marchan cuando cae Napoleón. Los llama paracar, guardacantones, por el gorro. Más adelante avisa: los que vengan también querrán comida y dinero.",
+"v":[
+["Paracar che scappee de Lombardia","parakár ke skapée de lumbardía","Guardacantones que os escapáis de Lombardía,",[["paracar","parakár","guardacantones"],["scappee","skapée","escapáis"]]],
+["se ve dan quaj moment de vardà indree","se ve dan kuay mumént de vardá indrée","si os dan algún momento para mirar atrás",[["quaj","kuay","algún"],["vardà","vardá","mirar"],["indree","indrée","atrás"]]],
+["dee on'oggiada e fee a ment con che legria","dee unoyáda e fee a ment kun ke légria","echad una ojeada y fijaos con qué alegría",[["oggiada","oyáda","ojeada"],["fee a ment","fee a ment","fijaos"],["legria","légria","alegría"]]],
+["se festeggia sto voster sant Michee.","se festéya stu vustér sant mikée","se festeja esta mudanza vuestra.",[["festeggia","festéya","festeja"],["voster","vustér","vuestro"],["sant Michee","sant mikée","San Miguel, día de mudanzas"]]],
+["E sì che tutt el mond sa che vee via","e si ke tüt el mund sa ke vee via","Y eso que todo el mundo sabe que os vais",[["sa","sa","sabe"],["vee via","vee via","os vais"]]],
+["per lassà el post a di olter forastee","per lasá el pust a di ultér furastée","para dejar el sitio a otros forasteros",[["lassà","lasá","dejar"],["post","pust","sitio"],["olter","ultér","otros"],["forastee","furastée","forasteros"]]],
+["che per quant fussen pien de cortesia","ke per kuant füsén pien de kurtésia","que, por muy llenos de cortesía que estén,",[["pien","pien","llenos"],["cortesia","kurtésia","cortesía"]]],
+["voraran anca lor robba e danee.","vurarán ánka lur róba e dané","querrán también ellos cosas y dinero.",[["voraran","vurarán","querrán"],["anca","ánka","también"],["danee","dané","dinero"]]]],
+"q":[
+["¿Quiénes se van?","Los franceses","Los austriacos","Los españoles"],
+["¿Cómo se queda la gente?","Alegre","Triste","Dormida"],
+["¿Qué querrán los que vengan?","Cosas y dinero","Paz","Libros"]]},
+
+{"a":"Carlo Porta",
+"n":"Remirava con tutta devozion",
+"d":"Hacia 1816",
+"c":"El final de un soneto. En el hospital, el poeta admira la estatua de un médico famoso; entonces pasa un burro que sube a un enfermo a cuestas.",
+"v":[
+["A sto pont tutt l'amor per la virtú,","a stu punt tüt lamúr per la virtú","En este punto, todo el amor por la virtud",[["pont","punt","punto"],["virtú","virtú","virtud"]]],
+["ch'el me ispirava quell dottor de sass,","kel me ispiráva kuel dotúr de sas","que me inspiraba aquel doctor de piedra",[["ispirava","ispiráva","inspiraba"],["sass","sas","piedra"]]],
+["l'è andaa in fond di calcagn lu de per lu.","le andáa in fund di kalkáñ lü de per lü","se me ha ido a los talones él solo.",[["andaa","andáa","ido"],["calcagn","kalkáñ","talones"],["lu de per lu","lü de per lü","él solo"]]],
+["E hoo vist infin che i sciori no gh'han tort","e huu vist infín ke i shúri nu ghan turt","Y he visto al fin que los ricos no se equivocan",[["vist","vist","visto"],["sciori","shúri","ricos"],["tort","turt","culpa, error"]]],
+["quand se disen tra lor per confortass","kuand se disén tra lur per kunfurtás","cuando se dicen entre ellos para consolarse",[["disen","disén","dicen"],["confortass","kunfurtás","consolarse"]]],
+["che var pu on asen viv, che on dottor mort.","ke var pü un ásen viv ke un dotúr mort","que vale más un burro vivo que un doctor muerto.",[["var","var","vale"],["asen","ásen","burro"],["viv","viv","vivo"],["mort","mort","muerto"]]]],
+"q":[
+["¿De qué es el doctor?","De piedra","De madera","De carne y hueso"],
+["¿Qué vale más, según los ricos?","Un burro vivo","Un doctor muerto","Una estatua"]]},
+
+{"a":"Anónimo",
+"n":"Raccolta de proverbi milanes",
+"d":"1821",
+"c":"La tercera sextina de un librito que puso en verso los refranes de Milán, en 140 sextinas. Cada verso es un refrán distinto. El tercero falta aquí, porque no se entiende bien.",
+"v":[
+["Error nô paga debet; acqua lava;","erúr nô pága debét ákua láva","Error no paga deuda; el agua lava;",[["debet","debét","deuda"],["lava","láva","lava"]]],
+["cavall donaa, nô se ghe guarda in bocca;","kavál dunáa nô se gue güárda in bóka","a caballo regalado no se le mira en la boca;",[["cavall","kavál","caballo"],["donaa","dunáa","regalado"],["bocca","bóka","boca"]]],
+["chi pò comanda, ha d'ubbedì chi tocca;","ki po kumánda ha dübedí ki tóka","quien puede manda, y obedece a quien le toca;",[["pò","po","puede"],["comanda","kumánda","manda"],["ubbedì","übedí","obedecer"]]],
+["nô gh'è dubbi, ch'el bon regolament,","nô ghe dübi kel bun regulamént","no hay duda de que el buen reglamento",[["dubbi","dübi","duda"],["bon","bun","buen"]]],
+["el manten tant i Fraa, come el Convent.","el mantén tant i fraa kúme el kunvént","mantiene tanto a los frailes como al convento.",[["manten","mantén","mantiene"],["Fraa","fraa","frailes"]]]],
+"q":[
+["¿A qué no se le mira la boca?","Al caballo regalado","Al fraile","Al agua"],
+["¿Qué hace el agua?","Lava","Corre","Quema"]]}]}

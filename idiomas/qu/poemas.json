@@ -1,0 +1,41 @@
+{"titulo":"Harawikuna",
+"texto":"Un poema inca y el primer canto a varias voces impreso en América, explicados palabra por palabra. Toca cada verso para ver qué dice.",
+
+"poemas":[
+{"a":"Anónimo inca",
+"n":"Sumaq ñusta",
+"d":"Copiado por el Inca Garcilaso en 1609",
+"c":"Explica la lluvia: una princesa guarda el agua en un cántaro en el cielo, y su hermano se lo rompe de un golpe. Garcilaso cuenta que estaba anotado en khipus. Va en la ortografía de hoy.",
+"v":[
+["Sumaq ñusta,","súmaj ñústa","Hermosa princesa,",[["sumaq","súmaj","hermosa"],["ñusta","ñústa","princesa"]]],
+["turallaykim","turalláykim","tu hermanito",[["turallaykim","turalláykim","es tu hermanito"]]],
+["puyñuykita","puyñuykíta","tu cántaro",[["puyñuykita","puyñuykíta","tu cántaro"]]],
+["p'akirqayan.","p'akerqáyan","está rompiendo.",[["p'akirqayan","p'akerqáyan","está rompiendo"]]],
+["Hina mantara","jína mantára","Y por eso",[["hina","jína","así"],["mantara","mantára","a causa de"]]],
+["kunuñunun,","kunuñúnun","retumba el trueno,",[["kunuñunun","kunuñúnun","truena"]]],
+["illapantaq.","illapántaj","y relampaguea.",[["illapantaq","illapántaj","y relampaguea"]]],
+["Qanri, ñusta,","qánri ñústa","Y tú, princesa,",[["qanri","qánri","y tú"]]],
+["unuykita","unuykíta","tu agua",[["unuykita","unuykíta","tu agua"]]],
+["paramunki,","paramúnki","harás llover,",[["paramunki","paramúnki","lloverás"]]],
+["mayninpiri","mayninpíri","y a veces",[["mayninpiri","mayninpíri","y a veces"]]],
+["chikchimunki,","chijchimúnki","granizarás,",[["chikchimunki","chijchimúnki","granizarás"]]],
+["rit'imunki.","rit'imúnki","nevarás.",[["rit'imunki","rit'imúnki","nevarás"]]]],
+"q":[
+["¿Qué rompe el hermano?","El cántaro","La casa","El corazón"],
+["¿Qué pasa entonces?","Truena y relampaguea","Sale el sol","Tiembla la tierra"],
+["¿Qué hace la princesa?","Hace llover","Se marcha","Canta"]]},
+
+{"a":"Anónimo",
+"n":"Hanaq pachap kusikuynin",
+"d":"Impreso en Lima en 1631",
+"c":"«Alegría del cielo». Es un canto a la Virgen publicado por el cura Juan Pérez Bocanegra, quizá compuesto por un alumno indígena. La llama árbol y esperanza, como se hablaba a las divinidades andinas. Es la primera estrofa.",
+"v":[
+["Hanaq pachap kusikuynin,","jánaj páchap kusikúynin","Alegría del cielo,",[["hanaq pacha","jánaj pácha","el cielo, mundo de arriba"],["kusikuynin","kusikúynin","su alegría"]]],
+["waranqakta much'asqayki,","huaranqájta much'asqáyki","mil veces te he de adorar,",[["waranqa","huaránqa","mil"],["much'asqayki","much'asqáyki","te besaré, te adoraré"]]],
+["yupay ruru puquq mallki,","yúpay rúru póqoj mállki","árbol que madura frutos sin cuento,",[["yupay","yúpay","cuenta"],["ruru","rúru","fruto"],["mallki","mállki","árbol"]]],
+["runakunap suyakuynin,","runakúnap suyakúynin","esperanza de la gente,",[["runakunap","runakúnap","de la gente"],["suyakuynin","suyakúynin","su esperanza"]]],
+["kallpannaqpa q'imikuynin,","kallpannájpa q'emikúynin","apoyo de los que no tienen fuerza,",[["kallpannaqpa","kallpannájpa","del que no tiene fuerza"],["q'imikuynin","q'emikúynin","su apoyo"]]],
+["waqyasqayta.","huajyasqáyta","(escucha) mi llamada.",[["waqyasqayta","huajyasqáyta","mi llamada"]]]],
+"q":[
+["¿Con qué se compara a la Virgen?","Con un árbol","Con un río","Con la nieve"],
+["¿A quién apoya?","A los débiles","A los reyes","A los soldados"]]}]}

@@ -1,0 +1,39 @@
+{"titulo":"Arraneyn",
+"texto":"La canción que los niños cantan de puerta en puerta en Hop-tu-Naa y el himno de la isla, explicados palabra por palabra. Toca cada verso para ver qué dice.",
+
+"poemas":[
+{"a":"Tradicional",
+"n":"Hop-tu-Naa",
+"d":"Recogida por A. W. Moore en el siglo XIX",
+"c":"La del 31 de octubre. Empieza pidiendo de cenar y acaba con un gato de bruja que se ríe. Detrás de cada verso se canta «Hop-tu-naa» o «Trol-la-laa», que aquí se han quitado casi todos.",
+"v":[
+["Shoh shenn oie Houiney; Hop-tu-naa","sho shen ei jáuñe jop-tu-née","Esta es la vieja noche de noviembre; Hop-tu-naa",[["shenn","shen","vieja"],["oie","ei","noche"],["Houiney","jáuñe","de Samhain, noviembre"]]],
+["T'an eayst soilshean; Trol-la-laa.","ten ees sélshen trol-la-lée","La luna está brillando; Trol-la-laa.",[["eayst","ees","luna"],["soilshean","sélshen","brillando"]]],
+["Cur dooin, cur dooin.","cur duin cur duin","Danos, danos.",[["cur","cur","da"],["dooin","duin","a nosotros"]]],
+["Hayst mee yn anvroie,","heest mii in anvrái","Probé el caldo,",[["hayst","heest","probé"],["anvroie","anvrái","caldo"]]],
+["scoald mee my hengey,","skóold mii me jíñe","me quemé la lengua,",[["scoald","skóold","escaldé"],["hengey","jíñe","lengua"]]],
+["ro'e mee gys y chibber,","rei mii guis e chíber","corrí hasta el pozo,",[["ro'e","rei","corrí"],["chibber","chíber","pozo"]]],
+["as diu mee my haie.","as yuu mii me jai","y bebí hasta hartarme.",[["diu","yuu","bebí"],["haie","jai","hartura"]]],
+["Er my raad thie","er me reed tai","En mi camino a casa",[["raad","reed","camino"],["thie","tai","casa"]]],
+["veeit mee kayt-vuitsh;","viit mii ket-vúch","encontré un gato de bruja;",[["veeit","viit","encontré"],["kayt","ket","gato"],["vuitsh","vúch","bruja"]]],
+["va yn chayt scryssey,","ve in jet skríse","el gato enseñaba los dientes,",[["chayt","jet","gato"],["scryssey","skríse","haciendo muecas"]]],
+["as ren mee roie ersooyl.","as ren mii rei ersúul","y eché a correr y me marché.",[["ren","ren","hice"],["roie","rei","correr"],["ersooyl","ersúul","lejos"]]]],
+"q":[
+["¿Qué se quemó?","La lengua","La mano","La casa"],
+["¿Adónde corrió después?","Al pozo","Al mar","Al castillo"],
+["¿A quién encontró de vuelta?","A un gato de bruja","A un perro","A su padre"]]},
+
+{"a":"John J. Kneen",
+"n":"Arrane Ashoonagh dy Vannin",
+"d":"1907",
+"c":"La primera estrofa del himno nacional. Lo escribió en inglés W. H. Gill con una melodía popular, y Kneen lo pasó al manés. Barrool es el monte donde, según la leyenda, vivía Manannán.",
+"v":[
+["O Halloo nyn ghooie,","oo jalúu nin guíi","Oh, tierra en que nacimos,",[["Halloo","jalúu","tierra"],["nyn","nin","nuestro"],["ghooie","guíi","lugar de nacimiento"]]],
+["O Chliegeen ny s'bwaaie","oo jliguíin ne sbuéi","oh, joya, la más hermosa",[["Chliegeen","jliguíin","joya"],["s'bwaaie","sbuéi","más hermosa"]]],
+["Ry gheddyn er ooir aalin Yee,","ri guéden er úur éelin yii","que se encuentra en la hermosa tierra de Dios,",[["gheddyn","guéden","encontrar"],["ooir","úur","tierra"],["aalin","éelin","hermosa"],["Yee","yii","de Dios"]]],
+["Ta dt' Ardstoyl Reill Thie","tee t árdstul reel tai","tu trono de gobierno propio está",[["Ardstoyl","árdstul","trono"],["Reill","reel","gobierno"],["Thie","tai","casa"]]],
+["Myr Barrool er ny hoie","mer barúl er ne jei","asentado como el Barrule",[["myr","mer","como"],["hoie","jei","sentado"]]],
+["Dy reayl shin ayns seyrsnys as shee.","de reel shin uns séersnes as shii","para guardarnos en libertad y paz.",[["reayl","reel","guardar"],["shin","shin","nosotros"],["seyrsnys","séersnes","libertad"],["shee","shii","paz"]]]],
+"q":[
+["¿Con qué se compara el trono?","Con un monte","Con un barco","Con una joya"],
+["¿En qué los guarda?","En libertad y paz","En guerra","En silencio"]]}]}

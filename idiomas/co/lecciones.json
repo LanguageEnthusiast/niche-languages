@@ -1,0 +1,620 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, presentarse, la familia, comer y beber, los animales, contar y los días.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]],
+["A1","La isla","El mar y el monte, comprar y viajar, pedir ayuda, y muchos refranes.",[16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Saluti",
+"w":[
+["bonghjornu","bondyórnu","buenos días","",""],
+["bona sera","bóna séra","buenas tardes","",""],
+["à bona notte","a bóna nótte","buenas noches","","Al irse a dormir."],
+["salute","salúte","hola","",""],
+["avvedeci","abbedéchi","adiós","",""],
+["grazie","grátsie","gracias","",""]],
+"f":[
+],
+"p":[
+["Bonghjornu!","bondyórnu","¡Buenos días!",[]],
+["Salute!","salúte","¡Hola!",[]],
+["À bona notte!","a bóna nótte","¡Buenas noches!",[]],
+["Grazie!","grátsie","¡Gracias!",[]]],
+"g":["Una lengua entre dos orillas","El corso es la lengua propia de Córcega. Es hermana del toscano, así que se parece mucho al italiano, y a un hablante de español le sonará casi todo. Fíjate en la -u del final: donde el español tiene -o, el corso suele tener -u.",[]]},
+
+{"n":"Iè è innò",
+"w":[
+["iè","ie","sí","",""],
+["innò","innó","no","",""],
+["è","e","y","",""],
+["bè","be","bien","",""],
+["per piacè","per piaché","por favor","",""],
+["vi ringraziu","bi ringratsíu","se lo agradezco","",""]],
+"f":[
+["và","ba","va/está","",""]],
+"p":[
+["Và bè.","ba be","Está bien.",[]],
+["Vi ringraziu.","bi ringratsíu","Se lo agradezco.",[]],
+["Bè, vi ringraziu.","be bi ringratsíu","Bien, se lo agradezco.",[]]],
+"g":["Tres letras para un sonido","Chj y ghj son lo más propio del corso, y no existen en italiano. Chj suena como una t y una y a la vez, ty; ghj, como dy. Bonghjornu se lee «bondyórnu».",[]]},
+
+{"n":"Cumu sì?",
+"w":[
+["cumu","kúmu","cómo","",""],
+["eiu","eíu","yo","",""],
+["sò","so","soy/son","",""],
+["sì","si","eres/estás","","No es «sí»: sí se dice iè."],
+["site","síte","es usted/está usted","",""],
+["hè","e","es/está","",""]],
+"f":[
+["di","di","de","",""],
+["Russia","rússia","Rusia","",""],
+["Tom","tom","Tom","",""]],
+"p":[
+["Cumu sì?","kúmu si","¿Cómo estás?",[]],
+["Cumu site?","kúmu síte","¿Cómo está usted?",[]],
+["Eiu sò Tom.","eíu so tom","Yo soy Tom.",[]],
+["Eiu sò di Russia.","eíu so di rússia","Yo soy de Rusia.",[]]],
+"g":["Un solo verbo para ser y estar","Sò, sì, hè valen para ser y para estar: cumu sì, cómo estás; sò di Russia, soy de Rusia. A una persona de usted se le habla con vosotros: site.",[0,1,3]]},
+
+{"n":"Cumu ti chjami?",
+"w":[
+["mi chjamu","mi tyámu","me llamo","",""],
+["ti chjami","ti tyámi","te llamas","",""],
+["vi chjamate","bi tyamáte","se llama usted","",""],
+["lingua","língua","lengua","",""],
+["populu","pópulu","pueblo (la gente)","",""],
+["corsu","kórsu","corso","",""]],
+"f":[
+["u","u","el","",""],
+["a","a","la","",""],
+["persu","pérsu","perdido","",""],
+["persa","pérsa","perdida","",""]],
+"p":[
+["Cumu ti chjami?","kúmu ti tyámi","¿Cómo te llamas?",[]],
+["Cumu vi chjamate?","kúmu bi tyamáte","¿Cómo se llama usted?",[]],
+["Persa a lingua, persu u populu.","pérsa a língua pérsu u pópulu","Perdida la lengua, perdido el pueblo.",[]]],
+"g":["El artículo es una letra","El es u y la es a: u populu, a lingua. Delante de vocal, los dos son l': l'omu, el hombre. El refrán es de los que más se repiten en Córcega, donde la lengua está en peligro.",[2]]},
+
+{"n":"Ùn capiscu micca",
+"w":[
+["ùn","un","no (con verbo)","",""],
+["micca","míkka","nada/(refuerza el no)","",""],
+["parlu","párlu","hablo","",""],
+["parlate","parláte","habla usted","",""],
+["capiscu","kapísku","entiendo","",""],
+["inglese","inglése","inglés","",""]],
+"f":[
+],
+"p":[
+["Ùn parlu micca inglese.","un párlu míkka inglése","No hablo inglés.",[]],
+["Parlate inglese?","parláte inglése","¿Habla usted inglés?",[]],
+["Ùn capiscu micca.","un kapísku míkka","No entiendo.",[]]],
+"g":["No, en dos trozos","Para negar se pone ùn delante del verbo y, muchas veces, micca detrás: ùn capiscu micca. Micca era «miga»: no entiendo ni miga. Innò es el no suelto, el de contestar.",[0,2]]},
+
+{"n":"A famiglia",
+"w":[
+["babbu","bábbu","padre","",""],
+["mamma","mámma","madre","",""],
+["figliolu","filyólu","hijo","",""],
+["figlia","fílya","hija","",""],
+["famiglia","famílya","familia","",""],
+["bella","bélla","bella","",""]],
+"f":[
+["tal","tal","tal","",""],
+["una","úna","una","",""],
+["cumencia","kuméncha","empieza","",""],
+["sempre","sémpre","siempre","",""],
+["per","per","por","",""],
+["cara","kára","querida","",""]],
+"p":[
+["Tal babbu, tal figliolu.","tal bábbu tal filyólu","De tal padre, tal hijo.",[]],
+["Mamma cara!","mámma kára","¡Madre querida!",[]],
+["Una bella famiglia cumencia sempre per una bella figlia.","úna bélla famílya kuméncha sémpre per úna bélla fílya","Una bella familia empieza siempre por una bella hija.",[]]],
+"g":["Gli, como ll","El grupo gli se lee como la ll de quien no dice y: figliolu, «filyólu»; famiglia, «famílya». Los refranes de este curso son tradicionales: los recogieron de boca de la gente.",[0,2]]},
+
+{"n":"In casa",
+"w":[
+["casa","kása","casa","",""],
+["moglie","mólye","esposa","",""],
+["surelle","surélle","hermanas","",""],
+["hà","a","tiene","",""],
+["patrone","patróne","dueño","",""],
+["senza","séntsa","sin","",""]],
+"f":[
+["mo","mo","mi","",""],
+["duie","dúie","dos (femenino)","",""],
+["nave","nábe","barco","",""],
+["timone","timóne","timón","",""],
+["prima","príma","primero","",""]],
+"p":[
+["A mo moglie hà duie surelle.","a mo mólye a dúie surélle","Mi esposa tiene dos hermanas.",[]],
+["Casa senza patrone hè nave senza timone.","kása séntsa patróne e nábe séntsa timóne","Casa sin dueño es barco sin timón.",[]],
+["Prima sò eiu.","príma so eíu","Primero estoy yo.",[]]],
+"g":["Mi esposa lleva artículo","Con mi, tu y su se pone el artículo: a mo moglie, literalmente «la mi esposa», como en asturiano o en castellano antiguo. Hà es tiene, y hè, es: solo cambia una letra.",[0,1]]},
+
+{"n":"Omi è donne",
+"w":[
+["omu","ómu","hombre","",""],
+["donna","dónna","mujer","",""],
+["zitellu","tsitéllu","niño","",""],
+["vechju","bétyu","viejo","",""],
+["face","fáche","hace","",""],
+["più","piú","más","",""]],
+"f":[
+["sface","sfáche","deshace","",""],
+["amici","amíchi","amigos","",""],
+["patti","pátti","tratos","",""],
+["chjari","tyári","claros","",""],
+["cari","kári","queridos","",""]],
+"p":[
+["A donna face l'omu.","a dónna fáche lómu","La mujer hace al hombre.",[]],
+["Una donna face è sface una casa.","úna dónna fáche e sfáche úna kása","Una mujer hace y deshace una casa.",[]],
+["Patti chjari, amici cari.","pátti tyári amíchi kári","Tratos claros, amigos queridos.",[]]],
+"g":["El plural acaba en i","En masculino, -u pasa a -i: amicu, amici; caru, cari. En femenino, -a pasa a -e: donna, donne. Una s delante quita: face, sface, hace y deshace.",[1,2]]},
+
+{"n":"U pane è u vinu",
+"w":[
+["pane","páne","pan","",""],
+["acqua","ákkua","agua","",""],
+["vinu","bínu","vino","",""],
+["casgiu","kázhu","queso","",""],
+["ovu","óbu","huevo","",""],
+["duva","dúba","dónde","",""]],
+"f":[
+["ti piace","ti piáche","te gusta","",""],
+["fà","fa","hace (otra forma)","",""],
+["fanga","fánga","barro","",""],
+["bon","bon","buen","",""],
+["sangue","sángue","sangre","",""]],
+"p":[
+["Duva hè u pane?","dúba e u páne","¿Dónde está el pan?",[]],
+["Ti piace u pane.","ti piáche u páne","Te gusta el pan.",[]],
+["L'acqua fà fanga, u vinu fà bon sangue.","lákkua fa fánga u bínu fa bon sángue","El agua hace barro, el vino hace buena sangre.",[]]],
+"g":["El brocciu","El queso más famoso de la isla es el brocciu, fresco y hecho con suero de oveja o de cabra. Sg delante de i suena como la j francesa: casgiu, «kázhu».",[0,2]]},
+
+{"n":"À u caffè",
+"w":[
+["biera","biéra","cerveza","",""],
+["bichjeru","bityéru","vaso","",""],
+["buttiglia","buttílya","botella","",""],
+["grande","gránde","grande","",""],
+["rossu","róssu","rojo/tinto","",""],
+["biancu","biánku","blanco","",""]],
+"f":[
+["un","un","un","",""],
+["biere","biére","cervezas","",""]],
+"p":[
+["Una grande biera, per piacè.","úna gránde biéra per piaché","Una cerveza grande, por favor.",[]],
+["Duie biere, per piacè.","dúie biére per piaché","Dos cervezas, por favor.",[]],
+["Un bichjeru di vinu rossu, per piacè.","un bityéru di bínu róssu per piaché","Un vaso de vino tinto, por favor.",[]],
+["Un bichjeru di vinu biancu, per piacè.","un bityéru di bínu biánku per piaché","Un vaso de vino blanco, por favor.",[]],
+["Una buttiglia, per piacè.","úna buttílya per piaché","Una botella, por favor.",[]]],
+"g":["Di, de","Di une dos cosas como nuestro «de»: un bichjeru di vinu. Delante de vocal se queda en d': d'acqua. En Córcega se hace vino desde los griegos, y también cerveza de castaña.",[2,3]]},
+
+{"n":"L'animali",
+"w":[
+["cane","káne","perro","",""],
+["cavallu","kabállu","caballo","",""],
+["porcu","pórku","cerdo","",""],
+["sumere","súmere","burro","",""],
+["ghjallina","dyallína","gallina","",""],
+["chì","ki","quien/que/qué","",""]],
+"f":[
+["abbaghja","abbádya","ladra","",""],
+["magna","máña","come","",""],
+["piglia","pílya","coge","",""],
+["caccia","kátcha","caza","",""],
+["nasce","náshe","nace","",""],
+["diventa","dibénta","se vuelve","",""]],
+"p":[
+["Cane abbaghja è porcu magna.","káne abbádya e pórku máña","El perro ladra y el cerdo come.",[]],
+["Cane chì abbaghja ùn piglia caccia.","káne ki abbádya un pílya kátcha","Perro que ladra no coge caza.",[]],
+["Chì nasce sumere ùn diventa cavallu.","ki náshe súmere un dibénta kabállu","Quien nace burro no se vuelve caballo.",[]]],
+"g":["Cerdos sueltos","En el interior los cerdos viven sueltos por el monte y comen castañas y bellotas. De ellos salen el lonzu, la coppa y el prisuttu. Sc delante de e, i suena sh: nasce, «náshe».",[0,1,2]]},
+
+{"n":"Unu, dui, trè",
+"w":[
+["unu","únu","uno","",""],
+["dui","dúi","dos","",""],
+["trè","tre","tres","",""],
+["quattru","kuáttru","cuatro","",""],
+["cinque","chínkue","cinco","",""],
+["sei","séi","seis","",""]],
+"f":[
+["mesi","mési","meses","",""],
+["aghju","ádyu","he/tengo","",""],
+["vista","bísta","visto (a ella)","",""]],
+"p":[
+["Unu, dui, trè.","únu dúi tre","Uno, dos, tres.",[]],
+["Quattru, cinque, sei.","kuáttru chínkue séi","Cuatro, cinco, seis.",[]],
+["Sò trè mesi chì ùn l'aghju micca vista.","so tre mési ki un ládyu míkka bísta","Son tres meses que no la he visto.",[]]],
+"g":["Dos, según qué","Dos cambia: dui para lo masculino y duie para lo femenino, como en duie surelle. Aghju quiere decir tengo, y también he: aghju vistu, he visto.",[2]]},
+
+{"n":"Finu à mille",
+"w":[
+["sette","sétte","siete","",""],
+["ottu","óttu","ocho","",""],
+["nove","nóbe","nueve","",""],
+["dece","déche","diez","",""],
+["centu","chéntu","cien","",""],
+["mille","mílle","mil","",""]],
+"f":[
+["ore","óre","horas","",""],
+["mane","máne","mañana (la parte del día)","",""],
+["mezu","métsu","medio","",""]],
+"p":[
+["Sette, ottu, nove, dece.","sétte óttu nóbe déche","Siete, ocho, nueve, diez.",[]],
+["Nove ore di mane.","nóbe óre di máne","Las nueve de la mañana.",[]],
+["Sette ore di sera.","sétte óre di séra","Las siete de la tarde.",[]],
+["Sette ore è mezu.","sétte óre e métsu","Las siete y media.",[]]],
+"g":["Las siete horas","La hora se dice con la palabra horas y sin artículo: sette ore, las siete. Con è mezu se añade la media.",[1,2,3]]},
+
+{"n":"Chì ora hè?",
+"w":[
+["ora","óra","hora","",""],
+["avà","abá","ahora","",""],
+["oghje","ódye","hoy","",""],
+["dumane","dumáne","mañana (el día siguiente)","",""],
+["eri","éri","ayer","",""],
+["scusatemi","skusatémi","perdone","",""]],
+"f":[
+["emu","ému","hemos","",""],
+["cantatu","kantátu","cantado","",""],
+["simu","símu","somos/estamos","",""],
+["luni","lúni","lunes","",""]],
+"p":[
+["Scusatemi, chì ora hè?","skusatémi ki óra e","Perdone, ¿qué hora es?",[]],
+["Chì ora hè avà?","ki óra e abá","¿Qué hora es ahora?",[]],
+["Dumane simu luni.","dumáne símu lúni","Mañana estamos a lunes.",[]],
+["Eri, emu cantatu.","éri ému kantátu","Ayer hemos cantado.",[]],
+["Oghje hè oghje è dumane hè dumane.","ódye e ódye e dumáne e dumáne","Hoy es hoy y mañana es mañana.",[]]],
+"g":["Cantar a tres voces","La paghjella es el canto más conocido de la isla: tres hombres, tres voces, sin instrumentos. La Unesco la tiene desde 2009 entre el patrimonio que hay que salvar.",[0,3]]},
+
+{"n":"I ghjorni",
+"w":[
+["ghjornu","dyórnu","día","",""],
+["marti","márti","martes","",""],
+["mercuri","mérkuri","miércoles","",""],
+["ghjovi","dyóbi","jueves","",""],
+["venneri","bénneri","viernes","",""],
+["sabbatu","sábbatu","sábado","",""]],
+"f":[
+["ghjorni","dyórni","días","",""],
+["tutti","tútti","todos","",""],
+["i","i","los","",""],
+["festa","fésta","fiesta","",""],
+["tù","tu","tú","",""],
+["vulteremu","bulterému","volveremos","",""]],
+"p":[
+["Ùn hè micca tutti i ghjorni festa.","un e míkka tútti i dyórni fésta","No es fiesta todos los días.",[]],
+["Oghje eiu, dumane tù.","ódye eíu dumáne tu","Hoy yo, mañana tú.",[]],
+["Vulteremu dumane.","bulterému dumáne","Volveremos mañana.",[]]],
+"g":["Los días","Son los de los dioses romanos, como en español, y sin la s: luni, marti, mercuri, ghjovi, venneri. El domingo es dumenica. Bonghjornu lleva dentro ghjornu, día.",[0,1]]},
+
+{"n":"L'ochju è u core",
+"w":[
+["ochju","ótyu","ojo","",""],
+["core","kóre","corazón","",""],
+["manu","mánu","mano","",""],
+["bocca","bókka","boca","",""],
+["capu","kápu","cabeza","",""],
+["dente","dénte","diente","",""]],
+"f":[
+["s'","s","si","",""],
+["vede","béde","ve","",""],
+["vole","bóle","quiere","",""],
+["ochji","ótyi","ojos","",""],
+["fora","fóra","fuera","",""],
+["pena","péna","pena","",""]],
+"p":[
+["S'ochju ùn vede, core ùn vole.","sótyu un béde kóre un bóle","Si el ojo no ve, el corazón no quiere.",[]],
+["L'ochji sò d'acqua.","lótyi so dákkua","Los ojos son de agua.",[]],
+["Fora u dente, fora a pena.","fóra u dénte fóra a péna","Fuera el diente, fuera la pena.",[]]],
+"g":["El mal de ojo","En Córcega, l'ochju es también el mal de ojo. Lo quita una mujer, la signadora, con un plato de agua, unas gotas de aceite y una oración que solo se enseña en Nochebuena.",[0,1]]},
+
+{"n":"U mare",
+"w":[
+["mare","máre","mar","",""],
+["celu","chélu","cielo","",""],
+["neru","néru","negro","",""],
+["verde","bérde","verde","",""],
+["turchinu","turkínu","azul","",""],
+["ghjallu","dyállu","amarillo","",""]],
+"f":[
+["bagnata","bañáta","bañada","",""],
+["da","da","por (quien lo hace)","",""],
+["lu","lu","el (en poesía)","",""]],
+"p":[
+["L'acqua và à u mare.","lákkua ba a u máre","El agua va al mar.",[]],
+["Acqua di u celu.","ákkua di u chélu","Agua del cielo.",[]],
+["Bagnata da lu mare.","bañáta da lu máre","Bañada por el mar.",[]]],
+"g":["Isla de la Belleza","Los griegos la llamaron Kallisté, la más bella, y en Francia le dicen Isla de la Belleza. El último verso es de Santu Casanova: habla de Córcega. En los poemas verás lu y la en vez de u y a.",[0,2]]},
+
+{"n":"U tempu",
+"w":[
+["tempu","témpu","tiempo","",""],
+["sole","sóle","sol","",""],
+["luna","lúna","luna","",""],
+["ventu","béntu","viento","",""],
+["neve","nébe","nieve","",""],
+["piove","pióbe","llueve","",""]],
+"f":[
+["arcu","árku","arcoíris","",""],
+["bel","bel","buen (bonito)","",""],
+["si spera","si spéra","se espera","",""],
+["veghja","bédya","vela","",""],
+["dorme","dórme","duerme","",""],
+["sorte","sórte","sale","",""]],
+"p":[
+["Arcu di sera, bel tempu si spera.","árku di séra bel témpu si spéra","Arcoíris de tarde, buen tiempo se espera.",[]],
+["Chì veghja à a luna dorme à u sole.","ki bédya a a lúna dórme a u sóle","Quien vela con la luna duerme al sol.",[]],
+["U sole sorte per tutti.","u sóle sórte per tútti","El sol sale para todos.",[]]],
+"g":["Nieve y playa","La isla es una montaña en el mar: el Monte Cintu pasa de los 2700 metros y tiene nieve hasta el verano. El viento del suroeste, u libecciu, es el más temido.",[0,2]]},
+
+{"n":"I mesi",
+"w":[
+["ghjennaghju","dyennádyu","enero","",""],
+["ferraghju","ferrádyu","febrero","",""],
+["maghju","mádyu","mayo","",""],
+["aostu","aóstu","agosto","",""],
+["cortu","kórtu","corto","",""],
+["oliu","olíu","aceite","",""]],
+"f":[
+["ferraghjettu","ferradyéttu","febrerillo","",""],
+["maladettu","maladéttu","maldito","",""],
+["serate","seráte","noches","",""],
+["ghjurnate","dyurnáte","días (jornadas)","",""],
+["mostu","móstu","mosto","",""]],
+"p":[
+["Ferraghju, ferraghjettu, cortu è maladettu.","ferrádyu ferradyéttu kórtu e maladéttu","Febrero, febrerillo, corto y maldito.",[]],
+["Serate di ghjennaghju è ghjurnate di maghju.","seráte di dyennádyu e dyurnáte di mádyu","Noches de enero y días de mayo.",[]],
+["Acqua d'aostu, oliu è mostu.","ákkua daóstu olíu e móstu","Agua de agosto, aceite y mosto.",[]]],
+"g":["Febrerillo loco","En español decimos «febrerillo loco» y en corso es corto y maldito. Los refranes del campo se parecen de una punta a otra del Mediterráneo.",[0,1,2]]},
+
+{"n":"A machja",
+"w":[
+["machja","mátya","monte bajo","",""],
+["petra","pétra","piedra","",""],
+["focu","fóku","fuego","",""],
+["parola","paróla","palabra","",""],
+["solu","sólu","solo","",""],
+["falsu","fálsu","falso","",""]],
+"f":[
+["data","dáta","dada","",""],
+["lampata","lampáta","lanzada","",""],
+["ripiglianu","ripílyanu","recogen","",""],
+["campà","kampá","vivir","",""],
+["piglii","pílyi","que coja","",""],
+["alzu","áltsu","aliso","",""]],
+"p":[
+["Parola data è petra lampata ùn si ripiglianu più.","paróla dáta e pétra lampáta un si ripílyanu piú","Palabra dada y piedra lanzada no se recogen más.",[]],
+["Chì vole campà solu piglii a machja.","ki bóle kampá sólu pílyi a mátya","Quien quiera vivir solo, que coja el monte.",[]],
+["Focu d'alzu, focu falsu.","fóku dáltsu fóku fálsu","Fuego de aliso, fuego falso.",[]]],
+"g":["Echarse al monte","La machja es el matorral cerrado de jaras, brezos y madroños. En él se escondían los bandidos y, en la guerra, la resistencia: de ahí viene la palabra maquis. El aliso da mucha llama y poco calor.",[1,2]]},
+
+{"n":"In viaghju",
+"w":[
+["trenu","trénu","tren","",""],
+["bigliettu","bilyéttu","billete","",""],
+["turna","túrna","gira","",""],
+["manca","mánka","izquierda","",""],
+["dritta","drítta","derecha","",""],
+["strada","stráda","calle","",""]],
+"f":[
+["stu","stu","este","",""],
+["Bastia","bastía","Bastia","",""]],
+"p":[
+["Duva và stu trenu?","dúba ba stu trénu","¿Adónde va este tren?",[]],
+["Un bigliettu per Bastia, per piacè.","un bilyéttu per bastía per piaché","Un billete para Bastia, por favor.",[]],
+["Turna à manca.","túrna a mánka","Gira a la izquierda.",[]],
+["Turna à dritta.","túrna a drítta","Gira a la derecha.",[]]],
+"g":["El tren que tiembla","Un tren pequeño cruza las montañas entre Bastia, Corte y Ajaccio. Lo llaman u trinighellu, el trenecillo que tiembla. Duva quiere decir dónde y adónde.",[0,1]]},
+
+{"n":"À cumprà",
+"w":[
+["quantu","kuántu","cuánto","",""],
+["costa","kósta","cuesta","",""],
+["caru","káru","caro","",""],
+["troppu","tróppu","demasiado","",""],
+["saccu","sákku","bolsa","",""],
+["vogliu","bólyu","quiero","",""]],
+"f":[
+["ne","ne","de ello","",""],
+["stroppia","stróppia","estropea","",""]],
+"p":[
+["Quantu costa?","kuántu kósta","¿Cuánto cuesta?",[]],
+["Hè troppu caru.","e tróppu káru","Es demasiado caro.",[]],
+["Ùn ne vogliu micca.","un ne bólyu míkka","No quiero.",[]],
+["U troppu stroppia.","u tróppu stróppia","Lo demasiado estropea.",[]]],
+"g":["Ne, de eso","Ne señala algo de lo que ya se habla: ùn ne vogliu micca, no quiero de eso. El español lo perdió; el francés y el italiano lo tienen.",[1,2]]},
+
+{"n":"Aiuta!",
+"w":[
+["aiuta","aiúta","ayuda","",""],
+["duttore","duttóre","médico","",""],
+["feritu","ferítu","herido","",""],
+["malatu","malátu","enfermo","",""],
+["bisognu","bisóñu","necesidad","",""],
+["urgenza","urdjéntsa","urgencia","",""]],
+"f":[
+],
+"p":[
+["Aiuta!","aiúta","¡Ayuda!",[]],
+["Sò feritu.","so ferítu","Estoy herido.",[]],
+["Hè una urgenza.","e úna urdjéntsa","Es una urgencia.",[]],
+["Aghju bisognu di un duttore.","ádyu bisóñu di un duttóre","Tengo necesidad de un médico.",[]],
+["Aghju persu u mo saccu.","ádyu pérsu u mo sákku","He perdido mi bolsa.",[]]],
+"g":["Tengo necesidad","Necesitar se dice avè bisognu di, tener necesidad de. Y con aghju y un participio se cuenta lo que ha pasado: aghju persu, he perdido.",[3,4]]},
+
+{"n":"L'amore",
+"w":[
+["amore","amóre","amor","",""],
+["cecu","chéku","ciego","",""],
+["male","mále","mal","",""],
+["paura","paúra","miedo","",""],
+["pò","po","puede","",""],
+["guarì","guarí","curar","",""]],
+"f":[
+["nè","ne","ni","",""],
+["spiziale","spitsiále","boticario","",""],
+["mal","mal","mal (delante de otra palabra)","",""]],
+"p":[
+["L'amore hè cecu.","lamóre e chéku","El amor es ciego.",[]],
+["Nè spiziale nè duttore pò guarì u mal d'amore.","ne spitsiále ne duttóre po guarí u mal damóre","Ni boticario ni médico puede curar el mal de amor.",[]],
+["Chì ùn face male, ùn hà paura.","ki un fáche mále un a paúra","Quien no hace mal, no tiene miedo.",[]]],
+"g":["Infinitivos con acento","Los verbos pierden la -re del latín y acaban en vocal acentuada: guarì, curar; parlà, hablar; pudè, poder. Hà paura es tiene miedo.",[1,2]]},
+
+{"n":"A vita",
+"w":[
+["vita","bíta","vida","",""],
+["speranza","sperántsa","esperanza","",""],
+["campa","kámpa","vive","",""],
+["vivu","bíbu","vivo","",""],
+["mortu","mórtu","muerto","",""],
+["ci hè","chi e","hay","",""]],
+"f":[
+["tantu","tántu","mientras (tanto)","",""],
+["ellu","éllu","él","",""],
+["si n'impara","si nimpára","se aprende","",""],
+["vale","bále","vale","",""],
+["chè","ke","que (al comparar)","",""]],
+"p":[
+["Tantu ch'ellu ci hè vita, ci hè speranza.","tántu kéllu chi e bíta chi e sperántsa","Mientras hay vida, hay esperanza.",[]],
+["Più si campa è più si n'impara.","piú si kámpa e piú si nimpára","Más se vive y más se aprende.",[]],
+["Vale più un sumere vivu chè un duttore mortu.","bále piú un súmere bíbu ke un duttóre mórtu","Vale más un burro vivo que un médico muerto.",[]],
+["Ora vivu, ora mortu.","óra bíbu óra mórtu","Ahora vivo, ahora muerto.",[]]],
+"g":["Más que","Para comparar se usa più… chè: vale più… chè. Ci hè es hay, tanto para una cosa como para muchas.",[0,1,2]]},
+
+{"n":"U paese",
+"w":[
+["paese","paése","pueblo (el lugar)","",""],
+["ghjesgia","dyézha","iglesia","",""],
+["campana","kampána","campana","",""],
+["scola","skóla","escuela","",""],
+["locu","lóku","lugar","",""],
+["in","in","en","",""]],
+"f":[
+["tanti","tánti","tantos","",""],
+["paesi","paézi","pueblos","",""],
+["tante","tánte","tantas","",""],
+["usanze","usántse","costumbres","",""],
+["mio","mio","mío/mi","",""],
+["qualchì","kualkí","algún","",""]],
+"p":[
+["Tanti paesi, tante usanze.","tánti paézi tánte usántse","Tantos pueblos, tantas costumbres.",[]],
+["U mio paese.","u mio paése","Mi pueblo.",[]],
+["In qualchì locu piove.","in kualkí lóku pióbe","En algún lugar llueve.",[]]],
+"g":["Pueblos en lo alto","Los pueblos viejos están en las laderas, lejos de la costa, por miedo a los piratas berberiscos. Junto al mar quedan decenas de torres redondas que levantó Génova para vigilar.",[0,1]]},
+
+{"n":"U corsu",
+"w":[
+["libru","líbru","libro","",""],
+["leghji","lédyi","lee (tú)","",""],
+["si dice","si díche","se dice","",""],
+["parlà","parlá","hablar","",""],
+["cantà","kantá","cantar","",""],
+["travaglià","trabagliá","trabajar","",""]],
+"f":[
+["issu","íssu","ese","",""]],
+"p":[
+["Leghji issu libru!","lédyi íssu líbru","¡Lee ese libro!",[]],
+["Cumu si dice in corsu?","kúmu si díche in kórsu","¿Cómo se dice en corso?",[]],
+["U vinu face parlà.","u bínu fáche parlá","El vino hace hablar.",[]]],
+"g":["Este, ese","Stu es este, issu es ese y quellu, aquel: tres distancias, como en español. El corso se enseña en las escuelas y tiene universidad en Corte, pero la única lengua oficial es el francés.",[0,1]]},
+
+{"n":"Pudè è vulè",
+"w":[
+["possu","póssu","puedo","",""],
+["devu","débu","debo","",""],
+["telefunà","telefuná","llamar por teléfono","",""],
+["avucatu","abukátu","abogado","",""],
+["sbagliu","sbályu","error","",""],
+["pulizza","pulítsa","policía","",""]],
+"f":[
+["vuderiu","buderíu","querría","",""]],
+"p":[
+["Possu telefunà?","póssu telefuná","¿Puedo llamar por teléfono?",[]],
+["Hè un sbagliu.","e un sbályu","Es un error.",[]],
+["Vuderiu parlà à un avucatu.","buderíu parlá a un abukátu","Querría hablar con un abogado.",[]]],
+"g":["Hablar a","Se habla a alguien, no con alguien: parlà à un avucatu. Possu, puedo; vogliu, quiero; devu, debo: detrás va el verbo sin nada en medio.",[0,2]]},
+
+{"n":"Megliu pocu",
+"w":[
+["megliu","mélyu","mejor","",""],
+["pocu","póku","poco","",""],
+["ghjente","dyénte","gente","",""],
+["arghjentu","ardyéntu","plata","",""],
+["soldi","sóldi","dinero","",""],
+["cosa","kósa","cosa","",""]],
+"f":[
+["e","e","las","",""],
+["cose","kóse","cosas","",""],
+["torte","tórte","torcidas","",""],
+["strappanu","stráppanu","se rompen","",""]],
+"p":[
+["Hè megliu pocu chè micca.","e mélyu póku ke míkka","Es mejor poco que nada.",[]],
+["Hè megliu ghjente chè arghjentu.","e mélyu dyénte ke ardyéntu","Es mejor gente que plata.",[]],
+["Megliu oghje l'ovu chè dumane a ghjallina.","mélyu ódye lóbu ke dumáne a dyallína","Mejor hoy el huevo que mañana la gallina.",[]],
+["E cose torte strappanu.","e kóse tórte stráppanu","Las cosas torcidas se rompen.",[]]],
+"g":["Nada también es micca","Aquí se ve bien que micca es «nada»: megliu pocu chè micca. El plural de a es e, sin acento: e cose, las cosas. Con acento, è, quiere decir y.",[0,3]]},
+
+{"n":"A sera",
+"w":[
+["lettu","léttu","cama","",""],
+["bellezza","bellétsa","belleza","",""],
+["furia","fúria","prisa","",""],
+["asgiu","ázhu","descanso","",""],
+["stella","stélla","estrella","",""],
+["sonniu","sonníu","sueño","",""]],
+"f":[
+["ogni","óñi","cada","",""],
+["pulgi","púldji","pulgas","",""],
+["semu","sému","estamos/somos (otra forma)","",""],
+["famiti","famíti","hambrientos","",""]],
+"p":[
+["In ogni lettu ci hè pulgi.","in óñi léttu chi e púldji","En cada cama hay pulgas.",[]],
+["Bellezza ùn si ne magna.","bellétsa un si ne máña","La belleza no se come.",[]],
+["Furia di mane, asgiu di sera.","fúria di máne ázhu di séra","Prisa por la mañana, descanso por la tarde.",[]],
+["Semu famiti.","sému famíti","Estamos hambrientos.",[]]],
+"g":["Norte y sur","El corso cambia de una vertiente a otra. En el norte, cavallu, ghjallina y mare; en el sur, cavaddu, ghjaddina y mari. Este curso sigue el del norte.",[1,2]]},
+
+{"n":"Feste è santi",
+"w":[
+["Diu","díu","Dios","",""],
+["santu","sántu","santo","",""],
+["prete","préte","cura","",""],
+["Natale","natále","Navidad","",""],
+["Pasqua","páskua","Pascua","",""],
+["dispone","dispóne","dispone","",""]],
+"f":[
+["prupone","prupóne","propone","",""],
+["scherza","skértsa","bromea","",""],
+["cù","ku","con","",""],
+["fanti","fánti","mozos","",""],
+["santi","sánti","santos","",""],
+["ghjocu","dyóku","juego","",""]],
+"p":[
+["L'omu prupone è Diu dispone.","lómu prupóne e díu dispóne","El hombre propone y Dios dispone.",[]],
+["Scherza cù i fanti è micca cù i santi.","skértsa ku i fánti e míkka ku i sánti","Bromea con los mozos y no con los santos.",[]],
+["Natale à u ghjocu, Pasqua à u focu.","natále a u dyóku páskua a u fóku","Navidad en el juego, Pascua en el fuego.",[]]],
+"g":["El himno","Córcega tiene himno desde que fue un país independiente, entre 1755 y 1769, con Pasquale Paoli al frente: el Dio vi salvi Regina, un canto a la Virgen. Se canta hasta en el fútbol.",[0,1]]},
+
+{"n":"Corsica",
+"w":[
+["Corsica","kórsika","Córcega","",""],
+["isula","ísula","isla","",""],
+["mondu","móndu","mundo","",""],
+["terra","térra","tierra","",""],
+["fiore","fióre","flor","",""],
+["primavera","primabéra","primavera","",""]],
+"f":[
+["torna","tórna","vuelve","",""],
+["la","la","la (en poesía)","",""],
+["cheta","kéta","calla","",""],
+["more","móre","muere","",""],
+["assai","assái","muy","",""],
+["preziosu","pretsiósu","precioso","",""]],
+"p":[
+["Torna la primavera.","tórna la primabéra","Vuelve la primavera.",[]],
+["Un fiore assai preziosu.","un fióre assái pretsiósu","Una flor muy preciosa.",[]],
+["Una lingua si cheta, un populu si more.","úna língua si kéta un pópulu si móre","Una lengua se calla, un pueblo se muere.",[]]],
+"g":["Has llegado al final","La cabeza de moro de la bandera lleva la cinta en la frente, no en los ojos: dicen que Paoli mandó subirla para que viera libre. Ya puedes leer los poemas. Avvedeci!",[0,1,2]]}]}

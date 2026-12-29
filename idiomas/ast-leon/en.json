@@ -1,0 +1,796 @@
+{"niveles":[
+["First steps","Greetings, questions, the family, the house, animals, counting and the weather."],
+["The filandón","Tambourine songs, midsummer bonfires, trades and tales by the fire."],
+["More Leonese","Farewells, hunting, games and food, until you can read the whole song and the whole tale."]],
+
+"lecciones":[
+{"n":"Good morning",
+"w":[
+["good morning","GWEH-nos DEE-ahs"],
+["goodbye","ah-DYOS"],
+["yes","see"],
+["no","non","As an answer. Before a verb, nun."],
+["well/fine","byen"],
+["also/too","tah-MYEN"]],
+"f":[
+["Pedrolo (Pedro)","peh-DROH-loh"],
+["he says","deeth"],
+["that","keh"],
+["he","el"],
+["used to say/said","dee-KEE-ah"]],
+"p":[
+["Goodbye, Pedrolo","ah-DYOS peh-DROH-loh"],
+["He says yes","deeth keh see"],
+["He used to say no","el dee-KEE-ah keh non"]],
+"g":["Which Leonese this is","Leonese, Asturian and Mirandese are branches of the same language. There is no single Leonese and no spelling accepted by all: each valley has its own form. Here you have real sentences from Maragatería, Astorga, Palacios del Sil and Laciana, all written in the same way. X is the sh in show, ll is the lli in million, and h is silent. Under each word there is a guide, with the stressed syllable in capitals."]},
+
+{"n":"I, you, she",
+"w":[
+["I","yoh"],
+["you","too","With no accent."],
+["she","EH-lyah"],
+["we","noh-SOH-tros"],
+["you (plural)/you all","boh-SOH-tros"],
+["who","kyen"]],
+"f":[
+["bring it","TRY-lah"],
+["not (with a verb)","noon"],
+["I can","PWEH-doh"],
+["answered","kon-tes-TOH"]],
+"p":[
+["You bring it, because I cannot","TRY-lah too keh yoh noon PWEH-doh"],
+["She answered yes","EH-lyah kon-tes-TOH keh see"]],
+"g":["You, outro, contestóu","You is I, not you! The most Leonese sound is ou, as in low: you, I; nosoutros, we; cousa, thing; poucu, little. Where Spanish has cantó, he sang, here people say cantóu. The other sound is ei, as in they: queixo, cheese; lleite, milk."]},
+
+{"n":"Questions",
+"w":[
+["what","keh"],
+["where","ON-deh"],
+["when","KWAHN-doh"],
+["how","KOH-moh"],
+["why","por keh"],
+["how much","KWAHN-toh"]],
+"f":[
+["you do","FAH-kes"],
+["there (near you)","EN-deh"],
+["little goat","kah-BREE-nah"],
+["you are (plural)","SOH-des"],
+["lazy","peh-reh-THOH-sahs"]],
+"p":[
+["What are you doing there, little goat?","keh FAH-kes EN-deh kah-BREE-nah"],
+["Why are you all lazy?","por keh SOH-des peh-reh-THOH-sahs"]],
+"g":["Faces, facer, fame","Leonese keeps the f of Latin that Spanish lost: facer, to do; fiyu, son, as in filial; fame, hunger, as in famine. In Maragatería old people still said sodes, “you all are”, with its old d. The first question is put by a wolf to a goat up on a crag. He wants her to come down."]},
+
+{"n":"To be and to have",
+"w":[
+["is","yeh","In Laciana, yía."],
+["are","son"],
+["has","tyen"],
+["I have","TYEN-goh"],
+["there is/there are","eye"],
+["is worth","bahl"]],
+"f":[
+["hunger","FAH-meh"],
+["and","ee"],
+["thirst","SEH-deh"],
+["nothing","NAH-dah"],
+["remedy/help","reh-MEH-dyoo"]],
+"p":[
+["I am hungry and thirsty","TYEN-goh FAH-meh ee SEH-deh"],
+["It is worth nothing","noon bahl NAH-dah"],
+["There is no help for it","noon eye reh-MEH-dyoo"]],
+"g":["Val, quier, diz, tien","Many verbs lose their last vowel: val, is worth; quier, wants; diz, says; tien, has; pon, puts. You don't “be hungry” here, you have hunger. The goat answers that she is hungry and thirsty. The wolf swears he will do her no harm, and she comes down. “When there is hunger there is no help for it”, he says afterwards."]},
+
+{"n":"The family",
+"w":[
+["father","PAH-dreh","Also pai."],
+["mother","MAH-dreh","Also mai."],
+["brother","er-MAH-noo"],
+["son","FEE-yoo"],
+["grandfather","GWEH-loo"],
+["uncle","tyoo"]],
+"f":[
+["the (feminine)","lah"],
+["wife/woman","moo-YER"],
+["of the/from the","del"],
+["my","myehw"],
+["I am","soy"],
+["granddaughter","NYEH-tah"]],
+"p":[
+["My brother's wife","lah moo-YER del myehw er-MAH-noo"],
+["I am my grandfather's granddaughter","soy NYEH-tah del myehw GWEH-loo"]],
+"g":["El mieu, el tou, el sou","Leonese puts “the” before my, your and his: el mieu hermanu, “the my brother”; el tou padre; la sua casa. For feminine words, la mía, la tua, la sua. In many villages of León people still say “the my mother” in Spanish too."]},
+
+{"n":"People",
+"w":[
+["boy","rah-PAHTH"],
+["girl","rah-PAH-thah"],
+["young man/lad","MOH-thoo"],
+["old man/old","BYEH-yoo"],
+["people","SHEN-teh"],
+["master/owner","AH-moo"]],
+"f":[
+["the man","LOH-meh"],
+["arrived","cheh-GOH"],
+["at/to","ah"],
+["house/home","KAH-sah"],
+["from where","dah-ON-deh"],
+["young men/lads","MOH-thos"]],
+"p":[
+["The man arrived home","LOH-meh cheh-GOH ah KAH-sah"],
+["Where are you from, lads?","dah-ON-deh SOH-des MOH-thos"]],
+"g":["Chegar, llegar","In the west of León, many words that further east start with ll have ch: chegar or llegar, to arrive; chover or llover, to rain; chamar or llamar, to call. The second sentence is the start of a song they sang in Astorga. The lads answer that they are from Antoñán del Valle."]},
+
+{"n":"The house",
+"w":[
+["door","PWER-tah"],
+["fire","LYOO-meh"],
+["wooden bench","es-KAH-nyoo","The long seat of kitchens and taverns."],
+["haystore","pah-YAHR"],
+["penknife/knife","nah-BAH-khah"],
+["lamp","LYAHM-pah-rah"]],
+"f":[
+["you know/you can","SAH-bes"],
+["say/to say","dee-KEER"]],
+"p":[
+["As for me, I have no penknife","yoh nah-BAH-khah noon lah TYEN-goh"],
+["You cannot say “llume”","noon SAH-bes dee-KEER LYOO-meh"]],
+"g":["Saying llume in Laciana","The second sentence is a joke: “you can't say llume, and you're from Laciana!” In Laciana and Palacios del Sil that ll is said in another way, a little like ch or ts, and is often written ḷḷ, with dots underneath: ḷḷume, ḷḷobu. It is their badge of identity. Here we always write ll."]},
+
+{"n":"Eating",
+"w":[
+["bread","pahn"],
+["water","AH-gwah"],
+["wine","BEE-noo"],
+["milk","LYAY-teh"],
+["big round loaf","foo-GAH-thah"],
+["meat","KAHR-neh"]],
+"f":[
+["take/have","TOH-mah"],
+["drink/to drink","beh-BER"],
+["cold (feminine)","FREE-ah"],
+["hen","gah-LYEE-nah"],
+["lays/puts","pon"],
+["eggs","GWEH-bos"]],
+"p":[
+["Have some bread","TOH-mah pahn"],
+["To drink some cold water","beh-BER del AH-gwah FREE-ah"],
+["The hen lays eggs","lah gah-LYEE-nah pon GWEH-bos"]],
+"g":["Güevos, güei, güerta","Where Latin had a short o, Leonese often has güe: güevos, eggs, as in oval; güerta, vegetable garden; güesu, bone. The fugaza was a big round loaf baked at home that lasted many days."]},
+
+{"n":"Farmyard animals",
+"w":[
+["goat","KAH-brah"],
+["sheep","oh-BEH-yah","In Maragatería, ugüeya."],
+["cow","BAH-kah"],
+["cat","GAH-too"],
+["donkey","BOO-rroo"],
+["pig","GOH-choo"]],
+"f":[
+["without horns","MOH-chah"],
+["horns","KWER-nos"],
+["blind","KYEH-gah"],
+["eyes","GWEH-yos"],
+["the … came","BYEH-nol"],
+["ate me up","koh-MYEHW-meh"]],
+"p":[
+["A goat without horns has no horns","KAH-brah MOH-chah noon tyen KWER-nos"],
+["A blind goat has no eyes","KAH-brah KYEH-gah noon tyen GWEH-yos"],
+["The cat came and ate me up","BYEH-nol GAH-too ee koh-MYEHW-meh"]],
+"g":["Vacas, not vaques","In central Asturian the plural of vaca is vaques. In Leonese it is vacas: cabras, ouveyas, rapazas. The article el sticks to a vowel in front of it: vieno'l gatu. And “me” goes after the verb, as in English: comiéume, it ate me."]},
+
+{"n":"The wolf and the hills",
+"w":[
+["wolf","LYOH-boo"],
+["bear","OH-soo"],
+["fox","rah-POH-sah"],
+["wild boar","shah-bah-REEL"],
+["badger","meh-LAHN-droo"],
+["lamb","kor-DAY-roo"]],
+"f":[
+["was left/stayed","keh-DOH"],
+["of","deh"],
+["bad (feminine)","MAH-lah"],
+["mood/wish","GAH-nah"],
+["answered him/her","kon-tes-TOH-lyeh"],
+["the","el"]],
+"p":[
+["The wolf was left in a bad mood","el LYOH-boo keh-DOH deh MAH-lah GAH-nah"],
+["The wolf answered her","kon-tes-TOH-lyeh el LYOH-boo"]],
+"g":["The wolf pit","In the mountains of León people hunted wolves together, driving them into a funnel-shaped stone pen, the chorco. The one in Valdeón, in the Picos de Europa, can still be visited. Lle, after the verb, is “him” or “her”: contestóulle, he answered her."]},
+
+{"n":"The land",
+"w":[
+["hill/mountain","MON-teh"],
+["river","ryoo"],
+["crag/rock","PEH-nyah"],
+["grass","YER-bah"],
+["path","kah-MEEN"],
+["land/earth","TYEH-rrah"]],
+"f":[
+["you all (in a wish)","bos"],
+["may he take","LYEH-beh"],
+["down","ah-BAH-khoh"],
+["may he bring","TRAH-yah"],
+["up","ah-RREE-bah"]],
+"p":[
+["May he take you down the hill","keh bos LYEH-beh MON-teh ah-BAH-khoh"],
+["May he bring you up the hill","keh bos TRAH-yah MON-teh ah-RREE-bah"]],
+"g":["Goodbye to the sheep","These are lines from the Shepherds' Song of Rabanal Viejo. The shepherd ends his year's work at midsummer, says goodbye to his sheep and wishes them a better master, one who will take them down the hill and bring them up again, to drink cold water."]},
+
+{"n":"What the weather is like",
+"w":[
+["sun","sol"],
+["snow","NYEH-beh"],
+["cold","fryoo"],
+["wind","BYEN-too"],
+["moon","LYOO-nah"],
+["fog","noo-BLEE-nah"]],
+"f":[
+["it was (weather)","fah-EE-ah"],
+["much/very","MWEE-too"],
+["comes out","sahl"],
+["under","deh-BAH-shoh"]],
+"p":[
+["It was very cold","fah-EE-ah MWEE-too fryoo"],
+["The sun that comes out under the fog","el sol keh sahl deh-BAH-shoh lah noo-BLEE-nah"]],
+"g":["Muitu fríu","In western Leonese “much” is muitu, almost as in Portuguese; in other areas, mucho or munchu. The second sentence is the start of a proverb: that sun, the one that comes out under the fog, takes the ox out of the yoke. That is, it brings rain and there is no ploughing."]},
+
+{"n":"Counting",
+"w":[
+["one/a","oon"],
+["two","dohs","For feminine words, duas."],
+["three","tres"],
+["four","KWAH-troh"],
+["five","KEEN-koh"],
+["six","says"]],
+"f":[
+["is (in Laciana)","YEE-ah"],
+["card/letter","KAHR-tah"],
+["less/least","MEH-nos"],
+["creeds","KREH-dos"],
+["penance","peh-nee-TEN-kyah"]],
+"p":[
+["The four is the card that is worth least","el KWAH-troh YEE-ah lah KAHR-tah keh MEH-nos bahl"],
+["Two creeds as penance","dohs KREH-dos deh peh-nee-TEN-kyah"]],
+"g":["Dous and duas","In Maragatería, two changed with what you were counting: dous homes, two men; duas muyeres, two women. In the second sentence, a girl goes to confession and the priest always gives her the same penance."]},
+
+{"n":"Counting more",
+"w":[
+["seven","SYEH-teh"],
+["eight","OH-choh"],
+["nine","NWEH-beh"],
+["ten","dyeth"],
+["twenty","BEN-teh"],
+["thirty","TREN-tah"]],
+"f":[
+["us/ourselves","nos"],
+["we gathered","ah-khoon-TAH-bah-nos"],
+["the bushel","lah-NEH-gah"],
+["wants","kyer"],
+["forty","kwah-REN-tah"],
+["reales (coins)","RAH-les"]],
+"p":[
+["Thirty of us would gather","nos ah-khoon-TAH-bah-nos TREN-tah"],
+["He wants forty reales for the bushel","por lah-NEH-gah kyer kwah-REN-tah RAH-les"]],
+"g":["Counting in coins","A book from 1909 says that the old people of the area didn't say “I am sixty-eight”, but “I am three duros and eight reales”. A duro was twenty reales: three times twenty, sixty, and eight more. Like three score and eight in old English."]},
+
+{"n":"The body",
+"w":[
+["head","TYES-tah"],
+["eye","GWEH-yoo"],
+["hand","MAH-noo"],
+["mouth","BOH-kah"],
+["heart","koh-rah-THON"],
+["belly","bah-RREE-gah"]],
+"f":[
+["cheers up/cheer up","ah-LYEH-grah"],
+["the (masculine plural)","los"],
+["hearts","koh-rah-THOH-nes"],
+["this/this one","ES-teh"],
+["I carry","LYEH-boh"],
+["in the (feminine)","nah"]],
+"p":[
+["Cheer up the hearts","ah-LYEH-grah los koh-rah-THOH-nes"],
+["And this one I carry in my hand","ee ES-teh keh LYEH-boh nah MAH-noo"]],
+"g":["Na, nel, cona, pola","Little words join up: na and nel, in the; cona, with the; pola, through the. In the second sentence, what she carries in her hand is a tambourine. You will see the whole verse in the lesson on music."]},
+
+{"n":"Colours",
+"w":[
+["white","BLAHN-koo"],
+["black","NEH-groo"],
+["green","BER-deh"],
+["red","en-kahr-NOW"],
+["yellow","mah-RYEH-lyoo"],
+["blue","ah-THOOL"]],
+"f":[
+["then/later","LYWEH-goh"],
+["my (in verse)","mee"],
+["childhood","nee-NYETH"],
+["black (feminine)","NEH-grah"],
+["short","KOOR-tah"],
+["old age","beh-KHETH"]],
+"p":[
+["Then green my childhood","BER-deh LYWEH-goh mee nee-NYETH"],
+["Black my short old age","NEH-grah mee KOOR-tah beh-KHETH"]],
+"g":["A riddle","These are two lines from a riddle of Maragatería: white was my birth, then green my childhood, red my youth, black my short old age. What is it? The blackberry: white flower, green fruit, then red and finally black."]},
+
+{"n":"Singing and dancing",
+"w":[
+["sing/to sing","kahn-TAH-reh"],
+["dance/to dance","by-LYAH-reh"],
+["play (music)/to play","toh-KAH-reh"],
+["speak/to speak","fah-LAH-reh"],
+["do/make/to do","fah-KEH-reh"],
+["go/to go","DEE-reh"]],
+"f":[
+["they tell me to","MAHN-dahn-meh"],
+["I know/I know how","say"],
+["neither/not either","tahm-POH-koo"],
+["that (thing)","EH-soh"],
+["little/a bit","POH-koo"]],
+"p":[
+["They tell me to sing, I do not know how","MAHN-dahn-meh kahn-TAH-reh noon say"],
+["They tell me to dance, not that either","MAHN-dahn-meh by-LYAH-reh tahm-POH-koo"],
+["And that I do know a bit","ee EH-soh see keh say oon POH-koo"]],
+"g":["The -e of cantare","In much of León verbs don't end in r but in re: cantare, falare, facere. In other villages it is an i: beberi, saliri. What she does know a bit of is playing the tambourine."]},
+
+{"n":"Music",
+"w":[
+["tambourine","pahn-DAY-roo"],
+["bagpipes","GY-tah"],
+["drum","tahm-boh-REEN"],
+["companion (she)/friend","kom-pah-NYAY-rah"],
+["grace/wit","GRAH-kyah"],
+["sorrow/grief","PEH-nah"]],
+"f":[
+["I play","TOH-koh"],
+["play","TOH-kah"],
+["now","ah-GOH-rah"],
+["I sing","KAHN-toh"],
+["more/any more","mahs"],
+["I have run out of","ah-kah-BOH-seh-meh"]],
+"p":[
+["This tambourine that I play","ES-teh pahn-DAY-roo keh TOH-koh"],
+["Play, companion, play","TOH-kah kom-pah-NYAY-rah TOH-kah"],
+["Now I sing no more","ah-GOH-rah noon KAHN-toh mahs"],
+["I have run out of wit","ah-kah-BOH-seh-meh lah GRAH-kyah"]],
+"g":["The square tambourine","In León the square tambourine is played with both hands and a stick, and nearly always by women. The song begins: “este pandeiru que toco, y este que llevo na manu, ye de la mía cuñadina, la muyer del mieu hermanu”. You can read the whole verse now."]},
+
+{"n":"The festival",
+"w":[
+["party/festival","FYES-tah"],
+["bonfire","foo-GAY-rah"],
+["Christmas gift","ah-gee-NAHL-doo"],
+["shepherd","pahs-TOR"],
+["star","es-TREH-lyah"],
+["dance (a)","BY-lyeh"]],
+"f":[
+["I was","fwee"],
+["I jumped","BREEN-kay"],
+["the star","lahs-TREH-lyah"],
+["guides","GEE-ah"],
+["God","dyos"],
+["another","OH-troo"]],
+"p":[
+["I was the one who jumped it","yoh fwee lah keh lah BREEN-kay"],
+["The star guides us","lahs-TREH-lyah nos GEE-ah"],
+["May God bring you another shepherd","dyos bos TRAH-yah OH-troo pahs-TOR"]],
+"g":["Jumping the bonfire","On Midsummer Night people jump over the bonfire, the fugueira. “I jumped” is you brinquei: in Leonese the past with I ends in -ei. The star is the one of the Three Kings: the shepherds sang of it as they went from house to house asking for the aguinaldu, a Christmas gift."]},
+
+{"n":"Working the land",
+"w":[
+["ox","gway"],
+["cart","KAH-rroo"],
+["rye","ken-TEH-noh"],
+["wheat","TREE-goo"],
+["meadow","prow"],
+["ploughed land","ah-RAH-dah"]],
+"f":[
+["yours/your","toh"],
+["real (coin)","ryahl"]],
+"p":[
+["My ox is not yours","el myehw gway noon yeh toh"],
+["He wants one real","kyer oon ryahl"]],
+"g":["Mine, yours, his","The same words serve for my and for mine: el mieu güei, my ox; nun ye mieu, it is not mine. In Maragatería, though, those who didn't work the land were muleteers: they carried fish and goods from Galicia to Madrid with their mules."]},
+
+{"n":"What happened",
+"w":[
+["did/made","FEE-shoh"],
+["said","DEE-shoh"],
+["went/was","foy"],
+["came","BYEH-noh"],
+["went out","sah-LYOO"],
+["died","moh-RRYOO"]],
+"f":[
+["came down","bah-SHOH"],
+["scratched","rahs-KOH"],
+["what (that which)/it","loh"],
+["that … to him","keh-ee"]],
+"p":[
+["The little goat came down","bah-SHOH lah kah-BREE-nah"],
+["He scratched what suited him","rahs-KOH loh keh-ee BYEH-noh byen"]],
+"g":["Baxóu, salíu","This is the past for he and she: verbs in -ar end in -óu, baxóu, rascóu; the rest, in -íu or -éu: salíu, comíu or comiéu. The man in the second sentence is a very bad barber from the Ribera del Órbigo, in a tale by Cayetano Bardón from 1907: he shaves customers with a walnut inside their mouth."]},
+
+{"n":"Where",
+"w":[
+["here","eh-KEE"],
+["there","ah-LYEE"],
+["over here","ah-KAH"],
+["near","KER-kah"],
+["inside","DYEN-troh"],
+["outside","FWEH-rah"]],
+"f":[
+["snuggle up","ah-koon-CHEH-gah-teh"],
+["Pedro","PEH-droo"],
+["we say","dee-KEE-mos"],
+["for over there","pah-koo-LYAH"]],
+"p":[
+["Snuggle up over here, Pedro","ah-koon-CHEH-gah-teh ah-KAH PEH-droo"],
+["Here we also say allí for over there","eh-KEE tah-MYEN dee-KEE-mos ah-LYEE pah-koo-LYAH"]],
+"g":["Acunchégate","Acunchegarse is to snuggle up to someone, because of the cold or out of affection. The song goes on: “acunchégate allá, Juan”, snuggle up over there, Juan. They sang it at dances in Maragatería."]},
+
+{"n":"Trades",
+"w":[
+["miller","moh-lee-NAY-roo"],
+["barber","bahr-BEH-roo"],
+["blacksmith","feh-RRAY-roo"],
+["shoemaker","thah-pah-TAY-roo"],
+["carpenter","kahr-peen-TAY-roo"],
+["reaper","seh-gah-DOR"]],
+"f":[
+["when (at the time)","KWAHN-doh"],
+["in the/through the","POH-lah"],
+["morning","mah-NYAH-nah"],
+["the … got angry","en-fah-DOH-sel"]],
+"p":[
+["When the miller came in the morning","KWAHN-doh BYEH-nol moh-lee-NAY-roo POH-lah mah-NYAH-nah"],
+["The barber got angry","en-fah-DOH-sel bahr-BEH-roo"]],
+"g":["Words in -eiru","Many trades end in -eiru, like English -er: ferreiru, blacksmith; molineiru, miller. So do cordeiru, lamb, and dineiru, money. The miller found his mill stopped, and the barber got angry because a customer had eaten the walnut."]},
+
+{"n":"The filandón",
+"w":[
+["evening of spinning and tales","fee-lahn-DON"],
+["tale/story","KWEN-too"],
+["tell/to tell/count","koon-TAH-reh"],
+["night","NWAY-teh"],
+["winter","ee-BYER-noo"],
+["light","lyooth"]],
+"f":[
+["gave birth to me","pah-RYOO-meh"],
+["in a (feminine)","NOO-nah"],
+["bowl","es-koo-DYEH-lyah"],
+["thinking/telling","koon-TAHN-doh"],
+["was","YEH-rah"],
+["black pudding","mor-KYEH-lyah"]],
+"p":[
+["She gave birth to me in a bowl","pah-RYOO-meh NOO-nah es-koo-DYEH-lyah"],
+["Thinking that I was black pudding","koon-TAHN-doh keh YEH-rah mor-KYEH-lyah"]],
+"g":["You have reached the end","On winter nights the neighbours gathered in a kitchen, by the fire, to spin and tell stories: that was the filandón. They told comic verses like this one: my mother gave birth to me in a bowl; the cat came and ate me up, thinking I was black pudding. You have reached the end of A1."]},
+
+{"n":"Saying goodbye",
+"w":[
+["company","kom-PAH-nyah"],
+["friend","ah-MEE-goo"],
+["word","pah-LAH-brah"],
+["name","NOH-meh"],
+["village","PWEH-bloo"],
+["language/tongue","LYEEN-gwah"]],
+"f":[
+["with","kon"],
+["Juan","khwahn"],
+["stay (order, plural)","keh-DY-bos"],
+["I see","BEH-yoh"]],
+"p":[
+["God be with you, Juan and company","kon dyos khwahn ee lah kom-PAH-nyah"],
+["Stay there","keh-DY-bos EN-deh"],
+["I see you all well","byen bos BEH-yoh"]],
+"g":["Con Dios y la compaña","This was the everyday goodbye, and English goodbye was once “God be with you” too. You said one person's name, and for those with him, “and company”. “Stay” to several people is quedáivos, with the whole vos."]},
+
+{"n":"Yesterday",
+"w":[
+["yesterday","ah-YEH-ree"],
+["afternoon/evening","TAHR-deh"],
+["while (a)","RAH-too"],
+["always","SYEM-preh"],
+["never","NOON-kah"],
+["before","en-deh-NAHN-tes"]],
+"f":[
+["I think","PEH-meh"],
+["I saw","bee"],
+["I come/I have come","BEN-goh"],
+["see you all/to see you all","BER-bos"]],
+"p":[
+["I think I saw him yesterday","PEH-meh keh loh bee ah-YEH-ree"],
+["I think not","PEH-meh keh non"],
+["I have come to see you all","BEN-goh ah BER-bos"]],
+"g":["Péme","In Maragatería paréceme, “it seems to me”, has shrunk so much that it ends up as péme: péme que sí, péme que non. English once had methinks. And there is one past for all: “lo vi”, I saw him, even if it was today."]},
+
+{"n":"Children",
+"w":[
+["child/little boy","NEH-noo"],
+["little girl","NEH-nah"],
+["neighbour","beh-KEEN"],
+["nephew","soh-BREEN"],
+["son-in-law","SHEN-roo"],
+["sister-in-law","koo-NYAH-dah"]],
+"f":[
+["devil","DYAH-nyeh"],
+["in the (masculine)","nel"],
+["body","KWER-poh"],
+["come and","ben"],
+["see/to see","ber"]],
+"p":[
+["This boy has the devil in his body","ES-teh rah-PAHTH tyen el DYAH-nyeh nel KWER-poh"],
+["Come and see your father","ben ber toh PAH-dreh"]],
+"g":["The diañe","Diañe is a way of saying devil without quite naming him, like English deuce. It is used for unruly children and for being startled: ¡diañe con él! In the second sentence come and see is just ven ver."]},
+
+{"n":"Whose is it?",
+"w":[
+["skin/hide","pee-LYEH-yoo"],
+["thing","KOH-sah"],
+["stone","PYEH-drah"],
+["sack","KEEL-mah"],
+["wool","LYAH-nah"],
+["hair","PEH-loh"]],
+"f":[
+["those","ah-KEH-lyos"],
+["oxen","gways"],
+["mine (plural)","myehws"],
+["of sheep","doh-BEH-yah"]],
+"p":[
+["Whose are those oxen?","deh kyen son ah-KEH-lyos gways"],
+["They are mine","son myehws"],
+["It is made of sheepskin","yeh deh pee-LYEH-yoo doh-BEH-yah"]],
+"g":["The tambourine again","The third sentence is about the tambourine: “este pandeiru que toco ye de pilleyu d'ouveya; ayer birraba nu monte, güei toca que ritumbiella”. It is made of sheepskin: yesterday it was bleating on the hill and today it booms."]},
+
+{"n":"Hunting",
+"w":[
+["shotgun","es-koh-PEH-tah"],
+["trap","TRAHM-pah"],
+["hunter","kah-thah-DOR"],
+["dog","PEH-rroo"],
+["snare","LYAH-thoo"],
+["feather","PLOO-mah"]],
+"f":[
+["people hunted","kah-THAH-bah-seh"],
+["and (in Laciana)","yah"],
+["little boy (as a)","rah-pah-KEEN"],
+["they took me","lyeh-BAH-non-meh"],
+["hunt/to hunt","kah-THAHR"],
+["to the/the","ahl"]],
+"p":[
+["People hunted with shotgun and dog","kah-THAH-bah-seh kon es-koh-PEH-tah yah PEH-rroo"],
+["When I was a little boy they took me to hunt the bear","deh rah-pah-KEEN lyeh-BAH-non-meh ah kah-THAHR ahl OH-soo"]],
+"g":["Palacios del Sil speaking","These sentences are from hunters of the Sil valley, telling how things used to be. There “and” is ya, and “they did” ends in -non: llevánonme, they took me. Today the bear is protected, and seeing one is the reason many people visit those mountains."]},
+
+{"n":"What people ate",
+"w":[
+["cheese","KAY-soo"],
+["bacon","LYAHR-doh"],
+["stuffed pork sausage","boo-TYEH-lyoo","Gut stuffed with seasoned rib and tail."],
+["chestnut","kahs-TAH-nyah"],
+["honey","myel"],
+["walnut","nweth"]],
+"f":[
+["they ate it","koh-MEE-en-loo"],
+["they say","DEE-ken"],
+["it tasted","sah-BEE-ah"],
+["very","mwee"],
+["you have (plural)","ays"],
+["eaten","koh-MEE-doh"]],
+"p":[
+["They ate badger and they say it tasted very good","ahl meh-LAHN-droo koh-MEE-en-loo yah DEE-ken keh sah-BEE-ah mwee byen"],
+["Have you all eaten?","ays koh-MEE-doh"]],
+"g":["The botillo","The most famous dish of El Bierzo is called botillo, and in Maragatería, butiellu: a gut stuffed with seasoned pork rib and tail, boiled with cabbage and potatoes. The stew of Maragatería is eaten back to front: first the meat and last the soup."]},
+
+{"n":"Asking after something",
+"w":[
+["tavern","tah-BYER-nah"],
+["market","mer-KOW"],
+["key","LYAH-beh"],
+["shirt","kah-MEE-sah"],
+["shoe","thah-PAH-too"],
+["clog","gah-LOH-chah"]],
+"f":[
+["you have … it","lahs"],
+["put","poh-NEE-doh"],
+["do you want/you want","kyes"],
+["or","oh"],
+["you saw (plural)","BEES-tees"]],
+"p":[
+["Where have you put it?","ON-deh lahs poh-NEE-doh"],
+["Do you want to or not?","kyes oh noon kyes"],
+["Did you all see my uncle?","BEES-tees ahl myehw tyoo"]],
+"g":["¿Vistis al mieu tíu?","You all saw is vistis; you all sang, cantestis; you all came, venistis. To the question about the uncle, the book from 1909 answers: “estará na tabierna cono mieu”, he'll be in the tavern with mine."]},
+
+{"n":"Two women",
+"w":[
+["life","BEE-dah"],
+["love","ah-MOR"],
+["joy","ah-leh-GREE-ah"],
+["luck","SWER-teh"],
+["world","MOON-doh"],
+["peace","pahth"]],
+"f":[
+["they came","bee-NYEH-ron"],
+["the (feminine plural)","lahs"],
+["two (women, cows…)","dwahs"],
+["women","moo-YEH-res"],
+["may they say","DEE-gahn"],
+["we have","teh-NEH-mos"]],
+"p":[
+["The two women came","bee-NYEH-ron lahs dwahs moo-YEH-res"],
+["Let them not say that we have sorrow","keh noon DEE-gahn keh teh-NEH-mos PEH-nah"]],
+"g":["Que nun digan","This is the second verse of the tambourine song: “toca, compañeira, toca, y allegra los corazones, que nun digan que tenemos pena por outros amores”. You can read all of it further down."]},
+
+{"n":"Games",
+"w":[
+["game","SHWEH-goo"],
+["ring/circle","KOH-rroo"],
+["ball","peh-LOH-tah"],
+["skittles","BOH-los"],
+["square","PLAH-thah"],
+["air","EYE-reh"]],
+"f":[
+["little girls","NEH-nahs"],
+["was the","YEH-rahl"],
+["stones","PYEH-drahs"],
+["bellies","bah-RREE-gahs"],
+["full","LYEH-nahs"],
+["of air","DY-reh"]],
+"p":[
+["Another little girls' game was the one with the stones","OH-troo SHWEH-goo deh NEH-nahs YEH-rahl deh lahs PYEH-drahs"],
+["Bellies full of air","lahs bah-RREE-gahs LYEH-nahs DY-reh"]],
+"g":["From Antoñán del Valle","Remember “¿d'aonde sodes, mozos?” The song goes on: “De Antoñán del Valle. ¿Qué traedes d'ende? Las barrigas llenas d'aire”: what do you bring from there? Bellies full of air. They went to town on an empty stomach."]},
+
+{"n":"The little I have left",
+"w":[
+["painting/picture","KWAH-droo"],
+["vegetable garden","GWER-tah"],
+["mill","moh-LEEN"],
+["street","KAH-lyeh"],
+["calf","SHAH-too"],
+["hen (also this way)","PEE-tah"]],
+"f":[
+["little (not much)","POH-kah"],
+["me/to me","meh"],
+["is left","KEH-dah"],
+["I am going to","boh"],
+["leave it","day-SHAH-lah"],
+["for","pah"]],
+"p":[
+["The little I have left","lah POH-kah keh meh KEH-dah"],
+["I am going to leave it for my home","boh day-SHAH-lah pah myehw KAH-sah"]],
+"g":["You have reached the end of A2","This is how the song ends: “y agora nun canto más, acabóuseme la gracia, y la pouca que me queda vou deixala pa mieu casa”. Further down you have the whole song, the shepherd's farewell and the tale of the goat and the wolf."]}],
+
+"poemas":{"titulo":"Songs","texto":"What people sang at dances, round the bonfire and behind the flock, explained word by word. Tap a line to see what it says.",
+"poemas":[
+{"a":"Traditional",
+"d":"Tambourine song",
+"c":"This is the song you have been reading bit by bit in the lessons. It was sung to the square tambourine, nearly always by women, and each one added her own verses.",
+"v":[
+["This tambourine that I play","ES-teh pahn-DAY-roo keh TOH-koh",[["tambourine","pahn-DAY-roo"],["I play","TOH-koh"]]],
+["and this one I carry in my hand","ee ES-teh keh LYEH-boh nah MAH-noo",[["I carry","LYEH-boh"],["in the","nah"],["hand","MAH-noo"]]],
+["belongs to my little sister-in-law,","yeh deh lah MEE-ah koo-nyah-DEE-nah",[["is","yeh"],["little sister-in-law","koo-nyah-DEE-nah"]]],
+["my brother's wife.","lah moo-YER del myehw er-MAH-noo",[["wife","moo-YER"],["my","myehw"],["brother","er-MAH-noo"]]],
+["Play, companion, play,","TOH-kah kom-pah-NYAY-rah TOH-kah",[["companion","kom-pah-NYAY-rah"]]],
+["and cheer up the hearts,","ee ah-LYEH-grah los koh-rah-THOH-nes",[["cheer up","ah-LYEH-grah"],["hearts","koh-rah-THOH-nes"]]],
+["let them not say that we have","keh noon DEE-gahn keh teh-NEH-mos",[["not","noon"],["may they say","DEE-gahn"]]],
+["sorrow for other loves.","PEH-nah por OH-tros ah-MOH-res",[["sorrow","PEH-nah"],["other","OH-tros"],["loves","ah-MOH-res"]]]],
+"q":[
+["Whose is the tambourine?","Her sister-in-law's","Her mother's","Her grandmother's"],
+["What don't they want people to say?","That they are sad","That they sing badly","That they are poor"]]},
+
+{"a":"Traditional",
+"d":"Tambourine song",
+"c":"The end of the song, when the player gets tired and says goodbye. Look at the verbs in -e: cantare, baillare, toucare.",
+"v":[
+["They tell me to sing, I do not know how;","MAHN-dahn-meh kahn-TAH-reh noon say",[["they tell me to","MAHN-dahn-meh"],["sing","kahn-TAH-reh"],["I know","say"]]],
+["they tell me to dance, not that either;","MAHN-dahn-meh by-LYAH-reh tahm-POH-koo",[["dance","by-LYAH-reh"],["neither","tahm-POH-koo"]]],
+["they tell me to play the tambourine,","MAHN-dahn-meh toh-KAH-rel pahn-DAY-roo",[["play the","toh-KAH-rel"]]],
+["and that I do know a bit.","ee EH-soh see keh say oon POH-koo",[["that","EH-soh"],["a bit","POH-koo"]]],
+["And now I sing no more,","ee ah-GOH-rah noon KAHN-toh mahs",[["now","ah-GOH-rah"],["I sing","KAHN-toh"]]],
+["I have run out of wit,","ah-kah-BOH-seh-meh lah GRAH-kyah",[["I have run out of","ah-kah-BOH-seh-meh"],["wit","GRAH-kyah"]]],
+["and the little I have left","ee lah POH-kah keh meh KEH-dah",[["little","POH-kah"],["is left","KEH-dah"]]],
+["I am going to leave for my home.","boh day-SHAH-lah pah myehw KAH-sah",[["I am going to","boh"],["leave it","day-SHAH-lah"]]]],
+"q":[
+["What does she know a bit about?","Playing the tambourine","Dancing","Singing"],
+["Where is she keeping the wit she has left?","For her home","For the party","For tomorrow"]]},
+
+{"a":"Traditional",
+"d":"Comic verse",
+"c":"One of the nonsense verses people told at the filandón.",
+"v":[
+["When my mother gave birth to me","KWAHN-doh meh pah-RYOO mee MAH-dreh",[["when","KWAHN-doh"],["gave birth","pah-RYOO"],["mother","MAH-dreh"]]],
+["she gave birth to me in a bowl;","pah-RYOO-meh NOO-nah es-koo-DYEH-lyah",[["gave birth to me","pah-RYOO-meh"],["in a","NOO-nah"],["bowl","es-koo-DYEH-lyah"]]],
+["the cat came and ate me up","BYEH-nol GAH-too ee koh-MYEHW-meh",[["the … came","BYEH-nol"],["cat","GAH-too"],["ate me up","koh-MYEHW-meh"]]],
+["thinking that I was black pudding.","koon-TAHN-doh keh YEH-rah mor-KYEH-lyah",[["telling, thinking","koon-TAHN-doh"],["was","YEH-rah"],["black pudding","mor-KYEH-lyah"]]]],
+"q":[
+["Who ate him?","The cat","The wolf","The dog"],
+["What did it mistake him for?","A black pudding","A mouse","A cheese"]]},
+
+{"a":"Traditional, Rabanal Viejo",
+"d":"Shepherds' song, collected in 1909",
+"c":"The shepherd changes master at midsummer and says goodbye to the flock. He wishes the sheep a better shepherd and good pasture.",
+"v":[
+["Goodbye, sheep of my soul,","ah-DYOS oh-BEH-yahs del AHL-mah",[["goodbye","ah-DYOS"],["sheep","oh-BEH-yahs"],["soul","AHL-mah"]]],
+["lambs of my soul;","kor-DAY-ros del AHL-mah MEE-ah",[["lambs","kor-DAY-ros"],["mine","MEE-ah"]]],
+["may God bring you another shepherd","dyos bos TRAH-yah OH-troo pahs-TOR",[["you","bos"],["may he bring","TRAH-yah"],["another","OH-troo"],["shepherd","pahs-TOR"]]],
+["who gives you a better shelter,","keh bos deh meh-KHOR gwah-REE-dah",[["may he give","deh"],["shelter","gwah-REE-dah"]]],
+["who takes you down the hill,","keh bos LYEH-beh MON-teh ah-BAH-khoh",[["may he take","LYEH-beh"],["down","ah-BAH-khoh"]]],
+["who brings you up the hill,","keh bos TRAH-yah MON-teh ah-RREE-bah",[["hill","MON-teh"],["up","ah-RREE-bah"]]],
+["to drink the cold water.","ah beh-BER del AH-gwah FREE-ah",[["drink","beh-BER"],["water","AH-gwah"],["cold","FREE-ah"]]]],
+"q":[
+["Who is he saying goodbye to?","The sheep","His mother","His sweetheart"],
+["What does he wish them?","Another, better shepherd","A lot of snow","That they come home"]]},
+
+{"a":"Traditional, Rabanal Viejo",
+"d":"Riddle collected in 1909",
+"c":"The answer is the blackberry: white flower, green fruit, then red and finally black.",
+"v":[
+["White was my birth,","BLAHN-koh fwee mee nyah-kee-MYEN-too",[["white","BLAHN-koh"],["was","fwee"],["birth","nyah-kee-MYEN-too"]]],
+["then green my childhood,","BER-deh LYWEH-goh mee nee-NYETH",[["green","BER-deh"],["then","LYWEH-goh"],["childhood","nee-NYETH"]]],
+["red my youth,","mee moo-keh-DAH-deh en-kahr-NAH-dah",[["youth","moo-keh-DAH-deh"],["red","en-kahr-NAH-dah"]]],
+["black my short old age.","NEH-grah mee KOOR-tah beh-KHETH",[["black","NEH-grah"],["short","KOOR-tah"],["old age","beh-KHETH"]]]],
+"q":[
+["What is it?","The blackberry","The cherry","The grape"],
+["What colour is it in its youth?","Red","White","Blue"]]}]},
+
+"lecturas":[
+{"n":"The little goat and the wolf (1)",
+"x":[
+["Once a little goat was lost on top of a crag, and a wolf saw her and spoke to her like this.","es-TAHN-doh OO-nah kah-BREE-nah per-DEE-dah en-KEE-mah OO-nah PEH-nyah BYOO-lah oon LYOH-boo ee fah-BLOH-lyeh DES-teh MOH-doh"],
+["— What are you doing there, little goat? Why do you not come down to the river to drink clear water and graze on fresh grass?","keh FAH-kes EN-deh kah-BREE-nah keh noon BAH-shahs pahl ryoo ah beh-BER AH-gwah KLAH-rah ee ah pah-KER YER-bah FRES-kah"],
+["— I would gladly come down from this little crag, because I am hungry and thirsty, if you swore not to eat my flesh.","yoh byen bah-SHAH-rah DES-tah peh-NYEE-nah POR-keh TYEN-goh FAH-meh ee SEH-deh see fee-KYEH-rahs SHOO-roh deh noon koh-MER lahs mees KAHR-nes"],
+["The wolf answered her: — Your flesh is sacred through the prayer of Saint Anthony.","kon-tes-TOH-lyeh el LYOH-boo lahs toos KAHR-nes es-TAHN sah-GRAH-dahs por loh-rah-KYON deh sahn ahn-TOH-nyoo"],
+["And besides, I swear not to touch your little thighs.","ee ah-deh-MAHS FAH-goh SHOO-roh deh noon toh-KAHR los tohs moos-KEE-nos"]],
+"q":[
+["Where is the goat?","On top of a crag","In the pen","In the river"],
+["Why does she want to come down?","She is hungry and thirsty","She is cold","She wants to play"],
+["What does the wolf swear?","That he will not eat her","That he will give her bread","That he will go away"]]},
+
+{"n":"The little goat and the wolf (2)",
+"x":[
+["The little goat came down, trusting him, and as soon as she jumped off the little crag, the wolf grabbed her by a leg.","bah-SHOH lah kah-BREE-nah kon-FYAH-dah ee tahn PRON-toh sahl-TOH deh lah peh-NYEE-nah ah-gah-RROH-lah el LYOH-boo por OO-nah PAH-tah"],
+["— Oh, poor me! — wailed the little goat, saying to the wolf: — You are a cheat, you do not keep your oath.","eye koy-TAH-dah deh mee gee-MYOO lah kah-BREE-nah dee-KYEN-doh ahl LYOH-boo EH-res oon foo-LYON keh noon KOOM-ples el SHOO-roh"],
+["To which the wolf replied, without letting go of the leg:","ah loh keh res-pon-DYOO el LYOH-boo seen sol-TAHR lah PAH-tah"],
+["— If I swore it and promised it, I will confess it; for when there is hunger there is no help for it.","see loh SHOO-ray ee loh BOH-tay kon-feh-sah-RAY-loh keh KWAHN-doh eye FAHM-breh noon eye reh-MEH-dyoo"],
+["The next day, early in the morning, some shepherds came and found the scraps of hide and the horns.","ah OH-troo DEE-ah POH-lah mah-nyah-NEE-kah bee-NYEH-ron OO-nos pahs-TOH-res ee ahl-kon-TROH-ron los ahn-DRAH-yos ee lah en-kor-nah-DOO-rah"]],
+"q":[
+["What does the wolf do?","He grabs her by a leg","He lets her go","He gives her water"],
+["What does the goat call him?","A cheat","A friend","A thief"],
+["What did the shepherds find?","The horns","The goat asleep","The wolf dead"]]}],
+
+"info":{
+"familia": [
+"Indo-European",
+"Italic",
+"Romance"
+],
+"hablantes": "Between a few thousand and 25,000",
+"detalle": "There is no reliable count, and nearly all speakers are elderly. Most linguists consider it the same language as Asturian, Astur-Leonese, with a regional border in between. In León some defend it as a language of its own. It is best preserved in Laciana, Palacios del Sil, La Cabrera and Sanabria.",
+"historia": [
+"In the year 910 the court of the Kingdom of Asturias moved to León, and the kingdom changed its name. Its Romance language was used in letters, wills and laws. From around 980 comes the Nodicia de kesos, a list of cheeses from a monastery in León that is hardly Latin any more.",
+"After the union with Castile, in 1230, Spanish gradually took over writing. Leonese lived on in the villages, and at the start of the 20th century it was studied by Menéndez Pidal and Alonso Garrote. In 1907 Cayetano Bardón published his Tales in Leonese dialect.",
+"Unesco counts it, together with Asturian, among the endangered languages. Since 2007 the Statute of Castile and León says it is to be protected, but there is no academy or official spelling, and it is hardly taught."
+],
+"fuentes": [
+[
+"Alonso Garrote: El dialecto vulgar leonés (1909)",
+"https://archive.org/details/eldialectovulgar00alon"
+],
+[
+"Wikipedia: Leonese language",
+"https://en.wikipedia.org/wiki/Leonese_language"
+],
+[
+"Wikipedia: Nodicia de kesos",
+"https://en.wikipedia.org/wiki/Nodicia_de_kesos"
+]
+]
+},
+
+"arte":"León in the Middle Ages: the Gothic cathedral with its rose window and two towers, behind the city wall with its round turrets. On the left flies the white banner with the crowned purple lion. In the background, snowy mountains. Underneath it says este pandeiru que toco, this tambourine I play",
+
+"creditos":"# Sources of the Leonese course\n\nVariety: western and central Leonese. There is no standard accepted by all, so the course brings together sentences from Maragatería, Astorga, the Ribera del Órbigo, Palacios del Sil and Laciana, and writes them in one way, that of modern Astur-Leonese publications. The original text of each one is given below when it changes.\n\nWhat has been made regular: the unstressed -u of Maragatería (cuandu, pur, lus: cuando, por, los); initial ñ- (ñus: nos); the ḷḷ of Laciana and Palacios, written ll and explained in lesson 7; accents and apostrophes. What has not been touched: ye and yía, ou and ei, sodes, faces.\n\nSentences: none of them is made up. Some are pieces of a longer sentence.\n\n- Santiago Alonso Garrote, *El dialecto vulgar leonés hablado en Maragatería y tierra de Astorga* (Astorga, 1909), read at [archive.org](https://archive.org/details/eldialectovulgar00alon). It has the songs and tales of Rabanal Viejo collected by Valentín Cabrera, and examples by the author.\n- Cayetano Álvarez Bardón, *La barbería d'Antias*, from the *Cuentos en dialecto leonés* (1907), quoted in that same book.\n- The traditional tambourine song, in the Spanish Wikipedia article [Leonés](https://es.wikipedia.org/wiki/Leon%C3%A9s_(asturleon%C3%A9s_de_Le%C3%B3n_y_Zamora)) (CC BY-SA 4.0).\n- Mozilla's [Common Voice](https://github.com/common-voice/common-voice/tree/main/server/data/ast) (public domain, CC0). They are in the Asturian collection; those with western features have been chosen, many from Palacios del Sil and Laciana. Some may be from the west of Asturias, where people speak almost the same way.\n\nSongs and readings: the tambourine song comes from Wikipedia; the Shepherds' Song, the blackberry riddle and the tale of the little goat, from Rabanal Viejo, in Alonso Garrote's book (pages 97 to 102 of the 1909 edition). They are traditional texts, put into the spelling of the course.\n\nWords: nearly all appear in those texts or in Alonso Garrote's vocabulary. A few do not appear as such and have been written after their relatives: escañu (escaño, escañil), encarnáu (encarnada), ferreiru, zapateiru, carpinteiru (from the ending -eiru), cuntare (cuntando) and cuñada (cuñadina). Lleite is in the grammar of the Asturian Wikibooks.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them. The pronunciation was adapted from the Spanish version of the course.\n\nFlag: our own drawing of the banner of the Kingdom of León, the crowned purple lion on white. Cover and border: drawn for the app, after the cathedral and the wall of León.\n\n## Good morning\n- Adiós, Pedrolo — Goodbye, Pedrolo (Alonso Garrote, El dialecto vulgar leonés, 1909)\n- Diz que sí — He says yes (Alonso Garrote, El dialecto vulgar leonés, 1909)\n- Él dicía que non — He used to say no (Common Voice. Original: «Él dicía que non, que non, que fora eḷḷa.»)\n\n## I, you, she\n- Tráila tu, que you nun puedo — You bring it, because I cannot (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «Tráila tu, que you nu puedu»)\n- Ella contestóu que sí — She answered yes (Common Voice. Original: «Eḷḷa contestóu que sí.»)\n\n## Questions\n- ¿Qué faces ende, cabrina? — What are you doing there, little goat? (Alonso Garrote, El dialecto vulgar leonés, 1909)\n- ¿Por qué sodes perezousas? — Why are you all lazy? (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «¿Pur qué sodes perezousas?»)\n\n## To be and to have\n- Tiengo fame y sede — I am hungry and thirsty (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «tiengu fame y sede»)\n- Nun val nada — It is worth nothing (Alonso Garrote, El dialecto vulgar leonés, 1909)\n- Nun hai remediu — There is no help for it (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «cuandu hay fambre nun hay remediu»)\n\n## The family\n- La muyer del mieu hermanu — My brother's wife (Traditional song, in the Spanish Wikipedia)\n- Soi nieta del mieu güelu — I am my grandfather's granddaughter (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «que soy nieta del miu güelu»)\n\n## People\n- L'home chegóu a casa — The man arrived home (Common Voice. Original: «L'home chegóu a casa ya contóu-ḷḷy a la sua mucher.»)\n- ¿D'aonde sodes, mozos? — Where are you from, lads? (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «¿D' aonde sodes, mozos?»)\n\n## The house\n- You navaja nun la tiengo — As for me, I have no penknife (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «you navaja nu la tiengu»)\n- Nun sabes dicir llume — You cannot say “llume” (Common Voice. Original: «Nun sabes dicir ḷḷume, y eso que yes de Ḷḷaciana.»)\n\n## Eating\n- Toma pan — Have some bread (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «toma pan si lo querés»)\n- Beber del agua fría — To drink some cold water (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «á beber del agua fría»)\n- La gallina pon güevos — The hen lays eggs (Alonso Garrote, El dialecto vulgar leonés, 1909)\n\n## Farmyard animals\n- Cabra mocha nun tien cuernos — A goat without horns has no horns (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «cabra mocha nun tien cuernos»)\n- Cabra ciega nun tien güeyos — A blind goat has no eyes (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «cabra ciega nun tien ueyos»)\n- Vieno'l gatu y comiéume — The cat came and ate me up (Traditional song, in the Spanish Wikipedia. Original: «Vino'l gatu y comieume»)\n\n## The wolf and the hills\n- El llobu quedóu de mala gana — The wolf was left in a bad mood (Common Voice. Original: «El ḷḷobu quedóu de mala gana.»)\n- Contestóulle el llobu — The wolf answered her (Alonso Garrote, El dialecto vulgar leonés, 1909)\n\n## The land\n- Que vos lleve monte abajo — May he take you down the hill (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «que vus llieve monte abajo»)\n- Que vos traya monte arriba — May he bring you up the hill (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «que vus traya monte arriba»)\n\n## What the weather is like\n- Faía muitu fríu — It was very cold (Common Voice. Original: «Faía muitu fríu ya'l cordeiru berraba, berraba.»)\n- El sol que sal debaxo la nublina — The sun that comes out under the fog (Common Voice. Original: «El sol que sal debaxo la nublina, saca'l güe debaxo la muḷḷida»)\n\n## Counting\n- El cuatro yía la carta que menos val — The four is the card that is worth least (Common Voice)\n- Dous credos de penitencia — Two creeds as penance (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «dous credus de pinitencia»)\n\n## Counting more\n- Nos ajuntábanos trenta — Thirty of us would gather (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «Entre jóvenes y jóvenas nos ajuntábanos trenta»)\n- Por l'hanega quier cuarenta rales — He wants forty reales for the bushel (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «por l'hanega quier cuarenta rales»)\n\n## The body\n- Allegra los corazones — Cheer up the hearts (Traditional song, in the Spanish Wikipedia. Original: «Y allegra los corazones»)\n- Y este que llevo na manu — And this one I carry in my hand (Traditional song, in the Spanish Wikipedia)\n\n## Colours\n- Verde lluego mi niñez — Then green my childhood (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «verde lluegu mi niñez»)\n- Negra mi curta vejez — Black my short old age (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «negra mi curta vejez»)\n\n## Singing and dancing\n- Mándanme cantare, nun sei — They tell me to sing, I do not know how (Traditional song, in the Spanish Wikipedia)\n- Mándanme baillare, tampoucu — They tell me to dance, not that either (Traditional song, in the Spanish Wikipedia)\n- Y eso sí que sei un poucu — And that I do know a bit (Traditional song, in the Spanish Wikipedia. Original: «Y esu si que sei un poucu»)\n\n## Music\n- Este pandeiru que toco — This tambourine that I play (Traditional song, in the Spanish Wikipedia)\n- Toca, compañeira, toca — Play, companion, play (Traditional song, in the Spanish Wikipedia. Original: «Toca compañeira, toca»)\n- Agora nun canto más — Now I sing no more (Traditional song, in the Spanish Wikipedia. Original: «Y agora nun canto más»)\n- Acabóuseme la gracia — I have run out of wit (Traditional song, in the Spanish Wikipedia)\n\n## The festival\n- You fui la que la brinquei — I was the one who jumped it (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «you fui la que la brinquei»)\n- L'astrella nos guía — The star guides us (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «L'astrella ñus guía»)\n- Dios vos traya outru pastor — May God bring you another shepherd (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «Dios vus traya outru pastor»)\n\n## Working the land\n- El mieu güei nun ye tou — My ox is not yours (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «el míu güei nun ye tou»)\n- Quier un rial — He wants one real (Alonso Garrote, El dialecto vulgar leonés, 1909)\n\n## What happened\n- Baxóu la cabrina — The little goat came down (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «Bajou la cabrina cunfiada»)\n- Rascóu lo que-y vieno bien — He scratched what suited him (Bardón, La barbería d’Antias, quoted in Alonso Garrote, 1909. Original: «Rascou tou lu que y vinu bien»)\n\n## Where\n- Acunchégate acá, Pedru — Snuggle up over here, Pedro (Alonso Garrote, El dialecto vulgar leonés, 1909)\n- Equí tamién dicimos allí p'acullá — Here we also say allí for over there (Common Voice. Original: «Equí tamién dicimos aḷḷí p'acuḷḷá.»)\n\n## Trades\n- Cuando vieno'l molineiru pola mañana — When the miller came in the morning (Common Voice. Original: «Cuando vieno'l molineiru pola mañana alcontróu'l molín aparáu.»)\n- Enfadóuse'l barberu — The barber got angry (Bardón, La barbería d’Antias, quoted in Alonso Garrote, 1909. Original: «A lu prumeru enfadouse '1 barberu»)\n\n## The filandón\n- Paríume nuna escudiella — She gave birth to me in a bowl (Traditional song, in the Spanish Wikipedia)\n- Cuntando que yera morciella — Thinking that I was black pudding (Traditional song, in the Spanish Wikipedia)\n\n## Saying goodbye\n- Con Dios, Juan y la compaña — God be with you, Juan and company (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «Cun diós, Juan y la compaña»)\n- Quedáivos ende — Stay there (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «quedáivus ende»)\n- Bien vos veyo — I see you all well (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «bien vus veyo»)\n\n## Yesterday\n- Péme que lo vi ayeri — I think I saw him yesterday (Alonso Garrote, El dialecto vulgar leonés, 1909)\n- Péme que non — I think not (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «Péme que no»)\n- Vengo a vervos — I have come to see you all (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «vengo á vervos»)\n\n## Children\n- Este rapaz tien el diañe nel cuerpo — This boy has the devil in his body (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «Este rapa tien el diañe nel cuerpo»)\n- Ven ver tou padre — Come and see your father (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «ven ver tou padre»)\n\n## Whose is it?\n- ¿De quién son aquellos güeis? — Whose are those oxen? (Alonso Garrote, El dialecto vulgar leonés, 1909)\n- Son mieus — They are mine (Alonso Garrote, El dialecto vulgar leonés, 1909)\n- Ye de pilleyu d'ouveya — It is made of sheepskin (Traditional song, in the Spanish Wikipedia)\n\n## Hunting\n- Cazábase con escopeta ya perru — People hunted with shotgun and dog (Common Voice)\n- De rapacín llevánonme a cazar al osu — When I was a little boy they took me to hunt the bear (Common Voice. Original: «De rapacín ḷḷevánonme a cazar al osu.»)\n\n## What people ate\n- Al melandru comíenlu ya dicen que sabía mui bien — They ate badger and they say it tasted very good (Common Voice)\n- ¿Heis comido? — Have you all eaten? (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «Heis comido?»)\n\n## Asking after something\n- ¿Onde l'has ponido? — Where have you put it? (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «¿onde l'has ponido?»)\n- ¿Quiés ou nun quiés? — Do you want to or not? (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «¿Quiés ú no quiés?»)\n- ¿Vistis al mieu tíu? — Did you all see my uncle? (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «¿Vistis al miu tiyu?»)\n\n## Two women\n- Vinieron las duas muyeres — The two women came (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «Vinieron las duas muyieres»)\n- Que nun digan que tenemos pena — Let them not say that we have sorrow (Traditional song, in the Spanish Wikipedia. Original: «Que nun digan que tenemos»)\n\n## Games\n- Outru xuegu de nenas yera'l de las piedras — Another little girls' game was the one with the stones (Common Voice)\n- Las barrigas llenas d'aire — Bellies full of air (Alonso Garrote, El dialecto vulgar leonés, 1909. Original: «Las barrigas llenas d' aire.»)\n\n## The little I have left\n- La pouca que me queda — The little I have left (Traditional song, in the Spanish Wikipedia. Original: «Y la pouca que me queda»)\n- Vou deixala pa mieu casa — I am going to leave it for my home (Traditional song, in the Spanish Wikipedia)\n"}

@@ -1,0 +1,680 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself, family, food and drink, counting, the weather and health."],
+["The Highlands","The village, the glens, work, music, the sea, the clans and proverbs."]],
+
+"lecciones":[
+{"w":[
+["hello","hah-LOH"],
+["good morning","MAH-tin vah"],
+["good afternoon/good evening","FES-ker mah"],
+["good night","OY-kheh vah"],
+["thank you/thanks","TAH-pah lekht"],
+["cheerio/bye","CHEE-ree"]],
+"f":[],
+"p":[
+["Good morning.","MAH-tin vah"],
+["Good afternoon!","FES-ker mah"],
+["Good night.","OY-kheh vah"],
+["Thank you!","TAH-pah lekht"]],
+"g":["The language of the Highlands","Gaelic came to Scotland from Ireland around the 5th century, and the two are about as close as Spanish and Portuguese. The accents lean backwards here: à, not á. They mark a long vowel, and the stress always falls on the first syllable."]},
+
+{"w":[
+["how","KEE-mahr"],
+["is/am/are","hah"],
+["you","oo"],
+["I/me","mee"],
+["well","goo mah"],
+["tired","skee"]],
+"f":[
+["that","ah"],
+["very","glay"],
+["is (in questions)","vel"],
+["is not","khahn el"]],
+"p":[
+["How are you?","KEE-mahr ah hah oo"],
+["I am well!","hah mee goo mah"],
+["I am very tired.","hah mee glay skee"],
+["Are you tired?","ah vel oo skee"],
+["I am not tired.","khahn el mee skee"]],
+"g":["Three faces of one verb","To be changes its face: tha, is; a bheil, is…?; chan eil, is not. There is no yes or no: you answer “a bheil?” with tha or chan eil. Th sounds like an h: tha, “ha”."]},
+
+{"w":[
+["is (identity)/am","is"],
+["I (stressed)/me (stressed)","MEE-sheh"],
+["who","koh"],
+["what","yay"],
+["name","EH-nem"],
+["is (short)","s"]],
+"f":[
+["Jack","yahk"],
+["you (stressed)","OO-sah"],
+["that (thing)","shin"]],
+"p":[
+["I am Jack.","is MEE-sheh yahk"],
+["Who are you?","koh OO-sah"],
+["What is that?","yay ah hah shin"]],
+"g":["Mise and thusa","Mi and thu have a strong form, mise and thusa, for saying “I, and nobody else”. Is wears down so much that it ends up as 's: 's mise Jack."]},
+
+{"w":[
+["Scottish Gaelic/Gaelic","GAH-lik"],
+["English","BEE-ahr-lah"],
+["a little","BEH-kahn"],
+["at me","AH-kahm"],
+["languages","KAH-nah-nahn"],
+["understand","TOOY-kee"]],
+"f":[
+["at you","AH-kaht"],
+["pleasing","toy"],
+["to me","lem"]],
+"p":[
+["I have a little Gaelic.","hah BEH-kahn GAH-lik AH-kahm"],
+["Do you speak English?","ah vel BEE-ahr-lah AH-kaht"],
+["I understand that!","TOOY-kee mee shin"],
+["I like languages!","is toy lem KAH-nah-nahn"]],
+"g":["It is pleasing to me","To speak a language is to have it at you: tha Gàidhlig agam. And to like something is “it is pleasing to me”: is toigh leam. In some places they say is toil leam or is caomh leam."]},
+
+{"w":[
+["where","KAH-chyeh"],
+["Scotland","AH-lah-pah"],
+["town/village","BAH-leh"],
+["house","ty"],
+["island","EH-lahn"],
+["land/country","cheer"]],
+"f":[
+["Cornwall","khohrn"],
+["Thomas's/of Thomas","HOH-mish"],
+["the","ahn"],
+["big","mohr"],
+["the (short)","ah"]],
+"p":[
+["Where is Cornwall?","KAH-chyeh vel ah khohrn"],
+["That is Thomas's house.","shin ty HOH-mish"],
+["The house is big.","hah ahn ty mohr"]],
+"g":["The name of Scotland","Alba is Scotland, and it was the name of the kingdom that joined Gaels and Picts in the 9th century. On maps, bal- is baile, town, inver- is inbhir, river mouth, and ben is beinn, mountain."]},
+
+{"w":[
+["mother","MAH-hir"],
+["father","AH-hir"],
+["brother","BRAH-hir"],
+["sister","PEE-wahr"],
+["son","mahkhk"],
+["daughter/girl","NYEE-ahn"]],
+"f":[
+["the (before b, f, m, p)","ahm"],
+["like","mahr"],
+["father (after an)","TAH-hir"],
+["my sister","moh FEE-wahr"],
+["famous","EH-neh-mel"]],
+"p":[
+["The son, like the father.","ahm mahkhk mahr ahn TAH-hir"],
+["The daughter, like her mother.","ah NYEE-ahn mahr ah MAH-hir"],
+["My sister is famous.","hah moh FEE-wahr EH-neh-mel"]],
+"g":["Clan means children","Clann means children, and a clan is the children of one ancestor: the MacDonalds, sons of Dòmhnall; the MacLeods, of Leòd. Women use Nic: NicDhòmhnaill."]},
+
+{"w":[
+["door","DOH-rahs"],
+["fire","CHEH-nyeh"],
+["bed","LEH-pee"],
+["table","bohrsht"],
+["room","SHOH-mahr"],
+["window","OO-nyahk"]],
+"f":[
+["close/shut","doon"],
+["hot","cheh"],
+["dark","DOH-roh-khah"],
+["warm","blah"],
+["small/little","bek"],
+["at us","AH-kin"]],
+"p":[
+["Close that door.","doon ahn DOH-rahs shin"],
+["The fire is hot.","hah ahn CHEH-nyeh cheh"],
+["The room is dark.","hah ahn SHOH-mahr DOH-roh-khah"],
+["The house is warm.","hah ahn ty blah"],
+["We have a small house.","hah ty bek AH-kin"]],
+"g":["Careful with the wee house","Taigh beag is a small house, but an taigh beag, with the article, is the toilet. The old houses of the islands, taighean dubha, black houses, had thatched roofs and the fire in the middle."]},
+
+{"w":[
+["food","BEE-ahgh"],
+["bread","AH-rahn"],
+["milk","BAH-nyeh"],
+["water","OOSH-kyeh"],
+["cheese","KAH-sheh"],
+["butter","eem"]],
+"f":[
+["need","FAY-mee"],
+["pleasure","tol"],
+["to you","lekht"],
+["eat/eating","EE-heh"],
+["at (doing)","ek"],
+["not (with a verb)","khah"]],
+"p":[
+["I need water.","FAY-mee mee OOSH-kyeh"],
+["Do you like cheese?","ahn tol lekht KAH-sheh"],
+["I do not like cheese.","khah toy lem KAH-sheh"],
+["I like eating.","s toy lem EE-heh"],
+["I am eating.","hah mee ek EE-heh"]],
+"g":["Haggis and oats","The national dish is haggis, sheep's offal with oatmeal in a casing, with neeps and tatties. It is eaten on 25 January, Burns Night, with a piper and a poem recited to the haggis."]},
+
+{"w":[
+["drink","yokh"],
+["tea","tee"],
+["coffee","KOH-fee"],
+["wine","feen"],
+["beer","LEE-own"],
+["whisky","OOSH-kyeh-BEH-hah"]],
+"f":[
+["better/preferable","yahr"],
+["drink (verb)/drinking","ohl"],
+["anything/nothing","kahl"]],
+"p":[
+["I prefer coffee.","s yahr lem KOH-fee"],
+["I am drinking.","hah mee ek ohl"],
+["I do not drink anything.","khahn ohl MEE-sheh kahl"]],
+"g":["Water of life","Uisge-beatha is water of life, and the start of it, uisge, became whisky. To toast you say slàinte mhath, good health."]},
+
+{"w":[
+["one","en"],
+["two","gah"],
+["three","tree"],
+["four","KEH-hir"],
+["five","koyk"],
+["minute","MEE-nahch"]],
+"f":[
+["two (before a noun)","dah"],
+["cat (changed)","khahkht"],
+["cat","kahkht"],
+["white","GEE-ahl"],
+["at her","EKH-kyeh"],
+["wait","FOO-rikh"]],
+"p":[
+["I have two cats.","hah dah khahkht AH-kahm"],
+["She has a white cat.","hah kahkht GEE-ahl EKH-kyeh"],
+["Wait a minute.","FOO-rikh MEE-nahch"]],
+"g":["Two cat","After dà the noun stays singular and softens: cat, dà chat. With agam, agad, aige, aice you say who has it: at me, at you, at him, at her."]},
+
+{"w":[
+["six","SHEE-ah"],
+["seven","shahkhk"],
+["eight","okhk"],
+["nine","nwee"],
+["ten","yaykh"],
+["twenty","FEE-khit"]],
+"f":[
+["child","PAHSH-chyeh"],
+["-teen","YEE-ahk"]],
+"p":[
+["Fourteen.","ah KEH-hir YEE-ahk"],
+["Seventeen.","ah shahkhk YEE-ahk"],
+["She has twenty children.","hah FEE-khit PAHSH-chyeh EKH-kyeh"]],
+"g":["Score upon score","People used to count in twenties: forty is dà fhichead, two score, and ninety, ceithir fichead 's a deich, four score and ten. As in French, and in Basque."]},
+
+{"w":[
+["weather","SHEE-yyeh"],
+["sun","GREE-eh-ahn"],
+["wind","goh"],
+["snow","shnyekhk"],
+["cold","FOO-ahr"],
+["dry","CHEE-rahm"]],
+"f":[
+["it/he","eh"],
+["bad","drokh"],
+["weather (changed)","HEE-yyeh"],
+["there/in it","own"],
+["day","lah"],
+["lovely/beautiful","BREE-ah"]],
+"p":[
+["It is cold.","hah eh FOO-ahr"],
+["I like snow.","s tol lem shnyekhk"],
+["The weather is bad.","hah drokh HEE-yyeh own"],
+["It is a lovely day.","hah lah BREE-ah own"]],
+"g":["Four seasons in one day","The weather “is in it”: tha latha brèagha ann, there is a lovely day in it. There are heaps of words for rain; smirr is the kind that hardly wets you and soaks you through."]},
+
+{"w":[
+["today","ah-NYOO"],
+["yesterday","ah-NYEH"],
+["tomorrow","ah-MAH-rahkh"],
+["now","ah-NISH"],
+["tonight","nokhk"],
+["Friday","yee-HOO-nyeh"]],
+"f":[
+["died","KHOO-khil"],
+["say/what a","AH-bir"],
+["will come","chik"],
+["was","vah"]],
+"p":[
+["What a day!","AH-bir lah"],
+["It was a good day.","vah lah mah own"],
+["He died yesterday.","KHOO-khil eh ah-NYEH"],
+["Will you come tonight?","ahn chik oo nokhk"]],
+"g":["The day of the fast","The days begin with Di-: Diluain, Dimàirt, and the ones for fasting: Diciadain, first fast; Diardaoin, between two fasts; Dihaoine, fast. The names come from the monks, and they are the same in Ireland."]},
+
+{"w":[
+["black","doo"],
+["red","YEH-rahk"],
+["blue","GOH-rom"],
+["green","OO-ah-nyeh"],
+["yellow","BOO-yeh"],
+["hair","fahlt"]],
+"f":[
+["shoes","BROH-gahn"],
+["white (plural)","GEE-ah-lah"],
+["on her","OH-ryeh"],
+["long","FAH-tah"],
+["will drink","OH-lee"],
+["she","EE-sheh"]],
+"p":[
+["She has long hair.","hah fahlt FAH-tah OH-ryeh"],
+["She was wearing white shoes.","vah BROH-gahn GEE-ah-lah OH-ryeh"],
+["She will drink red wine.","OH-lee EE-sheh feen YEH-rahk"]],
+"g":["Shoes on her","What you are wearing, and your hair too, is “on” you: orm, ort, air, oirre. Gorm is blue and also the green of grass, and dearg is bright red; for hair people say ruadh, and from there comes Rob Roy."]},
+
+{"w":[
+["head","KEE-own"],
+["hand","lahv"],
+["eye","sool"],
+["heart","KREE-yeh"],
+["ear","KLOO-ahs"],
+["mouth","BEE-ahl"]],
+"f":[
+["my heart","KHREE-yeh-sah"],
+["broken","BRISH-tyeh"],
+["bruised","BROOSH-tyeh"],
+["sorrow","VOO-laht"]],
+"p":[
+["My heart is broken and bruised.","hah moh KHREE-yeh-sah BRISH-tyeh BROOSH-tyeh"],
+["Great is my sorrow.","s mohr moh VOO-laht"],
+["Her hair is long.","hah ah fahlt FAH-tah"]],
+"g":["Real lines","The first two are from old songs: “The Boatman” and a widow's lullaby for her husband, Griogal, beheaded in 1570. You have them in “Poems”. Ceann is head and end: Kintyre is Cinn Tìre, land's end."]},
+
+{"w":[
+["ill/sick","cheen"],
+["sorry","DOO-likh"],
+["hospital","OS-pah-dahl"],
+["doctor","DOKH-ter"],
+["fear","EH-kahl"],
+["sleep","KAH-dahl"]],
+"f":[
+["on me","OH-rom"],
+["do not/than","nah"],
+["take","gahv"],
+["worry","drahg"]],
+"p":[
+["I am ill.","hah mee cheen"],
+["I am sorry.","hah mee DOO-likh"],
+["I am afraid.","hah EH-kahl OH-rom"],
+["Do not worry!","nah gahv drahg"]],
+"g":["Fear on top","Fear, hunger and thirst are “on me”: tha eagal orm. To tell someone not to, put na in front: na gabh dragh, do not take worry."]},
+
+{"w":[
+["shop","boo"],
+["school","skol"],
+["street","strahch"],
+["church","EH-klish"],
+["bus","boos"],
+["road","raht"]],
+"f":[
+["city (after a')","KHAH-hir"],
+["care/careful","AH-ryeh"],
+["on","er"],
+["slow","mowl"],
+["cheaper","nahs SOO-ryeh"]],
+"p":[
+["The city is big.","hah ah KHAH-hir mohr"],
+["Take care on the road!","AH-ryeh er ahn raht"],
+["The bus is slow.","hah ahm boos mowl"],
+["The bus is cheaper.","hah ahm boos nahs SOO-ryeh"]],
+"g":["Single-track roads","On the islands many roads have a single lane, with passing places, and you wave to whoever waits for you. Edinburgh is Dùn Èideann, and Glasgow, Glaschu."]},
+
+{"w":[
+["mountain","bayn"],
+["glen/valley","GLEE-own"],
+["loch/lake","lokh"],
+["river","AH-vin"],
+["tree","kroov"],
+["sea","moor"]],
+"f":[
+["listen","aysht"],
+["to","ree"],
+["of the mountains","nahm BEE-own"],
+["in the","sah"],
+["garden (changed)","GAH-rahg"]],
+"p":[
+["Listen to the wind of the mountains.","aysht ree goh nahm BEE-own"],
+["I am in the garden.","hah mee sah GAH-rahg"],
+["It is dry.","hah eh CHEE-rahm"]],
+"g":["Ben Nevis and Loch Ness","Beinn Nibheis, 1,345 metres, is the highest mountain in the British Isles. The full proverb says: listen to the wind of the mountains until the waters go down. In other words, patience."]},
+
+{"w":[
+["dog","koo"],
+["horse","ekh"],
+["cow","boh"],
+["sheep","KOO-rah"],
+["fish","EE-esk"],
+["bird","EE-ahn"]],
+"f":[
+["good","mah"],
+["for you/to you (good)","goot"],
+["eats (with not)","eekh"],
+["fill","hah"],
+["but","ahkh"],
+["eat (order)/eat","ih"]],
+"p":[
+["Fish is good for you.","hah EE-esk mah goot"],
+["None eats his fill but the dog.","khahn eekh ah hah ahkh ahn koo"],
+["Eat it!","ih eh"]],
+"g":["Cows with a fringe","The Highland cow, bò Ghàidhealach, has long horns and a fringe over its eyes that keeps off the rain and the midges. Scotland's national animal, though, is the unicorn."]},
+
+{"w":[
+["money","EH-ree-kit"],
+["price","preesh"],
+["bag","BAH-gah"],
+["book","LEE-or"],
+["dictionary","FAHKH-kler"],
+["new","oor"]],
+"f":[
+["price (changed)","freesh"],
+["this","shoh"],
+["old","shen"],
+["enough/plenty","goo lyohr"]],
+"p":[
+["What is the price?","yay ah freesh"],
+["How much is this?","yay nah hah shoh"],
+["The book is old.","hah ahn LEE-or shen"],
+["The dictionary is small.","hah ahm FAHKH-kler bek"],
+["I have enough.","hah goo lyohr AH-kahm"]],
+"g":["Galore","Gu leòr, enough and to spare, gave English galore. Slogan, a war cry, and trousers are Gaelic too. Scottish banks print their own notes."]},
+
+{"w":[
+["work","OH-bir"],
+["student","OO-lah-nahkh"],
+["teacher","TEE-cher"],
+["fisherman","EE-es-ker"],
+["read/reading","LAY-vahg"],
+["write/writing","SKREE-vahg"]],
+"f":[
+["in my","nahm"],
+["wrote","skreev"],
+["they","EE-aht"]],
+"p":[
+["I am working.","hah mee ek OH-bir"],
+["I am reading.","hah mee ah LAY-vahg"],
+["I am a student.","hah mee nahm OO-lah-nahkh"],
+["They wrote a book.","skreev EE-aht LEE-or"]],
+"g":["I am in my student","To say what you do you say tha mi nam oileanach, “I am in my student”. As odd as that, and as normal. A' and ag are the Gaelic “-ing”: a' leughadh, reading; ag obair, working."]},
+
+{"w":[
+["car","kahr"],
+["train","TREH-ah-nah"],
+["ticket","TIKH-kahch"],
+["boat","BAHKH-tah"],
+["way/path","SHLEE-yeh"],
+["plane","PLEH-ah-nah"]],
+"f":[
+["tickets","TIKH-kah-tahn"],
+["at them","AHKH-kah"],
+["man (calling him)","ir"],
+["boat (changed)","VAH-tah"],
+["leave/go","FAH-lahv"]],
+"p":[
+["Do you have a car?","ah vel kahr AH-kaht"],
+["They have no tickets.","khahn el TIKH-kah-tahn AHKH-kah"],
+["I have to go.","FAY-mee mee FAH-lahv"],
+["Boatman!","ir ah VAH-tah"]],
+"g":["Calling people","When you call someone, their name changes: fear, fhir; Seumas, a Sheumais, which English turned into Hamish; Màiri, a Mhàiri, which became Vari. Fh is silent: fhir is read “eer”."]},
+
+{"w":[
+["music","kyohl"],
+["song","OH-rahn"],
+["pipe/bagpipes","peep"],
+["fiddle","FEE-ahl"],
+["dance","DOWN-sah"],
+["ceilidh/party","KAY-lee"]],
+"f":[
+["possible","OO-rin"],
+["swim/swimming","snahv"],
+["for me (can)","goh"],
+["jump/jumping","laym"]],
+"p":[
+["I like music.","is tol lem kyohl"],
+["Can you swim?","ahn OO-rin goot snahv"],
+["I can jump.","s OO-rin goh laym"]],
+"g":["A visit","A cèilidh was a visit to the neighbours, with stories and songs by the fire, and today it is a dance with live music. The most serious pipe music, slow and long, is called pìobaireachd."]},
+
+{"w":[
+["year","BLEE-ah-nah"],
+["month","mees"],
+["week","SHAHKH-kin"],
+["winter","GEHW-rahg"],
+["summer","SOW-rahg"],
+["autumn","FOH-ahr"]],
+"f":[
+["Christmas","NOH-lik"],
+["merry","KHREE-yel"],
+["enjoy","myahl"],
+["your","doh"],
+["news","NAH-yahkhk"]],
+"p":[
+["Happy new year!","BLEE-ah-nah mah oor"],
+["Merry Christmas!","NOH-lik KHREE-yel"],
+["Congratulations (enjoy your news).","myahl doh NAH-yahkhk"]],
+"g":["Hogmanay","The great feast is New Year's Eve, Oidhche Challainn. It is lucky if the first to set foot in your house in the new year is a dark man with coal, bread and whisky. Christmas was not even a holiday until 1958."]},
+
+{"w":[
+["love","gohl"],
+["kiss","pohk"],
+["sweetheart","LEE-ah-nahn"],
+["woman/wife","ben"],
+["happy","TOH-likh-cheh"],
+["sad","BROH-nahkh"]],
+"f":[
+["on you","orsht"],
+["give","hor"],
+["will marry","pohs"],
+["not…?/that not","nahkh"]],
+"p":[
+["I love you.","hah gohl AH-kahm orsht"],
+["Give me a kiss.","hor pohk goh"],
+["Will you marry me?","ahm pohs oo mee"],
+["Are you not happy?","nahkh el oo TOH-likh-cheh"]],
+"g":["I have love on you","Tha gaol agam ort is, word for word, “there is love at me on you”. Terms of endearment: m' eudail, my treasure; a ghràidh, love."]},
+
+{"w":[
+["person","DOO-nyeh"],
+["people","DOO-nyeh"],
+["children","klown"],
+["friend","KAH-rich"],
+["man/one","fer"],
+["tall/high","ahrsht"]],
+"f":[
+["at (someone)","ek"],
+["Thomas","TOH-mahs"],
+["will meet","KOH-nyee-khee"],
+["where (joining)/where","fahr"],
+["meet","koh-nyikh"],
+["hills","krookhk"]],
+"p":[
+["The man is tall.","hah ahm fer ahrsht"],
+["Thomas has children.","hah klown ek TOH-mahs"],
+["People will meet where the hills do not meet.","KOH-nyee-khee nah DOO-nyeh fahr nahkh koh-nyikh nah krookhk"]],
+"g":["It's a small world","It is the same proverb as in Irish and Welsh: mountains do not move, but two people always end up meeting. You say it when you run into someone where you least expect it."]},
+
+{"w":[
+["word","FAHKH-kahl"],
+["truth","FEE-rin"],
+["wisdom","GLIKH-kahs"],
+["starting","TOH-shah-khahg"],
+["mouse","lookh"],
+["still/yet","HAH-hahst"]],
+"f":[
+["broken (changed)","VRISH-tyeh"],
+["coffin (changed)","KHISH-tyeh"],
+["thirds","TREE-ahn"],
+["beginning","CHOONSK-nah"],
+["knowledge","fis"],
+["in/at home","ahs-TY"]],
+"p":[
+["Broken Gaelic is better than Gaelic in the coffin.","is yahr GAH-lik VRISH-tyeh nah GAH-lik sah KHISH-tyeh"],
+["Beginning is two thirds.","is dah TREE-ahn CHOONSK-nah"],
+["The mouse knows the cat is not in.","hah fis ek ahn lookh nahkh el ahn kahkht ahs-TY"]],
+"g":["Better broken than dead","The first proverb is what learners are told: speak it, even badly. In Scotland some 130,000 people know some, and far fewer use it every day, mostly in the Hebrides."]},
+
+{"w":[
+["sword","KLAH-yev"],
+["tartan","BREKH-kahn"],
+["kilt","FAY-lahg"],
+["castle","KAHSH-tyahl"],
+["and","AH-goos"],
+["free","soor"]],
+"f":[
+["promised","yowl"],
+["that (yonder)","shoot"],
+["fine/splendid","REE-vahkh"],
+["played","khlooykh"],
+["Seumas","SHAY-mahs"],
+["with","leh"]],
+"p":[
+["Free Scotland!","soor AH-lah-pah"],
+["He promised that and a fine tartan.","yowl eh shoot AH-goos BREKH-kahn REE-vahkh"],
+["Seumas played with a sword.","khlooykh SHAY-mahs leh KLAH-yev"]],
+"g":["The kilt is banned","After the defeat at Culloden, in 1746, the Government banned the kilt and tartan for Highland men for thirty-six years. Claymore is claidheamh mòr, great sword. Fixed tartans for each clan are mostly from the 19th century."]},
+
+{"w":[
+["shore","KLAH-tahkh"],
+["wave","town"],
+["sail","shohl"],
+["fishing","EE-es-kahkh"],
+["seal","rohn"],
+["star","REE-ahl"]],
+"f":[
+["understand (order)/understand","twik"],
+["you (stressed, short)","oos"],
+["boat (after an)","CHEH-hahr"],
+["farewell (changed)","HOH-ree"],
+["safe/healthy","slahn"],
+["excuse","LESH-kyahl"]],
+"p":[
+["Understand the boat, and the boat will understand you.","twik oos ahn CHEH-hahr s TOOY-kee ahn CHEH-hahr oo"],
+["My farewell and health to you.","moh HOH-ree slahn lekht"],
+["Excuse me (take my excuse).","gahv moh LESH-kyahl"]],
+"g":["The seal woman","On the islands they say that seals, ròin, take off their skins on the beach and are people. If a man hides the skin, the seal woman stays with him, until she finds it and goes back to the sea."]},
+
+{"w":[
+["welcome","FAHL-chyeh"],
+["country (nation)/country","DOO-hikh"],
+["neighbour","NAH-bee"],
+["home","DAH-khee"],
+["guest","wee"],
+["health","SLAHN-chyeh"]],
+"f":[
+["before you","ROH-aht"],
+["go/off you go","HAH-lah"],
+["homewards","GAH-khee"],
+["life (changed)","VEH-hah"]],
+"p":[
+["Welcome (before you).","FAHL-chyeh ROH-aht"],
+["Go home.","HAH-lah GAH-khee"],
+["You are welcome (it is your life).","s eh doh VEH-hah"]],
+"g":["It is your life","You're welcome is 's e do bheatha, literally “it is your life”. Hospitality was the law: even an enemy was given a roof. That is why the massacre of Glencoe in 1692, when guests killed the MacDonalds, has never been forgotten."]},
+
+{"w":[
+["kind","LOH-ahkh"],
+["fast/quick","LOO-ah"],
+["difficult/hard","DOH-riv"],
+["easy","FOO-rahs-tah"],
+["important","KOO-droh-mahkh"],
+["great/excellent","SKOH-nyel"]],
+"f":[
+["terribly/awfully","OO-ah-vah-sahkh"],
+["try","FEE-ahkh"],
+["again","ah-REESHT"]],
+"p":[
+["This is difficult.","hah shoh DOH-riv"],
+["This is important.","hah shoh KOO-droh-mahkh"],
+["This is great!","hah shoh SKOH-nyel"],
+["You are awfully kind.","hah oo OO-ah-vah-sahkh LOH-ahkh"],
+["Try it again.","FEE-ahkh ah-REESHT eh"]],
+"g":["Terribly good","Uabhasach is terrible, and it works as “very”: uabhasach math, awfully good. You do not need another verb for things: tha seo doirbh, this is difficult."]},
+
+{"w":[
+["ever (the end of time)/forever","brahkh"],
+["freedom","SOOR-sah"],
+["hero","GAHSH-kyahkh"],
+["thistle","KLOO-ah-rahn"],
+["Gael","GAH-yahl"],
+["hope","DOH-khahs"]],
+"f":[
+["three (people)","tryoor"],
+["come","hik"],
+["without","goon"],
+["asking","EE-ah-ree"],
+["jealousy","EE-aht"]],
+"p":[
+["Three that come without asking: love, jealousy and fear.","tryoor ah hik goon EE-ah-ree gohl EE-aht is EH-kahl"],
+["It is a great day.","hah lah SKOH-nyel own"],
+["Cheerio!","mahr shin lekht"]],
+"g":["You have reached the end","Alba gu bràth, Scotland for ever. The thistle is its flower: they say a barefoot Viking trod on one at night, yelled and woke the camp. Now you can read the songs in “Poems”. Tìoraidh!"]}],
+
+"poemas":{"texto":"Two songs from the Highlands, explained word by word. Tap a line to see what it says.",
+"poemas":[
+{"d":"Around 1780",
+"c":"“The Boatman”. A girl from the Isle of Lewis, in love with a fisherman, composed it. They say they married in the end. Na hóro eile means nothing: it is for singing.",
+"v":[
+["Boatman, na hóro eile,","ir ah VAH-tah nah HOH-roh EH-leh",[["man","ir"],["boat","VAH-tah"]]],
+["my farewell and health to you wherever you go.","moh HOH-ree slahn lekht s gahkh ahch ahn chaykh oo",[["farewell","HOH-ree"],["safe","slahn"],["every","gahkh"],["place","ahch"]]],
+["Often I look from the highest hill","s treekhk mee SHEL-tin on khrokhk ahs AHRSH-cheh",[["often","treekhk"],["looking","SHEL-tin"],["hill","khrokhk"],["highest","AHRSH-cheh"]]],
+["to see if I can see the boatman.","YEE-ahkh ahm fahkhk mee fer ah VAH-tah",[["see","fahkhk"],["man","fer"]]],
+["Will you come today, or will you come tomorrow?","ahn chik oo nyoo noh n chik oo MAH-rahkh",[["will come","chik"],["today","nyoo"],["tomorrow","MAH-rahkh"]]],
+["And if you do not come at all, how wretched I am.","s moor chik oo EE-chir goor TROO-ahg ah hah mee",[["if not","moor"],["wretched","TROO-ahg"]]],
+["My heart is broken and bruised,","hah moh KHREE-yeh-sah BRISH-tyeh BROOSH-tyeh",[["heart",""],["broken","BRISH-tyeh"],["bruised","BROOSH-tyeh"]]],
+["often the tears run from my eyes.","s treekhk nah chyohr ah rwih om HOO-lahn",[["tears","chyohr"],["running","rwih"],["eyes","HOO-lahn"]]]],
+"q":[
+["Where does she look from?","A hill","The boat","The church"],
+["Who is she waiting for?","The boatman","Her father","A soldier"],
+["How is her heart?","Broken","Happy","Cold"]]},
+
+{"a":"Traditional",
+"d":"Around 1570",
+"c":"A lullaby and a lament at once. Mòr Chaimbeul sings it to her son: his father, Griogal MacGregor, was beheaded on the orders of her own family.",
+"v":[
+["And though I have no apples,","s get hah mee goon OO-lahn AH-kahm",[["though","get"],["without","goon"],["apples","OO-lahn"]]],
+["and the others have them all,","s OO-lahn ool ek kahkh",[["all","ool"],["the others","kahkh"]]],
+["my apple is fragrant and fair,","s own hah m OO-ahl KOO-ree green",[["apple","OO-ahl"],["fragrant","KOO-ree"],["fair","green"]]],
+["and the back of his head is on the ground.","s kool ah kheen ree lahr",[["back of his head","kool ah kheen"],["ground","lahr"]]],
+["When the young women of the village","NOO-er ah vis MRAH-hahn ohk ah VAH-leh",[["when","NOO-er"],["women","MRAH-hahn"],["village","VAH-leh"]]],
+["sleep their quiet sleep tonight,","nokhk nahn KAH-dahl shayv",[["tonight","nokhk"],["sleep","KAH-dahl"],["quiet","shayv"]]],
+["I shall be at the edge of your gravestone","s own vis mish er BROO-ekh doh LIKH-keh",[["edge","BROO-ekh"],["gravestone","LIKH-keh"]]],
+["beating my two hands.","ah BOO-ah-lahg moh gah lighv",[["beating","BOO-ah-lahg"],["two","gah"],["hands","lighv"]]]],
+"q":[
+["Who is singing?","The widow","The son","A piper"],
+["Who is “her apple”?","Griogal, her husband","Her son","The village"],
+["Where will she spend the night?","By the grave","In bed","On the boat"]]}]},
+
+"info":{
+"familia": [
+"Indo-European",
+"Celtic",
+"Insular Celtic",
+"Goidelic"
+],
+"hablantes": "About 60,000 to 70,000",
+"detalle": "In the 2022 census some 130,000 people said they knew some, and nearly half of them that they spoke it. It is heard most in the Outer Hebrides. It should not be confused with Scots, which is a sister of English.",
+"historia": [
+"It was brought from Ireland by the Scots, who founded the kingdom of Dál Riata around the 5th century. In the Middle Ages it was spoken in almost all of Scotland, and at court until the 11th century.",
+"After the Jacobite defeat at Culloden, in 1746, the clans were disarmed and the kilt was banned. Over the next hundred years landowners drove thousands of families from their homes to make room for sheep: these are the Highland Clearances, and many ended up in Canada.",
+"There have been schools teaching in Gaelic since 1985, and a television channel, BBC Alba, since 2008. In 2005 a law created the body that promotes it, Bòrd na Gàidhlig."
+],
+"fuentes": [
+[
+"Wikipedia: Scottish Gaelic",
+"https://en.wikipedia.org/wiki/Scottish_Gaelic"
+],
+[
+"Wikipedia: Highland Clearances",
+"https://en.wikipedia.org/wiki/Highland_Clearances"
+]
+]
+},
+
+"arte":"A stone castle on an islet in a loch, joined by a bridge, among Highland mountains. In front, a long-haired cow, thistles, a claymore and a tartan rug",
+
+"creditos":"# Sources of the Scottish Gaelic course\n\nVariety: common Scottish Gaelic, in today's spelling.\n\nSentences: none of them is made up.\n\n- [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). We cannot tell whether all its authors are native speakers.\n- The [Wikivoyage](https://en.wikivoyage.org/wiki/Scottish_Gaelic_phrasebook) phrasebook and proverbs from [Wikiquote](https://en.wikiquote.org/wiki/Scottish_Gaelic_proverbs), CC BY-SA.\n- Lines from the course's songs.\n\nWords: chosen from memory. They have not been checked one by one against a dictionary; many of them also appear in the sentences.\n\nSongs, traditional, read in Wikipedia: [Fear a' Bhàta](https://en.wikipedia.org/wiki/Fear_a%27_Bh%C3%A0ta) and [Griogal Cridhe](https://en.wikipedia.org/wiki/Griogal_Cridhe). There are many versions; the spelling is today's, and they are not complete.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them. The pronunciation was adapted from the Spanish version of the course. It is only approximate.\n\nFlag: the flag of Scotland, drawn for the app. Cover and border: drawn for the app. The tartan is made up: it belongs to no clan.\n\n## Halò\n- Madainn mhath. — Good morning. ([Tatoeba 8109644](https://tatoeba.org/en/sentences/show/8109644), SteCymru14)\n- Feasgar math! — Good afternoon! ([Tatoeba 4223915](https://tatoeba.org/en/sentences/show/4223915), User66640)\n- Oidhche mhath. — Good night. ([Tatoeba 877952](https://tatoeba.org/en/sentences/show/877952), Cainntear)\n- Tapadh leat! — Thank you! ([Tatoeba 1516051](https://tatoeba.org/en/sentences/show/1516051), Cainntear)\n\n## Ciamar a tha thu?\n- Ciamar a tha thu? — How are you? ([Tatoeba 877976](https://tatoeba.org/en/sentences/show/877976), Cainntear)\n- Tha mi gu math! — I am well! ([Tatoeba 4207027](https://tatoeba.org/en/sentences/show/4207027), User66640)\n- Tha mi glè sgìth. — I am very tired. ([Tatoeba 3094967](https://tatoeba.org/en/sentences/show/3094967), anonymous)\n- A bheil thu sgìth? — Are you tired? ([Tatoeba 9256354](https://tatoeba.org/en/sentences/show/9256354), megamanenm)\n- Chan eil mi sgìth. — I am not tired. ([Tatoeba 9256313](https://tatoeba.org/en/sentences/show/9256313), megamanenm)\n\n## Is mise\n- Is mise Jack. — I am Jack. ([Tatoeba 4223922](https://tatoeba.org/en/sentences/show/4223922), User66640)\n- Cò thusa? — Who are you? ([Tatoeba 773369](https://tatoeba.org/en/sentences/show/773369), marloncori)\n- Dè a tha sin? — What is that? ([Tatoeba 770001](https://tatoeba.org/en/sentences/show/770001), marloncori)\n\n## Gàidhlig\n- Tha beagan Gàidhlig agam. — I have a little Gaelic. ([Tatoeba 847768](https://tatoeba.org/en/sentences/show/847768), marloncori)\n- A bheil Beurla agad? — Do you speak English? ([Tatoeba 879062](https://tatoeba.org/en/sentences/show/879062), Cainntear)\n- Tuigidh mi sin! — I understand that! ([Tatoeba 4195586](https://tatoeba.org/en/sentences/show/4195586), User66640)\n- Is toigh leam cànanan! — I like languages! ([Tatoeba 894450](https://tatoeba.org/en/sentences/show/894450), marloncori)\n\n## Càite?\n- Càite bheil a' Chòrn? — Where is Cornwall? ([Tatoeba 3254452](https://tatoeba.org/en/sentences/show/3254452), biber)\n- Sin taigh Thòmais. — That is Thomas's house. ([Tatoeba 5884631](https://tatoeba.org/en/sentences/show/5884631), Catriona)\n- Tha an taigh mòr. — The house is big. ([Tatoeba 2987680](https://tatoeba.org/en/sentences/show/2987680), opalandwoof)\n\n## Teaghlach\n- Am mac mar an t-athair. — The son, like the father. (proverb)\n- A' nighean mar a màthair. — The daughter, like her mother. (proverb)\n- Tha mo phiuthar ainmeil. — My sister is famous. ([Tatoeba 885830](https://tatoeba.org/en/sentences/show/885830), Cainntear)\n\n## An taigh\n- Dùin an doras sin. — Close that door. ([Tatoeba 3476011](https://tatoeba.org/en/sentences/show/3476011), Catriona)\n- Tha an teine teth. — The fire is hot. ([Tatoeba 2843283](https://tatoeba.org/en/sentences/show/2843283), opalandwoof)\n- Tha an seòmar dorcha. — The room is dark. ([Tatoeba 3282535](https://tatoeba.org/en/sentences/show/3282535), biber)\n- Tha an taigh blàth. — The house is warm. ([Tatoeba 3282563](https://tatoeba.org/en/sentences/show/3282563), biber)\n- Tha taigh beag againn. — We have a small house. ([Tatoeba 3807648](https://tatoeba.org/en/sentences/show/3807648), Catriona)\n\n## Biadh\n- Feumaidh mi uisge. — I need water. ([Tatoeba 10113591](https://tatoeba.org/en/sentences/show/10113591), EricYarnell)\n- An toil leat càise? — Do you like cheese? ([Tatoeba 8109607](https://tatoeba.org/en/sentences/show/8109607), SteCymru14)\n- Cha toigh leam càise. — I do not like cheese. ([Tatoeba 3282735](https://tatoeba.org/en/sentences/show/3282735), biber)\n- 'S toigh leam ithe. — I like eating. ([Tatoeba 3456316](https://tatoeba.org/en/sentences/show/3456316), Catriona)\n- Tha mi ag ithe. — I am eating. ([Tatoeba 3077667](https://tatoeba.org/en/sentences/show/3077667), Catriona)\n\n## Deoch\n- 'S fheàrr leam cofaidh. — I prefer coffee. ([Tatoeba 3838421](https://tatoeba.org/en/sentences/show/3838421), Catriona)\n- Tha mi ag òl. — I am drinking. ([Tatoeba 3077685](https://tatoeba.org/en/sentences/show/3077685), Catriona)\n- Chan òl mise càil. — I do not drink anything. ([Tatoeba 5768332](https://tatoeba.org/en/sentences/show/5768332), Catriona)\n\n## Aon, dhà, trì\n- Tha dà chat agam. — I have two cats. ([Tatoeba 3081383](https://tatoeba.org/en/sentences/show/3081383), Catriona)\n- Tha cat geal aice. — She has a white cat. ([Tatoeba 1515504](https://tatoeba.org/en/sentences/show/1515504), Cainntear)\n- Fuirich mionaid. — Wait a minute. ([Tatoeba 5918997](https://tatoeba.org/en/sentences/show/5918997), Catriona)\n\n## Gu fichead\n- A ceithir deug. — Fourteen. (Wikivoyage)\n- A seachd deug. — Seventeen. (Wikivoyage)\n- Tha fichead pàisde aice. — She has twenty children. ([Tatoeba 3338365](https://tatoeba.org/en/sentences/show/3338365), biber)\n\n## An t-sìde\n- Tha e fuar. — It is cold. ([Tatoeba 1515925](https://tatoeba.org/en/sentences/show/1515925), Cainntear)\n- 'S toil leam sneachd. — I like snow. ([Tatoeba 2890669](https://tatoeba.org/en/sentences/show/2890669), jeltzz)\n- Tha droch shìde ann. — The weather is bad. ([Tatoeba 4189004](https://tatoeba.org/en/sentences/show/4189004), User66640)\n- Tha latha brèagha ann. — It is a lovely day. ([Tatoeba 8692640](https://tatoeba.org/en/sentences/show/8692640), canan)\n\n## An-diugh\n- Abair latha. — What a day! ([Tatoeba 5745714](https://tatoeba.org/en/sentences/show/5745714), Catriona)\n- Bha latha math ann. — It was a good day. ([Tatoeba 4234246](https://tatoeba.org/en/sentences/show/4234246), User66640)\n- Chaochail e an-dè. — He died yesterday. ([Tatoeba 877993](https://tatoeba.org/en/sentences/show/877993), Cainntear)\n- An tig thu nochd? — Will you come tonight? (line from the songs. Original: «An tig thu nochd na 'm bi mo dhùil riut»)\n\n## Dathan\n- Tha falt fada oirre. — She has long hair. ([Tatoeba 1527883](https://tatoeba.org/en/sentences/show/1527883), Cainntear)\n- Bha brògan geala oirre. — She was wearing white shoes. ([Tatoeba 770500](https://tatoeba.org/en/sentences/show/770500), marloncori)\n- Òlaidh ise fìon dearg. — She will drink red wine. ([Tatoeba 5768335](https://tatoeba.org/en/sentences/show/5768335), Catriona)\n\n## Bodhaig\n- Tha mo chridhe-sa briste brùite. — My heart is broken and bruised. (line from the songs)\n- 'S mòr mo mhulad. — Great is my sorrow. (line from the songs. Original: «'S mór mo mhulad, 's mór»)\n- Tha a falt fada. — Her hair is long. ([Tatoeba 1516396](https://tatoeba.org/en/sentences/show/1516396), Cainntear)\n\n## Tinn\n- Tha mi tinn. — I am ill. ([Tatoeba 770454](https://tatoeba.org/en/sentences/show/770454), marloncori)\n- Tha mi duilich. — I am sorry. ([Tatoeba 1516324](https://tatoeba.org/en/sentences/show/1516324), Cainntear)\n- Tha eagal orm. — I am afraid. ([Tatoeba 2714646](https://tatoeba.org/en/sentences/show/2714646), opalandwoof)\n- Na gabh dragh! — Do not worry! ([Tatoeba 1516595](https://tatoeba.org/en/sentences/show/1516595), Cainntear)\n\n## Am baile\n- Tha a' chathair mòr. — The city is big. ([Tatoeba 3282561](https://tatoeba.org/en/sentences/show/3282561), biber)\n- Aire air an rathad! — Take care on the road! ([Tatoeba 3577547](https://tatoeba.org/en/sentences/show/3577547), emigonza)\n- Tha am bus mall. — The bus is slow. ([Tatoeba 3282577](https://tatoeba.org/en/sentences/show/3282577), biber)\n- Tha am bus nas saoire. — The bus is cheaper. ([Tatoeba 14098981](https://tatoeba.org/en/sentences/show/14098981), Lily_at_School)\n\n## Beanntan is glinn\n- Èist ri gaoth nam beann. — Listen to the wind of the mountains. (proverb. Original: «Èist ri gaoth nam beann gus an traogh na h-uisgeachan.»)\n- Tha mi sa ghàrradh. — I am in the garden. ([Tatoeba 4192184](https://tatoeba.org/en/sentences/show/4192184), User66640)\n- Tha e tioram. — It is dry. ([Tatoeba 8692612](https://tatoeba.org/en/sentences/show/8692612), canan)\n\n## Beathaichean\n- Tha iasg math dhut. — Fish is good for you. ([Tatoeba 4224776](https://tatoeba.org/en/sentences/show/4224776), User66640)\n- Chan ìth a shàth ach an cù. — None eats his fill but the dog. (proverb)\n- Ith e! — Eat it! ([Tatoeba 1516055](https://tatoeba.org/en/sentences/show/1516055), Cainntear)\n\n## Bùthan\n- Dè a' phrìs? — What is the price? ([Tatoeba 5745602](https://tatoeba.org/en/sentences/show/5745602), Catriona)\n- Dè na tha seo? — How much is this? ([Tatoeba 5745606](https://tatoeba.org/en/sentences/show/5745606), Catriona)\n- Tha an leabhar sean. — The book is old. ([Tatoeba 3282581](https://tatoeba.org/en/sentences/show/3282581), biber)\n- Tha am faclair beag. — The dictionary is small. ([Tatoeba 3092449](https://tatoeba.org/en/sentences/show/3092449), anonymous)\n- Tha gu leòr agam. — I have enough. ([Tatoeba 5751663](https://tatoeba.org/en/sentences/show/5751663), Catriona)\n\n## Obair\n- Tha mi ag obair. — I am working. ([Tatoeba 3077661](https://tatoeba.org/en/sentences/show/3077661), Catriona)\n- Tha mi a' leughadh. — I am reading. ([Tatoeba 9256381](https://tatoeba.org/en/sentences/show/9256381), megamanenm)\n- Tha mi nam oileanach. — I am a student. ([Tatoeba 5883886](https://tatoeba.org/en/sentences/show/5883886), Catriona)\n- Sgrìobh iad leabhar. — They wrote a book. ([Tatoeba 12226453](https://tatoeba.org/en/sentences/show/12226453), anonymous)\n\n## Siubhal\n- A bheil càr agad? — Do you have a car? ([Tatoeba 8760070](https://tatoeba.org/en/sentences/show/8760070), anonymous)\n- Chan eil ticeadan aca. — They have no tickets. ([Tatoeba 9295533](https://tatoeba.org/en/sentences/show/9295533), megamanenm)\n- Feumaidh mi falbh. — I have to go. ([Tatoeba 5751727](https://tatoeba.org/en/sentences/show/5751727), Catriona)\n- Fhir a' bhàta! — Boatman! (line from the songs. Original: «Fhir a' bhàta, na hóro eile»)\n\n## Ceòl\n- Is toil leam ceòl. — I like music. ([Tatoeba 8692598](https://tatoeba.org/en/sentences/show/8692598), canan)\n- An urrainn dhut snàmh? — Can you swim? ([Tatoeba 4224134](https://tatoeba.org/en/sentences/show/4224134), User66640)\n- 'S urrainn dhomh leum. — I can jump. ([Tatoeba 4001445](https://tatoeba.org/en/sentences/show/4001445), turklehceleri)\n\n## A' bhliadhna\n- Bliadhna math ùr! — Happy new year! ([Tatoeba 5751042](https://tatoeba.org/en/sentences/show/5751042), Cainntear)\n- Nollaig Chridheil! — Merry Christmas! ([Tatoeba 5751041](https://tatoeba.org/en/sentences/show/5751041), Cainntear)\n- Meal do naidheachd. — Congratulations (enjoy your news). ([Tatoeba 5881851](https://tatoeba.org/en/sentences/show/5881851), Catriona)\n\n## Gaol\n- Tha gaol agam ort. — I love you. ([Tatoeba 773096](https://tatoeba.org/en/sentences/show/773096), marloncori)\n- Thoir pòg dhomh. — Give me a kiss. ([Tatoeba 5749922](https://tatoeba.org/en/sentences/show/5749922), Catriona)\n- Am pòs thu mi? — Will you marry me? ([Tatoeba 14104349](https://tatoeba.org/en/sentences/show/14104349), Lily_at_School)\n- Nach eil thu toilichte? — Are you not happy? ([Tatoeba 3095097](https://tatoeba.org/en/sentences/show/3095097), Catriona)\n\n## Daoine\n- Tha am fear àrd. — The man is tall. ([Tatoeba 2989016](https://tatoeba.org/en/sentences/show/2989016), opalandwoof)\n- Tha clann aig Tòmas. — Thomas has children. ([Tatoeba 5883810](https://tatoeba.org/en/sentences/show/5883810), Catriona)\n- Coinnichidh na daoine far nach coinnich na cnuic. — People will meet where the hills do not meet. (proverb)\n\n## Seanfhacail\n- Is fheàrr Gàidhlig bhriste na Gàidhlig sa chiste. — Broken Gaelic is better than Gaelic in the coffin. (proverb)\n- Is dà thrian tionnsgnadh. — Beginning is two thirds. (proverb)\n- Tha fios aig an luch nach eil an cat a-staigh. — The mouse knows the cat is not in. (proverb. Original: «Tha fios aig an luch nach 'eil an cat a's tigh.»)\n\n## A' Ghàidhealtachd\n- Saor Alba! — Free Scotland! ([Tatoeba 12278783](https://tatoeba.org/en/sentences/show/12278783), anonymous)\n- Gheall e siud agus breacan rìomhach. — He promised that and a fine tartan. (line from the songs)\n- Chluich Seumas le claidheamh. — Seumas played with a sword. ([Tatoeba 9256446](https://tatoeba.org/en/sentences/show/9256446), megamanenm)\n\n## Am muir\n- Tuig thus' an t-eathar, 's tuigidh an t-eathar thu. — Understand the boat, and the boat will understand you. (proverb)\n- Mo shoraidh slàn leat. — My farewell and health to you. (line from the songs. Original: «Mo shoraidh slàn leat 's gach àit' an téid thu»)\n- Gabh mo leisgeul. — Excuse me (take my excuse). ([Tatoeba 1959799](https://tatoeba.org/en/sentences/show/1959799), SteCymru14)\n\n## Fàilte\n- Fàilte romhad. — Welcome (before you). ([Tatoeba 5751815](https://tatoeba.org/en/sentences/show/5751815), Catriona. Original: «Fàilte romhad chun dùthaich.»)\n- Thalla dhachaigh. — Go home. ([Tatoeba 5919010](https://tatoeba.org/en/sentences/show/5919010), Catriona)\n- 'S e do bheatha. — You are welcome (it is your life). ([Tatoeba 4189365](https://tatoeba.org/en/sentences/show/4189365), User66640)\n\n## Math dha-rìribh\n- Tha seo doirbh. — This is difficult. ([Tatoeba 1535616](https://tatoeba.org/en/sentences/show/1535616), Cainntear)\n- Tha seo cudromach. — This is important. ([Tatoeba 4192650](https://tatoeba.org/en/sentences/show/4192650), User66640)\n- Tha seo sgoinneil! — This is great! ([Tatoeba 4192638](https://tatoeba.org/en/sentences/show/4192638), User66640)\n- Tha thu uabhasach laghach. — You are awfully kind. ([Tatoeba 4209750](https://tatoeba.org/en/sentences/show/4209750), User66640)\n- Feuch a-rithist e. — Try it again. ([Tatoeba 1525324](https://tatoeba.org/en/sentences/show/1525324), Cainntear)\n\n## Alba gu bràth\n- Triùir a thig gun iarraidh: gaol, eud is eagal. — Three that come without asking: love, jealousy and fear. (proverb. Original: «Triùir a thig gun iarraidh – gaol, eud is eagal.»)\n- Tha latha sgoinneil ann. — It is a great day. ([Tatoeba 8692652](https://tatoeba.org/en/sentences/show/8692652), canan. Original: «Tha latha sgoineill ann.»)\n- Mar sin leat! — Cheerio! ([Tatoeba 773228](https://tatoeba.org/en/sentences/show/773228), marloncori)\n"}

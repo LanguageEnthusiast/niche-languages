@@ -1,0 +1,711 @@
+{"niveles":[
+["First steps","Say hello, ask questions, the family, the house, eating and drinking a toast, counting and the weather."],
+["From the farmhouse to the square","Days, trips, school, work and music, Mari and the lamias, and Basque sport."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello","ky-soh"],
+["goodbye","ah-goor"],
+["thank you/thanks","es-keh-rreek ahs-koh","Word for word, a lot of thanks."],
+["yes","by"],
+["no/not","es"],
+["well/fine","on-doh"]],
+"f":[
+["I am (somewhere, somehow)","nah-goh"],
+["world","moon-dwah"],
+["clear/of course","ahr-gee"]],
+"p":[
+["Hello, world!","ky-soh moon-dwah"],
+["I am well (well I am)","on-doh nah-goh"],
+["Yes, of course","by ahr-gee"]],
+"g":["A language with no family","Basque was spoken here before Latin and the languages of nearly all of Europe arrived, and it has no known living relative. Tx is the ch in church; x, the sh in show; z and s sound like s; tz and ts, like ts in cats; g is always hard, as in get; and h is silent. There is no v or c. The verb usually goes at the end: ondo nago, “well I am”. The guide under each word puts the stressed syllable in capitals, but Basque stress is light."]},
+
+{"n":"Greetings",
+"w":[
+["good morning","eh-goon on","Word for word, “day good”."],
+["good afternoon","ah-rrah-tsahl-deh on"],
+["good night","gah-bon"],
+["see you later","geh-roh ahr-teh"],
+["please","meh-seh-des"],
+["sorry/pardon","bahr-kah-too"]],
+"f":[
+["how are things","ser moh-doos"],
+["once more","bes-teh bayn"]],
+"p":[
+["Hello! Good morning!","ky-soh eh-goon on"],
+["Good night, how are things?","gah-bon ser moh-doos"],
+["Once more, please","bes-teh bayn meh-seh-des"]],
+"g":["The adjective goes after","Egun is day and on, good: egun on, “day good”. In Basque the adjective always goes after the noun. Gabon is also Christmas Eve, and Gabonak, Christmas."]},
+
+{"n":"Questions",
+"w":[
+["who","nor"],
+["what","ser"],
+["where","non"],
+["when","noys"],
+["how","noh-lah"],
+["why","ser-gah-teek"]],
+"f":[
+["is","dah"],
+["that one over there/he","oo-rah"],
+["you are (somewhere, somehow)","sow-deh"],
+["but","by-nah"],
+["new","beh-rree"]],
+"p":[
+["Who is that one over there?","nor dah oo-rah"],
+["Where are you?","non sow-deh"],
+["But why?","by-nah ser-gah-teek"],
+["What's new?","ser beh-rree"]],
+"g":["N for people and places","Look at the n: nor, who; non, where; noiz, when; nola, how; nora, where to. There are no separate words for he and she: Basque has no gender at all, neither masculine nor feminine."]},
+
+{"n":"I, you, she",
+"w":[
+["I","nee"],
+["you","soo"],
+["he/she","beh-rah"],
+["we","goo"],
+["you (plural)/you all","swek"],
+["they","ah-yek"]],
+"f":[
+["I am (by nature)","nighs"],
+["and","eh-tah"],
+["friends","lah-goo-nahk"],
+["are","dee-rah"],
+["American","ah-meh-ree-kah-rrah"]],
+"p":[
+["It is me (I am)","nee nighs"],
+["I am fine. And you?","nee on-doh eh-tah soo"],
+["They are friends","ah-yek lah-goo-nahk dee-rah"],
+["She is American","beh-rah ah-meh-ree-kah-rrah dah"]],
+"g":["To be","The verb to be, izan: ni naiz, zu zara, bera da, gu gara, zuek zarete, haiek dira. Zu used to be the respectful form. The you of close friends is hi, and it has verbs of its own."]},
+
+{"n":"How you are",
+"w":[
+["happy/pleased","poh-seek"],
+["tired","neh-kah-too-tah"],
+["sad","trees-teh"],
+["ill/sick","gy-soh-reek"],
+["alone","bah-kah-rreek"],
+["hungry/hunger","goh-seh"]],
+"f":[
+["very","oh-soh"]],
+"p":[
+["I am very tired","oh-soh neh-kah-too-tah nah-goh"],
+["I am sad","trees-teh nah-goh"],
+["Are you ill?","gy-soh-reek sow-deh"],
+["I am not hungry","es nighs goh-seh"]],
+"g":["Two ways of being","There are two verbs for to be. Izan, for what you are: naiz, I am. Egon, for how or where you are: nago, I am; zaude, you are; dago, he or she is. Hunger, though, goes with the first: gose naiz, “I am hunger”."]},
+
+{"n":"Basque",
+"w":[
+["name","ee-seh-nah"],
+["language","ees-koon-tsah"],
+["Basque (the language)","ehws-kah-rah"],
+["friend","lah-goo-nah"],
+["word","ee-tsah"],
+["learn/to learn","ee-kah-see"]],
+"f":[
+["you have","doo-soo"],
+["I love","my-teh doot"],
+["my","nee-reh"],
+["learning","ee-kahs-ten ah-ree"]],
+"p":[
+["What is your name? (how do you have the name?)","noh-lah doo-soo ee-seh-nah"],
+["I love Basque","ehws-kah-rah my-teh doot"],
+["He is my friend","beh-rah nee-reh lah-goo-nah dah"],
+["I am learning Basque","ehws-kah-rah ee-kahs-ten ah-ree nighs"]],
+"g":["The final -a","Lagun is friend, and laguna, “the friend”: the article is that -a stuck on the end, and in the plural, -ak: lagunak, the friends. The Basques call themselves euskaldunak, “those who have Basque”."]},
+
+{"n":"The family",
+"w":[
+["father","eye-tah"],
+["mother","ah-mah"],
+["brother (of a boy)","ah-nah-yah","A girl's brother is neba."],
+["sister (of a boy)","ah-rreh-bah","A girl's sister is ahizpa."],
+["son","seh-meh-ah"],
+["daughter","ah-lah-bah"]],
+"f":[
+["is (somewhere, somehow)","dah-goh"],
+["your","soo-reh"],
+["a/one","baht"],
+["I have","doot"],
+["his/her","beh-reh"],
+["seen/see","ee-koo-see"]],
+"p":[
+["Where is your brother?","non dah-goh soo-reh ah-nah-yah"],
+["I have a daughter (daughter one I have)","ah-lah-bah baht doot"],
+["Good night, mother","gah-bon ah-mah"],
+["I have seen his father","beh-reh eye-tah ee-koo-see doot"]],
+"g":["Whose brother?","There are four words for brother and sister, depending on who is speaking: a boy's brother is anaia, and a girl's, neba; a boy's sister is arreba, and a girl's, ahizpa."]},
+
+{"n":"People",
+"w":[
+["man","gee-soh-nah"],
+["woman","eh-mah-koo-meh-ah"],
+["child","oo-meh-ah"],
+["people","yen-deh-ah"],
+["girl","nes-kah"],
+["boy","moo-tee-lah"]],
+"f":[
+["old","SAH-rrah"],
+["pretty","poh-lee-tah"],
+["you are (by nature)","sah-rah"],
+["beautiful","eh-deh-rrah"]],
+"p":[
+["The man is old","gee-soh-nah SAH-rrah dah"],
+["The boy is alone","moo-tee-lah bah-kah-rreek dah-goh"],
+["You are a very pretty girl","nes-kah oh-soh poh-lee-tah sah-rah"],
+["Hello, beautiful girl!","ky-soh nes-kah eh-deh-rrah"]],
+"g":["Back to front","Neska oso polita zara: “girl very pretty you are”. First what you are saying, and the verb at the end. With a little practice, your ear gets used to it."]},
+
+{"n":"The house",
+"w":[
+["house/home","eh-cheh-ah"],
+["door","ah-teh-ah"],
+["window","leh-yoh-ah"],
+["table","MAH-yah"],
+["bed","oh-eh-ah"],
+["key","geel-tsah"]],
+"f":[
+["empty","oo-tseek"],
+["open","ee-reh-kee-tah"],
+["close","ee-chee"],
+["on the table","my gy-neh-ahn"]],
+"p":[
+["The house is empty","eh-cheh-ah oo-tseek dah-goh"],
+["The window is open","leh-yoh-ah ee-reh-kee-tah dah-goh"],
+["Close the door","ee-chee ah-teh-ah"],
+["The key is on the table","geel-tsah my gy-neh-ahn dah-goh"]],
+"g":["Etxe, in surnames","Etxea is in many surnames: Etxeberria, “the new house”, which gave Echeverría and also Xavier, Javier. In the Basque world the house gave the family its name, and not the other way round."]},
+
+{"n":"Eating",
+"w":[
+["bread","oh-gyah"],
+["water","oo-rah"],
+["milk","es-neh-ah"],
+["apple","sah-gah-rrah"],
+["cheese","gahs-tah"],
+["eat/to eat","yahn"]],
+"f":[
+["I (who does something)","neek"],
+["I want","ny doot"],
+["I drink","eh-dah-ten doot"],
+["eating","yah-ten"]],
+"p":[
+["I want water","neek oo-rah ny doot"],
+["I want to eat","yahn ny doot"],
+["I drink milk","es-neh-ah eh-dah-ten doot"],
+["I am eating an apple","sah-gah-rrah yah-ten ah-ree nighs"]],
+"g":["Ni and nik","This is the most famous thing in Basque grammar. The one who does something to something else wears a -k: nik ura nahi dut, I want water. But if you just are or go, there is no -k: ni naiz, I am. It is called the ergative."]},
+
+{"n":"Drinking and toasting",
+"w":[
+["wine","ahr-doh-ah"],
+["cider","sah-gahr-doh-ah"],
+["beer","gah-rah-gahr-doh-ah"],
+["fish","ah-rry-nah"],
+["meat","ah-rah-gyah"],
+["bar/tavern","tah-ber-nah"]],
+"f":[
+["two","bee"],
+["beer (without “the”)","gah-rah-gahr-doh"],
+["enjoy your meal","on eh-geen"],
+["the writer (who does something)","ee-dah-sleh-ahk"],
+["has drunk","eh-dahn doo"]],
+"p":[
+["Two beers, please","bee gah-rah-gahr-doh meh-seh-des"],
+["Enjoy your meal!","on eh-geen"],
+["The writer has drunk wine","ee-dah-sleh-ahk ahr-doh-ah eh-dahn doo"]],
+"g":["Sagardo, apple wine","Sagar is apple and ardo, wine: sagardo, cider. From January to April it is drunk in the sagardotegi, the cider house, straight from the barrel, when someone shouts “txotx!”."]},
+
+{"n":"Animals",
+"w":[
+["dog","chah-koo-rrah"],
+["cat","kah-twah"],
+["cow","beh-yah"],
+["sheep","ahr-dyah"],
+["horse","sahl-dyah"],
+["bird","choh-ryah"]],
+"f":[
+["in the sky","seh-rwahn"],
+["under the bed","oh-eh ahs-pyahn"],
+["cat (without “the”)","kah-too"],
+["I have (several)","dee-toot"]],
+"p":[
+["The bird is in the sky","choh-ryah seh-rwahn dah-goh"],
+["Where is your dog?","non dah-goh soo-reh chah-koo-rrah"],
+["The cat is under the bed","kah-twah oh-eh ahs-pyahn dah-goh"],
+["I have two cats","bee kah-too dee-toot"]],
+"g":["Dut and ditut","The verb also says how many things there are: katu bat dut, I have one cat; bi katu ditut, I have two cats. With numbers the noun needs no plural: bi katu, “two cat”."]},
+
+{"n":"Counting",
+"w":[
+["three","ee-roo"],
+["four","low"],
+["five","bost"],
+["six","say"],
+["seven","sahs-pee"],
+["how much/how many","sen-baht"]],
+"f":[
+["is worth/costs","bah-lyoh doo"],
+["you (who do something)","sook"],
+["you have (several)","dee-too-soo"]],
+"p":[
+["One, two, three, four, five","baht bee ee-roo low bost"],
+["How much is it?","sen-baht bah-lyoh doo"],
+["You have three cats","sook ee-roo kah-too dee-too-soo"]],
+"g":["Bost, high five","Bost is five, and “eman bostekoa”, give me the five, is to shake hands. To greet or cheer someone on you hear “aupa!” a lot."]},
+
+{"n":"Counting more",
+"w":[
+["eight","sor-tsee"],
+["nine","beh-deh-rah-tsee"],
+["ten","ah-mahr"],
+["twenty","oh-gay"],
+["hundred","ehwn"],
+["thousand","mee-lah"]],
+"f":[
+["thanks (on its own)","es-ker"],
+["book (without “the”)","lee-boo-roo"],
+["he has (several)","dows-kah"],
+["years","oor-teh"]],
+"p":[
+["A thousand thanks!","mee-lah es-ker"],
+["He has two thousand books","bee mee-lah lee-boo-roo dows-kah"],
+["I am twenty years old","oh-gay oor-teh dee-toot"]],
+"g":["By twenties","Basque counts in scores: hogei, twenty; berrogei, forty, “two score”; hirurogei, sixty, “three score”; laurogei, eighty, “four score”. Thirty is hogeita hamar, “twenty and ten”. And you have your years: hogei urte ditut, I have twenty years."]},
+
+{"n":"Colours",
+"w":[
+["white","soo-ryah"],
+["black","bel-tsah"],
+["red","goh-rryah"],
+["green","ber-deh-ah"],
+["blue","oor-dee-nah"],
+["yellow","oh-ryah"]],
+"f":[
+["colour","koh-loh-reh"],
+["I like","goh-goh-koh doot"]],
+"p":[
+["The dog is white","chah-koo-rrah soo-ryah dah"],
+["The cat is black","kah-twah bel-tsah dah"],
+["I like the colour blue","koh-loh-reh oor-dee-nah goh-goh-koh doot"],
+["The horse is black","sahl-dyah bel-tsah dah"]],
+"g":["Urdin","Urdin, blue, used to mean grey and greenish too, and people still say ile urdina, “blue hair”, for grey hair. The flag of this course, the arrano beltza, is a black eagle: arrano, eagle; beltza, black."]},
+
+{"n":"The body",
+"w":[
+["eye","beh-gyah"],
+["hand","es-kwah"],
+["head","boo-rwah"],
+["mouth","ah-oh-ah"],
+["heart","byoh-tsah"],
+["hair","ee-leh-ah"]],
+"f":[
+["open (order)","ee-reh-kee"],
+["eyes","beh-gyahk"],
+["blue (plural)","oor-dee-nahk"],
+["headache","boo-roo-koh mee-nah"],
+["I have (also this way)","dow-kaht"]],
+"p":[
+["Open your eyes!","ee-reh-kee beh-gyahk"],
+["Open your mouth!","ee-reh-kee ah-oh-ah"],
+["My eyes are blue","nee-reh beh-gyahk oor-dee-nahk dee-rah"],
+["I have a headache","boo-roo-koh mee-nah dow-kaht"]],
+"g":["Buru","A lot is done with buru, head: buruz, by heart; buruz buru, face to face; nire burua, “my head”, is “myself”."]},
+
+{"n":"The land",
+"w":[
+["mountain/hill","men-dyah"],
+["river","ee-bah-yah"],
+["sea","ee-tsah-soh-ah"],
+["tree","swy-tsah"],
+["forest/woods","bah-soh-ah"],
+["path/way","bee-deh-ah"]],
+"f":[
+["in the sea","ee-tsah-soh-ahn"],
+["islands","eer-lahk"],
+["are (somewhere)/there are","dow-deh"],
+["boys","moo-tee-lahk"],
+["to the mountain","men-dee-rah"],
+["they have gone","yoh-ahn dee-rah"]],
+"p":[
+["There are islands in the sea","ee-tsah-soh-ahn eer-lahk dow-deh"],
+["The boys have gone to the mountain","moo-tee-lahk men-dee-rah yoh-ahn dee-rah"],
+["Where are they?","non dow-deh"]],
+"g":["In, to, from: all behind","What English puts in front, Basque sticks on behind: mendi, mountain; mendia, the mountain; mendian, on the mountain; mendira, to the mountain; menditik, from the mountain. There are no prepositions, only endings."]},
+
+{"n":"Wild animals",
+"w":[
+["wolf","oh-tsoh-ah"],
+["bear","ahr-tsah"],
+["fox","ah-seh-ryah"],
+["eagle","ah-rrah-noh-ah"],
+["rabbit","oon-chyah"],
+["wild boar","bah-soor-deh-ah","Pig of the forest: baso, forest, and urde, pig."]],
+"f":[
+["wolves","oh-tsoh-ahk"],
+["bird (without “the”)","choh-ree"],
+["small/little","chee-kyah"],
+["rabbit (without “the”)","oon-chee"],
+["bad","gighs-toh"],
+["was","sen"]],
+"p":[
+["Where are the wolves?","non dow-deh oh-tsoh-ahk"],
+["The eagle is not a small bird","ah-rrah-noh-ah es dah choh-ree chee-kyah"],
+["It was a bad rabbit","oon-chee gighs-toh baht sen"]],
+"g":["The arrano beltza","The black eagle on yellow comes from the seal of Sancho VII the Strong, king of Navarre, who fought at the battle of Las Navas de Tolosa. Today it is mostly used as a political symbol."]},
+
+{"n":"What the weather is like",
+"w":[
+["sun","eh-goos-kyah"],
+["rain","ehw-ryah"],
+["snow","eh-loo-rrah"],
+["wind","eye-seh-ah"],
+["cold","oh-tsah"],
+["heat/hot","beh-roh-ah"]],
+"f":[
+["is (falling)","ah-ree doo"],
+["makes/does","eh-gee-ten doo"],
+["stopping","gel-dee-tsen"],
+["bridge of Rome (rainbow)","eh-rroh-mah-koh soo-byah"]],
+"p":[
+["It is raining","ehw-ryah ah-ree doo"],
+["It is cold","oh-tsah eh-gee-ten doo"],
+["The snow is not stopping","eh-loo-rrah es dah gel-dee-tsen"],
+["Sun and rain, rainbow","eh-goos-kyah eh-tah ehw-ryah eh-rroh-mah-koh soo-byah"]],
+"g":["The bridge of Rome","The rainbow has many names in Basque, and one is Erromako zubia, “the bridge of Rome”. Fine rain is called xirimiri, a word that Spanish has borrowed."]},
+
+{"n":"When",
+"w":[
+["today","gowr"],
+["tomorrow","byahr"],
+["yesterday","ah-tsoh"],
+["now","oh-righn"],
+["always","beh-tee"],
+["never/ever","ee-noys"]],
+"f":[
+["day (without “the”)","eh-goon"],
+["good","oh-nah"],
+["I will come","eh-toh-rree-koh"],
+["I came","eh-toh-rree neen-tsen"]],
+"p":[
+["Today is a good day","gowr eh-goon oh-nah dah"],
+["Tomorrow I will come","byahr eh-toh-rree-koh nighs"],
+["Yesterday I came","ah-tsoh eh-toh-rree neen-tsen"],
+["Today I am happy","gowr poh-seek nah-goh"],
+["Are you tired now?","neh-kah-too-tah sow-deh oh-righn"]],
+"g":["Etorri, etorriko","A verb has a basic form, etorri, come. With -ko it is future: etorriko naiz, I will come. And with the helper verb in the past, etorri nintzen, I came."]},
+
+{"n":"The seasons",
+"w":[
+["spring","oo-dah-beh-rryah"],
+["summer","oo-dah"],
+["autumn","oo-dahs-keh-nah"],
+["winter","neh-gwah"],
+["day","eh-goo-nah"],
+["year","oor-teh-ah"]],
+"f":[
+["in winter","neh-gwahn"],
+["more tired","neh-kah-twah-goh-ah"],
+["feeling","sen-tee-tsen"],
+["the hottest season","oor-tah-roh-reek beh-roh-eh-nah"],
+["have/be/to be","ee-sahn"]],
+"p":[
+["In winter I feel more tired","neh-gwahn neh-kah-twah-goh-ah sen-tee-tsen nighs"],
+["The hottest season is summer","oor-tah-roh-reek beh-roh-eh-nah oo-dah dah"],
+["Have a good day!","eh-goon oh-nah ee-sahn"]],
+"g":["It all comes from uda","Uda is summer. Spring is udaberri, “new summer”, and autumn, udazken, “the end of summer”. More is said with -ago: nekatu, tired; nekatuago, more tired. Most, with -en: beroena, the hottest."]},
+
+{"n":"Here and there",
+"w":[
+["here","eh-men"],
+["there (near you)","or"],
+["over there","ahn"],
+["up/above","goh-yahn"],
+["down/below","BAY-ahn"],
+["outside","kahn-poh-ahn"]],
+"f":[
+["I will be","eh-gon-goh"],
+["taxi","tah-syah"],
+["waiting","sighn"]],
+"p":[
+["The bread is here","oh-gyah eh-men dah-goh"],
+["Yes, over there","by ahn"],
+["I will be there","or eh-gon-goh nighs"],
+["The taxi is outside waiting","tah-syah kahn-poh-ahn dah-goh sighn"]],
+"g":["You have reached the end of A0","Hemen, here, near me; hor, there, near you; han, over there, far from both of us. Old English had this third one too: yonder."]},
+
+{"n":"The week",
+"w":[
+["Monday","ahs-teh-LAY-nah"],
+["Thursday","os-teh-goo-nah"],
+["Friday","os-tee-rah-lah"],
+["Saturday","lah-roon-bah-tah"],
+["Sunday","ee-gahn-deh-ah"],
+["week","ahs-teh-ah"]],
+"f":[
+["Tuesday","ahs-teh-ahr-teh-ah"],
+["the last of the week","ahs-teh-koh ahs-ken"],
+["on Monday","ahs-teh-LAY-neh-ahn"],
+["seeing","ee-koos-ten"],
+["we are","gah-rah"]],
+"p":[
+["Today is Tuesday","gowr ahs-teh-ahr-teh-ah dah"],
+["Sunday is the last day of the week","ee-gahn-deh-ah ahs-teh-koh ahs-ken eh-goo-nah dah"],
+["See you on Monday","ahs-teh-LAY-neh-ahn ee-koos-ten gah-rah"]],
+"g":["A three-day week","Astelehena is “the first of the week”; asteartea, Tuesday, “the middle”, and asteazkena, Wednesday, “the last”. That is why it is thought that the old Basque week had only three days."]},
+
+{"n":"Clothes",
+"w":[
+["clothes","ah-rroh-pah"],
+["shoe","sah-pah-tah"],
+["dress","soy-neh-koh-ah"],
+["beret","chah-peh-lah"],
+["umbrella","ah-ter-kyah"],
+["skirt","goh-nah"]],
+"f":[
+["washing","gahr-bee-tsen"],
+["new (one)","beh-rryah"]],
+"p":[
+["I am washing clothes","ah-rroh-pah gahr-bee-tsen ah-ree nighs"],
+["The skirt is green","goh-nah ber-deh-ah dah"],
+["The red skirt is new","goh-nah goh-rryah beh-rryah dah"]],
+"g":["Txapeldun","Whoever wins a championship, at pelota, improvised verse or chopping logs, receives an enormous beret: they are said to be txapeldun, “the one who has the txapela”."]},
+
+{"n":"On a trip",
+"w":[
+["train","treh-nah"],
+["car","ow-toh-ah"],
+["trip/journey","bee-dah-yah"],
+["go/to go","yoh-ahn"],
+["arrive/to arrive","ee-ree-tsee"],
+["come/to come","eh-toh-rree"]],
+"f":[
+["where to","noh-rah"],
+["you go","soh-ahs"],
+["this","ow"],
+["on time","gah-righs"]],
+"p":[
+["I want to go","yoh-ahn ny doot"],
+["Where are you going?","noh-rah soh-ahs"],
+["This is not my car","ow es dah nee-reh ow-toh-ah"],
+["The train arrived on time","treh-nah gah-righs ee-ree-tsee sen"]],
+"g":["Short verbs and long verbs","Nearly all verbs need a helper: iritsi zen, it arrived. But a few go on their own: noa, I go; zoaz, you go; doa, he or she goes; nago, I am; daukat, I have."]},
+
+{"n":"School",
+"w":[
+["school","es-koh-lah"],
+["teacher","ee-rah-kah-sleh-ah"],
+["book","lee-boo-rwah"],
+["pupil/student","ee-kah-sleh-ah"],
+["read/to read","ee-rah-koo-rree"],
+["write/to write","ee-dah-tsee"]],
+"f":[
+["I need/I have to","beh-ahr doot"]],
+"p":[
+["How is school?","ser moh-doos es-koh-lah"],
+["I am a teacher","nee ee-rah-kah-sleh-ah nighs"],
+["The book is small","lee-boo-rwah chee-kyah dah"],
+["I have to write this","ow ee-dah-tsee beh-ahr doot"]],
+"g":["The ikastolas","Ikasi is to learn; ikasle, student; irakasle, teacher, and ikastola, a school taught in Basque. The first ones were clandestine or nearly so, when Franco's regime did not allow teaching in Basque."]},
+
+{"n":"Doing and saying",
+"w":[
+["do/make/to do","eh-geen"],
+["say/to say","eh-sahn"],
+["know/to know","yah-keen"],
+["can/be able","ahl"],
+["cannot/be unable","eh-seen"],
+["hear/listen/to hear","en-tsoon"]],
+"f":[
+["something","ser-bight"],
+["believe","see-neh-tsee"],
+["we know","bah-dah-kee-goo"],
+["sit down","eh-seh-ree"]],
+"p":[
+["Say something!","eh-sahn ser-bight"],
+["I cannot believe it","eh-seen doot see-neh-tsee"],
+["We know how to do it","bah-dah-kee-goo noh-lah eh-geen"],
+["Can I sit down?","eh-seh-ree ahl nighs"]],
+"g":["Ezin","There is a word just for “cannot”: ezin. Ezin dut, I can't. And ezina, the impossible. “Ezina, ekinez egina” is a proverb: the impossible gets done by sticking at it."]},
+
+{"n":"Work and money",
+"w":[
+["work/job","lah-nah"],
+["money","dee-rwah"],
+["shop","den-dah"],
+["buy/to buy","eh-roh-see"],
+["sell/to sell","sahl-doo"],
+["pay/to pay","or-dighn-doo"]],
+"f":[
+["(I did it, in the past)","nwen"],
+["hide/hidden","es-koo-tah-too"]],
+"p":[
+["How is work?","ser moh-doos lah-nah"],
+["What have you bought?","ser eh-roh-see doo-soo"],
+["I bought a book","lee-boo-roo baht eh-roh-see nwen"],
+["Where have you hidden the money?","non es-koo-tah-too doo-soo dee-rwah"]],
+"g":["Erosi dut, erosi nuen","Erosi dut is “I have bought”, today; erosi nuen is “I bought”, yesterday or before. It is the same difference as in English."]},
+
+{"n":"What you like",
+"w":[
+["music","moo-see-kah"],
+["dance (a)","dahn-tsah"],
+["song","ah-bes-tyah"],
+["party/festival","yah-yah"],
+["play/to play","yoh-lahs-too"],
+["sing/to sing","kahn-tah-too"]],
+"f":[
+["pleasing","goos-tah-tsen"],
+["it … you (to you)","sy-soo"],
+["cats","kah-twahk"],
+["they … me (to me)","sighs-keet"],
+["holiday","yah-yeh-goo-nah"],
+["I love you","my-teh sy-toot"]],
+"p":[
+["Do you like music?","moo-see-kah goos-tah-tsen sy-soo"],
+["I like cats","kah-twahk goos-tah-tsen sighs-keet"],
+["Tomorrow is a holiday","byahr yah-yeh-goo-nah dah"],
+["I love you","my-teh sy-toot"]],
+"g":["A verb that says it all","The helper verb contains who, to whom and how many. Zaizkit is “they to me”; zaizu, “it to you”; zaitut, “I to you”. That is why maite zaitut, two words, is “I love you”."]},
+
+{"n":"Health",
+"w":[
+["health","oh-sah-soo-nah","It is also said as a toast: topa!"],
+["doctor","meh-dee-kwah"],
+["pain","mee-nah"],
+["sleep/asleep","loh"],
+["thirsty/thirst","eh-gah-rree"],
+["hospital","os-pee-tah-leh-ah"]],
+"f":[
+["humour","oo-moh-reh"]],
+"p":[
+["I am a doctor","nee meh-dee-kwah nighs"],
+["I want to sleep (to do sleep)","loh eh-geen ny doot"],
+["I am thirsty (I am thirst)","eh-gah-rree nighs"],
+["Health and good humour!","oh-sah-soo-nah eh-tah oo-moh-reh oh-nah"]],
+"g":["Lo egin","Many verbs are made with egin, to do: lo egin, “to do sleep”, to sleep; hitz egin, “to do word”, to speak; lan egin, “to do work”, to work; barre egin, “to do laugh”, to laugh."]},
+
+{"n":"Mari and the lamias",
+"w":[
+["the Lady of Anboto","mah-ree","The goddess who lives in the mountain caves."],
+["lamia (water spirit)","lah-myah","A woman with duck's feet who combs her hair by the water."],
+["witch","sor-gee-nah"],
+["lord of the forest","bah-sah-yow-nah"],
+["the Christmas charcoal burner","oh-len-tseh-roh"],
+["night","gah-wah"]],
+"f":[
+["live/you live","bee-see"],
+["in the mountains","men-dyeh-tahn"],
+["man (without “the”)","gee-son"],
+["that","oh-ree"],
+["through the forest","bah-soh-teek"],
+["get lost/to get lost","gahl-doo"]],
+"p":[
+["Where do you live?","non bee-see sah-rah"],
+["We live in the mountains","men-dyeh-tahn bee-see gah-rah"],
+["That man got lost in the forest","gee-son oh-ree bah-soh-teek gahl-doo sen"]],
+"g":["Izena duen guztia bada","“Everything that has a name exists”, says an old Basque saying. Mari moves from cave to cave and brings storms; the basajaun looks after the flocks and taught people to grow wheat; the lamias build bridges by night. And Olentzero comes down from the mountain on Christmas Eve with the presents."]},
+
+{"n":"The farmhouse and the square",
+"w":[
+["farmhouse","bah-seh-rryah"],
+["village/country","eh-rryah"],
+["stone","ah-rryah"],
+["axe","eyes-koh-rah"],
+["ball/pelota","pee-loh-tah"],
+["four-headed cross","low-boo-rwah","Lau, four, and buru, head."]],
+"f":[
+["Bilbao","beel-boh"],
+["of the Basque Country","ehws-kahl eh-rree-koh"],
+["city (without “the”)","ee-ree"],
+["at pelota","pee-loh-tah-rah"],
+["playing","yoh-lahs-ten"],
+["(does it, helper verb)","doo"]],
+"p":[
+["Bilbao is a city in the Basque Country","beel-boh ehws-kahl eh-rree-koh ee-ree baht dah"],
+["My sister plays pelota","nee-reh ah-rreh-bah pee-loh-tah-rah yoh-lahs-ten doo"],
+["Good night and sleep well","gah-bon eh-tah on-doh loh eh-geen"]],
+"g":["You have reached the end","The lauburu has been carved on doors, tombs and chests for centuries. Basque sport comes from work: lifting stones, chopping logs, cutting grass and rowing. Further down you have three songs by Iparragirre, the 19th-century bard. You have reached the end of A1. Agur eta gero arte!"]}],
+
+"poemas":{"titulo":"Songs of Iparragirre","texto":"José María Iparraguirre (1820-1881) travelled around Europe and the Americas with his guitar. His songs, in the Basque of Gipuzkoa, are still sung. Here they are explained word by word: tap a line to see what it says.",
+"poemas":[
+{"d":"1853",
+"c":"The tree of Gernika: the oak under which the assemblies of Biscay met and its lords swore to respect the old laws. It is almost an anthem for the Basques.",
+"v":[
+["The tree of Gernika","ger-nee-kah-koh ahr-boh-lah",[["of Gernika","ger-nee-kah-koh"],["tree","ahr-boh-lah"]]],
+["is blessed,","dah beh-dayn-kah-twah",[["blessed","beh-dayn-kah-twah"]]],
+["among the Basques","ehws-kahl-doo-nen ahr-teh-ahn",[["of the Basques","ehws-kahl-doo-nen"],["among","ahr-teh-ahn"]]],
+["dearly loved.","goos-tees my-tah-twah",[["completely","goos-tees"],["loved","my-tah-twah"]]],
+["Give and spread","eh-mahn tah sah-bahl sah-soo",[["give","eh-mahn"],["spread","sah-bahl"]]],
+["your fruit through the world,","moon-dwahn froo-twah",[["in the world","moon-dwahn"],["fruit","froo-twah"]]],
+["we worship you,","ah-doh-rah-tsen sy-too-goo",[["worshipping","ah-doh-rah-tsen"]]],
+["holy tree.","ahr-boh-lah sahn-twah",[["holy","sahn-twah"]]]],
+"q":[
+["Which tree is it about?","The oak of Gernika","An apple tree","A pine"],
+["Where should it give its fruit?","Through the world","In the orchard","Over the sea"]]},
+
+{"d":"19th century",
+"c":"The poet sees a girl go by in a street of San Sebastián and doesn't dare say anything to her. Ume is child; here, girl.",
+"v":[
+["I saw a beautiful girl","oo-meh eh-der baht ee-koo-see nwen",[["girl, child","oo-meh"],["beautiful","eh-der"],["see","ee-koo-see"]]],
+["in a street of San Sebastián,","doh-nos-tyah-koh kah-leh-ahn",[["of San Sebastián","doh-nos-tyah-koh"],["in the street","kah-leh-ahn"]]],
+["without saying half a word to her,","eets er-dee-choh baht ah-ree eh-sahn gah-beh",[["word","eets"],["half","er-dee-choh"],["say","eh-sahn"],["without","gah-beh"]]],
+["how could I pass by her side?","noh-lah pah-sah-too pah-reh-ahn",[["how","noh-lah"],["by the side","pah-reh-ahn"]]],
+["She had a slender body and","gor-poo-tsah swen lee-ry-nah eh-tah",[["body","gor-poo-tsah"],["slender","lee-ry-nah"]]],
+["her feet walked on air.","oy-nahk seh-beel-tsahn eye-deh-ahn",[["feet","oy-nahk"],["in the air","eye-deh-ahn"]]],
+["I have not seen a prettier one","poh-lee-tah-goh-reek es det ee-koo-see",[["prettier","poh-lee-tah-goh-reek"]]],
+["before my eyes.","neh-reh beh-gyen ow-rreh-ahn",[["of the eyes","beh-gyen"],["in front","ow-rreh-ahn"]]]],
+"q":[
+["Where does he see her?","In San Sebastián","In Bilbao","In Gernika"],
+["Where did her feet walk?","On air","On water","On grass"]]},
+
+{"d":"19th century",
+"c":"“There they are!” He comes back from France after years and, from Hendaye, at last sees the mountains of his land.",
+"v":[
+["There they are, the beloved mountains!","ah-rah noon dee-rahn men-dee my-teh-ahk",[["mountain","men-dee"],["beloved","my-teh-ahk"]]],
+["There they are, the meadows!","ah-rah noon dee-rahn seh-lah-yahk",[["meadows","seh-lah-yahk"]]],
+["The beautiful farmhouses, white, so white,","bah-seh-rree eh-der soo-ree soo-ryahk",[["farmhouse","bah-seh-rree"],["very white","soo-ree soo-ryahk"]]],
+["the springs and the rivers.","ee-too-rree eh-tah ee-bah-yahk",[["spring","ee-too-rree"],["rivers","ee-bah-yahk"]]],
+["In Hendaye I am, mad with joy,","en-dah-yahn nah-goh soh-rah-too-ree-kahn",[["in Hendaye","en-dah-yahn"],["gone mad","soh-rah-too-ree-kahn"]]],
+["with my eyes wide open:","sah-bahl sah-bah-leek beh-gyahk",[["wide open","sah-bahl sah-bah-leek"],["eyes","beh-gyahk"]]],
+["there, Basque Country! A better land","ah-rah ehws-kahl eh-rree loor oh-beh-ree-kahn",[["land","loor"],["better","oh-beh-ree-kahn"]]],
+["there is not in all Europe.","es dah ehw-roh-pah goos-tyahn",[["in all","goos-tyahn"]]]],
+"q":[
+["What does he see first?","The mountains","The sea","His house"],
+["Where is he looking from?","Hendaye","Paris","Bilbao"],
+["What colour are the farmhouses?","White","Red","Green"]]}]},
+
+"info":{
+"familia": [
+"Language isolate",
+"Vasconic"
+],
+"hablantes": "About 800,000",
+"detalle": "And as many again understand it, more or less. It has no known living relative: it is the only language in western Europe that was already here before the Indo-European ones. It is co-official in the Basque Country and in the north of Navarre; in France it is not official.",
+"historia": [
+"Its known ancestor is Aquitanian, of which names of people and gods survive on Roman tombstones in the Pyrenees. In 2021 a bronze hand from the 1st century BC was found in Irulegi, near Pamplona, with an inscription that has been linked to ancient Basque.",
+"The first book is from 1545: Linguae Vasconum Primitiae, by Bernart Etxepare, who asked in verse for Basque to go out into the world. For centuries it was mostly a spoken language, and it lost ground in Álava and Navarre.",
+"In 1968 the academy, Euskaltzaindia, approved in Arantzazu the foundations of euskara batua, the common language for writing and teaching. With the ikastolas, radio and television, today more young people than old know it."
+],
+"fuentes": [
+[
+"Euskaltzaindia",
+"https://www.euskaltzaindia.eus"
+],
+[
+"Wikipedia: Basque language",
+"https://en.wikipedia.org/wiki/Basque_language"
+],
+[
+"Wikipedia: Hand of Irulegi",
+"https://en.wikipedia.org/wiki/Hand_of_Irulegi"
+]
+]
+},
+
+"arte":"A white Basque farmhouse with red beams among green meadows, with Mount Anboto behind. On the left, a round gravestone with a lauburu; on the right, a log with an axe stuck in it. There are sheep in the meadow and a black eagle in the sky. Underneath it says euskara maite dut, I love Basque",
+
+"creditos":"# Sources of the Basque course\n\nVariety: euskara batua, the common language of Euskaltzaindia.\n\nSentences: none of them is made up.\n\n- All 117 are from [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). We cannot tell whether all its authors are native speakers.\n\nWords: chosen from memory. They have not been checked one by one against the dictionary of Euskaltzaindia; many also appear in the sentences. They are given with the article -a, which is how they appear in speech.\n\nSongs: by José María Iparraguirre (1820-1881), in the public domain, read on the [Basque Wikisource](https://eu.wikisource.org). They keep their Gipuzkoan forms, such as det for dut.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them. The pronunciation was adapted from the Spanish version of the course.\n\nFlag: our own drawing of the arrano beltza, the black eagle from the seal of Sancho VII of Navarre, on yellow. It is not the ikurriña, the official flag of the Basque Country. Cover and border: drawn for the app.\n=etiquetas\n\n## Hello and thank you\n- Kaixo mundua! — Hello, world! ([Tatoeba 1078377](https://tatoeba.org/en/sentences/show/1078377), bcmoney)\n- Ondo nago — I am well (well I am) ([Tatoeba 6923712](https://tatoeba.org/en/sentences/show/6923712), Alejo42aa)\n- Bai, argi — Yes, of course ([Tatoeba 6923740](https://tatoeba.org/en/sentences/show/6923740), Alejo42aa)\n\n## Greetings\n- Kaixo! Egun on! — Hello! Good morning! ([Tatoeba 863305](https://tatoeba.org/en/sentences/show/863305), Leynaf)\n- Gabon, zer moduz? — Good night, how are things? ([Tatoeba 863205](https://tatoeba.org/en/sentences/show/863205), Leynaf)\n- Beste behin, mesedez — Once more, please ([Tatoeba 1329624](https://tatoeba.org/en/sentences/show/1329624), Patxi)\n\n## Questions\n- Nor da hura? — Who is that one over there? ([Tatoeba 4838236](https://tatoeba.org/en/sentences/show/4838236), basaundi)\n- Non zaude? — Where are you? ([Tatoeba 6813416](https://tatoeba.org/en/sentences/show/6813416), Anne_53D_)\n- Baina zergatik? — But why? ([Tatoeba 6925832](https://tatoeba.org/en/sentences/show/6925832), Alejo42aa)\n- Zer berri? — What's new? ([Tatoeba 1361033](https://tatoeba.org/en/sentences/show/1361033), txoriburu)\n\n## I, you, she\n- Ni naiz — It is me (I am) ([Tatoeba 4031280](https://tatoeba.org/en/sentences/show/4031280), eneko)\n- Ni ondo. Eta zu? — I am fine. And you? ([Tatoeba 666126](https://tatoeba.org/en/sentences/show/666126), ediomara)\n- Haiek lagunak dira — They are friends ([Tatoeba 6023074](https://tatoeba.org/en/sentences/show/6023074), JUNE_EUSKARA)\n- Bera amerikarra da — She is American ([Tatoeba 874240](https://tatoeba.org/en/sentences/show/874240), Steicxi)\n\n## How you are\n- Oso nekatuta nago — I am very tired ([Tatoeba 854516](https://tatoeba.org/en/sentences/show/854516), KitanoGirl)\n- Triste nago — I am sad ([Tatoeba 627484](https://tatoeba.org/en/sentences/show/627484), Txopi)\n- Gaixorik zaude? — Are you ill? ([Tatoeba 4083412](https://tatoeba.org/en/sentences/show/4083412), eneko)\n- Ez naiz gose — I am not hungry ([Tatoeba 3379481](https://tatoeba.org/en/sentences/show/3379481), eneko)\n\n## Basque\n- Nola duzu izena? — What is your name? (how do you have the name?) ([Tatoeba 932406](https://tatoeba.org/en/sentences/show/932406), rachid)\n- Euskara maite dut — I love Basque ([Tatoeba 773094](https://tatoeba.org/en/sentences/show/773094), marloncori)\n- Bera nire laguna da — He is my friend ([Tatoeba 6736677](https://tatoeba.org/en/sentences/show/6736677), anev63D)\n- Euskara ikasten ari naiz — I am learning Basque ([Tatoeba 3372685](https://tatoeba.org/en/sentences/show/3372685), eneko)\n\n## The family\n- Non dago zure anaia? — Where is your brother? ([Tatoeba 871993](https://tatoeba.org/en/sentences/show/871993), melissa83)\n- Alaba bat dut — I have a daughter (daughter one I have) ([Tatoeba 930911](https://tatoeba.org/en/sentences/show/930911), aye1995)\n- Gabon, ama — Good night, mother ([Tatoeba 863207](https://tatoeba.org/en/sentences/show/863207), Leynaf)\n- Bere aita ikusi dut — I have seen his father ([Tatoeba 6618407](https://tatoeba.org/en/sentences/show/6618407), Another_Trans_Boy)\n\n## People\n- Gizona zaharra da — The man is old ([Tatoeba 874263](https://tatoeba.org/en/sentences/show/874263), melissa83)\n- Mutila bakarrik dago — The boy is alone ([Tatoeba 922213](https://tatoeba.org/en/sentences/show/922213), aye1995)\n- Neska oso polita zara — You are a very pretty girl ([Tatoeba 3865065](https://tatoeba.org/en/sentences/show/3865065), Ederra)\n- Kaixo neska ederra! — Hello, beautiful girl! ([Tatoeba 6923773](https://tatoeba.org/en/sentences/show/6923773), Alejo42aa)\n\n## The house\n- Etxea hutsik dago — The house is empty ([Tatoeba 1917847](https://tatoeba.org/en/sentences/show/1917847), zahurdias)\n- Leihoa irekita dago — The window is open ([Tatoeba 2506021](https://tatoeba.org/en/sentences/show/2506021), Aimar)\n- Itxi atea — Close the door ([Tatoeba 932547](https://tatoeba.org/en/sentences/show/932547), gorkaazk)\n- Giltza mahai gainean dago — The key is on the table ([Tatoeba 4123275](https://tatoeba.org/en/sentences/show/4123275), eneko)\n\n## Eating\n- Nik ura nahi dut — I want water ([Tatoeba 5162369](https://tatoeba.org/en/sentences/show/5162369), alain219)\n- Jan nahi dut — I want to eat ([Tatoeba 878339](https://tatoeba.org/en/sentences/show/878339), aye1995)\n- Esnea edaten dut — I drink milk ([Tatoeba 8504912](https://tatoeba.org/en/sentences/show/8504912), King2E4)\n- Sagarra jaten ari naiz — I am eating an apple ([Tatoeba 11915369](https://tatoeba.org/en/sentences/show/11915369), enebi)\n\n## Drinking and toasting\n- Bi garagardo, mesedez — Two beers, please ([Tatoeba 3372209](https://tatoeba.org/en/sentences/show/3372209), eneko)\n- On egin! — Enjoy your meal! ([Tatoeba 3486480](https://tatoeba.org/en/sentences/show/3486480), Euskaranto)\n- Idazleak ardoa edan du — The writer has drunk wine ([Tatoeba 874238](https://tatoeba.org/en/sentences/show/874238), melissa83)\n\n## Animals\n- Txoria zeruan dago — The bird is in the sky ([Tatoeba 4031492](https://tatoeba.org/en/sentences/show/4031492), eneko)\n- Non dago zure txakurra? — Where is your dog? ([Tatoeba 2293100](https://tatoeba.org/en/sentences/show/2293100), Vortarulo)\n- Katua ohe azpian dago — The cat is under the bed ([Tatoeba 6774992](https://tatoeba.org/en/sentences/show/6774992), Diego64D)\n- Bi katu ditut — I have two cats ([Tatoeba 3388084](https://tatoeba.org/en/sentences/show/3388084), eneko)\n\n## Counting\n- Bat, bi, hiru, lau, bost — One, two, three, four, five ([Tatoeba 10667754](https://tatoeba.org/en/sentences/show/10667754), Kiriboss19)\n- Zenbat balio du? — How much is it? ([Tatoeba 874278](https://tatoeba.org/en/sentences/show/874278), Sintasol)\n- Zuk hiru katu dituzu — You have three cats ([Tatoeba 5188609](https://tatoeba.org/en/sentences/show/5188609), AsierTru)\n\n## Counting more\n- Mila esker! — A thousand thanks! ([Tatoeba 1772291](https://tatoeba.org/en/sentences/show/1772291), guillembelmar)\n- Bi mila liburu dauzka — He has two thousand books ([Tatoeba 1204398](https://tatoeba.org/en/sentences/show/1204398), Txopi)\n- Hogei urte ditut — I am twenty years old ([Tatoeba 11372308](https://tatoeba.org/en/sentences/show/11372308), Txoria)\n\n## Colours\n- Txakurra zuria da — The dog is white ([Tatoeba 3372311](https://tatoeba.org/en/sentences/show/3372311), eneko)\n- Katua beltza da — The cat is black ([Tatoeba 8490251](https://tatoeba.org/en/sentences/show/8490251), King2E4)\n- Kolore urdina gogoko dut — I like the colour blue ([Tatoeba 854482](https://tatoeba.org/en/sentences/show/854482), Leynaf)\n- Zaldia beltza da — The horse is black ([Tatoeba 4031265](https://tatoeba.org/en/sentences/show/4031265), eneko)\n\n## The body\n- Ireki begiak! — Open your eyes! ([Tatoeba 854908](https://tatoeba.org/en/sentences/show/854908), aidepotro4)\n- Ireki ahoa! — Open your mouth! ([Tatoeba 3802040](https://tatoeba.org/en/sentences/show/3802040), basaundi)\n- Nire begiak urdinak dira — My eyes are blue ([Tatoeba 855421](https://tatoeba.org/en/sentences/show/855421), Maiky10)\n- Buruko mina daukat — I have a headache ([Tatoeba 412615](https://tatoeba.org/en/sentences/show/412615), jmli)\n\n## The land\n- Itsasoan irlak daude — There are islands in the sea ([Tatoeba 3712008](https://tatoeba.org/en/sentences/show/3712008), Balamax)\n- Mutilak mendira joan dira — The boys have gone to the mountain ([Tatoeba 874248](https://tatoeba.org/en/sentences/show/874248), melissa83)\n- Non daude? — Where are they? ([Tatoeba 12436178](https://tatoeba.org/en/sentences/show/12436178), Iye_Tete. Original: «Non daude otsoak?»)\n\n## Wild animals\n- Non daude otsoak? — Where are the wolves? ([Tatoeba 12436178](https://tatoeba.org/en/sentences/show/12436178), Iye_Tete)\n- Arranoa ez da txori txikia — The eagle is not a small bird ([Tatoeba 6071068](https://tatoeba.org/en/sentences/show/6071068), Mireen10)\n- Untxi gaizto bat zen — It was a bad rabbit ([Tatoeba 1329629](https://tatoeba.org/en/sentences/show/1329629), Patxi)\n\n## What the weather is like\n- Euria ari du — It is raining ([Tatoeba 6701440](https://tatoeba.org/en/sentences/show/6701440), alaitzub)\n- Hotza egiten du — It is cold ([Tatoeba 412692](https://tatoeba.org/en/sentences/show/412692), jmli)\n- Elurra ez da gelditzen — The snow is not stopping ([Tatoeba 6674919](https://tatoeba.org/en/sentences/show/6674919), Gorane)\n- Eguzkia eta euria, Erromako zubia — Sun and rain, rainbow ([Tatoeba 1928058](https://tatoeba.org/en/sentences/show/1928058), Zuriberri)\n\n## When\n- Gaur egun ona da — Today is a good day ([Tatoeba 922221](https://tatoeba.org/en/sentences/show/922221), aye1995)\n- Bihar etorriko naiz — Tomorrow I will come ([Tatoeba 3375813](https://tatoeba.org/en/sentences/show/3375813), eneko)\n- Atzo etorri nintzen — Yesterday I came ([Tatoeba 3375854](https://tatoeba.org/en/sentences/show/3375854), eneko)\n- Gaur pozik nago — Today I am happy ([Tatoeba 949370](https://tatoeba.org/en/sentences/show/949370), gorkaazk)\n- Nekatuta zaude orain? — Are you tired now? ([Tatoeba 4031255](https://tatoeba.org/en/sentences/show/4031255), eneko)\n\n## The seasons\n- Neguan, nekatuagoa sentitzen naiz — In winter I feel more tired ([Tatoeba 5200544](https://tatoeba.org/en/sentences/show/5200544), naroaruiz)\n- Urtarorik beroena uda da — The hottest season is summer ([Tatoeba 12436465](https://tatoeba.org/en/sentences/show/12436465), Iye_Tete)\n- Egun ona izan! — Have a good day! ([Tatoeba 3486503](https://tatoeba.org/en/sentences/show/3486503), Euskaranto)\n\n## Here and there\n- Ogia hemen dago — The bread is here ([Tatoeba 12436300](https://tatoeba.org/en/sentences/show/12436300), Iye_Tete)\n- Bai, han — Yes, over there ([Tatoeba 922388](https://tatoeba.org/en/sentences/show/922388), rachid)\n- Hor egongo naiz — I will be there ([Tatoeba 6610098](https://tatoeba.org/en/sentences/show/6610098), Aletxu45D)\n- Taxia kanpoan dago zain — The taxi is outside waiting ([Tatoeba 932368](https://tatoeba.org/en/sentences/show/932368), rachid)\n\n## The week\n- Gaur asteartea da — Today is Tuesday ([Tatoeba 6373759](https://tatoeba.org/en/sentences/show/6373759), emigonza)\n- Igandea asteko azken eguna da — Sunday is the last day of the week ([Tatoeba 4438842](https://tatoeba.org/en/sentences/show/4438842), miren)\n- Astelehenean ikusten gara — See you on Monday ([Tatoeba 6819801](https://tatoeba.org/en/sentences/show/6819801), LoreM8)\n\n## Clothes\n- Arropa garbitzen ari naiz — I am washing clothes ([Tatoeba 6876584](https://tatoeba.org/en/sentences/show/6876584), saraheviaeuskara)\n- Gona berdea da — The skirt is green ([Tatoeba 3372276](https://tatoeba.org/en/sentences/show/3372276), eneko)\n- Gona gorria berria da — The red skirt is new ([Tatoeba 3372274](https://tatoeba.org/en/sentences/show/3372274), eneko)\n\n## On a trip\n- Joan nahi dut — I want to go ([Tatoeba 3335189](https://tatoeba.org/en/sentences/show/3335189), biber)\n- Nora zoaz? — Where are you going? ([Tatoeba 6813417](https://tatoeba.org/en/sentences/show/6813417), Anne_53D_)\n- Hau ez da nire autoa — This is not my car ([Tatoeba 3069099](https://tatoeba.org/en/sentences/show/3069099), gorkaazk)\n- Trena garaiz iritsi zen — The train arrived on time ([Tatoeba 3375904](https://tatoeba.org/en/sentences/show/3375904), eneko)\n\n## School\n- Zer moduz eskola? — How is school? ([Tatoeba 5369277](https://tatoeba.org/en/sentences/show/5369277), basaundi)\n- Ni irakaslea naiz — I am a teacher ([Tatoeba 860528](https://tatoeba.org/en/sentences/show/860528), Leynaf)\n- Liburua txikia da — The book is small ([Tatoeba 660513](https://tatoeba.org/en/sentences/show/660513), Txopi)\n- Hau idatzi behar dut — I have to write this ([Tatoeba 13362911](https://tatoeba.org/en/sentences/show/13362911), ninefi)\n\n## Doing and saying\n- Esan zerbait! — Say something! ([Tatoeba 4838234](https://tatoeba.org/en/sentences/show/4838234), basaundi)\n- Ezin dut sinetsi — I cannot believe it ([Tatoeba 6782225](https://tatoeba.org/en/sentences/show/6782225), naroa_euskara)\n- Badakigu nola egin — We know how to do it ([Tatoeba 6845183](https://tatoeba.org/en/sentences/show/6845183), Markel)\n- Eseri ahal naiz? — Can I sit down? ([Tatoeba 6734315](https://tatoeba.org/en/sentences/show/6734315), anev63D)\n\n## Work and money\n- Zer moduz lana? — How is work? ([Tatoeba 5369278](https://tatoeba.org/en/sentences/show/5369278), basaundi)\n- Zer erosi duzu? — What have you bought? ([Tatoeba 4774378](https://tatoeba.org/en/sentences/show/4774378), basaundi)\n- Liburu bat erosi nuen — I bought a book ([Tatoeba 7209450](https://tatoeba.org/en/sentences/show/7209450), diegohn)\n- Non ezkutatu duzu dirua? — Where have you hidden the money? ([Tatoeba 3316767](https://tatoeba.org/en/sentences/show/3316767), emigonza)\n\n## What you like\n- Musika gustatzen zaizu? — Do you like music? ([Tatoeba 937459](https://tatoeba.org/en/sentences/show/937459), Carlos_Haro_1A)\n- Katuak gustatzen zaizkit — I like cats ([Tatoeba 1361371](https://tatoeba.org/en/sentences/show/1361371), txoriburu)\n- Bihar jaieguna da — Tomorrow is a holiday ([Tatoeba 4579239](https://tatoeba.org/en/sentences/show/4579239), basaundi)\n- Maite zaitut — I love you ([Tatoeba 859425](https://tatoeba.org/en/sentences/show/859425), agirregabiria)\n\n## Health\n- Ni medikua naiz — I am a doctor ([Tatoeba 12436162](https://tatoeba.org/en/sentences/show/12436162), Iye_Tete)\n- Lo egin nahi dut — I want to sleep (to do sleep) ([Tatoeba 858632](https://tatoeba.org/en/sentences/show/858632), aidepotro4)\n- Egarri naiz — I am thirsty (I am thirst) ([Tatoeba 3375384](https://tatoeba.org/en/sentences/show/3375384), eneko)\n- Osasuna eta umore ona! — Health and good humour! ([Tatoeba 1255102](https://tatoeba.org/en/sentences/show/1255102), kae)\n\n## Mari and the lamias\n- Non bizi zara? — Where do you live? ([Tatoeba 932477](https://tatoeba.org/en/sentences/show/932477), jon95)\n- Mendietan bizi gara — We live in the mountains ([Tatoeba 13904515](https://tatoeba.org/en/sentences/show/13904515), rul)\n- Gizon hori basotik galdu zen — That man got lost in the forest ([Tatoeba 6734327](https://tatoeba.org/en/sentences/show/6734327), anev63D)\n\n## The farmhouse and the square\n- Bilbo Euskal Herriko hiri bat da — Bilbao is a city in the Basque Country ([Tatoeba 1347782](https://tatoeba.org/en/sentences/show/1347782), Mirena)\n- Nire arreba pilotara jolasten du — My sister plays pelota ([Tatoeba 6636541](https://tatoeba.org/en/sentences/show/6636541), Another_Trans_Boy. Original: «Nire arreba pilotara jolazten du.»)\n- Gabon eta ondo lo egin — Good night and sleep well ([Tatoeba 863184](https://tatoeba.org/en/sentences/show/863184), Leynaf)\n"}

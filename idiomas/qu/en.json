@@ -1,0 +1,669 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself, the family, the house, eating, counting, the sky and animals."],
+["Along the Qhapaq Ñan","Singing, loving, the road, work, the market, the mountains and the Incas."]],
+
+"lecciones":[
+{"w":[
+["hello (I speak to you)","ree-my-koo-LY-kee"],
+["how are things","ah-lyee-LYAHN-choo"],
+["very well","ah-lyee-LYAHN-mee"],
+["yes","ah-REE"],
+["no/not","MAH-nah"],
+["until we meet again","too-pah-nahn-chees-KAH-mah"]],
+"f":[],
+"p":[
+["Hello.","ree-my-koo-LY-kee"],
+["How are things?","ah-lyee-LYAHN-choo"],
+["Very well.","ah-lyee-LYAHN-mee"],
+["Until we meet again!","too-pah-nahn-chees-KAH-mah"]],
+"g":["The language of the Incas","Quechua is the most widely spoken indigenous language in the Americas: some eight million people, in Peru, Bolivia, Ecuador and other countries. The Incas spread it along the Andes, and before that it was already spoken on the coast. This course follows that of Cusco. The stress nearly always falls on the last syllable but one; in the guide it is in capitals."]},
+
+{"w":[
+["how","ee-my-NAH-tahkh"],
+["you are (now)","kah-SHAHN-kee"],
+["I am (now)","kah-SHAH-nee"],
+["well/fine","ah-LYEEN-mee"],
+["I","NYOH-kah"],
+["you","kahn"]],
+"f":[
+["sad","lyah-KES-kahn"],
+["I am happy","koo-see-koo-SHAH-nee"]],
+"p":[
+["How are you?","ee-my-NAH-tahkh kah-SHAHN-kee"],
+["I am fine.","ah-LYEEN-mee kah-SHAH-nee"],
+["I am sad.","lyah-KES-kahn kah-SHAH-nee"],
+["I am happy.","koo-see-koo-SHAH-nee"]],
+"g":["It all goes behind","In Quechua words grow from the tail. -ni is I, -nki is you: kashani, kashanki. And -mi, in allinmi, means “I know it at first hand”: if someone told you, you say it another way, with -si."]},
+
+{"w":[
+["name","SOO-tee"],
+["your name","soo-TEEY-kee"],
+["my name","SOO-teey"],
+["what","ee-MAH-tahkh"],
+["who","PEE-tahkh"],
+["he/she","py"]],
+"f":[
+["Jack","yahk"],
+["this","ky"],
+["that","chy"]],
+"p":[
+["What is your name?","ee-MAH-tahkh soo-TEEY-kee"],
+["My name is Jack.","yahk SOO-teey"],
+["Who is he?","PEE-tahkh py"],
+["What is this?","ee-MAH-tahkh ky"],
+["What is that?","ee-MAH-tahkh chy"]],
+"g":["My and your, at the end","-y is my and -yki is your: suti, sutiy, sutiyki. There is no gender: pay does for he and for she. Nor do you need the verb to be: Jack sutiy."]},
+
+{"w":[
+["Quechua (the people's language)","roo-nah-SEE-mee"],
+["mouth/language","SEE-mee"],
+["I speak","ree-MAH-nee"],
+["I know","yah-CHAH-nee"],
+["I learn","yah-chah-KOO-nee"],
+["person","ROO-nah"]],
+"f":[
+["Quechua (speaking it)","roo-nah-see-MEE-tah"],
+["I know (after not)","yah-chah-NEE-choo"],
+["you are (by nature)","KAHN-kee"]],
+"p":[
+["I speak.","NYOH-kah ree-MAH-nee"],
+["I am learning Quechua.","yah-chah-KOO-nee roo-nah-see-MEE-tah"],
+["I do not know.","MAH-nah yah-chah-NEE-choo"],
+["You are a person.","ROO-nah KAHN-kee"]],
+"g":["The people's mouth","Runa is person, and simi, mouth: runasimi, the people's language. That is what its speakers call it. To say no you wrap up the verb: mana… -chu. And -ta marks whom or what: runasimita."]},
+
+{"w":[
+["from where","my-mahn-TAH-tahkh"],
+["where","my-PEE-tahkh"],
+["village/town","LYAHKH-tah"],
+["I live (somewhere)","tee-yah-KOO-nee"],
+["come","KHAH-mwee"],
+["house/home","HWAH-see"]],
+"f":[
+["you come","khah-MOON-kee"],
+["in the village","lyahkh-TAH-pee"],
+["let's go","KHAH-koo"],
+["to my house","hwah-SEEY-tah"]],
+"p":[
+["Where are you from?","my-mahn-TAH-tahkh KAHN-kee"],
+["Where do you come from?","my-mahn-TAH-tahkh khah-MOON-kee"],
+["I live in this village.","ky lyahkh-TAH-pee tee-yah-KOO-nee"],
+["Let's go to my house!","KHAH-koo hwah-SEEY-tah"]],
+"g":["In, from, to","-pi is in, -manta is from, and -man is towards: llaqtapi, in the village; llaqtamanta, from the village; llaqtaman, to the village. There are no prepositions: they are all tails."]},
+
+{"w":[
+["family/community","EYE-lyoo"],
+["mother","MAH-mah"],
+["father","TY-tah"],
+["baby","HWAH-hwah"],
+["woman","HWAHR-mee"],
+["man","KHAH-ree"]],
+"f":[
+["your mother","mah-MY-kee"],
+["is (now)","KAH-shahn"],
+["how many","KHY-kahn"],
+["your brothers","hwow-kay-kee-KOO-nah"],
+["with a wife","hwahr-MEE-yokh"],
+["are you (asking)","kahn-KEE-choo"]],
+"p":[
+["Where is your mother?","my-PEE-tahkh mah-MY-kee KAH-shahn"],
+["How many are your brothers?","KHY-kahn hwow-kay-kee-KOO-nah"],
+["Are you a man with a wife?","hwahr-MEE-yokh kahn-KEE-choo"],
+["You are a baby.","HWAH-hwah KAHN-kee"]],
+"g":["The ayllu","It is the extended family and also the community that shares land. A man calls his brother wawqi and his sister pana; a woman calls them tura and ñaña."]},
+
+{"w":[
+["my house","HWAH-seey"],
+["your house","hwah-SEEY-kee"],
+["door","POON-koo"],
+["fire","NEE-nah"],
+["table","MEH-sah"],
+["beautiful","SOO-mahkh"]],
+"f":[
+["your house (asking)","hwah-seey-KEE-choo"],
+["the house (I mean)","hwah-SEH-kah"],
+["is beautiful","soo-MAHKH-mee"],
+["that (I mean)","CHY-kah"],
+["my father","TY-ty"],
+["in my house","hwah-SEEY-pee"]],
+"p":[
+["Is that your house?","chy hwah-seey-KEE-choo"],
+["Yes, that is my house.","ah-REE CHY-kah HWAH-seey"],
+["This house is beautiful.","ky hwah-SEH-kah soo-MAHKH-mee"],
+["My father is in my house.","TY-ty hwah-SEEY-pee KAH-shahn"]],
+"g":["As for the house","-qa points to what you are talking about: wasiqa, “the house, I mean”. And -chu, at the end, asks: wasiykichu, your house? Inca houses were built of stones fitted without mortar, and a knife won't go between them."]},
+
+{"w":[
+["eat/food","MEE-khwee"],
+["potato","PAH-pah"],
+["meat","EYE-chah"],
+["maize","SAH-rah"],
+["bread","TAHN-tah"],
+["I eat","mee-KHOO-nee"]],
+"f":[
+["we will eat","mee-KHOO-soon"],
+["meat (eating it)","eye-CHAH-tah"],
+["to eat (wanting it)","mee-KHOOY-tah"],
+["do you want","moo-nahn-KEE-choo"]],
+"p":[
+["I eat.","NYOH-kah mee-KHOO-nee"],
+["Come on, we will eat.","KHAH-koo mee-KHOO-soon"],
+["I eat meat.","NYOH-kah eye-CHAH-tah mee-KHOO-nee"],
+["Do you want to eat?","mee-KHOOY-tah moo-nahn-KEE-choo"]],
+"g":["Three thousand potatoes","Papa is a Quechua word, and in the Andes there are more than three thousand kinds. English has taken from Quechua quinoa, llama, condor, puma, pampa, coca and jerky, from ch'arki. Kh carries a puff of breath, and the t' of t'anta, a click."]},
+
+{"w":[
+["water","OO-noo"],
+["hot","KOH-nyee"],
+["cold","CHEE-ree"],
+["coca","KOO-kah"],
+["maize beer","AHK-hah"],
+["drink/to drink","OO-pyy"]],
+"f":[
+["is there any","KAHN-choo"],
+["water (another word)","yah-KOH-kah"],
+["gives life","kow-SAH-cheen"],
+["coca (fondly)","koo-kah-CHAH-tah"],
+["I chew","ah-kwee-KOO-nee"]],
+"p":[
+["Is there any water?","OO-noo KAHN-choo"],
+["Is there any hot water?","KOH-nyee OO-noo KAHN-choo"],
+["Water gives life.","yah-KOH-kah kow-SAH-cheen"],
+["I chew coca.","NYOH-kah koo-kah-CHAH-tah ah-kwee-KOO-nee"]],
+"g":["Unu and yaku","In Cusco water is unu, and in Ayacucho and other places, yaku. Coca leaves have been chewed for thousands of years against hunger and altitude sickness, and are offered to the earth. With -cha you say it fondly: kukacha."]},
+
+{"w":[
+["one","khookh"],
+["two","EES-ky"],
+["three","KEEN-sah"],
+["four","TAH-hwah"],
+["five","PES-kah"],
+["six","SOKH-tah"]],
+"f":[
+["are singing","tah-kee-SHAHN-koo"]],
+"p":[
+["One, two, three.","khookh EES-ky KEEN-sah"],
+["One, two, three, four, five.","khookh EES-ky KEEN-sah TAH-hwah PES-kah"],
+["Two women are singing.","EES-ky HWAHR-mee tah-kee-SHAHN-koo"],
+["Four people are singing.","TAH-hwah ROO-nah tah-kee-SHAHN-koo"]],
+"g":["The four parts together","From tawa, four, comes Tawantinsuyu, “the four regions together”, the name the Incas gave their country. After a number there is no need for a plural: iskay warmi, two woman."]},
+
+{"w":[
+["seven","KAHN-chees"],
+["eight","POO-sahkh"],
+["nine","ES-kon"],
+["ten","CHOON-kah"],
+["hundred","PAH-chahkh"],
+["year","HWAH-tah"]],
+"f":[
+["how much","KHY-kah"],
+["with years (asking)","hwah-tah-YOKH-tahkh"],
+["with one","khookh-NEE-yokh"]],
+"p":[
+["How old are you?","KHY-kah hwah-tah-YOKH-tahkh KAHN-kee"],
+["Twenty.","EES-ky CHOON-kah"],
+["Eleven.","CHOON-kah khookh-NEE-yokh"]],
+"g":["Ten with one","The numbers are crystal clear: chunka hukniyuq, “ten with one”; iskay chunka, two tens. The Incas kept them on khipus, cords with knots that counted in tens."]},
+
+{"w":[
+["day","POON-chy"],
+["night","TOO-tah"],
+["now/today","KOO-nahn"],
+["tomorrow/morning","pah-KAH-reen"],
+["moon/month","KEE-lyah"],
+["sun","EEN-tee"]],
+"f":[
+["good","AH-lyeen"],
+["until tomorrow","pah-kah-reen-KAH-mah"],
+["shines","KAHN-chahn"]],
+"p":[
+["Good day.","AH-lyeen POON-chy"],
+["Good night.","AH-lyeen TOO-tah"],
+["See you tomorrow.","pah-kah-reen-KAH-mah"],
+["Today the sun shines.","KOO-nahn EEN-tee KAHN-chahn"]],
+"g":["The future is behind you","Pacha is both time and the world. And ñawpa, in front, is used for the past, because what you have lived through can be seen; what is to come, qhipa, is behind your back. Inti, the sun, was the father of the Incas."]},
+
+{"w":[
+["earth/time","PAH-chah"],
+["rain","PAH-rah"],
+["snow","REE-tee"],
+["wind","HWY-rah"],
+["star","KOY-lyoor"],
+["cloud","PHOO-yoo"]],
+"f":[
+["it is raining","pah-RAH-shahn"],
+["it is snowing","ree-TEE-shahn"],
+["how cold!","ah-lah-LOW"],
+["how hot!","ah-chah-CHOW"]],
+"p":[
+["It is raining.","pah-RAH-shahn"],
+["It is snowing.","ree-TEE-shahn"],
+["How cold!","ah-lah-LOW"],
+["How hot!","ah-chah-CHOW"],
+["Mother Earth.","PAH-chah MAH-mah"]],
+"g":["Alalaw, achachaw","Quechua has a cry for everything: alalaw, cold; achachaw, heat or a burn; ananaw, pain; añañaw, how tasty. Pachamama is given a drink before anyone else, by pouring a little on the ground."]},
+
+{"w":[
+["red","POO-kah"],
+["black","YAH-nah"],
+["white","YOO-rahkh"],
+["green","KOH-meer"],
+["blue","AHN-kahs"],
+["yellow","KEH-lyoo"]],
+"f":[
+["apple","mahn-ZAH-nah"],
+["is red","poo-KAH-mee"],
+["the cat (I mean)","mee-CHEH-kah"],
+["is black","YAH-nahm"]],
+"p":[
+["This apple is red.","ky mahn-ZAH-nah poo-KAH-mee"],
+["The cat is black.","mee-CHEH-kah YAH-nahm"],
+["You are an apple.","mahn-ZAH-nah KAHN-kee"]],
+"g":["Mi or m","-mi, what I know at first hand, becomes -m after a vowel: yana, yanam. The q' and k' are said with a dry pop, with no air from the lungs. With wool dyed in these colours each village weaves its history."]},
+
+{"w":[
+["dog","AHLY-koh"],
+["cat","MEE-chee"],
+["llama","LYAH-mah"],
+["condor","KOON-toor"],
+["puma","POO-mah"],
+["fish","CHAHLY-hwah"]],
+"f":[
+["my dog (I mean)","ahly-KOY-kah"],
+["is big","khah-TOON-mee"],
+["a llama? (asking)","lyah-MAH-choo"]],
+"p":[
+["My dog is big.","ahly-KOY-kah khah-TOON-mee"],
+["A llama?","lyah-MAH-choo"],
+["You are a dog.","AHLY-koh KAHN-kee"]],
+"g":["Sky, earth and the world below","The condor, the puma and the snake, amaru, are the three Andean worlds: the one above, this one and the one inside. They say Cusco was laid out in the shape of a puma."]},
+
+{"w":[
+["head","OO-mah"],
+["eye","NYAH-hwee"],
+["hand","MAH-kee"],
+["foot","CHAH-kee"],
+["heart","SON-koh"],
+["ear","REEN-ree"]],
+"f":[
+["I am ill","on-koh-SHAH-nee"],
+["ouch!","ah-nah-NOW"],
+["help me","yah-nah-PAH-hwy"],
+["my little dove","oor-PEE-chy"],
+["my heart","SON-koy"]],
+"p":[
+["I am ill.","on-koh-SHAH-nee"],
+["Ouch!","ah-nah-NOW"],
+["Help me!","yah-nah-PAH-hwy"],
+["My little dove, my heart.","oor-PEE-chy SON-koy"]],
+"g":["Thank you from the heart","Urpichay sunquy, little dove of my heart, is a very graceful way of saying thank you. Next to q, the vowels i and u open up: sunqu sounds SON-koh."]},
+
+{"w":[
+["sing/song","TAH-keey"],
+["dance/to dance","TOO-swee"],
+["I sing","tah-KEE-nee"],
+["I dance","too-SOO-nee"],
+["festival","RY-mee"],
+["long flute","peen-KOOY-lyoo"]],
+"f":[
+["we will sing","tah-KEE-soon"],
+["we will dance","too-SOO-soon"],
+["the song","tah-KAY-kah"],
+["makes people dance","too-SOO-cheen"]],
+"p":[
+["I sing.","NYOH-kah tah-KEE-nee"],
+["I dance.","NYOH-kah too-SOO-nee"],
+["Come on, we will sing.","KHAH-koo tah-KEE-soon"],
+["Come on, we will dance.","KHAH-koo too-SOO-soon"],
+["The song makes people dance.","tah-KAY-kah too-SOO-cheen"]],
+"g":["Making others do","-chi is “to make someone do”: tusun, dances; tusuchin, makes people dance. On the 24th of June Cusco celebrates Inti Raymi, the festival of the sun, just when the days begin to get longer."]},
+
+{"w":[
+["want/love/to want","MOO-ny"],
+["I want","moo-NAH-nee"],
+["I love you","moo-NY-kee"],
+["my love","moo-NAHS-ky"],
+["kiss/to kiss","MOO-chy"],
+["love tenderly/to love tenderly","KHOO-yy"]],
+"f":[
+["you love me","moo-nah-HWAHN-kee"],
+["I want (after not)","moo-nah-NEE-choo"],
+["him/her","PY-tah"]],
+"p":[
+["I love you.","moo-NY-kee"],
+["Yes, you love me.","ah-REE moo-nah-HWAHN-kee"],
+["I love him.","PY-tah moo-NAH-nee"],
+["I do not want to.","MAH-nah moo-nah-NEE-choo"]],
+"g":["The two in one word","The verb says who loves and whom: munayki, I you; munawanki, you me. Munay is also “lovely”: munay warmi, a lovely woman."]},
+
+{"w":[
+["go/to go","reey"],
+["road/way","nyahn"],
+["walk/to walk","POO-reey"],
+["I walk","poo-REE-nee"],
+["right","PAH-nyah"],
+["left","LYOH-keh"]],
+"f":[
+["to the right","pah-NYAH-mahn"],
+["turn","moo-YOO-reey"],
+["to the left","lyoh-KEH-mahn"],
+["where to","my-MAHN-tahkh"],
+["you are going","ree-SHAHN-kee"]],
+"p":[
+["I walk.","NYOH-kah poo-REE-nee"],
+["Turn to the right.","pah-NYAH-mahn moo-YOO-reey"],
+["Turn to the left.","lyoh-KEH-mahn moo-YOO-reey"],
+["Where are you going?","my-MAHN-tahkh ree-SHAHN-kee"]],
+"g":["Qhapaq Ñan","The Royal Road of the Incas added up to more than 30,000 kilometres, with hanging bridges of plaited straw. The one at Q'eswachaka is woven again every June, as it was five hundred years ago. No wheels and no horses: on foot."]},
+
+{"w":[
+["school","YAH-chy HWAH-see"],
+["know/knowledge","YAH-chy"],
+["read/to read","nyah-HWEEN-chy"],
+["write/to write","KELY-ky"],
+["teacher","yah-CHAH-chekh"],
+["ask/to ask","TAH-pwee"]],
+"f":[
+["I will go","REE-sahkh"],
+["to school","yah-chy-hwah-SEE-mahn"],
+["I read","nyah-hween-CHAH-nee"],
+["teacher (from Spanish)","mah-YEES-troo"]],
+"p":[
+["I will go to school.","NYOH-kah REE-sahkh yah-chy-hwah-SEE-mahn"],
+["I read.","NYOH-kah nyah-hween-CHAH-nee"],
+["Who is the teacher?","PEE-tahkh mah-YEES-troo"]],
+"g":["The house of knowledge","Yachay wasi was already the school of the Inca nobles in Cusco. To read, ñawinchay, comes from ñawi, eye: “to eye”. The first Quechua dictionary was printed in 1560, in Valladolid, by friar Domingo de Santo Tomás."]},
+
+{"w":[
+["work/to work","LYAHN-ky"],
+["farmed field","CHAH-khrah"],
+["do/make/to do","ROO-hwy"],
+["weave/to weave","AH-hwy"],
+["communal work","MEEN-kah"],
+["sow/to sow","TAHR-pwee"]],
+"f":[
+["you are doing","roo-hwah-SHAHN-kee"],
+["people","roo-nah-KOO-nah"],
+["works","LYAHN-kahn"],
+["for my family","eye-LYOOY-pahkh"],
+["I work","lyahn-KAH-nee"]],
+"p":[
+["What are you doing?","ee-MAH-tahkh roo-hwah-SHAHN-kee"],
+["People work.","roo-nah-KOO-nah LYAHN-kahn"],
+["I work for my family.","eye-LYOOY-pahkh lyahn-KAH-nee"]],
+"g":["Mink'a and ayni","The mink'a is work by everyone for everyone: a roof, a water channel, a road. Afterwards there is food and music. -kuna makes the plural: runa, runakuna."]},
+
+{"w":[
+["market","KHAH-too"],
+["money/silver","KOLY-keh"],
+["buy/to buy","RAHN-teey"],
+["clothes","PAH-chah"],
+["shawl (worn on the back)","LYEEKH-lyah"],
+["hat (with earflaps)","CHOO-lyoo"]],
+"f":[
+["how much is it","my-kah-PEE-tahkh"],
+["just pesos","peh-SOS-lyah"],
+["costs","BAH-len"],
+["book (buying it)","lyoo-ROO-tah"],
+["I bought","rahn-ter-KAH-nee"]],
+"p":[
+["The clothes are fine.","PAH-chah ah-LYEEN-mee"],
+["How much is this potato?","my-kah-PEE-tahkh ky PAH-pah"],
+["It costs just two pesos.","EES-ky peh-SOS-lyah BAH-len"],
+["I bought a book.","khookh lyoo-ROO-tah rahn-ter-KAH-nee"]],
+"g":["-lla, softly","-lla means “only, just”, and it also softens: in Andean Spanish people say nomás, “just”, all the time because of it. -rqa makes the past: rantini, I buy; rantirqani, I bought."]},
+
+{"w":[
+["sleep/to sleep","POO-nywee"],
+["I sleep","poo-NYOO-nee"],
+["rest/breath","SAH-my"],
+["have a rest","sah-mah-REE-kwee"],
+["sit down","TEE-yy"],
+["dream/to dream","MOS-koy"]],
+"f":[
+["by my side","lah-ROOY-pee"]],
+"p":[
+["I sleep.","NYOH-kah poo-NYOO-nee"],
+["Have a rest.","sah-mah-REE-kwee"],
+["Come, sit down by my side!","KHAH-mwee lah-ROOY-pee TEE-yy"]],
+"g":["A polite language","-ri and -yku soften orders: samay is rest, and samarikuy, have a little rest, go on. Samay is also breath, the breath of life."]},
+
+{"w":[
+["child","HWAHR-mah"],
+["play/to play","POOKH-ly"],
+["laugh/to laugh","AH-seey"],
+["cry/to cry","HWAH-ky"],
+["grow/always","HWEE-ny"],
+["happy/joyful","KOO-see"]],
+"f":[
+["the children","hwahr-mah-koo-NAH-kah"],
+["let them play","pookh-lyah-CHOON-koo"],
+["the food","mee-KHOY-kah"],
+["makes you grow","hwee-NYAH-cheen"],
+["sadness","lyah-kee-KOY-kah"],
+["makes you cry","hwah-KAH-cheen"]],
+"p":[
+["The children, let them play!","hwahr-mah-koo-NAH-kah pookh-lyah-CHOON-koo"],
+["Food makes you grow.","mee-KHOY-kah hwee-NYAH-cheen"],
+["Sadness makes you cry.","lyah-kee-KOY-kah hwah-KAH-cheen"]],
+"g":["Tears and laughter","Here is -chi again, “to make”. In the Andes children travelled wrapped in the lliklla, on their mother's back, and at the age of two their hair was cut for the first time at a party, the rutuchikuy."]},
+
+{"w":[
+["don't","AH-mah"],
+["thief","SOO-ah"],
+["liar","LYOO-lyah"],
+["lazy","KEH-lyah"],
+["sorrow","LYAH-keey"],
+["fear","MAHN-chy"]],
+"f":[
+["come (after don't)","khah-MOOY-choo"],
+["you all go away (after don't)","reey-CHEES-choo"],
+["again","KOO-teen"],
+["speak to me","ree-MAH-py"]],
+"p":[
+["Don't be a thief, don't be a liar, don't be lazy.","AH-mah SOO-ah AH-mah LYOO-lyah AH-mah KEH-lyah"],
+["Don't come.","AH-mah khah-MOOY-choo"],
+["Don't go away, all of you.","AH-mah reey-CHEES-choo"],
+["Speak to me again.","KOO-teen ree-MAH-py"]],
+"g":["Three rules","“Ama sua, ama llulla, ama qilla” is known as the law of the Incas, and Bolivia put it in its Constitution. Historians aren't sure it is that old: it doesn't appear in the first chronicles."]},
+
+{"w":[
+["mountain","OR-koh"],
+["river","MAH-yoo"],
+["lake","KOH-chah"],
+["tree","SAH-chah"],
+["stone","ROO-mee"],
+["flower","TEE-kah"]],
+"f":[
+["from the tree","mahly-kee-MAHN-tah"],
+["falls","oor-MY-moon"],
+["big","KHAH-toon"],
+["there is/there are","kahn"]],
+"p":[
+["The apple falls from the tree.","mahn-ZAH-nah mahly-kee-MAHN-tah oor-MY-moon"],
+["There are good people in this village.","AH-lyeen roo-nah-KOO-nah kahn ky lyahkh-TAH-pee"],
+["Is that your big house?","chy KHAH-toon hwah-seey-KEE-choo"]],
+"g":["The apus","High mountains are apus, lords who look after the village, and people speak to them. Machu Picchu is “old mountain”, and Huayna Picchu, “young mountain”. In Cusco, that of Ausangate is the most respected."]},
+
+{"w":[
+["small/little","KHOO-chwee"],
+["long/tall","SOO-nee"],
+["old (of things)","MOW-kah"],
+["new","MOO-sokh"],
+["very","AHN-chah"],
+["far","KAH-roo"]],
+"f":[
+["he (I mean)","PY-kah"],
+["is Pedro","PEE-droom"],
+["it is he who","PY-mee"]],
+"p":[
+["He is tall.","PY-kah SOO-nee"],
+["Very well.","AHN-chah ah-LYEEN-mee"],
+["This person is Pedro.","ky ROO-nah PEE-droom"],
+["He is a good person.","PY-mee AH-lyeen ROO-nah"]],
+"g":["Pedro in Quechua","Quechua has only three vowels, a, i, u, and it adapts the words it borrows from Spanish: Pidru, liwru, mayistru, from Pedro, libro and maestro. Adjectives go in front, as in English: allin runa, good person."]},
+
+{"w":[
+["when","MY-kahkh"],
+["leave/to leave","REE-pwee"],
+["come back","koo-TEE-mwee"],
+["forget/to forget","KON-ky"],
+["wait/to wait","SOO-yy"],
+["each/alone","SAH-pah"]],
+"f":[
+["I miss you","lyah-kee-KOOY-kee"],
+["when (asking)","khy-KAHKH-tahkh"],
+["you leave","ree-POON-kee"],
+["if you want","moo-nahp-TEEY-kee"],
+["I will come back","koo-tee-MOO-sahkh"]],
+"p":[
+["I miss you.","NYOH-kah lyah-kee-KOOY-kee"],
+["When do you leave?","khy-KAHKH-tahkh ree-POON-kee"],
+["If you want, I will come back.","moo-nahp-TEEY-kee koo-tee-MOO-sahkh"]],
+"g":["The harawi","The harawi was the sad song of the Incas, the one for farewells, and from it comes the yaraví of the Andes. -pti is “if” or “when” with another person: munaptiyki, if you want."]},
+
+{"w":[
+["Inca","EEN-kah"],
+["region","SOO-yoo"],
+["knotted cords","KHEE-poo"],
+["messenger","CHAHS-kee"],
+["lord/sacred mountain","AH-poo"],
+["gold","KOH-ree"]],
+"f":[
+["well (doing it)","ah-LYEEN-tah"],
+["tie","KHEE-pwee"],
+["the lace","hwah-TOO-tah"],
+["just times","koo-TEE-lyahn"],
+["to Machu Picchu","mah-choo-peekh-choo-TAH-kah"],
+["I went","rer-KAH-nee"]],
+"p":[
+["Tie that lace well!","ah-LYEEN-tah KHEE-pwee chy hwah-TOO-tah"],
+["I went to Machu Picchu just twice.","EES-ky koo-TEE-lyahn mah-choo-peekh-choo-TAH-kah rer-KAH-nee"],
+["Yes, let's go!","ah-REE KHAH-koo"]],
+"g":["The chaskis","They ran in relays, with a khipu and the message by heart, and news went from Quito to Cusco in about ten days. Inka was only the king. The last one to resist, Túpac Amaru, died in 1572."]},
+
+{"w":[
+["help/to help","yah-NAH-py"],
+["today for you, tomorrow for me","EYE-nee"],
+["companion","MAH-see"],
+["together","KOOS-kah"],
+["thank you/thanks","sool-PY-kee"],
+["please","ah-LYEE-choo"]],
+"f":[
+["forgive me","pahm-pah-chy-KOO-hwy"],
+["not (strongly)","MAH-nahm"],
+["you alone","sah-pah-ly-KEE-choo"]],
+"p":[
+["Thank you.","sool-PY-kee"],
+["Please.","ah-LYEE-choo"],
+["Forgive me.","pahm-pah-chy-KOO-hwy"],
+["You are not alone!","MAH-nahm sah-pah-ly-KEE-choo kah-SHAHN-kee"]],
+"g":["Ayni","Today I help you with your house and tomorrow you help me with mine: it is the unwritten law of the Andean villages, and it holds with the earth too, which gives if it is given to."]},
+
+{"w":[
+["life/live","KOW-sy"],
+["death/die","HWAH-nywee"],
+["memory/think","YOO-yy"],
+["old (of people)","MAH-choo"],
+["be born/dawn","pah-KAH-reey"],
+["bliss","SAH-mee"]],
+"f":[
+["I remember (after not)","yoo-yah-ree-NEE-choo"],
+["I am singing","tah-kee-SHAH-nee"],
+["in order to live","kow-sah-NY-pahkh"],
+["tell me","NEE-py"]],
+"p":[
+["I do not remember.","MAH-nah yoo-yah-ree-NEE-choo"],
+["I am singing in order to live.","tah-kee-SHAH-nee kow-sah-NY-pahkh"],
+["Tell me again.","KOO-teen NEE-py"]],
+"g":["Sumaq kawsay","“Good living”, living at peace with people and with the earth: the idea is in the Constitution of Ecuador. The second sentence could be a street musician's motto."]},
+
+{"w":[
+["for ever","hwee-NY-pahkh"],
+["daybreak","ee-LYAH-reey"],
+["joy","koo-SEE-kwee"],
+["powerful","KHAH-pahkh"],
+["outside/on top","KHAH-hwah"],
+["inside","OO-khoo"]],
+"f":[
+["day is breaking","pah-kah-ree-MOO-shahn"],
+["it is getting light","ee-lyah-ree-MOO-shahn"],
+["when I speak","ree-MAHS-py"],
+["I am glad","koo-see-KOO-nee"],
+["until the time","koo-tee-KAH-mah"]],
+"p":[
+["Day is breaking, it is getting light.","pah-kah-ree-MOO-shahn ee-lyah-ree-MOO-shahn"],
+["When I speak Quechua, I am glad.","ree-MAHS-py roo-nah-see-MEE-tah koo-see-KOO-nee"],
+["Until another time!","khookh koo-tee-KAH-mah"]],
+"g":["You have reached the end","Now you know the main thing about Quechua: that it all happens at the tail. Under “Poems” you have an Inca poem copied down by the Inca Garcilaso and the oldest song in several voices printed in the Americas. Tupananchiskama!"]}],
+
+"poemas":{"titulo":"Harawikuna","texto":"An Inca poem and the first song in several voices printed in the Americas, explained word by word. Tap a line to see what it says.",
+"poemas":[
+{"a":"Anonymous Inca",
+"d":"Copied by the Inca Garcilaso in 1609",
+"c":"It explains the rain: a princess keeps the water in a jar in the sky, and her brother breaks it with a blow. Garcilaso says it was recorded on khipus. It is given in today's spelling.",
+"v":[
+["Beautiful princess,","SOO-mahkh NYOOS-tah",[["beautiful","SOO-mahkh"],["princess","NYOOS-tah"]]],
+["your little brother","too-rah-LY-keem",[["it is your little brother","too-rah-LY-keem"]]],
+["your jar","pwee-nywee-KEE-tah",[["your jar","pwee-nywee-KEE-tah"]]],
+["is breaking.","pah-ker-KAH-yahn",[["is breaking","pah-ker-KAH-yahn"]]],
+["And that is why","KHEE-nah mahn-TAH-rah",[["thus","KHEE-nah"],["because of","mahn-TAH-rah"]]],
+["the thunder rolls,","koo-noo-NYOO-noon",[["it thunders","koo-noo-NYOO-noon"]]],
+["and lightning flashes.","ee-lyah-PAHN-tahkh",[["and lightning flashes","ee-lyah-PAHN-tahkh"]]],
+["And you, princess,","KAHN-ree NYOOS-tah",[["and you","KAHN-ree"]]],
+["your water","oo-nwee-KEE-tah",[["your water","oo-nwee-KEE-tah"]]],
+["will pour down as rain,","pah-rah-MOON-kee",[["you will rain","pah-rah-MOON-kee"]]],
+["and sometimes","my-neen-PEE-ree",[["and sometimes","my-neen-PEE-ree"]]],
+["you will send hail,","cheekh-chee-MOON-kee",[["you will hail","cheekh-chee-MOON-kee"]]],
+["you will send snow.","ree-tee-MOON-kee",[["you will snow","ree-tee-MOON-kee"]]]],
+"q":[
+["What does the brother break?","The jar","The house","The heart"],
+["What happens then?","Thunder and lightning","The sun comes out","The earth shakes"],
+["What does the princess do?","She makes it rain","She goes away","She sings"]]},
+
+{"a":"Anonymous",
+"d":"Printed in Lima in 1631",
+"c":"“Joy of heaven”. It is a hymn to the Virgin published by the priest Juan Pérez Bocanegra, perhaps composed by an indigenous pupil. It calls her tree and hope, the way Andean divinities were addressed. This is the first verse.",
+"v":[
+["Joy of heaven,","KHAH-nahkh PAH-chahp koo-see-KOOY-neen",[["heaven, the world above","KHAH-nahkh PAH-chah"],["its joy","koo-see-KOOY-neen"]]],
+["a thousand times I shall adore you,","hwah-rahn-KAHKH-tah moo-chahs-KY-kee",[["thousand","hwah-RAHN-kah"],["I shall kiss you, adore you","moo-chahs-KY-kee"]]],
+["tree that ripens fruit beyond number,","YOO-py ROO-roo POH-kokh MAHLY-kee",[["count","YOO-py"],["fruit","ROO-roo"],["tree","MAHLY-kee"]]],
+["hope of the people,","roo-nah-KOO-nahp soo-yah-KOOY-neen",[["of the people","roo-nah-KOO-nahp"],["their hope","soo-yah-KOOY-neen"]]],
+["support of those with no strength,","kahly-pah-NAHKH-pah keh-mee-KOOY-neen",[["of the one with no strength","kahly-pah-NAHKH-pah"],["their support","keh-mee-KOOY-neen"]]],
+["(hear) my call.","hwah-khyahs-KY-tah",[["my call","hwah-khyahs-KY-tah"]]]],
+"q":[
+["What is the Virgin compared to?","A tree","A river","Snow"],
+["Whom does she support?","The weak","Kings","Soldiers"]]}]},
+
+"info":{
+"familia": [
+"Quechuan",
+"Southern Quechua",
+"Cusco Quechua"
+],
+"hablantes": "Between 7 and 8 million",
+"detalle": "It is a family of languages rather than a single one: a speaker from Áncash and one from Cusco don't understand each other well. The southern one, that of this course, is the most widely spoken. It is official in Peru, Bolivia and Ecuador, but in the cities many parents stop teaching it.",
+"historia": [
+"It was not born in Cusco: linguists believe it came from the coast and central highlands of Peru, many centuries before the Incas. The Incas took it up as the language of their government in the 15th century.",
+"The missionaries used it for preaching and carried it even further. In 1560 friar Domingo de Santo Tomás printed its first grammar. After the rebellion of Túpac Amaru II, in 1780, the authorities persecuted it.",
+"In 1975 Peru was the first country in the Americas to make an indigenous language official. Today there are bilingual schools, television news, novels and even rap in Quechua."
+],
+"fuentes": [
+[
+"Wikipedia: Quechuan languages",
+"https://en.wikipedia.org/wiki/Quechuan_languages"
+],
+[
+"Wikipedia: Cusco Quechua",
+"https://en.wikipedia.org/wiki/Cusco_Quechua"
+],
+[
+"Wikipedia: Hanacpachap cussicuinin",
+"https://en.wikipedia.org/wiki/Hanacpachap_cussicuinin"
+]
+]
+},
+
+"arte":"Machu Picchu with its terraces and stone houses under an Inca sun with a face. A llama with a colourful blanket and tassels, and a condor in flight",
+
+"creditos":"# Sources of the Quechua course\n\nVariety: Southern Quechua, that of Cusco, in the three-vowel spelling.\n\nSentences: none of them is made up, but many have been put into the Cusco form (kashani for kachkani or kasani, mikhuy for mikuy). The original is given.\n\n- [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). We cannot tell whether all its authors are native speakers. It mixes varieties from Peru, Bolivia and Ecuador.\n- The [Wikivoyage](https://en.wikivoyage.org/wiki/Quechua_phrasebook) phrasebook, CC BY-SA.\n- “Ama sua, ama llulla, ama qilla”, a very well-known saying, quoted from memory. It is called the law of the Incas, but its age is disputed.\n\nWords: chosen from memory. They have not been checked one by one against a dictionary; many also appear in the sentences.\n\nPoems, in the public domain: “Sumaq ñusta”, copied by the Inca Garcilaso in the Comentarios reales (1609), quoted from memory and put into today's spelling; and the first verse of [Hanaq pachap kusikuynin](https://en.wikipedia.org/wiki/Hanacpachap_cussicuinin) (1631), read on Wikipedia and modernised.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them. The pronunciation was adapted from the Spanish version of the course.\n\nFlag: our own drawing of the wiphala, emblem of the Andean peoples and official flag of Bolivia together with the tricolour. It was chosen for the course. In Peru it is used less; in Cusco the flag is another one, that of the rainbow. It is not certain that the Incas used it. Cover and border: drawn for the app, with invented tocapus.\n=etiquetas\n\n## Rimaykullayki\n- Rimaykullayki. — Hello. (Wikivoyage)\n- Allillanchu? — How are things? ([Tatoeba 773460](https://tatoeba.org/en/sentences/show/773460), marloncori. Original: «Allillanchu, Mike?»)\n- Allillanmi. — Very well. ([Tatoeba 773463](https://tatoeba.org/en/sentences/show/773463), marloncori)\n- Tupananchiskama! — Until we meet again! ([Tatoeba 773533](https://tatoeba.org/en/sentences/show/773533), marloncori)\n\n## Imaynataq kashanki?\n- Imaynataq kashanki? — How are you? ([Tatoeba 13966682](https://tatoeba.org/en/sentences/show/13966682), IdiomHunter)\n- Allinmi kashani. — I am fine. ([Tatoeba 13963443](https://tatoeba.org/en/sentences/show/13963443), IdiomHunter)\n- Llakisqan kashani. — I am sad. ([Tatoeba 5543916](https://tatoeba.org/en/sentences/show/5543916), diegohn)\n- Kusikushani. — I am happy. ([Tatoeba 773541](https://tatoeba.org/en/sentences/show/773541), marloncori. Original: «Kusikusani reqsisuspay.»)\n\n## Sutiy\n- Imataq sutiyki? — What is your name? ([Tatoeba 13967055](https://tatoeba.org/en/sentences/show/13967055), IdiomHunter)\n- Jack sutiy. — My name is Jack. ([Tatoeba 773467](https://tatoeba.org/en/sentences/show/773467), marloncori)\n- Pitaq pay? — Who is he? ([Tatoeba 13967029](https://tatoeba.org/en/sentences/show/13967029), IdiomHunter)\n- Imataq kay? — What is this? ([Tatoeba 773356](https://tatoeba.org/en/sentences/show/773356), marloncori)\n- Imataq chay? — What is that? ([Tatoeba 773357](https://tatoeba.org/en/sentences/show/773357), marloncori)\n\n## Runasimi\n- Ñuqa rimani. — I speak. ([Tatoeba 13960091](https://tatoeba.org/en/sentences/show/13960091), IdiomHunter)\n- Yachakuni runasimita. — I am learning Quechua. ([Tatoeba 774872](https://tatoeba.org/en/sentences/show/774872), marloncori)\n- Mana yachanichu. — I do not know. ([Tatoeba 7248513](https://tatoeba.org/en/sentences/show/7248513), Juanpa)\n- Runa kanki. — You are a person. ([Tatoeba 13966604](https://tatoeba.org/en/sentences/show/13966604), IdiomHunter)\n\n## Maymanta?\n- Maymantataq kanki? — Where are you from? ([Tatoeba 7757304](https://tatoeba.org/en/sentences/show/7757304), Rockaround)\n- Maymantataq hamunki? — Where do you come from? ([Tatoeba 7757314](https://tatoeba.org/en/sentences/show/7757314), Rockaround)\n- Kay llaqtapi tiyakuni. — I live in this village. ([Tatoeba 13967124](https://tatoeba.org/en/sentences/show/13967124), IdiomHunter)\n- Haku wasiyta! — Let's go to my house! ([Tatoeba 773446](https://tatoeba.org/en/sentences/show/773446), marloncori)\n\n## Ayllu\n- Maypitaq mamayki kashan? — Where is your mother? ([Tatoeba 13967130](https://tatoeba.org/en/sentences/show/13967130), IdiomHunter)\n- Hayk'an wawqiykikuna? — How many are your brothers? ([Tatoeba 8359495](https://tatoeba.org/en/sentences/show/8359495), diegohn)\n- Warmiyuq kankichu? — Are you a man with a wife? ([Tatoeba 773307](https://tatoeba.org/en/sentences/show/773307), marloncori)\n- Wawa kanki. — You are a baby. ([Tatoeba 13966627](https://tatoeba.org/en/sentences/show/13966627), IdiomHunter)\n\n## Wasi\n- Chay wasiykichu? — Is that your house? ([Tatoeba 773422](https://tatoeba.org/en/sentences/show/773422), marloncori)\n- Arí, chayqa wasiy. — Yes, that is my house. ([Tatoeba 773424](https://tatoeba.org/en/sentences/show/773424), marloncori)\n- Kay wasiqa sumaqmi. — This house is beautiful. ([Tatoeba 14099072](https://tatoeba.org/en/sentences/show/14099072), Lily_at_School)\n- Taytay wasiypi kashan. — My father is in my house. ([Tatoeba 13959242](https://tatoeba.org/en/sentences/show/13959242), IdiomHunter. Original: «Taytay wasiypi kachkan.»)\n\n## Mikhuy\n- Ñuqa mikhuni. — I eat. ([Tatoeba 13959930](https://tatoeba.org/en/sentences/show/13959930), IdiomHunter)\n- Haku mikhusun. — Come on, we will eat. ([Tatoeba 13972461](https://tatoeba.org/en/sentences/show/13972461), IdiomHunter)\n- Ñuqa aychata mikhuni. — I eat meat. ([Tatoeba 6842570](https://tatoeba.org/en/sentences/show/6842570), Rockaround. Original: «Ñuqa aychatam mikuni.»)\n- Mikhuyta munankichu? — Do you want to eat? ([Tatoeba 773322](https://tatoeba.org/en/sentences/show/773322), marloncori. Original: «Mikuyta munankichu?»)\n\n## Unu\n- Unu kanchu? — Is there any water? ([Tatoeba 773341](https://tatoeba.org/en/sentences/show/773341), marloncori)\n- Quñi unu kanchu? — Is there any hot water? ([Tatoeba 773343](https://tatoeba.org/en/sentences/show/773343), marloncori. Original: «Kuñi unu kanchu?»)\n- Yakuqa kawsachin. — Water gives life. ([Tatoeba 13968904](https://tatoeba.org/en/sentences/show/13968904), IdiomHunter)\n- Ñuqa kukachata akuykuni. — I chew coca. ([Tatoeba 13963683](https://tatoeba.org/en/sentences/show/13963683), IdiomHunter)\n\n## Huk, iskay, kinsa\n- Huk, iskay, kinsa. — One, two, three. ([Tatoeba 13962750](https://tatoeba.org/en/sentences/show/13962750), IdiomHunter)\n- Huk, iskay, kinsa, tawa, pisqa. — One, two, three, four, five. ([Tatoeba 13962751](https://tatoeba.org/en/sentences/show/13962751), IdiomHunter)\n- Iskay warmi takishanku. — Two women are singing. ([Tatoeba 774857](https://tatoeba.org/en/sentences/show/774857), marloncori. Original: «Iskay warmi takisanku.»)\n- Tawa runa takishanku. — Four people are singing. ([Tatoeba 774860](https://tatoeba.org/en/sentences/show/774860), marloncori. Original: «Tawa runa takisanku.»)\n\n## Hayk'a wata?\n- Hayk'a watayuqtaq kanki? — How old are you? ([Tatoeba 7757388](https://tatoeba.org/en/sentences/show/7757388), Rockaround. Original: «Hayka watayuqtaq kanki?»)\n- Iskay chunka. — Twenty. (Wikivoyage)\n- Chunka hukniyuq. — Eleven. (Wikivoyage)\n\n## P'unchay\n- Allin p'unchay. — Good day. (Wikivoyage)\n- Allin tuta. — Good night. (Wikivoyage)\n- Paqarinkama. — See you tomorrow. ([Tatoeba 773527](https://tatoeba.org/en/sentences/show/773527), marloncori)\n- Kunan inti k'anchan. — Today the sun shines. ([Tatoeba 13961168](https://tatoeba.org/en/sentences/show/13961168), IdiomHunter)\n\n## Pacha\n- Parashan. — It is raining. ([Tatoeba 774881](https://tatoeba.org/en/sentences/show/774881), marloncori. Original: «Parasan.»)\n- Rit'ishan. — It is snowing. ([Tatoeba 774882](https://tatoeba.org/en/sentences/show/774882), marloncori. Original: «Ritisan.»)\n- Alalaw! — How cold! ([Tatoeba 7757394](https://tatoeba.org/en/sentences/show/7757394), Rockaround)\n- Achachaw! — How hot! ([Tatoeba 7757393](https://tatoeba.org/en/sentences/show/7757393), Rockaround)\n- Pacha mama. — Mother Earth. ([Tatoeba 1215609](https://tatoeba.org/en/sentences/show/1215609), wallebot)\n\n## Llimp'ikuna\n- Kay manzana pukami. — This apple is red. ([Tatoeba 13969849](https://tatoeba.org/en/sentences/show/13969849), IdiomHunter)\n- Michiqa yanam. — The cat is black. ([Tatoeba 3997935](https://tatoeba.org/en/sentences/show/3997935), Wayra)\n- Manzana kanki. — You are an apple. ([Tatoeba 13960145](https://tatoeba.org/en/sentences/show/13960145), IdiomHunter)\n\n## Uywakuna\n- Allquyqa hatunmi. — My dog is big. ([Tatoeba 14162278](https://tatoeba.org/en/sentences/show/14162278), HAGNi)\n- Llamachu? — A llama? ([Tatoeba 773428](https://tatoeba.org/en/sentences/show/773428), marloncori)\n- Allqu kanki. — You are a dog. ([Tatoeba 13966634](https://tatoeba.org/en/sentences/show/13966634), IdiomHunter. Original: «Alqo kanki.»)\n\n## Kurku\n- Unqushani. — I am ill. ([Tatoeba 6457209](https://tatoeba.org/en/sentences/show/6457209), diegohn. Original: «Unqushanin.»)\n- Ananaw! — Ouch! ([Tatoeba 7757396](https://tatoeba.org/en/sentences/show/7757396), Rockaround)\n- Yanapaway! — Help me! ([Tatoeba 7251854](https://tatoeba.org/en/sentences/show/7251854), Juanpa)\n- Urpichay sunquy. — My little dove, my heart. (Wikivoyage)\n\n## Taki\n- Ñuqa takini. — I sing. ([Tatoeba 13960090](https://tatoeba.org/en/sentences/show/13960090), IdiomHunter)\n- Ñuqa tusuni. — I dance. ([Tatoeba 13959668](https://tatoeba.org/en/sentences/show/13959668), IdiomHunter)\n- Haku takisun. — Come on, we will sing. ([Tatoeba 13972463](https://tatoeba.org/en/sentences/show/13972463), IdiomHunter)\n- Haku tususun. — Come on, we will dance. ([Tatoeba 13972462](https://tatoeba.org/en/sentences/show/13972462), IdiomHunter)\n- Takiyqa tusuchin. — The song makes people dance. ([Tatoeba 13968929](https://tatoeba.org/en/sentences/show/13968929), IdiomHunter)\n\n## Munay\n- Munayki. — I love you. ([Tatoeba 773544](https://tatoeba.org/en/sentences/show/773544), marloncori)\n- Arí, munawanki. — Yes, you love me. ([Tatoeba 773545](https://tatoeba.org/en/sentences/show/773545), marloncori)\n- Payta munani. — I love him. ([Tatoeba 774868](https://tatoeba.org/en/sentences/show/774868), marloncori)\n- Mana munanichu. — I do not want to. ([Tatoeba 7248511](https://tatoeba.org/en/sentences/show/7248511), Juanpa)\n\n## Ñan\n- Ñuqa purini. — I walk. ([Tatoeba 13960088](https://tatoeba.org/en/sentences/show/13960088), IdiomHunter)\n- Pañaman muyuriy. — Turn to the right. ([Tatoeba 5543910](https://tatoeba.org/en/sentences/show/5543910), diegohn)\n- Lluq'iman muyuriy. — Turn to the left. ([Tatoeba 5543913](https://tatoeba.org/en/sentences/show/5543913), diegohn)\n- Maymantaq rishanki? — Where are you going? ([Tatoeba 13967101](https://tatoeba.org/en/sentences/show/13967101), IdiomHunter)\n\n## Yachay wasi\n- Ñuqa risaq yachaywasiman. — I will go to school. ([Tatoeba 14074025](https://tatoeba.org/en/sentences/show/14074025), IdiomHunter)\n- Ñuqa ñawinchani. — I read. ([Tatoeba 13961753](https://tatoeba.org/en/sentences/show/13961753), IdiomHunter)\n- Pitaq mayistru? — Who is the teacher? ([Tatoeba 13959291](https://tatoeba.org/en/sentences/show/13959291), IdiomHunter)\n\n## Llank'ay\n- Imataq ruwashanki? — What are you doing? ([Tatoeba 13966689](https://tatoeba.org/en/sentences/show/13966689), IdiomHunter)\n- Runakuna llank'an. — People work. ([Tatoeba 13959269](https://tatoeba.org/en/sentences/show/13959269), IdiomHunter. Original: «Runakuna llamkan.»)\n- Aylluypaq llank'ani. — I work for my family. ([Tatoeba 5974617](https://tatoeba.org/en/sentences/show/5974617), diegohn)\n\n## Qhatu\n- P'acha allinmi. — The clothes are fine. ([Tatoeba 13964246](https://tatoeba.org/en/sentences/show/13964246), IdiomHunter)\n- Mayk'apitaq kay papa? — How much is this potato? ([Tatoeba 13967170](https://tatoeba.org/en/sentences/show/13967170), IdiomHunter)\n- Iskay pesoslla valen. — It costs just two pesos. ([Tatoeba 13967194](https://tatoeba.org/en/sentences/show/13967194), IdiomHunter)\n- Huk liwruta rantirqani. — I bought a book. ([Tatoeba 7209451](https://tatoeba.org/en/sentences/show/7209451), diegohn)\n\n## Samay\n- Ñuqa puñuni. — I sleep. ([Tatoeba 13960086](https://tatoeba.org/en/sentences/show/13960086), IdiomHunter)\n- Samarikuy. — Have a rest. ([Tatoeba 7757324](https://tatoeba.org/en/sentences/show/7757324), Rockaround)\n- Hamuy, laruypi tiyay! — Come, sit down by my side! ([Tatoeba 13963520](https://tatoeba.org/en/sentences/show/13963520), IdiomHunter)\n\n## Warmakuna\n- Warmakunaqa pukllachunku! — The children, let them play! ([Tatoeba 773592](https://tatoeba.org/en/sentences/show/773592), marloncori)\n- Mikhuyqa wiñachin. — Food makes you grow. ([Tatoeba 13968913](https://tatoeba.org/en/sentences/show/13968913), IdiomHunter)\n- Llakikuyqa waqachin. — Sadness makes you cry. ([Tatoeba 13968923](https://tatoeba.org/en/sentences/show/13968923), IdiomHunter)\n\n## Ama\n- Ama sua, ama llulla, ama qilla. — Don't be a thief, don't be a liar, don't be lazy. (dicho popular)\n- Ama hamuychu. — Don't come. ([Tatoeba 773583](https://tatoeba.org/en/sentences/show/773583), marloncori)\n- Ama riychischu. — Don't go away, all of you. ([Tatoeba 773586](https://tatoeba.org/en/sentences/show/773586), marloncori)\n- Kutin rimapay. — Speak to me again. ([Tatoeba 7255131](https://tatoeba.org/en/sentences/show/7255131), Juanpa)\n\n## Urqukuna\n- Manzana mallkimanta urmaymun. — The apple falls from the tree. ([Tatoeba 13959966](https://tatoeba.org/en/sentences/show/13959966), IdiomHunter)\n- Allin runakuna kan kay llaqtapi. — There are good people in this village. ([Tatoeba 13959246](https://tatoeba.org/en/sentences/show/13959246), IdiomHunter)\n- Chay hatun wasiykichu? — Is that your big house? ([Tatoeba 774852](https://tatoeba.org/en/sentences/show/774852), marloncori)\n\n## Imayna?\n- Payqa suni. — He is tall. ([Tatoeba 773335](https://tatoeba.org/en/sentences/show/773335), marloncori)\n- Ancha allinmi. — Very well. ([Tatoeba 13963086](https://tatoeba.org/en/sentences/show/13963086), IdiomHunter)\n- Kay runa Pidrum. — This person is Pedro. ([Tatoeba 773345](https://tatoeba.org/en/sentences/show/773345), marloncori)\n- Paymi allin runa. — He is a good person. ([Tatoeba 13963260](https://tatoeba.org/en/sentences/show/13963260), IdiomHunter)\n\n## Kutimuy\n- Ñuqa llakikuyki. — I miss you. ([Tatoeba 7757296](https://tatoeba.org/en/sentences/show/7757296), Rockaround)\n- Hayk'aqtaq ripunki? — When do you leave? ([Tatoeba 7757381](https://tatoeba.org/en/sentences/show/7757381), Rockaround. Original: «Haykaqtaq ripunki?»)\n- Munaptiyki kutimusaq. — If you want, I will come back. ([Tatoeba 774909](https://tatoeba.org/en/sentences/show/774909), marloncori)\n\n## Inkakuna\n- Allinta khipuy chay watuta! — Tie that lace well! ([Tatoeba 13963510](https://tatoeba.org/en/sentences/show/13963510), IdiomHunter)\n- Iskay kutillan Machupikchutaqa rirqani. — I went to Machu Picchu just twice. ([Tatoeba 13963470](https://tatoeba.org/en/sentences/show/13963470), IdiomHunter)\n- Arí, haku! — Yes, let's go! ([Tatoeba 773580](https://tatoeba.org/en/sentences/show/773580), marloncori)\n\n## Ayni\n- Sulpayki. — Thank you. (Wikivoyage)\n- Allichu. — Please. ([Tatoeba 13961137](https://tatoeba.org/en/sentences/show/13961137), IdiomHunter)\n- Pampachaykuway. — Forgive me. (Wikivoyage)\n- Manam sapallaykichu kashanki! — You are not alone! ([Tatoeba 8873321](https://tatoeba.org/en/sentences/show/8873321), diegohn. Original: «Manam sapallaykichu kachakanki!»)\n\n## Kawsay\n- Mana yuyarinichu. — I do not remember. ([Tatoeba 7248512](https://tatoeba.org/en/sentences/show/7248512), Juanpa)\n- Takishani kawsanaypaq. — I am singing in order to live. ([Tatoeba 774950](https://tatoeba.org/en/sentences/show/774950), marloncori. Original: «Takisani kawsanaypaq.»)\n- Kutin nipay. — Tell me again. ([Tatoeba 7255129](https://tatoeba.org/en/sentences/show/7255129), Juanpa)\n\n## Wiñaypaq\n- Paqarimushan, illarimushan. — Day is breaking, it is getting light. ([Tatoeba 13959407](https://tatoeba.org/en/sentences/show/13959407), IdiomHunter)\n- Rimaspay runasimita, kusikuni. — When I speak Quechua, I am glad. ([Tatoeba 774920](https://tatoeba.org/en/sentences/show/774920), marloncori)\n- Huk kutikama! — Until another time! ([Tatoeba 773530](https://tatoeba.org/en/sentences/show/773530), marloncori)\n"}

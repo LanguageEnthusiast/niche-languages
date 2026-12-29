@@ -1,0 +1,55 @@
+{"titulo":"Dánta",
+"texto":"La oración de san Patricio, el poema más recitado de Irlanda y uno de Pearse, explicados palabra por palabra. Toca cada verso para ver qué dice.",
+
+"poemas":[
+{"a":"Tradicional",
+"n":"Lúireach Phádraig",
+"d":"La coraza de san Patricio",
+"c":"Unos versos de la oración que la tradición atribuye a Patricio, pero que es de dos o tres siglos después. Se rezaba como una armadura antes de salir de viaje. Va en irlandés moderno.",
+"v":[
+["Críost liom, Críost romham,","críist lium críist róom","Cristo conmigo, Cristo delante de mí,",[["liom","lium","conmigo"],["romham","róom","delante de mí"]]],
+["Críost i mo dhiaidh, Críost istigh ionam,","críist i mo yía críist ishtíj únam","Cristo detrás de mí, Cristo dentro de mí,",[["i mo dhiaidh","i mo yía","detrás de mí"],["istigh","ishtíj","dentro"],["ionam","únam","en mí"]]],
+["Críost fúm, Críost os mo chionn,","críist fuum críist os mo jiún","Cristo debajo de mí, Cristo encima de mí,",[["fúm","fuum","debajo de mí"],["os mo chionn","os mo jiún","por encima de mí"]]],
+["Críost ar mo dheis, Críost ar mo chlé.","críist er mo yesh críist er mo jlee","Cristo a mi derecha, Cristo a mi izquierda.",[["dheis","yesh","derecha"],["chlé","jlee","izquierda"]]]],
+"q":[
+["¿Dónde está Cristo, según la oración?","Por todas partes","Solo delante","En la iglesia"],
+["¿Qué era una lúireach?","Una coraza","Un barco","Un trébol"]]},
+
+{"a":"Atribuido a Antoine Ó Raifteirí",
+"n":"Mise Raifteirí, an file",
+"d":"Siglo XIX",
+"c":"Raifteirí era un poeta ciego que iba de casa en casa con su violín. Cuentan que alguien preguntó quién era aquel músico, y él contestó con estos versos. Quizá los escribió un admirador después de su muerte.",
+"v":[
+["Mise Raifteirí, an file,","míshe ráfterii an fílie","Yo soy Raifteirí, el poeta,",[["mise","míshe","yo"],["file","fílie","poeta"]]],
+["lán dóchais is grá,","loon dóojish is groo","lleno de esperanza y de amor,",[["lán","loon","lleno"],["dóchais","dóojish","de esperanza"],["grá","groo","amor"]]],
+["le súile gan solas,","le súilie gan sólas","con ojos sin luz,",[["súile","súilie","ojos"],["gan","gan","sin"],["solas","sólas","luz"]]],
+["le ciúnas gan crá.","le kiúnas gan croo","con calma sin tormento.",[["ciúnas","kiúnas","calma"],["crá","croo","tormento"]]],
+["Ag dul siar ar m'aistear","eg dol shíer er máshter","Yendo hacia el oeste en mi viaje",[["ag dul","eg dol","yendo"],["siar","shíer","hacia el oeste"],["aistear","","viaje"]]],
+["le solas mo chroí,","le sólas mo jrii","con la luz de mi corazón,",[["chroí","jrii","corazón"]]],
+["fann agus tuirseach","faun águs tírshaj","débil y cansado",[["fann","faun","débil"],["tuirseach","tírshaj","cansado"]]],
+["go deireadh mo shlí.","go dérie mo jlii","hasta el fin de mi camino.",[["deireadh","dérie","fin"],["shlí","jlii","camino"]]],
+["Féach anois mé","féej anísh mee","Mírame ahora",[["féach","féej","mira"],["anois","anísh","ahora"]]],
+["is mo chúl le balla,","is mo juul le bála","con mi espalda contra la pared,",[["chúl","juul","espalda"],["balla","bála","pared"]]],
+["ag seinm ceoil","eg shénim kióoil","tocando música",[["seinm","shénim","tocar"],["ceoil","kióoil","de música"]]],
+["do phócaí folamh.","do fóokii fólav","para bolsillos vacíos.",[["phócaí","fóokii","bolsillos"],["folamh","fólav","vacío"]]]],
+"q":[
+["¿Qué les pasa a sus ojos?","No tienen luz","Son azules","Lloran"],
+["¿Para quién toca?","Para bolsillos vacíos","Para el rey","Para nadie"],
+["¿Con qué luz camina?","La de su corazón","La de la luna","La de una vela"]]},
+
+{"a":"Pádraig Mac Piarais",
+"n":"Mise Éire",
+"d":"1912",
+"c":"Habla Irlanda. An Chailleach Bhéarra es una vieja inmortal de la leyenda, y Cú Chulainn, el gran héroe. Al autor, Patrick Pearse, lo fusilaron en 1916 por la rebelión de Pascua.",
+"v":[
+["Mise Éire:","míshe éerie","Yo soy Irlanda:",[["Éire","éerie","Irlanda"]]],
+["sine mé ná an Chailleach Bhéarra.","shíñie mee noo an jáliaj véera","soy más vieja que la Vieja de Beare.",[["sine","shíñie","más vieja"],["Chailleach","jáliaj","vieja, bruja"]]],
+["Mór mo ghlóir:","moor mo glóor","Grande es mi gloria:",[["mór","moor","grande"],["ghlóir","glóor","gloria"]]],
+["mé a rug Cú Chulainn cróga.","mee a rug cuu júlin króoga","yo parí a Cú Chulainn, el valiente.",[["rug","rug","parió"],["cróga","króoga","valiente"]]],
+["Mór mo náir:","moor mo nóor","Grande es mi vergüenza:",[["náir","nóor","vergüenza"]]],
+["mo chlann féin a dhíol a máthair.","mo jlaun feen a yíil a móohir","mis propios hijos vendieron a su madre.",[["chlann","jlaun","hijos"],["dhíol","yíil","vendió"],["máthair","móohir","madre"]]],
+["Mise Éire:","míshe éerie","Yo soy Irlanda:",[]],
+["uaigní mé ná an Chailleach Bhéarra.","úegñii mee noo an jáliaj véera","estoy más sola que la Vieja de Beare.",[["uaigní","úegñii","más sola"]]]],
+"q":[
+["¿Quién habla?","Irlanda","Cú Chulainn","Una reina"],
+["¿Por qué siente vergüenza?","Sus hijos la vendieron","Perdió una guerra","Es pobre"]]}]}

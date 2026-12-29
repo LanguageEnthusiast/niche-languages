@@ -1,0 +1,480 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, presentarte, hablar de tu familia y de tu casa, y decir qué quieres y qué tiempo hace.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","Lo cotidiano","Quedar un día, comprar ropa, orientarte y contar lo que has hecho y lo que te gusta.",[22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["bonjorn","bundyúr","hola/buenos días/buen día","","Literalmente «buen día»."],
+["adieu","adíu","adiós/hola","","Vale para llegar y para irse. También oirás adiu."],
+["mercé","mersé","gracias","",""],
+["òc","ò","sí","","De esta palabra sale el nombre de la lengua: la lengua de òc."],
+["non","nu","no","",""],
+["plan","pla","bien/muy/mucho","",""]],
+"p":[
+["Bonjorn, mon amic","bundyúr mun amík","Hola, amigo mío",[]],
+["Mercé plan","mersé pla","Muchas gracias",[]],
+["Òc, pòdi","ò pòdi","Sí, puedo",[]],
+["Adieu, soi ieu","adíu sui yeu","Hola, soy yo",[]]],
+"g":["Cómo leer la pronunciación","Debajo de cada palabra tienes cómo suena, para leerla como en español. La ü es la u francesa: una i con los labios de u. La è y la ò se dicen con la boca más abierta. La dy suena como la j inglesa de jeans; ly, como una l y una i muy seguidas, y la z zumba, como una abeja.",[0,1]]},
+
+{"n":"Cómo estás",
+"w":[
+["cossí","kusí","cómo","",""],
+["bonser","bunsér","buenas tardes/buenas noches","","Se dice al llegar, a última hora del día."],
+["bona nuèch","búno nüèch","buenas noches","","Se dice al despedirse, antes de dormir. También nuèit."],
+["se vos plai","se bus plai","por favor","","De usted. A un amigo: se te plai."],
+["e","e","y","",""]],
+"p":[
+["Cossí vas?","kusí bas","¿Cómo estás?",[]],
+["Cossí es?","kusí es","¿Cómo es?",[]],
+["E ta sòrre?","e ta sòrre","¿Y tu hermana?",[]],
+["Cafè, vos prègui","kafè bus prègui","Café, por favor",[]]],
+"g":["La o que suena u","En occitano, la o sin acento suena u: cossí se lee «kusí», y bonjorn, «bundyúr». La o de verdad lleva acento: òc, sòrre.",[0,2]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["ieu","yeu","yo","",""],
+["tu","tü","tú","",""],
+["el","el","él","",""],
+["ela","élo","ella","",""],
+["nosautres","nuzáutres","nosotros/nosotras","","A ellas solas, nosautras."],
+["vosautres","buzáutres","vosotros/vosotras","",""]],
+"p":[
+["Ieu canti","yeu kánti","Yo canto",[]],
+["Aquò’s ieu","akòs yeu","Soy yo",[]],
+["I vau amb ela","i bau am élo","Voy con ella",[]],
+["Pòdes venir amb nosautres se vòls","pòdes bení am nuzáutres se bòls","Puedes venir con nosotros si quieres",[]]],
+"g":["El pronombre sobra","Igual que en español, casi nunca hace falta decir ieu o tu: el verbo ya lo dice. Canti es canto; cantas, cantas; canta, canta.",[0]]},
+
+{"n":"Cómo te sientes",
+"w":[
+["soi","sui","soy/estoy","",""],
+["content","kuntén","contento","","En femenino, contenta."],
+["fatigat","fatigát","cansado","","En femenino, fatigada."],
+["malaut","maláut","enfermo","","En femenino, malauta."],
+["maridat","maridát","casado","","En femenino, maridada."],
+["trist","trist","triste","","En femenino, trista."]],
+"p":[
+["Soi plan content","sui pla kuntén","Estoy muy contento",[]],
+["Tom es malaut","tom es maláut","Tom está enfermo",[]],
+["Me sentissi fatigat","me sentísi fatigát","Me siento cansado",[]],
+["Es maridat","es maridát","Está casado",[]]],
+"g":["Un solo verbo para ser y estar","Soi es soy y también estoy; es, es y está: «Tom es malaut», Tom está enfermo. Y plan delante de una cualidad es «muy»: plan content.",[0,1]]},
+
+{"n":"Nombre y lengua",
+"w":[
+["nom","nun","nombre","",""],
+["lenga","léngo","lengua/idioma","",""],
+["occitan","uksitá","occitano","",""],
+["parli","párli","hablo","",""],
+["qual","kal","quién/cuál","",""],
+["amic","amík","amigo","","Una amiga es amiga."]],
+"p":[
+["Mon nom es Ricardo","mun nun es rikárdu","Mi nombre es Ricardo",[]],
+["Parlas occitan?","párlos uksitá","¿Hablas occitano?",[]],
+["M’agrada l’occitan","magrádo luksitá","Me gusta el occitano",[]],
+["Parli pas sa lenga","párli pas sa léngo","No hablo su idioma",[]]],
+"g":["No: pas detrás del verbo","Para negar basta poner pas después del verbo: parli, hablo; parli pas, no hablo. Es como el francés, pero sin nada delante.",[3]]},
+
+{"n":"La familia",
+"w":[
+["paire","páire","padre","",""],
+["maire","máire","madre","",""],
+["fraire","fráire","hermano","",""],
+["sòrre","sòrre","hermana","",""],
+["filh","fil","hijo","",""],
+["filha","fílyo","hija","",""]],
+"p":[
+["Son paire es grand","sun páire es gran","Su padre es alto",[]],
+["Coneissi ton fraire","kunéisi tun fráire","Conozco a tu hermano",[]],
+["Tom es mon filh","tom es mun fil","Tom es mi hijo",[]],
+["Ma maire es totjorn ocupada","ma máire es tudyúr uküpádo","Mi madre siempre está ocupada",[]]],
+"g":["Mi, tu, su","Mi, tu y su cambian con la palabra que acompañan: mon paire, mi padre, pero ma maire, mi madre. Lo mismo ton y ta, tu, y son y sa, su.",[0,2,3]]},
+
+{"n":"Personas",
+"w":[
+["òme","òme","hombre","",""],
+["femna","fénno","mujer/esposa","","La m no se oye: «fénno»."],
+["enfant","enfán","niño/niña","",""],
+["dròlle","dròlle","chico/muchacho","","Se parece a «drôle», gracioso en francés, pero aquí es un chico."],
+["dròlla","dròllo","chica/muchacha","",""],
+["gent","dyen","gente","",""]],
+"p":[
+["La gent parla","la dyen párlo","La gente habla",[]],
+["La femna parla espanhòl","la fénno párlo españòl","La mujer habla español",[]],
+["La dròlla es polida","la dròllo es pulído","La chica es guapa",[]],
+["Dròlle o dròlla?","dròlle u dròllo","¿Chico o chica?",[]]],
+"g":["La a final suena o","La a del final, si no lleva acento, suena como una o suave: femna es «fénno» y dròlla, «dròllo». Solo se salvan las palabras cortas, como la, ma o ta.",[1,2]]},
+
+{"n":"Comer",
+"w":[
+["pan","pa","pan","",""],
+["formatge","furmádye","queso","",""],
+["carn","karn","carne","",""],
+["peis","peis","pescado/pez","",""],
+["uòu","üòu","huevo","","Huevos: uòus."],
+["sopa","súpo","sopa","",""]],
+"p":[
+["Mangèri lo formatge","mandyèri lu furmádye","Me comí el queso",[]],
+["Vòli de peis","bòli de peis","Quiero pescado",[]],
+["La sopa es freja","la súpo es frédyo","La sopa está fría",[]],
+["Quant còstan los uòus?","kant kòstan lus üòus","¿Cuánto cuestan los huevos?",[]]],
+"g":["Quiero de pescado","Cuando se habla de una cantidad sin decir cuánta, se pone de: vòli de peis, quiero pescado. En español no se traduce.",[1]]},
+
+{"n":"Beber",
+"w":[
+["aiga","áigo","agua","",""],
+["lach","lach","leche","","En occitano es masculina: lo lach."],
+["cafè","kafè","café","",""],
+["tè","tè","té","",""],
+["vin","bi","vino","",""],
+["bièrra","bièrro","cerveza","","También cervesa."]],
+"p":[
+["Bevi d’aiga","bébi dáigo","Bebo agua",[]],
+["Vòli de cafè","bòli de kafè","Quiero café",[]],
+["Cafè o tè?","kafè u tè","¿Café o té?",["Tè o cafè"]],
+["Vòls de vin?","bòls de bi","¿Quieres vino?",[]],
+["Pòrta la bièrra","pòrto la bièrro","Trae la cerveza",[]]],
+"g":["La n que se calla","La n del final casi nunca se oye: vin se lee «bi», y pan, «pa». La v suena b, como en español.",[3]]},
+
+{"n":"La casa",
+"w":[
+["ostal","ustál","casa","",""],
+["pòrta","pòrto","puerta","",""],
+["fenèstra","fenèstro","ventana","",""],
+["lièch","lièch","cama","",""],
+["taula","táulo","mesa","",""],
+["cadièra","kadièro","silla","",""]],
+"p":[
+["Es mon ostal","es mun ustál","Es mi casa",[]],
+["Anam a l’ostal","anán a lustál","Vamos a casa",[]],
+["Tom copèt la fenèstra","tom kupèt la fenèstro","Tom rompió la ventana",[]],
+["Es una cadièra","es üno kadièro","Es una silla",[]],
+["Lo lièch es confortable","lu lièch es kunfurtáble","La cama es cómoda",[]]],
+"g":["Lo, la, l’","El es lo, que se lee «lu», y la es la. Delante de vocal los dos se quedan en l’: l’ostal, l’aiga.",[1,2,4]]},
+
+{"n":"Animales",
+"w":[
+["can","ka","perro","","Otra palabra muy usada es gos."],
+["cat","kat","gato","","También gat."],
+["caval","kabál","caballo","",""],
+["vaca","báko","vaca","",""],
+["aucèl","ausèl","pájaro","",""],
+["ase","áze","burro","",""]],
+"p":[
+["Ai un can negre","ai ün ka négre","Tengo un perro negro",[]],
+["Es un caval","es ün kabál","Es un caballo",[]],
+["Vòli aqueste cat","bòli akéste kat","Quiero este gato",[]],
+["Polit aucèl","pulít ausèl","Qué pájaro más bonito",[]]]},
+
+{"n":"Cómo son las cosas",
+"w":[
+["aquò","akò","esto/eso","",""],
+["grand","gran","grande/alto","","En femenino, grand o granda."],
+["pichon","pichú","pequeño","","En femenino, pichona."],
+["novèl","nubèl","nuevo","","En femenino, novèla."],
+["vièlh","bièl","viejo","","En femenino, vièlha."],
+["polit","pulít","bonito/guapo","","En femenino, polida."]],
+"p":[
+["Aquò es un can","akò es ün ka","Esto es un perro",[]],
+["Vaquí mon novèl libre","bakí mun nubèl líbre","Aquí está mi nuevo libro",[]],
+["Soi plan vièlh","sui pla bièl","Soy muy viejo",[]],
+["Ton nom me sembla polit","tun nun me sémblo pulít","Tu nombre me parece bonito",[]]]},
+
+{"n":"Los colores",
+"w":[
+["blanc","blank","blanco","","En femenino, blanca."],
+["negre","négre","negro","","En femenino, negra."],
+["roge","rúdye","rojo","","En femenino, roja: «rúdyo»."],
+["blau","blau","azul","","En femenino, blava."],
+["verd","bert","verde","","En femenino, verda."],
+["jaune","dyáune","amarillo","","En femenino, jauna."]],
+"p":[
+["Ma bicicleta es roja","ma bisikléto es rúdyo","Mi bicicleta es roja",[]],
+["La nèu es blanca","la nèu es blánko","La nieve es blanca",[]],
+["Aqueste cat es negre","akéste kat es négre","Este gato es negro",[]],
+["La prima es verda","la prímo es bérdo","La primavera es verde",[]],
+["Lo limon es jaune","lu limú es dyáune","El limón es amarillo",[]],
+["La veitura es blava","la beitüro es blábo","El coche es azul",[]]],
+"g":["También azul cambia","Los colores concuerdan con lo que describen, incluso los que en español no cambian: blau y blava, verd y verda. Veitura, coche, es femenina: la veitura es blava.",[3,5]]},
+
+{"n":"Números del 1 al 5",
+"w":[
+["un","ün","uno/un","","En femenino, una."],
+["dos","dus","dos","","En femenino, doas."],
+["tres","tres","tres","",""],
+["quatre","kátre","cuatro","",""],
+["cinc","sink","cinco","",""]],
+"p":[
+["Ai dos uèlhs","ai dus üèls","Tengo dos ojos",[]],
+["Aqueste ostal a tres banhs","akéste ustál a tres bans","Esta casa tiene tres baños",[]],
+["Veni de far cinc ans","béni de fa sink ans","Acabo de cumplir cinco años",[]]],
+"g":["Acabo de","Veni de y un infinitivo es «acabo de»: veni de far cinc ans es «vengo de hacer cinco años», acabo de cumplirlos.",[2]]},
+
+{"n":"Números del 6 al 10",
+"w":[
+["sièis","sièis","seis","",""],
+["sèt","sèt","siete","","Con la e abierta. Con la e cerrada, set es sed."],
+["uèch","üèch","ocho","",""],
+["nòu","nòu","nueve","","También significa nuevo."],
+["dètz","dèts","diez","",""],
+["ora","úro","hora","",""]],
+"p":[
+["Parla sèt lengas","párlo sèt léngos","Habla siete idiomas",[]],
+["Ai uèch ans","ai üèch ans","Tengo ocho años",[]],
+["Lo tren part a nòu oras","lu tren part a nòu úros","El tren sale a las nueve",[]],
+["Es ora de dormir","es úro de durmí","Es hora de dormir",[]],
+["A quina ora te’n vas?","a kíno úro ten bas","¿A qué hora te vas?",[]]]},
+
+{"n":"Sitios",
+"w":[
+["vila","bílo","ciudad","",""],
+["carrièra","karrièro","calle","",""],
+["escòla","eskòlo","escuela","",""],
+["botiga","butígo","tienda","",""],
+["aicí","aisí","aquí","",""],
+["ont","unt","dónde/adónde","",""]],
+"p":[
+["Vau a l’escòla","bau a leskòlo","Voy a la escuela",[]],
+["Un cat traversèt la carrièra","ün kat trabersèt la karrièro","Un gato cruzó la calle",[]],
+["Ont vas aital?","unt bas aitál","¿Adónde vas así?",[]],
+["La botiga es tampada lo dimenge","la butígo es tampádo lu diméndye","La tienda está cerrada los domingos",[]]],
+"g":["¿Dónde y adónde?","Ont sirve para las dos cosas: «ont vas?», ¿adónde vas?, y «ont es?», ¿dónde está? Se lee «unt».",[2]]},
+
+{"n":"La naturaleza",
+"w":[
+["montanha","muntáño","montaña","",""],
+["mar","mar","mar","","En occitano es siempre femenina: la mar."],
+["riu","riu","río","",""],
+["arbre","árbre","árbol","",""],
+["flor","flu","flor","",""],
+["camp","kan","campo","",""]],
+"p":[
+["Vòli veire la mar","bòli béire la mar","Quiero ver el mar",[]],
+["Vòli escaladar aquesta montanha","bòli eskaladá akésto muntáño","Quiero escalar esta montaña",[]],
+["L’aiga del riu es freda","láigo del riu es frédo","El agua del río está fría",[]],
+["Soi luènh de l’arbre","sui lüèn de lárbre","Estoy lejos del árbol",[]],
+["Quala bèla flor","kálo bèlo flu","Qué flor más bonita",[]]]},
+
+{"n":"Qué tiempo hace",
+"w":[
+["solelh","sulél","sol","",""],
+["pluèja","plüèdyo","lluvia","",""],
+["nèu","nèu","nieve","",""],
+["vent","ben","viento","",""],
+["freg","frech","frío","",""],
+["caud","kaut","calor/caliente/caluroso","",""]],
+"p":[
+["Plòu pertot","plòu pertút","Llueve por todas partes",[]],
+["Lo solelh crema","lu sulél krémo","El sol quema",[]],
+["Ièr, fasiá fòrça freg","yèr faziò fòrso frech","Ayer hacía mucho frío",[]],
+["Lo tè es encara caud","lu tè es enkáro kaut","El té todavía está caliente",[]],
+["M’agrada pas lo cafè freg","magrádo pas lu kafè frech","No me gusta el café frío",[]]]},
+
+{"n":"Tengo hambre",
+"w":[
+["ai","ai","tengo/he","",""],
+["fam","fan","hambre","",""],
+["set","set","sed","",""],
+["paur","pòu","miedo","",""],
+["argent","ardyén","dinero/plata","",""],
+["libre","líbre","libro/libre","","Significa las dos cosas."]],
+"p":[
+["Ai totjorn fam","ai tudyúr fan","Siempre tengo hambre",[]],
+["Tom a pas set","tom a pas set","Tom no tiene sed",[]],
+["As l’argent?","as lardyén","¿Tienes el dinero?",[]],
+["Ara soi libre","áro sui líbre","Ahora estoy libre",[]],
+["La dròlla a paur dels cans","la dròllo a pòu dels kans","La niña tiene miedo a los perros",[]]],
+"g":["Tengo, tienes, tiene","Ai es tengo; as, tienes; a, tiene. Es el mismo verbo que «haber»: ai fam, tengo hambre, y ai vist, he visto.",[0,1,2]]},
+
+{"n":"Ayer, hoy, mañana",
+"w":[
+["uèi","üèi","hoy","",""],
+["ièr","yèr","ayer","",""],
+["deman","demá","mañana (el día siguiente)/mañana","",""],
+["matin","matí","mañana (parte del día)/mañana","",""],
+["ara","áro","ahora","",""],
+["totjorn","tudyúr","siempre","",""]],
+"p":[
+["Uèi es dimars","üèi es dimárs","Hoy es martes",[]],
+["Trabalhi lo matin","trabályi lu matí","Trabajo por la mañana",[]],
+["Trabalhi pas uèi","trabályi pas üèi","Hoy no trabajo",[]],
+["Ièr, anèri al cinèma","yèr anèri al sinèmo","Ayer fui al cine",[]]]},
+
+{"n":"Perdón, no entiendo",
+"w":[
+["perdon","perdú","perdón","",""],
+["compreni","kumpréni","entiendo/comprendo","",""],
+["sabi","sábi","sé (un dato)/sé","",""],
+["pauc","pauk","poco","","Un poco: un pauc."],
+["espanhòl","españòl","español","",""],
+["perqué","perké","por qué","","Porque, al contestar, se escribe perque."]],
+"p":[
+["Sabi pas ont anar","sábi pas unt aná","No sé adónde ir",[]],
+["Te compreni plan","te kumpréni pla","Te entiendo bien",[]],
+["Ela sap parlar espanhòl","élo sap parlá españòl","Ella sabe hablar español",[]],
+["Perqué pòdes pas venir?","perké pòdes pas bení","¿Por qué no puedes venir?",[]],
+["Cossí sabes aquò?","kusí sábes akò","¿Cómo sabes eso?",[]]]},
+
+{"n":"Comprar y pedir ayuda",
+"w":[
+["quant","kant","cuánto/cuántos","",""],
+["crompar","krumpá","comprar","",""],
+["car","kar","caro/querido","",""],
+["ajuda","adyüdo","ayuda","",""],
+["mètge","mèdye","médico","","También medecin."],
+["espital","espitál","hospital","",""]],
+"p":[
+["Quant còsta la poma?","kant kòsto la púmo","¿Cuánto cuesta la manzana?",[]],
+["Pòdi ajudar?","pòdi adyüdá","¿Puedo ayudar?",[]],
+["Soi pas mètge","sui pas mèdye","No soy médico",[]],
+["Trabalhi dins un espital","trabályi dins ün espitál","Trabajo en un hospital",[]],
+["Me cal d’argent per manjar","me kal dardyén per mandyá","Necesito dinero para comer",[]]],
+"g":["Me cal","Me cal es «me hace falta»: me cal d’argent, necesito dinero. Con un verbo detrás, es «tengo que»: me cal pagar, tengo que pagar.",[4]]},
+
+{"n":"De lunes a viernes",
+"w":[
+["setmana","semmáno","semana","",""],
+["diluns","dilüs","lunes","","El día de la luna. Todos empiezan por di, día."],
+["dimars","dimárs","martes","",""],
+["dimècres","dimèkres","miércoles","",""],
+["dijòus","didyòus","jueves","",""],
+["divendres","dibéndres","viernes","",""]],
+"p":[
+["Nos vesèm diluns","nus bezèn dilüs","Nos vemos el lunes",[]],
+["Uèi es dimècres","üèi es dimèkres","Hoy es miércoles",[]],
+["Deman es dijòus","demá es didyòus","Mañana es jueves",[]],
+["Èra la setmana passada","èro la semmáno pasádo","Fue la semana pasada",[]]],
+"g":["Los días, sin artículo","Para decir «el lunes», este lunes que viene, no se pone nada: nos vesèm diluns. Con lo delante es una costumbre: lo dimenge, los domingos.",[0]]},
+
+{"n":"Fiestas y cumpleaños",
+"w":[
+["dissabte","disátte","sábado","",""],
+["dimenge","diméndye","domingo","",""],
+["fèsta","fèsto","fiesta","",""],
+["anniversari","annibersári","cumpleaños/aniversario","",""],
+["mes","mes","mes","",""],
+["an","an","año","","El año entero, con todo lo que pasa en él, es l’annada."]],
+"p":[
+["Bon anniversari","bun annibersári","Feliz cumpleaños",[]],
+["Es mon anniversari","es mun annibersári","Es mi cumpleaños",[]],
+["Deman es dissabte","demá es disátte","Mañana es sábado",[]],
+["La fèsta es acabada","la fèsto es akabádo","La fiesta se ha acabado",[]],
+["Lo quatren mes s’apèla abril","lu katré mes sapèlo abríl","El cuarto mes se llama abril",[]]]},
+
+{"n":"La ropa",
+"w":[
+["camisa","kamízo","camisa","",""],
+["vèsta","bèsto","chaqueta","",""],
+["rauba","ráubo","vestido/falda","",""],
+["capèl","kapèl","sombrero","",""],
+["mantèl","mantèl","abrigo","",""],
+["sabata","sabáto","zapato","",""]],
+"p":[
+["M’està plan aquesta rauba?","mestá pla akésto ráubo","¿Me queda bien este vestido?",[]],
+["Me cal un capèl","me kal ün kapèl","Necesito un sombrero",[]],
+["Es mon mantèl","es mun mantèl","Es mi abrigo",[]],
+["Aqueste mantèl es caud","akéste mantèl es kaut","Este abrigo abriga",[]]],
+"g":["Este y esta","Este es aqueste, y esta, aquesta: aqueste mantèl, aquesta rauba. La u no se oye: «akéste».",[0,3]]},
+
+{"n":"Verbos de cada día",
+"w":[
+["manjar","mandyá","comer","",""],
+["beure","béure","beber","",""],
+["dormir","durmí","dormir","",""],
+["trabalhar","trabalyá","trabajar","",""],
+["legir","ledyí","leer","",""],
+["escriure","eskríure","escribir","",""]],
+"p":[
+["Vòli beure una bièrra","bòli béure üno bièrro","Quiero beber una cerveza",[]],
+["Legissi una letra","ledyísi üno létro","Leo una carta",[]],
+["Vòli pas legir aqueste libre","bòli pas ledyí akéste líbre","No quiero leer este libro",[]],
+["Mamà trabalha","mamá trabályo","Mamá está trabajando",[]]],
+"g":["La r que no suena","La r del final de estos verbos no se pronuncia: manjar es «mandyá»; dormir, «durmí», y legir, «ledyí».",[2]]},
+
+{"n":"Poder, querer, ir",
+"w":[
+["poder","pudé","poder","",""],
+["voler","bulé","querer","",""],
+["anar","aná","ir","",""],
+["venir","bení","venir/llegar a ser","",""],
+["far","fa","hacer","",""],
+["dire","díre","decir","",""]],
+"p":[
+["Vòli jogar","bòli dyugá","Quiero jugar",[]],
+["Te cal venir","te kal bení","Tienes que venir",[]],
+["Ont volètz anar?","unt bulèts aná","¿Adónde quiere ir?",[]],
+["O cal far","u kal fa","Hay que hacerlo",[]]],
+"g":["Quiero, puedo","Vòli, quiero; vòls, quieres; vòl, quiere. Pòdi, puedo; pòdes, puedes; pòt, puede. El otro verbo va detrás, en infinitivo, como en español.",[0,2]]},
+
+{"n":"Lo que ha pasado",
+"w":[
+["èra","èro","era/estaba","",""],
+["aviái","abiòi","tenía/había","",""],
+["anèri","anèri","fui (a un sitio)/fui","",""],
+["manjat","mandyát","comido","",""],
+["vist","bist","visto","",""],
+["vengut","bengüt","venido","",""]],
+"p":[
+["Ai ja manjat","ai dya mandyát","Ya he comido",[]],
+["Ai vist un can","ai bist ün ka","He visto un perro",[]],
+["Cossí siás vengut?","kusí siòs bengüt","¿Cómo has venido?",[]],
+["Tom èra malaut","tom èro maláut","Tom estaba enfermo",[]]],
+"g":["He comido, soy venido","Casi todos los verbos llevan «haber»: ai manjat, ai vist. Pero los de ir y venir llevan «ser»: siás vengut es, palabra por palabra, «eres venido».",[0,1,2]]},
+
+{"n":"Encontrar el camino",
+"w":[
+["esquèrra","eskèrro","izquierda","",""],
+["drecha","drécho","derecha","",""],
+["luènh","lüèn","lejos","",""],
+["gara","gáro","estación","","La del tren."],
+["glèisa","glèizo","iglesia","",""],
+["pont","punt","puente","",""]],
+"p":[
+["La sortida es a drecha","la surtído es a drécho","La salida está a la derecha",[]],
+["La sortida es a esquèrra","la surtído es a eskèrro","La salida está a la izquierda",[]],
+["La gara es pas luènh d’aquí","la gáro es pas lüèn dakí","La estación no está lejos de aquí",[]],
+["Vau a la glèisa cada jorn","bau a la glèizo kádo dyur","Voy a la iglesia todos los días",[]]]},
+
+{"n":"En la mesa",
+"w":[
+["sal","sal","sal","",""],
+["sucre","sükre","azúcar","",""],
+["òli","òli","aceite","",""],
+["poma","púmo","manzana","",""],
+["trufa","trüfo","patata/trufa","","En otras comarcas, patana o poma de tèrra."],
+["cotèl","kutèl","cuchillo","",""]],
+"p":[
+["Vòls de sucre?","bòls de sükre","¿Quieres azúcar?",[]],
+["Bevi lo tè sens sucre","bébi lu tè sens sükre","Bebo el té sin azúcar",[]],
+["Bota mai de sal","búto mai de sal","Echa más sal",[]],
+["Ma maire metèt la taula","ma máire metèt la táulo","Mi madre puso la mesa",[]]]},
+
+{"n":"El cuerpo",
+"w":[
+["cap","kap","cabeza","",""],
+["uèlh","üèl","ojo","","Ojos: uèlhs."],
+["boca","búko","boca","",""],
+["man","ma","mano","",""],
+["camba","kámbo","pierna","",""],
+["pè","pè","pie","",""]],
+"p":[
+["Ai los uèlhs negres","ai lus üèls négres","Tengo los ojos negros",[]],
+["Dobrís la boca, se te plai","dubrís la búko se te plai","Abre la boca, por favor",[]],
+["Aviá una flor a la man","abiò üno flu a la ma","Tenía una flor en la mano",[]]]},
+
+{"n":"Las estaciones y el cielo",
+"w":[
+["prima","prímo","primavera","",""],
+["estiu","estíu","verano","",""],
+["auton","autú","otoño","",""],
+["ivèrn","ibèr","invierno","",""],
+["luna","lüno","luna","",""],
+["estela","estélo","estrella","",""]],
+"p":[
+["L’estiu es acabat","lestíu es akabát","El verano ha terminado",[]],
+["La luna es al cèl","la lüno es al sèl","La luna está en el cielo",[]],
+["T’agrada l’ivèrn?","tagrádo libèr","¿Te gusta el invierno?",[]],
+["Es mon capèl d’estiu","es mun kapèl destíu","Es mi sombrero de verano",[]]],
+"g":["Me gusta","Agradar funciona como gustar: m’agrada, me gusta; t’agrada, te gusta. Para decir que no, pas detrás: m’agrada pas.",[2]]}]}

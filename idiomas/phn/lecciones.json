@@ -1,0 +1,312 @@
+{"niveles":[
+["A0","Sidón y Biblos","Leer sarcófagos y estelas de reyes: quién soy, no abras, padre y madre, la Señora de Biblos.",[0,1,2,3,4,5,6,7]],
+["A1","De Malta a Cartago","Melqart, Tanit, los números, el ganado, los barcos, las láminas de oro y una comedia romana.",[8,9,10,11,12,13,14,15]]],
+
+"lecciones":[
+{"n":"Yo, Tabnit",
+"w":[
+["𐤀𐤍𐤊","ʾnk","yo","","","anóki"],
+["𐤌𐤋𐤊","mlk","rey","","","milk"],
+["𐤁𐤍","bn","hijo","","","bin"],
+["𐤊𐤄𐤍","khn","sacerdote","","","kohén"],
+["𐤏𐤔𐤕𐤓𐤕","ʿštrt","Astarté","","Diosa del amor y de la guerra.","ashtárt"],
+["𐤀𐤃𐤌","ʾdm","hombre/persona","","","adóm"]],
+"f":[
+["𐤕𐤁𐤍𐤕","tbnt","Tabnit","","","tabnít"],
+["𐤑𐤃𐤍𐤌","ṣdnm","de los sidonios","","","tsidoním"],
+["𐤀𐤔𐤌𐤍𐤏𐤆𐤓","ʾšmnʿzr","Eshmunazar","","","eshmun'azár"]],
+"p":[
+["𐤀𐤍𐤊 𐤕𐤁𐤍𐤕 𐤊𐤄𐤍 𐤏𐤔𐤕𐤓𐤕 𐤌𐤋𐤊 𐤑𐤃𐤍𐤌","ʾnk tbnt khn ʿštrt mlk ṣdnm","Yo, Tabnit, sacerdote de Astarté, rey de los sidonios",[],"anóki tabnít kohén ashtárt milk tsidoním"],
+["𐤁𐤍 𐤌𐤋𐤊 𐤕𐤁𐤍𐤕 𐤌𐤋𐤊 𐤑𐤃𐤍𐤌","bn mlk tbnt mlk ṣdnm","Hijo del rey Tabnit, rey de los sidonios",[],"bin milk tabnít milk tsidoním"],
+["𐤌𐤋𐤊 𐤀𐤔𐤌𐤍𐤏𐤆𐤓 𐤌𐤋𐤊 𐤑𐤃𐤍𐤌","mlk ʾšmnʿzr mlk ṣdnm","El rey Eshmunazar, rey de los sidonios",[],"milk eshmun'azár milk tsidoním"]],
+"g":["De Biblos a Cádiz","El fenicio se habló en la costa del Líbano desde antes del año 1000 a. C. Los barcos de Tiro y Sidón lo llevaron a Chipre, Malta, Cerdeña, Ibiza y Cádiz, y a Cartago, donde se le llama púnico. Se escribía sin vocales. En «Se lee» van las que reconstruyen los estudiosos: son una propuesta, no una grabación. Lo que queda son inscripciones, y con ellas vas a aprender.",[0]]},
+
+{"n":"En este ataúd",
+"w":[
+["𐤀𐤓𐤍","ʾrn","ataúd/caja","","","arón"],
+["𐤆","z","este/esta","","","ze"],
+["𐤔𐤊𐤁","škb","yacer/acostado","","","shokéb"],
+["𐤌𐤔𐤊𐤁","mškb","lecho","","","mishkób"],
+["𐤒𐤁𐤓","qbr","tumba","","","kabr"],
+["𐤏𐤋","ʿl","sobre","","","al"]],
+"f":[
+["𐤁𐤀𐤓𐤍","bʾrn","en el ataúd","","","ba'arón"],
+["𐤅𐤔𐤊𐤁","wškb","y yazgo","","","we-shokéb"],
+["𐤁𐤇𐤋𐤕","bḥlt","en la caja (de piedra)","","","bi-jallót"],
+["𐤅𐤁𐤒𐤁𐤓","wbqbr","y en la tumba","","","we-bikábr"]],
+"p":[
+["𐤀𐤍𐤊 𐤔𐤊𐤁 𐤁𐤀𐤓𐤍 𐤆","ʾnk škb bʾrn z","Yo, acostado en este ataúd",[],"anóki shokéb ba'arón ze"],
+["𐤅𐤔𐤊𐤁 𐤀𐤍𐤊 𐤁𐤇𐤋𐤕 𐤆 𐤅𐤁𐤒𐤁𐤓 𐤆","wškb ʾnk bḥlt z wbqbr z","Y yazgo yo en esta caja y en esta tumba",[],"we-shokéb anóki bi-jallót ze we-bikábr ze"]],
+"g":["Letras que son una palabra","En, y, a, como: esas palabritas son una sola letra pegada a la palabra siguiente. 𐤁 es «en», 𐤅 es «y», 𐤋 es «a» o «para», 𐤊 es «como» o «pues». El verbo ser no se dice.",[0,1]]},
+
+{"n":"No abras",
+"w":[
+["𐤐𐤕𐤇","ptḥ","abrir","","","patój"],
+["𐤊𐤎𐤐","ksp","plata","","","kasp"],
+["𐤇𐤓𐤑","ḥrṣ","oro","","","jarúts"],
+["𐤊𐤋","kl","todo","","","kul"],
+["𐤔𐤌","šm","nombre","","","shem"],
+["𐤆𐤓𐤏","zrʿ","descendencia/semilla","","","zar'"]],
+"f":[
+["𐤀𐤋","ʾl","no (al prohibir)/estas","","","al"],
+["𐤕𐤐𐤕𐤇","tptḥ","abras","","","taptáj"],
+["𐤏𐤋𐤕𐤉","ʿlty","lo que me cubre","","","alotíya"],
+["𐤅𐤀𐤋","wʾl","y no","","","we-al"],
+["𐤕𐤓𐤂𐤆𐤍","trgzn","me molestes","","","targuizéni"],
+["𐤅𐤀𐤌","wʾm","y si","","","we-im"]],
+"p":[
+["𐤀𐤋 𐤀𐤋 𐤕𐤐𐤕𐤇 𐤏𐤋𐤕𐤉 𐤅𐤀𐤋 𐤕𐤓𐤂𐤆𐤍","ʾl ʾl tptḥ ʿlty wʾl trgzn","No, no abras lo que me cubre y no me molestes",[],"al al taptáj alotíya we-al targuizéni"],
+["𐤅𐤀𐤌 𐤐𐤕𐤇 𐤕𐤐𐤕𐤇 𐤏𐤋𐤕𐤉","wʾm ptḥ tptḥ ʿlty","Y si abrir, abres lo que me cubre…",[],"we-im patój taptáj alotíya"]],
+"g":["El rey que no quería visitas","Tabnit fue rey de Sidón hacia el 500 a. C. Lo enterraron en un ataúd egipcio de segunda mano: aún lleva los jeroglíficos del general que lo estrenó. Cuando lo abrieron en 1887, el rey estaba casi entero, flotando en un líquido.",[0]]},
+
+{"n":"Bajo el sol",
+"w":[
+["𐤉𐤌","ym","día/mar","","","yom"],
+["𐤔𐤌𐤔","šmš","sol","","","shamsh"],
+["𐤇𐤉𐤌","ḥym","vida","","","jayím"],
+["𐤕𐤇𐤕","tḥt","bajo","","","tajt"],
+["𐤉𐤓𐤇","yrḥ","mes/luna","","","yarj"],
+["𐤊𐤊𐤁","kkb","estrella","","","kakkáb"]],
+"f":[
+["𐤉𐤊𐤍","ykn","haya","","","yakún"],
+["𐤋𐤊","lk","para ti","","","laká"],
+["𐤁𐤇𐤉𐤌","bḥym","en la vida","","","ba-jayím"],
+["𐤀𐤉","ʾy","no hay","","","i"],
+["𐤀𐤓","ʾr","reunida","","","arú"],
+["𐤋𐤍","ln","conmigo","","","láni"]],
+"p":[
+["𐤀𐤋 𐤉𐤊𐤍 𐤋𐤊 𐤆𐤓𐤏 𐤁𐤇𐤉𐤌 𐤕𐤇𐤕 𐤔𐤌𐤔","ʾl ykn lk zrʿ bḥym tḥt šmš","Que no haya para ti descendencia en la vida bajo el sol",[],"al yakún laká zar' ba-jayím tajt shamsh"],
+["𐤀𐤉 𐤀𐤓 𐤋𐤍 𐤊𐤎𐤐","ʾy ʾr ln ksp","No hay reunida conmigo plata",[],"i arú láni kasp"]],
+"g":["Primos del hebreo","Fenicio y hebreo se entendían casi sin esfuerzo: yom, shemesh, melek, bayit son día, sol, rey y casa en los dos. La maldición sirve de aviso al ladrón: aquí no hay nada que robar, y al que abra no le quedarán hijos.",[0,1]]},
+
+{"n":"Padre y madre",
+"w":[
+["𐤀𐤁","ʾb","padre","","","ab"],
+["𐤀𐤌","ʾm","madre/si","","","im"],
+["𐤀𐤇","ʾḥ","hermano","","","aj"],
+["𐤁𐤕","bt","casa/hija","","","bet"],
+["𐤊𐤎𐤀","ksʾ","trono/silla","","","kissé"],
+["𐤏𐤁𐤃","ʿbd","siervo","","","abd"]],
+"f":[
+["𐤅𐤀𐤍𐤊","wʾnk","y yo","","","we-anóki"],
+["𐤋𐤌𐤉","lmy","para el uno","","","le-mí"],
+["𐤊𐤕","kt","fui","","","kóti"],
+["𐤅𐤋𐤌𐤉","wlmy","y para el otro","","","we-le-mí"],
+["𐤉𐤔𐤁𐤕","yšbt","me senté","","","yashábti"],
+["𐤀𐤁𐤉","ʾby","mi padre","","","abíya"]],
+"p":[
+["𐤅𐤀𐤍𐤊 𐤋𐤌𐤉 𐤊𐤕 𐤀𐤁","wʾnk lmy kt ʾb","Y yo para el uno fui padre",[],"we-anóki le-mí kóti ab"],
+["𐤅𐤋𐤌𐤉 𐤊𐤕 𐤀𐤌 𐤅𐤋𐤌𐤉 𐤊𐤕 𐤀𐤇","wlmy kt ʾm wlmy kt ʾḥ","Y para el otro fui madre, y para el otro fui hermano",[],"we-le-mí kóti im we-le-mí kóti aj"],
+["𐤉𐤔𐤁𐤕 𐤏𐤋 𐤊𐤎𐤀 𐤀𐤁𐤉","yšbt ʿl ksʾ ʾby","Me senté sobre el trono de mi padre",[],"yashábti al kissé abíya"]],
+"g":["Kilamuwa presume","Kilamuwa reinaba hacia el 825 a. C. en Samal, hoy en Turquía. No era fenicio, pero escribió en fenicio porque era la lengua de prestigio. Dice que sus antepasados no hicieron nada, y que él fue padre, madre y hermano de su gente.",[0,1]]},
+
+{"n":"La Señora de Biblos",
+"w":[
+["𐤓𐤁𐤕","rbt","señora","","","rabbát"],
+["𐤒𐤋","ql","voz","","","kol"],
+["𐤀𐤋𐤍","ʾln","dios","","","alón"],
+["𐤇𐤍","ḥn","favor/gracia","","","jen"],
+["𐤌𐤒𐤌","mqm","lugar","","","makóm"],
+["𐤌𐤆𐤁𐤇","mzbḥ","altar","","","mizbéj"]],
+"f":[
+["𐤅𐤒𐤓𐤀","wqrʾ","y llamo","","","we-karó"],
+["𐤀𐤕","ʾt","a (alguien)/con","","","et"],
+["𐤓𐤁𐤕𐤉","rbty","mi señora","","","rabbatí"],
+["𐤁𐤏𐤋𐤕","bʿlt","la dueña de","","","ba'alát"],
+["𐤂𐤁𐤋","gbl","Biblos","","","gubl"],
+["𐤅𐤔𐤌𐤏","wšmʿ","y oye","","","we-shamó'"]],
+"p":[
+["𐤅𐤒𐤓𐤀 𐤀𐤍𐤊 𐤀𐤕 𐤓𐤁𐤕𐤉 𐤁𐤏𐤋𐤕 𐤂𐤁𐤋","wqrʾ ʾnk ʾt rbty bʿlt gbl","Y llamo yo a mi señora, la dueña de Biblos",[],"we-karó anóki et rabbatí ba'alát gubl"],
+["𐤅𐤔𐤌𐤏 𐤒𐤋","wšmʿ ql","Y oye la voz",[],"we-shamó' kol"]],
+"g":["Biblos y Biblia","A la diosa de la ciudad la llamaban Baalat Gebal, la dueña de Gebal. Los griegos compraban allí el papiro, y a la ciudad la llamaron Biblos; de ahí vienen libro en griego, biblioteca y Biblia.",[0]]},
+
+{"n":"Un rey justo",
+"w":[
+["𐤍𐤏𐤌","nʿm","bien/bueno","","","no'm"],
+["𐤑𐤃𐤒","ṣdq","justo","","","tsadík"],
+["𐤀𐤉𐤕","ʾyt","a (ante el objeto)","","","iyát"],
+["𐤔𐤍𐤕","šnt","año","","","shanát"],
+["𐤀𐤓𐤑","ʾrṣ","tierra","","","arts"],
+["𐤏𐤌","ʿm","pueblo","","","am"]],
+"f":[
+["𐤊","k","pues/como","","","ki"],
+["𐤄𐤀","hʾ","él/ella","","","hu"],
+["𐤅𐤐𐤏𐤋","wpʿl","e hizo","","","we-pa'ól"],
+["𐤋𐤉","ly","a mí","","","líya"],
+["𐤕𐤁𐤓𐤊","tbrk","que bendiga","","","tebarék"],
+["𐤉𐤇𐤅𐤌𐤋𐤊","yḥwmlk","Yehawmilk","","","yejawmílk"]],
+"p":[
+["𐤊 𐤌𐤋𐤊 𐤑𐤃𐤒 𐤄𐤀","k mlk ṣdq hʾ","Pues él es un rey justo",[],"ki milk tsadík hu"],
+["𐤅𐤐𐤏𐤋 𐤋𐤉 𐤍𐤏𐤌","wpʿl ly nʿm","Y me hizo bien a mí",[],"we-pa'ól líya no'm"],
+["𐤕𐤁𐤓𐤊 𐤁𐤏𐤋𐤕 𐤂𐤁𐤋 𐤀𐤉𐤕 𐤉𐤇𐤅𐤌𐤋𐤊","tbrk bʿlt gbl ʾyt yḥwmlk","Que bendiga la dueña de Biblos a Yehawmilk",[],"tebarék ba'alát gubl iyát yejawmílk"]],
+"g":["Quién hace qué","El verbo suele ir delante: bendiga la dueña de Biblos a Yehawmilk. El rey le había hecho a la diosa un altar de bronce y un pájaro de oro, y a cambio pide años y buena fama.",[2]]},
+
+{"n":"El ataúd de Ahiram",
+"w":[
+["𐤎𐤐𐤓","spr","escrito/inscripción","","","sipr"],
+["𐤌𐤇𐤍𐤕","mḥnt","ejército","","","majanét"],
+["𐤎𐤊𐤍","skn","gobernador","","","sokén"],
+["𐤇𐤈𐤓","ḥṭr","bastón","","","jutr"],
+["𐤍𐤇𐤕","nḥt","paz","","","najt"],
+["𐤏𐤋𐤌","ʿlm","eternidad","","","olóm"]],
+"f":[
+["𐤁𐤌𐤋𐤊𐤌","bmlkm","entre los reyes","","","bi-milkím"],
+["𐤅𐤍𐤇𐤕","wnḥt","y la paz","","","we-nájt"],
+["𐤕𐤁𐤓𐤇","tbrḥ","huirá","","","tibráj"],
+["𐤋𐤀𐤇𐤓𐤌","lʾḥrm","para Ahiram","","","le-ajiróm"],
+["𐤀𐤁𐤄","ʾbh","su padre","","","abíhu"]],
+"p":[
+["𐤌𐤋𐤊 𐤁𐤌𐤋𐤊𐤌","mlk bmlkm","Un rey entre los reyes",[],"milk bi-milkím"],
+["𐤅𐤍𐤇𐤕 𐤕𐤁𐤓𐤇 𐤏𐤋 𐤂𐤁𐤋","wnḥt tbrḥ ʿl gbl","Y la paz huirá de sobre Biblos",[],"we-nájt tibráj al gubl"],
+["𐤋𐤀𐤇𐤓𐤌 𐤀𐤁𐤄","lʾḥrm ʾbh","Para Ahiram, su padre",[],"le-ajiróm abíhu"]],
+"g":["El abuelo de nuestras letras","Hacia el año 1000 a. C., un hijo mandó grabar esto en el ataúd de su padre. Es la inscripción larga más antigua en alfabeto fenicio. De él salieron el griego y el latino, y por tanto las letras que estás leyendo; también el hebreo y el árabe.",[1,2]]},
+
+{"n":"Melqart en Malta",
+"w":[
+["𐤀𐤃𐤍","ʾdn","señor","","","adón"],
+["𐤁𐤏𐤋","bʿl","dueño/señor de","","","ba'l"],
+["𐤍𐤃𐤓","ndr","prometió","","","nadór"],
+["𐤁𐤓𐤊","brk","bendecir","","","barók"],
+["𐤔𐤌𐤏","šmʿ","oyó/oír","","","shamó'"],
+["𐤉𐤃","yd","mano","","","yad"]],
+"f":[
+["𐤋𐤀𐤃𐤍𐤍","lʾdnn","a nuestro señor","","","la-adonén"],
+["𐤋𐤌𐤋𐤒𐤓𐤕","lmlqrt","a Melqart","","","le-milkárt"],
+["𐤑𐤓","ṣr","Tiro","","","tsur"],
+["𐤀𐤔","ʾš","lo que/que","","","esh"],
+["𐤉𐤁𐤓𐤊𐤌","ybrkm","que los bendiga","","","yebarekóm"]],
+"p":[
+["𐤋𐤀𐤃𐤍𐤍 𐤋𐤌𐤋𐤒𐤓𐤕 𐤁𐤏𐤋 𐤑𐤓","lʾdnn lmlqrt bʿl ṣr","A nuestro señor, a Melqart, dueño de Tiro",[],"la-adonén le-milkárt ba'l tsur"],
+["𐤀𐤔 𐤍𐤃𐤓","ʾš ndr","Lo que prometió",[],"esh nadór"],
+["𐤉𐤁𐤓𐤊𐤌","ybrkm","Que los bendiga",[],"yebarekóm"]],
+"g":["La piedra Rosetta del fenicio","Dos hermanos de Tiro dejaron en Malta dos pilares iguales con el mismo voto en fenicio y en griego. Gracias a ellos, el abate Barthélemy descifró la escritura en 1758. Melqart quiere decir «rey de la ciudad», y tenía su gran templo en Cádiz; los romanos lo confundieron con Hércules.",[0,1]]},
+
+{"n":"Tanit y Baal",
+"w":[
+["𐤕𐤍𐤕","tnt","Tanit","","","tinnít"],
+["𐤐𐤍","pn","cara","","","pané"],
+["𐤒𐤓𐤕","qrt","ciudad","","","kart"],
+["𐤇𐤃𐤔","ḥdš","nuevo","","","jadásh"],
+["𐤔𐤋𐤌","šlm","en paz/a salvo","","","shalóm"],
+["𐤀𐤁𐤍","ʾbn","piedra","","","abn"]],
+"f":[
+["𐤋𐤀𐤃𐤍","lʾdn","al señor","","","ladún"],
+["𐤋𐤁𐤏𐤋","lbʿl","a Baal","","","li-bál"],
+["𐤇𐤌𐤍","ḥmn","Hammón","","","jammún"],
+["𐤅𐤋𐤓𐤁𐤕𐤍","wlrbtn","y a nuestra señora","","","u-li-ribatón"],
+["𐤒𐤋𐤀","qlʾ","su voz","","","kuló"],
+["𐤁𐤓𐤊𐤀","brkʾ","lo bendijo","","","barakó"]],
+"p":[
+["𐤋𐤀𐤃𐤍 𐤋𐤁𐤏𐤋 𐤇𐤌𐤍","lʾdn lbʿl ḥmn","Al señor, a Baal Hammón",[],"ladún li-bál jammún"],
+["𐤅𐤋𐤓𐤁𐤕𐤍 𐤕𐤍𐤕 𐤐𐤍 𐤁𐤏𐤋","wlrbtn tnt pn bʿl","Y a nuestra señora Tanit, cara de Baal",[],"u-li-ribatón tinnít pané ba'l"],
+["𐤔𐤌𐤏 𐤒𐤋𐤀 𐤁𐤓𐤊𐤀","šmʿ qlʾ brkʾ","Oyó su voz, lo bendijo",[],"shamó' kuló barakó"]],
+"g":["Ciudad nueva","Cartago es 𐤒𐤓𐤕 𐤇𐤃𐤔, qart hadasht, ciudad nueva; Cartagena, la Cartago Nova de los romanos, también se llamó así. Miles de piedras de Cartago llevan esta misma dedicatoria a Tanit y a Baal. Esta se conserva escrita con letras griegas, y por eso sabemos cómo sonaba.",[0,1,2]]},
+
+{"n":"El año catorce",
+"w":[
+["𐤀𐤇𐤃","ʾḥd","uno","","","ejjád"],
+["𐤔𐤍𐤌","šnm","dos","","","shném"],
+["𐤔𐤋𐤔","šlš","tres","","","shalúsh"],
+["𐤀𐤓𐤁𐤏","ʾrbʿ","cuatro","","","arbá'"],
+["𐤇𐤌𐤔","ḥmš","cinco","","","jamésh"],
+["𐤔𐤔","šš","seis","","","shesh"]],
+"f":[
+["𐤁𐤉𐤓𐤇","byrḥ","en el mes de","","","bi-yárj"],
+["𐤁𐤋","bl","Bul/no (al contar algo)","","Con el sentido de «no» se leía bal.","bul"],
+["𐤁𐤔𐤍𐤕","bšnt","en el año","","","bi-shanót"],
+["𐤏𐤎𐤓","ʿsr","diez","","","asr"],
+["𐤅𐤀𐤓𐤁𐤏","wʾrbʿ","y cuatro","","","we-arbá'"]],
+"p":[
+["𐤔𐤍𐤕 𐤔𐤋𐤔","šnt šlš","Año tres",[],"shanát shalúsh"],
+["𐤁𐤉𐤓𐤇 𐤁𐤋 𐤁𐤔𐤍𐤕 𐤏𐤎𐤓 𐤅𐤀𐤓𐤁𐤏","byrḥ bl bšnt ʿsr wʾrbʿ","En el mes de Bul, en el año diez y cuatro",[],"bi-yárj bul bi-shanót asr we-arbá'"]],
+"g":["El mes de las lluvias","Bul caía entre octubre y noviembre. Los años se contaban por reyes: «el año catorce de mi reinado». Los números se escribían también con rayas: 𐤗 es diez y cada 𐤖 es uno.",[1]]},
+
+{"n":"Bueyes y ovejas",
+"w":[
+["𐤔𐤁𐤏","šbʿ","siete","","","shéba'"],
+["𐤔𐤌𐤍","šmn","ocho/aceite","","","shamúne"],
+["𐤕𐤔𐤏","tšʿ","nueve","","","tésha'"],
+["𐤌𐤀𐤕","mʾt","cien","","","mit"],
+["𐤀𐤋𐤐","ʾlp","buey/mil","","","alp"],
+["𐤔","š","oveja","","","she"]],
+"f":[
+["𐤅𐤌𐤉","wmy","y al que","","","u-mí"],
+["𐤇𐤆","ḥz","vio","","","jazó"],
+["𐤔𐤕𐤉","šty","lo hice","","","shatíya"],
+["𐤁𐤒𐤓","bqr","ganado","","","bakár"],
+["𐤏𐤃𐤓","ʿdr","rebaño","","","edr"],
+["𐤅𐤁𐤏𐤋","wbʿl","y dueño de","","","u-bá'l"]],
+"p":[
+["𐤅𐤌𐤉 𐤁𐤋 𐤇𐤆 𐤐𐤍 𐤔 𐤔𐤕𐤉 𐤁𐤏𐤋 𐤏𐤃𐤓","wmy bl ḥz pn š šty bʿl ʿdr","Y al que no vio la cara de una oveja, lo hice dueño de un rebaño",[],"u-mí bal jazó pané she shatíya ba'l edr"],
+["𐤅𐤌𐤉 𐤁𐤋 𐤇𐤆 𐤐𐤍 𐤀𐤋𐤐 𐤔𐤕𐤉 𐤁𐤏𐤋 𐤁𐤒𐤓","wmy bl ḥz pn ʾlp šty bʿl bqr","Y al que no vio la cara de un buey, lo hice dueño de ganado",[],"u-mí bal jazó pané alp shatíya ba'l bakár"],
+["𐤅𐤁𐤏𐤋 𐤊𐤎𐤐 𐤅𐤁𐤏𐤋 𐤇𐤓𐤑","wbʿl ksp wbʿl ḥrṣ","Y dueño de plata y dueño de oro",[],"u-bá'l kasp u-bá'l jarúts"]],
+"g":["La A es un buey","ʾlp, buey, es el nombre de la primera letra, 𐤀: una cabeza con cuernos. Dale la vuelta y tienes nuestra A. La segunda, 𐤁, es bet, casa. Alfabeto quiere decir «buey-casa».",[0,1]]},
+
+{"n":"Hacia Tarsis",
+"w":[
+["𐤔𐤓𐤃𐤍","šrdn","Cerdeña/sardos","","","shardón"],
+["𐤕𐤓𐤔𐤔","tršš","Tarsis","","Muchos creen que es Tartessos, en Andalucía; otros la buscan en Cerdeña.","tarshísh"],
+["𐤂𐤃𐤓","gdr","Cádiz/muralla","","","gadír"],
+["𐤀𐤍𐤉","ʾny","barco","","","oní"],
+["𐤑𐤁𐤀","ṣbʾ","tropa","","","tsabó"],
+["𐤌𐤋𐤇","mlḥ","marinero/sal","","","malój"]],
+"f":[
+["𐤁𐤔𐤓𐤃𐤍","bšrdn","en Cerdeña","","","be-shardón"]],
+"p":[
+["𐤁𐤔𐤓𐤃𐤍 𐤔𐤋𐤌 𐤄𐤀","bšrdn šlm hʾ","En Cerdeña, él está a salvo",[],"be-shardón shalóm hu"],
+["𐤔𐤋𐤌 𐤑𐤁𐤀","šlm ṣbʾ","A salvo está su tropa",[],"shalóm tsabó"]],
+"g":["Cádiz, el fuerte","Gadir quiere decir recinto amurallado, y de ahí viene gaditano. Según los antiguos se fundó hacia el 1100 a. C.; lo más viejo que se ha excavado es del siglo IX. La estela de Nora es de esa época y nombra Tarsis y Cerdeña. Los especialistas discuten casi todas sus palabras: esta es la lectura de Cross.",[0]]},
+
+{"n":"Las láminas de oro",
+"w":[
+["𐤒𐤃𐤔","qdš","santo/sagrado","","","kadósh"],
+["𐤀𐤔𐤓","ʾšr","sitio","","","ashr"],
+["𐤌𐤕𐤍𐤀","mtnʾ","ofrenda/regalo","","","mattanó"],
+["𐤀𐤋𐤌","ʾlm","divinidad","","","elím"],
+["𐤆𐤁𐤇","zbḥ","sacrificio","","","zebj"],
+["𐤊𐤌","km","igual que","","","kamó"]],
+"f":[
+["𐤋𐤓𐤁𐤕","lrbt","a la señora","","","la-rabbát"],
+["𐤋𐤏𐤔𐤕𐤓𐤕","lʿštrt","a Astarté","","","le-ashtárt"],
+["𐤀𐤆","ʾz","este (forma larga)","","","ezdé"],
+["𐤄𐤊𐤊𐤁𐤌","hkkbm","las estrellas","","","ha-kakkabím"]],
+"p":[
+["𐤋𐤓𐤁𐤕 𐤋𐤏𐤔𐤕𐤓𐤕","lrbt lʿštrt","A la señora, a Astarté",[],"la-rabbát le-ashtárt"],
+["𐤀𐤔𐤓 𐤒𐤃𐤔 𐤀𐤆","ʾšr qdš ʾz","Este sitio es sagrado",[],"ashr kadósh ezdé"],
+["𐤔𐤍𐤕 𐤊𐤌 𐤄𐤊𐤊𐤁𐤌 𐤀𐤋","šnt km hkkbm ʾl","Años, igual que estas estrellas",[],"shanát kamó ha-kakkabím al"]],
+"g":["Etruscos y fenicios","En 1964 aparecieron en Pyrgi, el puerto de una ciudad etrusca cerca de Roma, tres láminas de oro enrolladas, con sus clavos. Hacia el 500 a. C. un rey etrusco dedica un templo a Astarté y lo dice en las dos lenguas. Termina pidiendo tantos años como estrellas.",[2]]},
+
+{"n":"Huérfano, hijo de viuda",
+"w":[
+["𐤉𐤕𐤌","ytm","huérfano","","","yatúm"],
+["𐤀𐤋𐤌𐤕","ʾlmt","viuda","","","almátt"],
+["𐤏𐤕","ʿt","tiempo","","","et"],
+["𐤃𐤁𐤓","dbr","habló/palabra","","","dabár"],
+["𐤌𐤋𐤀𐤊𐤕","mlʾkt","obra/trabajo","","","mal'akót"],
+["𐤏𐤍","ʿn","ojo","","","en"]],
+"f":[
+["𐤍𐤂𐤆𐤋𐤕","ngzlt","fui arrebatado","","","nagzálti"],
+["𐤏𐤕𐤉","ʿty","mi tiempo","","","ittíya"]],
+"p":[
+["𐤍𐤂𐤆𐤋𐤕 𐤁𐤋 𐤏𐤕𐤉","ngzlt bl ʿty","Fui arrebatado, no era mi tiempo",[],"nagzálti bal ittíya"],
+["𐤉𐤕𐤌 𐤁𐤍 𐤀𐤋𐤌𐤕","ytm bn ʾlmt","Huérfano, hijo de una viuda",[],"yatúm bin almátt"],
+["𐤃𐤁𐤓 𐤌𐤋𐤊 𐤀𐤔𐤌𐤍𐤏𐤆𐤓","dbr mlk ʾšmnʿzr","Habló el rey Eshmunazar",[],"dabár milk eshmun'azár"]],
+"g":["El hijo de Tabnit","Eshmunazar, el hijo del rey del primer capítulo, heredó el trono siendo niño y murió a los catorce años de reinado. Su madre gobernó con él. Su ataúd está en el Louvre y tiene la inscripción fenicia más larga de Fenicia.",[0,1]]},
+
+{"n":"Un cartaginés en el teatro",
+"w":[
+["𐤀𐤋𐤍𐤌","ʾlnm","dioses","","","aloním"],
+["𐤀𐤋𐤍𐤕","ʾlnt","diosas","","","alonút"],
+["𐤒𐤓𐤕𐤇𐤃𐤔𐤕","qrtḥdšt","Cartago","","","kart-jadásht"],
+["𐤔𐤐𐤈","špṭ","sufete/juez","","","shufét"],
+["𐤓𐤁","rb","jefe/grande","","","rab"],
+["𐤎𐤇𐤓","sḥr","mercader","","","sojér"]],
+"f":[
+["𐤅𐤀𐤋𐤍𐤕","wʾlnt","y diosas","","","u-alonút"],
+["𐤆𐤊𐤓𐤕","zkrt","recuerdo/invoco","","","sikoráti"],
+["𐤄𐤌𐤒𐤌","hmqm","el lugar/la ciudad","","","ha-makóm"],
+["𐤎𐤕","st","esta (en púnico)","","","sit"]],
+"p":[
+["𐤀𐤕 𐤀𐤋𐤍𐤌 𐤅𐤀𐤋𐤍𐤕 𐤆𐤊𐤓𐤕","ʾt ʾlnm wʾlnt zkrt","A los dioses y diosas invoco",[],"et aloním u-alonút sikoráti"],
+["𐤄𐤌𐤒𐤌 𐤎𐤕","hmqm st","Esta ciudad",[],"ha-makóm sit"]],
+"g":["Plauto se ríe, y nos hace un favor","En «El pequeño cartaginés», de hacia el 190 a. C., el viejo Hannón sale a escena hablando en púnico: «Yth alonim ualonuth sicorathi». El público no entendía nada, y de eso iba el chiste. Hoy es la única conversación en púnico con vocales. Hannibal, por cierto, es «Baal es mi favor»: 𐤇𐤍 y 𐤁𐤏𐤋, que ya conoces.",[0,1]]}]}

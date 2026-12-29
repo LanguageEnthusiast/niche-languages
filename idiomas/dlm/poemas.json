@@ -1,0 +1,53 @@
+{"titulo":"Textos",
+"texto":"Una canción de ronda, un cuento y el padrenuestro, tal como los guardaba en la memoria el último hablante o su gente, explicados palabra por palabra. Toca cada línea para ver qué dice.",
+
+"poemas":[
+{"a":"Tuone Udaina",
+"n":"Ju jai venoit de nuat",
+"d":"Recogida por Antonio Ive y publicada en 1886",
+"c":"Udaina la cantaba de joven, de noche, con la cuadrilla, debajo de las ventanas de su novia. Faltan aquí unos versos del medio, que no se leen bien.",
+"v":[
+["Ju jai venoit de nuat in costa cai,","yu yai venóit de nuat in kósta kai,","Yo he venido de noche a esta calle,",[["jai venoit","yai venóit","he venido"],["nuat","nuat","noche"],["cai","kai","calle"]]],
+["Ju viad le moire e la puarta inseruota:","yu viad le móire e la puárta inseruóta:","yo veo los muros y la puerta cerrada:",[["viad","viad","veo"],["moire","móire","muros"],["puarta","puárta","puerta"],["inseruota","inseruóta","cerrada"]]],
+["Nu viad cola che me a praiso el cur.","nu viad kóla ke me a práiso el kur.","no veo a la que me ha cogido el corazón.",[["cola","kóla","aquella"],["praiso","práiso","cogido"],["cur","kur","corazón"]]],
+["Se naun avraime cuosa andea stur,","se naun avráime kuósa andéa stur,","Si no tenemos casa adonde ir a estar,",[["se","se","si"],["naun","naun","no"],["avraime","avráime","tendremos"],["cuosa","kuósa","casa"],["stur","stur","estar"]]],
+["Joina de paja noi la ferme fur;","yóina de páya noi la férme fur;","una de paja nos la mandaremos hacer;",[["joina","yóina","una"],["paja","páya","paja"],["ferme","férme","haremos"],["fur","fur","hacer"]]],
+["Se naun avraime cuosa ne cusata,","se naun avráime kuósa ne kusáta,","si no tenemos casa ni casita,",[["ne","ne","ni"],["cusata","kusáta","casita"]]],
+["Noi dui farme la vaita benedata.","noi dúi fárme la váita benedáta.","nosotros dos haremos la vida bendita.",[["dui","dúi","dos"],["farme","fárme","haremos"],["vaita","váita","vida"],["benedata","benedáta","bendita"]]]],
+"q":[
+["¿De qué harán la casa?","De paja","De piedra","De oro"],
+["¿Cómo encuentra la puerta?","Cerrada","Abierta","Rota"]]},
+
+{"a":"Tuone Udaina",
+"n":"La muchacha dormida",
+"d":"Contada como sucedida a un tal Frane",
+"c":"Un muchacho encuentra a una muchacha de blanco durmiendo al sol y le hace sombra con unas ramas. Ella no es de este mundo. Es el principio del cuento, con alguna frase quitada.",
+"v":[
+["Joina cai jera join trok.","yóina kai yéra yoin trok.","Una vez había un muchacho.",[["cai","kai","vez"],["jera","yéra","era, había"],["join","yoin","un"],["trok","trok","muchacho"]]],
+["Cost trok jait zait a fure a Valdemaur","kost trok yait zait a fúre a valdemáur","Este muchacho fue al campo, a Valdemaur,",[["jait zait","yait zait","ha ido"],["fure","fúre","fuera, al campo"]]],
+["e jait vedoit joina troka vestiat de blank","e yait vedóit yóina tróka vestiát de blank","y vio a una muchacha vestida de blanco",[["jait vedoit","yait vedóit","ha visto"],["troka","tróka","muchacha"],["vestiat","vestiát","vestida"],["blank","blank","blanco"]]],
+["che la durmaja.","ke la durmáya.","que dormía.",[["durmaja","durmáya","dormía"]]],
+["El vedaja che ghe vis da dri join pelo cuon blank.","el vedáya ke ghe vis da dri yoin pélo kuon blank.","Veía que iba detrás de él un pequeño perro blanco.",[["vedaja","vedáya","veía"],["ghe vis","ghe vis","le va"],["da dri","da dri","detrás"],["pelo","pélo","pequeño"],["cuon","kuon","perro"]]],
+["Jal se fermua tot spasimuot de la taima","yal se fermuá tot spasimuót de la táima","Él se paró, todo espantado del miedo,",[["se fermua","se fermuá","se paró"],["tot","tot","todo"],["spasimuot","spasimuót","espantado"],["taima","táima","miedo"]]],
+["e ghe dumandua causa che la bule.","e ghe dumanduá káusa ke la búle.","y le preguntó qué quería.",[["ghe","ghe","le"],["dumandua","dumanduá","preguntó"],["causa","káusa","qué cosa"],["bule","búle","quiere"]]]],
+"q":[
+["¿Qué lo seguía?","Un perro blanco","Un gato","Una oveja"],
+["¿Cómo iba vestida la muchacha?","De blanco","De negro","De rojo"]]},
+
+{"a":"Oración",
+"n":"Tuota nuester",
+"d":"Tradicional de Krk",
+"c":"El padrenuestro en veglioto, como lo da la Wikipedia italiana. Compáralo con el nuestro: casi todas las palabras son hermanas.",
+"v":[
+["Tuota nuester, che te sante intel sil,","tuóta nuéster, ke te sánte intél sil,","Padre nuestro, que estás en el cielo,",[["tuota","tuóta","padre"],["nuester","nuéster","nuestro"],["sante","sánte","estás"],["intel","intél","en el"],["sil","sil","cielo"]]],
+["sait santificuot el naum to.","sait santifikuót el naum to.","sea santificado tu nombre.",[["sait","sait","sea"],["santificuot","santifikuót","santificado"],["naum","naum","nombre"],["to","to","tu"]]],
+["Vigna el raigno to.","víña el ráigno to.","Venga tu reino.",[["vigna","víña","venga"],["raigno","ráigno","reino"]]],
+["Sait fuot la voluntuot toa, coisa in sil, coisa in tiara.","sait fuot la voluntuót tóa, kóisa in sil, kóisa in tiára.","Sea hecha tu voluntad, así en el cielo, así en la tierra.",[["fuot","fuot","hecho"],["voluntuot","voluntuót","voluntad"],["coisa","kóisa","así"],["tiara","tiára","tierra"]]],
+["Duote cost dai el pun nuester cotidiun.","duóte kost dai el pun nuéster kotidiún.","Danos este día nuestro pan cotidiano.",[["duote","duóte","dad, danos"],["dai","dai","día"],["pun","pun","pan"],["cotidiun","kotidiún","cotidiano"]]],
+["E remetiaj le nuestre debete,","e remetiáy le nuéstre debéte,","Y perdona nuestras deudas,",[["remetiaj","remetiáy","perdona"],["debete","debéte","deudas"]]],
+["coisa nojiltri remetiaime a i nuestri debetuar.","kóisa noyíltri remetiaíme a i nuéstri debetuár.","así como nosotros perdonamos a nuestros deudores.",[["nojiltri","noyíltri","nosotros"],["remetiaime","remetiaíme","perdonamos"],["debetuar","debetuár","deudores"]]],
+["E naun ne menur in tentatiaun,","e naun ne menúr in tentatiaún,","Y no nos lleves a la tentación,",[["naun","naun","no"],["menur","menúr","llevar"],["tentatiaun","tentatiaún","tentación"]]],
+["mui deliberiajne dal mul.","múi deliberiáyne dal mul.","mas líbranos del mal.",[["mui","múi","mas"],["deliberiajne","deliberiáyne","líbranos"],["mul","mul","mal"]]]],
+"q":[
+["¿Qué se pide para este día?","El pan","El vino","El sol"],
+["¿De qué hay que librarnos?","Del mal","Del mar","De la noche"]]}]}

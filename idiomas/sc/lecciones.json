@@ -1,0 +1,498 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, presentarte, hablar de tu familia y de tu casa, y decir qué tienes y qué tiempo hace.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","Lo cotidiano","Hablar de los días y de la ropa, decir qué puedes o quieres hacer y contar lo que has hecho.",[22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["salude","salúde","hola","","También es la salud."],
+["gràtzias","grátsias","gracias","",""],
+["pro praghere","pro praguére","por favor","",""],
+["emmo","émmo","sí","","Eja también es sí, y se oye mucho."],
+["nono","nóno","no","","Suelto. Delante de un verbo, no o non."],
+["bene","béne","bien","",""]],
+"p":[
+["No, gràtzias","no grátsias","No, gracias",[]],
+["Bene meda","béne méda","Muy bien",[]],
+["Firma custu, pro praghere","fírma kústu pro praguére","Firma esto, por favor",["Pro praghere, firma custu"]],
+["Salude e trigu!","salúde e trígu","¡Salud y trigo!",[]]],
+"g":["Cómo leer la pronunciación","Debajo de cada palabra tienes cómo suena, escrito para que lo leas como en español. La tilde marca la sílaba fuerte. La z zumba, como una abeja, y la k es la de «casa». Salude e trigu, salud y trigo, es una forma muy sarda de brindar y de desear suerte. Meda, detrás, es muy o mucho.",[1,3]]},
+
+{"n":"Saludos y despedidas",
+"w":[
+["bona die","bóna díe","buenos días","","También bonas dies."],
+["bonu sero","bónu séro","buenas tardes","","Sirve para la tarde y el principio de la noche."],
+["bona note","bóna nóte","buenas noches","",""],
+["adiosu","adiózu","adiós","","Del español."],
+["comente","koménte","cómo","",""],
+["e","e","y","",""]],
+"p":[
+["Comente istas?","koménte ístas","¿Cómo estás?",[]],
+["Comente traballas?","koménte trabál-las","¿Cómo trabajas?",[]],
+["Bene bènnidu!","béne bénnidu","¡Bienvenido!",[]],
+["Bonos Annos!","bónos ánnos","¡Feliz año!",[]]],
+"g":["La ch y la gh","La ch se lee siempre como la c de «casa», nunca como la nuestra: chie, kíe. La gh es la g de «gato»: praghere, praguére. Y ce, ci sí suenan como nuestra che, chi. Cuando veas l-l en la pronunciación, es una l larga, no nuestra ll: traballas, trabál-las.",[1]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["deo","déo","yo","","En otras zonas, eo, jeo o deu."],
+["tue","túe","tú","",""],
+["issu","ísu","él","",""],
+["issa","ísa","ella","",""],
+["nois","nóis","nosotros/nosotras","",""],
+["bois","bóis","vosotros/vosotras","",""]],
+"p":[
+["Nois semus sardos","nóis sémus sárdos","Nosotros somos sardos",["Semus sardos nois"]],
+["Ma chie est?","ma kíe est","Pero ¿quién es?",[]],
+["Ma issu no chistionat","ma ísu no kistiónat","Pero él no habla",[]],
+["In antis, tue chie ses?","in ántis túe kíe ses","Antes, ¿tú quién eres?",["Tue in antis chie ses","Tue chie ses in antis"]],
+["Issa est nàschida in cue","ísa est náskida in kúe","Ella nació ahí",[]]],
+"g":["So, ses, est","Ser es: so, soy; ses, eres; est, es; semus, somos; seis, sois; sunt, son. Cuando una palabra acaba en consonante y va suelta, el sardo le añade detrás un eco de la última vocal: nois se oye nóizi; est, éste. No se escribe.",[0,1,3]]},
+
+{"n":"Cómo te sientes",
+"w":[
+["cuntentu","kunténtu","contento","","Ella: cuntenta."],
+["tristu","trístu","triste","","Ella: trista."],
+["istracu","istráku","cansado","","Ella: istraca."],
+["malàidu","maláidu","enfermo","","Ella: malàida."],
+["cojuadu","koyuádu","casado","","Ella: cojuada."]],
+"p":[
+["Est in salude?","est in salúde","¿Está bien de salud?",[]],
+["Nde so torradu a domo tristu","nde so torrádu a dómo trístu","He vuelto a casa triste",[]],
+["So cuntentu chi bèngiant assùmidos giòvanos sardos","so kunténtu ki béndyant asúmidos dyóvanos sárdos","Estoy contento de que contraten a jóvenes sardos",[]],
+["Corpus chi non dormit, malàidu si nde pesat","kórpus ki non dórmit maláidu si nde pézat","Cuerpo que no duerme, enfermo se levanta",[]]],
+"g":["-u para él, -a para ella","Casi todo lo masculino acaba en -u, y lo femenino, en -a: istracu, istraca. En plural se añade una s, pero la u pasa a o: istracos, istracas. Para estar se usa mucho èssere, ser: so cuntentu, estoy contento.",[1,2]]},
+
+{"n":"Nombre y lengua",
+"w":[
+["nùmene","númene","nombre","",""],
+["limba","límba","lengua/idioma","","También la lengua de la boca."],
+["sardu","sárdu","sardo","","Ella: sarda."],
+["amigu","amígu","amigo","","Una amiga es amiga."],
+["chie","kíe","quién/quien","",""],
+["faeddare","faeddáre","hablar","","También chistionare."]],
+"p":[
+["De cale limba ses faeddende?","de kále límba ses faeddénde","¿De qué lengua estás hablando?",["Ses faeddende de cale limba"]],
+["Sa limba sarda est una","sa límba sárda est úna","La lengua sarda es una",[]],
+["In Monte si faeddat su sardu","in mónte si faéddat su sárdu","En Monti se habla sardo",["Su sardu si faeddat in Monte","Si faeddat su sardu in Monte"]],
+["Issu faeddat su sardu","ísu faéddat su sárdu","Él habla sardo",[]],
+["Chie at un'amigu at unu tesoro","kíe at un'amígu at únu tezóro","Quien tiene un amigo tiene un tesoro",[]]],
+"g":["Su y sa","El artículo no se parece al nuestro porque viene de otra palabra latina, ipse, igual que el de algunas hablas de Mallorca. Su, el; sa, la; sos, los; sas, las. Delante de vocal se quedan en s': s'amigu, el amigo; s'iscola, la escuela.",[1,2]]},
+
+{"n":"La familia",
+"w":[
+["babbu","bábbu","padre","",""],
+["mama","máma","madre","",""],
+["frade","fráde","hermano","",""],
+["sorre","sórre","hermana","",""],
+["fìgiu","fídyu","hijo","","En Logudoro se dice fizu."],
+["fìgia","fídya","hija","",""]],
+"p":[
+["Est sa murta de babbu miu","est sa múrta de bábbu míu","Es el mirto de mi padre",[]],
+["Pobidda mia est catalana, fìgiu miu est nàschidu inoghe","pobídda mía est katalána fídyu míu est náskidu inógue","Mi mujer es catalana, mi hijo nació aquí",[]],
+["Fiant tres frades e una sorre, òrfanos dae pipios","fíant tres frádes e úna sórre órfanos dáe pipíos","Eran tres hermanos y una hermana, huérfanos desde niños",[]],
+["Comente est su babbu, tales sunt sos fìgios","koménte est su bábbu táles sunt sos fídyos","Como es el padre, así son los hijos",[]],
+["Fìgiu de gatu sòrighe tenet","fídyu de gátu sórigue ténet","Hijo de gato, ratón atrapa",[]]],
+"g":["Babbu miu","Mío va detrás y sin artículo cuando se habla de la familia: babbu miu, mi padre; pobidda mia, mi mujer. Con lo demás lleva artículo: sa domo mia, mi casa. Tu es tuo o tua, y su, suo o sua.",[0,1]]},
+
+{"n":"Personas",
+"w":[
+["òmine","ómine","hombre","",""],
+["fèmina","fémina","mujer","",""],
+["pitzinnu","pitsínnu","niño","","También pipiu, sobre todo si es pequeño."],
+["pitzinna","pitsínna","niña","",""],
+["gente","dyénte","gente","",""],
+["giaju","dyáyu","abuelo","","La abuela es la giaja. También mannoi y mannai."]],
+"p":[
+["Sos macos e sos pitzinnos narant sa veridade","sos mákos e sos pitsínnos nárant sa veridáde","Los locos y los niños dicen la verdad",["Sos pitzinnos e sos macos narant sa veridade"]],
+["S'abba faghet s'òmine sàbiu","s'ábba fáguet s'ómine sábiu","El agua hace sabio al hombre",[]],
+["Sa gente ischit dae ue arribat su màndigu","sa dyénte ískit dáe úe arríbat su mándigu","La gente sabe de dónde llega la comida",[]],
+["Deo mi fotògrafo ca mi praghet a èssere una fèmina lìbera","déo mi fotógrafo ka mi práguet a ésere úna fémina líbera","Yo me fotografío porque me gusta ser una mujer libre",[]]],
+"g":["La tz","La tz es una t y una s pegadas, como en «pizza»: pitzinnu, pitsínnu; gràtzias, grátsias. Las consonantes dobles se alargan un poco: pitzinnu, mannu, abba.",[0]]},
+
+{"n":"Comer",
+"w":[
+["pane","páne","pan","",""],
+["casu","kázu","queso","","También es caso."],
+["petza","pétsa","carne","",""],
+["pische","píske","pescado/pez","",""],
+["ou","óu","huevo","",""],
+["mele","méle","miel","","Es masculina: su mele."]],
+"p":[
+["Pane e casu, binu a rasu","páne e kázu bínu a rázu","Pan y queso, y vino hasta el borde",[]],
+["Mègius est oe s'ou chi non cras sa pudda","médyus est óe s'óu ki non kras sa púdda","Mejor es hoy el huevo que mañana la gallina",[]],
+["Su pische mannu si màndigat su minore","su píske mánnu si mándigat su minóre","El pez grande se come al pequeño",[]],
+["S'abe faghet su mele","s'ábe fáguet su méle","La abeja hace la miel",[]]],
+"g":["Refranes","Muchas frases de este curso son refranes sardos. Los recogió el canónigo Giovanni Spano en 1852, y aquí van con la ortografía de hoy. Más que se dice prus, y mejor que, mègius… chi non.",[1]]},
+
+{"n":"Beber",
+"w":[
+["abba","ábba","agua","","En el sur, àcua."],
+["late","láte","leche","","Es masculina: su late."],
+["cafè","kafé","café","",""],
+["binu","bínu","vino","",""],
+["birra","bírra","cerveza","",""],
+["bufare","bufáre","beber","","También bìere."]],
+"p":[
+["In su binu sa veridade","in su bínu sa veridáde","En el vino, la verdad",[]],
+["Eja, faghimus ismurzos, su cafè","éya faguímus ismúrdzos su kafé","Sí, hacemos desayunos, el café",[]],
+["Chie timet s'abba non andet a mare","kíe tímet s'ábba non ándet a máre","Quien teme al agua, que no vaya al mar",[]],
+["Abba passada non tirat molinu","ábba pasáda non tírat molínu","Agua pasada no mueve molino",[]],
+["Faghe bìdere su binu de domo","fágue bídere su bínu de dómo","Enseña el vino de casa",[]]],
+"g":["La abba","Agua en latín era aqua, y el sardo convirtió esa qu en bb: abba. Pasó algo parecido con limba, de lingua, y con bator, cuatro, de quattuor. Es uno de sus rasgos más conocidos.",[2,3]]},
+
+{"n":"La casa",
+"w":[
+["domo","dómo","casa","","Del latín domus."],
+["ghenna","guénna","puerta","","También gianna o janna."],
+["ventana","ventána","ventana","","En algunos sitios, balcone."],
+["letu","létu","cama","",""],
+["mesa","méza","mesa","",""],
+["cadira","kadíra","silla","",""]],
+"p":[
+["Deus tancat unu balcone e aberit una ghenna","déus tánkat únu balkóne e abérit úna guénna","Dios cierra una ventana y abre una puerta",[]],
+["Chie torrat a domo non est mai pèrdidu","kíe tórrat a dómo non est mái pérdidu","Quien vuelve a casa nunca está perdido",[]],
+["Sa coghina minore faghet sa domo manna","sa koguína minóre fáguet sa dómo mánna","La cocina pequeña hace grande la casa",[]],
+["Letu caldu, domo frita","létu káldu dómo fríta","Cama caliente, casa fría",[]],
+["Est unu cannonau fatu in domo","est únu kannonáu fátu in dómo","Es un cannonau hecho en casa",[]]],
+"g":["Domo","Casi todas las lenguas hermanas dicen casa. El sardo guardó la palabra más antigua del latín, domus: sa domo, la casa. In domo es en casa, y a domo, a casa. El cannonau es el vino tinto más famoso de la isla.",[1,4]]},
+
+{"n":"Animales",
+"w":[
+["cane","káne","perro","",""],
+["gatu","gátu","gato","",""],
+["caddu","káddu","caballo","",""],
+["baca","báka","vaca","",""],
+["pugione","pudyóne","pájaro","","También puzone."],
+["àinu","áinu","burro","",""]],
+"p":[
+["Su cane apeddat","su káne apéddat","El perro ladra",[]],
+["Su pugione est in su chelu","su pudyóne est in su kélu","El pájaro está en el cielo",[]],
+["A caddu donadu non li mires pilu","a káddu donádu non li míres pílu","A caballo regalado no le mires el pelo",[]],
+["S'àinu non màndigat pìbere","s'áinu non mándigat píbere","El burro no come pimienta",[]],
+["S'allevant prus berbeghes chi bacas, porcos o caddos","s'al-lévant prus berbégues ki bákas pórkos o káddos","Se crían más ovejas que vacas, cerdos o caballos",[]]],
+"g":["La dd","La dd de caddu se dice doblando la punta de la lengua hacia atrás, contra el paladar. Es un sonido muy sardo, que también está en Sicilia. Sale donde nosotros tenemos ll: caddu, caballo; pudda, gallina.",[2]]},
+
+{"n":"Cómo son las cosas",
+"w":[
+["mannu","mánnu","grande/mayor","",""],
+["minore","minóre","pequeño/menor","","También piticu."],
+["nou","nóu","nuevo","","Ella: noa."],
+["betzu","bétsu","viejo","",""],
+["bellu","bél-lu","bonito","",""],
+["malu","málu","malo","",""]],
+"p":[
+["Custa idea no est noa!","kústa idéa no est nóa","¡Esta idea no es nueva!",[]],
+["Tzertu, est un'idea betza","tsértu est un'idéa bétsa","Claro, es una idea vieja",[]],
+["Est unu logu de mare bellu meda","est únu lógu de máre bél-lu méda","Es un lugar de mar muy bonito",[]],
+["Una veridade manna","úna veridáde mánna","Una gran verdad",[]],
+["Ite b'at de malu in custu?","íte b'at de málu in kústu","¿Qué hay de malo en esto?",["In custu ite b'at de malu"]]],
+"g":["B'at","Hay es b'at: ite b'at?, ¿qué hay? Sirve para uno y para muchos. Muy es meda y va detrás: bellu meda, muy bonito. Este es custu; ese, cussu; aquel, cuddu.",[2,4]]},
+
+{"n":"Los colores",
+"w":[
+["biancu","biánku","blanco","",""],
+["nieddu","niéddu","negro","",""],
+["ruju","rúyu","rojo","",""],
+["asulu","azúlu","azul","","También biaitu."],
+["birde","bírde","verde","",""],
+["grogu","grógu","amarillo","",""]],
+"p":[
+["Camisa niedda","kamíza niédda","Camisa negra",[]],
+["Boe biancu non est totu ògiu","bóe biánku non est tótu ódyu","Buey blanco no es todo grasa",[]],
+["Fàghere bìdere su biancu pro nieddu","fáguere bídere su biánku pro niéddu","Hacer ver lo blanco por negro",[]],
+["Fiat giai ammonidu e su grogu si fùrriat a ruju","fíat dyái ammonídu e su grógu si fúrriat a rúyu","Ya estaba amonestado y la amarilla se convierte en roja",[]]],
+"g":["No es oro todo lo que reluce","El refrán del buey blanco quiere decir eso: lo que brilla no siempre es grasa. La j suena como la y de «mayo»: ruju, rúyu; giaju, dyáyu.",[1]]},
+
+{"n":"Números del 1 al 5",
+"w":[
+["unu","únu","uno/un","","Con lo femenino, una."],
+["duos","dúos","dos","","Con lo femenino, duas."],
+["tres","tres","tres","",""],
+["bator","bátor","cuatro","",""],
+["chimbe","kímbe","cinco","",""]],
+"p":[
+["In totu sunt chimbe","in tótu sunt kímbe","En total son cinco",["Sunt chimbe in totu"]],
+["Sunt giustos totos tres","sunt dyústos tótos tres","Los tres tienen razón",[]],
+["Prus bident duos chi non unu","prus bídent dúos ki non únu","Más ven dos que uno",[]],
+["A sas tres b'at àere bator partidas","a sas tres b'at áere bátor partídas","A las tres habrá cuatro partidos",["B'at àere bator partidas a sas tres"]]],
+"g":["El futuro","El futuro se hace con at a, «ha a»: at a andare, irá; at a cantare, cantará. Habrá es b'at a àere; cuando se juntan dos aes, a veces se escribe una sola, como en la última frase.",[3]]},
+
+{"n":"Números del 6 al 10",
+"w":[
+["ses","ses","seis","","También es eres: tue ses."],
+["sete","séte","siete","",""],
+["oto","óto","ocho","",""],
+["noe","nóe","nueve","",""],
+["deghe","dégue","diez","",""],
+["ora","óra","hora","",""]],
+"p":[
+["E giai fiat s'ora!","e dyái fíat s'óra","¡Y ya era hora!",[]],
+["Sa noa est de custu mangianu a sas oto","sa nóa est de kústu mandyánu a sas óto","La noticia es de esta mañana a las ocho",[]],
+["Dae sas noe de mangianu a sero","dáe sas nóe de mandyánu a séro","Desde las nueve de la mañana hasta la tarde",[]],
+["S'at sarvadu petzi ses persones","s'at sarvádu pétsi ses persónes","Solo se han salvado seis personas",[]],
+["Pro su parègiu tocat de abetare deghe minutos","pro su parédyu tókat de abetáre dégue minútos","Para el empate hay que esperar diez minutos",[]]],
+"g":["La hora","A las ocho es a sas oto, y son las nueve, sunt sas noe. De mangianu es de la mañana, y de sero, de la tarde.",[1,2]]},
+
+{"n":"Sitios",
+"w":[
+["tzitade","tsitáde","ciudad","",""],
+["carrera","karréra","calle","",""],
+["iscola","iskóla","escuela","",""],
+["butega","butéga","tienda","",""],
+["inoghe","inógue","aquí","",""],
+["in ue","in úe","dónde/donde","",""]],
+"p":[
+["De ue ses?","de úe ses","¿De dónde eres?",[]],
+["E in ue istades oe?","e in úe istádes óe","¿Y dónde estáis hoy?",["E oe in ue istades"]],
+["Ogni die ando a iscola","óñi díe ándo a iskóla","Todos los días voy a la escuela",["Ando a iscola ogni die"]],
+["In una tzitade manna che a Bartzellona","in úna tsitáde mánna ke a bartsel-lóna","En una ciudad grande como Barcelona",[]],
+["Sunt inoghe acanta","sunt inógue akánta","Están aquí al lado",["Sunt acanta inoghe"]]],
+"g":["La i de iscola","El sardo no empieza palabras con s y consonante: pone delante una i, igual que nosotros ponemos una e. Iscola, escuela; istare, estar; ispidale, hospital; Ispagna, España.",[2]]},
+
+{"n":"La naturaleza",
+"w":[
+["monte","mónte","montaña/monte","",""],
+["mare","máre","mar","","Es masculino: su mare."],
+["riu","ríu","río","",""],
+["àrbore","árbore","árbol","",""],
+["frore","fróre","flor","","Es masculina: su frore."],
+["campu","kámpu","campo","",""]],
+"p":[
+["Ogni riu torrat a mare","óñi ríu tórrat a máre","Todos los ríos vuelven al mar",[]],
+["Ogni mese faghet su frore suo","óñi méze fáguet su fróre súo","Cada mes da su flor",[]],
+["Dae sos montes prus artos, a su mare","dáe sos móntes prus ártos a su máre","De los montes más altos, al mar",["A su mare dae sos montes prus artos"]],
+["Totu est agiùnghere abba a su riu","tótu est adyúnguere ábba a su ríu","Todo es añadir agua al río",[]]],
+"g":["La l que se vuelve r","Donde el latín tenía l detrás de otra consonante, el sardo suele tener r: frore, flor; prus, más (de plus); craru, claro; artu, alto. Dae es desde o de: dae sos montes, de los montes.",[1,2]]},
+
+{"n":"Qué tiempo hace",
+"w":[
+["sole","sóle","sol","",""],
+["pròida","próida","lluvia","","También se dice abba, agua."],
+["nie","níe","nieve","",""],
+["bentu","béntu","viento","",""],
+["fritu","frítu","frío","",""],
+["calore","kalóre","calor","",""]],
+"p":[
+["Ogni die calat sole","óñi díe kálat sóle","Todos los días se pone el sol",[]],
+["Note isteddada, nie a carrada","nóte isteddáda níe a karráda","Noche estrellada, nieve a carretadas",[]],
+["Chie at fogu non morit de fritu","kíe at fógu non mórit de frítu","Quien tiene fuego no muere de frío",[]],
+["Sa pròida mancat fintzas in ierru","sa próida mánkat fíntsas in iérru","La lluvia falta incluso en invierno",["Fintzas in ierru mancat sa pròida"]],
+["Chie tenet duas domos, in una bi proet","kíe ténet dúas dómos in úna bi próet","Quien tiene dos casas, en una le llueve",[]]],
+"g":["Chie, el que","Muchos refranes empiezan por chie: quien, el que. Chie at fogu, quien tiene fuego. Llueve es proet.",[2,4]]},
+
+{"n":"Tengo hambre",
+"w":[
+["fàmene","fámene","hambre","","Es masculino: su fàmene."],
+["sidis","sídis","sed","","Es masculino: su sidis."],
+["timòria","timória","miedo","",""],
+["dinare","dináre","dinero","",""],
+["libru","líbru","libro","",""],
+["crae","kráe","llave","","También giae."]],
+"p":[
+["Su fàmene est su mègius cundimentu","su fámene est su médyus kundiméntu","El hambre es el mejor condimento",[]],
+["Su fàmene non tenet lege","su fámene non ténet lédye","El hambre no tiene ley",[]],
+["Su dinare in ogros de medas, e in manu de pagos","su dináre in ógros de médas e in mánu de págos","El dinero, en los ojos de muchos y en la mano de pocos",[]],
+["Fintzas a como apo publicadu tres libros","fíntsas a kómo ápo publikádu tres líbros","Hasta ahora he publicado tres libros",["Apo publicadu tres libros fintzas a como"]],
+["Tenimus calicuna cosa de Sardigna","tenímus kalikúna kóza de sardíña","Tenemos alguna cosa de Cerdeña",[]]],
+"g":["Tèngio, tenes, tenet","Tener es tènnere: tèngio, tengo; tenes, tienes; tenet, tiene; tenimus, tenemos; tenides, tenéis; tenent, tienen. En los refranes antiguos también se usa àere, haber: chie at unu tesoro.",[1,4]]},
+
+{"n":"Ayer, hoy, mañana",
+"w":[
+["oe","óe","hoy","",""],
+["eris","éris","ayer","",""],
+["cras","kras","mañana (el día siguiente)/mañana","","Igual que en latín."],
+["mangianu","mandyánu","mañana (parte del día)/mañana","",""],
+["como","kómo","ahora","","No es nuestro como, que es comente."],
+["semper","sémper","siempre","",""]],
+"p":[
+["Eris est torradu","éris est torrádu","Ayer volvió",["Est torradu eris"]],
+["Oe a mie, cras a tie","óe a míe kras a tíe","Hoy a mí, mañana a ti",[]],
+["Cras si votat in Sèrbia","kras si vótat in sérbia","Mañana se vota en Serbia",["In Sèrbia si votat cras","Si votat cras in Sèrbia"]],
+["Faeddamus semper de màndigu","faeddámus sémper de mándigu","Hablamos siempre de comida",["Semper faeddamus de màndigu"]],
+["Ma como gasi est","ma kómo gázi est","Pero ahora es así",["Ma gasi est como"]]],
+"g":["Cras","Mañana en latín era cras. Las demás lenguas hermanas lo cambiaron por otra palabra y el sardo lo conserva tal cual. También resiste en algunas hablas del sur de Italia.",[1,2]]},
+
+{"n":"Perdón, no entiendo",
+"w":[
+["iscusa","iskúza","perdón","",""],
+["cumprèndere","kumpréndere","entender","",""],
+["ischire","iskíre","saber","",""],
+["pagu","págu","poco","",""],
+["ispagnolu","ispañólu","español","","Ella: ispagnola."],
+["pro ite","pro íte","por qué","","También junto: proite. Porque es ca."]],
+"p":[
+["Cumprendo totu su catalanu","kumpréndo tótu su katalánu","Entiendo todo el catalán",[]],
+["Deo isco faeddare su tataresu","déo ísko faeddáre su tatarézu","Yo sé hablar sasarés",[]],
+["Ma pro ite?","ma pro íte","Pero ¿por qué?",[]],
+["Nemos lu podet ischire","némos lu pódet iskíre","Nadie puede saberlo",[]],
+["Si ti cheres sanu, faedda pagu","si ti kéres sánu faédda págu","Si te quieres sano, habla poco",["Faedda pagu, si ti cheres sanu"]]],
+"g":["Isco y no isco","Saber es ischire: isco, sé; ischis, sabes; ischit, sabe. No sé es no isco. Entiendo es cumprendo, y no entiendo, non cumprendo.",[0,1]]},
+
+{"n":"Comprar y pedir ayuda",
+"w":[
+["cantu","kántu","cuánto","",""],
+["comporare","komporáre","comprar","",""],
+["caru","káru","caro","","También querido."],
+["agiudu","adyúdu","ayuda","","Es masculino: s'agiudu."],
+["mèigu","méigu","médico","","También dutore."],
+["ispidale","ispidále","hospital","",""]],
+"p":[
+["E custu cantu costat?","e kústu kántu kóstat","¿Y esto cuánto cuesta?",["E cantu costat custu"]],
+["Sa cosa cara est sa prus saborida","sa kóza kára est sa prus saborída","Lo caro es lo más sabroso",["Sa prus saborida est sa cosa cara"]],
+["Bi cheret un'agiudu polìticu","bi kéret un'adyúdu polítiku","Hace falta una ayuda política",[]],
+["Non andes a mèigu si non a meigadu","non ándes a méigu si non a meigádu","No vayas al médico, sino a quien él ya ha curado",[]]],
+"g":["Bi cheret","Hace falta se dice bi cheret, «ahí quiere»: bi cheret un'agiudu. Suelto, cheret es quiere. Y para prohibir se usa non con otra forma del verbo, como en español: non andes, no vayas.",[2,3]]},
+
+{"n":"De lunes a viernes",
+"w":[
+["chida","kída","semana","",""],
+["lunis","lúnis","lunes","",""],
+["martis","mártis","martes","",""],
+["mèrcuris","mérkuris","miércoles","",""],
+["giòvia","dyóvia","jueves","","También giòbia."],
+["chenàbura","kenábura","viernes","",""]],
+"p":[
+["A coa de sa chida at a arribare s'abba","a kóa de sa kída at a arribáre s'ábba","Al final de la semana llegará el agua",["S'abba at a arribare a coa de sa chida"]],
+["Dae lunis est prevìdida una trègua","dáe lúnis est prevídida úna trégua","Desde el lunes está prevista una tregua",["Est prevìdida una trègua dae lunis"]],
+["Sos fenòmenos ant a menguare dae martis","sos fenómenos ant a menguáre dáe mártis","Los fenómenos disminuirán a partir del martes",["Dae martis sos fenòmenos ant a menguare"]],
+["Mèrcuris conca a Torinu pro disafiare a sa Juventus","mérkuris kónka a torínu pro dizafiáre a sa yuvéntus","El miércoles, hacia Turín para desafiar a la Juventus",[]]],
+"g":["Chenàbura","El viernes sardo no tiene que ver con Venus: chenàbura viene del latín cena pura, «cena limpia». Se cree que empezó entre los judíos de la isla, por la cena de la víspera del sábado.",[]]},
+
+{"n":"Fiestas y cumpleaños",
+"w":[
+["sàbadu","sábadu","sábado","",""],
+["domìniga","domíniga","domingo","",""],
+["cumpleannu","kumpleánnu","cumpleaños","",""],
+["festa","fésta","fiesta","",""],
+["annu","ánnu","año","",""],
+["ballu","bál-lu","baile","","El sardo se baila en corro y se llama ballu tundu."]],
+"p":[
+["Domìniga si prandet e si chenat","domíniga si prándet e si kénat","El domingo se come y se cena",["Si prandet e si chenat domìniga"]],
+["Chie non cheret ballare non andet a sa festa","kíe non kéret bal-láre non ándet a sa fésta","Quien no quiera bailar, que no vaya a la fiesta",[]],
+["Nch'at coladu un'annu","nk'at koládu un'ánnu","Ha pasado un año",[]],
+["Nen sàbadu sena sole, nen fèmina sena amore","nen sábadu séna sóle nen fémina séna amóre","Ni sábado sin sol, ni mujer sin amor",["Nen fèmina sena amore, nen sàbadu sena sole"]]],
+"g":["Pràndere y chenare","Pràndere es comer a mediodía, y chenare, cenar. Desayunar es ismurzare. En verano hay fiestas en casi todos los pueblos, y se baila su ballu tundu.",[0,1]]},
+
+{"n":"La ropa",
+"w":[
+["camisa","kamíza","camisa","",""],
+["pantalones","pantalónes","pantalones","","También cartzones."],
+["bestidu","bestídu","vestido","",""],
+["berrita","berríta","gorro","","El gorro negro y largo del traje tradicional."],
+["giacheta","dyakéta","chaqueta","",""],
+["iscarpa","iskárpa","zapato","","También sabata y bota."]],
+"p":[
+["Chentu concas, chentu berritas","kéntu kónkas kéntu berrítas","Cien cabezas, cien gorros",[]],
+["Bestidu, su bastone paret unu barone","bestídu su bastóne páret únu baróne","Vestido, el palo parece un barón",[]],
+["Agatare s'iscarpa cunforme su pee","agatáre s'iskárpa kunfórme su pée","Encontrar el zapato conforme al pie",[]],
+["Bentre prena cantat, e non camisa bianca","béntre préna kántat e non kamíza biánka","Barriga llena canta, y no camisa blanca",[]]],
+"g":["Sa berrita","La berrita es el gorro de los hombres en el traje sardo: una manga de paño negro que cae hacia atrás o a un lado. El refrán dice que hay tantas opiniones como cabezas.",[0]]},
+
+{"n":"Verbos de cada día",
+"w":[
+["mandigare","mandigáre","comer","","En el sur, papare."],
+["dormire","dormíre","dormir","",""],
+["traballare","trabal-láre","trabajar","",""],
+["lèghere","léguere","leer","",""],
+["iscrìere","iskríere","escribir","",""],
+["giogare","dyogáre","jugar","",""]],
+"p":[
+["No ischiat ite mandigare","no iskíat íte mandigáre","No sabía qué comer",[]],
+["Dormire pagu, vida meda","dormíre págu vída méda","Dormir poco, mucha vida",["Vida meda, dormire pagu"]],
+["Chie giogat non dormit","kíe dyógat non dórmit","Quien juega no duerme",[]],
+["So andada a traballare in Bologna","so andáda a trabal-láre in bolóña","He ido a trabajar a Bolonia",[]],
+["Ma, comente s'iscriet su frantzesu?","ma koménte s'iskríet su frantsézu","Pero ¿cómo se escribe el francés?",["Ma su frantzesu comente s'iscriet"]]],
+"g":["Tres familias de verbos","Los verbos acaban en -are, -ere o -ire. Así va cantare: canto, cantas, cantat, cantamus, cantades, cantant. La -t de él y ella es la del latín, que el sardo no ha perdido: dormit, duerme; màndigat, come.",[1,2]]},
+
+{"n":"Poder, querer, ir",
+"w":[
+["pòdere","pódere","poder","",""],
+["chèrrere","kérrere","querer","","En el sur, bòlere."],
+["dèpere","dépere","tener que/deber","",""],
+["andare","andáre","ir","",""],
+["bènnere","bénnere","venir","",""],
+["essire","esíre","salir","",""]],
+"p":[
+["Depes firmare custu!","dépes firmáre kústu","¡Tienes que firmar esto!",["Custu depes firmare"]],
+["Li cheres nàrrere carchi cosa?","li kéres nárrere kárki kóza","¿Quieres decirle algo?",[]],
+["In generale podes agatare totu","in dyenerále pódes agatáre tótu","En general puedes encontrarlo todo",["Podes agatare totu in generale"]],
+["Mègius andare chi non isetare","médyus andáre ki non izetáre","Mejor ir que esperar",[]],
+["Ama si cheres èssere amadu","áma si kéres ésere amádu","Ama si quieres ser amado",["Si cheres èssere amadu, ama"]]],
+"g":["Potzo, chèrgio, depo","Puedo es potzo; puedes, podes; puede, podet. Quiero es chèrgio; quieres, cheres; quiere, cheret. Tengo que es depo; tienes que, depes; tiene que, depet.",[0,1,2]]},
+
+{"n":"Lo que ha pasado",
+"w":[
+["fatu","fátu","hecho","",""],
+["bidu","bídu","visto","",""],
+["naradu","narádu","dicho","",""],
+["andadu","andádu","ido","",""],
+["bènnidu","bénnidu","venido","",""],
+["torradu","torrádu","vuelto","",""]],
+"p":[
+["Nois semus bènnidos a ti connòschere","nóis sémus bénnidos a ti konnóskere","Nosotros hemos venido a conocerte",[]],
+["Andadu ses àgiu, torradu ses chibudda","andádu ses ádyu torrádu ses kibúdda","Te fuiste ajo y has vuelto cebolla",[]],
+["A unu tzertu puntu apo naradu: bastat","a únu tsértu púntu ápo narádu bástat","En cierto momento he dicho: basta",["Apo naradu a unu tzertu puntu: bastat"]],
+["Comente as fatu pro iscrìere sas òperas tuas?","koménte as fátu pro iskríere sas óperas túas","¿Cómo has hecho para escribir tus obras?",["Pro iscrìere sas òperas tuas comente as fatu"]],
+["E mai l'aeret naradu!","e mái l'aéret narádu","¡Y nunca lo hubiera dicho!",[]]],
+"g":["Apo fatu, so andadu","Haber es apo, as, at, amus, ais, ant: apo naradu, he dicho. Con ir, venir y volver se usa ser: so andadu, he ido; semus bènnidos, hemos venido. Entonces cambia según quién sea: so andada, dice ella.",[0,1,2]]},
+
+{"n":"Encontrar el camino",
+"w":[
+["manca","mánka","izquierda","",""],
+["dereta","deréta","derecha","",""],
+["a curtzu","a kúrtsu","cerca","",""],
+["caminu","kamínu","camino","",""],
+["istatzione","istatsióne","estación","",""],
+["crèsia","krézia","iglesia","",""]],
+"p":[
+["Su passu longu incurtzat su caminu","su pásu lóngu inkúrtsat su kamínu","El paso largo acorta el camino",[]],
+["E lu faghent siat dae manca, siat dae dereta","e lu fáguent síat dáe mánka síat dáe deréta","Y lo hacen tanto desde la izquierda como desde la derecha",["E lu faghent siat dae dereta, siat dae manca"]],
+["In fines, b'at una crèsia bizantina","in fínes b'at úna krézia bidzantína","Por último, hay una iglesia bizantina",["B'at una crèsia bizantina, in fines"]],
+["Chie andat e torrat bonu viàgiu faghet","kíe ándat e tórrat bónu viádyu fáguet","Quien va y vuelve buen viaje hace",[]]],
+"g":["Conca a","Hacia se dice conca a, «cabeza a»: conca a mare, hacia el mar. A manu manca es a mano izquierda. En los carteles verás sos nùmenes en sardo y en italiano: Casteddu es Cagliari; Tàtari, Sassari; Nùgoro, Nuoro.",[]]},
+
+{"n":"En la mesa",
+"w":[
+["sale","sále","sal","","Es masculina: su sale."],
+["tzùcaru","tsúkaru","azúcar","",""],
+["ògiu","ódyu","aceite","",""],
+["mela","méla","manzana","",""],
+["patata","patáta","patata","",""],
+["gurteddu","gurtéddu","cuchillo","",""]],
+"p":[
+["Su sale est bonu cando est pagu","su sále est bónu kándo est págu","La sal es buena cuando es poca",["Cando est pagu su sale est bonu"]],
+["S'ògiu faghet andare su molinu","s'ódyu fáguet andáre su molínu","El aceite hace andar el molino",[]],
+["Durche che a su tzùcaru","dúrke ke a su tsúkaru","Dulce como el azúcar",[]],
+["Pèrdere totu, sacu e sale","pérdere tótu sáku e sále","Perderlo todo, el saco y la sal",[]]],
+"g":["Che a","Para comparar se usa che a: durche che a su tzùcaru, dulce como el azúcar; mannu che a Bartzellona, grande como Barcelona. Los dulces sardos llevan sobre todo almendra y miel.",[2]]},
+
+{"n":"El cuerpo",
+"w":[
+["conca","kónka","cabeza","",""],
+["ogru","ógru","ojo","","En otras zonas, oju u ocru."],
+["buca","búka","boca","",""],
+["manu","mánu","mano","",""],
+["anca","ánka","pierna","","También camba."],
+["pee","pée","pie","","En otras zonas, pede."]],
+"p":[
+["In buca serrada mai b'intrat musca","in búka serráda mái b'íntrat múska","En boca cerrada nunca entra mosca",[]],
+["Una manu sàmunat s'àtera, e totas duas sa cara","úna mánu sámunat s'átera e tótas dúas sa kára","Una mano lava la otra, y las dos la cara",[]],
+["S'ogru mustrat sa bia","s'ógru mústrat sa bía","El ojo enseña el camino",[]],
+["Mi sunt prenos sos ogros de làgrimas","mi sunt prénos sos ógros de lágrimas","Se me han llenado los ojos de lágrimas",["Sos ogros mi sunt prenos de làgrimas"]]],
+"g":["Los plurales","Se añade una s, y la u pasa a o: ogru, ogros; pee, pees; manu, manos. El artículo también cambia: s'ogru, sos ogros; sa manu, sas manos.",[3]]},
+
+{"n":"Las estaciones y el cielo",
+"w":[
+["beranu","beránu","primavera","","Es masculino: su beranu."],
+["istiu","istíu","verano","","También istade."],
+["atòngiu","atóndyu","otoño","",""],
+["ierru","iérru","invierno","",""],
+["luna","lúna","luna","",""],
+["isteddu","istéddu","estrella","","Es masculino: s'isteddu."]],
+"p":[
+["Una rùndine non faghet beranu","úna rúndine non fáguet beránu","Una golondrina no hace primavera",[]],
+["De istiu anda in antis, de ierru a dae segus","de istíu ánda in ántis de iérru a dáe ségus","En verano ve delante, en invierno detrás",["De ierru a dae segus, de istiu anda in antis"]],
+["Inoghe benent catalanos chi andant in ierru in Sardigna","inógue bénent katalános ki ándant in iérru in sardíña","Aquí vienen catalanes que van en invierno a Cerdeña",[]],
+["Chircare sa luna in s'abba","kirkáre sa lúna in s'ábba","Buscar la luna en el agua",[]]],
+"g":["Hasta pronto","Has llegado al final del A1. Para despedirte, a mègius bìere: hasta que nos veamos mejor. Buscar la luna en el agua es buscar un imposible, y aprender sardo no lo es.",[3]]}]}

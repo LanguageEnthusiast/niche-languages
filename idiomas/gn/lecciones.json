@@ -1,0 +1,629 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, presentarse, la familia, la casa, el tereré, contar, el cielo y el cuerpo.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]],
+["A1","Del pueblo a la selva","La escuela, el trabajo, el dinero, la selva, la música, los duendes y los dos «nosotros».",[16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Maitei",
+"w":[
+["maitei","maiteí","hola","",""],
+["mba'éichapa","mba'éishapa","cómo/qué tal","",""],
+["aguyje","aguɨdyé","gracias","",""],
+["hẽe","jẽe","sí","",""],
+["nahániri","najániri","no","",""],
+["jajohecháta","dyadyojesháta","hasta luego","",""]],
+"f":[
+],
+"p":[
+["Maitei!","maiteí","¡Hola!",[]],
+["Mba'éichapa!","mba'éishapa","¡Qué tal!",[]],
+["Aguyje!","aguɨdyé","¡Gracias!",[]],
+["Jajohecháta!","dyadyojesháta","¡Hasta luego!",[]]],
+"g":["La lengua de casi todo un país","En Paraguay hablan guaraní la mayoría de los habitantes, sean o no indígenas: es el único caso así en América. También se habla en Corrientes, Misiones, Bolivia y Brasil. Sin acento escrito, la fuerza va al final: maitei, «maiteí».",[]]},
+
+{"n":"Che ha nde",
+"w":[
+["che","she","yo/mi","",""],
+["nde","nde","tú/tu","",""],
+["ha'e","ja'é","él/ella","",""],
+["avy'a","abɨ'á","estoy contento","",""],
+["ndavy'ái","ndabɨ'ái","no estoy contento","",""],
+["chekane'õ","shekane'õ","estoy cansado","",""]],
+"f":[
+["Paraguáipe","paraguáipe","en Paraguay","",""]],
+"p":[
+["Avy'a.","abɨ'á","Estoy contento.",[]],
+["Ndavy'ái.","ndabɨ'ái","No estoy contento.",[]],
+["Chekane'õ.","shekane'õ","Estoy cansado.",[]],
+["Che avy'a Paraguáipe.","she abɨ'á paraguáipe","Yo estoy contento en Paraguay.",[]]],
+"g":["Un verbo, una frase","Quién lo hace va pegado delante: a- es yo, avy'a. Para negar se abraza la palabra: nd- delante, -i detrás, ndavy'ái. El apóstrofo se llama puso y corta la voz un instante, como en «ah-ah».",[0,1]]},
+
+{"n":"Cheréra",
+"w":[
+["héra","jéra","su nombre","",""],
+["réra","réra","nombre (con mi, tu)","",""],
+["ru","ru","padre","",""],
+["sy","sɨ","madre","",""],
+["mávapa","mábapa","quién","",""],
+["ndaikuaái","ndaikuaái","no sé","",""]],
+"f":[
+["Hopkins","jopkíns","Hopkins","",""]],
+"p":[
+["Che réra Hopkins.","she réra jopkíns","Mi nombre es Hopkins.",[]],
+["Mba'éichapa héra nde ru?","mba'éishapa jéra nde ru","¿Cómo es su nombre, el de tu padre?",[]],
+["Mba'éichapa héra nde sy?","mba'éishapa jéra nde sɨ","¿Cómo es su nombre, el de tu madre?",[]],
+["Ndaikuaái mávapa nde.","ndaikuaái mábapa nde","No sé quién eres tú.",[]]],
+"g":["T, r, h","Muchas palabras cambian la primera letra según de quién sean: téra, nombre; che réra, mi nombre; héra, su nombre. No hay verbo ser: se ponen las dos cosas juntas, che réra Hopkins.",[0,1,3]]},
+
+{"n":"Moõguápa nde?",
+"w":[
+["moõpa","moõpá","dónde","",""],
+["moõguápa","moõguápa","de dónde","",""],
+["reiko","reikó","vives","",""],
+["aiko","aikó","vivo","",""],
+["távape","tábape","en la ciudad","",""],
+["tetã","tetã","país","",""]],
+"f":[
+["Argentinagua","arguentinaguá","de Argentina","",""]],
+"p":[
+["Moõguápa nde?","moõguápa nde","¿De dónde eres tú?",[]],
+["Moõpa reiko?","moõpá reikó","¿Dónde vives?",[]],
+["Aiko távape.","aikó tábape","Vivo en la ciudad.",[]],
+["Che Argentinagua.","she arguentinaguá","Yo soy de Argentina.",[]]],
+"g":["Terminaciones que ayudan","-pe quiere decir «en»: táva, ciudad; távape, en la ciudad. -gua es «de allí». Y -pa convierte la frase en pregunta. Re- es tú: reiko, vives.",[0,1,2,3]]},
+
+{"n":"Guarani ñe'ẽ",
+"w":[
+["ñe'ẽ","ñe'ẽ","lengua/palabra","",""],
+["guarani","guaraní","guaraní","",""],
+["añe'ẽ","añe'ẽ","hablo","",""],
+["aikumby","aikumbɨ́","entiendo","",""],
+["naikumbýi","naikumbɨ́i","no entiendo","",""],
+["eñe'ẽ","eñe'ẽ","habla (tú)","",""]],
+"f":[
+["nañe'ẽporãi","nañe'ẽporãi","no hablo bien","",""],
+["guaraníme","guaraníme","en guaraní","",""]],
+"p":[
+["Guarani ñe'ẽ.","guaraní ñe'ẽ","La lengua guaraní.",[]],
+["Aikumby.","aikumbɨ́","Entiendo.",[]],
+["Naikumbýi.","naikumbɨ́i","No entiendo.",[]],
+["Eñe'ẽ!","eñe'ẽ","¡Habla!",[]],
+["Che nañe'ẽporãi guaraníme.","she nañe'ẽporãi guaraníme","Yo no hablo bien en guaraní.",[]]],
+"g":["Hablar por la nariz","Las vocales con ~ salen por la nariz: ẽ, como en «sin aire». Ñe'ẽ es palabra, lengua y también alma: para los guaraníes, hablar es lo que hace humana a la persona. Desde 1992 es lengua oficial de Paraguay.",[0,4]]},
+
+{"n":"Kuña ha kuimba'e",
+"w":[
+["memby","membɨ́","hijo (de mujer)","",""],
+["mitã","mitã","niño","",""],
+["mitãkuña","mitãkuñá","niña","",""],
+["kuña","kuñá","mujer","",""],
+["kuimba'e","kuimba'é","hombre","",""],
+["karai","karaí","señor","",""]],
+"f":[
+["jaha","dyajá","vamos","",""],
+["osẽse","osẽsé","quiere salir","",""],
+["hína","jína","(está siendo)","",""]],
+"p":[
+["Che ha'e kuimba'e.","she ja'é kuimba'é","Yo soy hombre.",[]],
+["Che hína mitãkuña.","she jína mitãkuñá","Yo soy una niña.",[]],
+["Mitã osẽse.","mitã osẽsé","El niño quiere salir.",[]],
+["Jaha, che memby.","dyajá she membɨ́","Vamos, hijo mío.",[]]],
+"g":["El hijo de ella y el de él","La madre dice che memby, y el padre, che ra'y: hay una palabra para cada uno. Pasa igual con los hermanos, según hable un hombre o una mujer.",[3]]},
+
+{"n":"Óga",
+"w":[
+["óga","óga","casa","",""],
+["róga","róga","casa (de alguien)","",""],
+["kóva","kóba","esto/este","",""],
+["tuicha","tuishá","grande","",""],
+["michĩ","mishĩ","pequeño","",""],
+["okẽ","okẽ","puerta","",""]],
+"f":[
+["imichĩ","imishĩ","es pequeño","",""],
+["iporã","iporã","es bonito","",""],
+["eju","edyú","ven","",""],
+["rógape","rógape","a casa","",""],
+["térã","térã","o","",""]],
+"p":[
+["Kóva che róga.","kóba she róga","Esta es mi casa.",[]],
+["Che róga imichĩ.","she róga imishĩ","Mi casa es pequeña.",[]],
+["Che róga iporã.","she róga iporã","Mi casa es bonita.",[]],
+["Eju che rógape.","edyú she rógape","Ven a mi casa.",[]],
+["Tuicha térã michĩ?","tuishá térã mishĩ","¿Grande o pequeño?",[]]],
+"g":["Óga, róga, hóga","Óga es casa, che róga, mi casa, y hóga, su casa: la misma rueda de antes. La i- de imichĩ quiere decir «es»: michĩ, pequeño; imichĩ, es pequeño.",[0,1,3]]},
+
+{"n":"Tembi'u",
+"w":[
+["tembi'u","tembi'ú","comida","",""],
+["y","ɨ","agua","",""],
+["so'o","so'ó","carne","",""],
+["mandi'o","mandi'ó","mandioca","",""],
+["chipa","shipá","pan de queso","",""],
+["akaru","akarú","como (yo)","",""]],
+"f":[
+["ndaipóri","ndaipóri","no hay","",""],
+["jakaru","dyakarú","comamos","",""],
+["ikatumírõ","ikatumírõ","por favor","",""]],
+"p":[
+["Ndaipóri tembi'u.","ndaipóri tembi'ú","No hay comida.",[]],
+["Ndaipóri y.","ndaipóri ɨ","No hay agua.",[]],
+["Y, ikatumírõ.","ɨ ikatumírõ","Agua, por favor.",[]],
+["Eju jakaru.","edyú dyakarú","Ven, comamos.",[]]],
+"g":["La vocal del agua","Y es agua, una sola letra, y suena con la lengua atrás, entre la u y la i sin mover los labios; en «Se lee» va como ɨ. Está en medio mapa: Paraguay, Uruguay, Iguazú. La chipa se hace con almidón de mandioca y queso.",[1,3]]},
+
+{"n":"Terere",
+"w":[
+["terere","tereré","tereré (mate frío)","",""],
+["ka'ay","ka'aɨ́","mate","",""],
+["haku","jakú","caliente","",""],
+["porã","porã","bien/bonito","",""],
+["aipota","aipotá","quiero (una cosa)","",""],
+["aikotevẽ","aikotebẽ","necesito","",""]],
+"f":[
+["jahápy","dyajápɨ","vamos ya","",""],
+["ja'u","dya'ú","tomemos","",""],
+["ho'ysã","jo'ɨsã","está frío","",""],
+["la","la","el/la","",""]],
+"p":[
+["Aikotevẽ terere.","aikotebẽ tereré","Necesito un tereré.",[]],
+["Jahápy ja'u terere.","dyajápɨ dya'ú tereré","Vamos ya, tomemos un tereré.",[]],
+["Ho'ysã porã la terere.","jo'ɨsã porã la tereré","Está bien frío el tereré.",[]]],
+"g":["Un vaso para todos","El tereré es mate con agua helada y hierbas, y se bebe en corro, de la misma guampa. La Unesco lo hizo patrimonio en 2020. Ese la es español: mezclar las dos lenguas se llama jopara, y es lo normal en la calle.",[2]]},
+
+{"n":"Peteĩ, mokõi, mbohapy",
+"w":[
+["peteĩ","peteĩ","uno/un","",""],
+["mokõi","mokõi","dos","",""],
+["mbohapy","mbojapɨ́","tres","",""],
+["irundy","irundɨ́","cuatro","",""],
+["po","po","cinco/mano","",""],
+["poteĩ","poteĩ","seis","",""]],
+"f":[
+["opurahéi","opurajéi","canta/cantan","",""],
+["jarekópa","dyarekópa","tenemos (al preguntar)","",""],
+["apañuái","apañuái","problema","",""],
+["oguereko","oguerekó","tiene","",""],
+["ary","arɨ́","año/años","",""]],
+"p":[
+["Mokõi kuña opurahéi.","mokõi kuñá opurajéi","Dos mujeres cantan.",[]],
+["Jarekópa peteĩ apañuái?","dyarekópa peteĩ apañuái","¿Tenemos un problema?",[]],
+["Oguereko irundy ary.","oguerekó irundɨ́ arɨ́","Tiene cuatro años.",[]]],
+"g":["Cinco es una mano","Po es mano y cinco; poteĩ, seis, es mano y uno. Los guaraníes contaban hasta cuatro; del cinco en adelante, los números se formaron después. En la calle se cuenta en español.",[0,2]]},
+
+{"n":"Mymba",
+"w":[
+["jagua","dyaguá","perro","",""],
+["mbarakaja","mbarakadyá","gato","",""],
+["vaka","baká","vaca","",""],
+["kavaju","kabadyú","caballo","",""],
+["guyra","guɨrá","pájaro","",""],
+["pira","pirá","pez","",""]],
+"f":[
+["imorotĩ","imorotĩ","es blanco","",""],
+["nambi","nambí","oreja","",""],
+["ñani","ñaní","corre","",""],
+["oĩ","oĩ","hay/está","",""],
+["ype","ɨpé","en el agua","",""]],
+"p":[
+["Kóva jagua.","kóba dyaguá","Esto es un perro.",[]],
+["Che jagua imorotĩ.","she dyaguá imorotĩ","Mi perro es blanco.",[]],
+["Mbarakaja nambi mokõi.","mbarakadyá nambí mokõi","Las orejas del gato son dos.",[]],
+["Kavaju ñani.","kabadyú ñaní","El caballo corre.",[]],
+["Oĩ pira ype.","oĩ pirá ɨpé","Hay peces en el agua.",[]]],
+"g":["Palabras que ya usas","Jagua era el jaguar; cuando llegaron los perros, se quedaron con el nombre. También son guaraníes o tupíes piraña, tucán, coatí, ananás, tapioca y mandioca. Vaka y kavaju, claro, vinieron en barco.",[0,3,4]]},
+
+{"n":"Ára",
+"w":[
+["ára","ára","día/tiempo","",""],
+["ka'aru","ka'arú","tarde","",""],
+["pyhare","pɨjaré","noche","",""],
+["ko'ẽ","ko'ẽ","amanecer","",""],
+["ko'ãga","ko'ãgá","ahora","",""],
+["ko'ẽrõ","ko'ẽrõ","mañana","",""]],
+"f":[
+["ko","ko","este/esta","",""],
+["reime","reimé","estás","",""]],
+"p":[
+["Ára iporã.","ára iporã","El día es bonito.",[]],
+["Jajohecháta ko'ẽrõ.","dyadyojesháta ko'ẽrõ","Hasta luego, mañana.",[]],
+["Jajohecháta ko pyhare.","dyadyojesháta ko pɨjaré","Hasta luego, esta noche.",[]],
+["Mba'éichapa reime ko'ãga?","mba'éishapa reimé ko'ãgá","¿Cómo estás ahora?",[]]],
+"g":["Nos veremos","Jajohecháta es una frase entera: ja-, nosotros; -jo-, el uno al otro; hecha, ver; -ta, futuro. «Nos veremos». Mañana, ko'ẽrõ, es «cuando amanezca».",[1,2]]},
+
+{"n":"Kuarahy ha ama",
+"w":[
+["kuarahy","kuarajɨ́","sol","",""],
+["ama","amá","lluvia","",""],
+["oky","okɨ́","llueve","",""],
+["ro'y","ro'ɨ́","frío","",""],
+["yvytu","ɨbɨtú","viento","",""],
+["arai","araí","nube","",""]],
+"f":[
+["osẽ","osẽ","sale","",""],
+["omimbi","omimbí","brilla","",""],
+["hakueterei","jakuetereí","hace muchísimo calor","",""],
+["ajépa","adyépa","¿verdad?","",""],
+["jeýta","dyeɨ́ta","otra vez (futuro)","",""]],
+"p":[
+["Osẽ kuarahy.","osẽ kuarajɨ́","Sale el sol.",[]],
+["Kuarahy omimbi.","kuarajɨ́ omimbí","El sol brilla.",[]],
+["Hakueterei.","jakuetereí","Hace muchísimo calor.",[]],
+["Ajépa ro'y?","adyépa ro'ɨ́","¿Verdad que hace frío?",[]],
+["Oky jeýta ko ka'aru.","okɨ́ dyeɨ́ta ko ka'arú","Lloverá otra vez esta tarde.",[]]],
+"g":["El futuro es -ta","Se pega -ta y ya está: oky, llueve; okýta, lloverá. Y -eterei es «muchísimo»: haku, hakueterei. En verano se pasa de cuarenta grados.",[2,4]]},
+
+{"n":"Yvága",
+"w":[
+["yvága","ɨbága","cielo","",""],
+["jasy","dyasɨ́","luna","",""],
+["mbyja","mbɨdyá","estrella","",""],
+["yvy","ɨbɨ́","tierra","",""],
+["pytã","pɨtã","rojo","",""],
+["hovy","jobɨ́","azul","",""]],
+"f":[
+["osẽma","osẽmá","ya salió","",""],
+["iporãve","iporãbé","es más bonito","",""]],
+"p":[
+["Yvága hovy hína.","ɨbága jobɨ́ jína","El cielo está azul.",[]],
+["Jasy osẽma.","dyasɨ́ osẽmá","La luna ya salió.",[]],
+["Jasy omimbi hína.","dyasɨ́ omimbí jína","La luna está brillando.",[]],
+["Pytã iporãve.","pɨtã iporãbé","El rojo es más bonito.",[]]],
+"g":["Luna y mes","Jasy es la luna y también el mes. Jasy Jatere, «trozo de luna», es un duende rubio que anda a la hora de la siesta y se lleva a los niños que no duermen. Verde y azul son casi lo mismo: hovyũ y hovy.",[1,2]]},
+
+{"n":"Tete",
+"w":[
+["akã","akã","cabeza","",""],
+["tesa","tesá","ojo","",""],
+["py","pɨ","pie","",""],
+["jyva","dyɨbá","brazo","",""],
+["korasõ","korasõ","corazón","",""],
+["tete","teté","cuerpo","",""]],
+"f":[
+["rasy","rasɨ́","duele (con mi, tu)","",""],
+["cherasy","sherasɨ́","estoy enfermo","",""],
+["hesa","jesá","sus ojos","",""],
+["ejepohéi","edyepojéi","lávate las manos","",""]],
+"p":[
+["Che jyva rasy.","she dyɨbá rasɨ́","Me duele el brazo.",[]],
+["Cherasy.","sherasɨ́","Estoy enfermo.",[]],
+["Hesa hovy hína.","jesá jobɨ́ jína","Sus ojos son azules.",[]],
+["Ejepohéi!","edyepojéi","¡Lávate las manos!",[]]],
+"g":["Lávate-las-manos","Las cosas del cuerpo se meten dentro del verbo: e-, tú; -je-, a ti mismo; po, mano; hei, lavar. Todo en una palabra: ejepohéi. Tesa, resa, hesa es otra vez la rueda de t, r, h.",[0,3]]},
+
+{"n":"Rohayhu",
+"w":[
+["rohayhu","rojaɨjú","te quiero","",""],
+["mborayhu","mboraɨjú","amor","",""],
+["opavave","opababé","todos","",""],
+["avei","abeí","también","",""],
+["angirũ","anguirũ","amigo","",""],
+["vy'a","bɨ'á","alegría","",""]],
+"f":[
+["opamba'e","opamba'é","todas las cosas","",""],
+["oikotevẽ","oikotebẽ","necesita","",""],
+["ñaikotevẽ","ñaikotebẽ","necesitamos","",""]],
+"p":[
+["Rohayhu!","rojaɨjú","¡Te quiero!",[]],
+["Rohayhu avei.","rojaɨjú abeí","Te quiero también.",[]],
+["Mborayhu ha'e opamba'e.","mboraɨjú ja'é opamba'é","El amor es todas las cosas.",[]],
+["Mitã oikotevẽ mborayhu.","mitã oikotebẽ mboraɨjú","El niño necesita amor.",[]],
+["Opavave ñaikotevẽ mborayhu.","opababé ñaikotebẽ mboraɨjú","Todos necesitamos amor.",[]]],
+"g":["Yo a ti","Ro- quiere decir «yo a ti»: ro-hayhu, te quiero. Si es a otro, se dice a-: ahayhu, lo quiero. Mborayhu es amor y también solidaridad, ayudarse.",[0,4]]},
+
+{"n":"Mba'asy",
+"w":[
+["mba'asy","mba'asɨ́","enfermedad","",""],
+["pohã","pojã","remedio","",""],
+["pohãnohára","pojãnojára","médico","",""],
+["hasy","jasɨ́","está enfermo","",""],
+["ambue","ambué","otro","",""],
+["mbarete","mbareté","fuerte","",""]],
+"f":[
+["epyta","epɨtá","quédate","",""],
+["cheropehýi","sheropejɨ́i","tengo sueño","",""],
+["apytáta","apɨtáta","me quedaré","",""],
+["hasyeterei","jasɨetereí","duele muchísimo","",""],
+["chupe","shupé","a él/a ella","",""]],
+"p":[
+["Epyta nde rógape.","epɨtá nde rógape","Quédate en tu casa.",[]],
+["Apytáta che rógape.","apɨtáta she rógape","Me quedaré en mi casa.",[]],
+["Cheropehýi.","sheropejɨ́i","Tengo sueño.",[]],
+["Hasyeterei chupe.","jasɨetereí shupé","Le duele muchísimo.",[]]],
+"g":["Remedios del monte","Pohã ñana son las hierbas medicinales. En los mercados las yuyeras las machacan para el tereré, y cada una cura una cosa. Pohãnohára es «el que da remedio».",[0,1]]},
+
+{"n":"Mbo'ehao",
+"w":[
+["mbo'ehao","mbo'ejaó","escuela","",""],
+["mbo'ehára","mbo'ejára","maestro","",""],
+["aranduka","aranduká","libro","",""],
+["aha","ajá","voy","",""],
+["amoñe'ẽ","amoñe'ẽ","leo","",""],
+["arandu","arandú","sabiduría","",""]],
+"f":[
+["mbo'ehaópe","mbo'ejaópe","a la escuela","",""],
+["añemoaranduse","añemoarandusé","quiero estudiar","",""],
+["ndahaséi","ndajaséi","no quiero ir","",""]],
+"p":[
+["Aha mbo'ehaópe.","ajá mbo'ejaópe","Voy a la escuela.",[]],
+["Che amoñe'ẽ.","she amoñe'ẽ","Yo leo.",[]],
+["Añemoaranduse.","añemoarandusé","Quiero estudiar.",[]],
+["Ndahaséi mbo'ehaópe.","ndajaséi mbo'ejaópe","No quiero ir a la escuela.",[]]],
+"g":["Querer es -se","Aha, voy; ahase, quiero ir; ndahaséi, no quiero ir. Leer, amoñe'ẽ, es «hacer hablar»: el que lee hace hablar al papel. Y arandu, sabiduría, se suele explicar como «sentir el tiempo».",[1,2,3]]},
+
+{"n":"Tembiapo",
+"w":[
+["tembiapo","tembiapó","trabajo","",""],
+["amba'apo","amba'apó","trabajo (yo)","",""],
+["kokue","kokué","huerta","",""],
+["ñu","ñu","campo","",""],
+["pya'e","pɨa'é","rápido","",""],
+["kane'õ","kane'õ","cansancio","",""]],
+"f":[
+["namba'aposéi","namba'aposéi","no quiero trabajar","",""],
+["omba'apo","omba'apó","trabaja","",""],
+["ñúme","ñúme","en el campo","",""],
+["eñembo'e","eñembo'é","reza","",""],
+["ha","ja","y","",""],
+["emba'apo","emba'apó","trabaja (tú)","",""]],
+"p":[
+["Namba'aposéi.","namba'aposéi","No quiero trabajar.",[]],
+["Omba'apo ñúme.","omba'apó ñúme","Trabaja en el campo.",[]],
+["Eñembo'e ha emba'apo.","eñembo'é ja emba'apó","Reza y trabaja.",[]]],
+"g":["Las misiones","Entre 1609 y 1767 los jesuitas levantaron treinta pueblos con los guaraníes, y allí se rezaba, se trabajaba y se imprimían libros en guaraní. De las ruinas, las más conocidas son Trinidad, en Paraguay, y San Ignacio, en Argentina.",[2]]},
+
+{"n":"Pirapire",
+"w":[
+["pirapire","pirapiré","dinero","",""],
+["mbovýpa","mbobɨ́pa","cuánto","",""],
+["hepy","jepɨ́","cuesta/es caro","",""],
+["ajogua","adyoguá","compro","",""],
+["ñemuha","ñemujá","tienda","",""],
+["mba'e","mba'é","cosa","",""]],
+"f":[
+["umíva","umíba","esos/esas","",""]],
+"p":[
+["Mbovýpa hepy?","mbobɨ́pa jepɨ́","¿Cuánto cuesta?",[]],
+["Mbovýpa hepy umíva?","mbobɨ́pa jepɨ́ umíba","¿Cuánto cuestan esos?",[]],
+["Ndaipóri pirapire.","ndaipóri pirapiré","No hay dinero.",[]],
+["Opavave oikotevẽ pirapire.","opababé oikotebẽ pirapiré","Todos necesitan dinero.",[]]],
+"g":["Piel de pez","Pirapire es literalmente «piel de pez»: las escamas brillan como monedas. La moneda de Paraguay se llama guaraní, y por eso hay que aclarar si uno tiene guaraníes o habla guaraní.",[0,2]]},
+
+{"n":"Tape",
+"w":[
+["tape","tapé","camino","",""],
+["mombyry","mombɨrɨ́","lejos","",""],
+["ag̃ui","ag̃uí","cerca","",""],
+["táva","tába","ciudad/pueblo","",""],
+["aguata","aguatá","ando","",""],
+["pyahu","pɨajú","nuevo","",""]],
+"f":[
+["imombyry","imombɨrɨ́","está lejos","",""],
+["jaguata","dyaguatá","andamos","",""],
+["ysyrýre","ɨsɨrɨ́re","por el río","",""]],
+"p":[
+["Ko tape iporã.","ko tapé iporã","Este camino es bonito.",[]],
+["Tape pyahu.","tapé pɨajú","Camino nuevo.",[]],
+["Che róga imombyry.","she róga imombɨrɨ́","Mi casa está lejos.",[]],
+["Aguata hína.","aguatá jína","Estoy andando.",[]],
+["Jaguata ysyrýre.","dyaguatá ɨsɨrɨ́re","Andamos por el río.",[]]],
+"g":["El camino a la Tierra sin Mal","Muchos guaraníes caminaron durante siglos hacia el este en busca del yvy marane'ỹ, la tierra sin mal, donde nadie muere. Tapé es también el nombre de un pueblo guaraní de Brasil.",[0,4]]},
+
+{"n":"Ka'aguy",
+"w":[
+["ka'aguy","ka'aguɨ́","selva","",""],
+["yvyra","ɨbɨrá","árbol","",""],
+["ysyry","ɨsɨrɨ́","río","",""],
+["yvoty","ɨbotɨ́","flor","",""],
+["yvyty","ɨbɨtɨ́","montaña","",""],
+["so'o ka'aguy","so'ó ka'aguɨ́","caza","",""]],
+"f":[
+["upe","upé","ese","",""],
+["osyry","osɨrɨ́","fluye","",""],
+["imbarete","imbareté","es fuerte","",""],
+["hosã","josã","resiste","",""]],
+"p":[
+["Upe ysyry iporã.","upé ɨsɨrɨ́ iporã","Ese río es bonito.",[]],
+["Y osyry.","ɨ osɨrɨ́","El agua fluye.",[]],
+["Yvoty michĩ.","ɨbotɨ́ mishĩ","Flor pequeña.",[]],
+["Yvyra imbarete ha hosã.","ɨbɨrá imbareté ja josã","El árbol es fuerte y resiste.",[]]],
+"g":["Todo empieza en el agua","Y, agua; ysyry, río, agua que corre; yvy, tierra; yvyra, árbol; yvoty, flor; yvága, cielo. Cambia una letra y cambia el mundo: por eso hay que cuidar mucho la ɨ.",[0,1,2,3]]},
+
+{"n":"Purahéi ha jeroky",
+"w":[
+["purahéi","purajéi","canto (el)","",""],
+["apurahéi","apurajéi","canto (yo)","",""],
+["ajeroky","adyerokɨ́","bailo","",""],
+["mbaraka","mbaraká","guitarra","",""],
+["arete","areté","fiesta","",""],
+["arpa","arpá","arpa","",""]],
+"f":[
+["jajeroky","dyadyerokɨ́","bailemos","",""],
+["rejerokysépa","redyerokɨsépa","quieres bailar","",""],
+["ndajerokykuaái","ndadyerokɨkuaái","no sé bailar","",""]],
+"p":[
+["Che apurahéi.","she apurajéi","Yo canto.",[]],
+["Jaha jajeroky.","dyajá dyadyerokɨ́","Vamos, bailemos.",[]],
+["Rejerokysépa?","redyerokɨsépa","¿Quieres bailar?",[]],
+["Ndajerokykuaái.","ndadyerokɨkuaái","No sé bailar.",[]],
+["Aipota peteĩ mbaraka.","aipotá peteĩ mbaraká","Quiero una guitarra.",[]]],
+"g":["La guarania","José Asunción Flores inventó la guarania en 1925: una música lenta, con arpa y guitarra. Manuel Ortiz Guerrero le puso letra a muchas; «Panambi vera» está en «Poemas». Mbaraka era la maraca, y pasó a ser la guitarra.",[1,2,3]]},
+
+{"n":"Ehendu!",
+"w":[
+["ahecha","ajeshá","veo","",""],
+["ehecha","ejeshá","mira (tú)","",""],
+["ahendu","ajendú","oigo","",""],
+["ehendu","ejendú","escucha (tú)","",""],
+["ekirirĩ","ekirirĩ","calla (tú)","",""],
+["kirirĩ","kirirĩ","silencio","",""]],
+"f":[
+["Tom","tom","Tom","",""],
+["ohendu","ojendú","escucha","",""]],
+"p":[
+["Ehecha!","ejeshá","¡Mira!",[]],
+["Ekirirĩ ha ehendu!","ekirirĩ ja ejendú","¡Calla y escucha!",[]],
+["Tom ohendu hína.","tom ojendú jína","Tom está escuchando.",[]],
+["Ahecha che sy.","ajeshá she sɨ","Veo a mi madre.",[]]],
+"g":["A, re, o, e","Resumen de lo que va delante del verbo: a-, yo; re-, tú; o-, él, ella o ellos; ja-, nosotros. Con e- se manda: ehendu, escucha. Lo demás no cambia nunca.",[1,2,3]]},
+
+{"n":"Ao",
+"w":[
+["ao","aó","ropa","",""],
+["sái","sái","falda","",""],
+["sapatu","sapatú","zapato","",""],
+["puku","pukú","largo","",""],
+["mbyky","mbɨkɨ́","corto","",""],
+["sa'yju","sa'ɨdyú","amarillo","",""]],
+"f":[
+["pe","pe","esa/ese","",""],
+["ipuku","ipukú","es largo","",""],
+["ipyahu","ipɨajú","es nuevo","",""],
+["hovyũ","jobɨũ","verde","",""]],
+"p":[
+["Pe sái ipuku.","pe sái ipukú","Esa falda es larga.",[]],
+["Sái pytã ipyahu.","sái pɨtã ipɨajú","La falda roja es nueva.",[]],
+["Sái hovyũ hína.","sái jobɨũ jína","La falda es verde.",[]]],
+"g":["Ñandutí","El encaje paraguayo se llama ñanduti, «telaraña blanca». Cuenta la leyenda que un joven no encontró regalo mejor que la tela que una araña tejía en la selva, y su madre la copió con sus canas. Ao po'i es la tela fina de algodón.",[0,1]]},
+
+{"n":"Tekove",
+"w":[
+["tekove","tekobé","vida","",""],
+["tuja","tudyá","viejo","",""],
+["pyahúva","pɨajúba","joven (lo nuevo)","",""],
+["mandu'a","mandu'á","recuerdo","",""],
+["tesarái","tesarái","olvido","",""],
+["jey","dyeɨ́","otra vez","",""]],
+"f":[
+["heko","jekó","su modo de ser","",""],
+["ndacheresaraiséi","ndasheresaraiséi","no quiero olvidar","",""],
+["oikove","oikobé","vive","",""],
+["omanóma","omanóma","ya murió","",""],
+["ituja","itudyá","es viejo","",""],
+["ivai","ibaí","es feo/está mal","",""]],
+"p":[
+["Y tekove heko.","ɨ tekobé jekó","El agua es vida.",[]],
+["Ndacheresaraiséi.","ndasheresaraiséi","No quiero olvidar.",[]],
+["Oikove térã omanóma?","oikobé térã omanóma","¿Vive o ya murió?",[]],
+["Ituja ha ivai.","itudyá ja ibaí","Es viejo y es feo.",[]]],
+"g":["Teko, el modo de ser","Teko es la manera de vivir, la costumbre, la ley. Tekove, la vida, es «teko que sigue», y tekoha, el lugar donde se puede ser guaraní: la tierra propia.",[0,2]]},
+
+{"n":"Tupã ha póra",
+"w":[
+["Tupã","tupã","Dios","",""],
+["póra","póra","fantasma","",""],
+["tupão","tupão","iglesia","",""],
+["ánga","ánga","alma","",""],
+["marangatu","marangatú","bueno/santo","",""],
+["paje","padyé","hechizo/chamán","",""]],
+"f":[
+["ohecha","ojeshá","ve","",""],
+["aguerovia","aguerobiá","creo en","",""],
+["oĩha","oĩjá","que hay","",""]],
+"p":[
+["Mávapa Tupã?","mábapa tupã","¿Quién es Dios?",[]],
+["Aguyje, che Tupã.","aguɨdyé she tupã","Gracias, Dios mío.",[]],
+["Tom ohecha póra.","tom ojeshá póra","Tom ve un fantasma.",[]],
+["Aguerovia oĩha póra.","aguerobiá oĩjá póra","Creo en que hay fantasmas.",[]]],
+"g":["Duendes de la siesta","Los mitos guaraníes siguen muy vivos: el Pombéro, que silba de noche y pide tabaco; el Kurupi, el Luisõ, que es el hombre lobo, y el Jasy Jatere. Tupã era el trueno, y los misioneros lo usaron para Dios.",[0,3]]},
+
+{"n":"Marandu",
+"w":[
+["marandu","marandú","noticia","",""],
+["vai","baí","malo","",""],
+["kuatia","kuatiá","papel","",""],
+["ahai","ajaí","escribo","",""],
+["añete","añeté","verdad","",""],
+["japu","dyapú","mentira","",""]],
+"f":[
+["ñe'ẽnguéra","ñe'ẽnguéra","palabras","",""],
+["oveve","obebé","vuelan","",""],
+["jahaipyre","dyajaipɨré","lo escrito","",""],
+["opyta","opɨtá","se queda","",""],
+["añetépa","añetépa","de verdad","",""]],
+"p":[
+["Oĩ marandu vai.","oĩ marandú baí","Hay una mala noticia.",[]],
+["Marandu vai oveve.","marandú baí obebé","Las malas noticias vuelan.",[]],
+["Ñe'ẽnguéra oveve, jahaipyre opyta.","ñe'ẽnguéra obebé dyajaipɨré opɨtá","Las palabras vuelan, lo escrito se queda.",[]],
+["Añetépa?","añetépa","¿De verdad?",[]]],
+"g":["Verba volant","El refrán es el latino, en guaraní. Lo escrito es jahaipyre, y ahai, escribir, era antes pintar o dibujar rayas. La ortografía de hoy, con ã, ẽ y el puso, se acordó en Montevideo en 1950.",[2]]},
+
+{"n":"Kuehe",
+"w":[
+["kuehe","kuejé","ayer","",""],
+["upéi","upéi","después","",""],
+["upépe","upépe","allí","",""],
+["ko'ápe","ko'ápe","aquí","",""],
+["aju","adyú","vengo","",""],
+["tenonde","tenondé","delante","",""]],
+"f":[
+["reho","rejó","vas","",""],
+["kuri","kurí","(ya pasó)","",""],
+["arakõi","arakõi","lunes","",""],
+["ajúkuri","adyúkuri","vine","",""],
+["rehe","rejé","por/de","",""],
+["ndakaruséi","ndakaruséi","no quiero comer","",""]],
+"p":[
+["Reho kuri upépe.","rejó kurí upépe","Fuiste allí.",[]],
+["Arakõi aju jeýta.","arakõi adyú dyeɨ́ta","El lunes vendré otra vez.",[]],
+["Ajúkuri nde rehe.","adyúkuri nde rejé","Vine por ti.",[]],
+["Ndakaruséi ko'ápe.","ndakaruséi ko'ápe","No quiero comer aquí.",[]]],
+"g":["Kuri, hace un rato","El verbo sin nada puede ser presente o pasado. Kuri deja claro que ya pasó, y -va'ekue, que pasó hace tiempo. Los días de la semana van numerados: arakõi, el segundo día, es el lunes.",[0,1,2]]},
+
+{"n":"Ñembosarái",
+"w":[
+["ñembosarái","ñembosarái","juego","",""],
+["vakapipopo","bakapipopó","fútbol","",""],
+["apuka","apuká","río (de reír)","",""],
+["hory","jorɨ́","alegre","",""],
+["pukavy","pukabɨ́","sonrisa","",""],
+["ani","aní","no (al prohibir)","",""]],
+"f":[
+["ñañembosaráita","ñañembosaráita","jugaremos","",""],
+["pepuka","pepuká","os reís","",""],
+["eha'arõ","eja'arõ","espera","",""]],
+"p":[
+["Ñañembosaráita vakapipopo.","ñañembosaráita bakapipopó","Jugaremos al fútbol.",[]],
+["Ani pepuka!","aní pepuká","¡No os riais!",[]],
+["Ani reho!","aní rejó","¡No te vayas!",[]],
+["Eha'arõ!","eja'arõ","¡Espera!",[]]],
+"g":["El cuero que salta","Vakapipopo es «cuero de vaca que salta»: la pelota. Los jesuitas ya contaron en el siglo XVII que los guaraníes jugaban con los pies a una pelota de goma, el manga ñembosarái.",[0,1,2]]},
+
+{"n":"Ñande ha ore",
+"w":[
+["ñande","ñandé","nosotros (tú también)","",""],
+["ore","oré","nosotros (tú no)","",""],
+["peẽ","peẽ","vosotros","",""],
+["ha'ekuéra","ja'ekuéra","ellos","",""],
+["oñondive","oñondibé","juntos","",""],
+["tekoha","tekojá","lugar propio","",""]],
+"f":[
+["ahayhu","ajaɨjú","quiero (a alguien)","",""],
+["mbarakajakuéra","mbarakadyakuéra","gatos","",""],
+["okaru","okarú","come","",""],
+["hikuái","jikuái","ellos (detrás)","",""],
+["oreroryete","orerorɨeté","estamos muy contentos","",""],
+["pepurahéi","pepurajéi","cantáis","",""]],
+"p":[
+["Ahayhu ñande mbarakajakuéra.","ajaɨjú ñandé mbarakadyakuéra","Quiero a nuestros gatos.",[]],
+["Okaru hikuái oñondive.","okarú jikuái oñondibé","Comen juntos.",[]],
+["Oreroryete.","orerorɨeté","Estamos muy contentos.",[]],
+["Peẽ pepurahéi kuri.","peẽ pepurajéi kurí","Vosotros cantasteis.",[]]],
+"g":["Dos nosotros","Ñande incluye al que escucha; ore lo deja fuera. «Nuestra casa» es ñande róga si también es tuya y ore róga si no. Un detalle que en español hay que explicar. El plural es -kuéra, y solo se pone si hace falta.",[0,2]]},
+
+{"n":"Paraguái",
+"w":[
+["Paraguái","paraguái","Paraguay","",""],
+["avañe'ẽ","abañe'ẽ","guaraní (lengua de la gente)","",""],
+["jopara","dyopará","mezcla","",""],
+["panambi","panambí","mariposa","",""],
+["vera","berá","brillo","",""],
+["ko'ẽju","ko'ẽdyú","aurora","",""]],
+"f":[
+["revy'ápiko","rebɨ'ápiko","estás contento (al preguntar)","",""],
+["raperãme","raperãmé","en (mi) camino","",""],
+["cheaguaraite","sheaguaraité","estoy muy orgulloso","",""]],
+"p":[
+["Revy'ápiko Paraguáipe?","rebɨ'ápiko paraguáipe","¿Estás contento en Paraguay?",[]],
+["Panambi che raperãme.","panambí she raperãmé","Mariposa en mi camino.",[]],
+["Cheaguaraite nde rehe.","sheaguaraité nde rejé","Estoy muy orgulloso de ti.",[]],
+["Ha avañe'ẽ!","ja abañe'ẽ","¡Y el guaraní!",[]]],
+"g":["Has llegado al final","Avañe'ẽ, la lengua de la gente, es como los guaraníes llaman a su lengua. Durante mucho tiempo estuvo prohibida en las escuelas, y aun así no la dejaron. Ya puedes leer «Panambi vera». Jajohecháta!",[0,1,2]]}]}

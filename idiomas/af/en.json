@@ -1,0 +1,543 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself, talk about your family and home, and say what you have and what the weather is like."],
+["Everyday life","Arrange a day, talk about clothes, say what you can or want to do, find your way and tell what you have done."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello","hah-LOH"],
+["thank you/thanks","DAHN-kee","Thank you very much, baie dankie."],
+["please","ah-sseh-BLEEF"],
+["yes","yah"],
+["no","NEE-eh"],
+["well/fine","khoot","It is also good."]],
+"p":[
+["Thank you for everything","DAHN-kee fer AH-lyes"],
+["Just water, please","net VAH-ter ah-sseh-BLEEF"],
+["Yes, I understand","yah ehk fers-TAHN"],
+["No, but I play tennis","NEE-eh mahr ehk SPEE-el TEH-nes"]],
+"g":["How to read the guide","Under each word you can see how it sounds, with the stressed syllable in capitals. Kh is the ch in loch: goed, khoot. R is rolled. Ö is an e with your lips rounded for oh, and ü, an ee with your lips rounded for oo."]},
+
+{"n":"Hello and goodbye",
+"w":[
+["good morning","khoo-yeh-MOH-reh","Also goeiedag."],
+["good afternoon","khoo-yeh-MED-dahkh"],
+["good night","khoo-yeh-nahkh","For going to bed. On arriving at night, goeienaand."],
+["goodbye","toh-TSEENS","Till we see each other."],
+["how","hoo"],
+["and","en"]],
+"p":[
+["Hello! How are you?","hah-LOH hoo khahn det met yoh"],
+["Good day!","KHOO-yeh dahkh"],
+["See you tomorrow","seen yoh MOH-reh"],
+["Thank you and goodbye!","DAHN-kee en toh-TSEENS"]],
+"g":["The throaty g","G is the ch in loch: gaan, dag. And oe is oo: hoe, who? no, how; goed. Hoe gaan dit?, how goes it?, is the everyday question; you answer goed, dankie."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","ehk"],
+["you","yay","The polite one is u."],
+["he","hay"],
+["she","say","It also means “his”."],
+["we","ons","Also us and our."],
+["you (plural)/you all","yö-lyeh"]],
+"p":[
+["I am I","ehk es ehk"],
+["Where are you?","vahr es yay"],
+["He is an old man","hay es en oh mahn"],
+["She is young","say es yonk"],
+["Are you all tired?","es yö-lyeh mookh"]],
+"g":["Is, for everyone","The verb never changes: ek is, jy is, hy is, ons is. To ask, put it in front, as in English: is julle moeg? The word for a is 'n, just a very short uh."]},
+
+{"n":"How you feel",
+"w":[
+["glad/happy","blay","As a verb, to stay or to live somewhere."],
+["sad","HAHR-tsyer","Literally, heart-sore."],
+["tired","mookh"],
+["ill/sick","seek"],
+["married","kheh-TROHT"]],
+"p":[
+["You are sad","yay es HAHR-tsyer"],
+["Tom is very tired","tom es BAH-yeh mookh"],
+["My cat is ill","may kaht es seek"],
+["Are you married?","es yay kheh-TROHT"],
+["I am glad I have done it","ehk es blay ehk het det kheh-DOON"]],
+"g":["As simple as English","Words have no gender, and die is “the” for everything, singular or plural. Very is baie, which also means much and many. It is thought to come from Malay banyak."]},
+
+{"n":"Name and language",
+"w":[
+["name","nahm"],
+["language","tahl"],
+["Afrikaans","ah-free-KAHNS","Languages take a capital letter, as in English."],
+["friend","freent","A female friend is vriendin."],
+["who","vee"],
+["speak/talk","praht"]],
+"p":[
+["My name is Ludwig","may nahm es LOOD-veekh"],
+["Who is she speaking to?","met vee praht say"],
+["I am Tom's friend","ehk es tom seh freent"],
+["One language is never enough","EE-en tahl es noyt kheh-NOOKH nee"]],
+"g":["Se, like 's","To say whose something is, put the person first and then se, just like English 's: Tom se vriend, Tom's friend. And look at the last sentence: with nooit, never, you have to close with nie. You will see it soon."]},
+
+{"n":"The family",
+"w":[
+["father/dad","pah","More formal, vader."],
+["mother/mum","mah","More formal, moeder."],
+["brother","broor"],
+["sister","sös-ter"],
+["son","syön","Also boy."],
+["daughter","DOKH-ter","Also girl."]],
+"p":[
+["Where is your brother?","vahr es yoh broor"],
+["We are brother and sister","ons es broor en sös-ter"],
+["I am your son","ehk es yoh syön"],
+["Tom and Mary have a daughter","tom en meh-ree het en DOKH-ter"],
+["My father caught three fish yesterday","may pah het KHES-ter dree fes kheh-FAHNG"]],
+"g":["My, jou, sy, haar","My is my; your, jou; his, sy; her, haar; our, ons; your, of several people, julle. Het is have, and it doesn't change either: ek het, jy het, hulle het."]},
+
+{"n":"People",
+"w":[
+["man","mahn","Also husband."],
+["woman/wife","froh"],
+["child","kent","Children: kinders."],
+["girl","MAY-see","Also girlfriend."],
+["people","MEN-seh","In the singular, mens, person."],
+["grandfather","OH-pah","Grandmother is ouma."]],
+"p":[
+["Who is that woman?","vee es DAHR-dee froh"],
+["My grandmother speaks slowly","may OH-mah praht STAH-dekh"],
+["How many children do you have?","HOO-fyel KEN-ders het yay"],
+["Are you a girl or a boy?","es yay en MAY-see of en syön"]],
+"g":["Plurals","You nearly always add an -e or an -s: vriend, vriende; suster, susters; meisie, meisies. Kind is special: kinders, like children. V sounds like f: vrou, froh; vader, FAH-der."]},
+
+{"n":"Eating",
+"w":[
+["bread","BROO-et"],
+["cheese","kahs"],
+["meat","flays"],
+["fish","fes"],
+["egg","EH-yer"],
+["rice","rays"]],
+"p":[
+["She eats bread","say EE-et BROO-et"],
+["Meat or fish?","flays of fes"],
+["The rice is delicious","dee rays es HEE-er-lek"],
+["Birds lay eggs","FOO-els leh EH-yers"],
+["The mouse does know where the cheese is","dee möys VEE-et tokh vahr dee kahs es"]],
+"g":["The short i","An i between consonants is a dull uh, like the i of cousin: vis, fuhs; is, uhs. The long ee is written ie: siek, seek. And y sounds like the ay in say: rys, my."]},
+
+{"n":"Drinking",
+"w":[
+["water","VAH-ter"],
+["milk","melk"],
+["coffee","KOF-fee"],
+["wine","vayn"],
+["beer","beer"],
+["tea","TEE-eh","Rooibos, “red bush”, is drunk like tea."]],
+"p":[
+["Water is life","VAH-ter es LEE-eh-veh"],
+["Cows give milk","KOO-yeh KHEE-eh melk"],
+["Two beers, please!","TVEE-eh BEE-reh ah-sseh-BLEEF"],
+["Do you drink coffee or tea?","drenk yay KOF-fee of TEE-eh"],
+["There is a bottle of wine on the table","dahr es en BOT-tel vayn op dee TAH-fel"]],
+"g":["Daar is","There is is daar is, for one or for many: there are is the same. There was is daar was. W sounds like an English v: water, VAH-ter."]},
+
+{"n":"The house",
+"w":[
+["house/home","höys"],
+["door","DEE-ör"],
+["window","FENS-ter"],
+["bed","bet"],
+["table","TAH-fel"],
+["chair","stool"]],
+"p":[
+["Where is her house?","vahr es hahr höys"],
+["Close the door","mahk dee DEE-ör too"],
+["Close the window, please","mahk ah-sseh-BLEEF dee FENS-ter too"],
+["This chair is ugly","HEER-dee stool es LEE-eh-lek"],
+["The cat sleeps near my bed","dee kaht slahp NAH-bay may bet"]],
+"g":["Verbs in two pieces","To close is toemaak, “make to”, but in use it splits: maak die deur toe. To open is oopmaak: maak die deur oop. English does it too: shut the door up. The short piece goes to the end."]},
+
+{"n":"Animals",
+"w":[
+["dog","hont"],
+["cat","kaht"],
+["horse","pehrt"],
+["cow","kwee"],
+["bird","FOO-el","In the street it is also a rude word: careful with jokes."],
+["elephant","OO-eh-lee-fahnt"]],
+"p":[
+["My neighbour's dog barks","may BÜR-mahn seh hont blahf"],
+["Cats catch mice","KAHT-teh fahng möy-seh"],
+["Cows eat grass","KOO-yeh FREE-et khrahs"],
+["A bird flies","en FOO-el fleekh"],
+["Tom always makes an elephant out of a fly","tom mahk AHL-tayt en OO-eh-lee-fahnt fahn en fleekh"]],
+"g":["The dots of voël","The two dots separate vowels: voël, reën. In plurals, many words lose a consonant: oog, oë, eyes. Making an elephant out of a fly is making a mountain out of a molehill."]},
+
+{"n":"What things are like",
+"w":[
+["big","KHROO-et"],
+["small/little","klayn"],
+["young","yonk"],
+["old","oht","Before a noun, ou."],
+["pretty/beautiful","moy"],
+["bad","slehkh"]],
+"p":[
+["The lake is big","dee MEE-er es KHROO-et"],
+["My shoes are too small","may SKOO-neh es teh klayn"],
+["I like old books","ehk hoh fahn oh BOO-keh"],
+["She had beautiful eyes","say het moy OO-eh kheh-HAHT"],
+["An old tree gives shade","en oh BOO-em fers-KAHF SKAH-dü"]],
+"g":["Ek hou van","I like is ek hou van, “I hold of”: ek hou van ou boeke. With jy, jy hou van, you like. Te is too: te klein, too small."]},
+
+{"n":"Colours",
+"w":[
+["white","vet"],
+["black","svahrt"],
+["red","roy"],
+["blue","bloh"],
+["green","khroon"],
+["yellow","KHEE-el"]],
+"p":[
+["My horse is black","may pehrt es svahrt"],
+["My favourite colour is red","may khöns-teh-lyeng KLEE-ör es roy"],
+["The Earth is the blue planet","dee AHR-deh es dee bloh plah-NEE-et"],
+["Bananas are yellow","PEE-sahngs es KHEE-el"],
+["This pear is green","HEER-dee PEE-er es khroon"]],
+"g":["Words from everywhere","Piesang, banana, comes from Malay, brought to the Cape by people enslaved in what is now Indonesia. Afrikaans was born from Dutch, but people from many places made it."]},
+
+{"n":"Numbers 1 to 5",
+"w":[
+["one","EE-en"],
+["two","TVEE-eh"],
+["three","dree"],
+["four","feer"],
+["five","fayf"]],
+"p":[
+["I have two cats","ehk het TVEE-eh KAHT-teh"],
+["I have three daughters","ehk het dree DOKH-ters"],
+["One, three and five are odd numbers","EE-en dree en fayf es on-kheh-LAY-keh kheh-TAH-lyeh"],
+["If you take four from ten, you have six","ahs yay feer fahn teen AHF-trek het yay ses"],
+["He gave me five euros","hay het fer may fayf EE-ö-ros kheh-KHEE-eh"]],
+"g":["Ee and oo","Ee is not a long ee: it sounds like ee-uh, as in ear without the r: een, twee. And oo sounds like oo-uh, as in poor without the r: brood, groot."]},
+
+{"n":"Numbers 6 to 10",
+"w":[
+["six","ses"],
+["seven","SEE-eh-veh"],
+["eight","ahkht","Also ag."],
+["nine","NEE-eh-kheh"],
+["ten","teen"],
+["hour","ür"]],
+"p":[
+["One, two, three, four, five, six, seven, eight, nine, ten","EE-en TVEE-eh dree feer fayf ses SEE-eh-veh ahkh NEE-eh-kheh teen"],
+["I got up around six","ehk het TEE-en ses OP-khes-tahn"],
+["The shop closes at eleven o'clock","dee VEN-kel mahk om elf ür too"],
+["He slept for an hour","hay het en ür kheh-SLAHP"],
+["There is a bus every ten minutes","dahr es EL-keh teen meh-NÜ-teh en bös"]],
+"g":["The time","At eleven o'clock is om elf uur: om and the number. Careful with the halves: half elf is not half past eleven but half past ten, halfway to eleven."]},
+
+{"n":"Places",
+"w":[
+["city/town","staht"],
+["street","straht"],
+["school","SKOO-el"],
+["shop","VEN-kel"],
+["here","heer"],
+["where","vahr"]],
+"p":[
+["Where do you live?","vahr VOO-en yay"],
+["In which street?","en VAHT-ter straht"],
+["We live near the school","ons blay NAH-bay ahn dee SKOO-el"],
+["The city sleeps","dee staht slahp"],
+["It is lovely here!","des LEK-ker heer"]],
+"g":["Lekker","Lekker is one of the best-loved words: tasty, pleasant, comfy. You can say it of a meal, a day or a nap. Dis is the short form of dit is, like it's."]},
+
+{"n":"Nature",
+"w":[
+["mountain","behrkh","Mountains: berge. English has iceberg."],
+["sea","SEE-eh"],
+["river","reh-FEER"],
+["tree","BOO-em","Trees: bome."],
+["flower","blom","Flowers: blomme."],
+["farm","plahs"]],
+"p":[
+["We live in the mountains","ons VOO-en en dee behr-kheh"],
+["There are islands in the sea","dahr es AY-lahn-deh en dee SEE-eh"],
+["I swim in the river","ehk svem en dee reh-FEER"],
+["She sells flowers","say fer-KOO-ep BLOH-meh"],
+["I am a farmer","ehk es en boor"]],
+"g":["Boer","Boer means farmer, and that is where Boer comes from, the name for the settlers of Dutch origin who lived off the land. A boom is a tree and bome, trees: when the word gets longer one o goes, but it sounds the same."]},
+
+{"n":"What the weather is like",
+"w":[
+["sun","son"],
+["rain","REE-en"],
+["snow","snyoo","Also to snow."],
+["wind","vent"],
+["cold","koht"],
+["hot/warm","vahrm"]],
+"p":[
+["The wind blows","dee vent vy"],
+["It is very cold","det es BAH-yeh koht"],
+["It is hot today","det es vahrm fahn-DAHKH"],
+["I like rain","ehk hoh fahn REE-en"],
+["It is snowing today","det snyoo fahn-DAHKH"]],
+"g":["Dit is","For the weather you use dit is, it is: dit is koud. If the sentence starts with something else, the verb comes right after it: vandag is dit warm, “today is it hot”."]},
+
+{"n":"I am hungry",
+"w":[
+["hungry/hunger","hong-er"],
+["thirsty/thirst","dors"],
+["afraid/scared","bahng"],
+["money","khelt"],
+["book","book"],
+["key","SLEE-ö-tel"]],
+"p":[
+["Mum, I am hungry","mah ehk es hong-er"],
+["I am thirsty","ehk es dors"],
+["The cats are afraid of the water","dee KAHT-teh es bahng fer VAH-ter"],
+["Money does not grow on trees","khelt khrwee nee op BOO-eh-meh nee"],
+["Do you still have my key?","het yay nokh may SLEE-ö-tel"]],
+"g":["The double not","Not is nie, and nearly always twice: after the verb and at the end. Geld groei nie op bome nie. It is the most typical thing about Afrikaans. Hungry is just as in English, ek is honger."]},
+
+{"n":"Yesterday, today, tomorrow",
+"w":[
+["today","fahn-DAHKH"],
+["yesterday","KHES-ter"],
+["tomorrow","MOH-reh"],
+["morning","OKH-khent"],
+["now","noh"],
+["always","AHL-tayt"]],
+"p":[
+["What are you doing today?","vaht mahk yay fahn-DAHKH"],
+["I arrived yesterday","ehk het KHES-ter kheh-KOM"],
+["I have a bath every morning","ehk baht EL-keh OKH-khent"],
+["And now?","en noh"],
+["You are always late","yay es AHL-tayt teh laht"]],
+"g":["Now, but not right now","Nou is now, but in South Africa now-now or nou-nou is “in a little while”. Ô is a long open o, as in more: môre."]},
+
+{"n":"Sorry, I do not understand",
+"w":[
+["sorry","YAH-mer","To get past or call someone, ekskuus."],
+["understand/to understand","fers-TAHN"],
+["know/to know","VEE-et"],
+["little (not much)","men"],
+["Spanish","spahns"],
+["why","HOO-kom","Also waarom."]],
+"p":[
+["I do not understand","ehk fers-TAHN nee"],
+["But why?","mahr HOO-kom"],
+["I am sorry!","ehk es YAH-mer"],
+["I sleep little","ehk slahp men"],
+["He speaks not only French, he also speaks Spanish","hay praht nee net frahns nee hay praht OO-ek spahns"]],
+"g":["A single nie","If the sentence is so short that the two nie would end up together, you say one: ek verstaan nie, I don't understand. As soon as there is something more, both come back: ek verstaan dit nie; ek kan dit nie verstaan nie."]},
+
+{"n":"Shopping and asking for help",
+"w":[
+["how much/how many","HOO-fyel"],
+["buy/to buy","KOO-ep"],
+["expensive/dear","dür","Also to last."],
+["help","hölp"],
+["doctor","DOK-ter"],
+["hospital","HOS-pee-tahl"]],
+"p":[
+["How much does it cost?","HOO-fyel kos det"],
+["It was not expensive","det vahs nee dür nee"],
+["I do not want to buy it","ehk vel det nee KOO-ep nee"],
+["I need help!","ehk beh-NOO-eh-dekh hölp"],
+["Call the hospital","bel dee HOS-pee-tahl"]],
+"g":["Dit","Dit is it, this or that: hoeveel kos dit?, how much does it cost?; ek wil dit koop, I want to buy it. When there are two verbs, the second goes to the end: ek wil dit nie koop nie."]},
+
+{"n":"Monday to Friday",
+"w":[
+["week","VEE-ek"],
+["Monday","MAHN-dahkh"],
+["Tuesday","DENS-dahkh"],
+["Wednesday","VOONS-dahkh"],
+["Thursday","DON-der-dahkh"],
+["Friday","FRAY-dahkh"]],
+"p":[
+["Today is Monday","fahn-DAHKH es det MAHN-dahkh"],
+["Next Thursday is a holiday","FOL-khen-deh DON-der-dahkh es en fah-KAHN-see-dahkh"],
+["Yesterday was Friday, the day after tomorrow is Monday","KHES-ter vahs det FRAY-dahkh wer-MOH-reh es det MAHN-dahkh"],
+["Tom will not be back for a week","tom khahn nee fer en VEE-ek teh-rökh VEE-es nee"]],
+"g":["-dag","All the days end in -dag, day, and take a capital letter. Maandag is the moon's, maan, and Sondag, the sun's, son. The day after tomorrow is oormôre, English overmorrow, and the day before yesterday, eergister."]},
+
+{"n":"Holidays and birthdays",
+"w":[
+["Saturday","SAH-ter-dahkh"],
+["Sunday","SON-dahkh"],
+["birthday","feh-RYAHRS-dahkh"],
+["party","pahr-TAY-kee"],
+["year","yahr"],
+["barbecue","bry","With wood or charcoal, and almost a national institution."]],
+"p":[
+["I am getting married next Sunday","ehk khahn FOL-khen-deh SON-dahkh troh"],
+["He forgot my birthday","hay het may feh-RYAHRS-dahkh fer-KHEE-et"],
+["Parties are fun","pahr-TAY-kees es LEK-ker"],
+["Quite a lot of people came to the party","HEE-el-vaht MEN-seh het nah dee pahr-TAY-kee kheh-KOM"],
+["It happened more than a year ago","det het MEE-er ahs en yahr kheh-LEE-eh-deh kheh-BEE-ör"]],
+"g":["-tjie","To make something small you add -tjie or -ie, and -tjie sounds like kee: partytjie, par-TAY-kee. It is used for everything: bietjie, a little bit; koppie, a small cup; huisie, a little house."]},
+
+{"n":"Clothes",
+"w":[
+["shirt","hemp"],
+["trousers","brook"],
+["dress","rok","Also skirt."],
+["coat","yahs"],
+["hat","hoot"],
+["shoe","skoon"]],
+"p":[
+["Whose shirt is this?","vee seh hemp es det"],
+["My trousers are wet","may brook es naht"],
+["May I take off my coat?","mahkh ehk may yahs öyt-trek"],
+["Why do you always wear that hat?","HOO-kom drah yay AHL-tayt DAHR-dee hoot"],
+["Shoemaker, stick to your last","SKOON-mah-ker hoh bay yoh LEE-es"]],
+"g":["Mag ek?","To ask permission use mag: mag ek…?, may I…? The proverb of the shoemaker says “stay with your last”: lees is to read, but also the shoemaker's last, the wooden foot he works on."]},
+
+{"n":"Everyday verbs",
+"w":[
+["eat/to eat","EE-et"],
+["drink/to drink","drenk"],
+["sleep/to sleep","slahp"],
+["work/to work","vehrk","Also the noun work."],
+["read/to read","LEE-es"],
+["write/to write","skrayf"]],
+"p":[
+["We eat breakfast","ons EE-et ont-BAYT"],
+["I cannot sleep","ehk kahn nee slahp nee"],
+["Who do you work for?","fer vee vehrk yay"],
+["I read a lot","ehk LEE-es BAH-yeh"],
+["I am writing a letter","ehk skrayf en breef"]],
+"g":["One form for everything","Verbs have a single form in the present: ek eet, jy eet, hy eet, ons eet, with not even an -s. And it is also the infinitive, except in to be, wees, and to have, hê. There are no endings to learn."]},
+
+{"n":"Can, want, go",
+"w":[
+["can/be able","kahn"],
+["want/to want","vel"],
+["must/have to","moot"],
+["go/to go","khahn"],
+["come/to come","kom"],
+["play/to play","SPEE-el","Also to play an instrument."]],
+"p":[
+["Can I sit here?","kahn ehk heer set"],
+["I have to go","ehk moot khahn"],
+["I do not want to go home","ehk vel nee höys too khahn nee"],
+["Is she coming too?","kom say OO-ek sahm"],
+["I play tennis too","ehk SPEE-el OO-ek TEH-nes"]],
+"g":["Toe, towards","Homewards is huis toe: toe goes after the place. Skool toe, to school; see toe, to the sea. The future is made with sal, shall, or with gaan: ek sal kom, I will come; ek gaan eet, I am going to eat."]},
+
+{"n":"What has happened",
+"w":[
+["done","kheh-DOON"],
+["seen","kheh-SEEN"],
+["said","kheh-SEH"],
+["gone","kheh-KHAHN"],
+["come (already)","kheh-KOM"],
+["bought","kheh-KOO-ep"]],
+"p":[
+["I have said nothing","ehk het neks kheh-SEH nee"],
+["He saw it too","hay het det OO-ek kheh-SEEN"],
+["I went to the hospital","ehk het HOS-pee-tahl too kheh-KHAHN"],
+["Thank you for coming","DAHN-kee daht yö-lyeh kheh-KOM het"],
+["I bought a lot of things","ehk het BAH-yeh deng-eh kheh-KOO-ep"]],
+"g":["Het and ge-","There is only one past: het, and at the end the verb with ge-. Ek koop, I buy; ek het gekoop, I bought or I have bought. Verbs starting with ver- or be- take no ge-: ek het vergeet, I forgot."]},
+
+{"n":"Finding the way",
+"w":[
+["left","lenks"],
+["right","rehkhs"],
+["far","fehr"],
+["near","NAH-bay"],
+["station","STAH-see"],
+["church","kehrk"]],
+"p":[
+["My house is near the station","may höys es NAH-bay dee STAH-see"],
+["South Africa is far away","söyt-AH-free-kah es fehr vekh"],
+["Go straight on along this street","khahn reh-khöyt ahn en HEER-dee straht"],
+["This road is very long","HEER-dee paht es BAH-yeh lahnk"],
+["When was this church built?","VAH-nyer es HEER-dee kehrk kheh-BOH"]],
+"g":["Hierdie and daardie","This is hierdie, “here-the”, and that, daardie, “there-the”. They don't change: hierdie straat, this street; hierdie strate, these streets."]},
+
+{"n":"At the table",
+"w":[
+["salt","soht"],
+["sugar","söy-ker"],
+["oil","OO-eh-lee","Also petroleum."],
+["apple","AHP-pel"],
+["potato","AHR-tahp-pel","Literally, earth apple."],
+["knife","mes"]],
+"p":[
+["I drink my coffee with sugar","ehk drenk may KOF-fee met söy-ker"],
+["Is there any salt left?","es dahr nokh soht OO-er"],
+["The apple is on the table","dee AHP-pel es op dee TAH-fel"],
+["The potato is a tasty vegetable","dee AHR-tahp-pel es en LEK-ker KHROON-teh"],
+["I cannot find the knife","ehk kray nee dee mes nee"]],
+"g":["Met and sonder","With is met, and without, sonder: met suiker, with sugar; sonder sout, without salt. Nog is still or more: nog koffie, more coffee."]},
+
+{"n":"The body",
+"w":[
+["head","kop","A small coffee cup is koppie."],
+["eye","OO-ekh","Eyes: oë."],
+["mouth","mont"],
+["hand","hahnt"],
+["leg","BEE-en","Also bone."],
+["foot","foot"]],
+"p":[
+["I think with my head","ehk denk met may kop"],
+["I have two eyes","ehk het TVEE-eh OO-eh"],
+["My mouth was dry","may mont vahs DROO-ekh"],
+["Tom has something in his hand","tom het eets en say hahnt"],
+["Wash your feet","vahs yoh FOO-teh"]],
+"g":["Was","Was is was, as in English: my mond was droog. But it is also wash: was jou voete, wash your feet. The rest of the sentence tells them apart."]},
+
+{"n":"The seasons and the sky",
+"w":[
+["spring","LEN-teh","In South Africa it starts in September."],
+["summer","SOO-eh-mer","Christmas falls in summer."],
+["autumn","herfs"],
+["winter","VEN-ter"],
+["moon","mahn"],
+["star","ster","Stars: sterre."]],
+"p":[
+["I see the sun and the moon","ehk seen dee son en dee mahn"],
+["It will soon be spring","des BEH-neh-kort LEN-teh"],
+["It is autumn again","des VEE-er herfs"],
+["It is cold there, even in summer","det es koht dahr sehlfs en dee SOO-eh-mer"],
+["We are going to have little snow this winter","ons khahn HEER-dee VEN-ter men snyoo heh"]],
+"g":["Upside down","In the southern hemisphere the seasons are the other way round: January is summer, and July, winter. You have reached the end of A1. Baie geluk!, congratulations!"]}],
+
+"info":{
+"familia": [
+"Indo-European",
+"Germanic",
+"West Germanic",
+"Low Franconian"
+],
+"hablantes": "About 7 million",
+"detalle": "As a mother tongue, in South Africa and Namibia. In the South African census of 2022, 6.3 million people spoke it at home, 10.6% of the population. Another 10 million speak it as a second language, according to figures from 2011. Today most of its speakers are not white.",
+"historia": [
+"It comes from the Dutch that settlers took to the Cape in the 17th century. Between 90 and 95% of its vocabulary has that origin, but the language changed in the mouths of the Khoikhoi and of enslaved people, many brought from today's Indonesia: that is where words such as baie, very, and piesang, banana, come from.",
+"Some of the oldest known texts, from around 1815, are from the Muslim schools of Cape Town and are in Arabic letters. In 1875 a group of Afrikaners began to promote it as a written language, and in 1925 it was recognised as official.",
+"Apartheid imposed it, and it became tied to it: in 1976 the black students of Soweto rose up against the order to study in Afrikaans, and the police killed many. Since 1994 it has been one among the official languages of South Africa, which today are twelve."
+],
+"fuentes": [
+[
+"Wikipedia: Afrikaans",
+"https://en.wikipedia.org/wiki/Afrikaans"
+],
+[
+"Wikipedia: South African census of 2022",
+"https://en.wikipedia.org/wiki/2022_South_African_census"
+],
+[
+"Wikipedia: Soweto uprising",
+"https://en.wikipedia.org/wiki/Soweto_uprising"
+]
+]
+},
+
+"arte":"A Karoo farm with a white gabled house, a windmill, a covered wagon, proteas and the greeting goeiedag",
+
+"creditos":"# Sources of the Afrikaans course\n\nVariety: standard Afrikaans.\n\nSentences: from - [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). We cannot tell whether all its authors are native speakers.. They are literal; only punctuation has been changed. The translations were written for the course, checked against those on Tatoeba.\n\nWords: checked one by one in [Wiktionary](https://en.wiktionary.org/wiki/Category:Afrikaans_lemmas) (CC BY-SA 4.0). Those with no entry there have been seen in the [Afrikaans Wiktionary](https://af.wiktionary.org) (`getroud`, `min`, `hulp`, `links`) or in use on Tatoeba (`hartseer`; `goeienag`, written `goeie nag`). `goeiemiddag` is the only one not checked in either.\n\nPronunciation: approximate, for English speakers, from the spelling and the phonetics in Wiktionary. The grammar and the notes were written for the course.\n\nFlag, cover and border: drawn for the app.\n=etiquetas\n\n## Hello and thank you\n- Dankie vir alles ([5507170](https://tatoeba.org/en/sentences/show/5507170), CJuser01)\n- Net water, asseblief ([5478631](https://tatoeba.org/en/sentences/show/5478631), CJuser01)\n- Ja, ek verstaan ([13370642](https://tatoeba.org/en/sentences/show/13370642), Pietpetoors)\n- Nee, maar ek speel tennis ([5512493](https://tatoeba.org/en/sentences/show/5512493), CJuser01)\n\n## Hello and goodbye\n- Hallo! Hoe gaan dit met jou? ([13650515](https://tatoeba.org/en/sentences/show/13650515), lingomaxim)\n- Goeie dag! ([5456032](https://tatoeba.org/en/sentences/show/5456032), CJuser01)\n- Sien jou môre ([9141069](https://tatoeba.org/en/sentences/show/9141069), Monde)\n- Dankie en totsiens! ([4877481](https://tatoeba.org/en/sentences/show/4877481), zvzuibqx)\n\n## I, you, he, she\n- Ek is ek ([11330684](https://tatoeba.org/en/sentences/show/11330684), SunnyMoon)\n- Waar is jy? ([8417450](https://tatoeba.org/en/sentences/show/8417450), Luiaard)\n- Hy is 'n ou man ([10471324](https://tatoeba.org/en/sentences/show/10471324), koala)\n- Sy is jonk ([1766555](https://tatoeba.org/en/sentences/show/1766555), wwkudu)\n- Is julle moeg? ([11207921](https://tatoeba.org/en/sentences/show/11207921), SunnyMoon)\n\n## How you feel\n- Jy is hartseer ([4879842](https://tatoeba.org/en/sentences/show/4879842), zvzuibqx)\n- Tom is baie moeg ([13490256](https://tatoeba.org/en/sentences/show/13490256), lingomaxim)\n- My kat is siek ([13017831](https://tatoeba.org/en/sentences/show/13017831), Tom9358)\n- Is jy getroud? ([1753634](https://tatoeba.org/en/sentences/show/1753634), wwkudu)\n- Ek is bly ek het dit gedoen ([12776377](https://tatoeba.org/en/sentences/show/12776377), Tom9358)\n\n## Name and language\n- My naam is Ludwig ([13831466](https://tatoeba.org/en/sentences/show/13831466), Tom9358)\n- Met wie praat sy? ([5507271](https://tatoeba.org/en/sentences/show/5507271), CJuser01)\n- Ek is Tom se vriend ([13642030](https://tatoeba.org/en/sentences/show/13642030), lingomaxim)\n- Een taal is nooit genoeg nie ([2864469](https://tatoeba.org/en/sentences/show/2864469), anonymous)\n\n## The family\n- Waar is jou broer? ([11202048](https://tatoeba.org/en/sentences/show/11202048), SunnyMoon)\n- Ons is broer en suster ([11618333](https://tatoeba.org/en/sentences/show/11618333), SunnyMoon)\n- Ek is jou seun ([7986591](https://tatoeba.org/en/sentences/show/7986591), SadeceTurkce)\n- Tom en Mary het 'n dogter ([8493890](https://tatoeba.org/en/sentences/show/8493890), Luiaard)\n- My pa het gister drie vis gevang ([1816631](https://tatoeba.org/en/sentences/show/1816631), wwkudu)\n\n## People\n- Wie is daardie vrou? ([6456543](https://tatoeba.org/en/sentences/show/6456543), Dewald)\n- My ouma praat stadig ([5897623](https://tatoeba.org/en/sentences/show/5897623), CJuser01)\n- Hoeveel kinders het jy? ([8506552](https://tatoeba.org/en/sentences/show/8506552), aucampia)\n- Is jy 'n meisie of 'n seun? ([4308757](https://tatoeba.org/en/sentences/show/4308757), Incursio)\n\n## Eating\n- Sy eet brood ([7986823](https://tatoeba.org/en/sentences/show/7986823), SadeceTurkce)\n- Vleis of vis? ([5532500](https://tatoeba.org/en/sentences/show/5532500), CJuser01)\n- Die rys is heerlik ([12767355](https://tatoeba.org/en/sentences/show/12767355), Tom9358)\n- Voëls lê eiers ([7986629](https://tatoeba.org/en/sentences/show/7986629), SadeceTurkce)\n- Die muis weet tog waar die kaas is ([9136074](https://tatoeba.org/en/sentences/show/9136074), Monde)\n\n## Drinking\n- Water is lewe ([5978174](https://tatoeba.org/en/sentences/show/5978174), anonymous)\n- Koeie gee melk ([5781060](https://tatoeba.org/en/sentences/show/5781060), CJuser01)\n- Twee biere, asseblief! ([5865661](https://tatoeba.org/en/sentences/show/5865661), CJuser01)\n- Drink jy koffie of tee? ([3189716](https://tatoeba.org/en/sentences/show/3189716), rheadaholyc)\n- Daar is 'n bottel wyn op die tafel ([4874672](https://tatoeba.org/en/sentences/show/4874672), zvzuibqx)\n\n## The house\n- Waar is haar huis? ([4873899](https://tatoeba.org/en/sentences/show/4873899), zvzuibqx)\n- Maak die deur toe ([5494396](https://tatoeba.org/en/sentences/show/5494396), CJuser01)\n- Maak asseblief die venster toe ([1783229](https://tatoeba.org/en/sentences/show/1783229), wwkudu)\n- Hierdie stoel is lelik ([5443523](https://tatoeba.org/en/sentences/show/5443523), CJuser01)\n- Die kat slaap naby my bed ([10471900](https://tatoeba.org/en/sentences/show/10471900), koala)\n\n## Animals\n- My buurman se hond blaf ([6171949](https://tatoeba.org/en/sentences/show/6171949), zvzuibqx)\n- Katte vang muise ([4332775](https://tatoeba.org/en/sentences/show/4332775), Superdooperhero)\n- Koeie vreet gras ([5781062](https://tatoeba.org/en/sentences/show/5781062), CJuser01)\n- 'n Voël vlieg ([7986639](https://tatoeba.org/en/sentences/show/7986639), SadeceTurkce)\n- Tom maak altyd 'n olifant van 'n vlieg ([13974633](https://tatoeba.org/en/sentences/show/13974633), Balamax)\n\n## What things are like\n- Die meer is groot ([5945834](https://tatoeba.org/en/sentences/show/5945834), CJuser01)\n- My skoene is te klein ([3514818](https://tatoeba.org/en/sentences/show/3514818), rince)\n- Ek hou van ou boeke ([7986523](https://tatoeba.org/en/sentences/show/7986523), SadeceTurkce)\n- Sy het mooi oë gehad ([13904382](https://tatoeba.org/en/sentences/show/13904382), rul)\n- 'n Ou boom verskaf skadu ([5792222](https://tatoeba.org/en/sentences/show/5792222), CJuser01)\n\n## Colours\n- My perd is swart ([2703250](https://tatoeba.org/en/sentences/show/2703250), catcher)\n- My gunstelling kleur is rooi ([3514852](https://tatoeba.org/en/sentences/show/3514852), rince)\n- Die aarde is die blou planeet ([12897792](https://tatoeba.org/en/sentences/show/12897792), Tom9358)\n- Piesangs is geel ([5862113](https://tatoeba.org/en/sentences/show/5862113), CJuser01)\n- Hierdie peer is groen ([1769339](https://tatoeba.org/en/sentences/show/1769339), wwkudu)\n\n## Numbers 1 to 5\n- Ek het twee katte ([3081354](https://tatoeba.org/en/sentences/show/3081354), anonymous)\n- Ek het drie dogters ([8240871](https://tatoeba.org/en/sentences/show/8240871), Luiaard)\n- Een, drie en vyf is ongelyke getalle ([1775797](https://tatoeba.org/en/sentences/show/1775797), wwkudu)\n- As jy vier van tien aftrek, het jy ses ([1787389](https://tatoeba.org/en/sentences/show/1787389), wwkudu)\n- Hy het vir my vyf euros gegee ([13585304](https://tatoeba.org/en/sentences/show/13585304), Pietpetoors)\n\n## Numbers 6 to 10\n- Een, twee, drie, vier, vyf, ses, sewe, ag, nege, tien ([382291](https://tatoeba.org/en/sentences/show/382291), Dorenda)\n- Ek het teen ses opgestaan ([5507210](https://tatoeba.org/en/sentences/show/5507210), CJuser01)\n- Die winkel maak om elf uur toe ([1781488](https://tatoeba.org/en/sentences/show/1781488), wwkudu)\n- Hy het 'n uur geslaap ([5443534](https://tatoeba.org/en/sentences/show/5443534), CJuser01)\n- Daar is elke tien minute 'n bus ([1609293](https://tatoeba.org/en/sentences/show/1609293), bccwil)\n\n## Places\n- Waar woon jy? ([12499128](https://tatoeba.org/en/sentences/show/12499128), Tom9358)\n- In watter straat? ([5443509](https://tatoeba.org/en/sentences/show/5443509), CJuser01)\n- Ons bly naby aan die skool ([2064500](https://tatoeba.org/en/sentences/show/2064500), wwkudu)\n- Die stad slaap ([5443477](https://tatoeba.org/en/sentences/show/5443477), CJuser01)\n- Dis lekker hier! ([1305170](https://tatoeba.org/en/sentences/show/1305170), anonymous)\n\n## Nature\n- Ons woon in die berge ([13904553](https://tatoeba.org/en/sentences/show/13904553), rul)\n- Daar is eilande in die see ([3663719](https://tatoeba.org/en/sentences/show/3663719), Balamax)\n- Ek swem in die rivier ([2535505](https://tatoeba.org/en/sentences/show/2535505), winterstream)\n- Sy verkoop blomme ([5865666](https://tatoeba.org/en/sentences/show/5865666), CJuser01)\n- Ek is 'n boer ([13902490](https://tatoeba.org/en/sentences/show/13902490), rul)\n\n## What the weather is like\n- Die wind waai ([5997464](https://tatoeba.org/en/sentences/show/5997464), CJuser01)\n- Dit is baie koud ([12773857](https://tatoeba.org/en/sentences/show/12773857), Tom9358)\n- Dit is warm vandag ([1598499](https://tatoeba.org/en/sentences/show/1598499), bccwil)\n- Ek hou van reën ([13370636](https://tatoeba.org/en/sentences/show/13370636), Pietpetoors)\n- Dit sneeu vandag ([1809722](https://tatoeba.org/en/sentences/show/1809722), wwkudu)\n\n## I am hungry\n- Ma, ek is honger ([4332760](https://tatoeba.org/en/sentences/show/4332760), Superdooperhero)\n- Ek is dors ([5875986](https://tatoeba.org/en/sentences/show/5875986), CJuser01)\n- Die katte is bang vir water ([5783225](https://tatoeba.org/en/sentences/show/5783225), siener)\n- Geld groei nie op bome nie ([3514887](https://tatoeba.org/en/sentences/show/3514887), rince)\n- Het jy nog my sleutel? ([5542266](https://tatoeba.org/en/sentences/show/5542266), zvzuibqx)\n\n## Yesterday, today, tomorrow\n- Wat maak jy vandag? ([9153041](https://tatoeba.org/en/sentences/show/9153041), Monde)\n- Ek het gister gekom ([2019902](https://tatoeba.org/en/sentences/show/2019902), wwkudu)\n- Ek bad elke oggend ([5845387](https://tatoeba.org/en/sentences/show/5845387), CJuser01)\n- En nou? ([5491797](https://tatoeba.org/en/sentences/show/5491797), CJuser01)\n- Jy is altyd te laat ([3211115](https://tatoeba.org/en/sentences/show/3211115), siener)\n\n## Sorry, I do not understand\n- Ek verstaan nie ([4632924](https://tatoeba.org/en/sentences/show/4632924), haeri)\n- Maar hoekom? ([5512471](https://tatoeba.org/en/sentences/show/5512471), CJuser01)\n- Ek is jammer! ([5801357](https://tatoeba.org/en/sentences/show/5801357), CJuser01)\n- Ek slaap min ([5478581](https://tatoeba.org/en/sentences/show/5478581), CJuser01)\n- Hy praat nie net Frans nie, hy praat ook Spaans ([1948730](https://tatoeba.org/en/sentences/show/1948730), wwkudu)\n\n## Shopping and asking for help\n- Hoeveel kos dit? ([8506540](https://tatoeba.org/en/sentences/show/8506540), aucampia)\n- Dit was nie duur nie ([2060226](https://tatoeba.org/en/sentences/show/2060226), wwkudu)\n- Ek wil dit nie koop nie ([4871278](https://tatoeba.org/en/sentences/show/4871278), zvzuibqx)\n- Ek benodig hulp! ([5472291](https://tatoeba.org/en/sentences/show/5472291), CJuser01)\n- Bel die hospitaal ([7986653](https://tatoeba.org/en/sentences/show/7986653), SadeceTurkce)\n\n## Monday to Friday\n- Vandag is dit Maandag ([1781302](https://tatoeba.org/en/sentences/show/1781302), wwkudu)\n- Volgende Donderdag is 'n vakansiedag ([1915351](https://tatoeba.org/en/sentences/show/1915351), wwkudu)\n- Gister was dit Vrydag; oormôre is dit Maandag ([5536554](https://tatoeba.org/en/sentences/show/5536554), zvzuibqx)\n- Tom gaan nie vir 'n week terug wees nie ([2784229](https://tatoeba.org/en/sentences/show/2784229), Diablofire)\n\n## Holidays and birthdays\n- Ek gaan volgende Sondag trou ([1916766](https://tatoeba.org/en/sentences/show/1916766), wwkudu)\n- Hy het my verjaarsdag vergeet ([2773801](https://tatoeba.org/en/sentences/show/2773801), catcher)\n- Partytjies is lekker ([5889514](https://tatoeba.org/en/sentences/show/5889514), CJuser01)\n- Heelwat mense het na die partytjie gekom ([1906432](https://tatoeba.org/en/sentences/show/1906432), wwkudu)\n- Dit het meer as 'n jaar gelede gebeur ([4870684](https://tatoeba.org/en/sentences/show/4870684), zvzuibqx)\n\n## Clothes\n- Wie se hemp is dit? ([5681250](https://tatoeba.org/en/sentences/show/5681250), CJuser01)\n- My broek is nat ([5532445](https://tatoeba.org/en/sentences/show/5532445), CJuser01)\n- Mag ek my jas uittrek? ([5845304](https://tatoeba.org/en/sentences/show/5845304), CJuser01)\n- Hoekom dra jy altyd daardie hoed? ([13651486](https://tatoeba.org/en/sentences/show/13651486), lingomaxim)\n- Skoenmaker, hou by jou lees ([5551709](https://tatoeba.org/en/sentences/show/5551709), CJuser01)\n\n## Everyday verbs\n- Ons eet ontbyt ([5891930](https://tatoeba.org/en/sentences/show/5891930), CJuser01)\n- Ek kan nie slaap nie ([10471837](https://tatoeba.org/en/sentences/show/10471837), koala)\n- Vir wie werk jy? ([5507174](https://tatoeba.org/en/sentences/show/5507174), CJuser01)\n- Ek lees baie ([5489293](https://tatoeba.org/en/sentences/show/5489293), CJuser01)\n- Ek skryf 'n brief ([7986616](https://tatoeba.org/en/sentences/show/7986616), SadeceTurkce)\n\n## Can, want, go\n- Kan ek hier sit? ([5551785](https://tatoeba.org/en/sentences/show/5551785), CJuser01)\n- Ek moet gaan ([3514815](https://tatoeba.org/en/sentences/show/3514815), rince)\n- Ek wil nie huis toe gaan nie ([4871289](https://tatoeba.org/en/sentences/show/4871289), zvzuibqx)\n- Kom sy ook saam? ([5507268](https://tatoeba.org/en/sentences/show/5507268), CJuser01)\n- Ek speel ook tennis ([12779935](https://tatoeba.org/en/sentences/show/12779935), Tom9358)\n\n## What has happened\n- Ek het niks gesê nie ([12817956](https://tatoeba.org/en/sentences/show/12817956), Tom9358)\n- Hy het dit ook gesien ([11327590](https://tatoeba.org/en/sentences/show/11327590), SunnyMoon)\n- Ek het hospitaal toe gegaan ([7986648](https://tatoeba.org/en/sentences/show/7986648), SadeceTurkce)\n- Dankie dat julle gekom het ([5237603](https://tatoeba.org/en/sentences/show/5237603), siener)\n- Ek het baie dinge gekoop ([4879863](https://tatoeba.org/en/sentences/show/4879863), zvzuibqx)\n\n## Finding the way\n- My huis is naby die stasie ([1823546](https://tatoeba.org/en/sentences/show/1823546), Aharlekyn)\n- Suid-Afrika is ver weg ([5478624](https://tatoeba.org/en/sentences/show/5478624), CJuser01)\n- Gaan reguit aan in hierdie straat ([5895150](https://tatoeba.org/en/sentences/show/5895150), CJuser01)\n- Hierdie pad is baie lank ([1762229](https://tatoeba.org/en/sentences/show/1762229), wwkudu)\n- Wanneer is hierdie kerk gebou? ([1836429](https://tatoeba.org/en/sentences/show/1836429), wwkudu)\n\n## At the table\n- Ek drink my koffie met suiker ([10471616](https://tatoeba.org/en/sentences/show/10471616), koala)\n- Is daar nog sout oor? ([5494373](https://tatoeba.org/en/sentences/show/5494373), CJuser01)\n- Die appel is op die tafel ([5082297](https://tatoeba.org/en/sentences/show/5082297), zvzuibqx)\n- Die aartappel is 'n lekker groente ([5907176](https://tatoeba.org/en/sentences/show/5907176), CJuser01)\n- Ek kry nie die mes nie ([4879824](https://tatoeba.org/en/sentences/show/4879824), zvzuibqx)\n\n## The body\n- Ek dink met my kop ([2205131](https://tatoeba.org/en/sentences/show/2205131), winterstream)\n- Ek het twee oë ([13165740](https://tatoeba.org/en/sentences/show/13165740), Tom9358)\n- My mond was droog ([3189698](https://tatoeba.org/en/sentences/show/3189698), rheadaholyc)\n- Tom het iets in sy hand ([4875643](https://tatoeba.org/en/sentences/show/4875643), zvzuibqx)\n- Was jou voete ([5577419](https://tatoeba.org/en/sentences/show/5577419), CJuser01)\n\n## The seasons and the sky\n- Ek sien die son en die maan ([11346004](https://tatoeba.org/en/sentences/show/11346004), SunnyMoon)\n- Dis binnekort lente ([5458722](https://tatoeba.org/en/sentences/show/5458722), CJuser01)\n- Dis weer herfs ([5781045](https://tatoeba.org/en/sentences/show/5781045), CJuser01)\n- Dit is koud daar, selfs in die somer ([3445700](https://tatoeba.org/en/sentences/show/3445700), siener)\n- Ons gaan hierdie winter min sneeu hê ([2364224](https://tatoeba.org/en/sentences/show/2364224), siener)\n"}

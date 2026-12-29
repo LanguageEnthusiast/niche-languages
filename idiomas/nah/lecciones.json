@@ -1,0 +1,331 @@
+{"niveles":[
+["A0","Primeras palabras","Saludar, decir quién eres, contar, comer, hablar y la casa.",[0,1,2,3,4,5,6,7,8]],
+["A1","Flor y canto","El trabajo, el cielo, los colores, México-Tenochtitlan, los animales y los versos de Nezahualcóyotl.",[9,10,11,12,13,14,15,16,17]]],
+
+"lecciones":[
+{"n":"Niltze",
+"w":[
+["niltze","níltse","hola","",""],
+["quemah","kémaj","sí","",""],
+["ahmo","ájmo","no","",""],
+["nicniuh","níkniu","amigo mío","",""],
+["tlazohcamati","tlasojkamáti","gracias","",""],
+["ma cualli tonalli","ma kuáli tonáli","que sea buen día","",""]],
+"f":[
+["quen","ken","cómo","",""],
+["tica","tíka","estás","",""]],
+"p":[
+["¡Niltze, nicniuh!","níltse níkniu","¡Hola, amigo mío!",[]],
+["¿Quen tica?","ken tíka","¿Cómo estás?",[]],
+["¡Ma cualli tonalli!","ma kuáli tonáli","¡Que sea buen día!",[]]],
+"g":["La lengua de los mexicas","El náhuatl lo habla hoy cerca de millón y medio de personas en México, en muchas variedades. Este curso es del clásico, el del siglo XVI, el de los códices y los poemas; el de hoy se parece, pero cambia de un pueblo a otro. La tl final es un solo sonido, y la fuerza va en la penúltima sílaba.",[]]},
+
+{"n":"Notoca",
+"w":[
+["notoca","notóka","mi nombre es","",""],
+["motoca","motóka","tu nombre es","",""],
+["nehuatl","néhuatl","yo","",""],
+["tehuatl","téhuatl","tú","",""],
+["yehuatl","yéhuatl","él/ella","",""],
+["tocaitl","tokáitl","nombre","",""]],
+"f":[
+["Paulo","páulo","Pablo","",""],
+["Maria","maría","María","",""],
+["Teresa","terésa","Teresa","",""]],
+"p":[
+["¿Quen motoca?","ken motóka","¿Cómo es tu nombre?",[]],
+["Notoca Paulo.","notóka páulo","Mi nombre es Pablo.",[]],
+["Ahmo notoca Maria. Notoca Teresa.","ájmo notóka maría notóka terésa","Mi nombre no es María. Mi nombre es Teresa.",[]]],
+"g":["Mi y tu, delante","No- es mi, mo- es tu e i- es su: notoca, motoca, itoca. Al poner el dueño, la palabra pierde la cola: tocaitl, nombre, se queda en -toca.",[0,1]]},
+
+{"n":"Nitlacatl",
+"w":[
+["tlacatl","tlákatl","persona","",""],
+["cihuatl","síhuatl","mujer","",""],
+["pilli","píli","niño/noble","",""],
+["nitlacatl","nitlákatl","soy una persona","",""],
+["nicihuatl","nisíhuatl","soy una mujer","",""],
+["nimexihcatl","nimeshíjkatl","soy mexica","",""]],
+"f":[
+["nicnotl","níknotl","soy huérfano","",""]],
+"p":[
+["Nitlacatl.","nitlákatl","Soy una persona.",[]],
+["Nicihuatl.","nisíhuatl","Soy una mujer.",[]],
+["Nimexihcatl.","nimeshíjkatl","Soy mexica.",[]],
+["Nicnotl.","níknotl","Soy huérfano.",[]]],
+"g":["Una palabra, una frase","No hay verbo ser: se pega ni-, yo, delante del nombre y ya está. Cihuatl, mujer; nicihuatl, soy una mujer. Los que hoy llamamos aztecas se llamaban a sí mismos mexicas.",[0,1,2]]},
+
+{"n":"Itzcuintli",
+"w":[
+["inin","ínin","este/esto","",""],
+["in","in","el/la","",""],
+["itzcuintli","itskuíntli","perro","",""],
+["chichi","chíchi","perro (otra palabra)","",""],
+["miztli","místli","puma","",""],
+["tochtli","tóchtli","conejo","",""]],
+"f":[
+["huei","huéi","grande","",""],
+["cahtli","kájtli","cuál","",""],
+["moitzcuin","moítskuin","tu perro","",""],
+["maneloa","manelóa","nada (de nadar)","",""]],
+"p":[
+["Inin itzcuintli.","ínin itskuíntli","Esto es un perro.",[]],
+["Inin itzcuintli huei.","ínin itskuíntli huéi","Este perro es grande.",[]],
+["¿Cahtli moitzcuin?","kájtli moítskuin","¿Cuál es tu perro?",[]],
+["¿Maneloa in chichi?","manelóa in chíchi","¿Nada el perro?",[]]],
+"g":["El perro sin pelo","El xoloitzcuintli es el perro sin pelo mexicano. Se creía que guiaba a los muertos para cruzar el río del otro mundo. De tochtli no hemos tomado nada, pero de coyotl, ocelotl y chapolin, sí.",[1,2]]},
+
+{"n":"Ce, ome, yei",
+"w":[
+["ce","se","uno","",""],
+["ome","óme","dos","",""],
+["yei","yéi","tres","",""],
+["nahui","náhui","cuatro","",""],
+["macuilli","makuíli","cinco","",""],
+["cempohualli","sempohuáli","veinte","",""]],
+"f":[
+["nicpia","nikpía","tengo","",""],
+["mizton","míston","gatos","",""],
+["Tom","tom","Tom","",""],
+["quipia","kipía","tiene","",""],
+["ipilhuan","ipílhuan","sus hijos","",""]],
+"p":[
+["Nicpia ome mizton.","nikpía óme míston","Tengo dos gatos.",[]],
+["Tom quipia yei ipilhuan.","tom kipía yéi ipílhuan","Tom tiene sus tres hijos.",[]]],
+"g":["De veinte en veinte","Contaban por veintenas: cempohualli es «una cuenta». Con el 400, tzontli, «cabellera», y el 8000, xiquipilli, «costal», llegaban muy lejos. El gato lo trajeron los españoles, y lo llamaron «pumita».",[0,1]]},
+
+{"n":"Tlacualli",
+"w":[
+["tlacualli","tlakuáli","comida","",""],
+["nacatl","nákatl","carne","",""],
+["tlaxcalli","tlashkáli","tortilla","",""],
+["atl","atl","agua","",""],
+["xocolatl","shokólatl","chocolate","",""],
+["quicua","kíkua","come","",""]],
+"f":[
+["ca","ka","es que","",""]],
+"p":[
+["In pilli quicua nacatl.","in píli kíkua nákatl","El niño come carne.",[]],
+["Quicua nacatl in pilli.","kíkua nákatl in píli","Come carne el niño.",[]],
+["Ca nacatl in quicua in pilli.","ka nákatl in kíkua in píli","Es carne lo que come el niño.",[]]],
+"g":["El orden cuenta otra cosa","Las palabras se mueven según lo que se quiera destacar. Lo normal es empezar por el verbo. Son nahuas chocolate, tomate, aguacate, cacao, cacahuete, chile, chicle, tiza, petaca y hule.",[0,1,2]]},
+
+{"n":"Nimayana",
+"w":[
+["nimayana","nimayána","tengo hambre","",""],
+["timayana","timayána","tienes hambre","",""],
+["chilli","chíli","chile","",""],
+["etl","etl","frijol","",""],
+["tomatl","tómatl","tomate","",""],
+["ahuacatl","ahuákatl","aguacate","",""]],
+"f":[
+["aoc","áok","ya no","",""],
+["xitlacua","shitlákua","come (tú)","",""]],
+"p":[
+["¿Timayana?","timayána","¿Tienes hambre?",[]],
+["¡Nimayana!","nimayána","¡Tengo hambre!",[]],
+["Aoc nimayana.","áok nimayána","Ya no tengo hambre.",[]],
+["¡Ma xitlacua cualli!","ma shitlákua kuáli","¡Que comas bien!",[]]],
+"g":["Yo, tú, y una orden","Ni- es yo, ti- es tú, y xi- sirve para mandar: xitlacua, come. Ma delante lo hace amable: que comas bien. La x suena sh, como en el castellano de entonces; por eso México se escribe con x.",[0,1,3]]},
+
+{"n":"Nahuatlahtolli",
+"w":[
+["nahuatl","náhuatl","náhuatl/que suena claro","",""],
+["tlahtolli","tlajtóli","palabra/lengua","",""],
+["titlahtoa","titlajtóa","hablas","",""],
+["nicmati","nikmáti","lo sé","",""],
+["niccaqui","nikkáki","lo entiendo/lo oigo","",""],
+["amatl","ámatl","papel","",""]],
+"f":[
+["iciuhca","isíuka","rápido","",""],
+["occepa","oksépa","otra vez","",""],
+["xitlahto","shitlájto","habla (tú)","",""],
+["yolic","yólik","despacio","",""]],
+"p":[
+["Tehuatl titlahtoa iciuhca.","téhuatl titlajtóa isíuka","Tú hablas rápido.",[]],
+["Ahmo niccaqui.","ájmo nikkáki","No lo entiendo.",[]],
+["Ma occepa xitlahto.","ma oksépa shitlájto","Que hables otra vez.",[]],
+["Yolic xitlahto.","yólik shitlájto","Habla despacio.",[]]],
+"g":["Lo que suena bien","Nahuatl quiere decir «sonoro, claro». Nic- es «yo a ello»: nicmati, yo lo sé. Los libros mexicas, pintados en papel de corteza, amatl, se quemaron casi todos; los frailes y sus alumnos nahuas escribieron luego miles de páginas con letras latinas.",[1,3]]},
+
+{"n":"Calli",
+"w":[
+["calli","káli","casa","",""],
+["nochan","nóchan","mi casa","",""],
+["altepetl","altépetl","pueblo/ciudad","",""],
+["tepetl","tépetl","monte","",""],
+["ohtli","ójtli","camino","",""],
+["petlatl","pétlatl","estera","",""]],
+"f":[
+["ompa","ómpa","allá","",""],
+["ipan","ípan","en/sobre","",""],
+["huitz","huits","viene","",""]],
+"p":[
+["Ompa nochan.","ómpa nóchan","Allá está mi casa.",[]],
+["Inin in ipan huitz ohtli.","ínin in ípan huits ójtli","Esto es por donde viene el camino.",[]]],
+"g":["Agua y monte","Altepetl, ciudad, es atl y tepetl juntos: agua y monte, lo que hace falta para vivir. El glifo de cada ciudad era un cerro con algo encima: Coatepec, el de la serpiente; Chapultepec, el del saltamontes.",[1]]},
+
+{"n":"Tequitl",
+"w":[
+["tequitl","tékitl","trabajo","",""],
+["nitequiti","nitekíti","trabajo (yo)","",""],
+["titequiti","titekíti","trabajas","",""],
+["campa","kámpa","dónde","",""],
+["tlalli","tláli","tierra","",""],
+["milli","míli","campo de maíz","",""]],
+"f":[
+["chicahuac","chikáhuak","fuerte","",""],
+["nitequitiz","nitekítis","trabajaré","",""],
+["tlen","tlen","qué","",""],
+["tlapalli","tlapáli","color","",""]],
+"p":[
+["¿Campa titequiti?","kámpa titekíti","¿Dónde trabajas?",[]],
+["¡Chicahuac nitequitiz!","chikáhuak nitekítis","¡Trabajaré fuerte!",[]],
+["¿Tlen tlapalli tlalli?","tlen tlapáli tláli","¿Qué color tiene la tierra?",[]]],
+"g":["La milpa y la chinampa","El futuro se hace con -z: nitequiti, trabajo; nitequitiz, trabajaré. Milpa es «en el campo». En los lagos cultivaban chinampas, huertos de cieno y raíces ganados al agua; en Xochimilco quedan algunas.",[0,1]]},
+
+{"n":"Ilhuicatl",
+"w":[
+["tonatiuh","tonátiu","sol","",""],
+["metztli","métstli","luna/mes","",""],
+["citlalin","sitlálin","estrella","",""],
+["ilhuicatl","ilhuíkatl","cielo","",""],
+["ehecatl","ejékatl","viento","",""],
+["quiahuitl","kiáhuitl","lluvia","",""]],
+"f":[
+["calaqui","kaláki","entra","",""],
+["huel","huel","mucho","",""],
+["ehecac","ejékak","sopló el viento","",""],
+["axcan","áshkan","ahora/hoy","",""],
+["cenca","sénka","muy","",""],
+["tona","tóna","hace sol","",""]],
+"p":[
+["Calaqui tonatiuh.","kaláki tonátiu","Entra el sol (se pone).",[]],
+["Huel chicahuac ehecac.","huel chikáhuak ejékak","Sopló mucho y fuerte el viento.",[]],
+["Axcan cenca tona.","áshkan sénka tóna","Hoy hace mucho sol.",[]]],
+"g":["El quinto sol","Decían que antes hubo cuatro soles, acabados por jaguares, viento, lluvia de fuego y agua. El nuestro es el quinto, Nahui Ollin, y se acabará con terremotos. Para que saliera, un dios pobre y enfermo se echó a la hoguera.",[0,2]]},
+
+{"n":"Tlapalli",
+"w":[
+["iztac","ístak","blanco","",""],
+["tliltic","tlíltik","negro","",""],
+["chichiltic","chichíltik","rojo","",""],
+["coztic","kóstik","amarillo","",""],
+["xoxoctic","shoshóktik","verde","",""],
+["texohtic","teshójtik","azul","",""]],
+"f":[
+["cualneci","kualnési","es bonita","",""],
+["cuix","kuish","¿acaso?","",""],
+["anhuitzeh","anhuítsej","venís","",""]],
+"p":[
+["Cenca cualneci inin cihuatl.","sénka kualnési ínin síhuatl","Es muy bonita esta mujer.",[]],
+["¿Cuix anhuitzeh?","kuish anhuítsej","¿Acaso venís?",[]]],
+"g":["La tinta negra y la roja","In tlilli in tlapalli, «lo negro, lo rojo», es la escritura y el saber. Al náhuatl le gusta decir una cosa con dos: in xochitl in cuicatl, flor y canto, es la poesía; in atl in tepetl, agua y monte, la ciudad.",[0]]},
+
+{"n":"In xochitl in cuicatl",
+"w":[
+["xochitl","shóchitl","flor","",""],
+["cuicatl","kuíkatl","canto","",""],
+["noyollo","noyólo","mi corazón","",""],
+["tlalticpac","tlaltíkpak","en la tierra","",""],
+["quetzalli","ketsáli","pluma verde/quetzal","",""],
+["chalchihuitl","chalchíhuitl","jade","",""]],
+"f":[
+["niquitta","nikítta","veo","",""],
+["maca","máka","que no","",""],
+["cuetlahuia","kuetlahuía","se marchite","",""],
+["yehhuatzin","yejhuátsin","él (con respeto)","",""]],
+"p":[
+["Xochitl in tlalticpac.","shóchitl in tlaltíkpak","Hay una flor en la tierra.",[]],
+["Yehhuatzin noyollo.","yejhuátsin noyólo","Él es mi corazón.",[]],
+["Niccaqui in cuicatl, niquitta in xochitl.","nikkáki in kuíkatl nikítta in shóchitl","Oigo el canto, veo la flor.",[]],
+["¡Maca in cuetlahuia in tlalticpac!","máka in kuetlahuía in tlaltíkpak","¡Que no se marchite en la tierra!",[]]],
+"g":["Flor y canto","Las dos últimas son de un poema atribuido a Nezahualcóyotl, rey de Texcoco, que murió en 1472. Lo tienes entero en «Poemas». Se cantaban con el huehuetl, tambor de pie, y el teponaztli, un tronco hueco.",[2,3]]},
+
+{"n":"Tonacayo",
+"w":[
+["cuaitl","kuáitl","cabeza","",""],
+["ixtli","íshtli","cara/ojo","",""],
+["camatl","kámatl","boca","",""],
+["maitl","máitl","mano","",""],
+["icxitl","íkshitl","pie","",""],
+["yollotl","yólotl","corazón","",""]],
+"f":[
+["cocoa","kokóa","duele","",""],
+["mitzcocohua","mitskokóhua","te duele","",""],
+["motozqui","motóski","tu garganta","",""]],
+"p":[
+["Ahmo cocoa.","ájmo kokóa","No duele.",[]],
+["¿Mitzcocohua motozqui?","mitskokóhua motóski","¿Te duele la garganta?",[]]],
+"g":["Cara y corazón","In ixtli in yollotl, «la cara, el corazón», es la persona entera. El maestro era el que hacía que los demás tuvieran cara. Los médicos nahuas conocían cientos de plantas; las apuntó en 1552 Martín de la Cruz.",[1]]},
+
+{"n":"Notahtzin, nonantzin",
+"w":[
+["nonantzin","nonántsin","mi madre","",""],
+["notahtzin","notájtsin","mi padre","",""],
+["conetl","kónetl","hijo (de ella)","",""],
+["icniuhtli","ikníutli","amigo","",""],
+["ichpochtli","ichpóchtli","muchacha","",""],
+["telpochtli","telpóchtli","muchacho","",""]],
+"f":[
+["ica","íka","con","",""],
+["nocihuatl","nosíhuatl","mi mujer","",""]],
+"p":[
+["Notahtzin ica nonantzin.","notájtsin íka nonántsin","Mi padre con mi madre.",[]],
+["Nocihuatl.","nosíhuatl","Mi mujer.",[]]],
+"g":["-tzin, con respeto y cariño","-tzin sirve para las dos cosas: nonantzin, mi madrecita, mi señora madre. Por eso el español de México está lleno de «madrecita» y «ahorita». Malintzin, doña Marina, llevaba el mismo -tzin.",[0]]},
+
+{"n":"Mexihco",
+"w":[
+["Mexihco","meshíjko","México","",""],
+["Tenochtitlan","tenochtítlan","Tenochtitlan","",""],
+["tlahtoani","tlajtoáni","rey (el que habla)","",""],
+["teocalli","teokáli","templo","",""],
+["cuauhtli","kuáutli","águila","",""],
+["nochtli","nóchtli","tuna (higo chumbo)","",""]],
+"f":[
+["cateh","kátej","están","",""],
+["cihuah","síhuaj","mujeres","",""],
+["mochantzinco","mochantsínko","en tu casa (con respeto)","",""],
+["toltzallan","toltsálan","entre tules","",""],
+["acatzallan","akatsálan","entre cañas","",""]],
+"p":[
+["Ipan Mexihco cateh in cihuah.","ípan meshíjko kátej in síhuaj","Las mujeres están en México.",[]],
+["Mochantzinco in toltzallan, in acatzallan.","mochantsínko in toltsálan in akatsálan","En tu casa, entre tules, entre cañas.",[]]],
+"g":["Entre tules, entre cañas","Así llamaban a Tenochtitlan, la ciudad en medio del lago, fundada donde un águila se posó en un nopal. Es lo que sale en la bandera de México. Tlahtoani, rey, es «el que habla».",[1]]},
+
+{"n":"Yolcameh",
+"w":[
+["axolotl","ashólotl","ajolote","",""],
+["coyotl","kóyotl","coyote","",""],
+["ocelotl","osélotl","jaguar","",""],
+["tototl","tótotl","pájaro","",""],
+["michin","míchin","pez","",""],
+["cuetzpalin","kuetspálin","lagarto","",""]],
+"f":[
+["nochi","nóchi","todo","",""],
+["hueli","huéli","puede","",""],
+["atetlaza","atetlása","poner huevos","",""],
+["ceppa","séppa","una vez","",""],
+["otiquittac","otikíttak","has visto","",""]],
+"p":[
+["¿Cuix ceppa otiquittac ce axolotl?","kuish séppa otikíttak se ashólotl","¿Acaso has visto una vez un ajolote?",[]],
+["Nochi cuetzpalin hueli atetlaza.","nóchi kuetspálin huéli atetlása","Todo lagarto puede poner huevos.",[]]],
+"g":["El dios que se escondió en el agua","Cuentan que Xólotl no quiso morir y huyó: se volvió maíz, maguey y, por fin, axolotl, donde lo atraparon. El ajolote vuelve a hacer crecer una pata cortada, y en libertad solo queda en Xochimilco.",[0]]},
+
+{"n":"Zan achica ye nican",
+"w":[
+["nochipa","nochípa","siempre","",""],
+["achica","achíka","un momento","",""],
+["nican","níkan","aquí","",""],
+["nemiliztli","nemilístli","vida","",""],
+["miquiztli","mikístli","muerte","",""],
+["tlamatini","tlamatíni","sabio","",""]],
+"f":[
+["an","an","no (en los cantos)","",""],
+["zan","san","solo","",""],
+["ye","ye","ya","",""]],
+"p":[
+["An nochipa tlalticpac:","an nochípa tlaltíkpak","No para siempre en la tierra:",[]],
+["zan achica ye nican.","san achíka ye níkan","solo un momento ya aquí.",[]]],
+"g":["Has llegado al final","Son los versos más famosos de Nezahualcóyotl. «Aunque sea de jade se quiebra, aunque sea de oro se rompe, aunque sea pluma de quetzal se desgarra», sigue. Ya puedes leerlo entero. ¡Tlazohcamati!",[0,1]]}]}

@@ -1,0 +1,608 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, presentarte, hablar de tu familia, de tu casa y del tiempo, y entender frases cortas de fábulas y de himnos.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","De Kurukshetra al yoga","Batallas, dioses, ropa, verbos y mar, y leer versos célebres de la Bhagavad Gita y de las Upanishads.",[22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Saludar",
+"w":[
+["नमस्ते","namaste","hola/adiós","na ma s tee","Palabra por palabra, «reverencia a ti». Se dice juntando las palmas.","namástee"],
+["स्वागतम्","svāgatam","bienvenido/bienvenida","s vaa ga ta m","De su, bien, y āgatam, venido: lo mismo que en español.","sváagatam"],
+["आम्","ām","sí","aa m","","aam"],
+["न","na","no","na","Va delante de lo que se niega.","na"],
+["साधु","sādhu","bien/muy bien","saa dʰu","Lo decía el público cuando algo le gustaba.","sáadʰu"],
+["क्षमस्व","kṣamasva","perdona/perdóname","k sha ma s va","","kshamásva"]],
+"f":[
+["एवं","evaṃ","así","","","éevam"],
+["भवतु","bhavatu","sea","","","bʰávatu"],
+["स्वस्ति","svasti","bienestar","","","svásti"],
+["अस्तु","astu","que haya","","","ástu"]],
+"p":[
+["एवं भवतु","evaṃ bhavatu","Así sea",[],"éevam bʰávatu"],
+["स्वस्ति अस्तु","svasti astu","Que haya bienestar",[],"svásti ástu"]],
+"g":["Cómo están las lecciones","El texto va en devanagari, el alfabeto que cuelga de una raya. Debajo tienes la transliteración de los estudiosos y, en «Se lee», cómo suena: sh es la del inglés show; dj, la y con fuerza; una ʰ pequeña es un soplo detrás de la letra, y una vocal doble es larga. Si no conoces las letras, empieza por el alfabeto. El lema de la India, «solo la verdad vence», también es sánscrito.",[]]},
+
+{"n":"Preguntas",
+"w":[
+["किम्","kim","qué","ki m","","kim"],
+["कः","kaḥ","quién","kah","En femenino, का (kā).","kah"],
+["कुत्र","kutra","dónde/adónde","ku t ra","","kútra"],
+["कुतः","kutaḥ","de dónde","ku tah","También por qué.","kútah"],
+["कथम्","katham","cómo","ka tʰa m","","kátʰam"],
+["कदा","kadā","cuándo","ka daa","","kádaa"]],
+"f":[
+["सः","saḥ","él","","","sah"],
+["त्वं","tvaṃ","tú (ante consonante)","","","tvam"],
+["यासि","yāsi","vas","","","yáasi"],
+["किं","kiṃ","qué (ante consonante)","","","kim"],
+["वदसि","vadasi","dices","","","vádasi"]],
+"p":[
+["सः कः","saḥ kaḥ","¿Quién es él?",["कः सः"],"sah kah"],
+["त्वं कुत्र यासि","tvaṃ kutra yāsi","¿Adónde vas?",["कुत्र त्वं यासि"],"tvam kútra yáasi"],
+["त्वं किं वदसि","tvaṃ kiṃ vadasi","¿Qué dices?",["किं त्वं वदसि"],"tvam kim vádasi"]],
+"g":["Preguntar","Casi todas las preguntas empiezan por k-. Los textos antiguos no llevan interrogación: solo una raya vertical, ।, que hace de punto, y dos, ॥, al acabar la estrofa. El verbo ser se puede callar: «él quién», quién es él.",[0,1]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["अहम्","aham","yo","a ha m","","áham"],
+["त्वम्","tvam","tú","t va m","","tvam"],
+["सः","saḥ","él","sah","También «ese».","sah"],
+["सा","sā","ella","saa","También «esa».","saa"],
+["वयम्","vayam","nosotros/nosotras","va ya m","","váyam"],
+["यूयम्","yūyam","vosotros/vosotras","yuu ya m","","yúuyam"]],
+"f":[
+["तत्","tat","eso","","","tat"],
+["असि","asi","eres","","","ási"],
+["अहं","ahaṃ","yo (ante consonante)","","","áham"],
+["च","ca","y","","","cha"],
+["बालः","bālaḥ","niño","","","báalah"],
+["अस्मि","asmi","soy","","","ásmi"]],
+"p":[
+["तत् त्वम् असि","tat tvam asi","Eso eres tú",["त्वम् तत् असि"],"tat tvam ási"],
+["त्वम् अहं च","tvam ahaṃ ca","Tú y yo",[],"tvam áham cha"],
+["न बालः अस्मि","na bālaḥ asmi","No soy un niño",["बालः न अस्मि"],"na báalah ásmi"]],
+"g":["Soy, eres, es","El verbo ser se parece al nuestro: अस्मि (asmi), soy; असि (asi), eres; अस्ति (asti), es; स्मः (smaḥ), somos; स्थ (stha), sois; सन्ति (santi), son. No es casualidad: el sánscrito y el español vienen de la misma lengua antigua. «Eso eres tú» es una de las frases más célebres de las Upanishads: cada uno es lo mismo que el todo.",[0,2]]},
+
+{"n":"Cómo te sientes",
+"w":[
+["सुखी","sukhī","feliz","su kʰii","","súkʰii"],
+["दुःखी","duḥkhī","triste/desgraciado","duh kʰii","","dúhkʰii"],
+["स्वस्थः","svasthaḥ","sano","s va s tʰah","Palabra por palabra, «que está en sí».","svástʰah"],
+["क्षुधितः","kṣudhitaḥ","hambriento","k shu dʰi tah","","kshúdʰitah"],
+["श्रान्तः","śrāntaḥ","cansado","sh raa n tah","","shráantah"],
+["बलवान्","balavān","fuerte","ba la vaa n","De बलम् (balam), fuerza.","bálavaan"]],
+"f":[
+["यस्य","yasya","de quien","","","yásya"],
+["बुद्धिः","buddhiḥ","inteligencia","","","búddʰih"],
+["स","sa","ese/él","","","sa"],
+["सुखिनो","sukhino","felices","","","súkʰinoo"],
+["भूता","bhūtā","fuimos","","","bʰúutaa"]],
+"p":[
+["यस्य बुद्धिः स बलवान्","yasya buddhiḥ sa balavān","De quien es la inteligencia, ese es fuerte",[],"yásya búddʰih sa bálavaan"],
+["सुखिनो भूता वयम्","sukhino bhūtā vayam","Fuimos felices",[],"súkʰinoo bʰúutaa váyam"]],
+"g":["Tener se dice al revés","No hay un verbo tener. Se dice «de mí hay»: मे वेदना वर्तते (me vedanā vartate), de mí hay dolor, me duele. यस्य (yasya), «de quien», sirve para lo mismo.",[0]]},
+
+{"n":"Nombre y lengua",
+"w":[
+["नाम","nāma","nombre","naa ma","Es la misma palabra que el latín nomen y el español nombre.","náama"],
+["भाषा","bhāṣā","idioma/lengua/habla","bʰaa shaa","","bʰáashaa"],
+["संस्कृतम्","saṃskṛtam","sánscrito","sam s kri ta m","Quiere decir «bien hecho», pulido.","sámskritam"],
+["वाक्यम्","vākyam","frase/palabras","vaa k ya m","","váakyam"],
+["मित्रम्","mitram","amigo","mi t ra m","","mítram"],
+["वदति","vadati","dice/habla","va da ti","Yo digo, वदामि (vadāmi).","vádati"]],
+"f":[
+["मम","mama","de mí/mi","","","máma"],
+["रामः","rāmaḥ","Rama","","","ráamah"],
+["ते","te","de ti/tu","","","tee"]],
+"p":[
+["मम नाम रामः","mama nāma rāmaḥ","Mi nombre es Rama",["रामः मम नाम"],"máma náama ráamah"],
+["किं ते नाम","kiṃ te nāma","¿Qué nombre es el tuyo?",["ते नाम किम्"],"kim tee náama"]],
+"g":["Uno, dos y muchos","Además de singular y plural hay un número para dos cosas, el dual: बालः (bālaḥ), un niño; बालौ (bālau), dos niños; बालाः (bālāḥ), varios niños. No hay artículos: मित्रम् (mitram) es amigo, un amigo y el amigo.",[]]},
+
+{"n":"La familia",
+"w":[
+["माता","mātā","madre","maa taa","","máataa"],
+["पिता","pitā","padre","pi taa","","pítaa"],
+["भ्राता","bhrātā","hermano","bʰ raa taa","De la misma familia que el inglés brother.","bʰráataa"],
+["स्वसा","svasā","hermana","s va saa","","svásaa"],
+["पुत्रः","putraḥ","hijo","pu t rah","","pútrah"],
+["दुहिता","duhitā","hija","du hi taa","De la misma familia que el inglés daughter.","dúhitaa"]],
+"f":[
+["मातृदेवो","mātṛdevo","que tiene a su madre por dios","","","maatridéevoo"],
+["भव","bhava","sé","","","bʰáva"],
+["पितृदेवो","pitṛdevo","que tiene a su padre por dios","","","pitridéevoo"],
+["मधु","madhu","miel/dulce","","","mádʰu"],
+["द्यौर्","dyaur","el cielo","","","dyaur"],
+["नः","naḥ","nuestro/para nosotros","","","nah"]],
+"p":[
+["मातृदेवो भव पितृदेवो भव","mātṛdevo bhava pitṛdevo bhava","Sé quien tiene a su madre por dios, sé quien tiene a su padre por dios",[],"maatridéevoo bʰáva pitridéevoo bʰáva"],
+["मधु द्यौर् अस्तु नः पिता","madhu dyaur astu naḥ pitā","Que haya miel para nosotros, cielo padre",[],"mádʰu dyaur ástu nah pítaa"]],
+"g":["Primos lejanos","माता (mātā), पिता (pitā), भ्राता (bhrātā): madre, padre y, en latín, frater. A finales del siglo XVIII, parecidos como estos llevaron a los europeos a descubrir que casi todas las lenguas de Europa y muchas de la India y de Irán vienen de una sola: la familia indoeuropea.",[1]]},
+
+{"n":"Personas",
+"w":[
+["मनुष्यः","manuṣyaḥ","persona/ser humano","ma nu sh yah","De Manu, el primer hombre.","manúshyah"],
+["पुरुषः","puruṣaḥ","hombre","pu ru shah","También el espíritu.","púrushah"],
+["स्त्री","strī","mujer","s t rii","","strii"],
+["बालः","bālaḥ","niño","baa lah","Niña, बाला (bālā).","báalah"],
+["राजा","rājā","rey","raa djaa","De ahí el rajá. En latín, rex.","ráadjaa"],
+["गुरुः","guruḥ","maestro","gu ruh","También «pesado», por su importancia.","gúruh"]],
+"f":[
+["तव","tava","tus/tu","","","táva"],
+["गुरवः","guravaḥ","maestros","","","gúravah"],
+["के","ke","quiénes","","","kee"],
+["वीरो","vīro","héroe (ante consonante sonora)","","","víiroo"],
+["ऽभवत्","'bhavat","se convirtió en","","","bʰávat"]],
+"p":[
+["तव गुरवः के","tava guravaḥ ke","¿Quiénes son tus maestros?",["के तव गुरवः"],"táva gúravah kee"],
+["स वीरो ऽभवत्","sa vīro 'bhavat","Se convirtió en un héroe",[],"sa víiroo bʰávat"]],
+"g":["El soplo del final","La ḥ final es un soplo, una h suave que en la recitación repite un poco la vocal: रामः (rāmaḥ) suena casi «ráamaha». Delante de otras palabras cambia: aḥ se vuelve o ante muchas letras, y por eso वीरः (vīraḥ) aparece como वीरो (vīro).",[1]]},
+
+{"n":"Comer",
+"w":[
+["अन्नम्","annam","comida/arroz cocido","a n na m","","ánnam"],
+["फलम्","phalam","fruta/fruto","pʰa la m","También el fruto de los actos.","pʰálam"],
+["घृतम्","ghṛtam","mantequilla clarificada","gʰri ta m","El ghi. También se echaba al fuego sagrado.","gʰrítam"],
+["मधु","madhu","miel","ma dʰu","De la misma familia que el inglés mead, hidromiel.","mádʰu"],
+["लवणम्","lavaṇam","sal","la va na m","","lávanam"],
+["मांसम्","māṃsam","carne","maam sa m","","máamsam"]],
+"f":[
+["इदं","idaṃ","esto/esta","","","ídam"],
+["फलं","phalaṃ","fruta (ante consonante)","","","pʰálam"],
+["मदीयम्","madīyam","mía","","","madíiyam"],
+["अन्नदानं","annadānaṃ","dar comida","","","annadáanam"],
+["परं","paraṃ","lo mejor","","","páram"],
+["दानम्","dānam","regalo","","","dáanam"]],
+"p":[
+["इदं फलं मदीयम्","idaṃ phalaṃ madīyam","Esta fruta es mía",["मदीयम् इदं फलम्"],"ídam pʰálam madíiyam"],
+["अन्नदानं परं दानम्","annadānaṃ paraṃ dānam","Dar comida es el mejor regalo",["परं दानम् अन्नदानम्"],"annadáanam páram dáanam"]],
+"g":["Tres géneros","Hay masculino, femenino y neutro. Los neutros suelen acabar en -am, como फलम् (phalam), y sus plurales en -āni: फलानि (phalāni), frutas; रत्नानि (ratnāni), joyas. Es el mismo -um y -a del latín.",[0]]},
+
+{"n":"Beber",
+"w":[
+["जलम्","jalam","agua","dja la m","","djálam"],
+["क्षीरम्","kṣīram","leche","k shii ra m","","kshíiram"],
+["सोमः","somaḥ","soma","soo mah","La bebida sagrada de los Vedas. Nadie sabe con seguridad de qué planta se hacía.","sóomah"],
+["पात्रम्","pātram","vaso/recipiente","paa t ra m","","páatram"],
+["तृष्णा","tṛṣṇā","sed/ansia","tri sh naa","También el ansia que hace sufrir, en el budismo.","tríshnaa"],
+["पिबति","pibati","bebe","pi ba ti","Es pariente de beber.","píbati"]],
+"f":[
+["वस्त्रपूतं","vastrapūtaṃ","colada con un paño","","","vastrapúutam"],
+["जलं","jalaṃ","agua (ante consonante)","","","djálam"],
+["पिबेत्","pibet","que beba","","","píbeet"],
+["अपाम","apāma","hemos bebido","","","apáama"],
+["सोमम्","somam","soma (complemento directo)","","","sóomam"]],
+"p":[
+["वस्त्रपूतं जलं पिबेत्","vastrapūtaṃ jalaṃ pibet","Que beba el agua colada con un paño",["जलं वस्त्रपूतं पिबेत्"],"vastrapúutam djálam píbeet"],
+["अपाम सोमम्","apāma somam","Hemos bebido el soma",[],"apáama sóomam"]],
+"g":["El cisne que separa la leche","Los poetas indios cuentan que el cisne sabe beberse solo la leche cuando está mezclada con agua. Es la imagen del sabio, que se queda con lo que vale. La segunda frase es del Rigveda, de hace más de tres mil años.",[1]]},
+
+{"n":"La casa",
+"w":[
+["गृहम्","gṛham","casa","gri ha m","","gríham"],
+["द्वारम्","dvāram","puerta","d vaa ra m","De la misma familia que el inglés door.","dváaram"],
+["अग्निः","agniḥ","fuego","a g nih","Y el dios del fuego. En latín, ignis.","ágnih"],
+["शय्या","śayyā","cama","sha y yaa","","sháyyaa"],
+["आसनम्","āsanam","asiento/postura","aa sa na m","De aquí vienen las asanas del yoga.","áasanam"],
+["दीपः","dīpaḥ","lámpara","dii pah","De aquí viene Diwali, la fiesta de las luces.","díipah"]],
+"f":[
+["तद्","tad","pues/eso","","","tad"],
+["आगच्छ","āgaccha","ven","","","aagáchchʰa"],
+["मे","me","mi/de mí (corto)","","","mee"],
+["तृणानि","tṛṇāni","hierbas","","","trináani"]],
+"p":[
+["तद् आगच्छ मे गृहम्","tad āgaccha me gṛham","Ven, pues, a mi casa",[],"tad aagáchchʰa mee gríham"],
+["तृणानि शय्या","tṛṇāni śayyā","La hierba es la cama",[],"trináani sháyyaa"]],
+"g":["Las primeras palabras","La palabra «fuego» abre el Rigveda, el libro más antiguo de la India: más de mil himnos que se transmitieron de memoria, sílaba a sílaba, durante siglos antes de escribirse. Su primer himno se dirige a अग्निः (agniḥ), el fuego que lleva las ofrendas a los dioses.",[]]},
+
+{"n":"Animales",
+"w":[
+["सिंहः","siṃhaḥ","león","sim hah","Está en Singapur, la ciudad del león.","símhah"],
+["गजः","gajaḥ","elefante","ga djah","","gádjah"],
+["अश्वः","aśvaḥ","caballo","a sh vah","En latín, equus.","áshvah"],
+["गौः","gauḥ","vaca/buey","gauh","De la misma familia que el inglés cow.","gauh"],
+["कुक्कुरः","kukkuraḥ","perro","ku k ku rah","","kúkkurah"],
+["सर्पः","sarpaḥ","serpiente","sa r pah","Pariente de serpiente.","sárpah"]],
+"f":[
+["हस्ती","hastī","elefante («el que tiene mano»)","","","hástii"],
+["शनैः","śanaiḥ","despacio","","","shánaih"],
+["चलति","calati","anda","","","chálati"],
+["माध्वीर्","mādhvīr","dulces","","","máadʰviir"],
+["गावो","gāvo","vacas","","","gáavoo"],
+["भवन्तु","bhavantu","que sean","","","bʰavántu"]],
+"p":[
+["हस्ती शनैः शनैः चलति","hastī śanaiḥ śanaiḥ calati","El elefante anda despacio",[],"hástii shánaih shánaih chálati"],
+["माध्वीर् गावो भवन्तु नः","mādhvīr gāvo bhavantu naḥ","Que nuestras vacas sean dulces",[],"máadʰviir gáavoo bʰavántu nah"]],
+"g":["Las fábulas del Panchatantra","El Panchatantra enseña política con cuentos de animales. Pasó al persa y al árabe, y de ahí a España: Alfonso el Sabio lo hizo traducir como «Calila e Dimna». «El que tiene mano», हस्ती (hastī), es otro nombre del elefante, por la trompa.",[0]]},
+
+{"n":"Cómo son las cosas",
+"w":[
+["महान्","mahān","grande","ma haa n","Está en Mahatma, «alma grande», y en maharajá, «gran rey».","máhaan"],
+["लघुः","laghuḥ","pequeño/ligero","la gʰuh","","lágʰuh"],
+["नवः","navaḥ","nuevo","na vah","Es nuestra misma palabra.","návah"],
+["पुराणः","purāṇaḥ","antiguo/viejo","pu raa nah","","puráanah"],
+["सुन्दरः","sundaraḥ","hermoso/guapo","su n da rah","","súndarah"],
+["बहुः","bahuḥ","mucho","ba huh","","báhuh"]],
+"f":[
+["एषः","eṣaḥ","este/esta","","","éeshah"],
+["चषकः","caṣakaḥ","copa","","","cháshakah"],
+["अल्पश्","alpaś","poco","","","álpash"],
+["कालो","kālo","tiempo","","","káaloo"]],
+"p":[
+["एषः चषकः लघुः","eṣaḥ caṣakaḥ laghuḥ","Esta copa es pequeña",["लघुः एषः चषकः"],"éeshah cháshakah lágʰuh"],
+["अल्पश् च कालो","alpaś ca kālo","Y el tiempo es poco",[],"álpash cha káaloo"]],
+"g":["Las palabras se funden","Al juntarse dos palabras, sus bordes cambian para que se digan de un tirón. Se llama सन्धिः (sandhiḥ), unión: अल्पः च (alpaḥ ca) se vuelve अल्पश् च (alpaś ca). El español también lo hace al hablar, pero el sánscrito además lo escribe.",[1]]},
+
+{"n":"Colores y luz",
+"w":[
+["श्वेतः","śvetaḥ","blanco","sh vee tah","","shvéetah"],
+["कृष्णः","kṛṣṇaḥ","negro","kri sh nah","Es el nombre del dios Krishna, el oscuro.","kríshnah"],
+["रक्तः","raktaḥ","rojo","ra k tah","También sangre, रक्तम् (raktam).","ráktah"],
+["नीलः","nīlaḥ","azul/azul oscuro","nii lah","De aquí viene añil, a través del persa y el árabe.","níilah"],
+["पीतः","pītaḥ","amarillo","pii tah","","píitah"],
+["ज्योतिः","jyotiḥ","luz","dj yoo tih","","djyóotih"]],
+"f":[
+["काकः","kākaḥ","cuervo","","","káakah"],
+["पिकः","pikaḥ","cuco","","","píkah"],
+["ज्योतिषा","jyotiṣā","con la luz","","","djyóotishaa"],
+["बाधते","bādhate","aparta","","","báadʰatee"],
+["तमः","tamaḥ","oscuridad","","","támah"]],
+"p":[
+["काकः कृष्णः पिकः कृष्णः","kākaḥ kṛṣṇaḥ pikaḥ kṛṣṇaḥ","El cuervo es negro, el cuco es negro",["पिकः कृष्णः काकः कृष्णः"],"káakah kríshnah píkah kríshnah"],
+["ज्योतिषा बाधते तमः","jyotiṣā bādhate tamaḥ","Con la luz aparta la oscuridad",["तमः ज्योतिषा बाधते"],"djyóotishaa báadʰatee támah"]],
+"g":["El cuervo y el cuco","La primera frase es el comienzo de un poema muy conocido: ¿en qué se diferencian el cuervo y el cuco, si los dos son negros? Al llegar la primavera, el cuervo es cuervo y el cuco, cuco. Es decir, se les conoce por la voz.",[0]]},
+
+{"n":"Números del 1 al 5",
+"w":[
+["एकः","ekaḥ","uno","ee kah","","éekah"],
+["द्वौ","dvau","dos","d vau","En femenino y neutro, द्वे (dve).","dvau"],
+["त्रयः","trayaḥ","tres","t ra yah","En neutro, त्रीणि (trīṇi).","tráyah"],
+["चत्वारः","catvāraḥ","cuatro","cha t vaa rah","En neutro, चत्वारि (catvāri).","chatváarah"],
+["पञ्च","pañca","cinco","pa ñ cha","De aquí viene ponche, la bebida de cinco ingredientes.","páñcha"],
+["प्रथमः","prathamaḥ","primero","p ra tʰa mah","","prátʰamah"]],
+"f":[
+["अस्माकम्","asmākam","de nosotros","","","asmáakam"],
+["एकश्","ekaś","uno (ante c)","","","éekash"],
+["चतुर्थो","caturtho","el cuarto","","","chatúrtʰoo"],
+["मूढः","mūḍhaḥ","tonto","","","múudʰah"],
+["चत्वारि","catvāri","cuatro (neutro)","","","chatváari"],
+["चिह्नानि","cihnāni","señales","","","chihnáani"]],
+"p":[
+["अस्माकम् एकश् चतुर्थो मूढः","asmākam ekaś caturtho mūḍhaḥ","Uno de nosotros, el cuarto, es tonto",[],"asmáakam éekash chatúrtʰoo múudʰah"],
+["चत्वारि चिह्नानि","catvāri cihnāni","Cuatro señales",[],"chatváari chihnáani"]],
+"g":["Las cifras del mundo","Nuestros números vienen de la India: १ २ ३ ४ ५ son 1, 2, 3, 4 y 5. El cero, ०, y la idea de que cada cifra valga según el lugar también son indios. Los árabes los llevaron a Europa, y por eso los llamamos arábigos.",[]]},
+
+{"n":"Números del 6 al 10",
+"w":[
+["षट्","ṣaṭ","seis","sha t","","shat"],
+["सप्त","sapta","siete","sa p ta","","sápta"],
+["अष्टौ","aṣṭau","ocho","a sh tau","","áshtau"],
+["नव","nava","nueve","na va","Se parece a नवः (navaḥ), nuevo, igual que en español.","náva"],
+["दश","daśa","diez","da sha","","dásha"],
+["शतम्","śatam","cien","sha ta m","En latín, centum.","shátam"]],
+"f":[
+["वातायनानि","vātāyanāni","ventanas","","","vaataayanáani"],
+["सन्ति","santi","hay/son","","","sánti"],
+["नवद्वारे","navadvāre","de nueve puertas","","","navadváaree"],
+["पुरे","pure","en la ciudad","","","púree"],
+["देही","dehī","el alma","","","déehii"]],
+"p":[
+["षट् वातायनानि सन्ति","ṣaṭ vātāyanāni santi","Hay seis ventanas",[],"shat vaataayanáani sánti"],
+["नवद्वारे पुरे देही","navadvāre pure dehī","El alma, en la ciudad de nueve puertas",[],"navadváaree púree déehii"]],
+"g":["La ciudad de nueve puertas","La ciudad de nueve puertas es el cuerpo: dos ojos, dos orejas, dos agujeros de la nariz, la boca y los dos de abajo. El que vive dentro, देही (dehī), «el que tiene cuerpo», es el alma. A los poetas indios les gustaban estas adivinanzas: un himno védico llama al sol carro de una sola rueda.",[1]]},
+
+{"n":"La ciudad",
+"w":[
+["नगरम्","nagaram","ciudad","na ga ra m","Está en Chandernagor y en muchas ciudades indias.","nágaram"],
+["ग्रामः","grāmaḥ","pueblo/aldea","g raa mah","","gráamah"],
+["मार्गः","mārgaḥ","camino/calle","maa r gah","","máargah"],
+["आपणः","āpaṇaḥ","tienda/mercado","aa pa nah","","áapanah"],
+["देवालयः","devālayaḥ","templo","dee vaa la yah","La morada del dios.","deeváalayah"],
+["देशः","deśaḥ","país/lugar","dee shah","Está en Bangladés, el país bengalí.","déeshah"]],
+"f":[
+["आपणं","āpaṇaṃ","la tienda (adonde se va)","","","áapanam"],
+["गच्छामि","gacchāmi","voy","","","gachchʰáami"],
+["केन","kena","por cuál","","","kéena"],
+["मार्गेण","mārgeṇa","por el camino","","","maarguéena"],
+["गच्छामः","gacchāmaḥ","vamos","","","gachchʰáamah"]],
+"p":[
+["अहम् आपणं गच्छामि","aham āpaṇaṃ gacchāmi","Voy a la tienda",["आपणम् अहं गच्छामि"],"áham áapanam gachchʰáami"],
+["केन मार्गेण गच्छामः","kena mārgeṇa gacchāmaḥ","¿Por cuál camino vamos?",[],"kéena maarguéena gachchʰáamah"]],
+"g":["Ocho casos","Lo que en español hacen las preposiciones, aquí lo hace el final de la palabra: मार्गः (mārgaḥ), el camino; मार्गम् (mārgam), al camino; मार्गेण (mārgeṇa), por el camino; मार्गात् (mārgāt), desde el camino; मार्गस्य (mārgasya), del camino; मार्गे (mārge), en el camino. En total son ocho casos.",[0,1]]},
+
+{"n":"La naturaleza",
+"w":[
+["वनम्","vanam","bosque","va na m","","vánam"],
+["पर्वतः","parvataḥ","montaña/monte","pa r va tah","","párvatah"],
+["नदी","nadī","río","na dii","","nádii"],
+["समुद्रः","samudraḥ","mar/océano","sa mu d rah","","samúdrah"],
+["वृक्षः","vṛkṣaḥ","árbol","vri k shah","","vríkshah"],
+["पृथिवी","pṛthivī","tierra","pri tʰi vii","Quiere decir «la ancha».","prítʰivii"]],
+"f":[
+["स्थावराणां","sthāvarāṇāṃ","de lo que no se mueve","","","stʰaavaráanaam"],
+["हिमालयः","himālayaḥ","el Himalaya","","","himáalayah"],
+["क्षरन्ति","kṣaranti","manan","","","ksharánti"],
+["सिन्धवः","sindhavaḥ","ríos","","","síndʰavah"]],
+"p":[
+["स्थावराणां हिमालयः","sthāvarāṇāṃ himālayaḥ","De lo que no se mueve, el Himalaya",[],"stʰaavaráanaam himáalayah"],
+["मधु क्षरन्ति सिन्धवः","madhu kṣaranti sindhavaḥ","Los ríos manan miel",["सिन्धवः मधु क्षरन्ति","सिन्धवः क्षरन्ति मधु"],"mádʰu ksharánti síndʰavah"]],
+"g":["La morada de la nieve","हिमालयः (himālayaḥ) junta हिमम् (himam), nieve, y आलयः (ālayaḥ), morada. En la primera frase habla Krishna, que se va comparando con lo mejor de cada clase de cosas. सिन्धुः (sindhuḥ), río, es también el Indo: de ese nombre, pasando por el persa, salen India e hindú.",[0,1]]},
+
+{"n":"El tiempo",
+"w":[
+["सूर्यः","sūryaḥ","sol","suu r yah","","súuryah"],
+["चन्द्रः","candraḥ","luna","cha n d rah","","chándrah"],
+["वायुः","vāyuḥ","viento/aire","vaa yuh","","váayuh"],
+["वर्षम्","varṣam","lluvia/año","va r sha m","También año: se contaban por lluvias.","vársham"],
+["आकाशः","ākāśaḥ","cielo/espacio","aa kaa shah","","aakáashah"],
+["हिमम्","himam","nieve/hielo","hi ma m","","hímam"]],
+"f":[
+["वृथा","vṛthā","inútil","","","vrítʰaa"],
+["वृष्टिः","vṛṣṭiḥ","lluvia (la que cae)","","","vríshtih"],
+["समुद्रेषु","samudreṣu","en los mares","","","samudréeshu"],
+["जाज्वल्यमानः","jājvalyamānaḥ","que brilla con fuerza","","","djaadjvalyamáanah"]],
+"p":[
+["वृथा वृष्टिः समुद्रेषु","vṛthā vṛṣṭiḥ samudreṣu","Es inútil la lluvia en el mar",[],"vrítʰaa vríshtih samudréeshu"],
+["जाज्वल्यमानः सूर्यः","jājvalyamānaḥ sūryaḥ","El sol que brilla con fuerza",["सूर्यः जाज्वल्यमानः"],"djaadjvalyamáanah súuryah"]],
+"g":["Doce meses y seis estaciones","El año indio tiene seis estaciones: primavera, verano, lluvias, otoño, invierno y tiempo de rocío. La de las lluvias, el monzón, era tan importante que वर्षम् (varṣam) acabó significando año.",[0]]},
+
+{"n":"Cuándo",
+"w":[
+["अद्य","adya","hoy","a d ya","","ádya"],
+["श्वः","śvaḥ","mañana","sh vah","","shvah"],
+["ह्यः","hyaḥ","ayer","h yah","","hyah"],
+["इदानीम्","idānīm","ahora","i daa nii m","","idáaniim"],
+["दिनम्","dinam","día","di na m","","dínam"],
+["रात्रिः","rātriḥ","noche","raa t rih","","ráatrih"]],
+"f":[
+["इदानीं","idānīṃ","ahora (ante consonante)","","","idáaniim"],
+["करिष्यामि","kariṣyāmi","haré","","","karishyáami"],
+["कार्यम्","kāryam","lo que hay que hacer","","","káaryam"],
+["कुर्वीत","kurvīta","hágase","","","kurvíita"]],
+"p":[
+["अहम् इदानीं किं करिष्यामि","aham idānīṃ kiṃ kariṣyāmi","¿Qué haré yo ahora?",["इदानीम् अहं किं करिष्यामि"],"áham idáaniim kim karishyáami"],
+["श्वः कार्यम् अद्य कुर्वीत","śvaḥ kāryam adya kurvīta","Lo que hay que hacer mañana, hágase hoy",[],"shvah káaryam ádya kurvíita"]],
+"g":["Haré y hágase","El futuro lleva -iṣya- o -sya-: करोमि (karomi), hago; करिष्यामि (kariṣyāmi), haré. Hay además una forma para lo que conviene hacer: कुर्वीत (kurvīta), hágase. La segunda frase es nuestro «no dejes para mañana lo que puedas hacer hoy».",[0]]},
+
+{"n":"Saber",
+"w":[
+["विद्या","vidyā","saber/conocimiento","vi d yaa","De la raíz de Veda, y pariente de ver.","vídyaa"],
+["सत्यम्","satyam","verdad","sa t ya m","","sátyam"],
+["पण्डितः","paṇḍitaḥ","sabio/erudito","pa n di tah","De aquí viene el inglés pundit, experto.","pánditah"],
+["जानाति","jānāti","sabe/conoce","djaa naa ti","","djaanáati"],
+["शृणोति","śṛṇoti","oye/escucha","shri noo ti","","shrinóoti"],
+["पृच्छति","pṛcchati","pregunta","pri ch chʰa ti","","príchchʰati"]],
+"f":[
+["ददाति","dadāti","da","","","dadáati"],
+["विनयम्","vinayam","humildad","","","vínayam"],
+["श्रद्धावान्","śraddhāvān","quien tiene fe","","","shraddʰáavaan"],
+["लभते","labhate","consigue","","","lábʰatee"],
+["ज्ञानम्","jñānam","conocimiento","","","djñáanam"]],
+"p":[
+["विद्या ददाति विनयम्","vidyā dadāti vinayam","El saber da humildad",["विनयं ददाति विद्या"],"vídyaa dadáati vínayam"],
+["श्रद्धावान् लभते ज्ञानम्","śraddhāvān labhate jñānam","Quien tiene fe consigue conocimiento",["ज्ञानं लभते श्रद्धावान्"],"shraddʰáavaan lábʰatee djñáanam"]],
+"g":["Veda es ver","वेदः (vedaḥ), saber, viene de la raíz vid-, la misma de ver en latín: saber es haber visto. Para los hindúes, los Vedas no los escribió nadie: los sabios antiguos, los ऋषयः (ṛṣayaḥ), los oyeron. Por eso se llaman también श्रुतिः (śrutiḥ), lo oído.",[0,1]]},
+
+{"n":"Comprar y regalar",
+"w":[
+["धनम्","dhanam","dinero/riqueza","dʰa na m","","dʰánam"],
+["मूल्यम्","mūlyam","precio","muu l ya m","","múulyam"],
+["सुवर्णम्","suvarṇam","oro","su va r na m","Quiere decir «de buen color».","suvárnam"],
+["रत्नम्","ratnam","joya","ra t na m","","rátnam"],
+["दानम्","dānam","regalo/donación","daa na m","Pariente de don y donar.","dáanam"],
+["ददाति","dadāti","da","da daa ti","En latín, dat.","dadáati"]],
+"f":[
+["कियद्","kiyad","cuánto","","","kíyad"],
+["अस्ति","asti","es/hay","","","ásti"],
+["लोभः","lobhaḥ","codicia","","","lóobʰah"],
+["पापस्य","pāpasya","del mal","","","paapásya"],
+["कारणम्","kāraṇam","causa","","","káaranam"]],
+"p":[
+["कियद् अस्ति तत्","kiyad asti tat","¿Cuánto es eso?",["तत् कियद् अस्ति"],"kíyad ásti tat"],
+["लोभः पापस्य कारणम्","lobhaḥ pāpasya kāraṇam","La codicia es la causa del mal",["पापस्य कारणं लोभः"],"lóobʰah paapásya káaranam"]],
+"g":["El brazalete del tigre","La última frase es la moraleja de un cuento del Hitopadesha. Un tigre viejo ofrece un brazalete de oro a los caminantes y jura que se ha vuelto piadoso. Un viajero se acerca a cogerlo, se hunde en el barro y el tigre se lo come.",[1]]},
+
+{"n":"Salud y ayuda",
+"w":[
+["वैद्यः","vaidyaḥ","médico","vai d yah","«El que sabe». El ayurveda es el saber de la vida larga.","váidyah"],
+["औषधम्","auṣadham","medicina","au sha dʰa m","Hecha de hierbas, ओषधिः (oṣadhiḥ).","áushadʰam"],
+["रोगः","rogaḥ","enfermedad","roo gah","","róogah"],
+["भयम्","bhayam","miedo","bʰa ya m","","bʰáyam"],
+["मृत्युः","mṛtyuḥ","muerte","mri t yuh","Pariente de muerte.","mrítyuh"],
+["रक्षति","rakṣati","protege","ra k sha ti","","rákshati"]],
+"f":[
+["धर्मो","dharmo","deber (ante consonante sonora)","","","dʰármoo"],
+["रक्षितः","rakṣitaḥ","cuidado/protegido","","","rákshitah"],
+["नास्ति","nāsti","no hay","","","náasti"],
+["जागरितो","jāgarito","para el que está despierto","","","djáagaritoo"]],
+"p":[
+["धर्मो रक्षति रक्षितः","dharmo rakṣati rakṣitaḥ","El deber cuidado protege",[],"dʰármoo rákshati rákshitah"],
+["नास्ति जागरितो भयम्","nāsti jāgarito bhayam","Para el que está despierto no hay miedo",[],"náasti djáagaritoo bʰáyam"]],
+"g":["No hay","नास्ति (nāsti) es न (na) más अस्ति (asti): no es, no hay. Las frases que empiezan así son típicas de los libros de consejos, los de नीतिः (nītiḥ), el arte de portarse bien y de salir adelante.",[1]]},
+
+{"n":"Arco, carro y flecha",
+"w":[
+["धनुः","dhanuḥ","arco","dʰa nuh","","dʰánuh"],
+["बाणः","bāṇaḥ","flecha","baa nah","","báanah"],
+["खड्गः","khaḍgaḥ","espada","kʰa d gah","","kʰádgah"],
+["शस्त्रम्","śastram","arma","sha s t ra m","","shástram"],
+["रथः","rathaḥ","carro/carro de guerra","ra tʰah","Pariente de rueda.","rátʰah"],
+["कवचम्","kavacam","coraza/armadura","ka va cha m","","kávacham"]],
+"f":[
+["शस्त्रभृताम्","śastrabhṛtām","de los que llevan armas","","","shástrabʰritaam"],
+["रथं","rathaṃ","carro (complemento directo)","","","rátʰam"],
+["स्थापय","sthāpaya","detén","","","stʰáapaya"],
+["ऽच्युत","'cyuta","Áchyuta, «el firme»","","","chyúta"]],
+"p":[
+["रामः शस्त्रभृताम् अहम्","rāmaḥ śastrabhṛtām aham","De los que llevan armas, yo soy Rama",[],"ráamah shástrabʰritaam áham"],
+["रथं स्थापय मे ऽच्युत","rathaṃ sthāpaya me 'cyuta","Detén mi carro, Áchyuta",[],"rátʰam stʰáapaya mee chyúta"]],
+"g":["Árjuna deja caer el arco","La segunda frase es del principio de la Bhagavad Gita. Árjuna, el mejor arquero, pide a su auriga que pare el carro entre los dos ejércitos. Ve enfrente a sus primos y maestros, y no quiere luchar: el arco se le cae de la mano. El auriga es Krishna, a quien llama Áchyuta, «el firme».",[1]]},
+
+{"n":"Guerra y paz",
+"w":[
+["युद्धम्","yuddham","guerra/batalla","yu d dʰa m","","yúddʰam"],
+["शत्रुः","śatruḥ","enemigo","sha t ruh","","shátruh"],
+["वीरः","vīraḥ","héroe/valiente","vii rah","En latín, vir, varón.","víirah"],
+["जयः","jayaḥ","victoria","dja yah","","djáyah"],
+["शान्तिः","śāntiḥ","paz","shaa n tih","Se dice tres veces al acabar una oración.","sháantih"],
+["अहिंसा","ahiṃsā","no violencia","a him saa","El principio que Gandhi llevó a la política.","ahímsaa"]],
+"f":[
+["अशान्तस्य","aśāntasya","del que no tiene paz","","","ashaantásya"],
+["सुखम्","sukham","felicidad","","","súkʰam"],
+["तस्माद्","tasmād","por eso","","","tásmaad"],
+["उत्तिष्ठ","uttiṣṭha","levántate","","","uttíshtʰa"],
+["कौन्तेय","kaunteya","hijo de Kunti","","","kauntéeya"]],
+"p":[
+["अशान्तस्य कुतः सुखम्","aśāntasya kutaḥ sukham","¿De dónde, la felicidad del que no tiene paz?",["कुतः सुखम् अशान्तस्य"],"ashaantásya kútah súkʰam"],
+["तस्माद् उत्तिष्ठ कौन्तेय","tasmād uttiṣṭha kaunteya","Por eso, levántate, hijo de Kunti",[],"tásmaad uttíshtʰa kauntéeya"]],
+"g":["El Mahabharata","La segunda frase es de la Bhagavad Gita, que es una parte pequeña del Mahabharata, el poema más largo del mundo antiguo: unas cien mil estrofas sobre la guerra entre dos ramas de una familia. La forma en a- niega, como en griego: शान्त (śānta), en paz; अशान्त (aśānta), sin paz.",[0]]},
+
+{"n":"Los dioses",
+"w":[
+["देवः","devaḥ","dios","dee vah","Pariente de divino y del latín deus.","déevah"],
+["देवी","devī","diosa","dee vii","","déevii"],
+["यज्ञः","yajñaḥ","sacrificio/ofrenda","ya dj ñah","","yádjñah"],
+["मन्त्रः","mantraḥ","mantra/fórmula sagrada","ma n t rah","","mántrah"],
+["अमृतम्","amṛtam","néctar de la inmortalidad","a mri ta m","Palabra por palabra, «sin muerte».","ámritam"],
+["स्वस्तिकः","svastikaḥ","esvástica/señal de buena suerte","s va s ti kah","De स्वस्ति (svasti), bienestar: su, bien, y asti, es.","svástikah"]],
+"f":[
+["देवो","devo","dios (ante consonante sonora)","","","déevoo"],
+["देवेभिर्","devebhir","con los dioses","","","deevéebʰir"],
+["आ","ā","hacia aquí","","","aa"],
+["गमत्","gamat","que venga","","","gámat"],
+["अतिथिदेवो","atithidevo","que tiene al huésped por dios","","","atitʰidéevoo"]],
+"p":[
+["देवो देवेभिर् आ गमत्","devo devebhir ā gamat","Que venga el dios con los dioses",[],"déevoo deevéebʰir aa gámat"],
+["अतिथिदेवो भव","atithidevo bhava","Sé quien tiene al huésped por dios",[],"atitʰidéevoo bʰáva"]],
+"g":["Una señal de buena suerte","La esvástica es un signo de bienestar para hindúes, budistas y jainistas desde hace miles de años, y se dibuja en puertas, templos y bodas. La que gira a la izquierda, 卍, se llama a veces सौवस्तिकः (sauvastikaḥ). El nazismo copió la figura en el siglo XX y la convirtió en Europa en un símbolo de odio: aquí es solo la señal india.",[]]},
+
+{"n":"Ropa y adornos",
+"w":[
+["वस्त्रम्","vastram","ropa/tela","va s t ra m","Pariente de vestir.","vástram"],
+["माला","mālā","guirnalda","maa laa","También el rosario.","máalaa"],
+["पुष्पम्","puṣpam","flor","pu sh pa m","","púshpam"],
+["हारः","hāraḥ","collar","haa rah","","háarah"],
+["मुकुटम्","mukuṭam","corona","mu ku ta m","","múkutam"],
+["पादुका","pādukā","sandalia","paa du kaa","De पादः (pādaḥ), pie.","páadukaa"]],
+"f":[
+["सूत्रे","sūtre","en un hilo","","","súutree"],
+["मणिगणा","maṇigaṇā","perlas","","","mániganaa"],
+["इव","iva","como","","","íva"],
+["स्वहस्तग्रथिता","svahastagrathitā","hecha con las propias manos","","","svahastágratʰitaa"]],
+"p":[
+["सूत्रे मणिगणा इव","sūtre maṇigaṇā iva","Como perlas en un hilo",["मणिगणा इव सूत्रे"],"súutree mániganaa íva"],
+["स्वहस्तग्रथिता माला","svahastagrathitā mālā","Una guirnalda hecha con las propias manos",["माला स्वहस्तग्रथिता"],"svahastágratʰitaa máalaa"]],
+"g":["Cambiarse de cuerpo","La Bhagavad Gita dice que el alma cambia de cuerpo como quien deja la ropa gastada y se pone otra nueva. Es la explicación más conocida de la reencarnación. इव (iva), como, va detrás de lo que compara: «perlas en un hilo como».",[0]]},
+
+{"n":"Cada día",
+"w":[
+["खादति","khādati","come","kʰaa da ti","","kʰáadati"],
+["स्वपिति","svapiti","duerme","s va pi ti","","svápiti"],
+["करोति","karoti","hace","ka roo ti","De la misma raíz que karma.","karóoti"],
+["पठति","paṭhati","lee/estudia","pa tʰa ti","","pátʰati"],
+["लिखति","likhati","escribe","li kʰa ti","","líkʰati"],
+["पश्यति","paśyati","ve/mira","pa sh ya ti","","páshyati"]],
+"f":[
+["यः","yaḥ","el que","","","yah"],
+["यत्","yat","lo que","","","yat"],
+["करोषि","karoṣi","haces","","","karóoshi"],
+["यद्","yad","lo que (ante vocal)","","","yad"],
+["अश्नासि","aśnāsi","comes","","","ashnáasi"]],
+"p":[
+["यः पश्यति स पश्यति","yaḥ paśyati sa paśyati","El que ve esto es el que ve",[],"yah páshyati sa páshyati"],
+["यत् करोषि यद् अश्नासि","yat karoṣi yad aśnāsi","Lo que haces, lo que comes",[],"yat karóoshi yad ashnáasi"]],
+"g":["Yo, tú, él","Un verbo en presente: पठामि (paṭhāmi), leo; पठसि (paṭhasi), lees; पठति (paṭhati), lee; पठामः (paṭhāmaḥ), leemos; पठथ (paṭhatha), leéis; पठन्ति (paṭhanti), leen. Los verbos se nombran por «él lee».",[1]]},
+
+{"n":"Querer y poder",
+"w":[
+["इच्छति","icchati","quiere/desea","i ch chʰa ti","","íchchʰati"],
+["शक्नोति","śaknoti","puede","sha k noo ti","","shaknóoti"],
+["कामः","kāmaḥ","deseo/amor","kaa mah","El del Kamasutra, los aforismos del deseo.","káamah"],
+["प्रेम","prema","cariño/amor","p ree ma","","préema"],
+["भवति","bhavati","llega a ser/es","bʰa va ti","","bʰávati"],
+["लभते","labhate","consigue/obtiene","la bʰa tee","","lábʰatee"]],
+"f":[
+["यथेच्छसि","yathecchasi","como quieras","","","yatʰéechchʰasi"],
+["तथा","tathā","de ese modo","","","tátʰaa"],
+["कुरु","kuru","haz","","","kúru"],
+["शक्नोम्य्","śaknomy","puedo","","","sháknoomy"],
+["अवस्थातुम्","avasthātum","tenerme en pie","","","avastʰáatum"]],
+"p":[
+["यथेच्छसि तथा कुरु","yathecchasi tathā kuru","Haz como quieras",["तथा कुरु यथेच्छसि"],"yatʰéechchʰasi tátʰaa kúru"],
+["न च शक्नोम्य् अवस्थातुम्","na ca śaknomy avasthātum","Y no puedo tenerme en pie",[],"na cha sháknoomy avastʰáatum"]],
+"g":["Haz como quieras","Después de setecientas estrofas de consejos, Krishna termina así: piénsalo bien y haz lo que quieras. La orden a uno solo suele ser la raíz sin más: वद (vada), habla; गच्छ (gaccha), ve; कुरु (kuru), haz.",[0]]},
+
+{"n":"Ir y venir",
+"w":[
+["गच्छति","gacchati","va","ga ch chʰa ti","","gáchchʰati"],
+["आगच्छति","āgacchati","viene","aa ga ch chʰa ti","Con ā-, «hacia aquí», ir se convierte en venir.","aagáchchʰati"],
+["तिष्ठति","tiṣṭhati","está de pie/se queda","ti sh tʰa ti","","tíshtʰati"],
+["धावति","dhāvati","corre","dʰaa va ti","","dʰáavati"],
+["पन्थाः","panthāḥ","sendero/camino","pa n tʰaah","Pariente del inglés path.","pántʰaah"],
+["यात्रा","yātrā","viaje/peregrinación","yaa t raa","","yáatraa"]],
+"f":[
+["सत्वरम्","satvaram","enseguida","","","sátvaram"],
+["तत्र","tatra","allí","","","tátra"],
+["त्वां","tvāṃ","a ti","","","tvaam"],
+["विना","vinā","sin","","","vínaa"],
+["गमिष्यामि","gamiṣyāmi","iré","","","gamishyáami"]],
+"p":[
+["तत् सत्वरम् आगच्छ","tat satvaram āgaccha","Ven enseguida",[],"tat sátvaram aagáchchʰa"],
+["कथम् अहं तत्र गच्छामि","katham ahaṃ tatra gacchāmi","¿Cómo voy yo allí?",["अहं कथं तत्र गच्छामि"],"kátʰam áham tátra gachchʰáami"],
+["त्वां विना न गमिष्यामि","tvāṃ vinā na gamiṣyāmi","Sin ti no iré",["न गमिष्यामि त्वां विना"],"tvaam vínaa na gamishyáami"]],
+"g":["Prefijos","Poniendo delante una sílaba se cambia el sentido del verbo: गच्छति (gacchati), va; आगच्छति (āgacchati), viene; निर्गच्छति (nirgacchati), sale; अवगच्छति (avagacchati), entiende, «baja hasta el fondo». Es lo mismo que hace el español con poner, componer y reponer.",[2,0,1]]},
+
+{"n":"El mar",
+"w":[
+["नौः","nauḥ","barco/barca","nauh","Pariente de nave.","nauh"],
+["सागरः","sāgaraḥ","océano","saa ga rah","","sáagarah"],
+["तरङ्गः","taraṅgaḥ","ola","ta ra n gah","","tarángah"],
+["द्वीपः","dvīpaḥ","isla","d vii pah","Está en Maldivas.","dvíipah"],
+["मत्स्यः","matsyaḥ","pez/pescado","ma t s yah","","mátsyah"],
+["मुक्ता","muktā","perla","mu k taa","","múktaa"]],
+"f":[
+["वायुर्","vāyur","viento (ante consonante sonora)","","","váayur"],
+["नावम्","nāvam","barca (complemento directo)","","","náavam"],
+["इवाम्भसि","ivāmbhasi","como en el agua","","","iváambʰasi"],
+["सागरोपमः","sāgaropamaḥ","parecido al mar","","","saagaróopamah"]],
+"p":[
+["वायुर् नावम् इवाम्भसि","vāyur nāvam ivāmbhasi","Como el viento a la barca en el agua",[],"váayur náavam iváambʰasi"],
+["सागरः सागरोपमः","sāgaraḥ sāgaropamaḥ","El mar es como el mar",[],"sáagarah saagaróopamah"]],
+"g":["Palabras largas","El sánscrito pega palabras hasta formar una sola: सागरोपमः (sāgaropamaḥ) es सागरः (sāgaraḥ) más उपमा (upamā), parecido al mar. En los textos cultos hay compuestos de diez o quince piezas. Truco: el sentido principal suele estar en la última.",[1]]},
+
+{"n":"El cuerpo",
+"w":[
+["शिरः","śiraḥ","cabeza","shi rah","","shírah"],
+["नेत्रम्","netram","ojo","nee t ra m","Los verbos de guiar tienen la misma raíz: el ojo guía.","néetram"],
+["कर्णः","karṇaḥ","oreja/oído","ka r nah","","kárnah"],
+["मुखम्","mukham","boca/cara","mu kʰa m","","múkʰam"],
+["हस्तः","hastaḥ","mano","ha s tah","","hástah"],
+["हृदयम्","hṛdayam","corazón","hri da ya m","Pariente de corazón.","hrídayam"]],
+"f":[
+["समाना","samānā","iguales","","","samáanaa"],
+["हृदयानि","hṛdayāni","corazones","","","hridayáani"],
+["वः","vaḥ","vuestros","","","vah"],
+["प्रधानम्","pradhānam","lo principal","","","pradʰáanam"]],
+"p":[
+["समाना हृदयानि वः","samānā hṛdayāni vaḥ","Iguales, vuestros corazones",["वः हृदयानि समाना"],"samáanaa hridayáani vah"],
+["शिरः प्रधानम्","śiraḥ pradhānam","La cabeza es lo principal",[],"shírah pradʰáanam"]],
+"g":["El final del Rigveda","La primera frase es de la última estrofa del Rigveda, que pide acuerdo: que sea una vuestra intención, unos vuestros corazones, una vuestra mente. Los pronombres breves, como वः (vaḥ), vuestro, nunca van los primeros.",[0]]},
+
+{"n":"Palabras que dieron la vuelta al mundo",
+"w":[
+["धर्मः","dharmaḥ","deber/orden justo","dʰa r mah","Lo que sostiene el mundo y lo que a cada uno le toca.","dʰármah"],
+["कर्म","karma","acto/obra","ka r ma","","kárma"],
+["योगः","yogaḥ","unión/yoga","yoo gah","Pariente de yugo y de juntar.","yóogah"],
+["आत्मा","ātmā","alma/uno mismo","aa t maa","","áatmaa"],
+["मोक्षः","mokṣaḥ","liberación","moo k shah","Salir de la rueda de los nacimientos.","móokshah"],
+["जीवनम्","jīvanam","vida","djii va na m","Pariente de vivir.","djíivanam"]],
+"f":[
+["असतो","asato","de lo irreal","","","ásatoo"],
+["मा","mā","a mí/me","","","maa"],
+["सद्","sad","lo real","","","sad"],
+["गमय","gamaya","lleva","","","gámaya"],
+["योगश्","yogaś","el yoga","","","yóogash"],
+["चित्तवृत्तिनिरोधः","cittavṛttinirodhaḥ","detener los movimientos de la mente","","","chittavrittiniróodʰah"]],
+"p":[
+["असतो मा सद् गमय","asato mā sad gamaya","De lo irreal llévame a lo real",[],"ásatoo maa sad gámaya"],
+["योगश् चित्तवृत्तिनिरोधः","yogaś cittavṛttinirodhaḥ","El yoga es detener los movimientos de la mente",[],"yóogash chittavrittiniróodʰah"]],
+"g":["El mundo es una familia","Un refrán sánscrito dice: «este es de los míos, aquel es extraño», así cuentan los mezquinos; para los generosos, el mundo entero es una familia. Está escrito a la entrada del Parlamento de la India. La segunda frase es la definición de yoga más antigua y famosa: no habla de posturas, sino de calmar la mente.",[]]}]}

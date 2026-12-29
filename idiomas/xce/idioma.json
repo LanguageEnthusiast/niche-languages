@@ -1,0 +1,5 @@
+{"portada":{"svg":"portada.svg"},
+"tema":"tema.css",
+"equivalencia":{"titulo":"En signos","boton":"Signos","pregunta":"¿Cómo se escribe en signos celtibéricos?"},
+
+"sobrantes":{"evitar":["uta","eni","ios","iste","es","to","nekue","-kue","so","soz","ekue","ibos","somei","saum","litom","nelitom"]}}

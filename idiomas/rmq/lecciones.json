@@ -1,0 +1,455 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, decir quién eres, hablar de tu gente y de tu casa, y reconocer el caló que se esconde en el español.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","Lo cotidiano","Nombrar los días, la ropa y el cuerpo, y decir lo que haces, lo que quieres y lo que has hecho.",[22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Hola y verdad",
+"w":[
+["orí","o·rí","hola","",""],
+["unga","ún·ga","sí","",""],
+["nanai","na·nái","no","","Se parece mucho al «nanay» con que se niega en español."],
+["mistó","mis·tó","bien","",""],
+["lachó","la·chó","bueno","","En femenino, lachí."],
+["garapatí","ga·ra·pa·tí","agradecimiento/gracia/gracias","",""]],
+"p":[
+["Mistós has penchabado","mis·tós has pen·cha·bá·do","Has pensado bien",[]],
+["Na cangueles María","na can·gué·les ma·rí·a","No temas, María",[]],
+["Aromalí te penelo","a·ro·ma·lí te pe·né·lo","De verdad te lo digo",[]]],
+"g":["Qué es el caló","Es la lengua de los gitanos de España: palabras venidas de la India montadas sobre la gramática del español. Se lee como el español. Debajo de cada palabra verás las sílabas separadas y una tilde en la fuerte, que muchas veces es la última. Las frases salen de libros del siglo XIX, así que suenan antiguas.",[0,2]]},
+
+{"n":"El día y la noche",
+"w":[
+["chibé","chi·bé","día","","Días: chibeses."],
+["rachí","ra·chí","noche","",""],
+["tasata","ta·sá·ta","tarde","",""],
+["sata","sá·ta","como/cómo","",""],
+["ta","ta","y","","También se usa y, como en español."],
+["aspasar","as·pa·sár","saludar","",""]],
+"p":[
+["Y anacó yeque chibés","y a·na·có yé·que chi·bés","Y sucedió un día",[]],
+["Y pur sinaba de chibés","y pur si·ná·ba de chi·bés","Y cuando era de día",[]],
+["Presas tasata sinela","pré·sas ta·sá·ta si·né·la","Porque es tarde",[]],
+["Na aspasareis a caique","na as·pa·sá·reis a cái·que","No saludéis a nadie",[]]],
+"g":["Los verbos, como en español","Los verbos acaban en -ar y se conjugan como cantar: aspasar, saludar; aspasareis, saludaréis. Muchos tienen una forma larga con -elar, que dice lo mismo con más fuerza: penar y penelar, decir.",[3]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["menda","mén·da","yo","","En español ha quedado «mi menda», yo mismo."],
+["tucue","tú·cue","tú","",""],
+["ó","ó","él","","Con acento. Sin él, o es el artículo «el»."],
+["siró","si·ró","ella","",""],
+["amangue","a·mán·gue","nosotros/nosotras","",""],
+["sangue","sán·gue","vosotros/vosotras","",""]],
+"p":[
+["Menda sinelo puró","mén·da si·né·lo pu·ró","Yo soy viejo",[]],
+["Tucue sinelas minrió chaboró","tú·cue si·né·las min·rió cha·bo·ró","Tú eres mi hijo",[]],
+["Y sangue coin penelais","y sán·gue coin pe·né·lais","Y vosotros, ¿quién decís?",[]]],
+"g":["Soy, eres, es","Ser y estar son un solo verbo, sinar o sinelar: menda sinelo, yo soy; tucue sinelas, tú eres; ó sinela, él es; sinaba, era o estaba.",[0,1]]},
+
+{"n":"Cómo está cada uno",
+"w":[
+["alendoy","a·len·dóy","contento/alegre","",""],
+["nasaló","na·sa·ló","enfermo","","En femenino, nasallí."],
+["charabaró","cha·ra·ba·ró","triste","",""],
+["puró","pu·ró","viejo","","En femenino, purí."],
+["balbaló","bal·ba·ló","rico","",""],
+["chororó","cho·ro·ró","pobre","",""]],
+"p":[
+["Sinaba manú balbaló","si·ná·ba ma·nú bal·ba·ló","Era un hombre rico",[]],
+["Socabela gulú nasaló","so·ca·bé·la gu·lú na·sa·ló","Se encuentra algo enfermo",[]],
+["Majarados os chororés","ma·ja·rá·dos os cho·ro·rés","Dichosos los pobres",[]]],
+"g":["-ó, -í, -és","Los nombres y las cualidades suelen acabar en -ó para el masculino y en -í para el femenino: chororó, chororí. El plural de -ó es -és: chororés, pobres.",[0,2]]},
+
+{"n":"Nombre y lengua",
+"w":[
+["nao","ná·o","nombre","",""],
+["chipe","chí·pe","lengua/habla","",""],
+["calorró","ca·lo·rró","gitano","","En femenino, calorrí. También caló, que da nombre a la lengua."],
+["monró","mon·ró","amigo/conocido","",""],
+["coin","coin","quién","",""],
+["chamullar","cha·mu·llár","hablar","","En español coloquial, «chamullar» es hablar o enrollarse."]],
+"p":[
+["Juan sinela su nao","juan si·né·la su ná·o","Su nombre es Juan",[]],
+["¿Qué nao terelas tucue?","qué ná·o te·ré·las tú·cue","¿Qué nombre tienes tú?",[]],
+["¿Coin sinela ocona?","coin si·né·la o·có·na","¿Quién es este?",[]],
+["Sinelo Gabriel","si·né·lo ga·briél","Soy Gabriel",[]]]},
+
+{"n":"La familia",
+"w":[
+["batú","ba·tú","padre","","Papá es dadá."],
+["dai","dai","madre","",""],
+["plal","plal","hermano","",""],
+["penchí","pen·chí","hermana","",""],
+["chaboró","cha·bo·ró","hijo","","De aquí viene «chaval»."],
+["dugida","du·gí·da","hija","",""]],
+"p":[
+["Ha abillado tiró plal","ha a·bi·llá·do ti·ró plal","Ha venido tu hermano",[]],
+["Terelo pansch plalorés","te·ré·lo pansch pla·lo·rés","Tengo cinco hermanos",[]],
+["Tirí dai y tirés plalorés sinelan abrí","ti·rí dai y ti·rés pla·lo·rés si·né·lan a·brí","Tu madre y tus hermanos están fuera",[]],
+["Pachibela á tiró batú","pa·chi·bé·la á ti·ró ba·tú","Honra a tu padre",[]]],
+"g":["Mi, tu, su","Los posesivos concuerdan con la palabra: minrió, minrí, mi; tiró, tirí, tu; desqueró, desquerí, su. En plural, tirés plalorés, tus hermanos.",[0,2,3]]},
+
+{"n":"Personas",
+"w":[
+["manú","ma·nú","hombre","",""],
+["cachí","ca·chí","mujer","",""],
+["romí","ro·mí","esposa/mujer casada","","El marido es rom."],
+["chabó","cha·bó","niño","","En femenino, chabí."],
+["bedorí","be·do·rí","muchacha","","Un muchacho es bedoró."],
+["suetí","sue·tí","gente/pueblo","",""]],
+"p":[
+["¿Diquelas ocona cadchí?","di·qué·las o·có·na cad·chí","¿Ves a esta mujer?",[]],
+["Ocona manú sinaba lachó","o·có·na ma·nú si·ná·ba la·chó","Este hombre era bueno",[]],
+["Na sinela mulí a bedorí","na si·né·la mu·lí a be·do·rí","La muchacha no está muerta",[]],
+["A suetí callí","a sue·tí ca·llí","El pueblo gitano",[]]],
+"g":["O, a: el, la","El artículo es o u or para «el» y a para «la»: a bedorí, la muchacha; o manú, el hombre. En plural, os y as. No confundas la a de aquí con la preposición á, que en los libros antiguos lleva acento.",[2,3]]},
+
+{"n":"Comer",
+"w":[
+["manró","man·ró","pan","",""],
+["quirá","qui·rá","queso","",""],
+["maás","ma·ás","carne","",""],
+["machó","ma·chó","pescado/pez","",""],
+["pelé","pe·lé","huevo","",""],
+["jibicha","ji·bí·cha","sopa","",""]],
+"p":[
+["Prestelamangue trin manrés","pres·te·la·mán·gue trin man·rés","Préstame tres panes",[]],
+["Y os dui machés","y os dui ma·chés","Y los dos peces",[]],
+["Ustiló o manró y o asparabó","us·ti·ló o man·ró y o as·pa·ra·bó","Tomó el pan y lo partió",[]],
+["Mangó dui pelés ajerizaos pa bufetear","man·gó dui pe·lés a·je·ri·zá·os pa bu·fe·te·ár","Pidió dos huevos fritos para almorzar",[]]],
+"g":["Pedir es mangar","Mangar es pedir, aunque en español la palabra haya tomado otro sentido. Mangó, pidió. Y mangue, que se le parece, es «me» o «a mí»: prestelamangue, préstame.",[0,3]]},
+
+{"n":"Beber",
+"w":[
+["pañí","pa·ñí","agua","",""],
+["chutí","chu·tí","leche","",""],
+["mol","mol","vino","",""],
+["peñascaró","pe·ñas·ca·ró","aguardiente","",""],
+["piyar","pi·yár","beber","","«Privar», beber en español coloquial, también es caló."]],
+"p":[
+["O mol se butanará","o mol se bu·ta·na·rá","El vino se derramará",[]],
+["Na jamaba manró ni piyaba mol","na ja·má·ba man·ró ni pi·yá·ba mol","No comía pan ni bebía vino",[]],
+["Na diñaste mangue pañí","na di·ñás·te mán·gue pa·ñí","No me diste agua",[]]],
+"g":["No es na","Para decir «no» delante de un verbo se usa na: na jamaba, no comía. Nanai se guarda para el «no» suelto.",[1,2]]},
+
+{"n":"La casa",
+"w":[
+["quer","quer","casa","",""],
+["bundal","bun·dál","puerta","",""],
+["berdacuñí","ber·da·cu·ñí","ventana","",""],
+["cheripén","che·ri·pén","cama","","En español coloquial se dice «piltra», que también corre en caló."],
+["mensallé","men·sa·llé","mesa","",""],
+["bestí","bes·tí","silla/asiento","",""]],
+"p":[
+["Se chaló á su quer","se cha·ló á su quer","Se fue a su casa",[]],
+["Ustila tun cheripén","us·tí·la tun che·ri·pén","Coge tu cama",[]],
+["Limbidiatucue á tun quer","lim·bi·dia·tú·cue á tun quer","Vuelve a tu casa",[]],
+["Mangue limbidiaré á minrió quer","mán·gue lim·bi·dia·ré á min·rió quer","Volveré a mi casa",[]]]},
+
+{"n":"Animales",
+"w":[
+["chuquel","chu·quél","perro","",""],
+["machicó","ma·chi·có","gato","",""],
+["grasté","gras·té","caballo","",""],
+["burí","bu·rí","vaca","","El buey es burú."],
+["chiricló","chi·ri·cló","pájaro","",""],
+["grel","grel","burro","",""]],
+"p":[
+["Abillaban os chuqueles","a·bi·llá·ban os chu·qué·les","Venían los perros",[]],
+["Lanelad goruy chinoró","la·ne·lád go·rúy chi·no·ró","Traed un ternero",[]],
+["Bus or basnó jillaba or chibé abilla","bus or bas·nó ji·llá·ba or chi·bé a·bí·lla","Cuando el gallo canta, el día viene",[]]]},
+
+{"n":"Cómo son las cosas",
+"w":[
+["ocono","o·có·no","esto/eso","",""],
+["baró","ba·ró","grande","","En femenino, barí."],
+["chinorré","chi·no·rré","pequeño","",""],
+["nebó","ne·bó","nuevo","","En femenino, nebí."],
+["chorré","cho·rré","malo/feo","","En femenino, chorrí."],
+["buchí","bu·chí","cosa","",""]],
+"p":[
+["¿Que buchí sinela ocona?","que bu·chí si·né·la o·có·na","¿Qué cosa es esta?",[]],
+["Na lanela chi e nebó","na la·né·la chi e ne·bó","No trae nada nuevo",[]],
+["Fetér sinela o puró","fe·tér si·né·la o pu·ró","Mejor es lo viejo",[]],
+["O manú lachó","o ma·nú la·chó","El hombre bueno",[]]],
+"g":["Más y mejor","Más es buter: buter baró, más grande. Mejor es fetér, y muy es but.",[2]]},
+
+{"n":"Los colores",
+"w":[
+["parnó","par·nó","blanco","",""],
+["gallardó","ga·llar·dó","negro","",""],
+["loló","lo·ló","rojo/encarnado","",""],
+["jul","jul","azul","",""],
+["bardry","bár·dri","verde","",""],
+["batacolé","ba·ta·co·lé","amarillo","",""]],
+"p":[
+["Diquelad acoi","di·que·lád a·cói","Mirad aquí",[]],
+["Dicó dui berdés","di·có dui ber·dés","Vio dos barcos",[]],
+["Presas han dicado minrías aquías","pré·sas han di·cá·do min·rí·as a·quí·as","Porque han visto mis ojos",[]]],
+"g":["Ver y mirar","Dicar es ver y diquelar, mirar. En español ha quedado «diquelar», darse cuenta de algo. Dicó, vio; han dicado, han visto; diquelad, mirad.",[0,1,2]]},
+
+{"n":"Números del 1 al 5",
+"w":[
+["yeque","yé·que","uno/un","",""],
+["dui","dui","dos","",""],
+["trin","trin","tres","",""],
+["ostar","os·tár","cuatro","",""],
+["panche","pán·che","cinco","","También pansch."]],
+"p":[
+["As dui aquías ya chichí","as dui a·quí·as ya chi·chí","Los dos ojos de la cara",[]],
+["As panche angustías ya bae","as pán·che an·gus·tí·as ya bá·e","Los cinco dedos de la mano",[]],
+["Manú tereló dui chaborés","ma·nú te·re·ló dui cha·bo·rés","Un hombre tuvo dos hijos",[]]],
+"g":["Números de la India","Dui, trin, ostar, panche son parientes de los números del hindi: do, tin, char, panch. Los gitanos salieron del norte de la India hace unos mil años y los trajeron consigo.",[0,1]]},
+
+{"n":"Números del 6 al 10",
+"w":[
+["jobe","jó·be","seis","",""],
+["ester","es·tér","siete","","También eftá."],
+["otor","o·tór","ocho","",""],
+["nebel","ne·bél","nueve","","También esnia."],
+["deque","dé·que","diez","",""],
+["ocana","o·cá·na","hora","",""]],
+"p":[
+["As jobe y macará","as jó·be y ma·ca·rá","Las seis y media",[]],
+["Sinaban eftá plalorés","si·ná·ban ef·tá pla·lo·rés","Eran siete hermanos",[]],
+["Les diñó deque estongrías","les di·ñó dé·que es·ton·grí·as","Les dio diez monedas",[]]]},
+
+{"n":"Sitios",
+"w":[
+["foró","fo·ró","ciudad","",""],
+["ulicha","u·lí·cha","calle","",""],
+["cachimaní","ca·chi·ma·ní","tienda","",""],
+["masqueró","mas·que·ró","plaza/mercado","",""],
+["acoi","a·cói","aquí","",""],
+["duque","dú·que","dónde","","También anduque."]],
+"p":[
+["Na sinela acoi","na si·né·la a·cói","No está aquí",[]],
+["Al dicar o forós","al di·cár o fo·rós","Al ver la ciudad",[]],
+["¿Anduque sinela a cumorra?","an·dú·que si·né·la a cu·mó·rra","¿Dónde está la habitación?",[]],
+["André o forós de David","an·dré o fo·rós de da·víd","En la ciudad de David",[]]],
+"g":["En es andré","André es en o dentro de: andré o forós, en la ciudad. Foró y forós son dos maneras de decir ciudad. Fuera es abrí, y de se dice e o ye.",[3]]},
+
+{"n":"La naturaleza",
+"w":[
+["bur","bur","monte/montaña","",""],
+["moró","mo·ró","mar","",""],
+["len","len","río","","El Guadalquivir es Len Baró, el río grande."],
+["carchtá","carch·tá","árbol","",""],
+["zujemia","zu·jé·mia","flor","",""],
+["chiquen","chí·quen","tierra/país","",""]],
+"p":[
+["Al bur es zetallas","al bur es ze·tá·llas","Al monte de los olivos",[]],
+["Abilló a pañí barí","a·bi·lló a pa·ñí ba·rí","Vino el diluvio",[]],
+["Saró bur","sa·ró bur","Todo monte",[]],
+["Najalelen á os bures","na·ja·lé·len á os bú·res","Que huyan a los montes",[]]]},
+
+{"n":"Qué tiempo hace",
+"w":[
+["cam","cam","sol","",""],
+["brijinda","bri·jín·da","lluvia","",""],
+["jibé","ji·bé","nieve","",""],
+["bear","be·ár","viento","",""],
+["barojil","ba·ro·jíl","frío","",""],
+["jar","jar","calor","",""]],
+"p":[
+["Jar querelará","jar que·re·la·rá","Hará calor",[]],
+["O cam ha chalado ostelý","o cam ha cha·lá·do os·te·lí","El sol se ha puesto",[]],
+["Chamulió al bear","cha·mu·lió al be·ár","Habló al viento",[]]],
+"g":["Hace calor","Querelar es hacer, y sirve también para el tiempo, como en español: jar querelará, hará calor.",[0]]},
+
+{"n":"Tengo hambre",
+"w":[
+["terelar","te·re·lár","tener","",""],
+["boquí","bo·quí","hambre","",""],
+["japillí","ja·pi·llí","sed","",""],
+["canguelo","can·gué·lo","miedo","","En español coloquial se dice igual."],
+["parné","par·né","dinero","","También ha pasado tal cual al español."],
+["gabicote","ga·bi·có·te","libro","",""]],
+"p":[
+["Terelaba boquís","te·re·lá·ba bo·quís","Tenía hambre",[]],
+["Sinelo merando de boquís","si·né·lo me·rán·do de bo·quís","Me estoy muriendo de hambre",[]],
+["¿Presás terelais dal?","pre·sás te·ré·lais dal","¿Por qué tenéis miedo?",[]],
+["Oté najabó saró o parné","o·té na·ja·bó sa·ró o par·né","Allí perdió todo el dinero",[]]],
+"g":["Tener y haber","Terelar es tener y también haber: terelo, tengo; terelas, tienes; terela, tiene. Dal es otra palabra para el miedo, la que usan los textos antiguos.",[0,2]]},
+
+{"n":"Ayer, hoy, mañana",
+"w":[
+["sejonia","se·jó·nia","hoy","","También achibés."],
+["acheté","a·che·té","ayer","",""],
+["callicó","ca·lli·có","mañana","",""],
+["acana","a·cá·na","ahora/ya","",""],
+["deltó","del·tó","siempre","",""],
+["nardian","nár·dian","nunca","",""]],
+"p":[
+["Achibés hemos dicado zibos","a·chi·bés hé·mos di·cá·do zí·bos","Hoy hemos visto maravillas",[]],
+["Deltó sinelas con-a-mangue","del·tó si·né·las con-a-mán·gue","Siempre estás conmigo",[]],
+["Acana sinela alachado","a·cá·na si·né·la a·la·chá·do","Ya ha sido encontrado",[]]]},
+
+{"n":"Saber y no saber",
+"w":[
+["ertinar","er·ti·nár","perdonar","",""],
+["jabillar","ja·bi·llár","entender/comprender","",""],
+["chanelar","cha·ne·lár","saber","","En español coloquial, «chanelar» es entender de algo."],
+["baribú","ba·ri·bú","mucho","",""],
+["frimé","fri·mé","poco","",""],
+["presas","pré·sas","porque/por qué","",""]],
+"p":[
+["Y caique chanela","y cái·que cha·né·la","Y nadie lo sabe",[]],
+["Na chanelan ma querelan","na cha·né·lan ma que·ré·lan","No saben lo que hacen",[]],
+["Presas cameló baribú","pré·sas ca·me·ló ba·ri·bú","Porque amó mucho",[]],
+["Na araquera buter sos chachipén","na a·ra·qué·ra bu·tér sos cha·chi·pén","No habla más que la verdad",[]]],
+"g":["Los nombres en -ipén","Con -ipén o -ipen se hacen nombres abstractos: chachipén, la verdad; lachipén, la bondad, de lachó; meripén, la muerte, de merar. «Chachi» y «chachipiruli» vienen de chachipén.",[3]]},
+
+{"n":"Comprar y pedir ayuda",
+"w":[
+["quichí","qui·chí","cuánto","",""],
+["quinar","qui·nár","comprar","",""],
+["bulmún","bul·mún","caro","",""],
+["ajilar","a·ji·lár","ayudar","",""],
+["salamitó","sa·la·mi·tó","médico","",""],
+["coto","có·to","hospital","",""]],
+"p":[
+["Na se quina buchí ni jandoró","na se quí·na bu·chí ni jan·do·ró","Nada se compra sin dinero",[]],
+["¿Y tucue quanto debisarelas?","y tú·cue quán·to de·bi·sa·ré·las","Y tú, ¿cuánto debes?",[]],
+["He quinado pansch yuntas de gorués","he qui·ná·do pansch yún·tas de go·rués","He comprado cinco yuntas de bueyes",[]]]},
+
+{"n":"De lunes a viernes",
+"w":[
+["dramia","drá·mia","semana","",""],
+["limitren","li·mí·tren","lunes","",""],
+["guergueré","guer·gue·ré","martes","",""],
+["siscundé","sis·cun·dé","miércoles","",""],
+["cascañé","cas·ca·ñé","jueves","",""],
+["ajoró","a·jo·ró","viernes","",""]],
+"p":[
+["Dui begais sarí semana","dui bé·gais sa·rí se·má·na","Dos veces cada semana",[]],
+["André ocolas chibeses","an·dré o·có·las chi·bé·ses","En aquellos días",[]],
+["Cata chibés","cá·ta chi·bés","Cada día",[]]]},
+
+{"n":"Fiestas y meses",
+"w":[
+["canché","can·ché","sábado","",""],
+["curcó","cur·có","domingo","",""],
+["ulaque","u·lá·que","fiesta","",""],
+["chonó","cho·nó","mes","",""],
+["breje","bré·je","año","","También dañé."],
+["romandiñipen","ro·man·di·ñí·pen","boda","",""]],
+"p":[
+["Os ulaques ya cangrí","os u·lá·ques ya can·grí","Las fiestas de la iglesia",[]],
+["Alpandy ta Quindalé grovelan or dañé","al·pán·di ta quin·da·lé gro·vé·lan or da·ñé","Abril y mayo hacen el año",[]],
+["Pansch chonós","pansch cho·nós","Cinco meses",[]],
+["Or breje otorgrés","or bré·je o·tor·grés","El año ochocientos",[]]]},
+
+{"n":"La ropa",
+"w":[
+["lima","lí·ma","camisa","",""],
+["solebá","so·le·bá","media/calcetín","",""],
+["castorró","cas·to·rró","sombrero","",""],
+["plasta","plás·ta","capa","",""],
+["tirajay","ti·ra·jáy","zapato","",""],
+["cherja","chér·ja","falda","",""]],
+"p":[
+["Ni tereleis dui coneles","ni te·ré·leis dui co·né·les","Ni tengáis dos túnicas",[]],
+["Sinaba acana vestido","si·ná·ba a·cá·na ves·tí·do","Ya estaba vestido",[]],
+["O manú sos terela duis coneles","o ma·nú sos te·ré·la duis co·né·les","El hombre que tiene dos túnicas",[]]],
+"g":["Sos es que","Para unir frases se usa sos: o manú sos terela, el hombre que tiene. Vale para personas y para cosas.",[2]]},
+
+{"n":"Verbos de cada día",
+"w":[
+["jamar","ja·már","comer","","También jalar, que se dice igual en español coloquial."],
+["sornar","sor·nár","dormir","","De aquí viene «sobar», por su hermano sobelar."],
+["randiñar","ran·di·ñár","trabajar","",""],
+["lirenar","li·re·nár","leer","",""],
+["libanar","li·ba·nár","escribir","",""],
+["guiyabar","gui·ya·bár","cantar","",""]],
+"p":[
+["Y jamaron os sarés","y ja·má·ron os sa·rés","Y comieron todos",[]],
+["Andiar sinela libanado","an·diár si·né·la li·ba·ná·do","Así está escrito",[]],
+["Chitelame de jamar","chi·te·lá·me de ja·már","Ponme de comer",[]],
+["Na sinela mulí a bedorí sino que sobela","na si·né·la mu·lí a be·do·rí sí·no que so·bé·la","La muchacha no está muerta, sino que duerme",[]]],
+"g":["Contar en pasado","El pasado es el del español: jamé, comí; jamaste, comiste; jamó, comió; jamaron, comieron. Con todos los verbos es igual, sin excepciones.",[0]]},
+
+{"n":"Querer, poder, ir",
+"w":[
+["camelar","ca·me·lár","querer/amar","","En español, «camelar» es enamorar o embaucar."],
+["astisar","as·ti·sár","poder","",""],
+["chalar","cha·lár","ir/irse","",""],
+["abillar","a·bi·llár","venir/llegar","",""],
+["querar","que·rár","hacer","","También querelar."],
+["penar","pe·nár","decir","",""]],
+"p":[
+["¿Qué querelaremos?","qué que·re·la·ré·mos","¿Qué haremos?",[]],
+["Te camelan dicar","te ca·mé·lan di·cár","Te quieren ver",[]],
+["Mangue jomte chalar","mán·gue jóm·te cha·lár","Tengo que ir",[]],
+["¿Pues coin astisarela salvarse?","pues coin as·ti·sa·ré·la sal·vár·se","¿Pues quién puede salvarse?",[]]],
+"g":["Hace falta y se puede","Hay tres palabras que no cambian nunca: jomte, hace falta o hay que; astis, se puede, y nastis, no se puede. Mangue jomte chalar es «me hace falta ir».",[2]]},
+
+{"n":"Lo que ha pasado",
+"w":[
+["dicao","di·cá·o","visto","",""],
+["chalao","cha·lá·o","ido","",""],
+["querao","que·rá·o","hecho","",""],
+["abillelao","a·bi·lle·lá·o","venido/llegado","",""],
+["penao","pe·ná·o","dicho/hablado","",""],
+["muló","mu·ló","muerto","","En femenino, mulí."]],
+"p":[
+["Terelo dicao á ó","te·ré·lo di·cá·o á ó","Lo he visto",[]],
+["¿Presás ne aisnas chalao?","pre·sás ne áis·nas cha·lá·o","¿Por qué no has ido?",[]],
+["Penó mangue querar ocono y terelo querao","pe·nó mán·gue que·rár o·có·no y te·ré·lo que·rá·o","Me dijo que lo hiciera, y lo he hecho",[]],
+["Acana terelan abillelao os manclayes","a·cá·na te·ré·lan a·bi·lle·lá·o os man·clá·yes","Ya han llegado los príncipes",[]]],
+"g":["He visto","«He visto» se dice con terelar y el verbo acabado en -ao: terelo dicao. La d de -ado se perdió hace mucho, igual que en el habla andaluza.",[0,2]]},
+
+{"n":"Encontrar el camino",
+"w":[
+["drun","drun","camino","",""],
+["yesdra","yés·dra","izquierda","",""],
+["bastaré","bas·ta·ré","derecho/a la derecha","",""],
+["aluné","a·lu·né","lejos","","También dur."],
+["sumparal","sum·pa·rál","cerca","",""],
+["cangrí","can·grí","iglesia","",""]],
+"p":[
+["Nacó de dur","na·có de dur","Pasó de lejos",[]],
+["Y pur sinaba sunparal","y pur si·ná·ba sun·pa·rál","Y cuando estaba cerca",[]],
+["Chal á os drunés","chal á os dru·nés","Ve a los caminos",[]],
+["Y junós sunparal al drun","y ju·nós sun·pa·rál al drun","Y ellos junto al camino",[]]]},
+
+{"n":"En la mesa",
+"w":[
+["lon","lon","sal","",""],
+["galuchí","ga·lu·chí","azúcar","",""],
+["ampio","ám·pio","aceite","",""],
+["poba","pó·ba","manzana","",""],
+["bitajimí","bi·ta·ji·mí","patata","",""],
+["aguí","a·guí","miel","",""]],
+"p":[
+["Lachí sinela la lon","la·chí si·né·la la lon","Buena es la sal",[]],
+["Cien pigotes de ampio","cien pi·gó·tes de ám·pio","Cien barriles de aceite",[]],
+["Y se perelaron","y se pe·re·lá·ron","Y se hartaron",[]]]},
+
+{"n":"El cuerpo",
+"w":[
+["jeró","je·ró","cabeza","",""],
+["aquí","a·quí","ojo","","No es nuestro «aquí», que en caló es acoi."],
+["muí","muí","boca","","«Mui», boca o cara, se oye también en español."],
+["baste","bás·te","mano","",""],
+["pinré","pin·ré","pie","","De aquí viene «pinreles»."],
+["garlochín","gar·lo·chín","corazón","",""]],
+"p":[
+["Buchara tun baste","bu·chá·ra tun bás·te","Extiende tu mano",[]],
+["Ardiñó as aquías al tarpé","ar·di·ñó as a·quí·as al tar·pé","Levantó los ojos al cielo",[]],
+["Diquelad minrías bastes y minrés pindrés","di·que·lád min·rí·as bás·tes y min·rés pin·drés","Mirad mis manos y mis pies",[]],
+["Pindrabeló saró sun garlochín","pin·dra·be·ló sa·ró sun gar·lo·chín","Abrió todo su corazón",[]]]},
+
+{"n":"El cielo y la música",
+"w":[
+["canriano","can·riá·no","verano","",""],
+["ven","ven","invierno","",""],
+["chimutrí","chi·mu·trí","luna","",""],
+["uchurgañí","u·chur·ga·ñí","estrella","",""],
+["tarpe","tár·pe","cielo","",""],
+["bajañí","ba·ja·ñí","guitarra","",""]],
+"p":[
+["Sunparal sinela o canriano","sun·pa·rál si·né·la o can·riá·no","Está cerca el verano",[]],
+["Se despandó o tarpe","se des·pan·dó o tár·pe","Se abrió el cielo",[]],
+["André o tarpe","an·dré o tár·pe","En el cielo",[]]],
+"g":["Ni primavera ni otoño","El diccionario de 1867 solo trae nombre para el verano, canriano, y el invierno, ven. Para las otras dos estaciones no da ninguno.",[0]]}]}

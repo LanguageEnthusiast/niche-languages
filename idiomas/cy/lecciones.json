@@ -1,0 +1,628 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, presentarse, la familia, comer y beber, contar, la hora y el tiempo.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]],
+["A1","Gales entera","La ciudad, los viajes, el trabajo, los gustos, los refranes y el himno.",[16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Helô!",
+"w":[
+["helo","jeló","hola","",""],
+["bore da","bóre da","buenos días","",""],
+["nos da","nos da","buenas noches","",""],
+["diolch","dyolj","gracias","",""],
+["hwyl","juil","adiós","",""],
+["iechyd da","yéjid da","salud (al brindar)","",""]],
+"f":[
+],
+"p":[
+["Bore da!","bóre da","¡Buenos días!",[]],
+["Nos da!","nos da","¡Buenas noches!",[]],
+["Diolch!","dyolj","¡Gracias!",[]],
+["Iechyd da!","yéjid da","¡Salud!",[]]],
+"g":["Letras que engañan","El galés se lee como se escribe, pero con otras cuentas: la w es una u, la u es casi una i, la f suena v y la ch es nuestra j. Es una lengua celta, hermana del bretón y del córnico, y la hablan más de medio millón de personas.",[]]},
+
+{"n":"Sut wyt ti?",
+"w":[
+["sut","sit","cómo","",""],
+["wyt ti","uit ti","estás/eres","",""],
+["ydych chi","édij ji","está usted/es usted","",""],
+["dw i","du i","estoy/soy","",""],
+["iawn","yaun","bien/muy","",""],
+["wedi blino","uédi blíno","cansado","",""]],
+"f":[
+["yn","en","(une el verbo)","",""]],
+"p":[
+["Sut wyt ti?","sit uit ti","¿Cómo estás?",[]],
+["Sut ydych chi?","sit édij ji","¿Cómo está usted?",[]],
+["Wyt ti'n iawn?","uit tin yaun","¿Estás bien?",[]],
+["Dw i wedi blino.","du i uédi blíno","Estoy cansado.",[]]],
+"g":["El verbo va primero","En galés la frase empieza por el verbo: dw i, estoy yo; wyt ti, estás tú. Detrás suele ir yn, que se queda en 'n después de vocal y no se traduce: wyt ti'n iawn.",[2,3]]},
+
+{"n":"Beth ydy dy enw di?",
+"w":[
+["beth","bez","qué","",""],
+["enw","énu","nombre","",""],
+["dy","de","tu","",""],
+["fy","ve","mi","",""],
+["pwy","puy","quién","",""],
+["ydy","ádi","es","",""]],
+"f":[
+["Siôn","shon","Siôn","",""],
+["di","di","tú (de refuerzo)","",""],
+["ydw i","ádu i","soy yo","",""]],
+"p":[
+["Beth ydy dy enw di?","bez ádi de énu di","¿Cuál es tu nombre?",[]],
+["Siôn ydy fy enw i.","shon ádi ve énu i","Mi nombre es Siôn.",[]],
+["Siôn ydw i.","shon ádu i","Soy Siôn.",[]]],
+"g":["Tu nombre tú","El posesivo abraza a la palabra: dy enw di, literalmente «tu nombre tú»; fy enw i, «mi nombre yo». Lo segundo se puede quitar. Siôn es Juan, y se dice «shon».",[0,1]]},
+
+{"n":"Siarad Cymraeg",
+"w":[
+["siarad","sharad","hablar","",""],
+["Cymraeg","kemráyg","galés","",""],
+["dysgu","désgi","aprender","",""],
+["deall","déalh","entender","",""],
+["ddim","dhim","no","",""],
+["ychydig","ejédig","un poco","",""]],
+"f":[
+["sy","si","que está","",""],
+["bach","baj","pequeño/pelín","",""]],
+"p":[
+["Wyt ti'n siarad Cymraeg?","uit tin sharad kemráyg","¿Hablas galés?",[]],
+["Dw i'n dysgu Cymraeg.","du in désgi kemráyg","Estoy aprendiendo galés.",[]],
+["Dw i ddim yn deall.","du i dhim en déalh","No entiendo.",[]],
+["Dw i'n siarad ychydig bach.","du in sharad ejédig baj","Hablo un poquito.",[]],
+["Pwy sy'n siarad?","puy sin sharad","¿Quién habla?",[]]],
+"g":["Un solo presente","Dw i'n dysgu vale para «aprendo» y para «estoy aprendiendo»: literalmente, «estoy yo en aprender». Para negar se mete ddim en medio: dw i ddim yn deall.",[1,2]]},
+
+{"n":"Ble wyt ti'n byw?",
+"w":[
+["ble","ble","dónde","",""],
+["byw","biu","vivir","",""],
+["dod","dod","venir","",""],
+["o","o","de","",""],
+["Cymru","kémri","Gales","",""],
+["dyn","din","hombre","",""]],
+"f":[
+["yng","ing","en","",""],
+["Nghymru","nghémri","Gales (tras yng)","",""],
+["Iwerddon","iuérdhon","Irlanda","",""]],
+"p":[
+["Ble wyt ti'n byw?","ble uit tin biu","¿Dónde vives?",[]],
+["Dw i'n byw yng Nghymru.","du in biu ing nghémri","Vivo en Gales.",[]],
+["Dw i'n dod o Iwerddon.","du in dod o iuérdhon","Vengo de Irlanda.",[]]],
+"g":["Palabras que cambian por delante","Cymru, Nghymru, Gymru: el principio de la palabra cambia según lo que lleve antes. Son las mutaciones, lo más celta del galés. No te agobies: aquí verás la forma cambiada en su tarjeta, al lado de la frase.",[1]]},
+
+{"n":"Y teulu",
+"w":[
+["mam","mam","madre","",""],
+["tad","tad","padre","",""],
+["brawd","braud","hermano","",""],
+["chwaer","juayr","hermana","",""],
+["mab","mab","hijo","",""],
+["merch","merj","hija","",""]],
+"f":[
+["dyma","dáma","este es/aquí está","",""],
+["mae","may","hay/está","",""],
+["gen i","gen i","conmigo","",""],
+["frawd","vraud","hermano (cambiado)","",""],
+["a","a","y","",""]],
+"p":[
+["Dyma fy mab.","dáma ve mab","Este es mi hijo.",[]],
+["Dyma fy merch.","dáma ve merj","Esta es mi hija.",[]],
+["Mae gen i frawd a chwaer.","may gen i vraud a juayr","Tengo un hermano y una hermana.",[]]],
+"g":["Hay conmigo","No existe el verbo tener: se dice que hay algo «conmigo», mae gen i. Los apellidos Jones, Davies o Williams son «hijo de Juan, de David, de Guillermo»; mab dio Map, y de ahí Powell y Pritchard.",[2]]},
+
+{"n":"Y tŷ",
+"w":[
+["tŷ","ti","casa","",""],
+["ystafell","estávelh","habitación","",""],
+["drws","drus","puerta","",""],
+["gwely","guéli","cama","",""],
+["cegin","kégin","cocina","",""],
+["cadair","kádayr","silla","",""]],
+"f":[
+["caea","káya","cierra","",""],
+["y","e","el/la","",""],
+["plîs","plis","por favor","",""],
+["mynd","mind","ir","",""],
+["i'r","ir","a la/al","",""],
+["rhentu","rrénti","alquilar","",""]],
+"p":[
+["Caea'r drws, plîs.","káyar drus plis","Cierra la puerta, por favor.",[]],
+["Dw i'n mynd i'r gwely.","du in mind ir guéli","Me voy a la cama.",[]],
+["Dw i'n rhentu tŷ.","du in rrénti ti","Estoy alquilando una casa.",[]]],
+"g":["Y, yr, 'r","El artículo es uno solo para todo: y, yr delante de vocal y 'r pegado a la vocal de antes. «Un» no se dice: tŷ es casa y también una casa.",[0,1]]},
+
+{"n":"Bwyd",
+"w":[
+["bwyd","buyd","comida","",""],
+["eisiau","íshe","querer","",""],
+["bara","bára","pan","",""],
+["caws","kaus","queso","",""],
+["wy","uy","huevo","",""],
+["cig","kig","carne","",""]],
+"f":[
+["brenin","brénin","rey","",""],
+["yw","iu","es (en los libros)","",""],
+["llwgu","lhúgi","morirse de hambre","",""]],
+"p":[
+["Dw i eisiau bwyd.","du i íshe buyd","Quiero comida.",[]],
+["Dw i'n llwgu.","du in lhúgi","Me muero de hambre.",[]],
+["Brenin y bwyd yw bara.","brénin e buyd iu bára","El rey de la comida es el pan.",[]]],
+"g":["Eisiau va sin yn","Con eisiau, querer, no se pone yn: dw i eisiau. Dw i eisiau bwyd es también la manera normal de decir «tengo hambre». De Gales son el bara brith, un pan con frutas, y el cawl, un guiso de cordero.",[0,2]]},
+
+{"n":"Te neu goffi?",
+"w":[
+["te","te","té","",""],
+["coffi","kófi","café","",""],
+["llaeth","lhayz","leche","",""],
+["siwgr","shúgur","azúcar","",""],
+["dŵr","dur","agua","",""],
+["cwrw","kúru","cerveza","",""]],
+"f":[
+["neu","ney","o","",""],
+["goffi","gófi","café (cambiado)","",""],
+["peint","peynt","pinta","",""],
+["laeth","layz","leche (cambiada)","",""],
+["paned","páned","taza","",""],
+["de","de","té (cambiado)","",""]],
+"p":[
+["Ydych chi eisiau te neu goffi?","édij ji íshe te ney gófi","¿Quiere usted té o café?",[]],
+["Peint o laeth, plîs.","peynt o layz plis","Una pinta de leche, por favor.",[]],
+["Wyt ti eisiau paned o de?","uit ti íshe páned o de","¿Quieres una taza de té?",[]]],
+"g":["La mutación suave","Es la más corriente: c pasa a g, t a d, p a b, y ll a l. Coffi, neu goffi; te, paned o de; llaeth, peint o laeth. La provocan palabras pequeñas como o, de, y neu, o.",[0,1,2]]},
+
+{"n":"Un, dau, tri",
+"w":[
+["un","in","uno","",""],
+["dau","day","dos","",""],
+["tri","tri","tres","",""],
+["pedwar","péduar","cuatro","",""],
+["pump","pimp","cinco","",""],
+["chwech","juej","seis","",""]],
+"f":[
+["mewn","miun","en (un, unos)","",""],
+["pum","pim","cinco (ante nombre)","",""],
+["munud","mínid","minuto","",""],
+["docyn","dókin","billete (cambiado)","",""],
+["os gwelwch yn dda","os guéluj en dha","por favor (de usted)","",""],
+["gath","gaz","gato (cambiado)","",""]],
+"p":[
+["Dau docyn, os gwelwch yn dda.","day dókin os guéluj en dha","Dos billetes, por favor.",[]],
+["Mewn pum munud.","miun pim mínid","En cinco minutos.",[]],
+["Mae gen i gath.","may gen i gaz","Tengo un gato.",[]]],
+"g":["En singular","Detrás de un número el nombre va en singular: pum munud, «cinco minuto». Os gwelwch yn dda es, palabra por palabra, «si lo ve usted bien».",[0,1]]},
+
+{"n":"Faint o'r gloch?",
+"w":[
+["saith","sayz","siete","",""],
+["wyth","uyz","ocho","",""],
+["naw","nau","nueve","",""],
+["deg","deg","diez","",""],
+["ugain","ígayn","veinte","",""],
+["cant","kant","cien","",""]],
+"f":[
+["faint","vaynt","cuánto","",""],
+["gloch","gloj","reloj/hora","",""],
+["hi","ji","ella","",""],
+["bydd","bidh","estará","",""],
+["yma","áma","aquí","",""],
+["tua","tía","hacia","",""]],
+"p":[
+["Faint o'r gloch ydy hi?","vaynt or gloj ádi ji","¿Qué hora es?",[]],
+["Bydd hi yma tua naw.","bidh ji áma tía nau","Ella estará aquí hacia las nueve.",[]],
+["Pump, tri, wyth, un, saith, dau.","pimp tri uyz in sayz day","Cinco, tres, ocho, uno, siete, dos.",[]]],
+"g":["Cuánto del reloj","La hora se pregunta con «¿cuánto del reloj es ella?». El tiempo y la hora son siempre «ella», hi. Antes se contaba de veinte en veinte, y aún se hace al decir la edad o la hora.",[0]]},
+
+{"n":"Y tywydd",
+"w":[
+["braf","brav","buen tiempo","",""],
+["oer","oyr","frío","",""],
+["glaw","glau","lluvia","",""],
+["eira","éyra","nieve","",""],
+["gwynt","guint","viento","",""],
+["haul","jayl","sol","",""]],
+"f":[
+["bwrw","búru","caer (del cielo)","",""]],
+"p":[
+["Mae hi'n braf.","may jin brav","Hace buen tiempo.",[]],
+["Mae hi'n oer.","may jin oyr","Hace frío.",[]],
+["Mae hi'n bwrw glaw.","may jin búru glau","Cae lluvia.",[]],
+["Mae hi'n bwrw eira.","may jin búru éyra","Cae nieve.",[]]],
+"g":["Llover a palos","Bwrw es golpear, echar: bwrw glaw, echar lluvia. Cuando cae a mares dicen que llueve «viejas y palos», hen wragedd a ffyn.",[2,3]]},
+
+{"n":"Heddiw a fory",
+"w":[
+["heddiw","jédhiu","hoy","",""],
+["fory","vóri","mañana","",""],
+["heno","jéno","esta noche","",""],
+["neithiwr","néyziur","anoche","",""],
+["dydd","didh","día","",""],
+["wythnos","úyznos","semana","",""]],
+"f":[
+["ai","ay","¿acaso?","",""],
+["Mawrth","maurz","martes/marzo","",""],
+["fydd","vidh","será","",""],
+["pa","pa","qué (cuál)","",""],
+["ddiwrnod","dhíurnod","día (cambiado)","",""],
+["allan","álhan","fuera","",""]],
+"p":[
+["Pa ddiwrnod ydy hi heddiw?","pa dhíurnod ádi ji jédhiu","¿Qué día es hoy?",[]],
+["Ai dydd Mawrth fydd hi fory?","ay didh maurz vidh ji vóri","¿Será martes mañana?",[]],
+["Wyt ti'n mynd allan heno?","uit tin mind álhan jéno","¿Sales fuera esta noche?",[]]],
+"g":["Los días, a la romana","Dydd Llun, Mawrth, Mercher, Iau, Gwener, Sadwrn y Sul: luna, Marte, Mercurio, Júpiter, Venus, Saturno y sol. Semana es wythnos, «ocho noches», contando las dos puntas.",[1]]},
+
+{"n":"Lliwiau",
+"w":[
+["coch","koj","rojo","",""],
+["gwyn","guin","blanco","",""],
+["du","di","negro","",""],
+["gwyrdd","guirdh","verde","",""],
+["glas","glas","azul","",""],
+["melyn","mélin","amarillo","",""]],
+"f":[
+["hoff","jof","favorito","",""],
+["liw","liu","color (cambiado)","",""],
+["nid","nid","no (al principio)","",""],
+["aur","ayr","oro","",""],
+["popeth","pópez","todo","",""]],
+"p":[
+["Beth ydy dy hoff liw?","bez ádi de jof liu","¿Cuál es tu color favorito?",[]],
+["Coch ydy fy hoff liw.","koj ádi ve jof liu","El rojo es mi color favorito.",[]],
+["Nid aur yw popeth melyn.","nid ayr iu pópez mélin","No es oro todo lo amarillo.",[]]],
+"g":["El dragón rojo","Y Ddraig Goch, el dragón rojo, es el de la bandera. La leyenda cuenta que venció bajo tierra a un dragón blanco, el de los sajones. Glas es azul, y también el verde de la hierba.",[1,2]]},
+
+{"n":"Y corff",
+"w":[
+["pen","pen","cabeza","",""],
+["llaw","lhau","mano","",""],
+["coes","koys","pierna","",""],
+["llygad","lhégad","ojo","",""],
+["calon","kálon","corazón","",""],
+["poen","poyn","dolor","",""]],
+"f":[
+["gur","gir","dolor (de cabeza)","",""],
+["boen","boyn","dolor (cambiado)","",""],
+["cenedl","kénedl","nación","",""],
+["heb","jeb","sin","",""],
+["iaith","yayz","lengua","",""],
+["galon","gálon","corazón (cambiado)","",""]],
+"p":[
+["Mae gen i gur pen.","may gen i gir pen","Tengo dolor de cabeza.",[]],
+["Mae gen i boen yma.","may gen i boyn áma","Tengo dolor aquí.",[]],
+["Cenedl heb iaith, cenedl heb galon.","kénedl jeb yayz kénedl jeb gálon","Nación sin lengua, nación sin corazón.",[]]],
+"g":["Pen, la punta","Pen es cabeza y también cima o punta: por eso hay tantos Pen en el mapa, en Gales, en Cornualles y en Bretaña. La última frase es el refrán más citado del galés.",[2]]},
+
+{"n":"Anifeiliaid",
+"w":[
+["ci","ki","perro","",""],
+["cath","kaz","gato","",""],
+["ceffyl","kéfil","caballo","",""],
+["dafad","dávad","oveja","",""],
+["aderyn","adérin","pájaro","",""],
+["draig","drayg","dragón","",""]],
+"f":[
+["ofni","óvni","temer","",""],
+["cŵn","kun","perros","",""],
+["gwell","guelh","mejor","",""],
+["na","na","que (al comparar)","",""],
+["drwg","drug","malo","",""]],
+"p":[
+["Dw i'n ofni cŵn.","du in óvni kun","Temo a los perros.",[]],
+["Gwell ci da na dyn drwg.","guelh ki da na din drug","Mejor perro bueno que hombre malo.",[]],
+["Mae gen i gath.","may gen i gaz","Tengo un gato.",[]]],
+"g":["Más ovejas que gente","En Gales hay unas tres ovejas por persona. Y el corgi, el perro de patas cortas de la reina, es galés de nombre y de origen: cor-gi, perro enano.",[1]]},
+
+{"n":"Yn y dref",
+"w":[
+["tref","trev","ciudad","",""],
+["stryd","strid","calle","",""],
+["ysbyty","esbéti","hospital","",""],
+["gorsaf","górsav","estación","",""],
+["siop","shop","tienda","",""],
+["ysgol","ésgol","escuela","",""]],
+"f":[
+["orsaf","órsav","estación (cambiada)","",""],
+["trowch","tróuj","gire","",""],
+["chwith","juiz","izquierda","",""],
+["dde","dhe","derecha","",""]],
+"p":[
+["Ble mae'r ysbyty?","ble mayr esbéti","¿Dónde está el hospital?",[]],
+["Ble mae'r orsaf?","ble mayr órsav","¿Dónde está la estación?",[]],
+["Trowch i'r chwith.","tróuj ir juiz","Gire a la izquierda.",[]],
+["Trowch i'r dde.","tróuj ir dhe","Gire a la derecha.",[]]],
+"g":["El artículo cambia a las mujeres","Los nombres femeninos cambian detrás del artículo: gorsaf, yr orsaf; tref, y dref. Los masculinos se quedan igual. El pueblo con el nombre más largo de Europa, 58 letras, está en la isla de Anglesey.",[1]]},
+
+{"n":"Teithio",
+"w":[
+["bws","bus","autobús","",""],
+["trên","tren","tren","",""],
+["tocyn","tókin","billete","",""],
+["car","kar","coche","",""],
+["ffordd","fordh","camino","",""],
+["awyren","auéren","avión","",""]],
+"f":[
+["pam","pam","por qué","",""],
+["hwyr","juyr","tarde","",""],
+["Abertawe","abertáue","Swansea","",""],
+["colli","kólhi","perder","",""],
+["nhocyn","nhókin","billete (tras fy)","",""]],
+"p":[
+["Ble mae'r bws yma'n mynd?","ble mayr bus áman mind","¿Adónde va este autobús?",[]],
+["Pam mae'r bws yn hwyr?","pam mayr bus en juyr","¿Por qué llega tarde el autobús?",[]],
+["Ydy'r trên yma'n mynd i Abertawe?","ádir tren áman mind i abertáue","¿Va este tren a Swansea?",[]],
+["Dw i wedi colli fy nhocyn.","du i uédi kólhi ve nhókin","He perdido mi billete.",[]]],
+"g":["He perdido","Con wedi en lugar de yn se habla de lo que ya ha pasado: dw i'n colli, pierdo; dw i wedi colli, he perdido. Yma detrás del nombre quiere decir este: y bws yma. Aber, en Abertawe, es desembocadura.",[0,3]]},
+
+{"n":"Siopa",
+"w":[
+["arian","áryan","dinero","",""],
+["prynu","préni","comprar","",""],
+["drud","drid","caro","",""],
+["rhad","rrad","barato","",""],
+["punt","pint","libra","",""],
+["bag","bag","bolsa","",""]],
+"f":[
+["unffordd","ínfordh","de ida","",""],
+["does","doys","no hay","",""],
+["newid","níuid","cambio","",""],
+["costio","kóstyo","costar","",""]],
+"p":[
+["Faint ydy tocyn unffordd?","vaynt ádi tókin ínfordh","¿Cuánto es un billete de ida?",[]],
+["Ydych chi eisiau bag?","édij ji íshe bag","¿Quiere usted una bolsa?",[]],
+["Does gen i ddim newid.","doys gen i dhim níuid","No tengo cambio.",[]],
+["Mae'n costio tri deg punt.","mayn kóstyo tri deg pint","Cuesta treinta libras.",[]]],
+"g":["Tres diez","Las decenas se hacen contando dieces: dau ddeg, veinte; tri deg, treinta. Arian es dinero y plata. Does es la negación de mae: no hay.",[2,3]]},
+
+{"n":"Help!",
+"w":[
+["meddyg","médhig","médico","",""],
+["sâl","sal","enfermo","",""],
+["ffôn","fon","teléfono","",""],
+["helpu","jélpi","ayudar","",""],
+["ar goll","ar golh","perdido","",""],
+["tân","tan","fuego","",""]],
+"f":[
+["alla i","álha i","puedo yo","",""],
+["eich","eyj","su (de usted)","",""],
+["bod","bod","pasar/ser","",""]],
+"p":[
+["Dw i'n sâl.","du in sal","Estoy enfermo.",[]],
+["Dw i ar goll.","du i ar golh","Estoy perdido.",[]],
+["Alla i eich helpu chi?","álha i eyj jélpi ji","¿Puedo ayudarle?",[]],
+["Beth sy'n bod?","bez sin bod","¿Qué pasa?",[]]],
+"g":["Llamar a la policía","En Gales la ambulancia, la policía y los letreros de la carretera están en las dos lenguas, porque desde 2011 el galés es oficial. En el hospital puedes pedir que te atiendan en galés.",[2,3]]},
+
+{"n":"Gwaith",
+"w":[
+["gwaith","guayz","trabajo","",""],
+["athro","ázro","maestro","",""],
+["gweithio","guéyzyo","trabajar","",""],
+["swyddfa","súydhva","oficina","",""],
+["dechrau","déjray","empezar","",""],
+["ysgrifennu","esgrivénni","escribir","",""]],
+"f":[
+["waith","uayz","trabajo (cambiado)","",""],
+["deuparth","déyparz","dos tercios","",""],
+["ei","ey","su","",""],
+["ddechrau","dhéjray","empezar (cambiado)","",""]],
+"p":[
+["Ble wyt ti'n gweithio?","ble uit tin guéyzyo","¿Dónde trabajas?",[]],
+["Wyt ti'n athro?","uit tin ázro","¿Eres maestro?",[]],
+["Beth ydy dy waith?","bez ádi de uayz","¿Cuál es tu trabajo?",[]],
+["Deuparth gwaith ei ddechrau.","déyparz guayz ey dhéjray","Dos tercios del trabajo es empezarlo.",[]]],
+"g":["Oficios convertidos en apodo","Como hay tantos Jones, en los pueblos se añade el oficio: Jones the Milk, el lechero; Dai Bread, David el panadero. El refrán es uno de los más usados.",[3]]},
+
+{"n":"Chwarae",
+"w":[
+["chwarae","juáray","jugar","",""],
+["canu","káni","cantar","",""],
+["dawnsio","dáunsho","bailar","",""],
+["gêm","gem","partido","",""],
+["cerddoriaeth","kerdhóryayz","música","",""],
+["ennill","énnilh","ganar","",""]],
+"f":[
+["rygbi","rágbi","rugby","",""],
+["gallu","gálhi","poder","",""],
+["enillodd","enílhodh","ganó","",""]],
+"p":[
+["Wyt ti'n chwarae rygbi?","uit tin juáray rágbi","¿Juegas al rugby?",[]],
+["Dw i ddim yn gallu dawnsio!","du i dhim en gálhi dáunsho","¡No puedo bailar!",[]],
+["Pwy sy'n ennill?","puy sin énnilh","¿Quién está ganando?",[]],
+["Pwy enillodd?","puy enílhodh","¿Quién ganó?",[]]],
+"g":["La tierra de la canción","El rugby es casi una religión, y antes del partido el estadio entero canta el himno a voces. En agosto se celebra el Eisteddfod, una semana de concursos de poesía y canto, todo en galés.",[0,2]]},
+
+{"n":"Amser",
+"w":[
+["amser","ámser","tiempo (que pasa)","",""],
+["awr","aur","hora (de duración)","",""],
+["mis","mis","mes","",""],
+["blwyddyn","blúydhin","año","",""],
+["prynhawn","prénhaun","tarde (del día)","",""],
+["nawr","naur","ahora","",""]],
+"f":[
+["a ddengys","a dhéngis","que mostrará","",""],
+["hwyrach","júyraj","más tarde","",""]],
+"p":[
+["Amser a ddengys.","ámser a dhéngis","El tiempo lo dirá.",[]],
+["Athro da yw amser.","ázro da iu ámser","Buen maestro es el tiempo.",[]],
+["Gwell hwyr na hwyrach.","guelh juyr na júyraj","Mejor tarde que más tarde.",[]],
+["Mewn awr.","miun aur","En una hora.",[]]],
+"g":["Nawr y rwan","En el sur ahora se dice nawr, y en el norte rwan: la misma palabra, del revés. También cambian la leche, llaeth y llefrith, y él, e y o. Este curso va más con el sur, pero se entienden.",[1,2]]},
+
+{"n":"Dw i'n hoffi",
+"w":[
+["hoffi","jófi","gustar","",""],
+["caru","kári","querer (amar)","",""],
+["llyfr","lhivr","libro","",""],
+["ffilm","film","película","",""],
+["gwin","guin","vino","",""],
+["pysgod","pésgod","pescado","",""]],
+"f":[
+["hwn","jun","esto","",""],
+["ffrog","frog","vestido","",""]],
+"p":[
+["Dw i'n hoffi hwn.","du in jófi jun","Me gusta esto.",[]],
+["Dw i'n hoffi dy ffrog.","du in jófi de frog","Me gusta tu vestido.",[]],
+["Dw i eisiau prynu llyfr Cymraeg.","du i íshe préni lhivr kemráyg","Quiero comprar un libro en galés.",[]],
+["Dw i ddim yn hoffi'r glaw.","du i dhim en jófir glau","No me gusta la lluvia.",[]]],
+"g":["Un libro en galés","La Biblia se tradujo al galés en 1588, y eso salvó la lengua: había algo que leer en cada pueblo. Los adjetivos y las lenguas van detrás del nombre: llyfr Cymraeg.",[0,2]]},
+
+{"n":"Môr a mynydd",
+"w":[
+["môr","mor","mar","",""],
+["mynydd","ménidh","montaña","",""],
+["afon","ávon","río","",""],
+["traeth","trayz","playa","",""],
+["carreg","kárreg","piedra","",""],
+["bywyd","béuyd","vida","",""]],
+"f":[
+["fel","vel","como","",""],
+["aros","áros","quedarse","",""],
+["mynyddau","menédhay","montañas","",""],
+["mawr","maur","grande","",""],
+["allwch chi","álhuj ji","puede usted","",""],
+["argymell","argémelh","recomendar","",""]],
+"p":[
+["Fel yr afon i'r môr yw bywyd dyn.","vel er ávon ir mor iu béuyd din","Como el río al mar es la vida del hombre.",[]],
+["Aros mae'r mynyddau mawr.","áros mayr menédhay maur","Se quedan las grandes montañas.",[]],
+["Allwch chi argymell traeth da?","álhuj ji argémelh trayz da","¿Puede usted recomendar una buena playa?",[]]],
+"g":["Nuestras vidas son los ríos","El refrán dice lo mismo que Jorge Manrique. El segundo verso es de Ceiriog: lo tienes entero en «Poemas». La montaña más alta es Yr Wyddfa, 1085 metros, que en inglés llaman Snowdon.",[0,1]]},
+
+{"n":"Diarhebion",
+"w":[
+["iechyd","yéjid","salud","",""],
+["cyfoeth","kévoyz","riqueza","",""],
+["trysor","trésor","tesoro","",""],
+["cyfaill","kévaylh","amigo","",""],
+["cymydog","kemédog","vecino","",""],
+["cwsg","kusg","sueño","",""]],
+"f":[
+["gorau","góray","el mejor","",""],
+["cystal","késtal","tan bueno","",""],
+["â","a","como (con)","",""],
+["cheffyl","jéfil","caballo (cambiado)","",""]],
+"p":[
+["Gorau cyfoeth, iechyd.","góray kévoyz yéjid","La mejor riqueza, la salud.",[]],
+["Enw da yw'r trysor gorau.","énu da iur trésor góray","Un buen nombre es el mejor tesoro.",[]],
+["Cyfaill da cystal â cheffyl.","kévaylh da késtal a jéfil","Un buen amigo, tan bueno como un caballo.",[]]],
+"g":["Otra mutación","Detrás de â, con o como, y de a, y, la c se hace ch, la p ph y la t th: ceffyl, â cheffyl. Es la mutación aspirada, y va quedando menos en la calle.",[2]]},
+
+{"n":"Sut un ydy hi?",
+"w":[
+["gwallt","gualht","pelo","",""],
+["byr","bir","corto","",""],
+["hir","jir","largo","",""],
+["ifanc","ívank","joven","",""],
+["hen","jen","viejo","",""],
+["tal","tal","alto","",""]],
+"f":[
+["ganddi","gándhi","con ella","",""],
+["wallt","ualht","pelo (cambiado)","",""],
+["cyrliog","kérlyog","rizado","",""],
+["ganddo","gándho","con él","",""],
+["syth","siz","liso","",""],
+["oed","oyd","edad","",""]],
+"p":[
+["Mae ganddi wallt hir cyrliog.","may gándhi ualht jir kérlyog","Tiene el pelo largo y rizado (ella).",[]],
+["Mae ganddo wallt byr syth.","may gándho ualht bir siz","Tiene el pelo corto y liso (él).",[]],
+["Faint ydy dy oed di?","vaynt ádi de oyd di","¿Cuál es tu edad?",[]]],
+"g":["Conmigo, contigo","Las preposiciones se conjugan: gen i, conmigo; ganddo, con él; ganddi, con ella. Pasa en todas las lenguas celtas. Hen es de los pocos adjetivos que van delante: hen wlad, vieja tierra.",[0,1]]},
+
+{"n":"Gwlad y gân",
+"w":[
+["gwlad","gúlad","país","",""],
+["cân","kan","canción","",""],
+["bardd","bardh","poeta","",""],
+["tafod","távod","lengua (de la boca)","",""],
+["telyn","télin","arpa","",""],
+["rhyddid","rrédhid","libertad","",""]],
+"f":[
+["pleidiol","pléydyol","fiel","",""],
+["wyf","uiv","soy (en los libros)","",""],
+["beirdd","beyrdh","poetas","",""],
+["chantorion","jantóryon","cantores","",""],
+["wlad","úlad","país (cambiado)","",""],
+["nhadau","nháday","padres (tras fy)","",""]],
+"p":[
+["Gwlad! Gwlad! Pleidiol wyf i'm gwlad.","gúlad gúlad pléydyol uiv im gúlad","¡País! ¡País! Soy fiel a mi país.",[]],
+["Gwlad beirdd a chantorion.","gúlad beyrdh a jantóryon","País de poetas y cantores.",[]],
+["Mae hen wlad fy nhadau.","may jen úlad ve nháday","El viejo país de mis padres.",[]]],
+"g":["El himno","Lo compusieron en 1856 un tejedor de Pontypridd y su hijo. De él copiaron el suyo los bretones y los córnicos: la misma música con otra letra. Lo tienes en «Poemas».",[0,1,2]]},
+
+{"n":"Gwyliau",
+"w":[
+["gwyliau","gúylyay","vacaciones","",""],
+["haf","jav","verano","",""],
+["gaeaf","gáyav","invierno","",""],
+["gwanwyn","guánuyn","primavera","",""],
+["hydref","jédrev","otoño","",""],
+["Nadolig","nadólig","Navidad","",""]],
+"f":[
+["edrych ymlaen","édrij émlayn","tener ganas","",""],
+["at","at","hacia (con ganas)","",""],
+["pryd","prid","cuándo","",""],
+["ben-blwydd","ben bluydh","cumpleaños (cambiado)","",""],
+["ar wyliau","ar úylyay","de vacaciones","",""]],
+"p":[
+["Dw i'n edrych ymlaen at yr haf.","du in édrij émlayn at er jav","Tengo ganas de que llegue el verano.",[]],
+["Pryd mae dy ben-blwydd?","prid may de ben bluydh","¿Cuándo es tu cumpleaños?",[]],
+["Ble wyt ti'n mynd ar wyliau?","ble uit tin mind ar úylyay","¿Adónde vas de vacaciones?",[]]],
+"g":["Mirar hacia delante","Edrych ymlaen at es mirar hacia delante, hacia algo. En Año Nuevo sale la Mari Lwyd, una calavera de yegua con cintas que va de puerta en puerta retando a cantar versos.",[0]]},
+
+{"n":"Y dafarn",
+"w":[
+["tafarn","távarn","taberna","",""],
+["cinio","kínyo","comida del mediodía","",""],
+["brecwast","brékuast","desayuno","",""],
+["cawl","kaul","sopa","",""],
+["bil","bil","cuenta","",""],
+["blasus","blásis","rico (sabroso)","",""]],
+"f":[
+["gawn ni","gaun ni","nos da","",""],
+["dafarn","dávarn","taberna (cambiada)","",""]],
+"p":[
+["Dw i'n mynd i'r dafarn heno.","du in mind ir dávarn jéno","Voy a la taberna esta noche.",[]],
+["Gawn ni'r bil, plîs?","gaun nir bil plis","¿Nos da la cuenta, por favor?",[]],
+["Beth ydy cawl y dydd?","bez ádi kaul e didh","¿Cuál es la sopa del día?",[]]],
+"g":["El idioma del cielo","Los galeses lo llaman en broma yr hen iaith, la vieja lengua, o iaith y nefoedd, la lengua del cielo: la que hablan allí arriba. Así no hay que cambiar.",[0,2]]},
+
+{"n":"Cariad",
+"w":[
+["cariad","káryad","amor","",""],
+["gŵr","gur","marido","",""],
+["gwraig","gúrayg","esposa","",""],
+["plant","plant","niños","",""],
+["cusan","kísan","beso","",""],
+["priodi","pryódi","casarse","",""]],
+"f":[
+["ngwraig","ngúrayg","esposa (tras fy)","",""],
+["briod","bryod","casado","",""],
+["oes","oys","hay (al preguntar)","",""],
+["gen ti","gen ti","contigo","",""],
+["blant","blant","niños (cambiado)","",""]],
+"p":[
+["Dyma fy ngwraig.","dáma ve ngúrayg","Esta es mi esposa.",[]],
+["Dyma ei gŵr.","dáma ey gur","Este es su marido.",[]],
+["Wyt ti'n briod?","uit tin bryod","¿Estás casado?",[]],
+["Oes gen ti blant?","oys gen ti blant","¿Tienes niños?",[]]],
+"g":["San Dwynwen","El día de los enamorados galés es el 25 de enero, el de santa Dwynwen. Los novios regalaban cucharas de madera talladas a mano, las lovespoons, con corazones, llaves y cadenas.",[0,3]]},
+
+{"n":"Cymru am byth",
+"w":[
+["undod","índod","unión","",""],
+["nerth","nerz","fuerza","",""],
+["castell","kástelh","castillo","",""],
+["pont","pont","puente","",""],
+["tir","tir","tierra","",""],
+["seren","séren","estrella","",""]],
+"f":[
+["pawb","paub","todos","",""],
+["dŷ","di","casa (cambiada)","",""],
+["bydded","bédhed","que sea","",""],
+["barhau","bárray","durar (cambiado)","",""]],
+"p":[
+["Mewn undod mae nerth.","miun índod may nerz","En la unión está la fuerza.",[]],
+["Castell pawb, ei dŷ.","kástelh paub ey di","El castillo de cada uno, su casa.",[]],
+["O bydded i'r hen iaith barhau.","o bédhed ir jen yayz bárray","Oh, que la vieja lengua dure.",[]]],
+"g":["Has llegado al final","Cymru am byth quiere decir «Gales para siempre», y Cymru, «los compatriotas». Gales, en cambio, es como los llamaban los sajones: extranjeros. El último verso cierra el himno. Hwyl!",[2]]}]}

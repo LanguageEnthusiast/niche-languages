@@ -1,0 +1,28 @@
+{"texto":"Son 22 letras, todas consonantes, y se escriben de derecha a izquierda, sin unirse. Las vocales no se escriben: las pone quien lee. Cada letra empezó siendo un dibujo, y su nombre dice de qué: buey, casa, puerta, ojo. Los griegos las tomaron hacia el siglo IX a. C., usaron algunas para las vocales, y de ahí salió nuestro abecedario. Toca una letra para ver su nombre y un ejemplo.",
+
+"letras":[
+["𐤀","alef","corte de voz","Buey. Un golpe en la garganta, casi mudo. Es nuestra A tumbada.","𐤀𐤁"],
+["𐤁","bet","b","Casa. De aquí sale la B.","𐤁𐤕"],
+["𐤂","guimel","g","Quizá camello. De aquí salen la C y la G.","𐤂𐤃𐤓"],
+["𐤃","dalet","d","Puerta. De aquí sale la D.","𐤃𐤁𐤓"],
+["𐤄","he","h suave","Una h como la del inglés. Los griegos la hicieron vocal: es la E.","𐤄𐤀"],
+["𐤅","waw","w, u","Clavo. De aquí salen la F, la U, la V, la W y la Y.","𐤅𐤀𐤋"],
+["𐤆","zayin","z","Arma. Una z que zumba. De aquí sale la Z.","𐤆𐤓𐤏"],
+["𐤇","het","j","Valla. Una j raspada. De aquí sale la H.","𐤇𐤉𐤌"],
+["𐤈","tet","t","Una t con la garganta apretada.","𐤇𐤈𐤓"],
+["𐤉","yod","y","Mano. De aquí salen la I y la J.","𐤉𐤃"],
+["𐤊","kaf","k","Palma de la mano. De aquí sale la K.","𐤊𐤎𐤐"],
+["𐤋","lamed","l","Vara de pastor. De aquí sale la L.","𐤋𐤊"],
+["𐤌","mem","m","Agua. De aquí sale la M.","𐤌𐤋𐤊"],
+["𐤍","nun","n","Serpiente o pez. De aquí sale la N.","𐤍𐤃𐤓"],
+["𐤎","samek","s","Poste. La s de siempre.","𐤎𐤐𐤓"],
+["𐤏","ayin","apretón de garganta","Ojo. Un sonido que el español no tiene; se escribe ʿ. Los griegos la hicieron vocal: es la O.","𐤏𐤍"],
+["𐤐","pe","p","Boca. De aquí sale la P.","𐤐𐤕𐤇"],
+["𐤑","sade","ts","Una s con la garganta apretada; aquí, ts.","𐤑𐤓"],
+["𐤒","qof","k de atrás","Una k dicha en la garganta. De aquí sale la Q.","𐤒𐤋"],
+["𐤓","rosh","r","Cabeza. De aquí sale la R.","𐤓𐤁"],
+["𐤔","shin","sh","Diente. De aquí sale la S.","𐤔𐤌𐤔"],
+["𐤕","taw","t","Marca. De aquí sale la T, que era una cruz.","𐤕𐤍𐤕"]],
+
+"grupos":[[0,5,"Las cinco primeras son nuestra A, B, C, D y E, vueltas del revés: se escribían hacia el otro lado."],[5,10,"De la 𐤅 salieron cinco letras nuestras. La 𐤇 es el origen de la H, que entonces sí sonaba."],[10,15,"K, L, M, N: el mismo orden que hoy, tres mil años después."],[15,22,"La 𐤏 es un ojo, y acabó siendo la O. Al final, Q, R, S y T, también en su sitio."]],
+"ejemplos":[]}

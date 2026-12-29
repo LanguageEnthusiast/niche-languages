@@ -1,0 +1,308 @@
+{"niveles":[
+["Cups, stones and gods","Read what the Gauls carved on spindles, cups and sanctuaries, from chat-up lines to dedications."],
+["Magic, advice and calendar","The Chamalières prayer, the Lezoux plate, the ordinals and the months."]],
+
+"lecciones":[
+{"n":"I am a girl",
+"w":[
+["girl","geh-neh-tah"],
+["I am","ee-mee"],
+["good","dah-gah"],
+["pretty","weem-pee"],
+["lass","gnah-tah"],
+["take (order)","gah-bee"]],
+"f":[
+["come (order)","moh-nee"]],
+"p":[
+["I am a girl, good and pretty.","geh-neh-tah ee-mee dah-gah weem-pee"],
+["Come, lass, take!","moh-nee gnah-tah gah-bee"]],
+"g":["Flirting in Gaulish","These sentences are carved on spindle whorls, the weights used for spinning, which boys gave to girls. The second goes on with a compliment that specialists don't dare to translate. No certain Gaulish greeting survives, so the course has none."]},
+
+{"n":"Mothers and daughters",
+"w":[
+["daughter","dookh-teer"],
+["mother","mah-teer"],
+["father","ah-teer"],
+["son","mah-pos"],
+["woman","beh-nah"],
+["man","wee-ros"]],
+"f":[
+["Aia","ah-yah"],
+["of Adiega","ah-dyeh-gyahs"],
+["Adiega","ah-dyeh-gah"],
+["of Aia","eye-yahs"]],
+"p":[
+["Aia, daughter of Adiega.","ah-yah dookh-teer ah-dyeh-gyahs"],
+["Adiega, mother of Aia.","ah-dyeh-gah mah-teer eye-yahs"]],
+"g":["A list of witches","They come from the lead tablet of Larzac, the longest Gaulish text: a curse, from around the year 100, against a group of women with powers. “Mother” and “daughter” perhaps mean mistress and apprentice. The final -as is “of”, as in old Latin."]},
+
+{"n":"The feast",
+"w":[
+["I contain","del-goo"],
+["drinks","leen-dah"],
+["of the next ones","neh-tsah-mon"],
+["vessels","pah-nahs"],
+["mead","meh-doo","Reconstructed."],
+["beer","koor-mee"]],
+"f":[
+["added them","syokh-tee"],
+["Albanos","ahl-bah-nos"]],
+"p":[
+["I contain the drinks of the next ones.","neh-tsah-mon del-goo leen-dah"],
+["Albanos added them, the vessels.","syokh-tee ahl-bah-nos pah-nahs"]],
+"g":["A cup that speaks","The first sentence is on a cup: it is the cup that speaks, and asks to be passed on. The second is from the accounts of a pottery. The Gauls drank beer and mead, and paid fortunes for wine."]},
+
+{"n":"The sanctuary",
+"w":[
+["dedicated","yehw-roo"],
+["this","soh-seen"],
+["sanctuary","neh-meh-ton"],
+["building","keh-leek-non"],
+["god","deh-wos"],
+["citizen","toh-tyohs"]],
+"f":[
+["Segomaros","seh-goh-mah-ros"],
+["son of Villu","wee-loh-neh-os"],
+["of Nîmes","nah-mow-sah-tees"],
+["dedicated (another spelling)","eh-yoh-roo"],
+["to Belisama","beh-leh-sah-mee"]],
+"p":[
+["Segomaros, son of Villu, citizen of Nîmes,","seh-goh-mah-ros wee-loh-neh-os toh-tyohs nah-mow-sah-tees"],
+["dedicated to Belisama this sanctuary.","eh-yoh-roo beh-leh-sah-mee soh-seen neh-meh-ton"]],
+"g":["Sacred groves","It is a single sentence, from a stone in Vaison written in Greek letters. The nemeton was a sacred place, often a clearing in the forest, and the druids held their rites there. Belisama perhaps means “the very bright one”."]},
+
+{"n":"Alesia",
+"w":[
+["and","eh-teek"],
+["in","een"],
+["Alesia","ah-lee-see-yah"],
+["to the smiths","goh-bed-bee"],
+["who worship","doo-gee-yon-tee-yoh"],
+["to Ucuetis","oo-kweh-teh"]],
+"f":[
+["Martialis","mahr-tyah-lees"],
+["son of Dannotalos","dah-noh-tah-lee"],
+["Ucuetis (being worshipped)","oo-kweh-teen"]],
+"p":[
+["Martialis, son of Dannotalos, dedicated to Ucuetis this building","mahr-tyah-lees dah-noh-tah-lee yehw-roo oo-kweh-teh soh-seen keh-leek-non"],
+["and to the smiths who worship Ucuetis in Alesia.","eh-teek goh-bed-bee doo-gee-yon-tee-yoh oo-kweh-teen een ah-lee-see-yah"]],
+"g":["Where Vercingetorix surrendered","In Alesia Caesar besieged the Gauls in the year 52 BC. A century later people there were still writing in Gaulish. Ucuetis was a god of smiths. Look: Ucuete, for him; Ucuetin, him. The ending changes, as in Latin."]},
+
+{"n":"The bridge",
+"w":[
+["quay","rah-teen"],
+["bridge","brywah"],
+["wagon/car","kah-rros","Reconstructed. English car comes from here."],
+["horse","eh-pos"],
+["cart","beh-nah"],
+["hill fort","bree-gah","Reconstructed."]],
+"f":[
+["of the bridge","brywah-tyom"],
+["Fronto","fron-too"],
+["son of Tarbetisos","tahr-beh-tee-soh-nyos"],
+["gave it","toh-soh-koh-teh"]],
+"p":[
+["Fronto, son of Tarbetisos, dedicated the quay of the bridge.","rah-teen brywah-tyom fron-too tahr-beh-tee-soh-nyos yehw-roo"],
+["He gave it.","toh-soh-koh-teh"]],
+"g":["Gaulish words you use without knowing it","Car, carry, change, budget, truant and vassal have a Gaulish word at the root, which passed into Latin and French. Briga is in many place names, and briua in Brive, in France."]},
+
+{"n":"Gods and men",
+"w":[
+["this (another form)","soh"],
+["sanctuary (another form)","neh-meh-tos"],
+["boundary","ah-tom"],
+["poet/bard","bahr-dos"],
+["seer","wah-tees","Reconstructed."],
+["oak","kah-sah-nos"]],
+"f":[
+["of gods and men","deh-wog-doh-nyon"],
+["to Vatiounos","wah-tyoh-nwee"],
+["for Commos","koh-moo"],
+["Escengilos","es-ken-gee-loo"]],
+"p":[
+["Boundary of gods and men.","ah-tom deh-wog-doh-nyon"],
+["This sanctuary, to Vatiounos, for Commos Escengilos.","wah-tyoh-nwee soh neh-meh-tos koh-moo es-ken-gee-loo"]],
+"g":["Druids, bards and vates","The Greeks tell that among the Gauls there were three kinds of learned people: the bards sang, the vates foretold and the druids taught and judged. The druids didn't write their knowledge down: it had to be learnt by heart, over twenty years."]},
+
+{"n":"Bulls and cranes",
+"w":[
+["bull","tah-rwos"],
+["of the three cranes","tree-gah-rah-noos"],
+["little daughter","nah-tee-nah"],
+["pig","or-kos","Reconstructed."],
+["lark","ah-low-dah","The Romans mention it."],
+["bee","beh-kos"]],
+"f":[
+["raised me","toh-meh-deh-kly"],
+["Obalda","oh-bahl-dah"]],
+"p":[
+["The bull of the three cranes.","tah-rwos tree-gah-rah-noos"],
+["Obalda raised me, the little daughter.","toh-meh-deh-kly oh-bahl-dah nah-tee-nah"]],
+"g":["The pillar of the boatmen","The bull is on a pillar that the boatmen of Paris raised to their gods; it turned up under Notre-Dame in 1711. Cernunnos is on it too, the god with a stag's antlers. In the second sentence it is the tombstone itself that speaks."]},
+
+{"n":"The prayer",
+"w":[
+["I beseech","weh-dee-yoo-mee"],
+["Maponos","mah-pon"],
+["by the strength","ree-soo-nahr-tyoo"],
+["of the gods","deeyy-wyon"],
+["from below","ahn-deh-dyon"],
+["magic","breekh-tyah"]],
+"f":[
+["I prepare them","deh-soo-meeys"]],
+"p":[
+["I beseech Maponos by the strength of the gods from below.","ahn-deh-dyon weh-dee-yoo-mee deeyy-wyon ree-soo-nahr-tyoo mah-pon"],
+["I prepare them.","deh-soo-meeys"]],
+"g":["In the land of the Arverni","It is the lead tablet of Chamalières, found in 1971 in a spring near Clermont-Ferrand, the land of the Arverni and of Vercingetorix. It was thrown into the water so that it would reach the gods. Maponos is the young god, the “great son”. The translation is doubtful at many points."]},
+
+{"n":"The small will be great",
+"w":[
+["small","meh-yon"],
+["when","ponk"],
+["will be","bweh-teed"],
+["great/big","oh-lon"],
+["blind","eks-sops"],
+["I will see","pee-see-yoo-mee"]],
+"f":[
+["is sown","seh-seet"],
+["I straighten","reh-goo"],
+["what is crooked","kahm-byon"]],
+"p":[
+["The small, when it is sown, will be great.","meh-yon ponk seh-seet bweh-teed oh-lon"],
+["I straighten what is crooked.","reh-goo kahm-byon"],
+["Blind, I will see.","eks-sops pee-see-yoo-mee"]],
+"g":["What the god promises","They are still from the tablet of Chamalières: everything is turned round by magic. Exsops has ops inside, eye, and ex-, without. From cambion comes “change”: to twist, to turn round, to swap."]},
+
+{"n":"The Lezoux plate",
+"w":[
+["now","noo"],
+["my son","gnah-teh"],
+["not/no","neh"],
+["yield","dah-mah"],
+["road/way","weh-yah"],
+["praise","moh-lah-toos"]],
+"f":[
+["to violence","goo-soh"],
+["one must walk","bah-toh-ron"],
+["by one's own judgement","sweh-breh-toh"]],
+"p":[
+["Now, my son, do not yield to violence.","noo gnah-teh neh dah-mah goo-soh"],
+["One must walk the road by one's own judgement.","bah-toh-ron weh-yah sweh-breh-toh"]],
+"g":["A father's advice","They are scratched on a broken plate from Lezoux, also in Arvernian land. It looks like a list of advice for a young man. Of the rest hardly anything is understood, and these two translations are only proposals."]},
+
+{"n":"The ring",
+"w":[
+["not (another form)","nee"],
+["may it see","ah-pee-seh-too"],
+["gave","deh-deh"],
+["in gratitude","brah-toh"],
+["the tithe","deh-kahn-ten"],
+["names","ah-nwah-nah"]],
+"f":[
+["Adiantunnos","ah-dyahn-too-neh"],
+["me turn away","eh-kswer-tee-neen"]],
+"p":[
+["Adiantunnos, may it not see me turn away.","ah-dyahn-too-neh nee eh-kswer-tee-neen ah-pee-seh-too"],
+["He gave the tithe in gratitude.","deh-deh brah-toh deh-kahn-ten"]],
+"g":["A love in gold","The first sentence is inside a gold ring: may the ring never see me turn away from you. The second is a formula repeated on the stones of the south, near Marseille, written in Greek letters."]},
+
+{"n":"First, second",
+"w":[
+["first","keen-too-ksos"],
+["second","ah-los"],
+["third","tree-tos"],
+["fourth","peh-twah-ryos"],
+["fifth","peen-peh-tos"],
+["sixth","sweh-ksos"]],
+"f":[],
+"p":[
+["First, second, third.","keen-too-ksos ah-los tree-tos"],
+["Fourth, fifth, sixth.","peh-twah-ryos peen-peh-tos sweh-ksos"]],
+"g":["The Gaulish p","Five is pempe in Gaulish and pump in Welsh, but cúig in Irish: where some Celts had p, others had k. The ordinals come from the accounts of the kilns of La Graufesenque, where thousands of vessels were fired."]},
+
+{"n":"The three nights",
+"w":[
+["seventh","sekh-tah-meh-tos"],
+["eighth","okh-too-meh-tos"],
+["ninth","nah-meh-tos"],
+["tenth","deh-kah-meh-tos"],
+["eight","okh-too"],
+["ten","deh-kahn"]],
+"f":[
+["three nights","tree-noks"],
+["of Samonios","sah-moh-nee"]],
+"p":[
+["Seventh, eighth, ninth, tenth.","sekh-tah-meh-tos okh-too-meh-tos nah-meh-tos deh-kah-meh-tos"],
+["The three nights of Samonios.","tree-noks sah-moh-nee"]],
+"g":["Counting by nights","The Gauls counted time by nights and not by days, says Caesar. The three nights of Samonios are compared with Irish Samhain, where Halloween comes from, though it isn't certain they fell at the same time of year."]},
+
+{"n":"The calendar",
+"w":[
+["month","meed"],
+["complete/lucky","mah-too"],
+["incomplete/unlucky","ahn-mah-too"],
+["day","laht"],
+["Giamonios (the winter month)","gyah-moh-nyos"],
+["Riuros (the month of frosts)","ryoo-ros"]],
+"f":[
+["Samonios","sah-moh-nyos"],
+["Dumannios","doo-mah-nyos"]],
+"p":[
+["Month of Samonios, complete.","meed sah-moh-nyos mah-too"],
+["Month of Dumannios, incomplete.","meed doo-mah-nyos ahn-mah-too"]],
+"g":["The Coligny calendar","It is a large bronze plate from the 2nd century, broken into some 150 pieces. It has five years of twelve months, and two extra months to make the moon fit the sun. The 30-day months are matu and the 29-day ones, anmatu. On the plate the words are abbreviated."]},
+
+{"n":"Vercingetorix",
+"w":[
+["vergobret (the one who judges)","wer-koh-breh-tos"],
+["king","reeks"],
+["people/tribe","toh-tah"],
+["fortress","doo-non","Reconstructed."],
+["big (another word)","mah-ros","Reconstructed."],
+["old","seh-nos","Reconstructed."]],
+"f":[
+["offered it","reh-ah-tsahs"],
+["Cisiambos","kee-syahm-bos"],
+["Cattos","kaht-tos"],
+["vergobret (on coins)","wer-koh-breh-toh"]],
+"p":[
+["The vergobret offered it.","wer-koh-breh-tos reh-ah-tsahs"],
+["Cisiambos Cattos, vergobret.","kee-syahm-bos kaht-tos wer-koh-breh-toh"]],
+"g":["You have reached the end","Vercingetorix means “great king of the warriors”: uer, over; cingeto-, warrior; rix, king. He was an Arvernian. The vergobret was the magistrate who ruled for a year in some tribes. Lyon was Lugudunon, the fortress of Lug."]}],
+
+"info":{
+"familia": [
+"Indo-European",
+"Celtic",
+"Continental Celtic"
+],
+"hablantes": "Nobody for some fifteen hundred years",
+"detalle": "Some eight hundred inscriptions are left, many of one or two words, plus names of people and places. The long texts are only half understood. It left more than a hundred words in French, and some of them reached English.",
+"historia": [
+"The Gauls got as far as sacking Rome around 390 BC. They learnt to write from the Greeks of Marseille, and that is why their oldest stones have Greek letters.",
+"Caesar conquered Gaul between 58 and 51 BC. Vercingetorix, of the Arverni, beat him at Gergovia, near Clermont-Ferrand, and surrendered at Alesia in the year 52.",
+"The language stayed alive under Rome: the longest inscriptions are from the 1st to 3rd centuries. It is still mentioned in the 5th century, and then it died out. Breton doesn't come from it: it arrived from Great Britain."
+],
+"fuentes": [
+[
+"Wikipedia: Gaulish",
+"https://en.wikipedia.org/wiki/Gaulish"
+],
+[
+"Wikipedia: Gaulois (langue)",
+"https://fr.wikipedia.org/wiki/Gaulois_(langue)"
+],
+[
+"Wikipedia: Chamalières tablet",
+"https://en.wikipedia.org/wiki/Chamali%C3%A8res_tablet"
+],
+[
+"Wikipedia: Arverni",
+"https://en.wikipedia.org/wiki/Arverni"
+]
+]
+},
+
+"arte":"A Gaulish village drawn like a comic: thatched huts inside a palisade of logs, with menhirs, oaks and a boar. In the distance, the sea and a Roman camp",
+
+"creditos":"# Sources of the Gaulish course\n\nVariety: the Gaulish of the inscriptions, from the 3rd century BC to the 3rd AD, nearly all from Gaul.\n\nSentences: none is made up. They are inscriptions or continuous pieces of inscriptions, except in three cases stated here: the two series of ordinals were put together by the course from the accounts of La Graufesenque, and the three lines of the calendar have the abbreviations on the plate written out.\n\nThey have been read as quoted on Wikipedia, CC BY-SA, not in the original books: [Gaulish](https://en.wikipedia.org/wiki/Gaulish), [Gaulois](https://fr.wikipedia.org/wiki/Gaulois_(langue)), [Larzac](https://en.wikipedia.org/wiki/Larzac_tablet), [Chamalières](https://en.wikipedia.org/wiki/Chamali%C3%A8res_tablet), [Lezoux](https://en.wikipedia.org/wiki/Lezoux_Plate), [Coligny](https://en.wikipedia.org/wiki/Coligny_calendar) and [Pillar of the Boatmen](https://en.wikipedia.org/wiki/Pillar_of_the_Boatmen). Also [Wiktionary](https://en.wiktionary.org/wiki/Category:Gaulish_lemmas). Those articles mostly follow Pierre-Yves Lambert, Xavier Delamarre and Wolfgang Meid.\n\nFrom memory, with no checked source: “Uercobretos readdas”, “Cisiambos Cattos uercobreto” and the word curmi.\n\nDoubts: the translations of Chamalières, Lezoux and the Thiaucourt ring are one proposal among several. Medu, karros, briga, uatis, orkos, dunon, maros and senos are forms reconstructed from names and other Celtic languages.\n\nSpindle whorl L-119 goes on with “buððutton imon”, whose meaning is disputed and perhaps risqué; the course only uses the beginning.\n\nPronunciation: approximate, for English speakers. No stress is marked because it isn't known where it fell.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. Grammar and history notes were written for the course. No specialist has reviewed them.\n\nFlag: our own design, with Arvernian symbols on dark green. The horse and the amphora are on Arvernian coins and the ring of dots is that of those coins; the triskele is Celtic in general. It represents no historical ensign.\n\nLook: drawn for the app in comic-book style.\n\n## I am a girl\n- Geneta imi, daga uimpi. — I am a girl, good and pretty. (Spindle whorl of Sens, RIG L-120)\n- Moni, gnatha, gabi! — Come, lass, take! (Spindle whorl, RIG L-119, beginning)\n\n## Mothers and daughters\n- Aia duxtir Adiegias. — Aia, daughter of Adiega. (Lead tablet of Larzac)\n- Adiega matir Aiias. — Adiega, mother of Aia. (Lead tablet of Larzac)\n\n## The feast\n- Neddamon delgu linda. — I contain the drinks of the next ones. (Cup of Banassac)\n- Sioxti Albanos pannas. — Albanos added them, the vessels. (Accounts of La Graufesenque)\n\n## The sanctuary\n- Segomaros Uilloneos, toutious Namausatis, — Segomaros, son of Villu, citizen of Nîmes, (Dedication of Vaison, RIG G-153)\n- eioru Belesami sosin nemeton. — dedicated to Belisama this sanctuary. (Dedication of Vaison, RIG G-153)\n\n## Alesia\n- Martialis Dannotali ieuru Ucuete sosin celicnon — Martialis, son of Dannotalos, dedicated to Ucuetis this building (Stone of Alise-Sainte-Reine, “of Martialis”)\n- etic gobedbi dugiiontiio Ucuetin in Alisiia. — and to the smiths who worship Ucuetis in Alesia. (Stone of Alise-Sainte-Reine, “of Martialis”)\n\n## The bridge\n- Ratin briuatiom Frontu Tarbetisonios ieuru. — Fronto, son of Tarbetisos, dedicated the quay of the bridge. (Inscription quoted in the grammar of “Gaulish”)\n- Tosokote. — He gave it. (Form to-so-ko-te, in Lepontic letters (Vercelli))\n\n## Gods and men\n- Atom deuogdonion. — Boundary of gods and men. (Inscription quoted in the grammar of “Gaulish”)\n- Uatiounui so nemetos Commu Escengilu. — This sanctuary, to Vatiounos, for Commos Escengilos. (Inscription quoted in the grammar of “Gaulish”)\n\n## Bulls and cranes\n- Taruos trigaranus. — The bull of the three cranes. (Pillar of the Boatmen, Paris)\n- Tomedeclai Obalda natina. — Obalda raised me, the little daughter. (Inscription quoted in the grammar of “Gaulish”)\n\n## The prayer\n- Andedion uediiumi diiiuion risunartiu Mapon. — I beseech Maponos by the strength of the gods from below. (Lead tablet of Chamalières)\n- Dessumiis. — I prepare them. (Lead tablet of Chamalières)\n\n## The small will be great\n- Meion, ponc sesit, buetid ollon. — The small, when it is sown, will be great. (Lead tablet of Chamalières)\n- Regu cambion. — I straighten what is crooked. (Lead tablet of Chamalières)\n- Exsops pissiiumi. — Blind, I will see. (Lead tablet of Chamalières)\n\n## The Lezoux plate\n- Nu, gnate, ne dama gussou. — Now, my son, do not yield to violence. (Lezoux plate)\n- Batoron ueia suebreto. — One must walk the road by one's own judgement. (Lezoux plate)\n\n## The ring\n- Adiantunne, ni exuertinin appisetu. — Adiantunnos, may it not see me turn away. (Thiaucourt ring)\n- Dede bratou dekanten. — He gave the tithe in gratitude. (Formula of the Gallo-Greek dedications)\n\n## First, second\n- Cintuxos, allos, tritos. — First, second, third. (Ordinals of La Graufesenque; the series was put together by the course)\n- Petuarios, pinpetos, suexos. — Fourth, fifth, sixth. (Ordinals of La Graufesenque; the series was put together by the course)\n\n## The three nights\n- Sextametos, oxtumetos, nametos, decametos. — Seventh, eighth, ninth, tenth. (Ordinals of La Graufesenque; the series was put together by the course)\n- Trinox Samoni. — The three nights of Samonios. (Coligny calendar, with the abbreviations written out)\n\n## The calendar\n- Mid Samonios matu. — Month of Samonios, complete. (Coligny calendar, with the abbreviations written out)\n- Mid Dumannios anmatu. — Month of Dumannios, incomplete. (Coligny calendar, with the abbreviations written out)\n\n## Vercingetorix\n- Uercobretos readdas. — The vergobret offered it. (Vessel of Argentomagus, from memory)\n- Cisiambos Cattos uercobreto. — Cisiambos Cattos, vergobret. (Coin of the Lexovii, from memory)\n"}

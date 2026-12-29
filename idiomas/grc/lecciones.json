@@ -1,0 +1,612 @@
+{"niveles":[
+["A0","Primeros pasos","Presentarte, hablar de tu familia, de tu casa y del tiempo, y entender frases cortas de textos antiguos.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","De Esparta a Delfos","Armas, dioses, ropa, verbos y mar, y leer sin ayuda máximas y dichos célebres.",[22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["χαῖρε","khaire","hola","j a i r e","Quiere decir «alégrate», y también sirve para despedirse. A varios, χαίρετε (khairete).","jáire"],
+["ἔρρωσο","errōso","adiós","e rr muda oo s o","Así se cerraban las cartas. Quiere decir «ten salud».","érrooso"],
+["χάρις","kharis","gracias/gracia/favor","j a r i s","Dar las gracias a alguien es χάριν ἔχειν (kharin ekhein).","járis"],
+["ναί","nai","sí","n a i","","nai"],
+["οὐ","ou","no","u muda","Delante de vocal, οὐκ (ouk), o οὐχ (oukh) si esa vocal lleva soplo.","u"],
+["εὖ","eu","bien","e u","Está en eufonía y en eufemismo.","eu"]],
+"f":[
+["κύριε","kyrie","señor","","","kǘrie"],
+["ὁ","ho","el","","","ho"],
+["βασιλεύς","basileus","rey","","","basiléus"],
+["τῶν","tōn","de los","","","toon"],
+["ἰουδαίων","Ioudaiōn","judíos","","","iudáioon"]],
+"p":[
+["ναί, κύριε","nai, kyrie","Sí, señor",[],"nai kǘrie"],
+["χαῖρε, ὁ βασιλεὺς τῶν Ἰουδαίων","khaire, ho basileus tōn Ioudaiōn","¡Hola, rey de los judíos!",[],"jáire ho basiléus toon iudáioon"]],
+"g":["Cómo están las lecciones","El texto va en letras griegas y debajo tienes la transliteración y, en «Se lee», cómo suena. Si aún no conoces las letras, empieza por la sección del alfabeto: son 24 y muchas te sonarán. Las frases no son inventadas: salen de textos antiguos, desde los dichos de los espartanos hasta los Evangelios.",[]]},
+
+{"n":"Preguntas",
+"w":[
+["τί","ti","qué","t i","También por qué.","ti"],
+["τίς","tis","quién","t i s","Sin acento propio, τις (tis) es «alguien» o «un».","tis"],
+["ποῦ","pou","dónde","p u muda","","pu"],
+["πόθεν","pothen","de dónde","p o th e n","","póthen"],
+["πῶς","pōs","cómo","p oo s","","poos"],
+["πότε","pote","cuándo","p o t e","","póte"]],
+"f":[
+["εἶ","ei","eres","","","ei"],
+["σύ","sy","tú","","","sü"],
+["εἰσίν","eisin","están/son","","","eisín"],
+["οἱ","hoi","los","","","hoi"],
+["πολέμιοι","polemioi","enemigos","","","polémioi"]],
+"p":[
+["πόθεν εἶ σύ;","pothen ei sy?","¿De dónde eres tú?",[],"póthen ei sü"],
+["ποῦ εἰσὶν οἱ πολέμιοι;","pou eisin hoi polemioi?","¿Dónde están los enemigos?",["οἱ πολέμιοι ποῦ εἰσίν"],"pu eisín hoi polémioi"]],
+"g":["Un punto y coma que pregunta","En griego, la interrogación se escribe con nuestro punto y coma, y solo al final. La segunda frase es de Esparta: el rey Agis decía que los lacedemonios no preguntan cuántos son los enemigos, sino dónde están.",[0,1]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["ἐγώ","egō","yo","e g oo","De aquí viene ego.","egóo"],
+["σύ","sy","tú","s ü","","sü"],
+["αὐτός","autos","él/él mismo","a u t o s","Está en automóvil y en autógrafo.","autós"],
+["αὐτή","autē","ella/ella misma","a u t ee","","autée"],
+["ἡμεῖς","hēmeis","nosotros/nosotras","hee m e i s","","heeméis"],
+["ὑμεῖς","hymeis","vosotros/vosotras","hü m e i s","","hüméis"]],
+"f":[
+["εἰμι","eimi","soy","","","eimi"],
+["ἡ","hē","la","","","hee"],
+["θύρα","thyra","puerta","","","thǘra"],
+["φίλοι","philoi","amigos","","","fíloi"],
+["μου","mou","mi/mis","","","mu"],
+["ἐστέ","este","sois","","","esté"]],
+"p":[
+["ἐγώ εἰμι ἡ θύρα","egō eimi hē thyra","Yo soy la puerta",[],"egóo eimi hee thǘra"],
+["ὑμεῖς φίλοι μου ἐστέ","hymeis philoi mou este","Vosotros sois mis amigos",[],"hüméis fíloi mu esté"]],
+"g":["Soy, eres, es","El verbo ser: εἰμί (eimi), soy; εἶ (ei), eres; ἐστί (esti) o ἐστίν (estin), es; ἐσμέν (esmen), somos; ἐστέ (este), sois; εἰσί (eisi) o εἰσίν (eisin), son. El pronombre se pone solo para insistir, igual que en español.",[0,1]]},
+
+{"n":"Cómo te sientes",
+"w":[
+["μακάριος","makarios","feliz/dichoso","m a k a r i o s","","makários"],
+["ὑγιής","hygiēs","sano","hü g i ee s","De aquí viene higiene.","hüguiées"],
+["ἰσχυρός","iskhyros","fuerte","i s j ü r o s","","isjürós"],
+["νοσῶ","nosō","estoy enfermo","n o s oo","De νόσος (nosos), enfermedad.","nosóo"],
+["πεινῶ","peinō","tengo hambre","p e i n oo","","peinóo"],
+["διψῶ","dipsō","tengo sed","d i ps oo","Está en polidipsia, la sed excesiva.","dipsóo"]],
+"f":[
+["θέλεις","theleis","quieres","","","théleis"],
+["γενέσθαι","genesthai","llegar a ser/ponerse","","","guenésthai"],
+["ἔρχεται","erkhetai","viene","","","érjetai"],
+["ἰσχυρότερός","iskhyroteros","más fuerte","","","isjüróterós"]],
+"p":[
+["θέλεις ὑγιὴς γενέσθαι;","theleis hygiēs genesthai?","¿Quieres llegar a ser sano?",[],"théleis hüguiées guenésthai"],
+["ἔρχεται ὁ ἰσχυρότερός μου","erkhetai ho iskhyroteros mou","Viene el que es más fuerte que yo",["ὁ ἰσχυρότερός μου ἔρχεται"],"érjetai ho isjüróterós mu"]],
+"g":["Un verbo se nombra por «yo»","Los diccionarios de griego no dan el infinitivo, sino la forma de yo: νοσῶ (nosō), estoy enfermo; λέγω (legō), digo. Por eso verás así los verbos en este curso. Casi todos acaban en -ω.",[]]},
+
+{"n":"Nombre y lengua",
+"w":[
+["ὄνομα","onoma","nombre","o n o m a","Está en onomástica y en anónimo.","ónoma"],
+["γλῶττα","glōtta","lengua/idioma","g l oo t t a","Así en Atenas. En otros sitios, γλῶσσα (glōssa). De aquí vienen glotis y políglota.","glóotta"],
+["λόγος","logos","palabra/razón/discurso","l o g o s","También razón y discurso. Está en diálogo y en psicología.","lógos"],
+["λέγω","legō","digo/hablo","l e g oo","","légoo"],
+["φίλος","philos","amigo","f i l o s","Está en filosofía, amistad por el saber.","fílos"],
+["καλῶ","kalō","llamo","k a l oo","","kalóo"]],
+"f":[
+["ἰωάννης","Iōannēs","Juan","","","iooánnees"],
+["ἐστί","esti","es","","","estí"],
+["τό","to","lo/el (neutro)","","","to"],
+["αὐτοῦ","autou","de él/su","","","autú"],
+["σοι","soi","a ti/te","","","soi"],
+["ἐστίν","estin","está/es","","","estín"]],
+"p":[
+["Ἰωάννης ἐστὶ τὸ ὄνομα αὐτοῦ","Iōannēs esti to onoma autou","Juan es su nombre",["τὸ ὄνομα αὐτοῦ ἐστὶ Ἰωάννης"],"iooánnees estí to ónoma autú"],
+["τί σοι ἐστὶν ὄνομα;","ti soi estin onoma?","¿Qué nombre es el tuyo?",["τί ἐστὶν ὄνομα σοι"],"ti soi estín ónoma"]],
+"g":["El, la, lo","El griego tiene artículo, como el español, y un género más, el neutro: ὁ λόγος (ho logos), la palabra, es masculino; ἡ γλῶσσα (hē glōssa), la lengua, femenino; τὸ ὄνομα (to onoma), el nombre, neutro. No hay «un» ni «una».",[0]]},
+
+{"n":"La familia",
+"w":[
+["πατήρ","patēr","padre","p a t ee r","","patéer"],
+["μήτηρ","mētēr","madre","m ee t ee r","","méeteer"],
+["ἀδελφός","adelphos","hermano","a d e l f o s","Quiere decir «del mismo vientre». De ahí el nombre de Filadelfia.","adelfós"],
+["ἀδελφή","adelphē","hermana","a d e l f ee","","adelfée"],
+["υἱός","hyios","hijo","hü i o s","","hüiós"],
+["θυγάτηρ","thygatēr","hija","th ü g a t ee r","","thügáteer"]],
+"f":[
+["ἀγαπᾷ","agapai","ama","","","agapá"],
+["τόν","ton","al/el (complemento directo)","","","ton"],
+["υἱόν","hyion","hijo (complemento directo)","","","hüión"],
+["ἀδελφοί","adelphoi","hermanos","","","adelfói"]],
+"p":[
+["ὁ πατὴρ ἀγαπᾷ τὸν υἱόν","ho patēr agapai ton hyion","El padre ama al hijo",["τὸν υἱὸν ἀγαπᾷ ὁ πατήρ","ἀγαπᾷ ὁ πατὴρ τὸν υἱόν"],"ho patéer agapá ton hüión"],
+["ὑμεῖς ἀδελφοί ἐστε","hymeis adelphoi este","Vosotros sois hermanos",[],"hüméis adelfói este"]],
+"g":["Las palabras cambian de final","El final de la palabra dice qué papel hace en la frase: ὁ πατήρ (ho patēr), el padre que ama; τὸν πατέρα (ton patera), el padre al que aman. Por eso el orden es tan libre: «el padre ama al hijo» se puede decir empezando por el hijo sin que cambie el sentido.",[0]]},
+
+{"n":"Personas",
+"w":[
+["ἄνθρωπος","anthrōpos","persona/ser humano/hombre","a n th r oo p o s","Está en antropología.","ánthroopos"],
+["ἀνήρ","anēr","hombre/varón/marido","a n ee r","Está en Andrés, el varonil.","anéer"],
+["γυνή","gynē","mujer/esposa","g ü n ee","Está en ginecología.","günée"],
+["παῖς","pais","niño/niña/hijo","p a i s","Está en pediatra y en pedagogo.","pais"],
+["βασιλεύς","basileus","rey","b a s i l e u s","Esparta tenía dos a la vez. De aquí viene basílica.","basiléus"],
+["ξένος","xenos","forastero/extranjero/huésped","ks e n o s","","ksénos"]],
+"f":[
+["σου","sou","tu/de ti","","","su"],
+["ὤν","ōn","siendo","","","oon"],
+["κόσμιος","kosmios","educado","","","kósmios"],
+["ἴσθι","isthi","sé (tú)/conoce","","","ísthi"],
+["ἦλθεν","ēlthen","llegó","","","éelthen"]],
+"p":[
+["ὁ βασιλεύς σου ἔρχεταί σοι","ho basileus sou erkhetai soi","Tu rey viene a ti",[],"ho basiléus su érjetái soi"],
+["παῖς ὢν κόσμιος ἴσθι","pais ōn kosmios isthi","De niño, sé educado",[],"pais oon kósmios ísthi"],
+["ἦλθεν ἀνὴρ","ēlthen anēr","Llegó un hombre",[],"éelthen anéer"]],
+"g":["Forastero y huésped","ξένος (xenos) es a la vez el extranjero y el huésped. Acoger al que venía de lejos era un deber sagrado, la ξενία (xenia), que protegía Zeus. Lo contrario es la xenofobia, una palabra moderna hecha con dos piezas griegas.",[]]},
+
+{"n":"Comer",
+"w":[
+["ἄρτος","artos","pan","a r t o s","","ártos"],
+["τυρός","tyros","queso","t ü r o s","","türós"],
+["κρέας","kreas","carne","k r e a s","Está en páncreas, «todo carne».","kréas"],
+["ἰχθύς","ikhthys","pescado/pez","i j th ü s","Está en ictiología.","ijthǘs"],
+["σῖτος","sitos","trigo/grano/comida","s i t o s","También comida en general. De aquí viene parásito, el que come al lado de otro.","sítos"],
+["σῦκον","sykon","higo","s ü k o n","","sǘkon"]],
+"f":[
+["ἄρτους","artous","panes","","","ártus"],
+["οὐκ","ouk","no (ante vocal)","","","uk"],
+["ἔχομεν","ekhomen","tenemos","","","éjomen"],
+["χρῆσόν","khrēson","presta","","","jréesón"],
+["μοι","moi","me/a mí","","","moi"],
+["τρεῖς","treis","tres","","","treis"]],
+"p":[
+["ἄρτους οὐκ ἔχομεν","artous ouk ekhomen","No tenemos panes",["οὐκ ἔχομεν ἄρτους"],"ártus uk éjomen"],
+["χρῆσόν μοι τρεῖς ἄρτους","khrēson moi treis artous","Préstame tres panes",[],"jréesón moi treis ártus"]],
+"g":["El que enseña los higos","συκοφάντης (sykophantēs), sicofante, es el delator. La palabra junta σῦκον (sykon), higo, y el verbo mostrar, pero ya los antiguos discutían por qué.",[]]},
+
+{"n":"Beber",
+"w":[
+["ὕδωρ","hydōr","agua","hü d oo r","Está en hidráulico.","hǘdoor"],
+["οἶνος","oinos","vino","o i n o s","Se bebía mezclado con agua. Está en enología.","óinos"],
+["γάλα","gala","leche","g a l a","De aquí viene galaxia, el círculo de leche.","gála"],
+["ἔλαιον","elaion","aceite","e l a i o n","Está en petróleo a través del latín.","élaion"],
+["ὄξος","oxos","vinagre","o ks o s","","óksos"],
+["ποτήριον","potērion","copa","p o t ee r i o n","","potéerion"]],
+"f":[
+["δός","dos","da","","","dos"],
+["τοῦτο","touto","esto/esta","","","túto"],
+["καί","kai","y","","","kai"],
+["γάρ","gar","pues","","","gar"],
+["πολύς","polys","mucho","","","polǘs"],
+["ἦν","ēn","había/era","","","een"]],
+"p":[
+["δός μοι τοῦτο τὸ ὕδωρ","dos moi touto to hydōr","Dame a mí esta agua",[],"dos moi túto to hǘdoor"],
+["καὶ γὰρ οἶνος πολὺς ἦν","kai gar oinos polys ēn","Pues había mucho vino",["καὶ γὰρ ἦν οἶνος πολύς"],"kai gar óinos polǘs een"]],
+"g":["El soplo del principio","La vocal con que empieza una palabra lleva siempre una marca. Si mira como una c, ὕδωρ (hydōr), se dice con un soplo, una h suave: por eso hidráulico tiene h. Si mira al revés, οἶνος (oinos), no suena nada.",[0,1]]},
+
+{"n":"La casa",
+"w":[
+["οἰκία","oikia","casa","o i k i a","","oikía"],
+["θύρα","thyra","puerta","th ü r a","","thǘra"],
+["πῦρ","pyr","fuego","p ü r","Está en pirotecnia.","pür"],
+["κλίνη","klinē","cama/lecho/camilla","k l i n ee","Se usaba también para comer recostado. De aquí viene clínica.","klínee"],
+["τράπεζα","trapeza","mesa","t r a p e ds a","Tiene cuatro patas, y de ahí el nombre. De aquí viene trapecio.","trápedsa"],
+["λύχνος","lykhnos","lámpara","l ü j n o s","","lǘjnos"]],
+"f":[
+["ἤδη","ēdē","ya","","","éedee"],
+["κέκλεισται","kekleistai","está cerrada","","","kékleistai"],
+["ἆρόν","aron","levanta","","","árón"],
+["τήν","tēn","la (complemento directo)","","","teen"],
+["κλίνην","klinēn","cama (complemento directo)","","","klíneen"]],
+"p":[
+["ἤδη ἡ θύρα κέκλεισται","ēdē hē thyra kekleistai","La puerta ya está cerrada",["ἡ θύρα ἤδη κέκλεισται","ἡ θύρα κέκλεισται ἤδη"],"éedee hee thǘra kékleistai"],
+["ἆρόν σου τὴν κλίνην","aron sou tēn klinēn","Levanta tu cama",[],"árón su teen klíneen"]],
+"g":["Las reglas de la casa","οἶκος (oikos) es la casa con todo lo que hay dentro, gente y bienes. De οἶκος (oikos) y νόμος (nomos), ley, sale οἰκονομία (oikonomia), llevar bien la casa: nuestra economía. Y ecología es el estudio de la casa de todos.",[]]},
+
+{"n":"Animales",
+"w":[
+["κύων","kyōn","perro","k ü oo n","De su familia es κυνικός (kynikos), cínico, «el que vive como un perro».","kǘoon"],
+["ἵππος","hippos","caballo","hi p p o s","Está en hipódromo y en hipopótamo, el caballo de río.","híppos"],
+["λύκος","lykos","lobo","l ü k o s","","lǘkos"],
+["πρόβατον","probaton","oveja","p r o b a t o n","","próbaton"],
+["ἀλέκτωρ","alektōr","gallo","a l e k t oo r","En Atenas se decía más ἀλεκτρυών (alektryōn).","aléktoor"],
+["βοῦς","bous","buey/vaca","b u muda s","Vale para el buey y la vaca.","bus"]],
+"f":[
+["εὐθέως","eutheōs","en seguida","","","euthéoos"],
+["ἐφώνησεν","ephōnēsen","cantó","","","efóoneesen"],
+["ἄλλα","alla","otras","","","ál-la"],
+["πρόβατα","probata","ovejas","","","próbata"],
+["ἔχω","ekhō","tengo","","","éjoo"]],
+"p":[
+["καὶ εὐθέως ἀλέκτωρ ἐφώνησεν","kai eutheōs alektōr ephōnēsen","Y en seguida cantó un gallo",["καὶ ἀλέκτωρ εὐθέως ἐφώνησεν"],"kai euthéoos aléktoor efóoneesen"],
+["καὶ ἄλλα πρόβατα ἔχω","kai alla probata ekhō","Y tengo otras ovejas",["καὶ ἔχω ἄλλα πρόβατα"],"kai ál-la próbata éjoo"]],
+"g":["Amigo de los caballos","Muchos nombres griegos cuentan algo. Φίλιππος (Philippos), Felipe, es amigo de los caballos, e Hipólita e Hipócrates también llevan uno dentro.",[]]},
+
+{"n":"Cómo son las cosas",
+"w":[
+["μέγας","megas","grande","m e g a s","Está en megáfono.","mégas"],
+["μικρός","mikros","pequeño","m i k r o s","Está en micrófono.","mikrós"],
+["νέος","neos","nuevo/joven","n e o s","","néos"],
+["παλαιός","palaios","viejo/antiguo","p a l a i o s","Está en paleolítico.","palaiós"],
+["ἀγαθός","agathos","bueno","a g a th o s","De aquí viene Ágata.","agathós"],
+["κακός","kakos","malo","k a k o s","Está en cacofonía.","kakós"]],
+"f":[
+["ῥήσσει","rhēssei","revienta","","","réessei"],
+["τούς","tous","a los/los","","","tus"],
+["ἀσκούς","askous","odres","","","askús"],
+["τῇ","tēi","en la/de","","","tee"],
+["ἡλικίᾳ","hēlikiai","estatura","","","heelikía"]],
+"p":[
+["ῥήσσει ὁ οἶνος ὁ νέος τοὺς ἀσκούς","rhēssei ho oinos ho neos tous askous","El vino nuevo revienta los odres",["ὁ οἶνος ὁ νέος ῥήσσει τοὺς ἀσκούς"],"réessei ho óinos ho néos tus askús"],
+["τῇ ἡλικίᾳ μικρὸς ἦν","tēi hēlikiai mikros ēn","Era pequeño de estatura",["μικρὸς ἦν τῇ ἡλικίᾳ","ἦν μικρὸς τῇ ἡλικίᾳ"],"tee heelikía mikrós een"]],
+"g":["Bueno, buena, lo bueno","La mayoría de los adjetivos tiene tres formas: ἀγαθός (agathos), bueno; ἀγαθή (agathē), buena; ἀγαθόν (agathon), lo bueno. Tras ε, ι o ρ, el femenino acaba en -α: νέα (nea), παλαιά (palaia), μικρά (mikra).",[0]]},
+
+{"n":"Colores y luz",
+"w":[
+["λευκός","leukos","blanco","l e u k o s","Está en leucocito.","leukós"],
+["μέλας","melas","negro","m e l a s","Está en melancolía, la bilis negra, y en melanina.","mélas"],
+["ἐρυθρός","erythros","rojo","e r ü th r o s","Está en eritrocito.","erüthrós"],
+["χλωρός","khlōros","verde","j l oo r o s","El verde pálido de las hojas nuevas. Está en clorofila.","jloorós"],
+["φῶς","phōs","luz","f oo s","Está en fotografía, escribir con luz.","foos"],
+["σκότος","skotos","oscuridad/tinieblas","s k o t o s","","skótos"]],
+"f":[
+["τοῦ","tou","del","","","tu"],
+["κόσμου","kosmou","mundo","","","kósmu"],
+["ἀληθινόν","alēthinon","verdadera/verdadero","","","aleethinón"],
+["μέν","men","por un lado","","","men"]],
+"p":[
+["φῶς εἰμι τοῦ κόσμου","phōs eimi tou kosmou","Soy la luz del mundo",[],"foos eimi tu kósmu"],
+["ἦν τὸ φῶς τὸ ἀληθινόν","ēn to phōs to alēthinon","Era la luz verdadera",[],"een to foos to aleethinón"],
+["καὶ ἦν μὲν σκότος ἤδη","kai ēn men skotos ēdē","Y ya había oscuridad",["καὶ ἤδη ἦν μὲν σκότος"],"kai een men skótos éedee"]],
+"g":["El caldo negro","El plato más famoso de Esparta era el μέλας ζωμός (melas zōmos), el caldo negro, que se comía en las mesas comunes. Según Plutarco, era lo que más apreciaban los ancianos, que dejaban la carne para los jóvenes.",[]]},
+
+{"n":"Números del 1 al 5",
+"w":[
+["εἷς","heis","uno","he i s","Femenino, μία (mia); neutro, ἕν (hen).","heis"],
+["δύο","dyo","dos","d ü o","","dǘo"],
+["τρεῖς","treis","tres","t r e i s","Neutro, τρία (tria).","treis"],
+["τέτταρες","tettares","cuatro","t e t t a r e s","Fuera de Atenas, τέσσαρες (tessares). Está en tetraedro.","téttares"],
+["πέντε","pente","cinco","p e n t e","Está en pentágono.","pénte"],
+["πρῶτος","prōtos","primero","p r oo t o s","Está en protagonista, el primer actor.","próotos"]],
+"f":[
+["ἐνταῦθα","entautha","allí","","","entáutha"],
+["ἔμεινεν","emeinen","se quedó","","","émeinen"],
+["ἡμέρας","hēmeras","días","","","heeméras"],
+["ἄνδρας","andras","maridos/hombres","","","ándras"],
+["ἔσχες","eskhes","has tenido","","","ésjes"]],
+"p":[
+["ἐνταῦθα ἔμεινεν ἡμέρας τρεῖς","entautha emeinen hēmeras treis","Allí se quedó tres días",["ἔμεινεν ἐνταῦθα ἡμέρας τρεῖς","ἐνταῦθα ἔμεινεν τρεῖς ἡμέρας"],"entáutha émeinen heeméras treis"],
+["πέντε γὰρ ἄνδρας ἔσχες","pente gar andras eskhes","Pues has tenido cinco maridos",[],"pénte gar ándras ésjes"]],
+"g":["Contar con letras","Los griegos escribían los números con las letras del alfabeto y una rayita: αʹ es 1, βʹ es 2, γʹ es 3. Los números del uno al cuatro cambian según el género; de cinco en adelante ya no.",[0,1]]},
+
+{"n":"Números del 6 al 12",
+"w":[
+["ἕξ","hex","seis","he ks","Está en hexágono.","heks"],
+["ἑπτά","hepta","siete","he p t a","","heptá"],
+["ὀκτώ","oktō","ocho","o k t oo","De aquí viene octópodo, ocho pies.","októo"],
+["ἐννέα","ennea","nueve","e n n e a","","ennéa"],
+["δέκα","deka","diez","d e k a","Está en década.","déka"],
+["δώδεκα","dōdeka","doce","d oo d e k a","","dóodeka"]],
+"f":[
+["οὖν","oun","así que","","","un"],
+["ἦσαν","ēsan","eran/había","","","éesan"],
+["δέ","de","pero/y","","","de"]],
+"p":[
+["ἑπτὰ οὖν ἀδελφοὶ ἦσαν","hepta oun adelphoi ēsan","Así que eran siete hermanos",[],"heptá un adelfói éesan"],
+["οἱ δὲ ἐννέα ποῦ;","hoi de ennea pou?","Pero los nueve, ¿dónde?",["ποῦ δὲ οἱ ἐννέα"],"hoi de ennéa pu"]],
+"g":["El soplo y nuestra s","El latín y el español conservan una s donde el griego dejó solo un soplo: ἕξ (hex) y seis, ἑπτά (hepta) y siete, ὑπέρ (hyper) y super-. Por eso decimos hexágono y seis, heptágono y siete.",[0]]},
+
+{"n":"La ciudad",
+"w":[
+["πόλις","polis","ciudad","p o l i s","Era también el Estado. Está en política y en Constantinopla.","pólis"],
+["ἀγορά","agora","plaza/mercado","a g o r a","","agorá"],
+["ὁδός","hodos","camino/calle","ho d o s","Está en método y en éxodo.","hodós"],
+["ἱερόν","hieron","santuario","hi e r o n","","hierón"],
+["τεῖχος","teikhos","muralla","t e i j o s","","téijos"],
+["χώρα","khōra","país/territorio/lugar","j oo r a","","jóora"]],
+"f":[
+["ἦλθον","ēlthon","fueron","","","éelthon"],
+["εἰς","eis","a/hacia dentro","","","eis"],
+["πόλιν","polin","ciudad (complemento directo)","","","pólin"],
+["μία","mia","una","","","mía"],
+["πρός","pros","hacia","","","pros"]],
+"p":[
+["καὶ ἦλθον εἰς τὴν πόλιν","kai ēlthon eis tēn polin","Y fueron a la ciudad",["καὶ εἰς τὴν πόλιν ἦλθον"],"kai éelthon eis teen pólin"],
+["μία δὲ ὁδὸς πρὸς τοῦτο","mia de hodos pros touto","Y hay un camino hacia esto",[],"mía de hodós pros túto"]],
+"g":["La ciudad sin murallas","Esparta no tenía murallas. Cuando preguntaron al rey Agesilao por qué, señaló a los ciudadanos armados y dijo que esas eran las murallas.",[]]},
+
+{"n":"La naturaleza",
+"w":[
+["ὄρος","oros","montaña/monte","o r o s","Está en orografía.","óros"],
+["θάλαττα","thalatta","mar","th a l a t t a","Fuera de Atenas, θάλασσα (thalassa).","thálatta"],
+["ποταμός","potamos","río","p o t a m o s","Está en Mesopotamia, entre ríos.","potamós"],
+["δένδρον","dendron","árbol","d e n d r o n","Está en filodendro.","déndron"],
+["λίθος","lithos","piedra","l i th o s","Está en neolítico y en litografía.","líthos"],
+["γῆ","gē","tierra","g ee","Está en geografía y en Jorge, el que trabaja la tierra.","guee"]],
+"f":[
+["ἦραν","ēran","quitaron","","","éeran"],
+["λίθον","lithon","piedra (complemento directo)","","","líthon"],
+["πάντα","panta","todo","","","pánta"],
+["τίκτει","tiktei","da a luz","","","tíktei"]],
+"p":[
+["ἦραν οὖν τὸν λίθον","ēran oun ton lithon","Así que quitaron la piedra",[],"éeran un ton líthon"],
+["θάλαττα θάλαττα","thalatta thalatta","¡El mar, el mar!",[],"thálatta thálatta"],
+["γῆ πάντα τίκτει","gē panta tiktei","La tierra todo lo da a luz",[],"guee pánta tíktei"]],
+"g":["¡El mar, el mar!","En el año 400 a. C., unos diez mil mercenarios griegos, con el espartano Quirísofo al frente, volvían a pie desde Babilonia por montañas nevadas. Al ver por fin el mar Negro empezaron a gritar. Lo cuenta Jenofonte, que iba con ellos, en la Ἀνάβασις (Anabasis).",[1]]},
+
+{"n":"El tiempo",
+"w":[
+["ἥλιος","hēlios","sol","hee l i o s","Está en heliotropo, que gira hacia el sol.","héelios"],
+["ὄμβρος","ombros","lluvia/aguacero","o m b r o s","","ómbros"],
+["χιών","khiōn","nieve","j i oo n","","jióon"],
+["ἄνεμος","anemos","viento","a n e m o s","Está en anémona.","ánemos"],
+["χειμών","kheimōn","invierno/tormenta","j e i m oo n","También tormenta.","jeimóon"],
+["ψῦχος","psykhos","frío","ps ü j o s","","psǘjos"]],
+"f":[
+["ὅτε","hote","cuando","","","hóte"],
+["ἔδυ","edy","se puso (el sol)","","","édü"],
+["ἐκόπασεν","ekopasen","amainó","","","ekópasen"],
+["ὅτι","hoti","porque/que","","","hóti"]],
+"p":[
+["ὅτε ἔδυ ὁ ἥλιος","hote edy ho hēlios","Cuando se puso el sol",["ὅτε ὁ ἥλιος ἔδυ"],"hóte édü ho héelios"],
+["καὶ ἐκόπασεν ὁ ἄνεμος","kai ekopasen ho anemos","Y amainó el viento",["καὶ ὁ ἄνεμος ἐκόπασεν"],"kai ekópasen ho ánemos"],
+["ὅτι ψῦχος ἦν","hoti psykhos ēn","Porque había frío",["ὅτι ἦν ψῦχος"],"hóti psǘjos een"],
+["ὄμβρος ἔρχεται","ombros erkhetai","Viene lluvia",[],"ómbros érjetai"]],
+"g":["Hacía, había, era","ἦν (ēn) es la forma de pasado de ser para él, ella o ello: era. Vale también para «había» y para el tiempo que hace: ψῦχος ἦν (psykhos ēn), hacía frío. En plural, ἦσαν (ēsan).",[2]]},
+
+{"n":"Cuándo",
+"w":[
+["ἡμέρα","hēmera","día","hee m e r a","De aquí viene efímero, que dura un día.","heeméra"],
+["νύξ","nyx","noche","n ü ks","","nüks"],
+["τήμερον","tēmeron","hoy","t ee m e r o n","Fuera de Atenas, σήμερον (sēmeron).","téemeron"],
+["χθές","khthes","ayer","j th e s","","jthes"],
+["αὔριον","aurion","mañana","a u r i o n","","áurion"],
+["νῦν","nyn","ahora","n ü n","","nün"]],
+"f":[
+["λάκωνες","Lakōnes","laconios","","","lákoones"],
+["μή","mē","no (para prohibir)","","","mee"],
+["μεριμνήσητε","merimnēsēte","os preocupéis","","","merimnéeseete"]],
+"p":[
+["τίς ἐστιν ἡμέρα τήμερον;","tis estin hēmera tēmeron?","¿Qué día es hoy?",["τίς ἡμέρα ἐστιν τήμερον"],"tis estin heeméra téemeron"],
+["ποῦ νῦν εἰσὶν οἱ Λάκωνες;","pou nyn eisin hoi Lakōnes?","¿Dónde están ahora los laconios?",["ποῦ εἰσὶν νῦν οἱ Λάκωνες","ποῦ εἰσὶν οἱ Λάκωνες νῦν"],"pu nün eisín hoi lákoones"],
+["μὴ οὖν μεριμνήσητε εἰς τὴν αὔριον","mē oun merimnēsēte eis tēn aurion","Así que no os preocupéis por el mañana",[],"mee un merimnéeseete eis teen áurion"]],
+"g":["Por una parte, por otra","A los griegos les encantaba contraponer. μέν (men) marca lo primero y δέ (de), lo segundo: «la noche, por un lado, descansa; el día, por otro, trabaja». Casi siempre van en segundo lugar y a menudo no hace falta traducirlos.",[]]},
+
+{"n":"Saber",
+"w":[
+["οἶδα","oida","sé/yo sé","o i d a","","óida"],
+["μανθάνω","manthanō","aprendo","m a n th a n oo","De su familia es matemáticas, «lo que se aprende».","manthánoo"],
+["ἐρωτῶ","erōtō","pregunto","e r oo t oo","","erootóo"],
+["ἀκούω","akouō","oigo/escucho","a k u muda oo","Está en acústica.","akúoo"],
+["ἀλήθεια","alētheia","verdad","a l ee th e i a","","aléetheia"],
+["σοφός","sophos","sabio","s o f o s","De σοφία (sophia), sabiduría. Está en Sofía.","sofós"]],
+"f":[
+["ὑμᾶς","hymas","os/a vosotros","","","hümás"],
+["μανθάνων","manthanōn","aprendiendo","","","manthánoon"],
+["κάμνε","kamne","te canses","","","kámne"],
+["ἐλευθερώσει","eleutherōsei","liberará","","","eleutheróosei"]],
+"p":[
+["οὐκ οἶδα ὑμᾶς πόθεν ἐστέ","ouk oida hymas pothen este","No sé de dónde sois",[],"uk óida hümás póthen esté"],
+["μανθάνων μὴ κάμνε","manthanōn mē kamne","No te canses de aprender",["μὴ κάμνε μανθάνων"],"manthánoon mee kámne"],
+["καὶ ἡ ἀλήθεια ἐλευθερώσει ὑμᾶς","kai hē alētheia eleutherōsei hymas","Y la verdad os liberará",["καὶ ἡ ἀλήθεια ὑμᾶς ἐλευθερώσει"],"kai hee aléetheia eleutheróosei hümás"]],
+"g":["Filósofo","φιλόσοφος (philosophos) es el que quiere el saber, no el que ya lo tiene. «Solo sé que no sé nada» no está así en ningún texto de Platón: lo que cuenta es que Sócrates no creía saber lo que no sabía.",[]]},
+
+{"n":"Comprar y regalar",
+"w":[
+["ἀγοράζω","agorazō","compro","a g o r a ds oo","Lo que se hace en el ἀγορά (agora).","agorádsoo"],
+["πωλῶ","pōlō","vendo","p oo l oo","Está en monopolio, un solo vendedor.","poolóo"],
+["ἀργύριον","argyrion","dinero/plata","a r g ü r i o n","","argǘrion"],
+["χρυσός","khrysos","oro","j r ü s o s","Está en crisantemo, flor de oro.","jrüsós"],
+["δῶρον","dōron","regalo","d oo r o n","Está en Teodoro, regalo de dios.","dóoron"],
+["πτωχός","ptōkhos","pobre/mendigo","p t oo j o s","","ptoojós"]],
+"f":[
+["χρυσόν","khryson","oro (complemento directo)","","","jrüsón"],
+["λίβανον","libanon","incienso","","","líbanon"],
+["σμύρναν","smyrnan","mirra","","","smǘrnan"],
+["ἔπεμψεν","epempsen","envió","","","épempsen"],
+["αὐτῷ","autōi","a él/le","","","autóo"],
+["δῶρα","dōra","regalos","","","dóora"]],
+"p":[
+["χρυσὸν καὶ λίβανον καὶ σμύρναν","khryson kai libanon kai smyrnan","Oro, incienso y mirra",["χρυσὸν καὶ σμύρναν καὶ λίβανον","λίβανον καὶ χρυσὸν καὶ σμύρναν","λίβανον καὶ σμύρναν καὶ χρυσόν","σμύρναν καὶ χρυσὸν καὶ λίβανον","σμύρναν καὶ λίβανον καὶ χρυσόν"],"jrüsón kai líbanon kai smǘrnan"],
+["ἔπεμψεν οὖν αὐτῷ δῶρα","epempsen oun autōi dōra","Así que le envió regalos",[],"épempsen un autóo dóora"]],
+"g":["El habla de Esparta","En Esparta se hablaba dorio, no ático. La señal más clara es una a larga donde Atenas tiene η: ἁ (ha) por ἡ (hē), la; Σπάρτα (Sparta) por Σπάρτη (Spartē).",[]]},
+
+{"n":"Pedir ayuda",
+"w":[
+["ἰατρός","iatros","médico","i a t r o s","Está en pediatra y en psiquiatra.","iatrós"],
+["φάρμακον","pharmakon","medicina/remedio/veneno","f a r m a k o n","También veneno.","fármakon"],
+["βοηθῶ","boēthō","ayudo","b o ee th oo","","boeethóo"],
+["σῴζω","sōizō","salvo","s oo ds oo","","sóodsoo"],
+["φόβος","phobos","miedo","f o b o s","Está en claustrofobia.","fóbos"],
+["φωνή","phōnē","voz/sonido","f oo n ee","Está en teléfono, voz a lo lejos.","foonée"]],
+"f":[
+["φίλοις","philois","a los amigos","","","fílois"],
+["βοήθει","boēthei","ayuda","","","boéethei"],
+["σῶσον","sōson","salva","","","sóoson"],
+["σεαυτόν","seauton","a ti mismo","","","seautón"],
+["ἡμᾶς","hēmas","a nosotros/nos","","","heemás"]],
+"p":[
+["φίλοις βοήθει","philois boēthei","Ayuda a los amigos",[],"fílois boéethei"],
+["σῶσον σεαυτὸν καὶ ἡμᾶς","sōson seauton kai hēmas","Sálvate a ti mismo y sálvanos a nosotros",[],"sóoson seautón kai heemás"]],
+"g":["Mandar","Para pedir u ordenar algo a una persona, el verbo suele acabar en -ε o en vocal larga: λέγε (lege), di; βοήθει (boēthei), ayuda. Otros acaban en -σον: σῶσον (sōson), salva. Para prohibir, delante va μή (mē).",[0,1]]},
+
+{"n":"Las armas del hoplita",
+"w":[
+["ὁπλίτης","hoplitēs","hoplita/soldado de infantería","ho p l i t ee s","De ὅπλα (hopla), las armas.","hoplítees"],
+["ἀσπίς","aspis","escudo","a s p i s","Redondo, de madera y bronce, de casi un metro.","aspís"],
+["δόρυ","dory","lanza","d o r ü","Era el arma principal.","dórü"],
+["ξίφος","xiphos","espada","ks i f o s","La de Esparta era famosa por corta.","ksífos"],
+["κράνος","kranos","casco/yelmo","k r a n o s","","krános"],
+["θώραξ","thōrax","coraza/pecho","th oo r a ks","También pecho: de aquí viene tórax.","thóoraks"]],
+"f":[
+["ἤ","ē","o","","","ee"],
+["τάν","tan","este (el escudo)","","","tan"],
+["ἐπί","epi","sobre","","","epí"],
+["τᾶς","tas","él (el escudo)","","","tas"],
+["τιτρώσκει","titrōskei","hiere","","","titróoskei"],
+["σῶμα","sōma","cuerpo","","","sóoma"]],
+"p":[
+["ἢ τὰν ἢ ἐπὶ τᾶς","ē tan ē epi tas","O con él o sobre él",[],"ee tan ee epí tas"],
+["ξίφος τιτρώσκει σῶμα","xiphos titrōskei sōma","La espada hiere el cuerpo",[],"ksífos titróoskei sóoma"]],
+"g":["Con él o sobre él","Es lo que dijo una madre espartana al dar el escudo a su hijo, según Plutarco. Está en dorio y tan resumido que solo quedan los artículos: «o este, o sobre este». Suele entenderse así: vuelve con el escudo, porque el que huía lo tiraba, o muerto sobre él.",[0]]},
+
+{"n":"Guerra y paz",
+"w":[
+["πόλεμος","polemos","guerra","p o l e m o s","Está en polémica.","pólemos"],
+["εἰρήνη","eirēnē","paz","e i r ee n ee","De aquí viene Irene.","eiréenee"],
+["νίκη","nikē","victoria","n i k ee","También la diosa de la victoria.","níkee"],
+["μάχη","makhē","batalla/combate","m a j ee","Está en tauromaquia.","májee"],
+["στρατιώτης","stratiōtēs","soldado","s t r a t i oo t ee s","De στρατός (stratos), ejército. Está en estrategia.","stratióotees"],
+["πολέμιος","polemios","enemigo","p o l e m i o s","","polémios"]],
+"f":[
+["μολών","molōn","habiendo venido","","","molóon"],
+["λαβέ","labe","coge","","","labé"],
+["ζεύς","Zeus","Zeus","","","dseus"],
+["σωτήρ","sōtēr","salvador","","","sootéer"],
+["πάντων","pantōn","de todas las cosas","","","pántoon"]],
+"p":[
+["μολὼν λαβέ","molōn labe","Habiendo venido, coge",[],"molóon labé"],
+["Ζεὺς σωτὴρ καὶ νίκη","Zeus sōtēr kai nikē","Zeus salvador y victoria",["νίκη καὶ Ζεὺς σωτήρ"],"dseus sootéer kai níkee"],
+["πόλεμος πάντων μὲν πατήρ ἐστι","polemos pantōn men patēr esti","La guerra es el padre de todas las cosas",[],"pólemos pántoon men patéer esti"]],
+"g":["Hablar como un laconio","En las Termópilas, en el 480 a. C., el rey persa Jerjes escribió a Leónidas: envía las armas. La respuesta, según Plutarco, fueron dos palabras: μολὼν λαβέ (molōn labe), «habiendo venido, coge». De Laconia, la tierra de Esparta, viene la palabra lacónico.",[0]]},
+
+{"n":"Los dioses",
+"w":[
+["θεός","theos","dios","th e o s","Está en teología. La diosa es θεά (thea).","theós"],
+["ναός","naos","templo","n a o s","","naós"],
+["θυσία","thysia","sacrificio/ofrenda","th ü s i a","","thüsía"],
+["ἑορτή","heortē","fiesta","he o r t ee","En Esparta, las Carneas y las Jacintias.","heortée"],
+["ψυχή","psykhē","alma/vida","ps ü j ee","Al principio, el aliento. Está en psicología.","psüjée"],
+["θάνατος","thanatos","muerte","th a n a t o s","Está en eutanasia, la buena muerte.","thánatos"]],
+"f":[
+["ἕπου","hepou","sigue","","","hépu"],
+["θεῷ","theōi","al dios","","","theóo"],
+["μετά","meta","después de","","","metá"],
+["ταῦτα","tauta","estas cosas/esto","","","táuta"]],
+"p":[
+["ἕπου θεῷ","hepou theōi","Sigue al dios",[],"hépu theóo"],
+["μετὰ ταῦτα ἦν ἑορτὴ τῶν Ἰουδαίων","meta tauta ēn heortē tōn Ioudaiōn","Después de esto había una fiesta de los judíos",["ἦν μετὰ ταῦτα ἑορτὴ τῶν Ἰουδαίων"],"metá táuta een heortée toon iudáioon"]],
+"g":["Las máximas de Delfos","En el santuario de Apolo en Delfos había consejos muy breves grabados en piedra, y los antiguos reunieron listas de casi ciento cincuenta. De ahí salen «sigue al dios», «ayuda a los amigos» y otras frases de este curso.",[0]]},
+
+{"n":"La ropa",
+"w":[
+["ἱμάτιον","himation","manto/ropa","hi m a t i o n","En plural, la ropa en general.","himátion"],
+["χιτών","khitōn","túnica","j i t oo n","","jitóon"],
+["ὑπόδημα","hypodēma","sandalia/zapato","hü p o d ee m a","Lo que se ata por debajo.","hüpódeema"],
+["δακτύλιος","daktylios","anillo","d a k t ü l i o s","De δάκτυλος (daktylos), dedo.","daktǘlios"],
+["ζώνη","zōnē","cinturón","ds oo n ee","De aquí viene zona.","dsóonee"],
+["στέφανος","stephanos","corona","s t e f a n o s","De hojas, para vencedores y fiestas. De aquí viene Esteban.","stéfanos"]],
+"f":[
+["ἄρραφος","arraphos","sin costuras","","","árrafos"],
+["ἥψατο","hēpsato","tocó","","","héepsato"],
+["ἱματίων","himatiōn","ropa/mantos","","","himatíoon"]],
+"p":[
+["ἦν δὲ ὁ χιτὼν ἄρραφος","ēn de ho khitōn arraphos","La túnica era sin costuras",["ὁ δὲ χιτὼν ἦν ἄρραφος"],"een de ho jitóon árrafos"],
+["τίς μου ἥψατο τῶν ἱματίων;","tis mou hēpsato tōn himatiōn?","¿Quién tocó mi ropa?",["τίς ἥψατο μου τῶν ἱματίων","τίς ἥψατο τῶν ἱματίων μου"],"tis mu héepsato toon himatíoon"]],
+"g":["Un manto al año","Una cita antigua cuenta cómo se criaban los niños espartanos desde los doce años: sin túnica y con un solo manto, hiciera frío o calor. Lo escribe Plutarco, siglos después, así que quizá esté algo adornado.",[]]},
+
+{"n":"Cada día",
+"w":[
+["ἐσθίω","esthiō","yo como","e s th i oo","Pasado, ἔφαγον (ephagon), comí. De ahí sale antropófago.","esthíoo"],
+["πίνω","pinō","bebo","p i n oo","","pínoo"],
+["καθεύδω","katheudō","duermo","k a th e u d oo","","kathéudoo"],
+["ἐργάζομαι","ergazomai","trabajo/yo trabajo","e r g a ds o m a i","De ἔργον (ergon), trabajo. Está en energía.","ergádsomai"],
+["γράφω","graphō","escribo","g r a f oo","Está en autógrafo.","gráfoo"],
+["βλέπω","blepō","veo/miro","b l e p oo","","blépoo"]],
+"f":[
+["ἀπέθανεν","apethanen","ha muerto","","","apéthanen"],
+["ἀλλά","alla","sino","","","al-lá"],
+["καθεύδει","katheudei","duerme","","","kathéudei"],
+["φάγε","phage","come","","","fágue"],
+["πίε","pie","bebe","","","píe"],
+["εὐφραίνου","euphrainou","diviértete","","","eufráinu"]],
+"p":[
+["οὐκ ἀπέθανεν, ἀλλὰ καθεύδει","ouk apethanen, alla katheudei","No ha muerto, sino que duerme",[],"uk apéthanen al-lá kathéudei"],
+["φάγε, πίε, εὐφραίνου","phage, pie, euphrainou","Come, bebe, diviértete",["πίε φάγε εὐφραίνου"],"fágue píe eufráinu"]],
+"g":["Yo, tú, él","Así cambia un verbo en presente: γράφω (graphō), escribo; γράφεις (grapheis), escribes; γράφει (graphei), escribe; γράφομεν (graphomen), escribimos; γράφετε (graphete), escribís; γράφουσι (graphousi), escriben. Otros, como ἐργάζομαι (ergazomai), acaban en -μαι, -ῃ, -ται.",[0]]},
+
+{"n":"Querer y poder",
+"w":[
+["βούλομαι","boulomai","quiero/deseo","b u muda l o m a i","","búlomai"],
+["δύναμαι","dynamai","puedo","d ü n a m a i","Está en dinámico.","dǘnamai"],
+["ἔχω","ekhō","tengo","e j oo","","éjoo"],
+["ποιῶ","poiō","hago","p o i oo","De aquí viene poeta, el que hace.","poióo"],
+["δεῖ","dei","hay que/es necesario","d e i","No cambia de persona.","dei"],
+["φιλῶ","philō","amo/quiero","f i l oo","","filóo"]],
+"f":[
+["ἄσκει","askei","practica","","","áskei"],
+["ὅ","ho","lo que","","","ho"],
+["δύνασαι","dynasai","puedes","","","dǘnasai"]],
+"p":[
+["ἐγὼ δὲ τί βούλομαι;","egō de ti boulomai?","¿Y yo qué quiero?",["τί δὲ ἐγὼ βούλομαι"],"egóo de ti búlomai"],
+["τοῦτο οὖν ἄσκει, ὃ δύνασαι","touto oun askei, ho dynasai","Así que practica esto, lo que puedes",[],"túto un áskei ho dǘnasai"]],
+"g":["Quiero hacer","Como en español, detrás de quiero, puedo o hay que va el infinitivo, que suele acabar en -ειν o en -αι: βούλομαι λέγειν (boulomai legein), quiero decir; δεῖ φρονεῖν (dei phronein), hay que pensar. Las dos frases de esta lección son de Epicteto, que fue esclavo antes que filósofo.",[]]},
+
+{"n":"Ir, venir y huir",
+"w":[
+["ἔρχομαι","erkhomai","voy/vengo","e r j o m a i","","érjomai"],
+["ἦλθον","ēlthon","fui/vine","ee l th o n","El pasado de ἔρχομαι (erkhomai). También fueron o vinieron.","éelthon"],
+["εἶδον","eidon","vi","e i d o n","También vieron. De su familia es idea.","éidon"],
+["εἶπον","eipon","dije","e i p o n","También dijeron.","éipon"],
+["φεύγω","pheugō","huyo","f e u g oo","","féugoo"],
+["βαδίζω","badizō","ando","b a d i ds oo","","badídsoo"]],
+"f":[
+["ἐνίκησα","enikēsa","vencí","","","eníkeesa"],
+["ἔρχεσθε","erkhesthe","venid","","","érjesthe"],
+["ἴδετε","idete","ved","","","ídete"],
+["μένει","menei","vive/se queda","","","ménei"]],
+"p":[
+["ἦλθον, εἶδον, ἐνίκησα","ēlthon, eidon, enikēsa","Vine, vi, vencí",[],"éelthon éidon eníkeesa"],
+["ἔρχεσθε καὶ ἴδετε","erkhesthe kai idete","Venid y ved",[],"érjesthe kai ídete"],
+["ἦλθον καὶ εἶδον ποῦ μένει","ēlthon kai eidon pou menei","Fueron y vieron dónde vivía",[],"éelthon kai éidon pu ménei"]],
+"g":["Vine, vi, vencí","Es lo que escribió Julio César, puesto en griego por Plutarco. El pasado pone casi siempre una ἐ- delante: φεύγω (pheugō), huyo; ἔφυγον (ephygon), huí o huyeron. Yo y ellos acaban igual, en -ον, en muchos verbos; el resto de la frase lo aclara.",[0,2]]},
+
+{"n":"El mar",
+"w":[
+["ναῦς","naus","barco/nave","n a u s","Está en náutica y en náusea, el mareo del barco.","naus"],
+["λιμήν","limēn","puerto","l i m ee n","","liméen"],
+["κῦμα","kyma","ola","k ü m a","","kǘma"],
+["νῆσος","nēsos","isla","n ee s o s","Πελοπόννησος (Peloponnēsos), donde está Esparta, es la isla de Pélope. Está en Polinesia.","néesos"],
+["ναύτης","nautēs","marinero","n a u t ee s","Está en astronauta, marinero de las estrellas.","náutees"],
+["πλέω","pleō","navego","p l e oo","","pléoo"]],
+"f":[
+["ἐναντίος","enantios","contrario","","","enantíos"],
+["τά","ta","las (neutro)","","","ta"],
+["κύματα","kymata","olas","","","kǘmata"],
+["ἐπέβαλλεν","epeballen","se echaban","","","epébal-len"],
+["πλοῖον","ploion","barca","","","plóion"]],
+"p":[
+["ἦν γὰρ ἐναντίος ὁ ἄνεμος","ēn gar enantios ho anemos","Pues el viento era contrario",["ὁ γὰρ ἄνεμος ἦν ἐναντίος"],"een gar enantíos ho ánemos"],
+["τὰ δὲ κύματα ἐπέβαλλεν εἰς τὸ πλοῖον","ta de kymata epeballen eis to ploion","Y las olas se echaban a la barca",[],"ta de kǘmata epébal-len eis to plóion"]],
+"g":["Muchas olas, un verbo en singular","Cuando el sujeto es neutro plural, el verbo va en singular: τὰ κύματα ἐπέβαλλεν (ta kymata epeballen), palabra por palabra, «las olas se echaba». Es una de las rarezas más conocidas del griego.",[1]]},
+
+{"n":"El cuerpo",
+"w":[
+["κεφαλή","kephalē","cabeza","k e f a l ee","Está en encéfalo.","kefalée"],
+["ὀφθαλμός","ophthalmos","ojo","o f th a l m o s","Está en oftalmólogo.","ofthalmós"],
+["οὖς","ous","oreja/oído","u muda s","En plural, ὦτα (ōta). Está en otitis.","us"],
+["χείρ","kheir","mano","j e i r","Está en quirófano.","jeir"],
+["πούς","pous","pie","p u muda s","Está en podólogo y en pulpo, «muchos pies».","pus"],
+["καρδία","kardia","corazón","k a r d i a","Está en cardíaco.","kardía"]],
+"f":[
+["χεῖρας","kheiras","manos","","","jéiras"],
+["ἔχει","ekhei","tiene","","","éjei"],
+["χεῖρα","kheira","mano (complemento directo)","","","jéira"],
+["νίπτει","niptei","lava","","","níptei"]],
+"p":[
+["ὁ ξένος χεῖρας οὐκ ἔχει","ho xenos kheiras ouk ekhei","El forastero no tiene manos",["ὁ ξένος οὐκ ἔχει χεῖρας"],"ho ksénos jéiras uk éjei"],
+["χεὶρ χεῖρα νίπτει","kheir kheira niptei","Una mano lava otra mano",[],"jeir jéira níptei"]],
+"g":["Gorgo","La primera frase la dijo de niña Gorgo, hija de un rey de Esparta y luego mujer de Leónidas, al ver que un criado le ponía el calzado a Aristágoras de Mileto. De mayor le preguntaron por qué solo las espartanas mandaban en los hombres, y contestó que porque solo ellas parían hombres.",[0]]},
+
+{"n":"Palabras para la vida",
+"w":[
+["χρόνος","khronos","tiempo","j r o n o s","Está en cronómetro.","jrónos"],
+["βίος","bios","vida","b i o s","Está en biografía.","bíos"],
+["νόμος","nomos","ley/costumbre","n o m o s","Está en autonomía, darse las propias leyes.","nómos"],
+["ἀρετή","aretē","virtud/excelencia","a r e t ee","Hacer muy bien aquello para lo que se vale.","aretée"],
+["καλός","kalos","hermoso/bello/bueno","k a l o s","Está en caligrafía.","kalós"],
+["μέτρον","metron","medida","m e t r o n","Está en metro.","métron"]],
+"f":[
+["μηδέν","mēden","nada","","","meedén"],
+["ἄγαν","agan","demasiado","","","ágan"],
+["σαυτόν","sauton","a ti mismo (corto)","","","sautón"],
+["χρόνου","khronou","del tiempo","","","jrónu"],
+["φείδου","pheidou","ahorra","","","féidu"]],
+"p":[
+["μηδὲν ἄγαν","mēden agan","Nada demasiado",[],"meedén ágan"],
+["σαυτὸν ἴσθι","sauton isthi","Conócete a ti mismo",[],"sautón ísthi"],
+["χρόνου φείδου","khronou pheidou","Ahorra tiempo",[],"jrónu féidu"]],
+"g":["Conócete a ti mismo","La forma más famosa de este consejo es γνῶθι σεαυτόν (gnōthi seauton), que estaba escrito en el templo de Delfos. En la lista larga de máximas aparece como σαυτὸν ἴσθι (sauton isthi), que dice lo mismo con otro verbo.",[1]]}]}

@@ -1,0 +1,668 @@
+{"niveles":[
+["First steps","Introduce yourself, talk about your family, your home and the weather, and understand short sentences from the sagas."],
+["Towards the sagas","Days, clothes, journeys and ships, and reading lines and dialogues from the Eddas and the sagas."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello","hayl","It means healthy, whole. To a woman, heil.","h eh ee l l"],
+["thank you/thanks","thawkk","","th aw k k"],
+["yes","yah","","y ah"],
+["no","nay","","n eh ee"],
+["well","vel","","v eh l"],
+["not (with a verb)/no","AY-gee","It goes with the verb. Also ekki.","eh ee g ee"]],
+"f":[
+["may you be","say"],
+["you","thoo"],
+["is","er"],
+["drunk","DROOK-keet"]],
+"p":[
+["Hello! (May you be healthy)","hayl say thoo"],
+["Well drunk","vel er DROOK-keet"]],
+"g":["How the lessons are set out","The text is in Latin letters, which is how the sagas and poems have come down to us. Underneath, in “In runes”, you have the same thing with the runes used at that time, the 13th century. That runic version is an adaptation made for this course. The sentences are real: they were written some eight hundred years ago."]},
+
+{"n":"Questions and farewells",
+"w":[
+["goodbye","fahr hayl","Go in health. To a woman, far heil."],
+["what","hvaht","","h v ah t"],
+["where from","HVAH-dhahn","","h v ah dh ah n"],
+["and","ok","","oh k"],
+["day","dahgr","","d ah g r"],
+["night","nohtt","Also nátt.","n oh t t"]],
+"f":[
+["now","noo"],
+["Thor","thohr"],
+["you come","kömr"],
+["healthy (to a woman)","hayl"]],
+"p":[
+["What is this now, Thor?","hvaht er noo thohr"],
+["Where do you come from?","HVAH-dhahn kömr thoo"],
+["Goodbye, and may you be well","fahr thoo noo hayl ok vel"]],
+"g":["How it sounds","We don't know with total certainty how it sounded, but we know quite a lot. Under each word and sentence you can see how to say it. The stress is always on the first syllable, in capitals. In the guide, th is the th in think (þ) and dh, the th in this (ð); ü is an ee with rounded lips; ö, an e with rounded lips; r is rolled, and a double vowel is long."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","ek","","eh k"],
+["you","thoo","","th oo"],
+["he","hahn","","h ah n n"],
+["she","hon","","h oh n"],
+["we","vayr","If there are only two, vit.","v ay r"],
+["you (plural)/you all","thayr","If there are only two, þit or it.","th ay r"]],
+"f":[
+["who","hver"],
+["you are","ER-too"],
+["the strongest","STER-kahstr"],
+["are","ert"],
+["Thor of the Aesir","AH-sah-thohr"]],
+"p":[
+["Who are you?","hver ER-too"],
+["He is the strongest","hahn er STER-kahstr"],
+["You are Thor, of the Aesir","thoo ert AH-sah-thohr"]],
+"g":["Em, ert, er","To be is vera: ek em, I am; þú ert, you are, thou art; hann er, he is; vér erum, we are; þér eruð, you all are; þeir eru, they are. In the oldest texts, es instead of er. “Who are you?” joins the two words: hverr ert þú, hverr ertu."]},
+
+{"n":"How you feel",
+"w":[
+["angry","raydhr","","r eh ee dh r"],
+["afraid","hrehddr","","h r eh d d r"],
+["thirsty","thürstr","","th ü r s t r"],
+["lazy","lahtr","","l ah t r"],
+["dead","dowdhr","","d ah oo dh r"],
+["happy/blessed","sehl","","s eh l l"]],
+"f":[
+["I am","em"],
+["fell","fel"],
+["much/very","myawk"]],
+"p":[
+["I am lazy","ek em lahtr"],
+["Now I am angry","noo em ek raydhr"],
+["And he fell dead","ok fel hahn dowdhr"],
+["He is very thirsty","hahn er myawk thürstr"]],
+"g":["The final -r","Many masculine words end in -r when they are the subject: reiðr, dauðr, Þórr. In the feminine the -r goes: reið, dauð. Very is mjǫk. The one who falls dead in the third sentence is the god Balder."]},
+
+{"n":"Name and language",
+"w":[
+["name","nahvn","","n ah v n"],
+["be called/to be called","HAY-tah","","h eh ee t ah"],
+["tongue/language","TOON-gah","","t oo n g ah"],
+["friend","veenr","","v ee n r"],
+["who","hver","","h v eh r r"],
+["speak/to speak","MEH-lah","","m eh l ah"]],
+"f":[
+["I am called","HAY-tee"],
+["Ásgerd (a woman's name)","AHS-gerdhr"],
+["good","gohdhr"],
+["asked","SPOOR-dhee"]],
+"p":[
+["I am called Ásgerðr","ek HAY-tee AHS-gerdhr"],
+["Good friend","gohdhr veenr"],
+["She asked him","hon SPOOR-dhee hahn"]],
+"g":["The Danish tongue","The Norse themselves called their language dǫnsk tunga, Danish tongue, even if they were Norwegians or Icelanders. Also norrœnt mál, northern speech. My name is, ek heiti, has an old English twin: I hight."]},
+
+{"n":"The family",
+"w":[
+["father","FAH-dheer","","f ah dh ee r"],
+["mother","MOH-dheer","","m oh dh ee r"],
+["brother","BROH-dheer","","b r oh dh ee r"],
+["sister","SÜS-teer","","s ü s t ee r"],
+["son","sonr","Also son.","s oh n r"],
+["daughter","DOHT-teer","","d oh t t ee r"]],
+"f":[
+["Odin's","OH-dheens"],
+["Balder","bahldr"],
+["avenged","HEVN-dee"],
+["his father (direct object)","faw-dhoor"],
+["his","seens"]],
+"p":[
+["Balder is Odin's son","sonr OH-dheens er bahldr"],
+["He avenged his father","hahn HEVN-dee faw-dhoor seens"]],
+"g":["Son of, daughter of","There were no surnames: you said whose child you were. Óðins sonr, Odin's son; Njarðar dóttir, Njörd's daughter. In Iceland it is still like that. And a taste of the cases: faðir is the father who does something; fǫður, the father it is done to."]},
+
+{"n":"People",
+"w":[
+["man/person","mahdhr","In the plural, menn.","m ah dh r"],
+["woman","KOH-nah","","k oh n ah"],
+["child","bahrn","In the plural, bǫrn.","b ah r n"],
+["maiden/girl","mehr","","m eh r"],
+["king","KOH-noongr","","k oh n oo n g r"],
+["farmer","BOHN-dee","","b oh n d ee"]],
+"f":[
+["how","hveh"],
+["old","GAH-mahl"],
+["man's","mahns"],
+["joy","GAH-mahn"],
+["Icelandic","EE-slentskr"]],
+"p":[
+["How old a man are you?","hveh GAH-mahl mahdhr ER-too"],
+["Man is man's joy","mahdhr er mahns GAH-mahn"],
+["I am an Icelander","ek em EE-slentskr mahdhr"]],
+"g":["The rune of man","The rune ᛘ was called maðr, man, and scribes sometimes drew it alone in a book to avoid writing the whole word. Maðr er manns gaman is a line from the Hávamál, Odin's advice."]},
+
+{"n":"Eating",
+"w":[
+["food","mahtr","","m ah t r"],
+["bread","browdh","","b r ah oo dh"],
+["fish","feeskr","","f ee s k r"],
+["meat","slahtr","","s l ah t r"],
+["grain","korn","","k oh r n"],
+["apple","EH-plee","","eh p l ee"]],
+"f":[
+["began to","nahm"],
+["eat","EH-tah"],
+["food (direct object)","maht"],
+["drink (direct object)","drükk"]],
+"p":[
+["He began to eat","hahn nahm EH-tah"],
+["Food and drink","maht ok drükk"]],
+"g":["Thor dressed as a bride","Mat and drykk are matr and drykkr when they receive the action: they lose their -r. In the poem Þrymskviða, a giant has stolen Thor's hammer and wants to marry Freyja in return. Thor turns up at the wedding disguised as the bride and eats an ox and eight salmon all by himself."]},
+
+{"n":"Drinking",
+"w":[
+["ale/beer","awl","","aw l"],
+["mead","myawdhr","Honey wine.","m y aw dh r"],
+["water","vahtn","","v ah t n"],
+["wine","veen","","v ee n"],
+["horn","horn","For drinking from and for blowing.","h oh r n"],
+["drink/draught","drükkr","","d r ü k k r"]],
+"f":[
+["looks","leetr"],
+["at/on","ah"],
+["the horn","HOR-neet"],
+["the other","AH-nahr"],
+["end","EN-deer"],
+["of the horn","HORN-seens"]],
+"p":[
+["Thor looks at the horn","thohr leetr ah HOR-neet"],
+["The other end of the horn","AH-nahr EN-deer HORN-seens"]],
+"g":["“The” goes behind","“The” doesn't go in front but is stuck on the end: horn, a horn; hornit, the horn. Hestr, a horse; hestrinn, the horse. Kona, a woman; konan, the woman. A horn is just horn, with nothing."]},
+
+{"n":"The house",
+"w":[
+["house","hoos","","h oo s"],
+["door","dür","It is used in the plural.","d ü r r"],
+["fire","eldr","","eh l d r"],
+["table","bordh","Also the side of a ship, as in starboard.","b oh r dh"],
+["bench","bekkr","","b eh k k r"],
+["bed","REK-kyah","","r eh k k y ah"]],
+"f":[
+["south","soodhr"],
+["faced","HORV-dhoo"],
+["shook","skahlv"],
+["the house","HOO-seet"]],
+"p":[
+["The door faced south","soodhr HORV-dhoo dür"],
+["And the house shook","ok skahlv HOO-seet"]],
+"g":["The verb goes second","The verb nearly always goes second, and anything can go first: suðr horfðu dyrr, “south faced the door”. In telling a story, the verb often opens the sentence. Dyrr, door, is always plural."]},
+
+{"n":"Animals",
+"w":[
+["dog/hound","hoondr","","h oo n d r"],
+["cat","kawttr","","k aw t t r"],
+["horse","hestr","","h eh s t r"],
+["cow","kür","","k ü r"],
+["wolf","oolvr","","oo l v r"],
+["raven","hrahvn","","h r ah v n"]],
+"f":[
+["the cat","kawt-treen"],
+["rather/quite","heldr"],
+["big","MEE-keel"],
+["Sleipnir","SLAYP-neer"]],
+"p":[
+["The cat is rather big","kawt-treen er heldr MEE-keel"],
+["Sleipnir, Odin's horse","SLAYP-neer hestr OH-dheens"]],
+"g":["Odin's ravens","Huginn, thought, and Muninn, memory, fly out over the world every morning and come back to tell Odin what they have seen. The raven was on the banners of some Viking chiefs: that is why it is on the flag of this course."]},
+
+{"n":"What things are like",
+"w":[
+["big/great","MEE-keel","","m ee k ee l l"],
+["small/little","LEE-teel","","l ee t ee l l"],
+["young","oongr","","oo n g r"],
+["old","GAH-mahl","","g ah m ah l l"],
+["fair/pretty","fahgr","","f ah g r"],
+["bad/ill","eelr","","ee l l r"]],
+"f":[
+["grey-haired","hahr"],
+["the river","eyen"],
+["was","vahr"],
+["big (feminine)","MEE-keel"]],
+"p":[
+["Old and grey-haired","GAH-mahl ok hahr"],
+["The river was big","eyen vahr MEE-keel"]],
+"g":["Three genders","There is masculine, feminine and neuter: mikill, big, for a man; mikil, for a river, which is feminine; mikit, for a ship, which is neuter."]},
+
+{"n":"Colours",
+"w":[
+["white","hveetr","","h v ee t r"],
+["black","svahrtr","","s v ah r t r"],
+["red","rowdhr","","r ah oo dh r"],
+["blue","blahr","Also a blue-black, like a raven's.","b l ah r"],
+["green","grön","","g r ö n n"],
+["grey","grahr","","g r ah r"]],
+"f":[
+["the","heen"],
+["red (with “the”)","ROW-dhee"],
+["tells apart","DAY-leer"],
+["colour","leetr"],
+["qualities","KOS-tee"]],
+"p":[
+["Ulf (Wolf) the Red","oolvr heen ROW-dhee"],
+["Colour does not tell qualities apart","AY-gee DAY-leer leetr KOS-tee"]],
+"g":["Yggdrasil","What is always green is Yggdrasil, the ash tree that holds up the nine worlds. By it, at the well of Urd, three women decide fate. The line is from the Vǫluspá, the seeress's vision."]},
+
+{"n":"Numbers 1 to 5",
+"w":[
+["one/a","ayn","","eh ee n n"],
+["two","tvayr","","t v eh ee r"],
+["three","threer","","th r ee r"],
+["four","FYOH-reer","","f y oh r ee r"],
+["five","feem","","f ee m m"]],
+"f":[
+["has","ah"],
+["he-goats","HAH-vrah"],
+["two (direct object)","tvah"],
+["father and son","FEDH-gahr"]],
+"p":[
+["Thor has two he-goats","thohr ah HAH-vrah tvah"],
+["Father and son","FEDH-gahr tvayr"]],
+"g":["Thor's treasures","They are the hammer Mjǫllnir, a belt that doubles his strength and iron gloves. Numbers one to four change depending on what they go with: tveir, tvær, tvau; þrír, þrjár, þrjú."]},
+
+{"n":"Numbers 6 to 10",
+"w":[
+["six","seks","","s eh ks"],
+["seven","syow","","s y ah oo"],
+["eight","AHT-tah","","ah t t ah"],
+["nine","nee-oo","","n ee oo"],
+["ten","tee-oo","","t ee oo"],
+["while/hour","stoond","","s t oo n d"]],
+"f":[
+["had/wore","HAHV-dhee"],
+["ship","skeep"],
+["rode","raydh"],
+["nights","nehtr"]],
+"p":[
+["And he had ten ships","ok HAHV-dhee tee-oo skeep"],
+["He rode for nine nights","hahn raydh nee-oo nehtr"]],
+"g":["Nine","Nine is the sacred number: there are nine worlds, and Odin hung for nine nights from the tree to learn the runes. In the second sentence Hermóðr rides nine nights to the realm of the dead to ask for Balder back."]},
+
+{"n":"Places",
+"w":[
+["stronghold","borg","","b oh r g"],
+["hall","hawl","Valhǫll, Valhalla, is the hall of the slain.","h aw l l"],
+["world/home","haymr","","h eh ee m r"],
+["yard/enclosure","gahrdhr","Also a fence or a farm.","g ah r dh r"],
+["here","hayr","","h ay r"],
+["there","thahr","","th ah r"]],
+"f":[
+["his (someone else's)","hahns"],
+["is called","HAY-teer"],
+["Thor's hall","BEELS-keer-neer"],
+["wait for","beedh"],
+["me (after “wait for”)","meen"]],
+"p":[
+["His hall is called Bilskírnir","hawl hahns HAY-teer BEELS-keer-neer"],
+["Wait for me here","beedh thoo meen hayr"]],
+"g":["Garðr","Many names were made with garðr: Ásgarðr, Asgard, the enclosure of the gods; Miðgarðr, the middle one, where we humans live; Miklagarðr, the great city, which was Constantinople."]},
+
+{"n":"Nature",
+"w":[
+["mountain","fyahl","","f y ah l l"],
+["sea","sehr","Also sjór.","s eh r"],
+["river","ah","","ah"],
+["tree","tray","Also wood.","t r ay"],
+["forest/wood","skohgr","","s k oh g r"],
+["stone","stayn","","s t eh ee n n"]],
+"f":[
+["falls","felr"],
+["there was no","VAH-rah"],
+["sand","sahndr"],
+["nor","nay"]],
+"p":[
+["The tree does not fall","AY-gee felr tray"],
+["There was neither sand nor sea","VAH-rah sahndr nay sehr"]],
+"g":["In the beginning","Vara sandr né sær: that is how the world begins in the Vǫluspá, when there was nothing, no sand, no sea. The -a of vara is another way of saying no: var, there was; vara, there was not."]},
+
+{"n":"What the weather is like",
+"w":[
+["sun","sohl","","s oh l"],
+["rain","regn","","r eh g n"],
+["snow","snyohr","Also snær.","s n y oh r"],
+["wind","veendr","","v ee n d r"],
+["ice","eess","","ee s s"],
+["cold","kahldr","","k ah l d r"]],
+"f":[
+["hail","HAH-gahl"],
+["the coldest","KAHL-dahstr"],
+["of grains","KOR-nah"],
+["of/from","ahv"],
+["the cold","KOOL-dah"]],
+"p":[
+["Hail is the coldest of grains","HAH-gahl er KAHL-dahstr KOR-nah"],
+["He was half dead with cold","hahn vahr dowdhr myawk ahv KOOL-dah"]],
+"g":["The rune poems","To remember the runes people recited verses. Hagall er kaldastr korna is that of the rune ᚼ, which is called hagall, hail. In the alphabet section you have the name of each one."]},
+
+{"n":"What I have",
+"w":[
+["gold","gool","","g oo l l"],
+["silver","seelvr","","s ee l v r"],
+["cattle/money","fay","Wealth was measured in cattle. English fee is its twin.","f ay"],
+["sword","sverdh","","s v eh r dh"],
+["book","bohk","","b oh k"],
+["ring","hreengr","","h r ee n g r"]],
+"f":[
+["dies","döyr"],
+["die","döy-yah"],
+["kinsmen","frehndr"],
+["misses","SAHK-nahr"],
+["of the ring","HREENG-seens"]],
+"p":[
+["Cattle die, kinsmen die","döyr fay döy-yah frehndr"],
+["He misses the ring","SAHK-nahr hahn HREENG-seens"]],
+"g":["Deyr fé","These are the most famous lines of the Hávamál. Everything dies, they say, except one thing: the fame you leave behind. You will find it in the last lesson."]},
+
+{"n":"Yesterday, today, tomorrow",
+"w":[
+["today","ee dahg"],
+["yesterday","ee gehr","Also tomorrow, in some texts."],
+["tomorrow","ah MOR-goon"],
+["morning","MOR-geen","","m oh r g ee n n"],
+["now","noo","","n oo"],
+["never","AHL-dree","","ah l d r ee"]],
+"f":[
+["I have","HEH-vee"],
+["fled","flüüit"],
+["ends","lükr"],
+["the story","saw-goo-nee"]],
+"p":[
+["I have never fled","ek HEH-vee AHL-dree flüüit"],
+["There the story now ends","lükr thahr noo saw-goo-nee"]],
+"g":["Saga","Sǫgunni comes from saga, which means what is told: it is from the same family as segja, to say. Lýkr þar nú sǫgunni is a classic way to close one. The first sentence is said by King Ólaf Tryggvason in his last battle."]},
+
+{"n":"I do not understand",
+"w":[
+["know/to know","VEE-tah","","v ee t ah"],
+["understand/to understand","SKEE-lyah","","s k ee l y ah"],
+["ask/to ask","SPÜ-ryah","","s p ü r y ah"],
+["why","hvee","","h v ee"],
+["true","sahnr","","s ah n n r"],
+["word","ordh","","oh r dh"]],
+"f":[
+["does not know","VAY-taht"],
+["me/to me","meek"],
+["feels like","FÜ-seer"],
+["to","aht"]],
+"p":[
+["He does not know","hahn VAY-taht"],
+["I feel like asking","meek FÜ-seer aht SPÜ-ryah"]],
+"g":["Veitat","You could stick -at or -a on the verb to say not: hann veit, he knows; hann veitat, he doesn't know. Mik fýsir is “it urges me”: the one who has the urge doesn't do the action, it comes to them."]},
+
+{"n":"Buying and giving",
+"w":[
+["buy/to buy","KOW-pah","","k ah oo p ah"],
+["sell/to sell","SEH-lyah","","s eh l y ah"],
+["gift","gyawv","","g y aw v"],
+["coin/penny","PEH-neengr","","p eh n n ee n g r"],
+["help","hyahlp","","h y ah l p"],
+["doctor/healer","LEHK-neer","","l eh k n ee r"]],
+"f":[
+["repay","GYAHL-dah"],
+["with/for","veedh"],
+["I want","veel"],
+["to you","thayr"],
+["give","GEH-vah"]],
+"p":[
+["To repay a gift with a gift","GYAHL-dah gyawv veedh gyawv"],
+["I want to give it to you","veel ek thayr GEH-vah"]],
+"g":["The tale of Auðun","Auðun is a poor Icelander who spends all he has on a white bear to give to the king of Denmark. The king of Norway wants to buy it and he refuses. A gift obliged you to give something back: that is why the Danish king gives him a ship."]},
+
+{"n":"Monday to Friday",
+"w":[
+["week","VEE-kah","","v ee k ah"],
+["Monday","MAH-nah-dahgr","","m ah n ah d ah g r"],
+["Tuesday","TÜS-dahgr","","t ü s d ah g r"],
+["Wednesday","OH-dheens-dahgr","","oh dh ee n s d ah g r"],
+["Thursday","THOHRS-dahgr","","th oh r s d ah g r"],
+["Friday","FRYAH-dahgr","","f r y ah d ah g r"]],
+"f":[
+["Tyr","tür"],
+["one-handed","AYN-hendr"],
+["of the Aesir","AH-sah"],
+["other (direct object)","AH-nahn"],
+["every","hvern"]],
+"p":[
+["Tyr is the one-handed one of the Aesir","tür er AYN-hendr AH-sah"],
+["Every other day","AH-nahn hvern dahg"]],
+"g":["The days of the gods","Mánadagr is the moon's day; týsdagr, Tyr's; óðinsdagr, Odin's; þórsdagr, Thor's, and frjádagr, Frigg's. English has the very same gods under their own names: Tiw, Woden, Thunor and Frig."]},
+
+{"n":"Festivals",
+"w":[
+["Saturday","LOW-gahr-dahgr","Bath day.","l ah oo g ah r d ah g r"],
+["Sunday","SOO-noo-dahgr","","s oo n n oo d ah g r"],
+["Yule/Christmas","yohl","Before that, the pagan winter festival.","y oh l"],
+["feast","VAYTS-lah","A banquet.","v eh ee ts l ah"],
+["year","ahr","","ah r"],
+["wedding","BROO-dhlowp","","b r oo dh l ah oo p"]],
+"f":[
+["since/after","SEE-dhahn"],
+["Saturday (the)","LOW-gahr-dah-geen"],
+["accept","theegg"],
+["the Aesir","AH-soom"]],
+"p":[
+["Since Saturday","SEE-dhahn LOW-gahr-dah-geen"],
+["Accept ale from the Aesir!","theegg thoo aht AH-soom awl"]],
+"g":["Laugardagr","Laug is bath: Saturday was washing day, and the Norse were known for doing it more often than their neighbours. Jól became Christmas with Christianity, and it lives on: jul, jól and English Yule."]},
+
+{"n":"Clothes",
+"w":[
+["shirt","SKÜR-tah","","s k ü r t ah"],
+["breeches/trousers","brökr","","b r ö k r"],
+["tunic","KÜR-teel","","k ü r t ee l l"],
+["cloak","SKEEK-kyah","","s k ee k k y ah"],
+["hat","hahttr","Also hǫttr.","h ah t t r"],
+["shoe","skohr","","s k oh r"]],
+"f":[
+["dressed","KLEHD-dee"],
+["himself","seek"],
+["red (the tunic)","ROW-dhahn"],
+["tunic (direct object)","KÜR-teel"]],
+"p":[
+["And he dressed himself","ok KLEHD-dee seek"],
+["He wore a red tunic","hahn HAHV-dhee ROW-dhahn KÜR-teel"]],
+"g":["The -sk","Klæða is to dress, and with sik, “self”, to get dressed. In time that sik stuck to the verb: klæðask, to get dressed; gleðjask, to rejoice. And careful with helmets: the Vikings had no horns on theirs, that is a 19th-century invention."]},
+
+{"n":"Everyday verbs",
+"w":[
+["eat/to eat","EH-tah","","eh t ah"],
+["drink (verb)/to drink","DREK-kah","","d r eh k k ah"],
+["sleep/to sleep","SOH-vah","","s oh v ah"],
+["work/to work","VEE-nah","Also to win.","v ee n n ah"],
+["read/to read","LEH-sah","","l eh s ah"],
+["write/to write","REE-tah","To carve runes is rísta.","r ee t ah"]],
+"f":[
+["wants","veel"],
+["more","MAY-rah"],
+["was sleeping","svahv"]],
+"p":[
+["And he does not want to drink more","ok veel AY-gee DREK-kah MAY-rah"],
+["He was sleeping","hahn svahv"],
+["To read a book","LEH-sah ah bohk"]],
+"g":["Changing vowels","Many verbs change their vowel in the past, exactly as in English: drekka, to drink, drakk, drank; eta, to eat, át, ate; sofa, to sleep, svaf, slept."]},
+
+{"n":"Can, want, go",
+"w":[
+["can/be able","MEH-gah","","m eh g ah"],
+["want/to want","VEE-lyah","","v ee l y ah"],
+["shall/have to","SKOO-loo","","s k oo l oo"],
+["walk/to walk/go","GAHN-gah","","g ah n g ah"],
+["come/to come","KOH-mah","","k oh m ah"],
+["travel/to travel/fare","FAH-rah","","f ah r ah"]],
+"f":[
+["I can","mah"],
+["that","thaht"],
+["do you want","VEEL-too"],
+["then","thah"]],
+"p":[
+["I want to walk south","soodhr veel ek GAHN-gah"],
+["I cannot know that","AY-gee mah ek thaht VEE-tah"],
+["What do you want, then?","hvaht VEEL-too thah"]],
+"g":["Vil, má, skal","I want is ek vil; you want, þú vill, and in a question villtu? I can is ek má, and I must, ek skal, I shall. Auðun wants to go south because he is on a pilgrimage to Rome, thousands of kilometres away."]},
+
+{"n":"What has happened",
+"w":[
+["done/made","gört","Also gǫrt.","g ö r t"],
+["seen","sayt","","s ay t"],
+["said","sahgt","","s ah g t"],
+["gone/fared","FAH-reet","","f ah r ee t"],
+["come (already)","KOH-meet","","k oh m ee t"],
+["given","GEH-veet","","g eh v ee t"]],
+"f":[
+["magnificently","AH-geh-tlee-gah"],
+["so/thus","svah"],
+["the poems","KVEH-dhoom"],
+["spoken","mehlt"]],
+"p":[
+["That was magnificently done","thaht vahr AH-geh-tlee-gah gört"],
+["So it is said in the poems","svah er sahgt ee KVEH-dhoom"],
+["That was well spoken","vel vahr thaht mehlt"]],
+"g":["Hefi, hefir","I have done is ek hefi gørt; you have seen, þú hefir sét. Hel is both the realm of the dead and the goddess who rules it. English hell is the same word."]},
+
+{"n":"Finding the way",
+"w":[
+["north","nordhr","","n oh r dh r"],
+["south","soodhr","","s oo dh r"],
+["east","owstr","","ah oo s t r"],
+["west","vestr","","v eh s t r"],
+["way/road","vegr","","v eh g r"],
+["long","lahngr","","l ah n g r"]],
+"f":[
+["make your way/head","STEV-nee"],
+["but/and","en"],
+["downwards","needhr"],
+["lies","leeggr"],
+["the road to Hel","HEL-vegr"]],
+"p":[
+["Head east, then","thah STEV-nee thayr ee owstr"],
+["Downwards and northwards lies the road to Hel","en needhr ok nordhr leeggr HEL-vegr"]],
+"g":["Norvegr","Norðvegr, the north way, is where Norway comes from. To the east was Garðaríki, the lands of the rivers of Russia; to the west, Iceland, Greenland and Vínland, in America, which they reached around the year 1000."]},
+
+{"n":"The ship",
+"w":[
+["ship","skeep","","s k ee p"],
+["sail","segl","","s eh g l"],
+["ocean","hahv","","h ah v"],
+["land","lahnd","","l ah n d"],
+["sail (verb)/to sail","SEE-glah","","s ee g l ah"],
+["harbour/haven","hawvn","","h aw v n"]],
+"f":[
+["Balder's ship","HREENG-hor-nee"],
+["was called","hayt"],
+["Balder's","bahldrs"],
+["crowded","thrawngt"],
+["the ship (with “on”)","SKEE-pee-noo"]],
+"p":[
+["Balder's ship was called Hringhorni","HREENG-hor-nee hayt skeep bahldrs"],
+["It was crowded on the ship","thrawngt vahr ah SKEE-pee-noo"]],
+"g":["Balder's funeral","Hringhorni was the greatest ship of all. In it the gods burned Balder, with his wife, his horse and a gold ring. The Norse buried or burned their chiefs in ships: some have survived, such as those of Oseberg and Gokstad."]},
+
+{"n":"The body",
+"w":[
+["head","haw-voodh","","h aw v oo dh"],
+["eye","OW-gah","","ah oo g ah"],
+["mouth","moonr","","m oo n n r"],
+["hand","hawnd","In the plural, hendr.","h aw n d"],
+["foot/leg","fohtr","","f oh t r"],
+["heart","HYAHR-tah","","h y ah r t ah"]],
+"f":[
+["sword (in poems)","hyawr"],
+["touched","hnayt"],
+["numb/asleep","DOH-veen"],
+["to me","mayr"],
+["my","meen"]],
+"p":[
+["The sword touched the heart","hyawr hnayt veedh HYAHR-tah"],
+["My foot has gone to sleep","DOH-veen er mayr fohtr meen"]],
+"g":["An acorn","A sleeping foot is dofinn, numb: nothing to do with sofa, to sleep. In another story, a sleeping giant asks whether an acorn has fallen on his head. What has fallen on it is a blow from Thor's hammer, struck with all his might."]},
+
+{"n":"The seasons and the sky",
+"w":[
+["spring","vahr","","v ah r"],
+["summer","SOO-mahr","","s oo m ah r"],
+["autumn","howst","","h ah oo s t"],
+["winter","vetr","Years were counted in winters.","v eh t r"],
+["moon","MAH-nee","It is masculine.","m ah n ee"],
+["star","STYAHR-nah","","s t y ah r n ah"]],
+"f":[
+["I know","vayt"],
+["to/that","aht"],
+["never (ever)","AHL-dree-gee"],
+["it falls to me","hlütk"],
+["ride","REE-dhah"]],
+"p":[
+["I know one thing that never dies","ek vayt ayn aht AHL-dree-gee döyr"],
+["In autumn it falls to me to ride","ee howst hlütk aht REE-dhah"]],
+"g":["Fame","Here is the end of the lines of deyr fé: the only thing that never dies is what will be said of you. You have reached the end of A1. Heill sé þú, and far heill."]}],
+
+"alfabeto":{"texto":"Runes are the script of the Norse peoples. They were carved in stone, wood and bone, and that is why they are nearly all straight lines. In the Viking age there were only sixteen, and each one did for several sounds. Around the 13th century others were added, many by putting a dot on the old ones, until there was one for each letter: those are the ones this course uses. The alphabet is called futhork, after its first six runes. They don't mark long vowels. Tap a rune to see its name and an example.",
+"letras":[
+["","f, v","It means cattle, and so wealth. Between vowels and at the end it sounds like v."],
+["","u, v","Drizzle. It does for u and for v."],
+["","th, dh","Giant. The th in think and, in the middle or at the end, the th in this."],
+["","o","River mouth, or one of the gods. Here it also stands for ǫ, a more open o."],
+["","r","Riding."],
+["","k","Sore."],
+["","h","Hail. The h in house."],
+["","n","Need."],
+["","i, y","Ice. It does for i and for j, which sounds like the y in yes."],
+["","a","A good year, a good harvest."],
+["","s","Sun."],
+["","t","It is the name of the god Tyr."],
+["","b","Birch."],
+["","l","Water, lake."],
+["","m","Man, person."],
+["","ü","Yew, the tree for bows. It is the French u."],
+["dotted íss","e","It is ᛁ with a dot."],
+["dotted kaun","g","It is ᚴ with a dot. The g in get, always."],
+["dotted Týr","d","It is ᛐ with a dot."],
+["dotted bjarkan","p","It is ᛒ with dots."],
+["long ár","eh","A very open e, the one written æ."],
+["crossed óss","ö","An e with your lips rounded for oh, the one written ø or œ."]],
+"grupos":[
+"The first group, Frey's. Read in a row they give the alphabet its name: f, u, th, o, r, k. ᚠ has two branches on the right and ᚴ, only one. ᚮ has its two little strokes on the left.",
+"The second, Hagal's. ᚿ and ᛆ are a staff with one little stroke: in ᚿ it is on the right, and in ᛆ, on the left. ᛁ is just the staff.",
+"The third, Tyr's. ᛐ has its branch on the left and ᛚ, on the right. ᛘ raises its arms and ᛦ lowers them.",
+"The ones that were added. The first four are old runes with dots. ᛅ and ᚯ are other forms of ᛆ and ᚮ, with the little strokes crossing the staff."],
+"ejemplos":["cattle","wolf","Thor","Odin","red","woman","horse","name","ice","the enclosure of the gods","ship","tongue","child","land","food","the ash tree of the world","apple","gold","day","coin","lineage","axe"],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Indo-European",
+"Germanic",
+"North Germanic"
+],
+"hablantes": "Nobody for centuries",
+"detalle": "It was spoken more or less between the 8th and the 15th centuries. It didn't vanish suddenly: it kept changing until it became Icelandic, Faroese, Norwegian, Swedish and Danish. Icelandic has changed the least, and an Icelander today can read the sagas.",
+"historia": [
+"It was the language of the Vikings. On their voyages it reached from Newfoundland, in America, to the Volga, in Russia, by way of Iceland, Greenland, Ireland, England and Normandy.",
+"It was written in runes, on stone, wood and bone. With Christianity, in the 11th century, came the Latin alphabet, and the two scripts lived side by side for centuries.",
+"In the 13th century, in Iceland, the Eddas, with the myths of Odin and Thor, and the sagas were written down. It left its mark on English: egg, knife, sky, window, and even they, come from Norse."
+],
+"fuentes": [
+[
+"Wikipedia: Old Norse",
+"https://en.wikipedia.org/wiki/Old_Norse"
+],
+[
+"Wikipedia: Medieval runes",
+"https://en.wikipedia.org/wiki/Medieval_runes"
+],
+[
+"Henry Sweet: An Icelandic Primer",
+"https://www.gutenberg.org/ebooks/5424"
+]
+]
+},
+
+"equivalencia":{"titulo":"In runes","boton":"Runes","pregunta":"How is it written in runes?"},
+
+"arte":"A longship with a striped sail in a fjord under the northern lights, by a runestone, and the greeting heill",
+
+"creditos":"# Sources of the Old Norse course\n\nVariety: western Old Norse, that of Iceland and Norway in the 12th and 13th centuries, in the normalised spelling of the handbooks.\n\nSentences: none is modern or made up for the course. They are literal or a piece of a longer sentence; only capital letters and punctuation change.\n- **Henry Sweet**, *An Icelandic Primer* (1895), in the public domain, on [Project Gutenberg](https://www.gutenberg.org/ebooks/5424). It gathers texts by Snorri Sturluson, the tale of Auðun and the poem *Þrymskviða*. Its spelling has been changed to today's usual one: ā, á; ę, e; ǫ̈, ø.\n- **Wiktionary**, [Old Norse](https://en.wiktionary.org/wiki/Category:Old_Norse_lemmas) (CC BY-SA 4.0): quotations from the Eddas and the sagas, and examples that come mostly from the classic saga dictionaries.\n- Tatoeba has not been used: its Old Norse sentences were composed by modern enthusiasts and contain mistakes.\n\nThe translations were written for the course, checked against the English ones in Wiktionary and Sweet's glossary.\n\nWords: checked one by one in Wiktionary or in Sweet's texts. “í dag”, “í gær”, “á morgun” and “hjálp” are the usual forms in dictionaries, and could not be checked there.\n\n**Runes:** they are the medieval ones, the futhork of around the 13th century, with one rune per letter ([Medieval runes](https://en.wikipedia.org/wiki/Medieval_runes)). The texts of the lessons have come down to us in Latin letters: their runic version is an adaptation made for this course, not an inscription. ð and þ share ᚦ; ǫ and o, ᚮ; long vowels are not distinguished.\n\nSounds: approximate, from the reconstructed pronunciation.\n\nFlag, cover and border: drawn for the app. The flag follows a modern image. The raven banner is named in medieval sources, but none has survived; the vegvísir is from an Icelandic manuscript of 1860, not from the Viking age.\n\nNot all of these sentences still appear whole in the lessons: since the revision of December 2026 only a part is used, sometimes a continuous piece, so that none contains words that have not been taught before. The list below is that of the original quotations, in full.\n\n## Hello and thank you\n- Heill sé þú! (Wiktionary, [heill](https://en.wiktionary.org/wiki/heill#Old_Norse))\n- Konan þakkaði honum vel gjǫfina (Wiktionary, [þakka](https://en.wiktionary.org/wiki/þakka#Old_Norse))\n- Eigi vil ek þat, herra! (*Auðunar þáttr vestfirzka*, in Sweet)\n- Vel er drukkit, ok eigi til mikit (Snorri Sturluson, *Gylfaginning*, in Sweet)\n\n## Questions and farewells\n- Hvaðan kømr þú? (Wiktionary, [hvaðan](https://en.wiktionary.org/wiki/hvaðan#Old_Norse))\n- Hvat er nú, Þórr? (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Far þú nú heil ok vel, dóttir (Wiktionary, [dóttir](https://en.wiktionary.org/wiki/dóttir#Old_Norse))\n- Myrkt var af nótt (Wiktionary, [myrkr](https://en.wiktionary.org/wiki/myrkr#Old_Norse))\n\n## I, you, he, she\n- Hverr ertu? (*Auðunar þáttr vestfirzka*, in Sweet)\n- Nú em ek reiðr (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Kenni ek at þú ert Ásaþórr (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Hann er sterkastr allra guðanna ok manna (Snorri Sturluson, *Gylfaginning*, in Sweet)\n\n## How you feel\n- Ek em latr (Wiktionary, [latr](https://en.wiktionary.org/wiki/latr#Old_Norse))\n- Ok váru þau hrædd (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- En hann er mjǫk þyrstr (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Ek man hvé sæll ek var (Wiktionary, [hvé](https://en.wiktionary.org/wiki/hvé#Old_Norse))\n- Ok fell hann dauðr til jarðar (Snorri Sturluson, *Gylfaginning*, in Sweet)\n\n## Name and language\n- Ek heiti Ásgerðr (Wiktionary, [heita](https://en.wiktionary.org/wiki/heita#Old_Norse))\n- Hon spurði hann at nafni eða ætt (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Mæla á danska tungu (Wiktionary, [danskr](https://en.wiktionary.org/wiki/danskr#Old_Norse))\n- Góðr vinr, heyr, hvat ek hugsa (Wiktionary, [hugsa](https://en.wiktionary.org/wiki/hugsa#Old_Norse))\n\n## The family\n- Annarr sonr Óðins er Baldr (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Hann hefndi fǫður síns (Wiktionary, [sínn](https://en.wiktionary.org/wiki/sínn#Old_Norse))\n- Sonr bónda hét Þjálfi, en Rǫskva dóttir (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Haraldr tók konungdom eptir fǫður sinn (Wiktionary, [faðir](https://en.wiktionary.org/wiki/faðir#Old_Norse))\n\n## People\n- Maðr er manns gaman (Wiktionary, [maðr](https://en.wiktionary.org/wiki/maðr#Old_Norse))\n- Hve gamall maðr ertu? (Wiktionary, [gamall](https://en.wiktionary.org/wiki/gamall#Old_Norse))\n- Ek em Íslenzkr maðr, herra (*Auðunar þáttr vestfirzka*, in Sweet)\n- Annars barn er sem úlf at frjá (Wiktionary, [frjá](https://en.wiktionary.org/wiki/frjá#Old_Norse))\n\n## Eating\n- Mál es at eta (Wiktionary, [mál](https://en.wiktionary.org/wiki/mál#Old_Norse))\n- Hann nam eta (Wiktionary, [nema](https://en.wiktionary.org/wiki/nema#Old_Norse))\n- Skorti þá eigi góðan fagnað, mat ok drykk (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Einn át oxa, átta laxa (*Þrymskviða*, in Sweet)\n\n## Drinking\n- Valkyrjur bera einherjum ǫl (Wiktionary, [bera](https://en.wiktionary.org/wiki/bera#Old_Norse))\n- Hann þá mjǫð at goðum (Wiktionary, [at](https://en.wiktionary.org/wiki/at#Old_Norse))\n- Þórr lítr á hornit (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Annarr endir hornsins var út í hafi (Snorri Sturluson, *Gylfaginning*, in Sweet)\n\n## The house\n- Suðr horfðu dyrr (Wiktionary, [horfa](https://en.wiktionary.org/wiki/horfa#Old_Norse))\n- Ok skalf húsit (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Hann rétti eigi ór rekkju (Wiktionary, [rétta](https://en.wiktionary.org/wiki/rétta#Old_Norse))\n- Kom þar Útgarðaloki, ok lét setja þeim borð (Snorri Sturluson, *Gylfaginning*, in Sweet)\n\n## Animals\n- Kǫttrinn er heldr mikill (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Þá var tekinn Sleipnir, hestr Óðins (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Huginn ok Muninn fljúga hverjan dag jǫrmungrund yfir (Wiktionary, [iarmungrund](https://en.wiktionary.org/wiki/iarmungrund#Old_Norse))\n- Ganga hér at garði gullhyrndar kýr (*Þrymskviða*, in Sweet)\n\n## What things are like\n- Þetta er mikit skip ok ákafliga fagrt (Snorri Sturluson, *Saga of Ólaf Tryggvason*, in Sweet)\n- Gamall ok hárr (Wiktionary, [hárr](https://en.wiktionary.org/wiki/hárr#Old_Norse))\n- Áin var mikil (Wiktionary, [mikill](https://en.wiktionary.org/wiki/mikill#Old_Norse))\n- Ilt er með ásum, ilt er með álfum (*Þrymskviða*, in Sweet)\n\n## Colours\n- Stendr æ yfir grœnn Urðar brunni (Wiktionary, [æ](https://en.wiktionary.org/wiki/æ#Old_Norse))\n- Þá svarar Úlfr hinn rauði (Snorri Sturluson, *Saga of Ólaf Tryggvason*, in Sweet)\n- Þat er allra grasa hvítast (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Eigi deilir litr kosti (Wiktionary, [deila](https://en.wiktionary.org/wiki/deila#Old_Norse))\n\n## Numbers 1 to 5\n- Þórr á hafra tvá (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Hann á ok þrjá kostgripi (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Feðgar tveir (Wiktionary, [feðgar](https://en.wiktionary.org/wiki/feðgar#Old_Norse))\n- Þá sá þeir hvar sigldu þrjú skip (Snorri Sturluson, *Saga of Ólaf Tryggvason*, in Sweet)\n\n## Numbers 6 to 10\n- Svaf vætr Freyja átta náttum (*Þrymskviða*, in Sweet)\n- Ok hafði tíu skip (Snorri Sturluson, *Saga of Ólaf Tryggvason*, in Sweet)\n- Hann reið níu nætr døkkva dala ok djúpa (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Í degi dægr tvau, í dægri stundir tólf (Wiktionary, [stund](https://en.wiktionary.org/wiki/stund#Old_Norse))\n\n## Places\n- Bíð þú mín hér (Wiktionary, [bíða](https://en.wiktionary.org/wiki/bíða#Old_Norse))\n- En hǫll hans heitir Bilskírnir (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Hví ertu einn kominn í Jǫtunheima? (*Þrymskviða*, in Sweet)\n- Þá sér hann þar vǫllu víða ok fagra, en enga borg (Snorri Sturluson, *Gylfaginning*, in Sweet)\n\n## Nature\n- Eigi fellr tré við it fyrsta hǫgg (Wiktionary, [fyrri](https://en.wiktionary.org/wiki/fyrri#Old_Norse))\n- Vara sandr né sær né svalar unnir (Wiktionary, [unnr](https://en.wiktionary.org/wiki/unnr#Old_Norse))\n- Meðan áin er þíð (Wiktionary, [þíðr](https://en.wiktionary.org/wiki/þíðr#Old_Norse))\n- Svá at dunar í skóginum (Snorri Sturluson, *Gylfaginning*, in Sweet)\n\n## What the weather is like\n- Þá var fagrt veðr ok bjart sólskin (Snorri Sturluson, *Saga of Ólaf Tryggvason*, in Sweet)\n- Hagall er kaldastr korna (Wiktionary, [korn](https://en.wiktionary.org/wiki/korn#Old_Norse))\n- Sól skein sunnan á salar steina (Wiktionary, [sunnan](https://en.wiktionary.org/wiki/sunnan#Old_Norse))\n- Hann var dauðr mjǫk af kulda (Wiktionary, [mjǫk](https://en.wiktionary.org/wiki/mjǫk#Old_Norse))\n\n## What I have\n- Hann tíndi upp gullit (Wiktionary, [tína](https://en.wiktionary.org/wiki/tína#Old_Norse))\n- Þá saknar hann hringsins (Wiktionary, [sakna](https://en.wiktionary.org/wiki/sakna#Old_Norse))\n- Margr verðr af aurum api (Wiktionary, [api](https://en.wiktionary.org/wiki/api#Old_Norse))\n- Deyr fé, deyja frændr, deyr sjalfr it sama (Wiktionary, [frændi](https://en.wiktionary.org/wiki/frændi#Old_Norse))\n\n## Yesterday, today, tomorrow\n- Maðr skal rísa ár (Wiktionary, [rísa](https://en.wiktionary.org/wiki/rísa#Old_Norse))\n- Nú skal segja þér it sanna (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Ek hefi aldri flýit í orrostu (Snorri Sturluson, *Saga of Ólaf Tryggvason*, in Sweet)\n- Lýkr þar nú sǫgunni (Wiktionary, [lúka](https://en.wiktionary.org/wiki/lúka#Old_Norse))\n\n## I do not understand\n- Er þat satt, Áki, er hann segir? (*Auðunar þáttr vestfirzka*, in Sweet)\n- Hann veitat (Wiktionary, [-at](https://en.wiktionary.org/wiki/-at#Old_Norse))\n- Hví skýtr þú ekki at Baldri? (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Mik fýsir at spyrja (Wiktionary, [fýsa](https://en.wiktionary.org/wiki/fýsa#Old_Norse))\n- Brigð eru útlenzk orð (Wiktionary, [útlenzkr](https://en.wiktionary.org/wiki/útlenzkr#Old_Norse))\n\n## Buying and giving\n- Villtu selja oss dýrit við slíku verði sem þú keyptir? (*Auðunar þáttr vestfirzka*, in Sweet)\n- Gjalda gjǫf við gjǫf (Wiktionary, [gjalda](https://en.wiktionary.org/wiki/gjalda#Old_Norse))\n- Þetta skip vil ek þér gefa (*Auðunar þáttr vestfirzka*, in Sweet)\n- Mikit eitt skala manni gefa (Wiktionary, [maðr](https://en.wiktionary.org/wiki/maðr#Old_Norse))\n\n## Monday to Friday\n- Týr er einhendr ása (Wiktionary, [einhendr](https://en.wiktionary.org/wiki/einhendr#Old_Norse))\n- Þórr er ásanna framastr (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Annan hvern dag (Wiktionary, [annarr hverr](https://en.wiktionary.org/wiki/annarr_hverr#Old_Norse))\n- Ok bǫrðusk þann dag allan (Snorri Sturluson, *Skáldskaparmál*, in Sweet)\n\n## Festivals\n- Síðan laugardaginn (Wiktionary, [síðan](https://en.wiktionary.org/wiki/síðan#Old_Norse))\n- Hefi áðr ráðit brúðlaup mitt (Wiktionary, [ráða](https://en.wiktionary.org/wiki/ráða#Old_Norse))\n- Tefldu í túni, teitir váru (Wiktionary, [teitr](https://en.wiktionary.org/wiki/teitr#Old_Norse))\n- Þigg þú at Ásum ǫl! (Wiktionary, [þiggja](https://en.wiktionary.org/wiki/þiggja#Old_Norse))\n\n## Clothes\n- Ok klæddi sik (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Mál mun vera upp at standa ok klæðask (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Hann hafði rauðan kyrtil stuttan utan yfir brynju (Snorri Sturluson, *Saga of Ólaf Tryggvason*, in Sweet)\n- Vápnum ok váðum skulu vinir gleðjask (Wiktionary, [váð](https://en.wiktionary.org/wiki/váð#Old_Norse))\n\n## Everyday verbs\n- Drekk hér með oss (*Auðunar þáttr vestfirzka*, in Sweet)\n- Hann svaf, ok hraut sterkliga (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Ok vill eigi drekka meira (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Lesa á bók (Wiktionary, [bók](https://en.wiktionary.org/wiki/bók#Old_Norse))\n\n## Can, want, go\n- Suðr vil ek ganga (*Auðunar þáttr vestfirzka*, in Sweet)\n- Eigi má ek þat vita (*Auðunar þáttr vestfirzka*, in Sweet)\n- Hvat villtu þá? (*Auðunar þáttr vestfirzka*, in Sweet)\n- Mik fara tíðir (Wiktionary, [tíða](https://en.wiktionary.org/wiki/tíða#Old_Norse))\n- Ek vænisk at þú komir (Wiktionary, [væna](https://en.wiktionary.org/wiki/væna#Old_Norse))\n\n## What has happened\n- Þat var ágætliga gørt (*Auðunar þáttr vestfirzka*, in Sweet)\n- Svá er sagt í kvæðum (Snorri Sturluson, *Skáldskaparmál*, in Sweet)\n- Hvárt hefir þú nakkvat sét Baldr á helvegi? (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Vel var þat mælt (*Auðunar þáttr vestfirzka*, in Sweet)\n\n## Finding the way\n- En niðr ok norðr liggr helvegr (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Þá stefni þér í austr (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Spurði hann at Héðinn hafði siglt vestr um haf (Snorri Sturluson, *Skáldskaparmál*, in Sweet)\n- Þeir áttu eigi langt til eyjarinnar (Wiktionary, [langr](https://en.wiktionary.org/wiki/langr#Old_Norse))\n\n## The ship\n- Þrǫngt var á skipinu (Wiktionary, [þrǫngr](https://en.wiktionary.org/wiki/þrǫngr#Old_Norse))\n- Hringhorni hét skip Baldrs (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Hlóðu skipit með hveiti (Wiktionary, [hlaða](https://en.wiktionary.org/wiki/hlaða#Old_Norse))\n- Hversu lízk þér, Auðun, á þetta skip? (*Auðunar þáttr vestfirzka*, in Sweet)\n\n## The body\n- Dofinn er mér fótr minn (Wiktionary, [fótr](https://en.wiktionary.org/wiki/fótr#Old_Norse))\n- Fell akarn nakkvat í hǫfuð mér? (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Setr hornit á munn sér (Snorri Sturluson, *Gylfaginning*, in Sweet)\n- Hví eru ǫndótt augu Freyju? (*Þrymskviða*, in Sweet)\n- Hjǫrr hneit við hjarta (Wiktionary, [hníta](https://en.wiktionary.org/wiki/hníta#Old_Norse))\n\n## The seasons and the sky\n- Í haust hlýtk at ríða (Wiktionary, [hljóta](https://en.wiktionary.org/wiki/hljóta#Old_Norse))\n- Ok um sumarit eptir fara þeir út til Grœnlands (*Auðunar þáttr vestfirzka*, in Sweet)\n- Ek veit einn, at aldrigi deyr: dómr of dauðan hvern (Wiktionary, [deyja](https://en.wiktionary.org/wiki/deyja#Old_Norse))\n"}

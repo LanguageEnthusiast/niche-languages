@@ -1,0 +1,675 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself, the family, eating and drinking, counting, the days, the house and the city."],
+["Among the lime trees","The countryside, festivals, books, love, work and proverbs."]],
+
+"lecciones":[
+{"w":[
+["good morning/good day","DOH-brï dzhen"],
+["good evening","DOH-brï WYEH-chor"],
+["good night","DOH-broo noots"],
+["goodbye","BOH-zheh-myeh"],
+["yes","hy"],
+["no","nyeh"]],
+"f":[
+["thank you","DZHAH-koo-yoo soh"]],
+"p":[
+["Good morning!","DOH-brï dzhen!"],
+["Good evening!","DOH-brï WYEH-chor!"],
+["Good night!","DOH-broo noots!"],
+["Goodbye!","BOH-zheh-myeh!"],
+["No, thank you.","nyeh, DZHAH-koo-yoo soh."]],
+"g":["A Slavic language in Germany","Sorbian is spoken in Lusatia, near Dresden, surrounded by German on all sides for a thousand years. It is related to Czech and Polish. Upper Sorbian is the southern one, around Bautzen; to the north people speak Lower Sorbian, with far fewer speakers."]},
+
+{"w":[
+["how","kahk"],
+["your name is","RYEH-kahsh"],
+["my name is","RYEH-kahm"],
+["who","shtoo"],
+["you are","sï"],
+["I am","sïm"]],
+"f":[
+["you","tï"],
+["Tom","tom"],
+["I","yah"]],
+"p":[
+["What is your name?","kahk RYEH-kahsh?"],
+["What is your name, you there?","kahk tï RYEH-kahsh?"],
+["My name is Tom.","RYEH-kahm tom."],
+["Who are you?","shtoo sï?"],
+["It is me.","yah sïm."]],
+"g":["The stress, always at the start","In Sorbian the stress nearly always falls on the first syllable; in the guide it is in capitals. Ł and w sound like the w in web, and ó with an accent almost like oo. In hdźe and hdy the h is not heard."]},
+
+{"w":[
+["student","STOO-dent"],
+["teacher","WOO-cher"],
+["doctor","LYEH-kahr"],
+["man/husband","moosh"],
+["woman/wife","ZHOH-nah"],
+["also/too","tesh"]],
+"f":[
+["and","ah"],
+["I am not","NYAY-sïm"]],
+"p":[
+["I am a student. And you?","sïm STOO-dent. ah tï?"],
+["I am a teacher too.","yah sïm tesh WOO-cher."],
+["I am a man.","sïm moosh."],
+["I am a woman.","sïm ZHOH-nah."],
+["I am not a doctor.","NYAY-sïm LYEH-kahr."]],
+"g":["No a, no the","Sorbian has no articles: lěkar is doctor, a doctor or the doctor. And to say not you stick nje- to the verb: sym, I am; njejsym, I am not."]},
+
+{"w":[
+["I speak","RYEH-choo"],
+["you speak","RYEH-cheesh"],
+["in Sorbian","SERBS-tseh"],
+["in German","NYEMS-tseh"],
+["in Spanish","SHPAH-nees-tseh"],
+["I learn/I study","WOOK-noo"]],
+"f":[
+["in Japanese","YAH-pahns-tseh"],
+["in Polish","POOLS-tseh"]],
+"p":[
+["I speak Sorbian.","yah RYEH-choo SERBS-tseh."],
+["I speak German.","RYEH-choo NYEMS-tseh."],
+["Yes, I speak Spanish.","hy, RYEH-choo SHPAH-nees-tseh."],
+["Do you speak Polish?","RYEH-cheesh POOLS-tseh?"],
+["I am learning Japanese.","WOOK-noo YAH-pahns-tseh."]],
+"g":["Everyone is bilingual","Nobody speaks only Sorbian any more: they all know German too. In Bautzen, Budyšin in Sorbian, the street signs are in both languages, and in some Catholic villages children still play in Sorbian."]},
+
+{"w":[
+["father","nahn"],
+["mother","mahch"],
+["son","sïn"],
+["daughter","DZHOW-kah"],
+["brother","brahtr"],
+["sister","SOH-trah"]],
+"f":[
+["this/that","toh"],
+["is","yeh"],
+["my","mooy"],
+["my (with feminine)","MOH-yah"],
+["he","woon"],
+["is not","NYEH-yeh"]],
+"p":[
+["This is my son.","toh yeh mooy sïn."],
+["This is my mother.","toh yeh MOH-yah mahch."],
+["He is my father.","woon yeh mooy nahn."],
+["This is my brother Tom.","toh yeh mooy brahtr tom."],
+["This is not my daughter.","toh NYEH-yeh MOH-yah DZHOW-kah."]],
+"g":["Mój and moja","My changes with the gender: mój syn, moja mać. Nearly all words ending in -a are feminine, and those ending in a consonant, nearly always masculine."]},
+
+{"w":[
+["where","dzheh"],
+["here","too"],
+["there","tahm"],
+["house","dom"],
+["at home","DOH-mah"],
+["now","NYET-koh"]],
+"f":[],
+"p":[
+["Where is the house?","dzheh yeh dom?"],
+["Where is my sister?","dzheh yeh MOH-yah SOH-trah?"],
+["Now I am here.","NYET-koh sïm too."],
+["Are you at home?","sï DOH-mah?"],
+["My father is not at home.","mooy nahn NYEH-yeh DOH-mah."]],
+"g":["Log houses with a frame","In Lusatia there are houses that are two in one: below, a log room for the loom, and around it posts with arches that hold up the upper floor. That way the clatter of the loom didn't shake the whole house."]},
+
+{"w":[
+["family","SWOOY-bah"],
+["child","DZHYEH-choh"],
+["children","DZHYEH-chee"],
+["boy","hoolts"],
+["girl","HOL-tsah"],
+["friend","PSHEH-chel"]],
+"f":[
+["you have","mahsh"],
+["I do not have","NEE-mahm"],
+["my (plural)","MOH-yeh"],
+["are","soo"],
+["your","twooy"]],
+"p":[
+["Do you have children?","mahsh DZHYEH-chee?"],
+["I do not have children.","NEE-mahm DZHYEH-chee."],
+["These are my children.","toh soo MOH-yeh DZHYEH-chee."],
+["This is my family.","toh yeh MOH-yah SWOOY-bah."],
+["I am not your friend.","NYAY-sïm twooy PSHEH-chel."]],
+"g":["One, two, many","Sorbian keeps something nearly all of Europe has lost: the dual. There is one form for one, another for two and another for many. Smój tu, the two of us are here; smy tu, we are here, if there are three or more."]},
+
+{"w":[
+["dog","pos"],
+["cat","KOOCH-kah"],
+["horse","koon"],
+["cow","KROO-wah"],
+["bird","ptahk"],
+["animal","ZWYEH-ryoh"]],
+"f":[
+["dog (as object)","psah"],
+["we have","MAH-mï"],
+["cat (as object)","KOOCH-koo"]],
+"p":[
+["This is a dog.","toh yeh pos."],
+["Where is the cat?","dzheh yeh KOOCH-kah?"],
+["We have a dog and a cat.","MAH-mï psah ah KOOCH-koo."],
+["I do not have a dog.","NEE-mahm psah."],
+["Where is the cow?","dzheh yeh KROO-wah?"]],
+"g":["The dog changes clothes","Words change according to what they do in the sentence, as English he turns into him. The dog that barks is pos; the one I have is psa. The cat that sleeps is kóčka; the one I have, kóčku. There are seven cases, as in Polish and Czech. Here each form has its own card."]},
+
+{"w":[
+["white","BYEH-wï"],
+["black","CHOR-nï"],
+["red","CHER-wyeh-nï"],
+["green","ZEH-leh-nï"],
+["blue","MOO-drï"],
+["yellow","ZHOW-tï"]],
+"f":[
+["sky","NYEH-byoh"],
+["blue (neuter)","MOO-dreh"],
+["grass","TRAH-wah"],
+["green (feminine)","ZEH-leh-nah"]],
+"p":[
+["The horse is white.","koon yeh BYEH-wï."],
+["The horse is black.","koon yeh CHOR-nï."],
+["My dog is white.","mooy pos yeh BYEH-wï."],
+["The sky is blue.","NYEH-byoh yeh MOO-dreh."],
+["The grass is green.","TRAH-wah yeh ZEH-leh-nah."]],
+"g":["Blue, red and white","These are the colours of the Sorbian flag, from 1848. Adjectives have three genders: masculine módry, feminine módra and neuter módre."]},
+
+{"w":[
+["bread","khlyep"],
+["water","WOH-dah"],
+["milk","MLOH-koh"],
+["meat","MYAH-soh"],
+["apple","YAH-bwoo-koh"],
+["curd cheese","TWAH-rozhk"]],
+"f":[
+["I drink","PEE-yoo"],
+["water (as object)","WOH-doo"],
+["I eat","yem"],
+["I do not eat","NYEH-yem"],
+["drinks","PEE-yeh"]],
+"p":[
+["I drink milk.","PEE-yoo MLOH-koh."],
+["I drink water.","PEE-yoo WOH-doo."],
+["I eat an apple.","yem YAH-bwoo-koh."],
+["I do not eat curd cheese.","NYEH-yem TWAH-rozhk."],
+["The cat drinks milk.","KOOCH-kah PEE-yeh MLOH-koh."]],
+"g":["Bread and salt","A guest is welcomed with chlěb a sól, bread and salt, offered by a girl in festive costume. The most local dish is humbler: boiled potatoes with curd cheese and linseed oil."]},
+
+{"w":[
+["coffee","KOH-fay"],
+["tea","chy"],
+["wine","WEE-noh"],
+["beer","PEE-woh"],
+["sugar","TSOH-kor"],
+["soup","POH-leew-kah"]],
+"f":[
+["you want","tsesh"],
+["or","AH-boh"],
+["without","byes"],
+["sugar (after “without”)","TSOH-koh-rah"],
+["pass me","POH-dy mee"],
+["please","PROH-shoo"]],
+"p":[
+["Do you want coffee or tea?","tsesh KOH-fay AH-boh chy?"],
+["I drink tea without sugar.","PEE-yoo chy byes TSOH-koh-rah."],
+["Pass me the sugar, please.","POH-dy mee PROH-shoo TSOH-kor."]],
+"g":["Podaj mi prošu","Prošu is please, and also what you answer to “thank you” and on picking up the phone. At Sorbian weddings they serve kwasna poliwka, wedding soup, with meatballs and diced omelette."]},
+
+{"w":[
+["one","YEH-dïn"],
+["two","dwy"],
+["three","tshee"],
+["four","shtyree"],
+["five","pyech"],
+["six","shyesch"]],
+"f":[
+["two (feminine)","dwyeh"],
+["ears","WOO-shee"],
+["has","mah"],
+["daughters","DZHOW-kee"],
+["how many","KEL-koh"],
+["brothers","BRAH-trow"]],
+"p":[
+["We have two ears.","MAH-mï dwyeh WOO-shee."],
+["The cat has two ears.","KOOCH-kah mah dwyeh WOO-shee."],
+["He has three daughters.","woon mah tshee DZHOW-kee."],
+["How many brothers do you have?","KEL-koh BRAH-trow mahsh?"]],
+"g":["Dwaj and dwě","Two is dwaj with masculine words and dwě with feminine and neuter ones. After it comes the dual: that is why ears, which are always two, have a form of their own, wuši."]},
+
+{"w":[
+["seven","sydom"],
+["eight","WOH-som"],
+["nine","DZHEH-wyech"],
+["ten","DZHEH-sahch"],
+["hundred","stoh"],
+["hour","HODZ-hee-nah"]],
+"f":[
+["on/at","nah"],
+["time (after “at”)","CHAH-soo"],
+["quarter (of an hour)","shtwoorch"],
+["children (if two)","DZHYES-chee"]],
+"p":[
+["What time is it?","kahk nah CHAH-soo yeh?"],
+["It is a quarter to nine.","yeh tshee shtwoorch nah DZHEH-wyech."],
+["Tom has two children.","tom mah dwyeh DZHYES-chee."]],
+"g":["Three quarters towards nine","You count the time forwards, as in the German of the east: a quarter to nine is “three quarters towards nine”. Kak na času je? is word for word “how is it in time?”."]},
+
+{"w":[
+["Monday","POONDZ-heh-lah"],
+["Tuesday","WOO-toh-rah"],
+["Wednesday","SRYEH-dah"],
+["Thursday","shtwoortk"],
+["Friday","pyahtk"],
+["Sunday","NYEDZ-heh-lah"]],
+"f":[
+["today","DZHEN-sah"],
+["yesterday","WCHEH-rah"],
+["was","byeh"],
+["tomorrow","YOOTS-heh"],
+["Saturday","SOH-boh-tah"]],
+"p":[
+["Today is Monday.","DZHEN-sah yeh POONDZ-heh-lah."],
+["Yesterday was Friday.","WCHEH-rah byeh pyahtk."],
+["Tomorrow is Sunday.","YOOTS-heh yeh NYEDZ-heh-lah."],
+["Today is Saturday.","DZHEN-sah yeh SOH-boh-tah."],
+["Today is Thursday.","DZHEN-sah yeh shtwoortk."]],
+"g":["The day for not working","Njedźela means “no work is done”; póndźela, “after Sunday”. Štwórtk is the fourth and pjatk the fifth. It is the same in nearly all Slavic languages."]},
+
+{"w":[
+["weather","WYEH-droh"],
+["rain","deshch"],
+["snow","snyeh"],
+["wind","wyetr"],
+["sun","SWOON-tsoh"],
+["winter/cold","zymah"]],
+"f":[
+["what/which","KY-keh"],
+["it is raining","DESH-choo-yeh soh"],
+["it is snowing","SNYEH-zhee soh"],
+["is blowing","WYEH-yeh"],
+["yellow (neuter)","ZHOW-teh"]],
+"p":[
+["What is the weather like today?","KY-keh yeh DZHEN-sah WYEH-droh?"],
+["It is raining.","DESH-choo-yeh soh."],
+["It is snowing.","SNYEH-zhee soh."],
+["The wind is blowing.","wyetr WYEH-yeh."],
+["The sun is yellow.","SWOON-tsoh yeh ZHOW-teh."]],
+"g":["The birds' wedding","The 25th of January, in the middle of winter, is Ptači kwas. Children leave a plate at the window and in the morning there are sweets: it is the thanks of the birds, who marry that day, for being fed. At school they dress up as a magpie and a raven, the bride and groom."]},
+
+{"w":[
+["head","HWOH-wah"],
+["hand/arm","ROO-kah"],
+["foot/leg","NOH-hah"],
+["heart","WOO-troh-bah"],
+["eye","WOH-koh"],
+["ear","WOO-khoh"]],
+"f":[
+["hurts","BOH-lee"],
+["me","myeh"],
+["back","KHREE-byet"],
+["eyes","WOH-chee"],
+["hurt (if two)","BOH-lee-tay"],
+["open","WOH-cheen"]],
+"p":[
+["My heart hurts.","BOH-lee myeh WOO-troh-bah."],
+["My back hurts.","BOH-lee myeh KHREE-byet."],
+["My eyes hurt.","WOH-chee myeh BOH-lee-tay."],
+["Here is my heart.","too yeh MOH-yah WOO-troh-bah."],
+["Open your eyes.","WOH-cheen WOH-chee."]],
+"g":["Eyes, two by two","One eye is woko, and two, woči. Boli is “hurts”; bolitej, “the two of them hurt”. Wutroba, the heart, is the word for poems and love letters."]},
+
+{"w":[
+["healthy","STROH-wï"],
+["ill/sick","KHOH-rï"],
+["tired","MOOCH-nï"],
+["hungry","HWOOD-nï"],
+["sad","ZROOD-nï"],
+["cheerful","WYEH-soh-wï"]],
+"f":[
+["you are not","NYAY-sï"],
+["why","CHEH-hoh-dlah"],
+["so","TY-kee"],
+["very","YAH-rah"],
+["tired (she)","MOOCH-nah"]],
+"p":[
+["I am ill.","sïm KHOH-rï."],
+["You are tired.","sï MOOCH-nï."],
+["You are not hungry.","NYAY-sï HWOOD-nï."],
+["Why are you so sad?","CHEH-hoh-dlah sï TY-kee ZROOD-nï?"],
+["I am very tired.","sïm YAH-rah MOOCH-nah."]],
+"g":["Mučny and mučna","A woman says mučna; a man, mučny. Strowy, healthy, also gives the toast: Na strowosć!, to your health."]},
+
+{"w":[
+["room","stwah"],
+["table","BLEE-doh"],
+["bed","WOH-zhoh"],
+["kitchen","KOOKH-nyah"],
+["door","DOO-ryeh"],
+["key","klooch"]],
+"f":[
+["under","pot"],
+["table (after “under”)","BLEE-dom"],
+["is lying","LEH-zhee"],
+["table (after “on”)","BLEEDZ-heh"]],
+"p":[
+["The cat is under the table.","KOOCH-kah yeh pot BLEE-dom."],
+["The key is lying on the table.","klooch LEH-zhee nah BLEEDZ-heh."],
+["Where is the door?","dzheh soo DOO-ryeh?"],
+["Where is the table?","dzheh yeh BLEE-doh?"]],
+"g":["One table, three shapes","Blido, pod blidom, na blidźe: the ending goes with the preposition. Durje, the door, is always plural, like our scissors: hdźe su durje?"]},
+
+{"w":[
+["city","MYES-toh"],
+["village","wyes"],
+["castle","hroot"],
+["street","DROO-hah"],
+["church","tsyrkay"],
+["bridge","moost"]],
+"f":[
+["big (neuter)","WOOL-keh"],
+["I want","tsoo"],
+["in","w"],
+["castle (after “in”)","HRODZ-heh"],
+["live/to live","bydleech"],
+["you live","bydleesh"]],
+"p":[
+["The city is big.","MYES-toh yeh WOOL-keh."],
+["I want to live in a castle.","tsoo w HRODZ-heh bydleech."],
+["Where do you live?","dzheh bydleesh?"]],
+"g":["Budyšin","Bautzen, the capital of the Sorbs, has a castle above the river Spree, a leaning tower and a church split in two by a screen: half has been Catholic and half Protestant since the 16th century."]},
+
+{"w":[
+["train","chah"],
+["car","AHW-toh"],
+["bicycle","KOH-leh-soh"],
+["plane","LYEH-tah-dwoh"],
+["school","SHOO-lah"],
+["path/way","pooch"]],
+"f":[
+["I have to","dyrbyoo"],
+["go/to go","heech"],
+["to","doh"],
+["school (after “to”)","SHOO-leh"],
+["school (after “in”)","SHOO-lee"]],
+"p":[
+["Where is the train?","dzheh yeh chah?"],
+["I do not have a car.","NEE-mahm AHW-toh."],
+["I have to go.","dyrbyoo heech."],
+["I have to go to school.","dyrbyoo heech doh SHOO-leh."],
+["My children are at school.","MOH-yeh DZHYEH-chee soo w SHOO-lee."]],
+"g":["Schools in Sorbian","They go from nursery to secondary school. The Witaj project, “welcome”, teaches small children by speaking to them only in Sorbian, even if they hear German at home."]},
+
+{"w":[
+["forest/woods","lyes"],
+["mountain","HOH-rah"],
+["tree","shtom"],
+["flower","KWYET-kah"],
+["river","RYEH-kah"],
+["sea","MOH-ryoh"]],
+"f":[
+["blue (feminine)","MOO-drah"],
+["meadow (after “on”)","WOO-tseh"],
+["grow","ROS-too"],
+["flowers","KWYET-kee"],
+["green (neuter)","ZEH-leh-neh"]],
+"p":[
+["The flower is blue.","KWYET-kah yeh MOO-drah."],
+["Flowers grow in the meadow.","nah WOO-tseh ROS-too KWYET-kee."],
+["The tree is healthy.","shtom yeh STROH-wï."],
+["The sea is green.","MOH-ryoh yeh ZEH-leh-neh."]],
+"g":["Villages swallowed by coal","Under Lusatia there is brown coal. To dig it out, more than a hundred villages have been torn down in a hundred years, many of them Sorbian, and their people were scattered among the towns. Today some of those holes are lakes."]},
+
+{"w":[
+["dance/to dance","REH-yoh-wahch"],
+["sing/to sing","SPYEH-wahch"],
+["play/to play","hrahch"],
+["joy","WYEH-seh-loh"],
+["gift/present","dahr"],
+["music","HOODZH-bah"]],
+"f":[
+["wants","tseh"],
+["I play","HRAH-yoo"],
+["guitar (after “on”)","GOOY-tah-ryeh"],
+["gladly","RAH-dï"],
+["sings","SPYEH-wah"]],
+"p":[
+["I want to dance.","tsoo REH-yoh-wahch."],
+["She wants to sing and dance.","tseh SPYEH-wahch ah REH-yoh-wahch."],
+["I play the guitar.","HRAH-yoo nah GOOY-tah-ryeh."],
+["She sings gladly.","RAH-dï SPYEH-wah."]],
+"g":["Bagpipes and witches","The Sorbs play two bagpipes of their own and a three-stringed fiddle. On the 30th of April they burn witches of rag and straw on a bonfire, and then put up a maypole with ribbons, which other villages try to steal."]},
+
+{"w":[
+["Easter","YOO-trï"],
+["egg","YAY-koh"],
+["Easter rider","KSHEE-zher"],
+["song","spyew"],
+["costume","DRAHS-tah"],
+["festival/party","SWYEDZ-hen"]],
+"f":[
+["I do not like","NYEH-loo-boo-yoo"],
+["eggs","YAY-kah"],
+["everything/all","wshoh"],
+["good (neuter)","DOH-breh"],
+["for your birthday","k NAH-rod-nee-nahm"],
+["pears","KROO-shwï"]],
+"p":[
+["I do not like eggs.","NYEH-loo-boo-yoo YAY-kah."],
+["All the best for your birthday!","wshoh DOH-breh k NAH-rod-nee-nahm!"],
+["I eat pears gladly.","RAH-dï yem KROO-shwï."]],
+"g":["Riders in black","On Easter Sunday more than a thousand men in top hats and tailcoats ride from one village to another to announce, singing in Sorbian, that Christ has risen. Eggs are painted with a goose feather and wax: every triangle and every sun means something."]},
+
+{"w":[
+["book","KNEE-hah"],
+["word","SWOH-woh"],
+["language","ryech"],
+["letter","leest"],
+["question","PRAH-sheh-nyeh"],
+["answer","WOT-moh-wwah"]],
+"f":[
+["I have","mahm"],
+["reads","CHEE-tah"],
+["book (as object)","KNEE-hoo"],
+["I understand","ROH-zoo-myoo"],
+["your (as object)","TWOH-yoo"]],
+"p":[
+["This is my book.","toh yeh MOH-yah KNEE-hah."],
+["I have a question.","mahm PRAH-sheh-nyeh."],
+["She is reading a book.","CHEE-tah KNEE-hoo."],
+["I understand your language.","ROH-zoo-myoo TWOH-yoo ryech."]],
+"g":["From Luther to Krabat","The first book printed in Sorbian is a catechism from 1574. The most famous story is that of Krabat, the apprentice at a black mill who defeats his master, a sorcerer, thanks to a girl who recognises him among twelve ravens."]},
+
+{"w":[
+["love","LOO-bosch"],
+["I love","LOO-boo-yoo"],
+["you (as object)","cheh"],
+["bride","NYEH-wyes-tah"],
+["bridegroom","NAH-woh-zheh-nyah"],
+["world","swyet"]],
+"f":[
+["needs","POT-ryeh-boo-yeh"],
+["she","WOH-nah"]],
+"p":[
+["I love you.","yah cheh LOO-boo-yoo."],
+["A child needs love.","DZHYEH-choh POT-ryeh-boo-yeh LOO-bosch."],
+["She is the bride.","WOH-nah yeh NYEH-wyes-tah."],
+["He is the bridegroom.","woon yeh NAH-woh-zheh-nyah."]],
+"g":["The man with the staff","At a Sorbian wedding the braška is in charge: in top hat and sash, with a staff, he goes to fetch the bride, makes the speeches and makes people laugh. The bride wears black with a crown of beads and little coins, and a hundred steps ahead of everyone goes the bagpipe."]},
+
+{"w":[
+["work/job","DZHYEH-woh"],
+["work (to do it)/to work","DZHYEH-wahch"],
+["money","PYEH-nyeh-zï"],
+["hospital","KHOH-row-nyah"],
+["time (on the clock)","chahs"],
+["buy/to buy","KOO-peech"]],
+"f":[
+["I work","DZHYEH-wahm"],
+["hospital (after “in”)","KHOH-row-nee"],
+["I do not work","NYEDZ-hyeh-wahm"],
+["I am looking for","pytahm"]],
+"p":[
+["I have to work.","yah dyrbyoo DZHYEH-wahch."],
+["I work in a hospital.","DZHYEH-wahm w KHOH-row-nee."],
+["Today I am not working.","DZHEN-sah NYEDZ-hyeh-wahm."],
+["I am looking for a job.","pytahm DZHYEH-woh."],
+["Now I do not have time.","NYET-koh NEE-mahm chahs."]],
+"g":["Gherkins and boats","In the Spreewald, the forest of the Spree, the villages stand on canals and the postman delivers by boat. From there come gherkins famous all over Germany."]},
+
+{"w":[
+["I know","wyem"],
+["I do not know","NYEH-wyem"],
+["I see","WEEDZ-hoo"],
+["I hear","swyshoo"],
+["truth","WYER-nosch"],
+["nothing","NEE-choh"]],
+"f":[
+["that","zoh"],
+["God (calling him)","BOH-zhoh"]],
+"p":[
+["I know that I know nothing.","wyem, zoh NEE-choh NYEH-wyem."],
+["I do not know who that is.","yah NYEH-wyem, shtoo toh yeh."],
+["I see you.","yah cheh WEEDZ-hoo."],
+["I hear you.","yah cheh swyshoo."],
+["My God!","mooy BOH-zhoh!"]],
+"g":["Two noes that don't cancel out","Ničo njewěm is “nothing I don't know”: in Sorbian two negatives don't cancel each other, they add up."]},
+
+{"w":[
+["already","HEE-zhoh"],
+["again","ZAH-soh"],
+["old","STAH-rï"],
+["young","MWOH-dï"],
+["long ago","NYEH-dï"],
+["always","PSHEH-tsoh"]],
+"f":[
+["I was","byekh"],
+["Rome (after “in”)","ROH-myeh"],
+["young (feminine)","MWOH-dah"],
+["it was","BYEH-sheh"],
+["hot","HOR-tsoh"]],
+"p":[
+["I have already been in Rome.","yah HEE-zhoh byekh w ROH-myeh."],
+["She was young.","WOH-nah byeh MWOH-dah."],
+["He is young.","woon yeh MWOH-dï."],
+["Yesterday it was hot.","WCHEH-rah BYEH-sheh HOR-tsoh."],
+["Why always me?","CHEH-hoh-dlah PSHEH-tsoh yah?"]],
+"g":["Banned","In 1937 the Nazis banned the Sorbs' organisation, the Domowina, and their books and newspapers. It came back in 1945. Today the constitution of Saxony protects their language and culture."]},
+
+{"w":[
+["end","koonts"],
+["beginning","SPOH-chahtk"],
+["right (a)","PRAH-woh"],
+["person","CHWOH-wyek"],
+["well/fine","DEH-ryeh"],
+["good","DOH-brï"]],
+"f":[
+["whoever","shtoosh"],
+["seeks","pytah"],
+["finds","NAH-mah-kah"],
+["beginning (after “in”)","SPOH-chaht-koo"]],
+"p":[
+["Whoever seeks, finds.","shtoosh pytah, NAH-mah-kah."],
+["The end good, all good.","koonts DOH-brï, wshoh DOH-breh."],
+["In the beginning was the word.","nah SPOH-chaht-koo byeh SWOH-woh."],
+["Very well!","YAH-rah DEH-ryeh!"]],
+"g":["In the beginning","The third sentence is the start of the Gospel of John. The whole Bible in Upper Sorbian was printed in 1728, and it set the written language of the Protestants; the Catholics had their own, and they didn't agree on one until the 19th century."]},
+
+{"w":[
+["Lusatia","WOO-zhee-tsah"],
+["Sorb","serp"],
+["country/land","kry"],
+["people (a nation)","loot"],
+["peace","myer"],
+["lime tree","LEE-pah"]],
+"f":[
+["comes from","POH-khahdz-hah z"],
+["Lusatia (after “from”)","WOO-zhee-tsï"],
+["Hańža","HAHN-zhah"],
+["we","mï"],
+["we are","smï"],
+["loving","LOO-boh-wah-tsï"]],
+"p":[
+["Hańža comes from Lusatia.","HAHN-zhah POH-khahdz-hah z WOO-zhee-tsï."],
+["We are a peace-loving people.","mï smï myer LOO-boh-wah-tsï loot."],
+["We are here.","smï too."]],
+"g":["The lime leaf","The lime is the tree of the Sorbs, and three lime leaves are the emblem of the Domowina. Smy tu, we are here, is also the end of this course: under “Poems” you have the anthem, Rjana Łužica."]}],
+
+"poemas":{"titulo":"Basnje","texto":"The anthem of the Sorbs, a sonnet and the Lord's Prayer, explained word by word. Tap a line to see what it says.",
+"poemas":[
+{"d":"1827",
+"c":"It was written by a student who later became a Protestant pastor, and in 1845 Korla Awgust Kocor set it to music. It is the anthem of all Sorbs.",
+"v":[
+["Beautiful Lusatia,","RYAH-nah WOO-zhee-tsah,",[["beautiful","RYAH-nah"]]],
+["honest, friendly,","SPRAHW-nah, PSHEH-chel-nah,",[["honest","SPRAHW-nah"],["friendly","PSHEH-chel-nah"]]],
+["land of my Sorbian fathers,","moykh SERBS-keekh WOOT-tsow kry,",[["of my","moykh"],["Sorbian","SERBS-keekh"],["of the fathers","WOOT-tsow"],["land","kry"]]],
+["paradise of my happy dreams,","moykh ZBOOZH-nïkh SOH-now ry,",[["happy","ZBOOZH-nïkh"],["of the dreams","SOH-now"],["paradise","ry"]]],
+["holy to me are your fields!","SWYAH-teh soo mee TWOH-yeh HOH-nah!",[["holy","SWYAH-teh"],["to me","mee"],["your","TWOH-yeh"],["fields","HOH-nah"]]],
+["Time that is coming,","CHAH-soh PSHEE-khod-nï,",[["time","CHAH-soh"],["to come","PSHEE-khod-nï"]]],
+["blossom joyfully!","ZAHK-chyay RAH-dost-nï!",[["blossom","ZAHK-chyay"],["joyful","RAH-dost-nï"]]],
+["Oh, may there from your","ow, zoh bykhoo z TWOH-yeh-hoh",[["may they","zoh bykhoo"],["from your","TWOH-yeh-hoh"]]],
+["womb come forth men","KLEE-nah WOO-shlee MOO-zhoh-yoh,",[["womb, lap","KLEE-nah"],["may come out","WOO-shlee"],["men","MOO-zhoh-yoh"]]],
+["worthy of eternal remembrance!","HOOD-nee WYECH-noh WOH-pom-nyeh-chah!",[["worthy","HOOD-nee"],["eternal","WYECH-noh"],["remembrance","WOH-pom-nyeh-chah"]]]],
+"q":[
+["What is holy?","The fields","The rivers","The books"],
+["What does he ask of the time to come?","To blossom","To pass quickly","To go back"]]},
+
+{"d":"Around 1900",
+"c":"“To the Sorbian land”. The first three and the last three lines of a sonnet by the most admired poet of the language, a Catholic priest who quarrelled with half the world to defend it.",
+"v":[
+["O Sorbian land! Your soil I want to praise,","oh ZEH-myah SERBS-kah! TWOH-yoo nosh tsoo JWAH-leech ROH-loo,",[["land","ZEH-myah"],["I want","tsoo"],["praise","JWAH-leech"],["farmland","ROH-loo"]]],
+["I want to celebrate boldly your ancient towns","tsoo KHROH-bleh SWAH-weech TWOH-yeh MYEST-nah STAH-roh-dahw-neh",[["boldly","KHROH-bleh"],["celebrate","SWAH-weech"],["places, towns","MYEST-nah"],["ancient","STAH-roh-dahw-neh"]]],
+["and bring to life the glorious names of your sons.","ah WOH-zhee-wyoh-wahch twoykh synow MYEH-nah SWAHW-neh.",[["bring to life","WOH-zhee-wyoh-wahch"],["of the sons","synow"],["names","MYEH-nah"],["glorious","SWAHW-neh"]]],
+["O Sorbian land! Never will I forget you!","oh ZEH-myah SERBS-kah! NEE-dï TEH-byeh NYEH-zah-boo-doo!",[["never","NEE-dï"],["you","TEH-byeh"],["I will not forget","NYEH-zah-boo-doo"]]],
+["Your image I see in my thoughts and in the middle of my dreams,","twooy WOH-brahs WEEDZ-hoo w mysleh-nyoo ah WOS-ryech SOH-nah",[["image","WOH-brahs"],["I see","WEEDZ-hoo"],["thought","mysleh-nyoo"],["in the middle of","WOS-ryech"],["dream","SOH-nah"]]],
+["your name sounds to me like the ring of a clear bell.","mee TWOH-yeh MYEH-noh KLEEN-chee kahsh zwook YAHS-noh ZWOH-nah.",[["name","MYEH-noh"],["sounds","KLEEN-chee"],["like","kahsh"],["sound","zwook"],["of a bell","ZWOH-nah"]]]],
+"q":[
+["What will he never do?","Forget it","Come back","Sing"],
+["What does its name sound like?","A bell","A river","A bird"]]},
+
+{"a":"Prayer",
+"d":"Traditional",
+"c":"The Lord's Prayer, as it is said in the churches of Lusatia.",
+"v":[
+["Our Father, who art in heaven.","WOO-cheh nahsh, keesh sï w NYEH-byeh-sahkh.",[["father","WOO-cheh"],["our","nahsh"],["who","keesh"],["heavens","NYEH-byeh-sahkh"]]],
+["Hallowed be Thy name.","swyech soh TWOH-yeh MYEH-noh.",[["hallowed be","swyech soh"],["name","MYEH-noh"]]],
+["Thy kingdom come.","psheench TWOH-yeh KRAH-les-twoh.",[["come","psheench"],["kingdom","KRAH-les-twoh"]]],
+["Thy will be done, as in heaven, so on earth.","stahn soh TWOH-yah WOH-lah, kahsh nah NYEH-byoo, tahk nah ZEH-mee.",[["be done","stahn soh"],["will","WOH-lah"],["as","kahsh"],["so","tahk"],["earth","ZEH-mee"]]],
+["Give us today our daily bread.","WSHYED-nï khlyep nahsh dy nahm dzhens.",[["daily","WSHYED-nï"],["bread","khlyep"],["give","dy"],["us","nahm"],["today","dzhens"]]],
+["Forgive us our trespasses, as we also forgive our debtors.","WOH-dy nahm NAH-sheh WEE-nï, YAH-koh mï tesh WOH-dah-wah-mï swoym WEE-nee-kahm.",[["forgive","WOH-dy"],["trespasses","WEE-nï"],["also","tesh"],["we forgive","WOH-dah-wah-mï"],["debtors","WEE-nee-kahm"]]],
+["And lead us not into temptation, but deliver us from evil.","ah NYEH-wyech nahs doh spytoh-wah-nyah, AH-leh WOO-moosh nahs wot ZWEH-hoh.",[["lead not","NYEH-wyech"],["temptation","spytoh-wah-nyah"],["but","AH-leh"],["deliver","WOO-moosh"],["evil","ZWEH-hoh"]]]],
+"q":[
+["What is asked for today?","Bread","Peace","Rain"],
+["What must we be delivered from?","Evil","The cold","The king"]]}]},
+
+"info":{
+"familia": [
+"Indo-European",
+"Slavic",
+"West Slavic",
+"Sorbian"
+],
+"hablantes": "About 20,000",
+"detalle": "Nearly all live between Bautzen, Kamenz and Hoyerswerda, and all of them speak German too. It is best preserved in the Catholic villages. Some give lower figures for those who use it every day. Further north people speak Lower Sorbian, with very few native speakers.",
+"historia": [
+"The ancestors of the Sorbs arrived around the 6th century. In the 10th century the German kings conquered the area, and since then the language has gradually been left like an island.",
+"It has been written since the 16th century, with the Reformation. In the 19th it had its rebirth: the poems of Handrij Zejler, an anthem, a flag and the society Maćica Serbska. In 1912 the Domowina was founded, bringing together the other associations.",
+"The Nazis banned its public use in 1937. After the war it was recognised, but the coal mines swallowed many villages. Today there are schools, a newspaper, radio and theatre in Sorbian."
+],
+"fuentes": [
+[
+"Wikipedia: Upper Sorbian language",
+"https://en.wikipedia.org/wiki/Upper_Sorbian_language"
+],
+[
+"Wikipedia: Sorbs",
+"https://en.wikipedia.org/wiki/Sorbs"
+],
+[
+"Wikipedia: Upper Sorbian language",
+"https://en.wikipedia.org/wiki/Upper_Sorbian_language"
+]
+]
+},
+
+"arte":"Easter riders in top hats pass in front of the towers of Bautzen, with a banner and Sorbian flags; in front, a nest with painted eggs and lime branches",
+
+"creditos":"# Sources of the Upper Sorbian course\n\nVariety: today's written Upper Sorbian, hornjoserbšćina.\n\nSentences: none of them is made up. The translations were written for the course.\n\n- [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). We cannot tell whether all its authors are native speakers.\n\nWords: chosen from memory. They have not been checked one by one against a dictionary; many also appear in the sentences.\n\nThe pronunciation guide is worked out by a program with rules of our own and is approximate. A final consonant is given without voice and the stress always on the first syllable.\n\nPoems: [Rjana Łužica](https://en.wikipedia.org/wiki/Rjana_%C5%81u%C5%BEica), by Handrij Zejler (1804-1872); six lines of “Serbskej zemi”, by Jakub Bart-Ćišinski (1856-1909), and the Lord's Prayer, from the article [Upper Sorbian language](https://en.wikipedia.org/wiki/Upper_Sorbian_language). The date of the sonnet is approximate.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them. The pronunciation was adapted from the Spanish version of the course.\n\nFlag: that of the Sorbs, blue, red and white, drawn for the app. Cover and border: drawn for the app.\n=etiquetas\n\n## Dobry dźeń\n- Dobry dźeń! — Good morning! ([Tatoeba 9860255](https://tatoeba.org/en/sentences/show/9860255), Dominika7)\n- Dobry wječor! — Good evening! ([Tatoeba 9860282](https://tatoeba.org/en/sentences/show/9860282), Dominika7)\n- Dobru nóc! — Good night! ([Tatoeba 9833945](https://tatoeba.org/en/sentences/show/9833945), Dominika7)\n- Božemje! — Goodbye! ([Tatoeba 9833268](https://tatoeba.org/en/sentences/show/9833268), Dominika7)\n- Ně, dźakuju so. — No, thank you. ([Tatoeba 9832109](https://tatoeba.org/en/sentences/show/9832109), Dominika7)\n\n## Kak rěkaš?\n- Kak rěkaš? — What is your name? ([Tatoeba 9832598](https://tatoeba.org/en/sentences/show/9832598), Dominika7)\n- Kak ty rěkaš? — What is your name, you there? ([Tatoeba 1195869](https://tatoeba.org/en/sentences/show/1195869), Tlustulimu)\n- Rěkam Tom. — My name is Tom. ([Tatoeba 9832521](https://tatoeba.org/en/sentences/show/9832521), Dominika7)\n- Štó sy? — Who are you? ([Tatoeba 9832528](https://tatoeba.org/en/sentences/show/9832528), Dominika7)\n- Ja sym. — It is me. ([Tatoeba 8677748](https://tatoeba.org/en/sentences/show/8677748), aldar)\n\n## Student abo wučer\n- Sym student. A ty? — I am a student. And you? ([Tatoeba 3784773](https://tatoeba.org/en/sentences/show/3784773), Tlustulimu)\n- Ja sym tež wučer. — I am a teacher too. ([Tatoeba 10033293](https://tatoeba.org/en/sentences/show/10033293), Dominika7)\n- Sym muž. — I am a man. ([Tatoeba 12623873](https://tatoeba.org/en/sentences/show/12623873), Dominika7)\n- Sym žona. — I am a woman. ([Tatoeba 4776221](https://tatoeba.org/en/sentences/show/4776221), aldar)\n- Njejsym lěkar. — I am not a doctor. ([Tatoeba 1246670](https://tatoeba.org/en/sentences/show/1246670), Tlustulimu)\n\n## Serbsce\n- Ja rěču serbsce. — I speak Sorbian. ([Tatoeba 9854486](https://tatoeba.org/en/sentences/show/9854486), aldar)\n- Rěču němsce. — I speak German. ([Tatoeba 9835678](https://tatoeba.org/en/sentences/show/9835678), Dominika7)\n- Haj, rěču španisce. — Yes, I speak Spanish. ([Tatoeba 9979853](https://tatoeba.org/en/sentences/show/9979853), Dominika7)\n- Rěčiš pólsce? — Do you speak Polish? ([Tatoeba 9929019](https://tatoeba.org/en/sentences/show/9929019), Dominika7)\n- Wuknu japansce. — I am learning Japanese. ([Tatoeba 10165137](https://tatoeba.org/en/sentences/show/10165137), Dominika7)\n\n## To je mój syn\n- To je mój syn. — This is my son. ([Tatoeba 10018751](https://tatoeba.org/en/sentences/show/10018751), Dominika7)\n- To je moja mać. — This is my mother. ([Tatoeba 9918984](https://tatoeba.org/en/sentences/show/9918984), Dominika7)\n- Wón je mój nan. — He is my father. ([Tatoeba 1812948](https://tatoeba.org/en/sentences/show/1812948), Tlustulimu)\n- To je mój bratr Tom. — This is my brother Tom. ([Tatoeba 9993517](https://tatoeba.org/en/sentences/show/9993517), Dominika7)\n- To njeje moja dźowka. — This is not my daughter. ([Tatoeba 10009181](https://tatoeba.org/en/sentences/show/10009181), Dominika7)\n\n## Hdźe je dom?\n- Hdźe je dom? — Where is the house? ([Tatoeba 11301323](https://tatoeba.org/en/sentences/show/11301323), janTuki)\n- Hdźe je moja sotra? — Where is my sister? ([Tatoeba 9971466](https://tatoeba.org/en/sentences/show/9971466), Dominika7)\n- Nětko sym tu. — Now I am here. ([Tatoeba 9866046](https://tatoeba.org/en/sentences/show/9866046), Dominika7)\n- Sy doma? — Are you at home? ([Tatoeba 9854260](https://tatoeba.org/en/sentences/show/9854260), Dominika7)\n- Mój nan njeje doma. — My father is not at home. ([Tatoeba 1254148](https://tatoeba.org/en/sentences/show/1254148), Tlustulimu)\n\n## Swójba\n- Maš dźěći? — Do you have children? ([Tatoeba 9835528](https://tatoeba.org/en/sentences/show/9835528), Dominika7)\n- Nimam dźěći. — I do not have children. ([Tatoeba 9835429](https://tatoeba.org/en/sentences/show/9835429), Dominika7)\n- To su moje dźěći. — These are my children. ([Tatoeba 9835620](https://tatoeba.org/en/sentences/show/9835620), Dominika7)\n- To je moja swójba. — This is my family. ([Tatoeba 9918937](https://tatoeba.org/en/sentences/show/9918937), Dominika7)\n- Njejsym twój přećel. — I am not your friend. ([Tatoeba 3800946](https://tatoeba.org/en/sentences/show/3800946), Tlustulimu)\n\n## Zwěrjata\n- To je pos. — This is a dog. ([Tatoeba 1925072](https://tatoeba.org/en/sentences/show/1925072), Tlustulimu)\n- Hdźe je kóčka? — Where is the cat? ([Tatoeba 9860174](https://tatoeba.org/en/sentences/show/9860174), Dominika7)\n- Mamy psa a kóčku. — We have a dog and a cat. ([Tatoeba 9835580](https://tatoeba.org/en/sentences/show/9835580), Dominika7)\n- Nimam psa. — I do not have a dog. ([Tatoeba 1253470](https://tatoeba.org/en/sentences/show/1253470), Tlustulimu)\n- Hdźe je kruwa? — Where is the cow? ([Tatoeba 9860188](https://tatoeba.org/en/sentences/show/9860188), Dominika7)\n\n## Barby\n- Kóń je běły. — The horse is white. ([Tatoeba 9860698](https://tatoeba.org/en/sentences/show/9860698), Dominika7)\n- Kóń je čorny. — The horse is black. ([Tatoeba 9940630](https://tatoeba.org/en/sentences/show/9940630), Dominika7)\n- Mój pos je běły. — My dog is white. ([Tatoeba 10147377](https://tatoeba.org/en/sentences/show/10147377), Dominika7)\n- Njebjo je módre. — The sky is blue. ([Tatoeba 1196218](https://tatoeba.org/en/sentences/show/1196218), Tlustulimu)\n- Trawa je zelena. — The grass is green. ([Tatoeba 9860686](https://tatoeba.org/en/sentences/show/9860686), Dominika7)\n\n## Jěsć a pić\n- Piju mloko. — I drink milk. ([Tatoeba 9926954](https://tatoeba.org/en/sentences/show/9926954), Dominika7)\n- Piju wodu. — I drink water. ([Tatoeba 9926965](https://tatoeba.org/en/sentences/show/9926965), Dominika7)\n- Jěm jabłuko. — I eat an apple. ([Tatoeba 9954205](https://tatoeba.org/en/sentences/show/9954205), Dominika7)\n- Njejěm twarožk. — I do not eat curd cheese. ([Tatoeba 10093384](https://tatoeba.org/en/sentences/show/10093384), Dominika7)\n- Kóčka pije mloko. — The cat drinks milk. ([Tatoeba 9946502](https://tatoeba.org/en/sentences/show/9946502), Dominika7)\n\n## Kofej abo čaj?\n- Chceš kofej abo čaj? — Do you want coffee or tea? ([Tatoeba 9833358](https://tatoeba.org/en/sentences/show/9833358), Dominika7)\n- Piju čaj bjez cokora. — I drink tea without sugar. ([Tatoeba 6055862](https://tatoeba.org/en/sentences/show/6055862), Tlustulimu)\n- Podaj mi prošu cokor. — Pass me the sugar, please. ([Tatoeba 1196225](https://tatoeba.org/en/sentences/show/1196225), Tlustulimu)\n\n## Kelko?\n- Mamy dwě wuši. — We have two ears. ([Tatoeba 10158790](https://tatoeba.org/en/sentences/show/10158790), Dominika7)\n- Kóčka ma dwě wuši. — The cat has two ears. ([Tatoeba 1195370](https://tatoeba.org/en/sentences/show/1195370), Tlustulimu)\n- Wón ma tři dźowki. — He has three daughters. ([Tatoeba 10142761](https://tatoeba.org/en/sentences/show/10142761), Dominika7)\n- Kelko bratrow maš? — How many brothers do you have? ([Tatoeba 1201844](https://tatoeba.org/en/sentences/show/1201844), Tlustulimu)\n\n## Hodźina\n- Kak na času je? — What time is it? ([Tatoeba 9931643](https://tatoeba.org/en/sentences/show/9931643), Dominika7)\n- Je tři štwórć na dźewjeć. — It is a quarter to nine. ([Tatoeba 9948120](https://tatoeba.org/en/sentences/show/9948120), Dominika7)\n- Tom ma dwě dźěsći. — Tom has two children. ([Tatoeba 4332308](https://tatoeba.org/en/sentences/show/4332308), Tlustulimu)\n\n## Dny\n- Dźensa je póndźela. — Today is Monday. ([Tatoeba 9948340](https://tatoeba.org/en/sentences/show/9948340), Dominika7)\n- Wčera bě pjatk. — Yesterday was Friday. ([Tatoeba 9948267](https://tatoeba.org/en/sentences/show/9948267), Dominika7)\n- Jutře je njedźela. — Tomorrow is Sunday. ([Tatoeba 9948190](https://tatoeba.org/en/sentences/show/9948190), Dominika7)\n- Dźensa je sobota. — Today is Saturday. ([Tatoeba 9948222](https://tatoeba.org/en/sentences/show/9948222), Dominika7)\n- Dźensa je štwórtk. — Today is Thursday. ([Tatoeba 9948285](https://tatoeba.org/en/sentences/show/9948285), Dominika7)\n\n## Wjedro\n- Kajke je dźensa wjedro? — What is the weather like today? ([Tatoeba 9860840](https://tatoeba.org/en/sentences/show/9860840), Dominika7)\n- Dešćuje so. — It is raining. ([Tatoeba 9870232](https://tatoeba.org/en/sentences/show/9870232), Dominika7)\n- Sněži so. — It is snowing. ([Tatoeba 9859665](https://tatoeba.org/en/sentences/show/9859665), Dominika7)\n- Wětr wěje. — The wind is blowing. ([Tatoeba 1246191](https://tatoeba.org/en/sentences/show/1246191), Tlustulimu)\n- Słónco je žołte. — The sun is yellow. ([Tatoeba 5302415](https://tatoeba.org/en/sentences/show/5302415), aldar)\n\n## Ćěło\n- Boli mje wutroba. — My heart hurts. ([Tatoeba 9929221](https://tatoeba.org/en/sentences/show/9929221), Dominika7)\n- Boli mje chribjet. — My back hurts. ([Tatoeba 1848229](https://tatoeba.org/en/sentences/show/1848229), Tlustulimu)\n- Woči mje bolitej. — My eyes hurt. ([Tatoeba 9959644](https://tatoeba.org/en/sentences/show/9959644), Dominika7)\n- Tu je moja wutroba. — Here is my heart. ([Tatoeba 1553912](https://tatoeba.org/en/sentences/show/1553912), Tlustulimu)\n- Wočiń woči. — Open your eyes. ([Tatoeba 9959630](https://tatoeba.org/en/sentences/show/9959630), Dominika7)\n\n## Strowy a chory\n- Sym chory. — I am ill. ([Tatoeba 9948996](https://tatoeba.org/en/sentences/show/9948996), Dominika7)\n- Sy mučny. — You are tired. ([Tatoeba 3787126](https://tatoeba.org/en/sentences/show/3787126), Tlustulimu)\n- Njejsy hłódny. — You are not hungry. ([Tatoeba 10142632](https://tatoeba.org/en/sentences/show/10142632), Dominika7)\n- Čehodla sy tajki zrudny? — Why are you so sad? ([Tatoeba 9839322](https://tatoeba.org/en/sentences/show/9839322), Dominika7)\n- Sym jara mučna. — I am very tired. ([Tatoeba 10057684](https://tatoeba.org/en/sentences/show/10057684), Dominika7)\n\n## W domje\n- Kóčka je pod blidom. — The cat is under the table. ([Tatoeba 10005274](https://tatoeba.org/en/sentences/show/10005274), Dominika7)\n- Kluč leži na blidźe. — The key is lying on the table. ([Tatoeba 9952188](https://tatoeba.org/en/sentences/show/9952188), Dominika7)\n- Hdźe su durje? — Where is the door? ([Tatoeba 9971521](https://tatoeba.org/en/sentences/show/9971521), Dominika7)\n- Hdźe je blido? — Where is the table? ([Tatoeba 9860231](https://tatoeba.org/en/sentences/show/9860231), Dominika7)\n\n## Město a wjes\n- Město je wulke. — The city is big. ([Tatoeba 9891484](https://tatoeba.org/en/sentences/show/9891484), Dominika7)\n- Chcu w hrodźe bydlić. — I want to live in a castle. ([Tatoeba 1249673](https://tatoeba.org/en/sentences/show/1249673), Tlustulimu)\n- Hdźe bydliš? — Where do you live? ([Tatoeba 9870371](https://tatoeba.org/en/sentences/show/9870371), Dominika7)\n\n## Po puću\n- Hdźe je ćah? — Where is the train? ([Tatoeba 9860585](https://tatoeba.org/en/sentences/show/9860585), Dominika7)\n- Nimam awto. — I do not have a car. ([Tatoeba 1253495](https://tatoeba.org/en/sentences/show/1253495), Tlustulimu)\n- Dyrbju hić. — I have to go. ([Tatoeba 10005180](https://tatoeba.org/en/sentences/show/10005180), Dominika7)\n- Dyrbju hić do šule. — I have to go to school. ([Tatoeba 10066952](https://tatoeba.org/en/sentences/show/10066952), Dominika7)\n- Moje dźěći su w šuli. — My children are at school. ([Tatoeba 1262109](https://tatoeba.org/en/sentences/show/1262109), Tlustulimu)\n\n## Přiroda\n- Kwětka je módra. — The flower is blue. ([Tatoeba 10060198](https://tatoeba.org/en/sentences/show/10060198), Dominika7)\n- Na łuce rostu kwětki. — Flowers grow in the meadow. ([Tatoeba 3631453](https://tatoeba.org/en/sentences/show/3631453), al_ex_an_der)\n- Štom je strowy. — The tree is healthy. ([Tatoeba 3784306](https://tatoeba.org/en/sentences/show/3784306), Tlustulimu)\n- Morjo je zelene. — The sea is green. ([Tatoeba 12682425](https://tatoeba.org/en/sentences/show/12682425), Dominika7)\n\n## Reje\n- Chcu rejować. — I want to dance. ([Tatoeba 9844200](https://tatoeba.org/en/sentences/show/9844200), Dominika7)\n- Chce spěwać a rejować. — She wants to sing and dance. ([Tatoeba 10114945](https://tatoeba.org/en/sentences/show/10114945), Dominika7)\n- Hraju na gitarje. — I play the guitar. ([Tatoeba 9922831](https://tatoeba.org/en/sentences/show/9922831), Dominika7)\n- Rady spěwa. — She sings gladly. ([Tatoeba 9839312](https://tatoeba.org/en/sentences/show/9839312), Dominika7)\n\n## Jutry\n- Njelubuju jejka. — I do not like eggs. ([Tatoeba 1197888](https://tatoeba.org/en/sentences/show/1197888), Tlustulimu)\n- Wšo dobre k narodninam! — All the best for your birthday! ([Tatoeba 9860409](https://tatoeba.org/en/sentences/show/9860409), Dominika7)\n- Rady jěm krušwy. — I eat pears gladly. ([Tatoeba 10162585](https://tatoeba.org/en/sentences/show/10162585), Dominika7)\n\n## Kniha\n- To je moja kniha. — This is my book. ([Tatoeba 1197109](https://tatoeba.org/en/sentences/show/1197109), Tlustulimu)\n- Mam prašenje. — I have a question. ([Tatoeba 10048664](https://tatoeba.org/en/sentences/show/10048664), Dominika7)\n- Čita knihu. — She is reading a book. ([Tatoeba 10082539](https://tatoeba.org/en/sentences/show/10082539), Dominika7)\n- Rozumju twoju rěč. — I understand your language. ([Tatoeba 1818075](https://tatoeba.org/en/sentences/show/1818075), Tlustulimu)\n\n## Lubosć\n- Ja će lubuju. — I love you. ([Tatoeba 9839169](https://tatoeba.org/en/sentences/show/9839169), Dominika7)\n- Dźěćo potrjebuje lubosć. — A child needs love. ([Tatoeba 1197755](https://tatoeba.org/en/sentences/show/1197755), Tlustulimu)\n- Wona je njewjesta. — She is the bride. ([Tatoeba 10057634](https://tatoeba.org/en/sentences/show/10057634), Dominika7)\n- Wón je nawoženja. — He is the bridegroom. ([Tatoeba 10030969](https://tatoeba.org/en/sentences/show/10030969), Dominika7)\n\n## Dźěło\n- Ja dyrbju dźěłać. — I have to work. ([Tatoeba 3784294](https://tatoeba.org/en/sentences/show/3784294), Tlustulimu)\n- Dźěłam w chorowni. — I work in a hospital. ([Tatoeba 9837026](https://tatoeba.org/en/sentences/show/9837026), Dominika7)\n- Dźensa njedźěłam. — Today I am not working. ([Tatoeba 10016102](https://tatoeba.org/en/sentences/show/10016102), Dominika7)\n- Pytam dźěło. — I am looking for a job. ([Tatoeba 1197067](https://tatoeba.org/en/sentences/show/1197067), Tlustulimu)\n- Nětko nimam čas. — Now I do not have time. ([Tatoeba 1249670](https://tatoeba.org/en/sentences/show/1249670), Tlustulimu)\n\n## Wědźeć\n- Wěm, zo ničo njewěm. — I know that I know nothing. ([Tatoeba 1197547](https://tatoeba.org/en/sentences/show/1197547), Tlustulimu)\n- Ja njewěm, štó to je. — I do not know who that is. ([Tatoeba 3784165](https://tatoeba.org/en/sentences/show/3784165), Tlustulimu)\n- Ja će widźu. — I see you. ([Tatoeba 9870026](https://tatoeba.org/en/sentences/show/9870026), Dominika7)\n- Ja će słyšu. — I hear you. ([Tatoeba 9869997](https://tatoeba.org/en/sentences/show/9869997), Dominika7)\n- Mój Božo! — My God! ([Tatoeba 9866102](https://tatoeba.org/en/sentences/show/9866102), Dominika7)\n\n## Něhdy\n- Ja hižo běch w Romje. — I have already been in Rome. ([Tatoeba 8650772](https://tatoeba.org/en/sentences/show/8650772), Tlustulimu)\n- Wona bě młoda. — She was young. ([Tatoeba 3815472](https://tatoeba.org/en/sentences/show/3815472), Tlustulimu)\n- Wón je młody. — He is young. ([Tatoeba 9844478](https://tatoeba.org/en/sentences/show/9844478), Dominika7)\n- Wčera běše horco. — Yesterday it was hot. ([Tatoeba 10158716](https://tatoeba.org/en/sentences/show/10158716), Dominika7)\n- Čehodla přeco ja? — Why always me? ([Tatoeba 9835349](https://tatoeba.org/en/sentences/show/9835349), Dominika7)\n\n## Přisłowa\n- Štóž pyta, namaka. — Whoever seeks, finds. ([Tatoeba 10065087](https://tatoeba.org/en/sentences/show/10065087), Dominika7)\n- Kónc dobry, wšo dobre. — The end good, all good. ([Tatoeba 9866092](https://tatoeba.org/en/sentences/show/9866092), Dominika7)\n- Na spočatku bě słowo. — In the beginning was the word. ([Tatoeba 13119556](https://tatoeba.org/en/sentences/show/13119556), Dominika7)\n- Jara derje! — Very well! ([Tatoeba 9865201](https://tatoeba.org/en/sentences/show/9865201), Dominika7)\n\n## Łužica\n- Hańža pochadźa z Łužicy. — Hańža comes from Lusatia. ([Tatoeba 3798154](https://tatoeba.org/en/sentences/show/3798154), Tlustulimu)\n- My smy měr lubowacy lud. — We are a peace-loving people. ([Tatoeba 4332095](https://tatoeba.org/en/sentences/show/4332095), Tlustulimu)\n- Smy tu. — We are here. ([Tatoeba 9865237](https://tatoeba.org/en/sentences/show/9865237), Dominika7)\n"}

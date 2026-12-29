@@ -1,0 +1,680 @@
+{"niveles":[
+["First steps","Say hello, ask questions, the family, the fair, animals, counting and the weather."],
+["Terra e mar","Days, trips, work and health, witches and hillforts, and homesickness."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello","OH-lah"],
+["goodbye","ah-DEHWS"],
+["thank you/thanks","GRAH-thahs"],
+["yes","see"],
+["no/not","non"],
+["well/fine","ben"]],
+"f":[
+["I am (now)","es-TOH"],
+["very","moy"],
+["is (somewhere, somehow)","es-TAH"],
+["and","eh"]],
+"p":[
+["I am very well","es-TOH moy ben"],
+["No, it is fine","non es-TAH ben"],
+["No and no","non eh non"]],
+"g":["How to read it","Galician comes from Latin and is a sister of Portuguese: until the 14th century they were the same language. X is the sh in show: xente, people, is SHEN-teh. Nh is the ng in singer: unha, one, is OONG-ah. Ñ is the ny in canyon, ll the lli in million, and h is silent. Question and exclamation marks only go at the end. Under each word there is a guide, with the stressed syllable in capitals."]},
+
+{"n":"Greetings",
+"w":[
+["good morning","boh DEE-ah","In the singular."],
+["good afternoon","BOH-ah TAHR-deh"],
+["good night","BOH-ah NOY-teh"],
+["see you later","DAY-kah LOH-goh","Also ata logo."],
+["please","por fah-BOR"],
+["congratulations","pah-rah-BENS"]],
+"f":[
+["from the/of the","doh"],
+["to the/at the","ah"],
+["what/that","keh"],
+["beautiful","fer-MOH-sah"]],
+"p":[
+["Hello, please","OH-lah por fah-BOR"],
+["From day to night","doh DEE-ah ah NOY-teh"],
+["What a beautiful night!","keh fer-MOH-sah NOY-teh"]],
+"g":["Do, da, no, na","Little words join up: de and o make do, of the; en and a make na, in the; a and a make á, with an accent. The article is tiny: o and a, the; os and as, the, in the plural."]},
+
+{"n":"Questions",
+"w":[
+["who","ken"],
+["where","ON-deh"],
+["when","KAHN-doh"],
+["how/like","KOH-moh"],
+["how much","KAHN-toh"],
+["why","por keh"]],
+"f":[
+["you are","es"],
+["from/of","deh"],
+["I am/they are","son"],
+["is","eh"]],
+"p":[
+["Who are you?","ken es"],
+["Where is he?","ON-deh es-TAH"],
+["Where are they from?","deh ON-deh son"],
+["How much is it?","KAHN-toh eh"]],
+"g":["Es, é, son","The verb ser, to be: eu son, ti es, el é, nós somos, vós sodes, eles son. Son does for “I am” and for “they are”. There is another to be for where or how something is: eu estou, ti estás, el está."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","ehw"],
+["you","tee"],
+["he","el"],
+["she","EH-lah"],
+["we","nos"],
+["you (plural)/you all","bos"]],
+"f":[
+["for/to","PAH-rah"]],
+"p":[
+["Who are you?","ken es tee"],
+["Yes, it is me","see son ehw"],
+["Where is he?","ON-deh es-TAH el"],
+["It is for her","eh PAH-rah EH-lah"]],
+"g":["El and o","El is he, the person. The article “the” is o: o pai, the father. If you know Spanish it is confusing at first, but you soon get used to it."]},
+
+{"n":"How you are",
+"w":[
+["happy/pleased","kon-TEN-toh"],
+["tired","KAHN-soh"],
+["alone","soh"],
+["sad","TREES-teh"],
+["ill/sick","en-FER-moh"],
+["fed up","FAHR-toh"]],
+"f":[
+["was","es-TAH-bah"]],
+"p":[
+["I am tired!","es-TOH KAHN-soh"],
+["He was sad","el es-TAH-bah TREES-teh"],
+["I am fed up","ehw es-TOH FAHR-toh"]],
+"g":["A feminine for each one","Adjectives change with the person: a man is canso, a woman cansa; farto, farta; contento, contenta. And só, alone, becomes soa."]},
+
+{"n":"The language",
+"w":[
+["name","NOH-meh"],
+["language/tongue","LEEN-gwah"],
+["word","pah-LAH-brah"],
+["Galician","gah-LEH-goh"],
+["friend","ah-MEE-goh"],
+["speak/to speak","fah-LAHR"]],
+"f":[
+["speaks/do you speak","FAH-lah"],
+["I have","TEH-nyoh"],
+["a/an","oon"],
+["the (masculine)","oh"],
+["the (feminine)","ah"],
+["our","NOH-sah"]],
+"p":[
+["Do you speak Galician?","FAH-lah gah-LEH-goh"],
+["I have a friend","TEH-nyoh oon ah-MEE-goh"],
+["Galician is our language","oh gah-LEH-goh eh ah NOH-sah LEEN-gwah"]],
+"g":["A nosa lingua","Galician puts “the” before my, your, his and our: a nosa lingua, “the our language”; o meu amigo, “the my friend”. It is spoken by some two and a half million people, in Galicia and on the edges of Asturias, León and Zamora."]},
+
+{"n":"The family",
+"w":[
+["father","py"],
+["mother","ny"],
+["brother","eer-MAHN"],
+["sister","eer-MAH"],
+["son","FEE-lyoh"],
+["daughter","FEE-lyah"]],
+"f":[
+["my (masculine)","mehw"],
+["my (feminine)","MEE-nyah"],
+["one (feminine)","OON-gah"]],
+"p":[
+["My son","oh mehw FEE-lyoh"],
+["My mother","ah MEE-nyah ny"],
+["I have a daughter","TEH-nyoh OON-gah FEE-lyah"],
+["Where is the father?","ON-deh es-TAH oh py"]],
+"g":["The f of Latin","Galician keeps the f that Spanish lost, and you know it from English borrowings: fillo, son, as in filial; facer, to do, as in fact; fame, hunger, as in famine; formiga, ant, as in formic. And ll often stands for Latin cl or li: ollo, eye; fillo, son."]},
+
+{"n":"People",
+"w":[
+["man","OH-meh"],
+["woman","moo-LYER"],
+["child/little boy","NEH-noh"],
+["people","SHEN-teh"],
+["old","BEH-lyoh"],
+["boy","rah-PAHTH"]],
+"f":[
+["done","FAY-toh"]],
+"p":[
+["I am a man","ehw son oon OH-meh"],
+["I am a very old man","son oon OH-meh moy BEH-lyoh"],
+["Where is the boy?","ON-deh es-TAH oh rah-PAHTH"],
+["Well done, boy","ben FAY-toh rah-PAHTH"]],
+"g":["Rapaz and rapaza","Rapaz is boy, and rapaza, girl. You can also say neno and nena, and in many places cativo, for the very small. Home, man, is used a lot when talking to someone, as in “come on, man”."]},
+
+{"n":"The house",
+"w":[
+["house/home","KAH-sah"],
+["room","KWAHR-toh"],
+["key","CHAH-beh"],
+["bed","KAH-mah"],
+["window","shah-NEH-lah"],
+["table","MEH-sah"]],
+"f":[
+["in the/at","nah"],
+["that","EH-sah"],
+["got dark","es-koo-reh-KEHW"]],
+"p":[
+["I am at home","es-TOH nah KAH-sah"],
+["Is that my table?","EH-sah eh ah MEE-nyah MEH-sah"],
+["The room got dark","oh KWAHR-toh es-koo-reh-KEHW"]],
+"g":["Chave, chamar, chuvia","Where Latin had cl or pl, Galician has ch: chave, key, as in clavicle; chamar, to call, as in claim; chuvia, rain, as in pluvial; cheo, full, as in plenty."]},
+
+{"n":"Eating",
+"w":[
+["bread","pahn"],
+["water","OW-gah"],
+["milk","LAY-teh"],
+["egg","OH-boh"],
+["cheese","KAY-shoh"],
+["eat/to eat","koh-MER"]],
+"f":[
+["I like","GOOS-tah-meh"],
+["I want","KEH-roh"],
+["with you","kon-TEE-goh"],
+["we are going to","EE-mos"]],
+"p":[
+["I like bread","GOOS-tah-meh oh pahn"],
+["I want water","KEH-roh OW-gah"],
+["With you, bread and egg","kon-TEE-goh pahn eh OH-boh"],
+["What are we going to eat?","keh EE-mos koh-MER"]],
+"g":["Gústame","To like is “to be pleasing”: gústame o pan, bread pleases me. The pronoun goes after the verb and joined to it, but it jumps in front if the sentence starts with non, que, quen and other such words: non me gusta. “Contigo, pan e ovo” means love is enough: with you, even just bread and egg will do."]},
+
+{"n":"At the fair",
+"w":[
+["wine","BEE-nyoh"],
+["octopus","POL-boh"],
+["fish","PAY-sheh"],
+["meat","KAHR-neh"],
+["apple","mah-THAH"],
+["savoury pie","em-pah-NAH-dah"]],
+"f":[
+["fair","FAY-rah"],
+["good (feminine)","BOH-ah"],
+["kind/sort","KLAH-seh"]],
+"p":[
+["Cheese, savoury pie and fair-style octopus","KAY-shoh em-pah-NAH-dah eh POL-boh ah FAY-rah"],
+["Meat is good to eat","ah KAHR-neh eh BOH-ah PAH-rah koh-MER"],
+["What kind of fish?","keh KLAH-seh deh PAY-sheh"]],
+"g":["Polbo á feira","It is made by the polbeiras in big copper cauldrons: boiled octopus, cut with scissors onto a wooden plate, with oil, coarse salt and paprika. It is called “fair-style” because people ate it at cattle fairs, far inland."]},
+
+{"n":"Animals",
+"w":[
+["dog","kahn"],
+["cat","GAH-toh"],
+["cow","BAH-kah"],
+["sheep","oh-BEH-lyah"],
+["pig","POR-koh"],
+["donkey","BOO-rroh"]],
+"f":[
+["has","ten"],
+["hunts","KAH-thah"],
+["with","kon"],
+["there is/there are","eye"],
+["here, boy! (to a dog)","toos-toos"]],
+"p":[
+["It is not a cat","non eh oon GAH-toh"],
+["He who has no dog hunts with a cat","ken non ten kahn KAH-thah kon GAH-toh"],
+["With an old dog there is no “here, boy!”","ah kahn BEH-lyoh non eye toos-toos"]],
+"g":["Two proverbs","“He who has no dog hunts with a cat”: you make do with what there is. “With an old dog there is no here, boy!”: you can't fool someone who knows the ropes. Galician has thousands of proverbs, many of them about animals and the weather."]},
+
+{"n":"Counting",
+"w":[
+["two","dohs","For feminine words, dúas."],
+["three","tres"],
+["four","KAH-troh"],
+["five","KEEN-koh"],
+["six","says"],
+["number","NOO-meh-roh"]],
+"f":[
+["the (masculine plural)","os"]],
+"p":[
+["One, two, three!","oon dohs tres"],
+["Five to two","KEEN-koh ah dohs"],
+["The four of them","os KAH-troh"]],
+"g":["Dous and dúas","One and two change with what you count: un can, unha vaca; dous cans, dúas vacas. The others don't change."]},
+
+{"n":"Counting more",
+"w":[
+["seven","SEH-teh"],
+["eight","OY-toh"],
+["nine","NOH-beh"],
+["ten","deth"],
+["hundred","ken"],
+["thousand","meel"]],
+"f":[
+["the (feminine plural)","ahs"],
+["of the/in the","dah"],
+["between","EN-treh"]],
+"p":[
+["It is seven o'clock","son ahs SEH-teh"],
+["It is ten at night","son ahs deth dah NOY-teh"],
+["No, between seven and eight","non EN-treh ahs SEH-teh eh ahs OY-toh"]],
+"g":["Close to Latin","Galician vowels stay simple, and you can spot the Latin in them: sete, seven; nove, nine, as in November; dez, ten, as in December; terra, land, as in terrain; porta, door, as in portal; ovo, egg, as in oval."]},
+
+{"n":"Colours",
+"w":[
+["white","BRAHN-koh"],
+["black","NEH-groh"],
+["red","ber-MEH-lyoh"],
+["green","BER-deh"],
+["blue","ah-THOOL"],
+["yellow","ah-mah-REH-loh"]],
+"f":[
+["envelope","SOH-breh"],
+["smell","CHAY-roh"]],
+"p":[
+["The white bread is not for you","oh pahn BRAHN-koh non eh PAH-rah tee"],
+["The envelope is blue","oh SOH-breh eh ah-THOOL"],
+["It is a yellow smell","eh oon CHAY-roh ah-mah-REH-loh"]],
+"g":["Br, pr, cr","Where other languages have bl, pl or cl, Galician may have br, pr, cr: branco, blank, white; praia, beach, like French plage; cravo, nail or clove."]},
+
+{"n":"The body",
+"w":[
+["eye","OH-lyoh"],
+["hand","mahn"],
+["head","kah-BEH-thah"],
+["mouth","BOH-kah"],
+["finger","DEH-doh"],
+["hair","PEH-loh"]],
+"f":[
+["give me","DAH-meh"],
+["hurts me","DOH-eh-meh"],
+["open/opens","AH-breh"]],
+"p":[
+["Give me your hand","DAH-meh ah mahn"],
+["What do you have in your hand?","keh ten nah mahn"],
+["My head hurts","DOH-eh-meh ah kah-BEH-thah"],
+["Open your mouth","AH-breh ah BOH-kah"]],
+"g":["Mans, cans, pans","Man is not man but hand, as in manual; can is dog, as in canine; and pan is bread. In the plural you add an s: mans, cans, pans. In some areas you will hear cas or cais."]},
+
+{"n":"The land",
+"w":[
+["hill/mountain","MON-teh"],
+["river","REE-oh"],
+["sea","mahr"],
+["tree","AHR-boh-reh"],
+["forest/woods","BOS-keh"],
+["path/way","kah-MEE-nyoh"]],
+"f":[
+["I go/I am going","boh"],
+["in/on","en"],
+["falls","KAH-eh"],
+["we walk","kah-mee-NYAH-mos"],
+["through the","POH-loh"]],
+"p":[
+["I am on my way","boh en kah-MEE-nyoh"],
+["The tree falls","ah AHR-boh-reh KAH-eh"],
+["We walk through the woods","kah-mee-NYAH-mos POH-loh BOS-keh"]],
+"g":["A árbore, o leite","Every noun is masculine or feminine, so learn it with its article: a árbore, the tree; o leite, the milk; o sal, the salt; a ponte, the bridge. If you know Spanish, note that these four are the other way round. The most famous way is, of course, o Camiño de Santiago."]},
+
+{"n":"Wild animals",
+"w":[
+["wolf","LOH-boh"],
+["bear","OH-soh"],
+["fox","rah-POH-soh","Also golpe."],
+["bird","pah-SHAH-roh"],
+["deer","KER-boh"],
+["seagull","gy-BOH-tah"]],
+"f":[
+["eats","KOH-meh"],
+["big","GRAHN-deh"],
+["there (near you)","ah-EE"]],
+"p":[
+["Wolf does not eat wolf","LOH-boh non KOH-meh LOH-boh"],
+["You, big bird","tee pah-SHAH-roh GRAHN-deh"],
+["There is a bird there","eye oon pah-SHAH-roh ah-EE"]],
+"g":["A rapa das bestas","Thousands of horses live wild in the Galician hills. Once a year, in the rapa das bestas, the local people bring them down to a stone pen, the curro, to cut their manes and treat them."]},
+
+{"n":"What the weather is like",
+"w":[
+["sun","sol"],
+["rain","CHOO-byah"],
+["snow","NEH-beh"],
+["wind","BEN-toh"],
+["cold","FREE-oh"],
+["fog","NEH-boh-ah"]],
+"f":[
+["makes/it is (weather)","fy"],
+["you have","tes"],
+["comes out","SAH-eh"]],
+"p":[
+["Is it windy?","fy BEN-toh"],
+["Are you cold?","tes FREE-oh"],
+["Sun and water","sol eh OW-gah"],
+["Is the sun coming out?","SAH-eh oh sol"]],
+"g":["A hundred ways to rain","There are dozens of words for rain: orballo and poalla, the very fine kind; chuvasco, a sudden shower; treboada, a storm. And when it stops, escampa."]},
+
+{"n":"When",
+"w":[
+["today","OH-sheh"],
+["tomorrow","mah-NYAH"],
+["yesterday","ON-teh"],
+["now","ah-GOH-rah"],
+["always","SEM-preh"],
+["never","NOON-kah"]],
+"f":[
+["it rains/it is raining","CHOH-beh"],
+["arrives","CHEH-gah"],
+["itself/one","seh"],
+["knows","SAH-beh"]],
+"p":[
+["What day is it today?","keh DEE-ah eh OH-sheh"],
+["It is not raining today","OH-sheh non CHOH-beh"],
+["He always arrives late","SEM-preh CHEH-gah TAHR-deh"],
+["You never know","NOON-kah seh SAH-beh"]],
+"g":["Hoxe, onte, mañá","Hoxe, today, is OH-sheh. The day before yesterday is antonte, and the day after tomorrow, pasadomañá."]},
+
+{"n":"The seasons",
+"w":[
+["spring","pree-mah-BEH-rah"],
+["summer","beh-RAHN"],
+["autumn","oh-TOH-noh"],
+["winter","een-BER-noh"],
+["month","mes"],
+["year","AH-noh"]],
+"f":[
+["May","MAH-yoh"],
+["seems like","pah-REH-keh"],
+["it smells good","ah-rreh-KEN-deh"]],
+"p":[
+["The month of May","oh mes deh MAH-yoh"],
+["Does it not seem like summer?","non pah-REH-keh beh-RAHN"],
+["It smells good, of spring","ah-rreh-KEN-deh ah pree-mah-BEH-rah"]],
+"g":["Arrecender","To smell is cheirar; to smell good, arrecender. A single word for the scent of bread, of cut grass or of spring. The 17th of May is the Día das Letras Galegas, the day of Galician literature."]},
+
+{"n":"Here and there",
+"w":[
+["here","ah-KEE"],
+["there","ah-LEE"],
+["up/above","ah-RREE-bah"],
+["down/below","ah-BY-shoh"],
+["inside","DEN-troh"],
+["outside","FOH-rah"]],
+"f":[
+["goes/it is (weather too)","by"],
+["far","LON-sheh"]],
+"p":[
+["I am down here","es-TOH ah-KEE ah-BY-shoh"],
+["Outside it is cold","FOH-rah by FREE-oh"],
+["Far from there","LON-sheh deh ah-LEE"],
+["Get out of here!","FOH-rah deh ah-KEE"]],
+"g":["Vai frío","The weather “goes” or “makes”: vai frío or fai frío, it is cold; vai calor, it is hot. You have reached the end of A0."]},
+
+{"n":"The week",
+"w":[
+["Monday","loons"],
+["Tuesday","MAHR-tes"],
+["Wednesday","MER-koh-res"],
+["Thursday","SHOH-bes"],
+["Friday","BEN-res"],
+["week","seh-MAH-nah"]],
+"f":[
+["or","oh"],
+["market","mer-KAH-doh"]],
+"p":[
+["Today is Tuesday","OH-sheh eh MAHR-tes"],
+["Tomorrow is Wednesday","mah-NYAH eh MER-koh-res"],
+["Monday or Tuesday","loons oh MAHR-tes"],
+["Market day is Thursday","oh DEE-ah deh mer-KAH-doh eh oh SHOH-bes"]],
+"g":["Two sets of names","Saturday and Sunday are sábado and domingo. There is another, older set, shared with Portuguese: segunda feira, terza feira, corta feira, “second fair, third fair, fourth fair”... It is mostly used by writers."]},
+
+{"n":"Clothes",
+"w":[
+["clothes","ROH-pah"],
+["shoe","thah-PAH-toh"],
+["dress","bes-TEE-doh"],
+["jacket","chah-KEH-tah"],
+["coat","ah-BREE-goh"],
+["umbrella","pah-ROW-gahs"]],
+"f":[
+["more","mighs"],
+["takes/take","LEH-bah"]],
+"p":[
+["I have no more clothes","non TEH-nyoh mighs ROH-pah"],
+["What do you have in your jacket?","keh ten nah chah-KEH-tah"],
+["Take your umbrella!","LEH-bah oh pah-ROW-gahs"],
+["It is a shoe!","eh oon thah-PAH-toh"]],
+"g":["Ou, ei","Galician loves ou, as in low, and ei, as in they: roupa, clothes; ouro, gold; pouco, little; queixo, cheese; leite, milk; primeiro, first."]},
+
+{"n":"On a trip",
+"w":[
+["train","tren"],
+["car","KOH-cheh"],
+["trip/journey","BYAH-sheh","It is feminine: a viaxe."],
+["arrive/to arrive","cheh-GAHR"],
+["go/to go","eer"],
+["leave/to leave","mahr-CHAHR"]],
+"f":[
+["forgive me/forgives","per-DOH-ah"]],
+"p":[
+["Have a good trip!","BOH-ah BYAH-sheh"],
+["I have to leave","TEH-nyoh keh mahr-CHAHR"],
+["I have no car","non TEH-nyoh KOH-cheh"],
+["I am going to arrive late","boh cheh-GAHR TAHR-deh"],
+["Forgive me for arriving late","per-DOH-ah por cheh-GAHR TAHR-deh"]],
+"g":["Vou chegar","The near future is made with go, with nothing in between: vou chegar, I am going to arrive; imos comer, we are going to eat. Viaxe, mensaxe and paisaxe, trip, message and landscape, are feminine, like all those in -axe."]},
+
+{"n":"School",
+"w":[
+["school","es-KOH-lah"],
+["teacher","MES-treh"],
+["book","LEE-broh"],
+["read/to read","ler"],
+["write/to write","es-kree-BEER"],
+["learn/to learn","ah-pren-DER"]],
+"f":[
+["I went","foon"],
+["thinks/do you think","PEN-sah"],
+["was (by nature)","EH-rah"]],
+"p":[
+["I went to school","foon ah es-KOH-lah"],
+["I have to write","TEH-nyoh keh es-kree-BEER"],
+["What do you think of my book?","keh PEN-sah doh mehw LEE-broh"],
+["My husband was a school teacher","oh mehw OH-meh EH-rah MES-treh deh es-KOH-lah"]],
+"g":["Fun, foi","Galician has no “I have gone”, only fun, I went. Nor “I have eaten”: comín, I ate. There is one past, and it does for today and for a year ago. O meu home, “my man”, is also my husband."]},
+
+{"n":"Wanting and being able",
+"w":[
+["want/to want","keh-RER"],
+["can/be able/power","poh-DER"],
+["know/to know","sah-BER"],
+["do/make/to do","fah-KER"],
+["say/to say","dee-KEER"],
+["come/to come","beer"]],
+"f":[
+["I can","POH-doh"]],
+"p":[
+["Where there is a will there is a way","keh-RER eh poh-DER"],
+["Thank you for coming","GRAH-thahs por beer"],
+["What can I do?","keh POH-doh fah-KER"],
+["There is nothing more to say","non eye mighs keh dee-KEER"]],
+"g":["An infinitive with a person","Galician has something almost no other language has: the infinitive takes endings for each person. Para eu facer, for me to do; para faceres ti, for you to do; para facermos nós, for us to do. “Querer é poder” is word for word “to want is to be able”."]},
+
+{"n":"Work and money",
+"w":[
+["work/job","trah-BAH-lyoh"],
+["work (to do it)/to work","trah-bah-LYAHR"],
+["money","KAHR-tos"],
+["buy/to buy","mer-KAHR"],
+["shop","TEN-dah"],
+["pay/to pay","pah-GAHR"]],
+"f":[
+["I need","preh-KEE-soh"]],
+"p":[
+["I have no money","non TEH-nyoh KAHR-tos"],
+["We have to buy milk","eye keh mer-KAHR LAY-teh"],
+["I am tired of working","es-TOH KAHN-soh deh trah-bah-LYAHR"],
+["I need to work","preh-KEE-soh trah-bah-LYAHR"]],
+"g":["Cartos","Money is called cartos, after an old coin, the cuarto, quarter. You can also say diñeiro. Someone without a penny non ten un can, “doesn't have a dog”."]},
+
+{"n":"What you like",
+"w":[
+["like/to like","goos-TAHR"],
+["play/to play","shoh-GAHR"],
+["dream/to dream","soh-NYAHR"],
+["sing/to sing","kahn-TAHR"],
+["music","MOO-see-kah"],
+["party","FES-tah"]],
+"f":[
+["is over","ah-kah-BOH-seh"],
+["I take care of","en-KAHR-goh-meh"],
+["he invited me","kon-bee-DOH-meh"]],
+"p":[
+["The party is over","ah-kah-BOH-seh ah FES-tah"],
+["I take care of the music","ehw en-KAHR-goh-meh dah MOO-see-kah"],
+["He invited me to the party","kon-bee-DOH-meh ah FES-tah"],
+["What a good party","keh FES-tah mighs BOH-ah"]],
+"g":["Acabouse, convidoume","In the past, he and she end in -ou: acabou, it ended; cantou, he sang. With the pronoun after it: acabouse, it is over; convidoume, he invited me."]},
+
+{"n":"Health",
+"w":[
+["sleep/to sleep","dor-MEER"],
+["hunger","FAH-meh"],
+["thirst","SEH-deh"],
+["doctor","MEH-dee-koh"],
+["health","sah-OO-deh","It is also said as a toast."],
+["pain","dor","It is feminine: a dor."]],
+"f":[
+["I need (also this way)","neh-keh-SEE-toh"],
+["hard","DOO-roh"]],
+"p":[
+["I am hungry","TEH-nyoh FAH-meh"],
+["I am thirsty","TEH-nyoh SEH-deh"],
+["I need a doctor","neh-keh-SEE-toh oon MEH-dee-koh"],
+["When there is hunger there is no hard bread","KAHN-doh eye FAH-meh non eye pahn DOO-roh"]],
+"g":["Dor, cor, lúa","Galician dropped the l and the n that Latin had between vowels: dor, pain, as in dolorous; cor, colour; lúa, moon, as in lunar; avoa, grandmother."]},
+
+{"n":"Witches and hillforts",
+"w":[
+["witch","MAY-gah"],
+["goblin","TRAHS-noh"],
+["enchanted lady","MOH-rah","A fairy who guards treasure in the hillforts."],
+["hillfort","KAHS-troh","A fortified village of the Iron Age."],
+["legend","LEN-dah"],
+["stone","PEH-drah"]],
+"f":[
+["I believe","KREH-oh"],
+["in the (plural)","nahs"],
+["witches","MAY-gahs"],
+["but","PEH-roh"],
+["to have them","ah-BEH-lahs"],
+["there are some","EYE-nahs"]],
+"p":[
+["I don't believe in witches, but there are some all the same!","non KREH-oh nahs MAY-gahs PEH-roh ah-BEH-lahs EYE-nahs"],
+["Is it a stone?","eh OON-gah PEH-drah"],
+["Where is it now?","ON-deh es-TAH ah-GOH-rah"]],
+"g":["Habelas hainas","This is the most famous saying in Galicia. Habelas hainas joins verb and pronoun: habe-las, “as for having them”; hai-nas, “there are them”. In the castros, the round villages from before the Romans, legend says the mouros live underground with their treasures."]},
+
+{"n":"Land and longing",
+"w":[
+["homesickness","moh-RREE-nyah","Above all for your homeland."],
+["land/earth","TEH-rrah"],
+["bagpipes","GY-tah"],
+["longing","sow-DAH-deh"],
+["return/to return","bol-BER"],
+["heart","koh-rah-THON"]],
+"f":[
+["Galician (feminine)","gah-LEH-gah"],
+["turns/spins","SHEE-rah"]],
+"p":[
+["I am homesick for my Galician land","TEH-nyoh moh-RREE-nyah dah MEE-nyah TEH-rrah gah-LEH-gah"],
+["I cannot return","non POH-doh bol-BER"],
+["I have a heart!","ehw TEH-nyoh koh-rah-THON"],
+["The Earth turns","ah TEH-rrah SHEE-rah"]],
+"g":["You have reached the end","Millions of Galicians emigrated, above all to the Americas, and morriña is the word of those who left. Further down you have four poems: Rosalía de Castro's farewell and her black shadow, the sea of Vigo from eight centuries ago and Pondal's pines. You have reached the end of A1."]}],
+
+"poemas":{"titulo":"Poems","texto":"Eight centuries of Galician poetry, explained word by word. Tap a line to see what it says.",
+"poemas":[
+{"d":"13th century",
+"c":"A cantiga de amigo: it is sung by a girl who waits for her beloved, looking at the sea of Vigo. It is one of the few cantigas that have come down to us with their music. It is in medieval Galician, when Galician and Portuguese were one language.",
+"v":[
+["Waves of the sea of Vigo,","ON-dahs doh mahr deh BEE-goh",[["waves","ON-dahs"],["sea","mahr"]]],
+["have you seen my friend?","seh BEES-tes mehw ah-MEE-goh",[["you saw (plural)","BEES-tes"],["friend, beloved","ah-MEE-goh"]]],
+["And oh God, will he come soon!","eh eye dehws seh beh-RRAH KEH-doh",[["God","dehws"],["will come","beh-RRAH"],["soon","KEH-doh"]]],
+["Waves of the heaving sea,","ON-dahs doh mahr leh-BAH-doh",[["raised, rough","leh-BAH-doh"]]],
+["have you seen my beloved?","seh BEES-tes mehw ah-MAH-doh",[["beloved","ah-MAH-doh"]]],
+["And oh God, will he come soon!","eh eye dehws seh beh-RRAH KEH-doh"]],
+"q":[
+["Who does she ask?","The waves","Her mother","A seagull"],
+["What does she want to know?","If her friend will come back soon","If the weather will be good","Where Vigo is"]]},
+
+{"d":"Cantares gallegos, 1863",
+"c":"An emigrant's farewell. The book opened the Rexurdimento, the rebirth of written Galician, and because of the date it bears, the 17th of May, the Día das Letras Galegas is held on that day. The spelling has been modernised.",
+"v":[
+["Goodbye, rivers; goodbye, springs;","ah-DYOS REE-os ah-DYOS FON-tes",[["rivers","REE-os"],["springs","FON-tes"]]],
+["goodbye, little streams;","ah-DYOS reh-GAH-tos peh-KEH-nos",[["streams","reh-GAH-tos"],["small","peh-KEH-nos"]]],
+["goodbye, sight of my eyes:","ah-DYOS BEES-tah dos mehws OH-lyos",[["sight","BEES-tah"],["eyes","OH-lyos"]]],
+["I do not know when we shall meet.","non say KAHN-doh nos beh-REH-mos",[["I know","say"],["we shall see each other","beh-REH-mos"]]],
+["My land, my land,","MEE-nyah TEH-rrah MEE-nyah TEH-rrah",[["land","TEH-rrah"]]],
+["land where I grew up,","TEH-rrah DON-deh meh ehw kryay",[["I grew up","kryay"]]],
+["little garden that I love so much,","or-TEE-nyah keh KEH-roh TAHN-toh",[["little vegetable garden","or-TEE-nyah"],["I love","KEH-roh"],["so much","TAHN-toh"]]],
+["little fig trees that I planted.","fee-gay-REE-nyahs keh prahn-TAY",[["little fig trees","fee-gay-REE-nyahs"],["I planted","prahn-TAY"]]]],
+"q":[
+["What is happening to the speaker?","He is leaving his land","He is coming home","He is ill"],
+["What did he plant?","Fig trees","Pines","Vines"],
+["What does he not know?","When he will see them again","Where he is going","How to read"]]},
+
+{"d":"Follas novas, 1880",
+"c":"A shadow that never leaves her, and nobody quite knows what it is. With Xoán Montes's music it is one of the best-known songs in Galicia. The spelling has been modernised.",
+"v":[
+["When I think that you have gone,","KAHN-doh PEN-soh keh teh FOO-ches",[["when","KAHN-doh"],["I think","PEN-soh"],["you went","FOO-ches"]]],
+["black shadow that overshadows me,","NEH-grah SOM-brah keh meh ah-SOM-brahs",[["shadow","SOM-brah"],["you overshadow, you amaze","ah-SOM-brahs"]]],
+["at the foot of my pillows","oh peh dos mehws kah-beh-THAH-les",[["foot","peh"],["pillows","kah-beh-THAH-les"]]],
+["you return to mock me.","TOR-nahs fah-KEN-doh-meh MOH-fah",[["you return","TOR-nahs"],["making me","fah-KEN-doh-meh"],["mockery","MOH-fah"]]]],
+"q":[
+["Where does the shadow appear?","By the bed","In the forest","At sea"],
+["What does it do to her?","Mock her","Sing","Cry"]]},
+
+{"d":"1890",
+"c":"The start of the anthem of Galicia. The rumorosos, the murmuring ones, are the pines, sounding in the coastal wind by the light of the moon. Breogán is the legendary king of the ancient Galician Celts.",
+"v":[
+["What do the murmuring ones say","keh deen os roo-moh-ROH-sos",[["say","deen"],["the murmuring ones, the pines","roo-moh-ROH-sos"]]],
+["on the greening coast,","nah KOS-tah ber-deh-KEN-teh",[["coast","KOS-tah"],["turning green","ber-deh-KEN-teh"]]],
+["under the transparent ray","AH-oh RAH-yoh trahns-pah-REN-teh",[["ray","RAH-yoh"],["transparent","trahns-pah-REN-teh"]]],
+["of the placid moonlight?","doh PRAH-kee-doh lwahr",[["placid","PRAH-kee-doh"],["moonlight","lwahr"]]]],
+"q":[
+["Who are the murmuring ones?","The pines","The rivers","The birds"],
+["What light is there?","Moonlight","Sunlight","A lighthouse"]]}]},
+
+"info":{
+"familia": [
+"Indo-European",
+"Italic",
+"Romance"
+],
+"hablantes": "About 2.4 million",
+"detalle": "Nearly all Galicians understand it, and it is an official language in Galicia alongside Spanish. But young people in the cities speak it less and less. It forms one group with Portuguese, and speakers of the two understand each other without much effort.",
+"historia": [
+"It grew out of the Latin spoken in ancient Gallaecia, land of hillforts. In the Middle Ages it was the language of poetry in half the peninsula: even Alfonso X, king of Castile, wrote his Cantigas de Santa María in Galician.",
+"From the 15th century it almost completely stopped being written: Galicians call that time the Séculos Escuros, the Dark Centuries. It came back in the 19th with the Rexurdimento, when Rosalía de Castro published Cantares gallegos in 1863.",
+"It has been official since the Statute of 1981 and is taught in schools. The Real Academia Galega, founded in 1906, sets the standard. Every 17th of May is the Día das Letras Galegas, dedicated to a writer."
+],
+"fuentes": [
+[
+"Real Academia Galega",
+"https://academia.gal"
+],
+[
+"Wikipedia: Galician language",
+"https://en.wikipedia.org/wiki/Galician_language"
+],
+[
+"Wikipedia: Rexurdimento",
+"https://en.wikipedia.org/wiki/Rexurdimento"
+]
+]
+},
+
+"arte":"A Celtic castro of round stone houses on a headland, facing the sea of Galicia, with a triskele in the sky. In front, a rock with spiral carvings and a set of bagpipes. Underneath it says miña terra galega, my Galician land",
+
+"creditos":"# Sources of the Galician course\n\nVariety: common Galician, in the standard of the Real Academia Galega.\n\nSentences: none of them is made up.\n\n- 97 are from Mozilla's [Common Voice](https://github.com/common-voice/common-voice/tree/main/server/data/gl): sentences given by volunteers to the public domain (CC0).\n- 18 are from [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). We cannot tell whether all its authors are native speakers.\n\nWords: chosen from memory. They have not been checked one by one against the Academy's dictionary; many also appear in the sentences.\n\nPoems: Martín Codax (13th century), Rosalía de Castro (1837-1885) and Eduardo Pondal (1835-1917), in the public domain, read on the [Galician Wikisource](https://gl.wikisource.org). Rosalía's have been put into today's spelling.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them. The pronunciation was adapted from the Spanish version of the course.\n\nFlag: our own drawing after the arms of the Kingdom of Galicia, the golden chalice with the host among crosses, on blue. The number and shape of the crosses change with the period. Cover and border: drawn for the app, after the hillforts, the rock carvings and the triskeles.\n=etiquetas\n\n## Hello and thank you\n- Estou moi ben — I am very well (Common Voice)\n- Non, está ben — No, it is fine (Common Voice)\n- Non e non — No and no (Common Voice)\n\n## Greetings\n- Ola, por favor — Hello, please (Common Voice)\n- Do día á noite — From day to night (Common Voice)\n- Que fermosa noite! — What a beautiful night! ([Tatoeba 8554266](https://tatoeba.org/en/sentences/show/8554266), Capistrano)\n\n## Questions\n- Quen es? — Who are you? (Common Voice)\n- Onde está? — Where is he? (Common Voice)\n- De onde son? — Where are they from? (Common Voice)\n- Canto é? — How much is it? (Common Voice)\n\n## I, you, he, she\n- Quen es ti? — Who are you? (Common Voice)\n- Si, son eu — Yes, it is me (Common Voice)\n- Onde está el? — Where is he? ([Tatoeba 1449555](https://tatoeba.org/en/sentences/show/1449555), gleOsp)\n- É para ela — It is for her (Common Voice)\n\n## How you are\n- Estou canso! — I am tired! (Common Voice)\n- El estaba triste — He was sad (Common Voice)\n- Eu estou farto — I am fed up (Common Voice)\n\n## The language\n- Fala galego? — Do you speak Galician? (Common Voice)\n- Teño un amigo — I have a friend ([Tatoeba 7098153](https://tatoeba.org/en/sentences/show/7098153), rccg)\n- O galego é a nosa lingua — Galician is our language (Common Voice)\n\n## The family\n- O meu fillo — My son (Common Voice)\n- A miña nai — My mother (Common Voice)\n- Teño unha filla — I have a daughter (Common Voice)\n- Onde está o pai? — Where is the father? (Common Voice)\n\n## People\n- Eu son un home — I am a man (Common Voice)\n- Son un home moi vello — I am a very old man (Common Voice)\n- Onde está o rapaz? — Where is the boy? (Common Voice)\n- Ben feito, rapaz — Well done, boy (Common Voice)\n\n## The house\n- Estou na casa — I am at home ([Tatoeba 3227558](https://tatoeba.org/en/sentences/show/3227558), mialiesperantistas)\n- Esa é a miña mesa? — Is that my table? (Common Voice)\n- O cuarto escureceu — The room got dark (Common Voice)\n\n## Eating\n- Gústame o pan — I like bread (Common Voice)\n- Quero auga — I want water ([Tatoeba 585311](https://tatoeba.org/en/sentences/show/585311), rosa)\n- Contigo, pan e ovo — With you, bread and egg (Common Voice)\n- Que imos comer? — What are we going to eat? ([Tatoeba 4748626](https://tatoeba.org/en/sentences/show/4748626), vagalume55)\n\n## At the fair\n- Queixo, empanada e polbo á feira — Cheese, savoury pie and fair-style octopus (Common Voice)\n- A carne é boa para comer — Meat is good to eat (Common Voice)\n- Que clase de peixe? — What kind of fish? (Common Voice)\n\n## Animals\n- Non é un gato — It is not a cat (Common Voice)\n- Quen non ten can, caza con gato — He who has no dog hunts with a cat (Common Voice)\n- A can vello non hai tus-tus — With an old dog there is no “here, boy!” (Common Voice)\n\n## Counting\n- Un, dous, tres! — One, two, three! (Common Voice)\n- Cinco a dous — Five to two (Common Voice)\n- Os catro — The four of them (Common Voice)\n\n## Counting more\n- Son as sete — It is seven o'clock ([Tatoeba 11172253](https://tatoeba.org/en/sentences/show/11172253), emitxab111)\n- Son as dez da noite — It is ten at night (Common Voice)\n- Non, entre as sete e as oito — No, between seven and eight (Common Voice)\n\n## Colours\n- O pan branco non é para ti — The white bread is not for you (Common Voice)\n- O sobre é azul — The envelope is blue (Common Voice)\n- É un cheiro amarelo — It is a yellow smell (Common Voice)\n\n## The body\n- Dáme a man — Give me your hand (Common Voice)\n- Que ten na man? — What do you have in your hand? (Common Voice)\n- Dóeme a cabeza — My head hurts (Common Voice)\n- Abre a boca — Open your mouth (Common Voice)\n\n## The land\n- Vou en camiño — I am on my way (Common Voice)\n- A árbore cae — The tree falls ([Tatoeba 12032332](https://tatoeba.org/en/sentences/show/12032332), carlosalberto)\n- Camiñamos polo bosque — We walk through the woods (Common Voice)\n\n## Wild animals\n- Lobo non come lobo — Wolf does not eat wolf (Common Voice)\n- Ti, paxaro grande — You, big bird (Common Voice)\n- Hai un paxaro aí — There is a bird there (Common Voice)\n\n## What the weather is like\n- Fai vento? — Is it windy? ([Tatoeba 639149](https://tatoeba.org/en/sentences/show/639149), rosa)\n- Tes frío? — Are you cold? ([Tatoeba 12416686](https://tatoeba.org/en/sentences/show/12416686), carlosalberto)\n- Sol e auga — Sun and water (Common Voice)\n- Sae o sol? — Is the sun coming out? (Common Voice)\n\n## When\n- Que día é hoxe? — What day is it today? (Common Voice)\n- Hoxe non chove — It is not raining today (Common Voice)\n- Sempre chega tarde — He always arrives late (Common Voice)\n- Nunca se sabe — You never know (Common Voice)\n\n## The seasons\n- O mes de maio — The month of May (Common Voice)\n- Non parece verán? — Does it not seem like summer? ([Tatoeba 12304075](https://tatoeba.org/en/sentences/show/12304075), carlosalberto)\n- Arrecende a primavera — It smells good, of spring (Common Voice)\n\n## Here and there\n- Estou aquí abaixo — I am down here (Common Voice)\n- Fóra vai frío — Outside it is cold (Common Voice)\n- Lonxe de alí — Far from there (Common Voice)\n- Fóra de aquí! — Get out of here! (Common Voice)\n\n## The week\n- Hoxe é martes — Today is Tuesday (Common Voice)\n- Mañá é mércores — Tomorrow is Wednesday (Common Voice)\n- Luns ou martes — Monday or Tuesday (Common Voice)\n- O día de mercado é o xoves — Market day is Thursday (Common Voice)\n\n## Clothes\n- Non teño máis roupa — I have no more clothes (Common Voice)\n- Que ten na chaqueta? — What do you have in your jacket? (Common Voice)\n- Leva o paraugas! — Take your umbrella! (Common Voice)\n- É un zapato! — It is a shoe! (Common Voice)\n\n## On a trip\n- Boa viaxe! — Have a good trip! (Common Voice)\n- Teño que marchar — I have to leave (Common Voice)\n- Non teño coche — I have no car ([Tatoeba 1578861](https://tatoeba.org/en/sentences/show/1578861), termito2nd)\n- Vou chegar tarde — I am going to arrive late (Common Voice)\n- Perdoa por chegar tarde — Forgive me for arriving late (Common Voice)\n\n## School\n- Fun á escola — I went to school (Common Voice)\n- Teño que escribir — I have to write (Common Voice)\n- Que pensa do meu libro? — What do you think of my book? (Common Voice)\n- O meu home era mestre de escola — My husband was a school teacher (Common Voice)\n\n## Wanting and being able\n- Querer é poder — Where there is a will there is a way (Common Voice)\n- Grazas por vir — Thank you for coming ([Tatoeba 1448333](https://tatoeba.org/en/sentences/show/1448333), peibolvig)\n- Que podo facer? — What can I do? (Common Voice)\n- Non hai máis que dicir — There is nothing more to say (Common Voice)\n\n## Work and money\n- Non teño cartos — I have no money ([Tatoeba 1437401](https://tatoeba.org/en/sentences/show/1437401), gleOsp)\n- Hai que mercar leite — We have to buy milk (Common Voice)\n- Estou canso de traballar — I am tired of working (Common Voice)\n- Preciso traballar — I need to work (Common Voice)\n\n## What you like\n- Acabouse a festa — The party is over (Common Voice)\n- Eu encárgome da música — I take care of the music (Common Voice)\n- Convidoume á festa — He invited me to the party ([Tatoeba 6968776](https://tatoeba.org/en/sentences/show/6968776), iharmonize2)\n- Que festa máis boa — What a good party (Common Voice)\n\n## Health\n- Teño fame — I am hungry (Common Voice)\n- Teño sede — I am thirsty ([Tatoeba 639124](https://tatoeba.org/en/sentences/show/639124), rosa)\n- Necesito un médico — I need a doctor (Common Voice)\n- Cando hai fame non hai pan duro — When there is hunger there is no hard bread (Common Voice)\n\n## Witches and hillforts\n- Non creo nas meigas, pero habelas hainas! — I don't believe in witches, but there are some all the same! (Common Voice)\n- É unha pedra? — Is it a stone? (Common Voice)\n- Onde está agora? — Where is it now? (Common Voice)\n\n## Land and longing\n- Teño morriña da miña terra galega — I am homesick for my Galician land (Common Voice)\n- Non podo volver — I cannot return ([Tatoeba 12014435](https://tatoeba.org/en/sentences/show/12014435), carlosalberto)\n- Eu teño corazón! — I have a heart! (Common Voice)\n- A Terra xira — The Earth turns ([Tatoeba 1505964](https://tatoeba.org/en/sentences/show/1505964), siglepri)\n"}

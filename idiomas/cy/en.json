@@ -1,0 +1,673 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself, family, food and drink, counting, the time and the weather."],
+["All of Wales","Towns, travel, work, likes, proverbs and the anthem."]],
+
+"lecciones":[
+{"w":[
+["hello","heh-LOH"],
+["good morning","BOH-reh dah"],
+["good night","nos dah"],
+["thank you/thanks","dyolkh"],
+["goodbye/bye","hwil"],
+["cheers (as a toast)/cheers","YEH-khid dah"]],
+"f":[],
+"p":[
+["Good morning!","BOH-reh dah"],
+["Good night!","nos dah"],
+["Thank you!","dyolkh"],
+["Cheers!","YEH-khid dah"]],
+"g":["Letters that fool you","Welsh is read as it is written, but by its own rules: w is oo, u is almost ee, f sounds like v, dd is the th in this and ch is the ch in loch. For ll, written lh here, put your tongue as for l and blow. It is a Celtic language, sister of Breton and Cornish, and more than half a million people speak it."]},
+
+{"w":[
+["how","sit"],
+["you are","wit tee"],
+["you are (polite)/you are (plural)","EH-dikh khee"],
+["I am","doo ee"],
+["all right/very/fine","yown"],
+["tired","WEH-dee BLEE-noh"]],
+"f":[
+["(joins the verb)","en"]],
+"p":[
+["How are you?","sit wit tee"],
+["How are you? (polite)","sit EH-dikh khee"],
+["Are you all right?","wit tin yown"],
+["I am tired.","doo ee WEH-dee BLEE-noh"]],
+"g":["The verb goes first","In Welsh the sentence starts with the verb: dw i, am I; wyt ti, are you. After it usually comes yn, which shrinks to 'n after a vowel and is not translated: wyt ti'n iawn."]},
+
+{"w":[
+["what","beth"],
+["name","EH-noo"],
+["your","deh"],
+["my","veh"],
+["who","pwee"],
+["is","AH-dee"]],
+"f":[
+["Siôn","shon"],
+["you (for emphasis)","dee"],
+["I am (after the name)","AH-doo ee"]],
+"p":[
+["What is your name?","beth AH-dee deh EH-noo dee"],
+["My name is Siôn.","shon AH-dee veh EH-noo ee"],
+["I am Siôn.","shon AH-doo ee"]],
+"g":["Your name of you","The possessive wraps around the word: dy enw di, literally “your name you”; fy enw i, “my name I”. You can drop the second part. Siôn is John, and it is said “shon”."]},
+
+{"w":[
+["speak/to speak/talk","shah-rahd"],
+["Welsh","kem-RIGHG"],
+["learn/to learn","DES-gee"],
+["understand/to understand","DEH-ahlh"],
+["not","dhim"],
+["a little","eh-KHEH-dig"]],
+"f":[
+["that is","see"],
+["small/tiny","bahkh"]],
+"p":[
+["Do you speak Welsh?","wit tin shah-rahd kem-RIGHG"],
+["I am learning Welsh.","doo in DES-gee kem-RIGHG"],
+["I do not understand.","doo ee dhim en DEH-ahlh"],
+["I speak a tiny little bit.","doo in shah-rahd eh-KHEH-dig bahkh"],
+["Who is speaking?","pwee sin shah-rahd"]],
+"g":["One present tense","Dw i'n dysgu is both “I learn” and “I am learning”: literally, “am I in learning”. To make it negative, put ddim in the middle: dw i ddim yn deall."]},
+
+{"w":[
+["where","bleh"],
+["live/to live","byoo"],
+["come/to come","dod"],
+["from/of","oh"],
+["Wales","KEM-ree"],
+["man","din"]],
+"f":[
+["in","ing"],
+["Wales (after yng)","NGHEM-ree"],
+["Ireland","YWER-dhon"]],
+"p":[
+["Where do you live?","bleh wit tin byoo"],
+["I live in Wales.","doo in byoo ing NGHEM-ree"],
+["I come from Ireland.","doo in dod oh YWER-dhon"]],
+"g":["Words that change at the front","Cymru, Nghymru, Gymru: the start of the word changes depending on what comes before. These are the mutations, the most Celtic thing about Welsh. Don't panic: here you will see the changed form on its own card, next to the sentence."]},
+
+{"w":[
+["mother/mum","mahm"],
+["father/dad","tahd"],
+["brother","browd"],
+["sister","khwighr"],
+["son","mahb"],
+["daughter","merkh"]],
+"f":[
+["this is/here is","DAH-mah"],
+["there is","my"],
+["with me","gen ee"],
+["brother (changed)","vrowd"],
+["and","ah"]],
+"p":[
+["This is my son.","DAH-mah veh mahb"],
+["This is my daughter.","DAH-mah veh merkh"],
+["I have a brother and a sister.","my gen ee vrowd ah khwighr"]],
+"g":["There is with me","There is no verb to have: you say something is “with me”, mae gen i. The surnames Jones, Davies and Williams mean “son of John, of David, of William”; mab gave Map, and from there Powell and Pritchard."]},
+
+{"w":[
+["house","tee"],
+["room","es-TAH-velh"],
+["door","droos"],
+["bed","GWEH-lee"],
+["kitchen","KEH-gin"],
+["chair","KAH-dighr"]],
+"f":[
+["close/shut","KAH-yah"],
+["the","eh"],
+["please","plis"],
+["go/to go","mind"],
+["to the","ir"],
+["rent/to rent","RHEN-tee"]],
+"p":[
+["Close the door, please.","KAH-yahr droos plis"],
+["I am going to bed.","doo in mind ir GWEH-lee"],
+["I am renting a house.","doo in RHEN-tee tee"]],
+"g":["Y, yr, 'r","There is one article for everything: y, yr before a vowel and 'r stuck to a vowel in front. There is no word for “a”: tŷ is house and also a house."]},
+
+{"w":[
+["food","bwid"],
+["want/to want","EE-sheh"],
+["bread","BAH-rah"],
+["cheese","kows"],
+["egg","wee"],
+["meat","kig"]],
+"f":[
+["king","BREH-nin"],
+["is (in books)","yoo"],
+["starve/be starving","LHOO-gee"]],
+"p":[
+["I want food.","doo ee EE-sheh bwid"],
+["I am starving.","doo in LHOO-gee"],
+["The king of food is bread.","BREH-nin eh bwid yoo BAH-rah"]],
+"g":["Eisiau goes without yn","With eisiau, want, you leave yn out: dw i eisiau. Dw i eisiau bwyd is also the normal way to say “I am hungry”. From Wales come bara brith, a fruit bread, and cawl, a lamb stew."]},
+
+{"w":[
+["tea","teh"],
+["coffee","KOH-fee"],
+["milk","lhighth"],
+["sugar","SHOO-goor"],
+["water","door"],
+["beer","KOO-roo"]],
+"f":[
+["or","nay"],
+["coffee (changed)","GOH-fee"],
+["pint","paynt"],
+["milk (changed)","lighth"],
+["cup/cuppa","PAH-ned"],
+["tea (changed)","deh"]],
+"p":[
+["Do you want tea or coffee?","EH-dikh khee EE-sheh teh nay GOH-fee"],
+["A pint of milk, please.","paynt oh lighth plis"],
+["Do you want a cup of tea?","wit tee EE-sheh PAH-ned oh deh"]],
+"g":["The soft mutation","It is the commonest one: c becomes g, t becomes d, p becomes b, and ll becomes l. Coffi, neu goffi; te, paned o de; llaeth, peint o laeth. Little words such as o, of, and neu, or, set it off."]},
+
+{"w":[
+["one","in"],
+["two","dy"],
+["three","tree"],
+["four","PEH-dwahr"],
+["five","pimp"],
+["six","khwekh"]],
+"f":[
+["in (a)","myoon"],
+["five (before a noun)","pim"],
+["minute","MEE-nid"],
+["ticket (changed)","DOH-kin"],
+["please (polite)","os GWEH-lookh en dhah"],
+["cat (changed)","gahth"]],
+"p":[
+["Two tickets, please.","dy DOH-kin os GWEH-lookh en dhah"],
+["In five minutes.","myoon pim MEE-nid"],
+["I have a cat.","my gen ee gahth"]],
+"g":["Stay singular","After a number the noun stays singular: pum munud, “five minute”. Os gwelwch yn dda is, word for word, “if you see it well”."]},
+
+{"w":[
+["seven","sighth"],
+["eight","with"],
+["nine","now"],
+["ten","deg"],
+["twenty","EE-gighn"],
+["hundred","kahnt"]],
+"f":[
+["how much","vighnt"],
+["clock/o'clock","glokh"],
+["she/it","hee"],
+["will be","bidh"],
+["here","AH-mah"],
+["about/around","TEE-ah"]],
+"p":[
+["What time is it?","vighnt or glokh AH-dee hee"],
+["She will be here about nine.","bidh hee AH-mah TEE-ah now"],
+["Five, three, eight, one, seven, two.","pimp tree with in sighth dy"]],
+"g":["How much of the clock","You ask the time with “how much of the clock is she?”. The weather and the time are always “she”, hi. People used to count in twenties, and some still do for ages and for the time."]},
+
+{"w":[
+["fine/lovely (weather)","brahv"],
+["cold","oyr"],
+["rain","glow"],
+["snow","AY-rah"],
+["wind","gwint"],
+["sun","highl"]],
+"f":[
+["fall (from the sky)/to fall","BOO-roo"]],
+"p":[
+["It is fine.","my hin brahv"],
+["It is cold.","my hin oyr"],
+["It is raining.","my hin BOO-roo glow"],
+["It is snowing.","my hin BOO-roo AY-rah"]],
+"g":["Old women and sticks","Bwrw is to hit, to throw: bwrw glaw, to throw rain. When it is raining cats and dogs, the Welsh say it is raining “old women and sticks”, hen wragedd a ffyn."]},
+
+{"w":[
+["today","HEH-dhyoo"],
+["tomorrow","VOH-ree"],
+["tonight","HEH-noh"],
+["last night","NAY-thyoor"],
+["day","didh"],
+["week","OOYTH-nos"]],
+"f":[
+["is it…?","eye"],
+["Tuesday/March","mowrth"],
+["will be (changed)","vidh"],
+["which/what","pah"],
+["day (changed)","DHYOOR-nod"],
+["out","AHL-hahn"]],
+"p":[
+["What day is it today?","pah DHYOOR-nod AH-dee hee HEH-dhyoo"],
+["Is it Tuesday tomorrow?","eye didh mowrth vidh hee VOH-ree"],
+["Are you going out tonight?","wit tin mind AHL-hahn HEH-noh"]],
+"g":["The days, Roman style","Dydd Llun, Mawrth, Mercher, Iau, Gwener, Sadwrn and Sul: Moon, Mars, Mercury, Jupiter, Venus, Saturn and Sun. Week is wythnos, “eight nights”, counting both ends, a bit like English fortnight."]},
+
+{"w":[
+["red","kokh"],
+["white","gwin"],
+["black","dee"],
+["green","gwirdh"],
+["blue","glahs"],
+["yellow","MEH-lin"]],
+"f":[
+["favourite","hof"],
+["colour (changed)","lyoo"],
+["not (at the start)","nid"],
+["gold","eyer"],
+["everything/every thing","POH-peth"]],
+"p":[
+["What is your favourite colour?","beth AH-dee deh hof lyoo"],
+["Red is my favourite colour.","kokh AH-dee veh hof lyoo"],
+["Not everything yellow is gold.","nid eyer yoo POH-peth MEH-lin"]],
+"g":["The red dragon","Y Ddraig Goch, the red dragon, is the one on the flag. Legend has it that it beat a white dragon, the Saxons', under the ground. Glas is blue, and also the green of grass."]},
+
+{"w":[
+["head","pen"],
+["hand","lhow"],
+["leg","koys"],
+["eye","LHEH-gahd"],
+["heart","KAH-lon"],
+["pain","poyn"]],
+"f":[
+["ache","gir"],
+["pain (changed)","boyn"],
+["nation","KEH-nedl"],
+["without","heb"],
+["language","yighth"],
+["heart (changed)","GAH-lon"]],
+"p":[
+["I have a headache.","my gen ee gir pen"],
+["I have a pain here.","my gen ee boyn AH-mah"],
+["A nation without a language, a nation without a heart.","KEH-nedl heb yighth KEH-nedl heb GAH-lon"]],
+"g":["Pen, the top","Pen is head and also top or end: that is why there are so many Pens on the map, in Wales, Cornwall and Brittany. The last sentence is the most quoted proverb in Welsh."]},
+
+{"w":[
+["dog","kee"],
+["cat","kahth"],
+["horse","KEH-fil"],
+["sheep","DAH-vahd"],
+["bird","ah-DEH-rin"],
+["dragon","drighg"]],
+"f":[
+["fear/be afraid of","OV-nee"],
+["dogs","koon"],
+["better","gwelh"],
+["than","nah"],
+["bad","droog"]],
+"p":[
+["I am afraid of dogs.","doo in OV-nee koon"],
+["Better a good dog than a bad man.","gwelh kee dah nah din droog"],
+["I have a cat.","my gen ee gahth"]],
+"g":["More sheep than people","Wales has about three sheep per person. And the corgi, the short-legged dog the Queen loved, is Welsh by name and by birth: cor-gi, dwarf dog."]},
+
+{"w":[
+["town","trev"],
+["street","strid"],
+["hospital","es-BEH-tee"],
+["station","GOR-sahv"],
+["shop","shop"],
+["school","ES-gol"]],
+"f":[
+["station (changed)","OR-sahv"],
+["turn","trohkh"],
+["left","khwith"],
+["right","dheh"]],
+"p":[
+["Where is the hospital?","bleh mighr es-BEH-tee"],
+["Where is the station?","bleh mighr OR-sahv"],
+["Turn left.","trohkh ir khwith"],
+["Turn right.","trohkh ir dheh"]],
+"g":["The article changes feminine words","Feminine nouns change after the article: gorsaf, yr orsaf; tref, y dref. Masculine ones stay the same. The village with the longest name in Europe, 58 letters, is on the island of Anglesey."]},
+
+{"w":[
+["bus","boos"],
+["train","tren"],
+["ticket","TOH-kin"],
+["car","kahr"],
+["road/way","fordh"],
+["plane","ah-WEH-ren"]],
+"f":[
+["why","pahm"],
+["late","hwir"],
+["Swansea","ah-ber-TAH-weh"],
+["lose/to lose","KOL-hee"],
+["ticket (after fy)","NHOH-kin"]],
+"p":[
+["Where does this bus go?","bleh mighr boos AH-mahn mind"],
+["Why is the bus late?","pahm mighr boos en hwir"],
+["Does this train go to Swansea?","AH-dir tren AH-mahn mind ee ah-ber-TAH-weh"],
+["I have lost my ticket.","doo ee WEH-dee KOL-hee veh NHOH-kin"]],
+"g":["I have lost","With wedi instead of yn you talk about what has already happened: dw i'n colli, I lose; dw i wedi colli, I have lost. Yma after the noun means this: y bws yma. Aber, in Abertawe, is river mouth."]},
+
+{"w":[
+["money","AH-ryahn"],
+["buy/to buy","PREH-nee"],
+["expensive","drid"],
+["cheap","rhahd"],
+["pound","pint"],
+["bag","bahg"]],
+"f":[
+["one-way/single","IN-fordh"],
+["there is not","doys"],
+["change","NEE-weed"],
+["cost/to cost","KOS-tyoh"]],
+"p":[
+["How much is a single ticket?","vighnt AH-dee TOH-kin IN-fordh"],
+["Do you want a bag?","EH-dikh khee EE-sheh bahg"],
+["I have no change.","doys gen ee dhim NEE-weed"],
+["It costs thirty pounds.","mighn KOS-tyoh tree deg pint"]],
+"g":["Three tens","You make the tens by counting tens: dau ddeg, twenty; tri deg, thirty. Arian is money and silver. Does is the negative of mae: there is not."]},
+
+{"w":[
+["doctor","MEH-dhig"],
+["ill/sick","sahl"],
+["phone","fon"],
+["help/to help","HEL-pee"],
+["lost","ahr golh"],
+["fire","tahn"]],
+"f":[
+["can I","AHL-hah ee"],
+["you (polite, object)/your (polite)","aykh"],
+["happen/be","bod"]],
+"p":[
+["I am ill.","doo in sahl"],
+["I am lost.","doo ee ahr golh"],
+["Can I help you?","AHL-hah ee aykh HEL-pee khee"],
+["What is happening?","beth sin bod"]],
+"g":["Calling the police","In Wales ambulances, the police and road signs use both languages, because Welsh has been official since 2011. In hospital you can ask to be treated in Welsh."]},
+
+{"w":[
+["work","gwighth"],
+["teacher","AHTH-roh"],
+["work (to do it)/to work","GWAY-thyoh"],
+["office","SOOYDH-vah"],
+["start/to start","DEH-khry"],
+["write/to write","es-gree-VEH-nee"]],
+"f":[
+["work (changed)","wighth"],
+["two thirds","DAY-pahrth"],
+["its/his","ay"],
+["start (changed)","DHEH-khry"]],
+"p":[
+["Where do you work?","bleh wit tin GWAY-thyoh"],
+["Are you a teacher?","wit tin AHTH-roh"],
+["What is your work?","beth AH-dee deh wighth"],
+["Two thirds of work is starting it.","DAY-pahrth gwighth ay DHEH-khry"]],
+"g":["Jobs turned into nicknames","With so many Joneses about, villages add the job: Jones the Milk; Dai Bread, David the baker. The proverb is one of the most used."]},
+
+{"w":[
+["play/to play","KHWAH-ry"],
+["sing/to sing","KAH-nee"],
+["dance/to dance","DOWN-shoh"],
+["game/match","gem"],
+["music","ker-DHOH-ryighth"],
+["win/to win","EH-nilh"]],
+"f":[
+["rugby","RAHG-bee"],
+["can/be able","GAHL-hee"],
+["won","eh-NIL-hodh"]],
+"p":[
+["Do you play rugby?","wit tin KHWAH-ry RAHG-bee"],
+["I cannot dance!","doo ee dhim en GAHL-hee DOWN-shoh"],
+["Who is winning?","pwee sin EH-nilh"],
+["Who won?","pwee eh-NIL-hodh"]],
+"g":["Land of song","Rugby is almost a religion, and before the match the whole stadium sings the anthem in harmony. August brings the Eisteddfod, a week of poetry and singing competitions, all in Welsh."]},
+
+{"w":[
+["time","AHM-ser"],
+["hour","owr"],
+["month","mis"],
+["year","BLOOY-dhin"],
+["afternoon","PREN-hown"],
+["now","nowr"]],
+"f":[
+["that will show","ah DHEN-gis"],
+["later","KHOOY-rahkh"]],
+"p":[
+["Time will tell.","AHM-ser ah DHEN-gis"],
+["Time is a good teacher.","AHTH-roh dah yoo AHM-ser"],
+["Better late than later.","gwelh hwir nah KHOOY-rahkh"],
+["In an hour.","myoon owr"]],
+"g":["Nawr and rwan","In the south now is nawr, and in the north rwan: the same word, backwards. They also differ over milk, llaeth and llefrith, and he, e and o. This course leans south, but they understand each other."]},
+
+{"w":[
+["like/to like","HOH-fee"],
+["love (someone)/to love","KAH-ree"],
+["book","lhivr"],
+["film","film"],
+["wine","gwin"],
+["fish","PES-god"]],
+"f":[
+["this","hoon"],
+["dress","frog"]],
+"p":[
+["I like this.","doo in HOH-fee hoon"],
+["I like your dress.","doo in HOH-fee deh frog"],
+["I want to buy a Welsh book.","doo ee EE-sheh PREH-nee lhivr kem-RIGHG"],
+["I do not like the rain.","doo ee dhim en HOH-fir glow"]],
+"g":["A book in Welsh","The Bible was translated into Welsh in 1588, and that saved the language: every village had something to read. Adjectives and languages go after the noun: llyfr Cymraeg."]},
+
+{"w":[
+["sea","mor"],
+["mountain","MEH-nidh"],
+["river","AH-von"],
+["beach","trighth"],
+["stone","KAH-rreg"],
+["life","BEH-weed"]],
+"f":[
+["as/like","vel"],
+["stay/remain","AH-ros"],
+["mountains","meh-NEH-dhy"],
+["big/great","mowr"],
+["can you (polite)/can you","AHL-hookh khee"],
+["recommend/to recommend","ahr-GEH-melh"]],
+"p":[
+["Like the river to the sea is the life of man.","vel er AH-von ir mor yoo BEH-weed din"],
+["The great mountains remain.","AH-ros mighr meh-NEH-dhy mowr"],
+["Can you recommend a good beach?","AHL-hookh khee ahr-GEH-melh trighth dah"]],
+"g":["Our lives are rivers","Poets have been saying this one all over the world. The second line is by Ceiriog: you have the whole of it in “Poems”. The highest mountain is Yr Wyddfa, 1,085 metres, known in English as Snowdon."]},
+
+{"w":[
+["health","YEH-khid"],
+["wealth","KEH-voyth"],
+["treasure","TREH-sor"],
+["friend","KEH-vighlh"],
+["neighbour","keh-MEH-dog"],
+["sleep","koosg"]],
+"f":[
+["best","GOH-ry"],
+["as good","KES-tahl"],
+["with (comparing)/as","ah"],
+["horse (changed)","KHEH-fil"]],
+"p":[
+["The best wealth is health.","GOH-ry KEH-voyth YEH-khid"],
+["A good name is the best treasure.","EH-noo dah yoor TREH-sor GOH-ry"],
+["A good friend is as good as a horse.","KEH-vighlh dah KES-tahl ah KHEH-fil"]],
+"g":["Another mutation","After â, with or as, and a, and, c becomes ch, p becomes ph and t becomes th: ceffyl, â cheffyl. It is the aspirate mutation, and in everyday speech it is fading."]},
+
+{"w":[
+["hair","gwahlht"],
+["short","bir"],
+["long","hir"],
+["young","EE-vahnk"],
+["old","hen"],
+["tall","tahl"]],
+"f":[
+["with her","GAHN-dhee"],
+["hair (changed)","wahlht"],
+["curly","KER-lyog"],
+["with him","GAHN-dhoh"],
+["straight","sith"],
+["age","oyd"]],
+"p":[
+["She has long curly hair.","my GAHN-dhee wahlht hir KER-lyog"],
+["He has short straight hair.","my GAHN-dhoh wahlht bir sith"],
+["What is your age?","vighnt AH-dee deh oyd dee"]],
+"g":["With me, with you","Prepositions change with the person: gen i, with me; ganddo, with him; ganddi, with her. It happens in all the Celtic languages. Hen is one of the few adjectives that go in front: hen wlad, old land."]},
+
+{"w":[
+["country/land","GOO-lahd"],
+["song","kahn"],
+["poet","bahrdh"],
+["tongue","TAH-vod"],
+["harp","TEH-lin"],
+["freedom","RHEH-dhid"]],
+"f":[
+["faithful/true","PLAY-dyol"],
+["I am (in books)","wiv"],
+["poets","bayrdh"],
+["singers","khahn-TOH-ryon"],
+["land (changed)","OO-lahd"],
+["fathers (after fy)","NHAH-dy"]],
+"p":[
+["Land! Land! I am true to my land.","GOO-lahd GOO-lahd PLAY-dyol wiv im GOO-lahd"],
+["Land of poets and singers.","GOO-lahd bayrdh ah khahn-TOH-ryon"],
+["The old land of my fathers is.","my hen OO-lahd veh NHAH-dy"]],
+"g":["The anthem","A weaver from Pontypridd and his son wrote it in 1856. The Bretons and the Cornish copied theirs from it: the same tune with other words. You have it in “Poems”."]},
+
+{"w":[
+["holidays","GOOY-lyy"],
+["summer","hahv"],
+["winter","GAH-yahv"],
+["spring","GWAH-nwin"],
+["autumn","HEH-drev"],
+["Christmas","nah-DOH-lig"]],
+"f":[
+["look forward","EH-drikh EM-lighn"],
+["to/towards","aht"],
+["when","prid"],
+["birthday (changed)","ben blwidh"],
+["on holiday","ahr OOY-lyy"]],
+"p":[
+["I am looking forward to the summer.","doo in EH-drikh EM-lighn aht er hahv"],
+["When is your birthday?","prid my deh ben blwidh"],
+["Where are you going on holiday?","bleh wit tin mind ahr OOY-lyy"]],
+"g":["Looking forward","Edrych ymlaen at is exactly look forward to. At New Year the Mari Lwyd comes out, a mare's skull with ribbons that goes from door to door challenging people to a contest of verses."]},
+
+{"w":[
+["pub/tavern","TAH-vahrn"],
+["lunch","KEE-nyoh"],
+["breakfast","BREH-kwahst"],
+["soup","kowl"],
+["bill","bil"],
+["tasty/delicious","BLAH-sis"]],
+"f":[
+["may we have","gown nee"],
+["pub (changed)","DAH-vahrn"]],
+"p":[
+["I am going to the pub tonight.","doo in mind ir DAH-vahrn HEH-noh"],
+["May we have the bill, please?","gown nir bil plis"],
+["What is the soup of the day?","beth AH-dee kowl eh didh"]],
+"g":["The language of heaven","The Welsh jokingly call it yr hen iaith, the old language, or iaith y nefoedd, the language of heaven: the one they speak up there. That way you won't have to switch."]},
+
+{"w":[
+["love","KAH-ryahd"],
+["husband","goor"],
+["wife","GOO-righg"],
+["children","plahnt"],
+["kiss","KEE-sahn"],
+["marry/to marry/get married","PRYOH-dee"]],
+"f":[
+["wife (after fy)","NGOO-righg"],
+["married","bryod"],
+["is there","oys"],
+["with you","gen tee"],
+["children (changed)","blahnt"]],
+"p":[
+["This is my wife.","DAH-mah veh NGOO-righg"],
+["This is her husband.","DAH-mah ay goor"],
+["Are you married?","wit tin bryod"],
+["Do you have children?","oys gen tee blahnt"]],
+"g":["Saint Dwynwen","The Welsh day for lovers is 25 January, Saint Dwynwen's. Young men used to give hand-carved wooden spoons, lovespoons, with hearts, keys and chains."]},
+
+{"w":[
+["unity","IN-dod"],
+["strength","nerth"],
+["castle","KAHS-telh"],
+["bridge","pont"],
+["land/ground","tir"],
+["star","SEH-ren"]],
+"f":[
+["everybody","powb"],
+["house (changed)","dee"],
+["may it be","BEH-dhed"],
+["last (changed)","BAH-rry"]],
+"p":[
+["In unity there is strength.","myoon IN-dod my nerth"],
+["Everybody's castle, their house.","KAHS-telh powb ay dee"],
+["Oh, may the old language last.","oh BEH-dhed ir hen yighth BAH-rry"]],
+"g":["You have reached the end","Cymru am byth means “Wales for ever”, and Cymru, “the fellow countrymen”. Wales, on the other hand, is what the Saxons called them: foreigners. The last line closes the anthem. Hwyl!"]}],
+
+"poemas":{"titulo":"Poems","texto":"The anthem of Wales and two poems by Ceiriog, the best-loved poet of 19th-century Wales. Tap a line to see what it says.",
+"poemas":[
+{"d":"1856",
+"c":"The national anthem. The words are by Evan James, a weaver, and the music by his son James. Here are the first verse and the chorus.",
+"v":[
+["The old land of my fathers is dear to me,","my hen OO-lahd veh NHAH-dy en AH-nwil ee mee",[["old","hen"],["land","OO-lahd"],["fathers","NHAH-dy"],["dear","AH-nwil"]]],
+["land of poets and singers, people of renown;","GOO-lahd bayrdh ah khahn-TOH-ryon eh-NWOH-gyon oh vree",[["poets","bayrdh"],["singers","khahn-TOH-ryon"],["famous people","eh-NWOH-gyon"]]],
+["its brave warriors, patriots so fine,","ay GOO-rol reh-VEH-lwir goo-lahd-GAH-rwir trah mahd",[["warriors","reh-VEH-lwir"],["patriots","goo-lahd-GAH-rwir"]]],
+["for freedom they lost their blood.","tros REH-dhid gol-HAH-sahnt ay gwighd",[["freedom","REH-dhid"],["they lost","gol-HAH-sahnt"],["blood","gwighd"]]],
+["Land! Land! I am true to my land.","GOO-lahd GOO-lahd PLAY-dyol wiv im GOO-lahd",[["land","GOO-lahd"],["true","PLAY-dyol"]]],
+["While the sea is a wall to the pure beloved country,","trah mor en vir ir bir hof by",[["sea","mor"],["wall","vir"],["beloved","hof"]]],
+["oh, may the old language last.","oh BEH-dhed ir hen yighth BAH-rry",[["language","yighth"],["last","BAH-rry"]]]],
+"q":[
+["Whose land is it?","My fathers'","The king's","Nobody's"],
+["What did they give their blood for?","Freedom","Gold","The sea"],
+["What has to last?","The language","The war","The winter"]]},
+
+{"d":"Alun Mabon, 1862",
+"c":"The end of a long poem about a shepherd. The mountains stay and people pass on, but the language and the songs live.",
+"v":[
+["The great mountains remain,","AH-ros mighr meh-NEH-dhy mowr",[["remain","AH-ros"],["mountains","meh-NEH-dhy"],["great","mowr"]]],
+["the wind roars over them;","RHEE-oh TROS-tint my eh gwint",[["roar","RHEE-oh"],["wind","gwint"]]],
+["still heard at break of dawn","KLEE-weer EH-toh GEH-dahr wowr",[["is heard","KLEE-weer"],["still","EH-toh"],["dawn","wowr"]]],
+["is the song of shepherds, as before.","gahn bee-GAY-lyighd MEH-gis kint",[["song","gahn"],["shepherds","bee-GAY-lyighd"]]],
+["Still the daisy grows","EH-toh TEH-vahr LHEH-gahd didh",[["grows","TEH-vah"],["daisy, “day's eye”","LHEH-gahd didh"]]],
+["around the foot of rock and hill;","OH-gilkh trighd eh grighg ahr brin",[["feet","trighd"],["rock","grighg"],["hill","brin"]]],
+["but there are new shepherds","ond bee-GAY-lyighd NEH-weedh sidh",[["but","ond"],["new","NEH-weedh"]]],
+["on these old mountains.","ahr er hen veh-NEH-dhoydh hin",[["old","hen"],["mountains","veh-NEH-dhoydh"]]]],
+"q":[
+["What remains?","The mountains","The shepherds","The winter"],
+["Who are new?","The shepherds","The rocks","The winds"],
+["Which flower grows?","The daisy","The rose","The daffodil"]]},
+
+{"d":"Alun Mabon, 1862",
+"c":"The last lines of the same poem, the most quoted. The shepherd has died, and the language has not.",
+"v":[
+["Upon the customs of old Wales","ahr ahr-VEH-ryon KEM-ree gint",[["customs","ahr-VEH-ryon"],["Wales","KEM-ree"]]],
+["change came, turn after turn;","NEE-weed dhighth oh rod ee rod",[["change","NEE-weed"],["came","dhighth"],["wheel, turn","rod"]]],
+["one generation has gone","my keh-NEH-dlighth WEH-dee mind",[["generation","keh-NEH-dlighth"],["has gone","WEH-dee mind"]]],
+["and one generation has come.","ah kheh-NEH-dlighth WEH-dee dod",[["has come","WEH-dee dod"]]],
+["After a long and stormy life","WEH-dee oys deh-MES-tlog hir",[["life, age","oys"],["stormy","deh-MES-tlog"],["long","hir"]]],
+["Alun Mabon is no more;","AH-lin MAH-bon mwee nid yoo",[["more, any longer","mwee"],["is not","nid yoo"]]],
+["but the old language is in the land","ond mighr HEH-nyighth en eh tir",[["old language","HEH-nyighth"],["land","tir"]]],
+["and the old tunes are alive.","ahr ah-LAH-won hen en vyoo",[["tunes","ah-LAH-won"],["alive","vyoo"]]]],
+"q":[
+["Who is no more?","Alun Mabon","The language","The rain"],
+["What is still alive?","The language and the tunes","The castles","The sheep"]]}]},
+
+"info":{
+"familia": [
+"Indo-European",
+"Celtic",
+"Insular Celtic",
+"Brythonic"
+],
+"hablantes": "About 540,000 in Wales",
+"detalle": "That is the 2021 census figure, a little under one in five inhabitants. It is the Celtic language with the most daily speakers. A few thousand people also speak it in Chubut, in Patagonia, where 150 Welsh settlers arrived in 1865.",
+"historia": [
+"It comes from Brythonic, the Celtic language spoken in almost all of Great Britain before the Anglo-Saxons. Its sisters are Breton and Cornish. The oldest poems, those of Aneirin and Taliesin, are attributed to the 6th century.",
+"In 1536 English law shut it out of the courts and public office. William Morgan's Bible of 1588 saved it as a written language. In the 19th century, children who spoke it at school had a piece of wood hung round their necks, the Welsh Not.",
+"In 1962 the protests of Cymdeithas yr Iaith began. It has had its own television channel, S4C, since 1982, and has been an official language since 2011. The Welsh Government wants to reach a million speakers by 2050."
+],
+"fuentes": [
+[
+"Wikipedia: Welsh language",
+"https://en.wikipedia.org/wiki/Welsh_language"
+],
+[
+"Wikipedia: Hen Wlad Fy Nhadau",
+"https://en.wikipedia.org/wiki/Hen_Wlad_Fy_Nhadau"
+]
+]
+},
+
+"arte":"A Welsh castle with its towers by the sea and the mountains of Eryri behind. In front, sheep in a meadow and daffodils",
+
+"creditos":"# Sources of the Welsh course\n\nVariety: colloquial Welsh, leaning towards the south (nawr, llaeth), with “dw i” and “ydy”.\n\nSentences: none of them is made up.\n\n- Mozilla's [Common Voice](https://github.com/common-voice/common-voice/tree/main/server/data/cy): sentences given to the public domain (CC0).\n- [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). We cannot tell whether all its authors are native speakers.\n- The [Wikivoyage](https://en.wikivoyage.org/wiki/Welsh_phrasebook) phrasebook, CC BY-SA.\n- Proverbs from Wikiquote, [in English](https://en.wikiquote.org/wiki/Welsh_proverbs) and [in Welsh](https://cy.wikiquote.org/wiki/Diarhebion_Cymraeg), CC BY-SA.\n- Lines from the course's poems.\n\nWords: chosen from memory. They have not been checked one by one against a dictionary; many of them also appear in the sentences.\n\nPoems, in the public domain: Evan James (1809-1878), read in [Wikipedia](https://en.wikipedia.org/wiki/Hen_Wlad_Fy_Nhadau), and Ceiriog (1832-1887), in the [Welsh Wikisource](https://cy.wikisource.org/wiki/Gwaith_Ceiriog/Alun_Mabon_(26)).\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them. The pronunciation is approximate: ll is written lh, and dd is written dh.\n\nFlag: our own drawing of the red dragon on white and green. It is not the official drawing. Cover and border: drawn for the app.\n\n## Helô!\n- Bore da! — Good morning! ([Tatoeba 6443789](https://tatoeba.org/en/sentences/show/6443789), Ricardo14)\n- Nos da! — Good night! ([Tatoeba 8657505](https://tatoeba.org/en/sentences/show/8657505), loch_nessie)\n- Diolch! — Thank you! ([Tatoeba 6443808](https://tatoeba.org/en/sentences/show/6443808), Ricardo14)\n- Iechyd da! — Cheers! (Common Voice)\n\n## Sut wyt ti?\n- Sut wyt ti? — How are you? ([Tatoeba 1545733](https://tatoeba.org/en/sentences/show/1545733), anonymous)\n- Sut ydych chi? — How are you? (polite) (Wikivoyage)\n- Wyt ti'n iawn? — Are you all right? (Common Voice)\n- Dw i wedi blino. — I am tired. ([Tatoeba 8118100](https://tatoeba.org/en/sentences/show/8118100), SteCymru14)\n\n## Beth ydy dy enw di?\n- Beth ydy dy enw di? — What is your name? ([Tatoeba 11572579](https://tatoeba.org/en/sentences/show/11572579), deniko)\n- Siôn ydy fy enw i. — My name is Siôn. (Common Voice)\n- Siôn ydw i. — I am Siôn. (Common Voice)\n\n## Siarad Cymraeg\n- Wyt ti'n siarad Cymraeg? — Do you speak Welsh? ([Tatoeba 8115269](https://tatoeba.org/en/sentences/show/8115269), SteCymru14)\n- Dw i'n dysgu Cymraeg. — I am learning Welsh. (Common Voice)\n- Dw i ddim yn deall. — I do not understand. ([Tatoeba 4424253](https://tatoeba.org/en/sentences/show/4424253), Balamax)\n- Dw i'n siarad ychydig bach. — I speak a tiny little bit. (Common Voice)\n- Pwy sy'n siarad? — Who is speaking? (Common Voice)\n\n## Ble wyt ti'n byw?\n- Ble wyt ti'n byw? — Where do you live? ([Tatoeba 11556956](https://tatoeba.org/en/sentences/show/11556956), deniko)\n- Dw i'n byw yng Nghymru. — I live in Wales. (Common Voice)\n- Dw i'n dod o Iwerddon. — I come from Ireland. (Common Voice)\n\n## Y teulu\n- Dyma fy mab. — This is my son. (Common Voice)\n- Dyma fy merch. — This is my daughter. (Common Voice)\n- Mae gen i frawd a chwaer. — I have a brother and a sister. (Common Voice)\n\n## Y tŷ\n- Caea'r drws, plîs. — Close the door, please. (Common Voice)\n- Dw i'n mynd i'r gwely. — I am going to bed. (Common Voice)\n- Dw i'n rhentu tŷ. — I am renting a house. (Common Voice)\n\n## Bwyd\n- Dw i eisiau bwyd. — I want food. (Common Voice)\n- Dw i'n llwgu. — I am starving. (Common Voice)\n- Brenin y bwyd yw bara. — The king of food is bread. (proverb)\n\n## Te neu goffi?\n- Ydych chi eisiau te neu goffi? — Do you want tea or coffee? (Common Voice)\n- Peint o laeth, plîs. — A pint of milk, please. (Common Voice)\n- Wyt ti eisiau paned o de? — Do you want a cup of tea? (Common Voice)\n\n## Un, dau, tri\n- Dau docyn, os gwelwch yn dda. — Two tickets, please. (Common Voice)\n- Mewn pum munud. — In five minutes. (Common Voice)\n- Mae gen i gath. — I have a cat. (Common Voice)\n\n## Faint o'r gloch?\n- Faint o'r gloch ydy hi? — What time is it? (Common Voice)\n- Bydd hi yma tua naw. — She will be here about nine. (Common Voice)\n- Pump, tri, wyth, un, saith, dau. — Five, three, eight, one, seven, two. (Common Voice)\n\n## Y tywydd\n- Mae hi'n braf. — It is fine. (Common Voice)\n- Mae hi'n oer. — It is cold. (Common Voice)\n- Mae hi'n bwrw glaw. — It is raining. ([Tatoeba 1547432](https://tatoeba.org/en/sentences/show/1547432), anonymous)\n- Mae hi'n bwrw eira. — It is snowing. (Common Voice)\n\n## Heddiw a fory\n- Pa ddiwrnod ydy hi heddiw? — What day is it today? (Common Voice)\n- Ai dydd Mawrth fydd hi fory? — Is it Tuesday tomorrow? (Common Voice)\n- Wyt ti'n mynd allan heno? — Are you going out tonight? (Common Voice)\n\n## Lliwiau\n- Beth ydy dy hoff liw? — What is your favourite colour? (Common Voice)\n- Coch ydy fy hoff liw. — Red is my favourite colour. (Common Voice)\n- Nid aur yw popeth melyn. — Not everything yellow is gold. (proverb)\n\n## Y corff\n- Mae gen i gur pen. — I have a headache. (Common Voice)\n- Mae gen i boen yma. — I have a pain here. (Common Voice)\n- Cenedl heb iaith, cenedl heb galon. — A nation without a language, a nation without a heart. (Common Voice)\n\n## Anifeiliaid\n- Dw i'n ofni cŵn. — I am afraid of dogs. (Common Voice)\n- Gwell ci da na dyn drwg. — Better a good dog than a bad man. (proverb)\n- Mae gen i gath. — I have a cat. (Common Voice)\n\n## Yn y dref\n- Ble mae'r ysbyty? — Where is the hospital? ([Tatoeba 6889979](https://tatoeba.org/en/sentences/show/6889979), Sisial)\n- Ble mae'r orsaf? — Where is the station? (Common Voice)\n- Trowch i'r chwith. — Turn left. (Common Voice)\n- Trowch i'r dde. — Turn right. (Common Voice)\n\n## Teithio\n- Ble mae'r bws yma'n mynd? — Where does this bus go? (Common Voice)\n- Pam mae'r bws yn hwyr? — Why is the bus late? (Common Voice)\n- Ydy'r trên yma'n mynd i Abertawe? — Does this train go to Swansea? (Common Voice)\n- Dw i wedi colli fy nhocyn. — I have lost my ticket. (Common Voice)\n\n## Siopa\n- Faint ydy tocyn unffordd? — How much is a single ticket? (Common Voice)\n- Ydych chi eisiau bag? — Do you want a bag? (Common Voice)\n- Does gen i ddim newid. — I have no change. (Common Voice)\n- Mae'n costio tri deg punt. — It costs thirty pounds. (Common Voice)\n\n## Help!\n- Dw i'n sâl. — I am ill. (Common Voice)\n- Dw i ar goll. — I am lost. ([Tatoeba 6889988](https://tatoeba.org/en/sentences/show/6889988), Sisial)\n- Alla i eich helpu chi? — Can I help you? (Common Voice)\n- Beth sy'n bod? — What is happening? (Common Voice)\n\n## Gwaith\n- Ble wyt ti'n gweithio? — Where do you work? (Common Voice)\n- Wyt ti'n athro? — Are you a teacher? (Common Voice)\n- Beth ydy dy waith? — What is your work? (Common Voice)\n- Deuparth gwaith ei ddechrau. — Two thirds of work is starting it. (Common Voice)\n\n## Chwarae\n- Wyt ti'n chwarae rygbi? — Do you play rugby? (Common Voice)\n- Dw i ddim yn gallu dawnsio! — I cannot dance! (Common Voice)\n- Pwy sy'n ennill? — Who is winning? (Common Voice)\n- Pwy enillodd? — Who won? (Common Voice)\n\n## Amser\n- Amser a ddengys. — Time will tell. (Common Voice)\n- Athro da yw amser. — Time is a good teacher. (proverb)\n- Gwell hwyr na hwyrach. — Better late than later. (Common Voice)\n- Mewn awr. — In an hour. (Common Voice)\n\n## Dw i'n hoffi\n- Dw i'n hoffi hwn. — I like this. ([Tatoeba 6889951](https://tatoeba.org/en/sentences/show/6889951), Sisial)\n- Dw i'n hoffi dy ffrog. — I like your dress. (Common Voice)\n- Dw i eisiau prynu llyfr Cymraeg. — I want to buy a Welsh book. (Common Voice)\n- Dw i ddim yn hoffi'r glaw. — I do not like the rain. (Common Voice)\n\n## Môr a mynydd\n- Fel yr afon i'r môr yw bywyd dyn. — Like the river to the sea is the life of man. (proverb)\n- Aros mae'r mynyddau mawr. — The great mountains remain. (line from the poems)\n- Allwch chi argymell traeth da? — Can you recommend a good beach? (Common Voice)\n\n## Diarhebion\n- Gorau cyfoeth, iechyd. — The best wealth is health. (proverb)\n- Enw da yw'r trysor gorau. — A good name is the best treasure. (proverb)\n- Cyfaill da cystal â cheffyl. — A good friend is as good as a horse. (proverb)\n\n## Sut un ydy hi?\n- Mae ganddi wallt hir cyrliog. — She has long curly hair. (Common Voice)\n- Mae ganddo wallt byr syth. — He has short straight hair. (Common Voice)\n- Faint ydy dy oed di? — What is your age? ([Tatoeba 7769290](https://tatoeba.org/en/sentences/show/7769290), SteCymru14)\n\n## Gwlad y gân\n- Gwlad! Gwlad! Pleidiol wyf i'm gwlad. — Land! Land! I am true to my land. (line from the poems)\n- Gwlad beirdd a chantorion. — Land of poets and singers. (line from the poems. Original: «Gwlad beirdd a chantorion, enwogion o fri;»)\n- Mae hen wlad fy nhadau. — The old land of my fathers is. (line from the poems. Original: «Mae hen wlad fy nhadau yn annwyl i mi,»)\n\n## Gwyliau\n- Dw i'n edrych ymlaen at yr haf. — I am looking forward to the summer. (Common Voice)\n- Pryd mae dy ben-blwydd? — When is your birthday? (Common Voice)\n- Ble wyt ti'n mynd ar wyliau? — Where are you going on holiday? (Common Voice)\n\n## Y dafarn\n- Dw i'n mynd i'r dafarn heno. — I am going to the pub tonight. (Common Voice)\n- Gawn ni'r bil, plîs? — May we have the bill, please? (Common Voice)\n- Beth ydy cawl y dydd? — What is the soup of the day? (Common Voice)\n\n## Cariad\n- Dyma fy ngwraig. — This is my wife. (Common Voice)\n- Dyma ei gŵr. — This is her husband. (Common Voice)\n- Wyt ti'n briod? — Are you married? (Common Voice)\n- Oes gen ti blant? — Do you have children? (Common Voice)\n\n## Cymru am byth\n- Mewn undod mae nerth. — In unity there is strength. (Common Voice)\n- Castell pawb, ei dŷ. — Everybody's castle, their house. (proverb)\n- O bydded i'r hen iaith barhau. — Oh, may the old language last. (line from the poems)\n"}

@@ -1,0 +1,607 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, preguntar, hablar de tu familia y de tu casa, contar, comprar en el bazar y decir qué tiempo hace.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","Por el camino de Kashgar","Días, ropa, música, viajes y salud, ir y venir, y decir qué te hace falta.",[22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["ياخشىمۇسىز","yaxshimusiz","hola","","Palabra por palabra, «¿está usted bien?».","yajshimusiz"],
+["رەھمەت","rehmet","gracias","","","rèhmèt"],
+["ھەئە","he'e","sí","","","hèè"],
+["ياق","yaq","no","","Para contestar. Dentro de la frase el no va pegado al verbo.","yak"],
+["خوش","xosh","adiós/bien","","También sirve para decir «de acuerdo».","josh"],
+["كەچۈرۈڭ","kechürüng","perdone","","","kèchürüng"]],
+"f":[
+["كۆپ","köp","mucho/muchas","","","köp"],
+["كەلدىڭىز","keldingiz","ha venido usted","","","kèldinguiz"],
+["قىلالايمەن","qilalaymen","puedo hacerlo","","","kilalaymèn"]],
+"p":[
+["كۆپ رەھمەت!","köp rehmet!","¡Muchas gracias!",[],"köp rèhmèt"],
+["خوش كەلدىڭىز!","xosh keldingiz!","Bienvenido (bien ha venido usted)",[],"josh kèldinguiz"],
+["ھەئە، قىلالايمەن.","he'e, qilalaymen.","Sí, puedo hacerlo",[],"hèè kilalaymèn"]],
+"g":["Cómo están las lecciones","El uigur lo hablan más de diez millones de personas, casi todas en Xinjiang, que muchas de ellas llaman Turquestán Oriental. Es una lengua túrquica, pariente del turco y sobre todo del uzbeko. Se escribe de derecha a izquierda con un alfabeto que viene del árabe, pero que, al contrario que el árabe, pone todas las vocales. Debajo tienes las mismas letras en latino uigur y, en «Se lee», cómo suena: j es la de «jamón»; sh, la del inglés; dy, la j de «John»; gh, una g muy suave, de garganta; è es abierta, y ö y ü, como en alemán.",[]]},
+
+{"n":"Preguntas",
+"w":[
+["كىم","kim","quién","","","kim"],
+["نېمە","nëme","qué","","","nemè"],
+["قەيەردە","qeyerde","dónde","","","kèyèrdè"],
+["قاچان","qachan","cuándo","","","kachan"],
+["نېمىشقا","nëmishqa","por qué","","","nemishka"],
+["قانداق","qandaq","cómo","","","kandak"]],
+"f":[
+["ئۈستەل","üstel","mesa","","","üstèl"],
+["بۇ","bu","esto/este","","","bu"],
+["ئۈچۈن","üchün","para","","","üchün"],
+["ئەھۋالىڭىز","ehwalingiz","su estado (de usted)","","","èhwalinguiz"]],
+"p":[
+["ئۈستەل قەيەردە؟","üstel qeyerde?","¿Dónde está la mesa?",[],"üstèl kèyèrdè"],
+["بۇ نېمە ئۈچۈن؟","bu nëme üchün?","¿Para qué es esto?",[],"bu nemè üchün"],
+["قانداق ئەھۋالىڭىز?","qandaq ehwalingiz?","¿Cómo está usted? (¿Cómo es su estado?)",[],"kandak èhwalinguiz"]],
+"g":["Sin verbo ser","«La mesa, dónde»: para decir es o está no hace falta ningún verbo. Las palabras de pregunta van en el sitio de la respuesta, no al principio: بۇ نېمە ئۈچۈن (bu nëme üchün), «esto qué para». El signo de interrogación mira al revés: ؟.",[0,1]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["مەن","men","yo","","","mèn"],
+["سەن","sen","tú","","Con confianza. Con respeto, سىز (siz).","sèn"],
+["ئۇ","u","él/ella/ese","","Sin diferencia entre él y ella.","u"],
+["بىز","biz","nosotros/nosotras","","","biz"],
+["سىلەر","siler","vosotros/vosotras","","","silèr"],
+["ئۇلار","ular","ellos/ellas","","","ular"]],
+"f":[
+["ئەمەستىم","emestim","yo no era","","","èmèstim"],
+["سەنچۇ","senchu","y tú","","","sènchu"]],
+"p":[
+["مەن كىم؟","men kim?","¿Quién soy yo?",[],"mèn kim"],
+["بىز كىم؟","biz kim?","¿Quiénes somos nosotros?",[],"biz kim"],
+["ئۇ مەن ئەمەستىم.","u men emestim.","Ese no era yo",[],"u mèn èmèstim"],
+["سەنچۇ؟ قانداق سەن؟","senchu? qandaq sen?","Y tú, ¿cómo estás tú?",[],"sènchu kandak sèn"]],
+"g":["Ni él ni ella","El uigur, como el turco y el persa, no tiene masculino ni femenino: ئۇ (u) es él, ella, ese o eso. Tampoco hay artículos.",[2]]},
+
+{"n":"Cómo te sientes",
+"w":[
+["ياخشى","yaxshi","bueno/bien","","","yajshi"],
+["يامان","yaman","malo/mal","","","yaman"],
+["خۇشال","xushal","contento","","","jushal"],
+["ھارغىن","harghin","cansado","","","harghin"],
+["ئاچ","ach","hambriento/abre","","","ach"],
+["كېسەل","kësel","enfermo","","","kesèl"]],
+"f":[
+["ناھايىتى","nahayiti","muy","","","nahayiti"],
+["خۇشالمۇ","xushalmu","¿contento?","","","jushalmu"]],
+"p":[
+["سەن ياخشى.","sen yaxshi.","Tú eres bueno",[],"sèn yajshi"],
+["مەن ياخشى. سەنچۇ؟","men yaxshi. senchu?","Yo, bien. ¿Y tú?",[],"mèn yajshi sènchu"],
+["سەن خۇشالمۇ؟","sen xushalmu?","¿Estás contento?",[],"sèn jushalmu"],
+["مەن كېسەل.","men kësel.","Yo estoy enfermo",[],"mèn kesèl"],
+["ناھايىتى ياخشى.","nahayiti yaxshi.","Muy bien",[],"nahayiti yajshi"]],
+"g":["Preguntar sí o no","Para preguntar algo que se contesta con sí o no se añade -mu al final: خۇشال (xushal), contento; خۇشالمۇ (xushalmu), ¿contento? De ahí sale también el saludo: ياخشىمۇسىز (yaxshimusiz), «¿bien está usted?».",[2]]},
+
+{"n":"Nombre y lengua",
+"w":[
+["ئىسىم","isim","nombre","","","isim"],
+["تىل","til","lengua/idioma","","","til"],
+["ئۇيغۇر","uyghur","uigur","","","uyghur"],
+["ئۇيغۇرچە","uyghurche","en uigur","","","uyghurchè"],
+["دوست","dost","amigo","","","dost"],
+["سۆز","söz","palabra","","","söz"]],
+"f":[
+["ئىسمىڭىز","ismingiz","su nombre (de usted)","","","isminguiz"],
+["سۆزلەيمەن","sözleymen","hablo","","","sözlèymèn"],
+["سۆزلەيدۇ","sözleydu","habla","","","sözlèydu"]],
+"p":[
+["ئىسمىڭىز نېمە؟","ismingiz nëme?","¿Cuál es su nombre?",[],"isminguiz nemè"],
+["مەن ئۇيغۇر","men uyghur","Yo soy uigur",[],"mèn uyghur"],
+["مەن ئۇيغۇرچە سۆزلەيمەن.","men uyghurche sözleymen.","Yo hablo en uigur",[],"mèn uyghurchè sözlèymèn"],
+["بىز دوست.","biz dost.","Nosotros somos amigos",[],"biz dost"],
+["ئۇ ئۇيغۇرچە ياخشى سۆزلەيدۇ.","u uyghurche yaxshi sözleydu.","Él habla bien en uigur",[],"u uyghurchè yajshi sözlèydu"]],
+"g":["Pegar trocitos","El uigur construye las palabras pegando piezas al final. ئۇيغۇر (uyghur), uigur, más -che, da ئۇيغۇرچە (uyghurche), en uigur. سۆز (söz), palabra, más -le-, da hablar: سۆزلەيمەن (sözleymen), hablo; سۆزلەيدۇ (sözleydu), habla. La persona va siempre la última.",[2,4]]},
+
+{"n":"La familia",
+"w":[
+["دادا","dada","padre","","","dada"],
+["ئانا","ana","madre","","También ئاپا (apa).","ana"],
+["ئاكا","aka","hermano mayor","","El pequeño es ئۇكا (uka).","aka"],
+["ئاچا","acha","hermana mayor","","La pequeña es سىڭىل (singil).","acha"],
+["ئوغۇل","oghul","hijo/chico","","","oghul"],
+["قىز","qiz","hija/chica","","","kiz"]],
+"f":[
+["بىر","bir","uno/un","","","bir"],
+["دادام","dadam","mi padre","","","dadam"],
+["كېلىۋاتىدۇ","këliwatidu","está viniendo","","","keliwatidu"],
+["ئاتا-ئانا","ata-ana","padre y madre","","","ata-ana"]],
+"p":[
+["دادا قەيەردە؟","dada qeyerde?","¿Dónde está el padre?",[],"dada kèyèrdè"],
+["مەن بىر قىز.","men bir qiz.","Yo soy una chica",[],"mèn bir kiz"],
+["دادام كېلىۋاتىدۇ.","dadam këliwatidu.","Mi padre está viniendo",[],"dadam keliwatidu"],
+["بىز ئاتا-ئانا.","biz ata-ana.","Nosotros somos padre y madre",[],"biz ata-ana"]],
+"g":["Mi, tu, su","El dueño se pega al final: دادا (dada), padre; دادام (dadam), mi padre; داداڭ (dadang), tu padre; دادىسى (dadisi), su padre. La edad importa: no hay una palabra para hermano sin decir si es mayor o menor que tú.",[2]]},
+
+{"n":"La gente",
+"w":[
+["ئادەم","adem","persona/hombre","","Es la misma palabra que Adán.","adèm"],
+["ئايال","ayal","mujer","","","ayal"],
+["ئەر","er","hombre/marido","","","èr"],
+["بالا","bala","niño","","","bala"],
+["ئوقۇتقۇچى","oqutquchi","profesor","","","okutkuchi"],
+["ئوقۇغۇچى","oqughuchi","estudiante","","","okughuchi"]],
+"f":[
+["ئوقۇۋاتىدۇ","oquwatidu","está leyendo","","","okuwatidu"]],
+"p":[
+["ئۇ ئوقۇتقۇچى.","u oqutquchi.","Él es profesor",[],"u okutkuchi"],
+["مەن ئوقۇغۇچى.","men oqughuchi.","Yo soy estudiante",[],"mèn okughuchi"],
+["ئۇ ئادەم كىم؟","u adem kim?","¿Quién es ese hombre?",[],"u adèm kim"],
+["ئايال ئوقۇۋاتىدۇ.","ayal oquwatidu.","La mujer está leyendo",[],"ayal okuwatidu"],
+["ئۇ ئوغۇل بالا كىم؟","u oghul bala kim?","¿Quién es ese niño?",[],"u oghul bala kim"]],
+"g":["Leer y enseñar","ئوقۇ- (oqu-) es leer o estudiar. Con -ghuchi, «el que hace», sale ئوقۇغۇچى (oqughuchi), estudiante. Y con una -t- en medio, «hacer que», ئوقۇتقۇچى (oqutquchi), el que hace leer: el profesor.",[0,1,3]]},
+
+{"n":"Comer",
+"w":[
+["نان","nan","pan","","El pan plano y redondo del horno de barro. Viene del persa, como el naan de la India.","nan"],
+["گۆش","gösh","carne","","","gösh"],
+["پولو","polo","pilaf","","Arroz con zanahoria y cordero, el plato de las fiestas.","polo"],
+["ئالما","alma","manzana","","","alma"],
+["ئۈزۈم","üzüm","uva","","Las de Turpán son famosas.","üzüm"],
+["تۇخۇم","tuxum","huevo","","","tujum"]],
+"f":[
+["يەۋاتىمەن","yewatimen","estoy comiendo","","","yèwatimèn"],
+["يېمەيمەن","yëmeymen","no como","","","yemèymèn"],
+["قانچە","qanche","cuántas/cuánto","","","kanchè"]],
+"p":[
+["مەن نان يەۋاتىمەن.","men nan yewatimen.","Yo estoy comiendo pan",[],"mèn nan yèwatimèn"],
+["مەن گۆش يېمەيمەن.","men gösh yëmeymen.","Yo no como carne",[],"mèn gösh yemèymèn"],
+["قانچە ئالما؟","qanche alma?","¿Cuántas manzanas?",[],"kanchè alma"]],
+"g":["El verbo, al final","El orden es quien, qué, verbo: مەن نان يەۋاتىمەن (men nan yewatimen), «yo pan estoy comiendo». Para decir que no, se mete -me- o -may- antes de la persona: يېمەيمەن (yëmeymen), no como.",[0,1]]},
+
+{"n":"Beber",
+"w":[
+["سۇ","su","agua","","","su"],
+["چاي","chay","té","","","chay"],
+["سۈت","süt","leche","","","süt"],
+["قەھۋە","qehwe","café","","","kèhwè"],
+["پىۋا","piwa","cerveza","","","piwa"],
+["تۇز","tuz","sal","","","tuz"]],
+"f":[
+["ئىچ","ich","bebe","","","ich"],
+["ئىچىمەن","ichimen","bebo","","","ichimèn"],
+["ئىچەيلى","icheyli","bebamos","","","ichèyli"]],
+"p":[
+["چاي ئىچ.","chay ich.","Bebe té",[],"chay ich"],
+["سۇ ئىچىمەن.","su ichimen.","Bebo agua",[],"su ichimèn"],
+["چاي ئىچەيلى.","chay icheyli.","Bebamos té",[],"chay ichèyli"],
+["بۇ تۇز.","bu tuz.","Esto es sal",[],"bu tuz"]],
+"g":["Bebe, bebo, bebamos","La raíz sola es una orden: ئىچ (ich), bebe. Con -imen, yo: ئىچىمەن (ichimen), bebo. Con -eyli, «hagámoslo»: ئىچەيلى (icheyli), bebamos. En una casa uigur, lo primero que te ponen es té.",[0,1,2]]},
+
+{"n":"La casa",
+"w":[
+["ئۆي","öy","casa/habitación","","","öy"],
+["ئىشىك","ishik","puerta","","","ishik"],
+["دېرىزە","dërize","ventana","","","derizè"],
+["ئورۇندۇق","orunduq","silla","","","orunduk"],
+["كارىۋات","kariwat","cama","","","kariwat"],
+["گىلەم","gilem","alfombra","","Las de Hotan se tejen a mano desde hace siglos.","guilèm"]],
+"f":[
+["ئۆيدە","öyde","en casa","","","öydè"],
+["كارىۋاتتا","kariwatta","en la cama","","","kariwatta"],
+["تاقاق","taqaq","cerrada/cerrado","","","takak"]],
+"p":[
+["مەن ئۆيدە.","men öyde.","Yo estoy en casa",[],"mèn öydè"],
+["مەن كارىۋاتتا.","men kariwatta.","Yo estoy en la cama",[],"mèn kariwatta"],
+["دېرىزە تاقاق.","dërize taqaq.","La ventana está cerrada",[],"derizè takak"]],
+"g":["En","«En» se pega detrás: -de o -da y, tras consonante sorda, -te o -ta. ئۆي (öy), casa; ئۆيدە (öyde), en casa; كارىۋات (kariwat), cama; كارىۋاتتا (kariwatta), en la cama. La vocal imita a las de la palabra: se llama armonía vocálica.",[0,1]]},
+
+{"n":"Animales",
+"w":[
+["ئىت","it","perro","","","it"],
+["مۈشۈك","müshük","gato","","","müshük"],
+["ئات","at","caballo","","","at"],
+["قوي","qoy","oveja","","","koy"],
+["تۆگە","töge","camello","","El de dos jorobas, el de las caravanas del Taklamakán.","töguè"],
+["قۇش","qush","pájaro","","","kush"]],
+"f":[
+["ئەمەس","emes","no es","","","èmès"],
+["ئىتتىن","ittin","del perro","","","ittin"],
+["قورقىدۇ","qorqidu","tiene miedo","","","korkidu"],
+["كەتتى","ketti","se fue","","","kètti"]],
+"p":[
+["ئۇ مۈشۈك ئەمەس، ئىت.","u müshük emes, it.","Ese no es un gato, es un perro",[],"u müshük èmès it"],
+["مۈشۈك ئىتتىن قورقىدۇ.","müshük ittin qorqidu.","El gato tiene miedo del perro",[],"müshük ittin korkidu"],
+["ئىت كەتتى.","it ketti.","El perro se fue",[],"it kètti"]],
+"g":["No es","ئەمەس (emes) va detrás de lo que se niega: مۈشۈك ئەمەس (müshük emes), no es un gato. Y -tin o -din es «de» o «desde»: ئىتتىن (ittin), del perro.",[0,1]]},
+
+{"n":"Cómo es",
+"w":[
+["چوڭ","chong","grande","","","chong"],
+["كىچىك","kichik","pequeño","","","kichik"],
+["يېڭى","yëngi","nuevo","","","yengui"],
+["كونا","kona","viejo","","","kona"],
+["چىرايلىق","chirayliq","bonito","","De چىراي (chiray), cara, con -liq, «que tiene».","chiraylik"],
+["ئۇزۇن","uzun","largo","","","uzun"]],
+"f":[
+["ئاچام","acham","mi hermana mayor","","","acham"],
+["سەندىن","sendin","que tú/de ti","","","sèndin"],
+["كىتاب","kitab","libro","","","kitab"]],
+"p":[
+["ئۇلار كىچىك.","ular kichik.","Ellos son pequeños",[],"ular kichik"],
+["ئاچام چىرايلىق.","acham chirayliq.","Mi hermana mayor es bonita",[],"acham chiraylik"],
+["بۇ كىتاب كىچىك.","bu kitab kichik.","Este libro es pequeño",[],"bu kitab kichik"],
+["مەن سەندىن چىرايلىق.","men sendin chirayliq.","Yo soy más bonito que tú",[],"mèn sèndin chiraylik"]],
+"g":["Más que","No hace falta decir «más»: basta con poner detrás de la otra persona -din, desde. مەن سەندىن چىرايلىق (men sendin chirayliq): «yo, desde ti, bonito».",[3]]},
+
+{"n":"Los colores",
+"w":[
+["ئاق","aq","blanco","","","ak"],
+["قارا","qara","negro","","","kara"],
+["قىزىل","qizil","rojo","","","kizil"],
+["كۆك","kök","azul","","También el color del cielo. La bandera azul se llama كۆك بايراق (kök bayraq).","kök"],
+["يېشىل","yëshil","verde","","","yeshil"],
+["سېرىق","sëriq","amarillo","","","serik"]],
+"f":[
+["ئاسمان","asman","cielo","","","asman"],
+["قۇشلار","qushlar","pájaros","","","kushlar"]],
+"p":[
+["ئۈستەل يېشىل.","üstel yëshil.","La mesa es verde",[],"üstèl yeshil"],
+["بۇ ئۈستەل ئاق.","bu üstel aq.","Esta mesa es blanca",[],"bu üstèl ak"],
+["ئاسمان كۆك.","asman kök.","El cielo es azul",[],"asman kök"],
+["قۇشلار قىزىل","qushlar qizil","Los pájaros son rojos",[],"kushlar kizil"]],
+"g":["Varios","El plural es -lar o -ler: قۇش (qush), pájaro; قۇشلار (qushlar), pájaros. El adjetivo no cambia nunca: قىزىل (qizil) vale para uno, para muchos, para él y para ella.",[3]]},
+
+{"n":"Números del 1 al 6",
+"w":[
+["ئىككى","ikki","dos","","","ikki"],
+["ئۈچ","üch","tres","","","üch"],
+["تۆت","töt","cuatro","","","töt"],
+["بەش","besh","cinco","","","bèsh"],
+["ئالتە","alte","seis","","","altè"],
+["سان","san","número","","","san"]],
+"f":[
+["بار","bar","hay/tengo","","","bar"],
+["بالىمىز","balimiz","nuestros niños","","","balimiz"],
+["ئۇنىڭ","uning","de él/suyo","","","uning"],
+["بالىسى","balisi","sus hijos (de él)","","","balisi"]],
+"p":[
+["سەن چىرايلىق بىر قىز.","sen chirayliq bir qiz.","Tú eres una chica bonita",[],"sèn chiraylik bir kiz"],
+["بىر ئالما يەۋاتىمەن.","bir alma yewatimen.","Estoy comiendo una manzana",[],"bir alma yèwatimèn"],
+["ئىككى بالىمىز بار.","ikki balimiz bar.","Tenemos dos niños",[],"ikki balimiz bar"],
+["ئۇنىڭ ئۈچ بالىسى بار.","uning üch balisi bar.","Él tiene tres hijos",[],"uning üch balisi bar"]],
+"g":["Tener","No hay un verbo tener. Se dice «nuestros dos niños hay»: ئىككى بالىمىز بار (ikki balimiz bar). Detrás de un número no se pone el plural: dos niño, no dos niños. Uno, بىر (bir), ya lo conoces.",[2,3]]},
+
+{"n":"Del 7 al 100",
+"w":[
+["يەتتە","yette","siete","","","yèttè"],
+["سەككىز","sekkiz","ocho","","","sèkkiz"],
+["توققۇز","toqquz","nueve","","","tokkuz"],
+["ئون","on","diez","","","on"],
+["يىگىرمە","yigirme","veinte","","","yiguirmè"],
+["يۈز","yüz","cien","","También quiere decir cara.","yüz"]],
+"f":[
+["سەككىزدىن","sekkizdin","que ocho","","","sèkkizdin"],
+["ياشقا","yashqa","a la edad de","","","yashka"],
+["كىردىم","kirdim","entré","","","kirdim"],
+["كىرگەن","kirgen","ha entrado","","","kirguèn"]],
+"p":[
+["بەش سەككىزدىن كىچىك.","besh sekkizdin kichik.","Cinco es más pequeño que ocho",[],"bèsh sèkkizdin kichik"],
+["ئون ئالتە ياشقا كىردىم.","on alte yashqa kirdim.","He cumplido dieciséis (entré a la edad de dieciséis)",[],"on altè yashka kirdim"],
+["ئۇ سەككىز ياشقا كىرگەن.","u sekkiz yashqa kirgen.","Ella ha entrado a la edad de ocho",[],"u sèkkiz yashka kirguèn"]],
+"g":["Cumplir años","Los años no se tienen: se entra en ellos. ئون ئالتە ياشقا كىردىم (on alte yashqa kirdim), «en la edad dieciséis entré». Dieciséis es diez seis, ئون ئالتە (on alte), sin más.",[1,2]]},
+
+{"n":"La ciudad",
+"w":[
+["شەھەر","sheher","ciudad","","","shèhèr"],
+["يول","yol","camino/calle","","","yol"],
+["بازار","bazar","mercado","","El de Kashgar es uno de los más antiguos de Asia Central.","bazar"],
+["مەكتەپ","mektep","escuela","","","mèktèp"],
+["دۇكان","dukan","tienda","","","dukan"],
+["مەسچىت","meschit","mezquita","","La de Id Kah, en Kashgar, es la más grande de la región.","mèschit"]],
+"f":[
+["مەكتەپتە","mektepte","en la escuela","","","mèktèptè"],
+["ئوقۇيمەن","oquymen","estudio/leo","","","okuymèn"],
+["دۇكانغا","dukangha","a la tienda","","","dukangha"]],
+"p":[
+["بۇ بىر يول.","bu bir yol.","Esto es una calle",[],"bu bir yol"],
+["مەن مەكتەپتە ئوقۇيمەن.","men mektepte oquymen.","Yo estudio en la escuela",[],"mèn mèktèptè okuymèn"],
+["دۇكانغا بار.","dukangha bar.","Ve a la tienda",[],"dukangha bar"]],
+"g":["A la tienda","«A» es -gha, -ge, -qa o -ke, según la palabra: دۇكان (dukan), tienda; دۇكانغا (dukangha), a la tienda. En دۇكانغا بار (dukangha bar), بار (bar) no es «hay», sino «ve»: son dos palabras que se escriben igual.",[2]]},
+
+{"n":"La naturaleza",
+"w":[
+["تاغ","tagh","montaña","","","tagh"],
+["دەريا","derya","río","","El Tarim cruza el desierto y no llega a ningún mar.","dèrya"],
+["كۆل","köl","lago","","","köl"],
+["دەرەخ","derex","árbol","","","dèrèj"],
+["چۆل","chöl","desierto","","","chöl"],
+["گۈل","gül","flor","","Mucha gente la lleva en el nombre: Gulnar, Aygul.","gül"]],
+"f":[
+["سېتىۋالدىم","sëtiwaldim","compré","","","setiwaldim"],
+["ساتىدۇ","satidu","vende","","","satidu"],
+["بويلاپ","boylap","a lo largo de","","","boylap"],
+["ماڭدىم","mangdim","caminé","","","mangdim"]],
+"p":[
+["مەن گۈل سېتىۋالدىم.","men gül sëtiwaldim.","Yo compré flores",[],"mèn gül setiwaldim"],
+["ئۇ گۈل ساتىدۇ.","u gül satidu.","Ella vende flores",[],"u gül satidu"],
+["دەريا بويلاپ ماڭدىم.","derya boylap mangdim.","Caminé a lo largo del río",[],"dèrya boylap mangdim"]],
+"g":["Lo que hice","El pasado de yo acaba en -dim: سېتىۋالدىم (sëtiwaldim), compré; ماڭدىم (mangdim), caminé. El verbo ya dice quién, así que مەن (men) se puede callar.",[0,2]]},
+
+{"n":"Qué tiempo hace",
+"w":[
+["ھاۋا","hawa","tiempo/aire","","","hawa"],
+["يامغۇر","yamghur","lluvia","","","yamghur"],
+["قار","qar","nieve","","","kar"],
+["شامال","shamal","viento","","","shamal"],
+["ئىسسىق","issiq","caliente/calor","","","issik"],
+["سوغۇق","soghuq","frío","","","soghuk"]],
+"f":[
+["يېغىۋاتىدۇ","yëghiwatidu","está cayendo","","","yeghiwatidu"],
+["كۈچەيدى","kücheydi","se hizo más fuerte","","","küchèydi"]],
+"p":[
+["ھاۋا ئىسسىق.","hawa issiq.","El tiempo está caliente",[],"hawa issik"],
+["يامغۇر يېغىۋاتىدۇ.","yamghur yëghiwatidu.","La lluvia está cayendo",[],"yamghur yeghiwatidu"],
+["شامال كۈچەيدى.","shamal kücheydi.","El viento se hizo más fuerte",[],"shamal küchèydi"],
+["ئۆي ئىسسىق.","öy issiq.","La habitación está caliente",[],"öy issik"]],
+"g":["Está pasando","-watidu dice que algo está ocurriendo ahora: يېغىۋاتىدۇ (yëghiwatidu), está cayendo; كېلىۋاتىدۇ (këliwatidu), está viniendo. Con -watimen, soy yo: يەۋاتىمەن (yewatimen), estoy comiendo.",[1]]},
+
+{"n":"Cuándo",
+"w":[
+["بۈگۈن","bügün","hoy","","","bügün"],
+["ئەتە","ete","mañana","","","ètè"],
+["تۈنۈگۈن","tünügün","ayer","","","tünügün"],
+["ھازىر","hazir","ahora","","","hazir"],
+["كۈن","kün","día/sol","","","kün"],
+["كېچە","këche","noche","","","kechè"]],
+"f":[
+["ئىشلەمسەن","ishlemsen","trabajas","","","ishlèmsèn"],
+["ئىشلىدۇق","ishliduq","trabajamos (ayer)","","","ishliduk"],
+["ئىدى","idi","era","","","idi"],
+["ئالدىراشمەن","aldirashmen","estoy ocupado","","","aldirashmèn"]],
+"p":[
+["بۈگۈن ئىشلەمسەن؟","bügün ishlemsen?","¿Trabajas hoy?",[],"bügün ishlèmsèn"],
+["بىز تۈنۈگۈن ئىشلىدۇق.","biz tünügün ishliduq.","Nosotros trabajamos ayer",[],"biz tünügün ishliduk"],
+["سوغۇق كېچە ئىدى.","soghuq këche idi.","Era una noche fría",[],"soghuk kechè idi"],
+["ھازىر ئالدىراشمەن.","hazir aldirashmen.","Ahora estoy ocupado",[],"hazir aldirashmèn"]],
+"g":["Era","ئىدى (idi) es «era» y va al final: سوغۇق كېچە ئىدى (soghuq këche idi), «fría noche era». كۈن (kün) es a la vez el día y el sol, como en casi todas las lenguas túrquicas.",[2]]},
+
+{"n":"Saber",
+"w":[
+["سوئال","so'al","pregunta","","","soal"],
+["جاۋاب","jawab","respuesta","","","dyawab"],
+["راست","rast","verdad","","","rast"],
+["بىلىم","bilim","saber/conocimiento","","","bilim"],
+["خەت","xet","carta/letra","","","jèt"],
+["قەلەم","qelem","lápiz/bolígrafo","","","kèlèm"]],
+"f":[
+["ئوقۇۋاتىمەن","oquwatimen","estoy leyendo","","","okuwatimèn"],
+["يازدى","yazdi","escribió","","","yazdi"]],
+"p":[
+["ياخشى سوئال.","yaxshi so'al.","Buena pregunta",[],"yajshi soal"],
+["ياخشى جاۋاب!","yaxshi jawab!","Buena respuesta",[],"yajshi dyawab"],
+["بۇ راست ئەمەس.","bu rast emes.","Esto no es verdad",[],"bu rast èmès"],
+["كىتاب ئوقۇۋاتىمەن.","kitab oquwatimen.","Estoy leyendo un libro",[],"kitab okuwatimèn"],
+["كىم خەت يازدى؟","kim xet yazdi?","¿Quién escribió la carta?",[],"kim jèt yazdi"]],
+"g":["Palabras viajeras","Muchas palabras de estudio vienen del árabe y del persa, por el islam y las antiguas madrasas: كىتاب (kitab), libro; جاۋاب (jawab), respuesta; قەلەم (qelem), pluma. بىلىم (bilim), saber, es túrquica: de بىل- (bil-), saber. Ahí no hace falta más: بىلمەيمەن (bilmeymen), no sé.",[0,2]]},
+
+{"n":"Comprar",
+"w":[
+["پۇل","pul","dinero","","","pul"],
+["باھا","baha","precio","","","baha"],
+["قىممەت","qimmet","caro","","","kimmèt"],
+["ئەرزان","erzan","barato","","","èrzan"],
+["سوۋغات","sowghat","regalo","","","sowghat"],
+["قول","qol","mano","","","kol"]],
+"f":[
+["ماڭا","manga","a mí","","","manga"],
+["كېرەك","kërek","hace falta","","","kerèk"],
+["پۇلى","puli","su dinero","","","puli"]],
+"p":[
+["ماڭا پۇل كېرەك.","manga pul kërek.","A mí me hace falta dinero",[],"manga pul kerèk"],
+["بۇ قىممەت ئەمەس.","bu qimmet emes.","Esto no es caro",[],"bu kimmèt èmès"],
+["بۇ بىر سوۋغات.","bu bir sowghat.","Esto es un regalo",[],"bu bir sowghat"],
+["ئۇنىڭ پۇلى كۆپ.","uning puli köp.","Él tiene mucho dinero (su dinero es mucho)",[],"uning puli köp"]],
+"g":["Me hace falta","كېرەك (kërek) es «hace falta», y a quien le falta lleva -a: ماڭا پۇل كېرەك (manga pul kërek), «a mí dinero hace falta». En el bazar, regatear es parte del trato.",[0]]},
+
+{"n":"El cuerpo",
+"w":[
+["باش","bash","cabeza","","","bash"],
+["كۆز","köz","ojo","","","köz"],
+["قۇلاق","qulaq","oreja","","","kulak"],
+["پۇت","put","pie","","","put"],
+["يۈرەك","yürek","corazón","","","yürèk"],
+["ئېغىز","ëghiz","boca","","","eghiz"]],
+"f":[
+["كۆزلىرىم","közlirim","mis ojos","","","közlirim"],
+["پۇتۇم","putum","mi pie","","","putum"],
+["ئاغرىۋاتىدۇ","aghriwatidu","duele","","","aghriwatidu"],
+["بېشىڭنى","bëshingni","tu cabeza (complemento directo)","","","beshingni"],
+["تۆۋەن","töwen","abajo","","","töwèn"],
+["تۇت","tut","ten/mantén","","","tut"]],
+"p":[
+["كۆزلىرىم كۆك.","közlirim kök.","Mis ojos son azules",[],"közlirim kök"],
+["پۇتۇم ئاغرىۋاتىدۇ.","putum aghriwatidu.","Mi pie duele",[],"putum aghriwatidu"],
+["بېشىڭنى تۆۋەن تۇت.","bëshingni töwen tut.","Mantén abajo tu cabeza",[],"beshingni töwèn tut"]],
+"g":["La a que se vuelve ë","Al pegarle algo, la a o la e de una palabra corta a veces cambia: باش (bash), cabeza, pero بېشىڭ (bëshing), tu cabeza. Es un rasgo muy propio del uigur, que no tienen ni el turco ni el uzbeko.",[2]]},
+
+{"n":"Los días",
+"w":[
+["ھەپتە","hepte","semana","","","hèptè"],
+["دۈشەنبە","düshenbe","lunes","","","düshènbè"],
+["پەيشەنبە","peyshenbe","jueves","","","pèyshènbè"],
+["جۈمە","jüme","viernes","","El día de la oración en común.","dyümè"],
+["شەنبە","shenbe","sábado","","","shènbè"],
+["يەكشەنبە","yekshenbe","domingo","","","yèkshènbè"]],
+"f":[
+["جۇمە","jume","viernes (otra manera de escribirlo)","","","dyumè"],
+["كۈنى","küni","el día de","","","küni"]],
+"p":[
+["بۈگۈن شەنبە.","bügün shenbe.","Hoy es sábado",[],"bügün shènbè"],
+["ئەتە يەكشەنبە.","ete yekshenbe.","Mañana es domingo",[],"ètè yèkshènbè"],
+["تۈنۈگۈن پەيشەنبە ئىدى.","tünügün peyshenbe idi.","Ayer era jueves",[],"tünügün pèyshènbè idi"],
+["بۈگۈن جۇمە.","bügün jume.","Hoy es viernes",[],"bügün dyumè"],
+["ئەتە يەكشەنبە كۈنى.","ete yekshenbe küni.","Mañana es el día domingo",[],"ètè yèkshènbè küni"]],
+"g":["Contar desde el sábado","Los nombres vienen del persa y cuentan los días a partir del sábado, شەنبە (shenbe): يەكشەنبە (yekshenbe), uno, el domingo; دۈشەنبە (düshenbe), dos, el lunes; سەيشەنبە (seyshenbe), tres, el martes; چارشەنبە (charshenbe), cuatro, el miércoles; پەيشەنبە (peyshenbe), cinco, el jueves.",[0,1]]},
+
+{"n":"La ropa",
+"w":[
+["كىيىم","kiyim","ropa","","","kiyim"],
+["دوپپا","doppa","gorro bordado","","De cuatro picos, cuadrado. El día 5 de mayo se celebra su fiesta.","doppa"],
+["كۆڭلەك","könglek","camisa/vestido","","","könglèk"],
+["ئىشتان","ishtan","pantalón","","","ishtan"],
+["ئاياغ","ayagh","zapato","","","ayagh"],
+["ئەتلەس","etles","seda de colores","","La seda teñida a franjas onduladas de los vestidos de fiesta.","ètlès"]],
+"f":[
+["لازىم","lazim","es necesario","","","lazim"],
+["ئاياغلىرىمنى","ayaghlirimni","mis zapatos (complemento directo)","","","ayaghlirimni"],
+["ئەسكىرىتتىم","eskirittim","gasté","","","èskirittim"]],
+"p":[
+["ماڭا يېڭى ئاياغ لازىم.","manga yëngi ayagh lazim.","A mí me son necesarios zapatos nuevos",[],"manga yengui ayagh lazim"],
+["ئاياغلىرىمنى ئەسكىرىتتىم.","ayaghlirimni eskirittim.","Gasté mis zapatos",[],"ayaghlirimni èskirittim"]],
+"g":["El complemento directo","Lo que recibe la acción lleva -ni: ئاياغلىرىم (ayaghlirim), mis zapatos; ئاياغلىرىمنى (ayaghlirimni), mis zapatos, cuando los gasto. Mira cómo se monta: ayagh-lir-im-ni, zapato, plural, mi, complemento.",[1]]},
+
+{"n":"Cada día",
+"w":[
+["يېمەك","yëmek","comer","","","yemèk"],
+["ئىچمەك","ichmek","beber","","","ichmèk"],
+["ئۇخلىماق","uxlimaq","dormir","","","ujlimak"],
+["ئىشلىمەك","ishlimek","trabajar","","","ishlimèk"],
+["ئوقۇماق","oqumaq","leer/estudiar","","","okumak"],
+["يازماق","yazmaq","escribir","","","yazmak"]],
+"f":[
+["يەمدۇق","yemduq","comemos/¿comemos?","","","yèmduk"],
+["ئۇخلاڭ","uxlang","duerma usted","","","ujlang"],
+["يازىدۇ","yazidu","escribe","","","yazidu"],
+["ئەرەبچە","erebche","en árabe","","","èrèbchè"]],
+"p":[
+["ھازىر يەمدۇق؟","hazir yemduq?","¿Comemos ahora?",[],"hazir yèmduk"],
+["ياخشى ئۇخلاڭ.","yaxshi uxlang.","Duerma usted bien",[],"yajshi ujlang"],
+["ئۇ ئەرەبچە يازىدۇ.","u erebche yazidu.","Él escribe en árabe",[],"u èrèbchè yazidu"]],
+"g":["-maq y -mek","El verbo se nombra con -maq, si sus vocales son de atrás (a, o, u), o con -mek, si son de delante (e, ö, ü): يازماق (yazmaq), escribir; ئىچمەك (ichmek), beber. En las frases casi nunca lo verás así.",[2]]},
+
+{"n":"Ir y venir",
+"w":[
+["بارماق","barmaq","ir","","","barmak"],
+["كەلمەك","kelmek","venir","","","kèlmèk"],
+["ماڭماق","mangmaq","andar","","","mangmak"],
+["كىرمەك","kirmek","entrar","","","kirmèk"],
+["چىقماق","chiqmaq","salir","","","chikmak"],
+["قايتماق","qaytmaq","volver","","","kaytmak"]],
+"f":[
+["كەلدىمۇ","keldimu","¿ha venido?","","","kèldimu"],
+["كەلمىدىڭ","kelmiding","no viniste","","","kèlmiding"],
+["قايتىدۇ","qaytidu","volverá/vuelve","","","kaytidu"]],
+"p":[
+["ئۇ كەلدىمۇ؟","u keldimu?","¿Ha venido él?",[],"u kèldimu"],
+["نېمىشقا كەلمىدىڭ؟","nëmishqa kelmiding?","¿Por qué no viniste?",[],"nemishka kèlmiding"],
+["قاچان قايتىدۇ؟","qachan qaytidu?","¿Cuándo volverá?",[],"kachan kaytidu"]],
+"g":["Vino, no vino","كەلدى (keldi), vino; كەلدىمۇ (keldimu), ¿vino?; كەلمىدى (kelmidi), no vino. La pregunta va al final y el no, en medio. No hay futuro aparte: قايتىدۇ (qaytidu) es vuelve y volverá.",[0,1,2]]},
+
+{"n":"Querer y poder",
+"w":[
+["يوق","yoq","no hay","","","yok"],
+["مۇمكىن","mumkin","posible","","","mumkin"],
+["ياردەم","yardem","ayuda","","","yardèm"],
+["خالىماق","xalimaq","querer","","","jalimak"],
+["قىلماق","qilmaq","hacer","","","kilmak"],
+["ۋاقىت","waqit","tiempo (el del reloj)","","","wakit"]],
+"f":[
+["خالايسىز","xalaysiz","quiere usted","","","jalaysiz"],
+["نەچچە","nechche","cuánto","","","nèchchè"]],
+"p":[
+["مۇمكىن ئەمەس!","mumkin emes!","No es posible",[],"mumkin èmès"],
+["ماڭا ياردەم كېرەك.","manga yardem kërek.","A mí me hace falta ayuda",[],"manga yardèm kerèk"],
+["نەچچە پۇل خالايسىز؟","nechche pul xalaysiz?","¿Cuánto dinero quiere usted?",[],"nèchchè pul jalaysiz"]],
+"g":["Hay y no hay","بار (bar) es hay y يوق (yoq), no hay. Con lo que es se usa ئەمەس (emes), no es: مۇمكىن ئەمەس (mumkin emes), no es posible. Con lo que falta, كېرەك (kërek): ياردەم كېرەك (yardem kërek), hace falta ayuda.",[0,1]]},
+
+{"n":"La música",
+"w":[
+["ناخشا","naxsha","canción","","","najsha"],
+["ئۇسسۇل","ussul","baile","","","ussul"],
+["مۇزىكا","muzika","música","","","muzika"],
+["دۇتار","dutar","dutar","","Un laúd de cuello largo y dos cuerdas: en persa, «du tar».","dutar"],
+["مۇقام","muqam","muqam","","La gran música clásica uigur: doce suites con canto, baile y orquesta.","mukam"],
+["مەشرەپ","meshrep","meshrep","","La reunión de vecinos con música, juegos y consejos.","mèshrèp"]],
+"f":[
+["ئاڭلايمەن","anglaymen","escucho","","","anglaymèn"],
+["ئۆگىنىمەن","öginimen","aprendo","","","öguinimèn"],
+["ئېيتالمايدۇ","ëytalmaydu","no puede cantar","","","eytalmaydu"]],
+"p":[
+["ئۇ بىر ناخشا.","u bir naxsha.","Eso es una canción",[],"u bir najsha"],
+["مۇزىكا ئاڭلايمەن.","muzika anglaymen.","Escucho música",[],"muzika anglaymèn"],
+["مەن مۇزىكا ئۆگىنىمەن.","men muzika öginimen.","Yo aprendo música",[],"mèn muzika öguinimèn"],
+["ئۇ ناخشا ئېيتالمايدۇ.","u naxsha ëytalmaydu.","Ella no puede cantar canciones",[],"u najsha eytalmaydu"]],
+"g":["Los doce muqam","Los doce muqam enteros duran unas veinte horas. Se grabaron a mediados del siglo XX gracias al maestro Turdi Akhun, que se los sabía de memoria. La Unesco los reconoce como patrimonio de la humanidad.",[1]]},
+
+{"n":"El viaje",
+"w":[
+["ئوڭ","ong","derecha","","","ong"],
+["سول","sol","izquierda","","","sol"],
+["يىراق","yiraq","lejos","","","yirak"],
+["يېقىن","yëqin","cerca","","","yekin"],
+["پويىز","poyiz","tren","","","poyiz"],
+["ئايرودروم","ayrodrom","aeropuerto","","","ayrodrom"]],
+"f":[
+["بانكا","banka","banco (de dinero)","","","banka"],
+["تەرەپتە","terepte","en el lado","","","tèrèptè"],
+["يەردىن","yerdin","del sitio","","","yèrdin"],
+["قولنى","qolni","mano (complemento directo)","","","kolni"],
+["كۆتۈر","kötür","levanta","","","kötür"]],
+"p":[
+["ئايرودروم قەيەردە؟","ayrodrom qeyerde?","¿Dónde está el aeropuerto?",[],"ayrodrom kèyèrdè"],
+["بانكا ئوڭ تەرەپتە.","banka ong terepte.","El banco está en el lado derecho",[],"banka ong tèrèptè"],
+["بۇ يەردىن يىراق ئەمەس.","bu yerdin yiraq emes.","No está lejos de este sitio",[],"bu yèrdin yirak èmès"],
+["سول قولنى كۆتۈر","sol qolni kötür","Levanta la mano izquierda",[],"sol kolni kötür"]],
+"g":["De aquí","بۇ يەردىن يىراق ئەمەس (bu yerdin yiraq emes): «este sitio-desde lejos no es». Los trocitos hacen lo que en español hacen las preposiciones: -de, en; -din, desde; -ge, a.",[2]]},
+
+{"n":"La salud",
+"w":[
+["دوختۇر","doxtur","médico","","","dojtur"],
+["دورا","dora","medicina","","","dora"],
+["دوختۇرخانا","doxturxana","hospital","","Doctor más -xana, «casa» en persa.","dojturjana"],
+["ئاغرىق","aghriq","dolor","","","aghrik"],
+["ساغلام","saghlam","sano","","","saghlam"],
+["ھايات","hayat","vida","","","hayat"]],
+"f":[
+["دوختۇرخانىدا","doxturxanida","en el hospital","","","dojturjanida"],
+["چاقىرىڭ","chaqiring","llame usted","","","chakiring"]],
+"p":[
+["مەن دوختۇر.","men doxtur.","Yo soy médico",[],"mèn dojtur"],
+["دورا ئىچ.","dora ich.","Bebe la medicina",[],"dora ich"],
+["مەن دوختۇرخانىدا.","men doxturxanida.","Yo estoy en el hospital",[],"mèn dojturjanida"],
+["دوختۇر چاقىرىڭ.","doxtur chaqiring.","Llame usted a un médico",[],"dojtur chakiring"]],
+"g":["La casa de los libros","-xana, casa, hace nombres de sitios: دوختۇرخانا (doxturxana), hospital; كۇتۇپخانا (kutupxana), biblioteca, la casa de los libros; ئاشخانا (ashxana), cocina o restaurante. Las medicinas se beben, aunque sean pastillas.",[1,2]]},
+
+{"n":"El cielo y las estaciones",
+"w":[
+["باھار","bahar","primavera","","","bahar"],
+["ياز","yaz","verano","","","yaz"],
+["كۈز","küz","otoño","","","küz"],
+["قىش","qish","invierno","","","kish"],
+["ئاي","ay","luna/mes","","","ay"],
+["يۇلتۇز","yultuz","estrella","","","yultuz"]],
+"f":[
+["بولدى","boldi","ya es/se hizo","","","boldi"],
+["چاقنىۋاتىدۇ","chaqniwatidu","está brillando","","","chakniwatidu"],
+["نەدە","nede","dónde (en qué lugar)","","","nèdè"]],
+"p":[
+["ھازىر كۈز بولدى.","hazir küz boldi.","Ahora ya es otoño",[],"hazir küz boldi"],
+["باھار نەدە؟","bahar nede?","¿Dónde está la primavera?",[],"bahar nèdè"],
+["كۈن چاقنىۋاتىدۇ.","kün chaqniwatidu.","El sol está brillando",[],"kün chakniwatidu"]],
+"g":["Luna y mes","ئاي (ay) es la luna y también el mes, igual que كۈن (kün) es el sol y el día. بولدى (boldi) viene de بولماق (bolmaq), volverse: «ahora otoño se hizo».",[0,2]]},
+
+{"n":"La tierra propia",
+"w":[
+["يۇرت","yurt","tierra natal","","","yurt"],
+["دۇنيا","dunya","mundo","","","dunya"],
+["مۇھەببەت","muhebbet","amor","","","muhèbbèt"],
+["ئۈمىد","ümid","esperanza","","","ümid"],
+["خەلق","xelq","pueblo/gente","","","jèlk"],
+["ئازادلىق","azadliq","libertad","","","azadlik"]],
+"f":[
+["سالام","salam","saludos/hola","","","salam"],
+["قاتتىق","qattiq","dura/duro","","","kattik"],
+["يۇرتۇم","yurtum","mi tierra natal","","","yurtum"],
+["گۈزەل","güzel","hermosa/hermoso","","","güzèl"],
+["بارمۇ","barmu","¿hay?","","","barmu"]],
+"p":[
+["سالام دۇنيا!","salam dunya!","Hola, mundo",[],"salam dunya"],
+["ھايات قاتتىق.","hayat qattiq.","La vida es dura",[],"hayat kattik"],
+["يۇرتۇم ناھايىتى گۈزەل.","yurtum nahayiti güzel.","Mi tierra natal es muy hermosa",[],"yurtum nahayiti güzèl"],
+["مۇھەببەت بارمۇ؟","muhebbet barmu?","¿Hay amor?",[],"muhèbbèt barmu"]],
+"g":["Una lengua que se defiende","En las escuelas de Xinjiang el uigur ha ido perdiendo sitio frente al chino, y hoy se enseña y se publica mucho menos. Lo mantienen vivo las familias y las comunidades de Kazajistán, Uzbekistán, Turquía, Alemania o Estados Unidos. Has llegado al final del A1. خوش (xosh)!",[2]]}]}

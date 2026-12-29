@@ -1,0 +1,58 @@
+{"titulo":"Jarchas",
+"texto":"Cuatro jarchas enteras, las que has ido leyendo a trozos. Son las canciones más antiguas que se conservan en un romance de la península. Toca cada verso para ver qué dice.",
+
+"poemas":[
+{"a":"Yosef al-Kátib",
+"n":"Tant' amare",
+"d":"Antes de 1042",
+"c":"La más antigua que se puede fechar. Cierra un poema en hebreo en honor de dos hermanos, y uno de ellos murió en 1042.",
+"v":[
+["Tant' amare, tant' amare,","tant amare tant amare","De tanto amar, de tanto amar,",[["tant'","tant","tanto"],["amare","amare","amar"]]],
+["habib, tant' amare!","jabib tant amare","amado, ¡de tanto amar!",[["habib","jabib","amado"]]],
+["Enfermiron welyoš nidioš","enfermiron welyosh nidiosh","Enfermaron unos ojos brillantes",[["enfermiron","enfermiron","enfermaron"],["welyoš","welyosh","ojos"],["nidioš","nidiosh","brillantes, sanos"]]],
+["e dolen tan male.","e dolen tan male","y duelen tan mal.",[["dolen","dolen","duelen"],["male","male","mal"]]]],
+"q":[
+["¿Qué ha enfermado?","Los ojos","El corazón","La madre"],
+["¿De qué?","De amar","De frío","De hambre"]]},
+
+{"a":"Yehudá ha-Leví",
+"n":"Bay-še mew qorazón",
+"d":"Hacia 1100",
+"c":"El poeta, de Tudela, usó varias jarchas romances para acabar sus poemas hebreos. No se sabe si las escribía él o las tomaba de la calle.",
+"v":[
+["Bay-še mew qorazón de mib.","bayshe mew koratsón de mib","Se va mi corazón de mí.",[["bay-še","bayshe","se va"],["mew","mew","mi"],["qorazón","koratsón","corazón"]]],
+["Ya Rabb, ši še me tornarad?","ya rab shi she me tornarad","¡Oh, Señor! ¿Si se me volverá?",[["Rabb","rab","Señor"],["tornarad","tornarad","volverá"]]],
+["Tan male me doled li-l-habib!","tan male me doled liljabib","¡Tan mal me duele por el amado!",[["doled","doled","duele"],["li-l-habib","liljabib","por el amado"]]],
+["Enfermo yed: kand šanarad?","enfermo yed kand shanarad","Enfermo está: ¿cuándo sanará?",[["yed","yed","está"],["šanarad","shanarad","sanará"]]]],
+"q":[
+["¿Qué se le va?","El corazón","El caballo","La noche"],
+["¿A quién le habla?","A Dios","A su madre","A una adivina"],
+["¿Qué pregunta al final?","Cuándo sanará","Dónde vive","Cómo se llama"]]},
+
+{"a":"Yehudá ha-Leví",
+"n":"Deš kand mew Sidiello bened",
+"d":"Hacia 1091",
+"c":"La única que no es de amor: un recibimiento en Guadalajara a Yosef ben Ferruziel, el Cidiello, médico de Alfonso VI.",
+"v":[
+["Deš kand mew Sidiello bened,","desh kand mew sidiello bened","Desde que viene mi Cidiello,",[["Sidiello","sidiello","señorcito"],["bened","bened","viene"]]],
+["tan bona al-bišara!","tan bona albishara","¡qué buena noticia!",[["bona","bona","buena"],["bišara","bishara","noticia"]]],
+["Komo rayo de šol yešed","komo rayo de shol yeshed","Como rayo de sol sale",[["rayo","rayo","rayo"],["šol","shol","sol"],["yešed","yeshed","sale"]]],
+["en Wad al-hayara.","en wad aljayara","en Guadalajara.",[["Wad al-hayara","wad aljayara","Guadalajara"]]]],
+"q":[
+["¿Quién llega?","El Cidiello","Isaac","La hermana"],
+["¿Como qué sale?","Como un rayo de sol","Como la luna","Como un río"]]},
+
+{"a":"Ibn Ubada de Málaga",
+"n":"Mio sidi Ibrahim",
+"d":"Siglo XI",
+"c":"De la segunda mitad del siglo, y de un poema en árabe. Ella no espera sentada: si él no viene, irá ella.",
+"v":[
+["Mio sidi Ibrahim,","mio sidi ibrajim","Señor mío Ibrahim,",[["sidi","sidi","señor mío"]]],
+["ya nuemne dolche,","ya nuemne dolche","¡oh, nombre dulce!,",[["nuemne","nuemne","nombre"],["dolche","dolche","dulce"]]],
+["bente mib de nohte.","bente mib de nojte","vente a mí de noche.",[["bente","bente","vente"],["nohte","nojte","noche"]]],
+["In non, ši non kereš,","in non shi non keresh","Si no, si no quieres,",[["kereš","keresh","quieres"]]],
+["iréme tib:","iréme tib","me iré a ti:",[["iréme","iréme","me iré"],["tib","tib","a ti"]]],
+["gar-me ad ob legarte.","garme ad ob legarte","dime adónde llegarme a ti.",[["gar-me","garme","dime"],["ad ob","ad ob","adónde"],["legarte","legarte","llegarme a ti"]]]],
+"q":[
+["¿Cuándo quiere que venga?","De noche","Al alba","En Pascua"],
+["¿Y si él no quiere?","Irá ella","Llorará","Buscará a otro"]]}]}

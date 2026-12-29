@@ -1,0 +1,623 @@
+{"niveles":[
+["A0","El oasis","Presentarte, preguntar, contar, hablar de tu familia, de la casa y del camino, con frases de manuscritos de hace mil trescientos años.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","La Ruta de la Seda","Reyes, monjes, miedo y sabiduría, un poema de amor y el cuento de las gachas.",[22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Amigos",
+"w":[
+["waṣamo","washamo","amigo","","Para llamarlo se dice waṣama."],
+["maitär","maitër","amistad/compasión","",""],
+["kartse","kartse","bueno/bonito","",""],
+["mā","ma","no","","Va delante del verbo: mā nesäṃ, no es, no hay."],
+["auspa","auspa","de verdad","",""],
+["epiyac","epiyach","en la memoria/recuerdo","","Recordar es «coger en la memoria»."]],
+"f":[
+["päklyauṣ","pëklyaush","escucha","",""],
+["maimañcu","maimañchu","tú que eres tan bueno","",""],
+["pokse-ñ","pokseñ","dime","",""],
+["yotkolat","yotkolat","al director (de un monasterio)","",""],
+["yṣuwarsa","yshuwarsa","con amabilidad","",""],
+["prekṣäṃ","prekshën","pregunta","",""]],
+"p":[
+["päklyauṣ maimañcu","pëklyaush maimañchu","Escucha, tú que eres tan bueno",[]],
+["auspa pokse-ñ","auspa pokseñ","Dime de verdad",[]],
+["yotkolat yṣuwarsa prekṣäṃ","yotkolat yshuwarsa prekshën","Pregunta con amabilidad al director",[]]],
+"g":["Una lengua del desierto","Hacia los siglos V a VIII se hablaba tocario B en Kucha, un oasis de la Ruta de la Seda, en el oeste de la China actual. Es pariente lejano del español. No conocemos el «hola» de la calle, así que se empieza por los amigos. La última frase sí es un saludo, pero de carta: así abre la suya un monje, y palabra por palabra dice «al director con amabilidad pregunta». Los puntos y rayas cambian la letra: ś y ṣ suenan parecido a sh, c es ch, ñ es nuestra ñ, ṃ suena n y ä es una vocal corta y apagada, que aquí se escribe ë.",[]]},
+
+{"n":"Preguntas",
+"w":[
+["kᵤse","kuse","quién","","La ᵤ pequeña es una u muy breve, metida en la k. Es la misma palabra que «quién»."],
+["kᵤce","kuche","qué","",""],
+["mäkte","mëkte","cómo","",""],
+["kā","ka","por qué","",""],
+["ente","ente","dónde/cuando","",""],
+["intsu","intsu","cuál","",""]],
+"f":[
+["śaul","shaul","vida","",""],
+["wat","wat","o","",""],
+["kektseñe","kektseñe","cuerpo","",""],
+["te","te","esto","",""],
+["takā-c","takach","te ha pasado","",""]],
+"p":[
+["kᵤse śaul kᵤse wat kektseñe","kuse shaul kuse wat kektseñe","¿Quién es la vida, o quién el cuerpo?",[]],
+["kᵤse te takā-c","kuse te takach","¿Quién es esto que te ha pasado?",[]]],
+"g":["Preguntar","La palabra de pregunta va al principio, como en español, y no hay signos de interrogación. Las palabras cortas que van con guion detrás del verbo dicen a quién le pasa: takā-c, te pasó a ti; con -ñ, a mí; con -ne, a él o a ella; con -me, a nosotros, a vosotros o a ellos.",[1]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["ñäś","ñësh","yo","","También se escribe ñiś."],
+["twe","twe","tú","",""],
+["su","su","él","",""],
+["sā","sa","ella/esta","",""],
+["wes","wes","nosotros/nosotras","",""],
+["yes","yes","vosotros/vosotras","",""]],
+"f":[
+["ke","ke","precisamente","",""],
+["śpālmeṃ","shpalmen","el mejor/excelente","",""],
+["rṣāke","rshake","sabio","",""],
+["nes","nes","eres","",""],
+["śāmane","shamane","vivo (que vive)","",""],
+["nest","nest","estás/eres","",""]],
+"p":[
+["twe ke śpālmeṃ rṣāke nes","twe ke shpalmen rshake nes","Tú eres el mejor de los sabios",[]],
+["śāmane nest","shamane nest","Estás vivo",[]]],
+"g":["El verbo ser","Nesau, soy; nest o nes, eres; ste o nesäṃ, es, hay; stare o skente, son; ṣai, era. Va casi siempre al final.",[0,1]]},
+
+{"n":"Cómo te sientes",
+"w":[
+["skwassu","skwassu","feliz","","De sakw, felicidad, con -ssu, que tiene."],
+["läklessu","lëklessu","triste","","De lakle, pena. En los textos sale también läklesu."],
+["alāṣmo","alashmo","enfermo","",""],
+["kest","kest","hambre","",""],
+["yoko","yoko","sed","",""],
+["sakw","sakw","felicidad","",""]],
+"f":[
+["nesau","nesau","soy/estoy","",""],
+["paplāntau","paplantau","contento","",""],
+["ṣpä","shpë","y","",""],
+["ñake","ñake","ahora","",""],
+["läklesu","lëklesu","triste (otra grafía)","",""],
+["ste","ste","está/es","",""]],
+"p":[
+["skwassu nesau paplāntau","skwassu nesau paplantau","Soy feliz y estoy contento",["skwassu paplāntau nesau"]],
+["kā ṣpä ñake läklesu ste","ka shpë ñake lëklesu ste","¿Y por qué está triste ahora?",[]]],
+"g":["Yo, en -au","Muchos verbos acaban en -au cuando hablo yo: nesau, soy; śāyau, vivo o viviré; prāskau, temo. No hay un tiempo aparte para el futuro: el presente y el subjuntivo valen también para lo que va a pasar.",[0]]},
+
+{"n":"Nombre y palabra",
+"w":[
+["ñem","ñem","nombre","","Tan pariente de «nombre» como parece."],
+["reki","reki","palabra","",""],
+["plāce","plache","conversación","",""],
+["kantwo","kantwo","lengua","",""],
+["weśeñña","wesheña","voz","",""],
+["ślok","shlok","verso/estrofa","","Viene del sánscrito śloka."]],
+"f":[
+["brahmadatte","brahmadatte","Brahmadatta","",""],
+["walo","walo","rey","",""],
+["ṣai","shai","había/era","",""],
+["ce","che","este/esta","",""],
+["weña","weña","dijo","",""],
+["ānandeṃśco","anandenshcho","a Ánanda","",""]],
+"p":[
+["brahmadatte ñem walo ṣai","brahmadatte ñem walo shai","Había un rey de nombre Brahmadatta",[]],
+["ce ślok weña ānandeṃśco","che shlok weña anandenshcho","Le dijo a Ánanda esta estrofa",[]]],
+"g":["Se llamaba","Para decir cómo se llama alguien se pone el nombre y detrás ñem: Brahmadatte ñem walo, un rey de nombre Brahmadatta. Muchos nombres propios son indios, porque los textos son casi todos budistas y vienen de la India.",[0]]},
+
+{"n":"La familia",
+"w":[
+["pācer","pacher","padre","",""],
+["mācer","macher","madre","",""],
+["procer","procher","hermano","",""],
+["ṣer","sher","hermana","",""],
+["soy","soy","hijo","",""],
+["tkācer","tkacher","hija","",""]],
+"f":[
+["cpi","chpi","de él/su","",""],
+["purnāśä","purnashë","Purnasha","",""],
+["śana","shana","esposa","",""],
+["netla","netla","Netla","",""]],
+"p":[
+["cpi procer purnāśä ñem","chpi procher purnashë ñem","Su hermano, de nombre Purnasha",[]],
+["cpi śana netla ñem","chpi shana netla ñem","Su esposa, de nombre Netla",[]]],
+"g":["Parientes de verdad","Pācer, mācer, procer: aquí se ve que el tocario es indoeuropeo, como el español. Padre, madre y el fraterno de hermano salen de las mismas palabras de hace unos seis mil años. Con -śka o -śke se habla con cariño: ṣerśka, hermanita. Ammakki y appakke son mamá y papá.",[]]},
+
+{"n":"La gente",
+"w":[
+["śaumo","shaumo","persona","","En plural, śāmna."],
+["eṅkwe","enkwe","hombre","",""],
+["klyiye","klyiye","mujer","",""],
+["śana","shana","esposa","",""],
+["pets","pets","marido","",""],
+["kālyśke","kalyshke","muchacho","",""]],
+"f":[
+["ot","ot","entonces","",""],
+["cai","chai","esos","",""],
+["śāmna","shamna","gente","",""],
+["lyakare","lyakare","vieron","",""],
+["ypoyi","ypoyi","del país","",""],
+["klyauṣāre","klyaushare","oyeron","",""]],
+"p":[
+["ot cai śāmna lyakare","ot chai shamna lyakare","Entonces esa gente vio",[]],
+["ypoyi śāmna klyauṣāre","ypoyi shamna klyaushare","La gente del país oyó",[]]],
+"g":["Muchos y de muchos","El plural cambia bastante de una palabra a otra: śaumo, persona, y śāmna, gente. Para decir «de», la palabra cambia de final: śāmnaṃts, de la gente; lānte, del rey.",[]]},
+
+{"n":"Comer",
+"w":[
+["śwātsi","shwatsi","comida/comer","",""],
+["kanti","kanti","pan","",""],
+["oko","oko","fruta/fruto","","También el fruto de lo que uno hace."],
+["misa","misa","carne","","Es de la misma familia que el meat del inglés antiguo y el mięso polaco."],
+["oṅkorño","onkorño","gachas de arroz","","Con ellas se cuenta que Buda dejó de ayunar."],
+["mit","mit","miel","","De aquí vendría la palabra china para miel, mì."]],
+"f":[
+["nānda","nanda","Nanda","",""],
+["cāla","chala","levantó","",""],
+["oṅkorñai","onkorñai","gachas (complemento directo)","",""],
+["śwoṃ","shwon","comían","",""],
+["ālyauce","alyauche","unos a otros","",""]],
+"p":[
+["nānda cāla oṅkorñai","nanda chala onkorñai","Nanda levantó las gachas",[]],
+["mā śwoṃ ālyauce","ma shwon alyauche","No se comían unos a otros",[]]],
+"g":["La que hace y la que recibe","Las gachas son oṅkorño cuando hacen algo o son algo, y oṅkorñai cuando alguien se las come, las levanta o las trae. Muchas palabras en -o y en -a hacen lo mismo.",[0]]},
+
+{"n":"Beber",
+"w":[
+["war","war","agua","","Como el inglés water."],
+["malkwer","malkwer","leche","","Como el inglés milk."],
+["mot","mot","licor","",""],
+["kuñi-mot","kuñimot","vino de uva","",""],
+["yoktsi","yoktsi","bebida/beber","",""],
+["lwāke","lwake","vasija","",""]],
+"f":[
+["ārwer","arwer","preparar (con yām-)/listo","",""],
+["yāmttsi","yamttsi","hacer (otra grafía)","",""],
+["omttsate","omttsate","empezó a","",""],
+["paräṃ","parën","se lleva","",""]],
+"p":[
+["śwātsi yoktsi ārwer yāmttsi omttsate","shwatsi yoktsi arwer yamttsi omttsate","Empezó a preparar la comida y la bebida",[]],
+["war paräṃ","war parën","El agua se lo lleva",[]]],
+"g":["Las formas en -tsi","Śwātsi es comer y yoktsi, beber: los infinitivos acaban en -tsi. Usados como nombres, son también la comida y la bebida. Las uvas y el vino de Kucha eran famosos en China.",[0]]},
+
+{"n":"La casa",
+"w":[
+["ost","ost","casa","",""],
+["twere","twere","puerta","","Como el inglés door."],
+["leki","leki","cama","",""],
+["asāṃ","asan","asiento/trono","",""],
+["puwar","puwar","fuego","","Como el griego pyr, el de pirotecnia."],
+["cok","chok","lámpara","",""]],
+"f":[
+["päst","pëst","fuera","",""],
+["paṣ","pash","vete","",""],
+["ñy","ñy","mi","",""],
+["ostameṃ","ostamen","de casa","",""],
+["nano","nano","otra vez","",""],
+["yāmttarä","yamttarë","harás","",""]],
+"p":[
+["päst paṣ ñy ostameṃ","pëst pash ñy ostamen","¡Vete de mi casa!",[]],
+["mā nano ost yāmttarä","ma nano ost yamttarë","No harás otra vez una casa",[]]],
+"g":["De, en, a","Donde el español pone de, en o con delante, el tocario añade algo detrás: ost, casa; ostameṃ, de casa; ostne, en casa; ostaś, a casa. Con personas, -mpa es «con»: wesämpa, con nosotros.",[0]]},
+
+{"n":"Números del 1 al 6",
+"w":[
+["ṣe","she","uno","","Para lo femenino, sana."],
+["wi","wi","dos","",""],
+["trai","trai","tres","","Para lo femenino, tarya."],
+["śtwer","shtwer","cuatro","","Para lo femenino, śtwāra."],
+["piś","pish","cinco","",""],
+["ṣkas","shkas","seis","",""]],
+"f":[
+["tarya","tarya","tres (con femenino)","",""],
+["lkwarwa","lkwarwa","veces","",""],
+["śem","shem","vino","",""],
+["prasaṃnake","prasannake","Prasánnaka","",""],
+["wī","wi","dos (con años)","",""],
+["pikla","pikla","años","",""]],
+"p":[
+["tarya lkwarwa śem prasaṃnake","tarya lkwarwa shem prasannake","Tres veces vino Prasánnaka",[]],
+["wī pikla","wi pikla","Dos años",[]]],
+"g":["Contar en el desierto","Uno, tres y cuatro cambian según con qué vayan: trai para lo masculino y tarya para lo femenino. Antapi es «los dos», ambos. Hay además una forma solo para las cosas que van de dos en dos: kenī, las dos rodillas; eśane, los dos ojos.",[0,1]]},
+
+{"n":"Del 7 al 1000",
+"w":[
+["ṣukt","shukt","siete","",""],
+["okt","okt","ocho","",""],
+["ñu","ñu","nueve","",""],
+["śak","shak","diez","",""],
+["kante","kante","cien","",""],
+["yaltse","yaltse","mil","",""]],
+"f":[
+["kṣunne","kshunne","en el año (de un rey)","",""],
+["trice","triche","tercero","",""],
+["menne","menne","en el mes","",""],
+["ṣuktne","shuktne","en el siete","",""],
+["känte","kënte","cientos","",""]],
+"p":[
+["ñu kṣunne trice menne śak ṣuktne","ñu kshunne triche menne shak shuktne","En el año nueve, en el mes tercero, en el diecisiete (diez, siete)",[]],
+["piś känte","pish kënte","Cinco cientos",[]]],
+"g":["Poner la fecha","Śak ṣukt es diez-siete, diecisiete, y piś känte, cinco cientos. Las fechas cuentan los años del rey que reina: la primera frase es el principio de un documento de verdad, fechado «en tiempos del gran rey de Kucha».",[0,1]]},
+
+{"n":"El tiempo",
+"w":[
+["kauṃ","kaun","sol/día","",""],
+["meñe","meñe","luna/mes","",""],
+["ścirye","shchirye","estrella","",""],
+["swese","swese","lluvia","",""],
+["yente","yente","viento","",""],
+["krośce","kroshche","frío","",""]],
+"f":[
+["suwoy","suwoy","llovía","",""],
+["cau","chau","en ese","",""],
+["preke","preke","momento","",""],
+["kauc","kauch","alto","",""],
+["ka","ka","ya","",""],
+["kaum","kaum","sol (otra grafía)","",""]],
+"p":[
+["swese suwoy cau preke","swese suwoy chau preke","En ese momento llovía lluvia",[]],
+["kauc ka kaum ṣai","kauch ka kaum shai","El sol ya estaba alto",[]]],
+"g":["El cielo manda","Kauṃ es a la vez el sol y el día, y meñe, la luna y el mes. Suwoy es «llovía», de la misma raíz que swese, lluvia. El este se dice kauṃ-pirko, donde sale el sol.",[0,1]]},
+
+{"n":"Ahora y siempre",
+"w":[
+["ñake","ñake","ahora","","También ñke."],
+["kästwer","këstwer","de noche","",""],
+["iṅkauṃ","inkaun","de día","",""],
+["ṣek","shek","siempre","",""],
+["pikul","pikul","año","",""],
+["preke","preke","momento/tiempo","",""]],
+"f":[
+["cisa","chisa","a ti/más que tú","",""],
+["prāskau","praskau","temo","",""],
+["pon","pon","todo","",""],
+["prekenne","prekenne","en el momento","",""],
+["attsaik","attsaik","muy","",""],
+["totkā","totka","corta","",""]],
+"p":[
+["cisa prāskau pon prekenne","chisa praskau pon prekenne","Te temo en todo momento",[]],
+["ñake śaul attsaik totkā","ñake shaul attsaik totka","Ahora la vida es muy corta",[]]],
+"g":["Mandar","Para mandar se pone p- delante del verbo: päklyauṣso, escuchad; pokse-ñ, dime; petes, dad. La -s o -so del final quiere decir que se manda a varios.",[]]},
+
+{"n":"La naturaleza",
+"w":[
+["ṣale","shale","montaña","",""],
+["cake","chake","río","",""],
+["lyam","lyam","lago/mar","",""],
+["stām","stam","árbol","",""],
+["keṃ","ken","tierra/suelo","",""],
+["wartto","wartto","bosque","",""]],
+"f":[
+["gāṅkne","gankne","en el Ganges","",""],
+["olyitau","olyitau","barquero","",""],
+["nigrot","nigrot","higuera de Bengala","",""],
+["ñor","ñor","debajo de","",""]],
+"p":[
+["gāṅkne olyitau nes twe","gankne olyitau nes twe","Eres barquero en el Ganges",[]],
+["nigrot stām ñor","nigrot stam ñor","Debajo del árbol, la higuera de Bengala",[]]],
+"g":["Dentro, con -ne","El final -ne es «en»: gāṅkne, en el Ganges; wartone, en el bosque; ipprerne, en el cielo. Kucha está entre las montañas Tian Shan y el desierto del Taklamakán, y vive del agua que baja de la nieve.",[0]]},
+
+{"n":"Animales",
+"w":[
+["yakwe","yakwe","caballo","","El mismo que el latín equus, del que viene «equino»."],
+["ku","ku","perro","",""],
+["keᵤ","keu","vaca","",""],
+["eye","eye","oveja/cabra","",""],
+["oṅkolmo","onkolmo","elefante","",""],
+["ṣecake","shechake","león","",""]],
+"f":[
+["klautso","klautso","oreja","",""],
+["ramt","ramt","como","",""],
+["oṅkolmantse","onkolmantse","del elefante","",""],
+["orotsana","orotsana","grandes (con femenino)","",""],
+["awi","awi","ovejas (hembras)","",""]],
+"p":[
+["klautso ramt oṅkolmantse","klautso ramt onkolmantse","Como la oreja del elefante",[]],
+["orotsana awi","orotsana awi","Ovejas grandes",[]]],
+"g":["Contar ovejas","La segunda frase es de las cuentas de un monasterio, que apuntaba su rebaño. También se conserva un libro de adivinar con animales: un elefante con un topo anunciaba pensamientos sobre el grano. Con caballos, burros, bueyes y camellos se movían las caravanas.",[1]]},
+
+{"n":"El cuerpo",
+"w":[
+["āśce","ashche","cabeza","",""],
+["ek","ek","ojo","","Los dos ojos, eśane."],
+["klautso","klautso","oreja","","Los dos oídos, klausane."],
+["koyn","koyn","boca","",""],
+["ṣar","shar","mano","",""],
+["paiyye","paiyye","pie","",""]],
+"f":[
+["ṣarsa","sharsa","de la mano/con la mano","",""],
+["eṅsate-ne","ensatene","lo tomó","",""],
+["wesäñ","wesëñ","nuestras/nuestro","",""],
+["ṣarnene","sharnene","en las manos","",""],
+["kekamu","kekamu","venido/caído","",""]],
+"p":[
+["ṣarsa eṅsate-ne","sharsa ensatene","Lo tomó de la mano",[]],
+["wesäñ ñake ṣarnene kekamu nest","wesëñ ñake sharnene kekamu nest","Ahora has caído en nuestras manos",[]]],
+"g":["Con la mano","El final -sa es «con» o «por medio de»: ṣarsa, con la mano. Las partes del cuerpo que van de dos en dos tienen su propia forma: ṣarne, las dos manos.",[0,1]]},
+
+{"n":"La salud",
+"w":[
+["teki","teki","enfermedad","",""],
+["sāṃtke","santke","medicina","",""],
+["saṃtkīnau","santkinau","médico","",""],
+["arañce","arañche","corazón","",""],
+["yasar","yasar","sangre","",""],
+["kektseñe","kektseñe","cuerpo","",""]],
+"f":[
+["ciṣy'","chishy","tuyo","",""],
+["araś","arash","corazón (complemento directo)","",""],
+["ñi","ñi","a mí/mi","",""],
+["sälkāte","sëlkate","arrancó","",""],
+["klawāte-ne","klawatene","le dio un masaje","",""],
+["lyawā-ne","lyawane","lo frotó","",""]],
+"p":[
+["ciṣy' araś ñi sälkāte","chishy arash ñi sëlkate","Me arrancó el corazón, que era tuyo",[]],
+["klawāte-ne lyawā-ne","klawatene lyawane","Le dio un masaje y lo frotó",[]]],
+"g":["Recetas","Se conservan recetas médicas en tocario, muchas traducidas de la medicina india, con pimienta, miel y manteca. Arañce es el corazón que late y también el que siente; araś es la misma palabra cuando recibe la acción.",[0]]},
+
+{"n":"Los colores",
+"w":[
+["ārkwi","arkwi","blanco","",""],
+["erkent","erkent","negro","",""],
+["ratre","ratre","rojo","",""],
+["tute","tute","amarillo","",""],
+["motartstse","motartstse","verde","",""],
+["ysāṣṣe","ysashe","dorado/de oro","","De yasa, oro."]],
+"f":[
+["spharir","sparir","cristal","",""],
+["tsrermenne","tsrermenne","en fosos","",""],
+["ysaṣṣeṃ","ysashen","de oro (varios)","",""],
+["po","po","todos/todo","",""],
+["ketwi","ketwi","adornos","",""],
+["ñkäñceṃne","ñkëñchenne","en los de plata","",""]],
+"p":[
+["spharir tsrermenne ysaṣṣeṃ","sparir tsrermenne ysashen","Cristal en fosos de oro",[]],
+["po ketwi ñkäñceṃne","po ketwi ñkëñchenne","Todos los adornos, en los de plata",[]]],
+"g":["De qué es","Con -ṣṣe se hacen palabras que dicen de qué es algo: ysāṣṣe, de oro; ñäkcye, de los dioses. Las cuevas de Kizil, cerca de Kucha, guardan lo que pintaban: mucho azul de lapislázuli, verde, blanco y ocre.",[0,1]]},
+
+{"n":"Grande y pequeño",
+"w":[
+["orotstse","orotstse","grande","","Para lo femenino, orotstsa."],
+["lykaśke","lykashke","pequeño","",""],
+["ñuwe","ñuwe","nuevo","",""],
+["ktsaitstse","ktsaitstse","viejo","",""],
+["yolo","yolo","malo/mal","",""],
+["pärkare","përkare","largo","",""]],
+"f":[
+["pkwalle","pkwal-le","hay que esperar","",""],
+["yolaiṃmeṃ","yolaimmen","del malo","",""],
+["yāmor","yamor","obra/acto","",""],
+["āntpi","antpi","ambas","",""],
+["nesteṃ","nesten","existen las dos","",""]],
+"p":[
+["yolo pkwalle yolaiṃmeṃ ṣek","yolo pkwal-le yolaimmen shek","Del malo hay que esperar siempre el mal",[]],
+["kartse yāmor yolo yāmor āntpi mā nesteṃ","kartse yamor yolo yamor antpi ma nesten","Obra buena, obra mala: las dos no existen",[]]],
+"g":["Mejor que","Para comparar no hace falta «más»: se dice śpālmeṃ, excelente, y la otra persona con -sa. Ñissa śpālmeṃ, mejor que yo. La segunda frase no es una enseñanza budista: la dice en el cuento uno que no cree en nada.",[1]]},
+
+{"n":"De viaje",
+"w":[
+["ytārye","ytarye","camino","",""],
+["rīye","riye","ciudad","",""],
+["kwaṣo","kwasho","aldea","",""],
+["kokale","kokale","carro","",""],
+["olyi","olyi","barca","",""],
+["yapoy","yapoy","país","",""]],
+"f":[
+["ṣañ","shañ","su propio","",""],
+["ytāri","ytari","camino (complemento directo)","",""],
+["masa","masa","se fue","",""],
+["wāya","waya","llevó","",""],
+["ci","chi","te","",""],
+["lauke","lauke","lejos","",""]],
+"p":[
+["ṣañ ytāri masa","shañ ytari masa","Se fue por su camino",["masa ṣañ ytāri","ṣañ masa ytāri"]],
+["wāya ci lauke","waya chi lauke","Te llevó lejos",[]]],
+"g":["Los pasos de la caravana","Junto a Kucha se hallaron cientos de tablillas de madera del siglo VII: son pases de caravana, donde se apuntaba quién iba, con cuántas personas, burros, caballos y bueyes, y hasta dónde podía pasar.",[0]]},
+
+{"n":"Comprar y dar",
+"w":[
+["käryorttau","këryorttau","mercader","","De käry-, comprar."],
+["yasa","yasa","oro","",""],
+["ñkante","ñkante","plata","",""],
+["pito","pito","precio","",""],
+["peri","peri","deuda","",""],
+["āyor","ayor","regalo","",""]],
+"f":[
+["tañ","tañ","a ti (se da)","",""],
+["kc'","kch","ningún","",""],
+["aille","ail-le","que ha de dar","",""],
+["cwim","chwim","a él","",""],
+["nai","nai","pues/venga","",""],
+["kalas","kalas","llevad","",""]],
+"p":[
+["mā tañ kc' āyor aille nesau","ma tañ kch ayor ail-le nesau","No soy quien te ha de dar ningún regalo",[]],
+["cwim nai kalas","chwim nai kalas","¡Llevádselo a él!",[]]],
+"g":["Cómo se llamaban ellos","«Tocario» es un nombre que les pusieron los estudiosos. En sus documentos se ve el suyo: kᵤśiññe, de Kucha. Los mercaderes llevaban seda, papel, especias, caballos y también ideas y religiones.",[]]},
+
+{"n":"El rey",
+"w":[
+["walo","walo","rey","","Del rey, lānte."],
+["lāntsa","lantsa","reina","",""],
+["amāc","amach","ministro","",""],
+["retke","retke","ejército","",""],
+["kertte","kertte","espada","","También kerte."],
+["etre","etre","héroe","",""]],
+"f":[
+["kerte","kerte","espada (otra grafía)","",""],
+["yāmṣate","yamshate","hizo/mandó hacer","",""],
+["smimane","smimane","sonriendo","",""],
+["weṣṣäṃ","weshën","dice","",""]],
+"p":[
+["walo ke kerte yāmṣate","walo ke kerte yamshate","El rey hizo una espada",[]],
+["smimane walo weṣṣäṃ","smimane walo weshën","Sonriendo, el rey dice",[]]],
+"g":["Los finales del rey","Walo, el rey que hace algo; lant, el rey al que se le hace; lānte, del rey; lāntaś, al rey. El tocario tiene casos, como el latín, y además pega finales para decir en, con, desde o hacia.",[0]]},
+
+{"n":"Miedo y valor",
+"w":[
+["prosko","prosko","miedo","",""],
+["śaul","shaul","vida","",""],
+["srukalñe","srukalñe","muerte","",""],
+["sāṃ","san","enemigo","",""],
+["maiyyo","maiyyo","fuerza","",""],
+["spelke","spelke","empeño","",""]],
+"f":[
+["prāskat","praskat","temas","",""],
+["pontas","pontas","de todos","",""],
+["srukelle","srukel-le","que ha de morir","",""],
+["ṣäñ","shëñ","su propia","",""],
+["rīnäskenträ","rinëskentrë","renuncian a","",""]],
+"p":[
+["mā twe prāskat","ma twe praskat","No temas tú",[]],
+["pontas srukelle","pontas srukel-le","De todos, el que ha de morir",[]],
+["ṣäñ śaul rīnäskenträ","shëñ shaul rinëskentrë","Renuncian a su propia vida",[]]],
+"g":["Hay que","Con -lle o -lye se dice lo que hay que hacer o lo que va a pasar sin remedio: srukelle, que ha de morir; śwālle, que se come. En negativo, lo que no se puede o no se debe.",[1]]},
+
+{"n":"El amor",
+"w":[
+["larauñe","larauñe","amor","",""],
+["lāre","lare","querido","",""],
+["akālk","akalk","deseo","",""],
+["palsko","palsko","mente/pensamiento","",""],
+["tsārwo","tsarwo","alegría","",""],
+["krāso","kraso","tormento","",""]],
+"f":[
+["ra","ra","tampoco","",""],
+["postaṃ","postan","después","",""],
+["mäsketär-ñ","mësketërñ","será para mí","",""],
+["sanai","sanai","una sola","",""],
+["ṣaryompa","sharyompa","con la persona amada","",""],
+["śāyau","shayau","viviré","",""]],
+"p":[
+["mā ra postaṃ cisa lāre mäsketär-ñ","ma ra postan chisa lare mësketërñ","Tampoco después será para mí nadie más querido que tú",[]],
+["sanai ṣaryompa śāyau","sanai sharyompa shayau","Viviré con una sola persona amada",[]]],
+"g":["El poema de amor","Casi todo lo que queda en tocario es religioso. Hay una excepción famosa: un poema de amor, el manuscrito THT 496, de Berlín. Alguien habla a la persona amada, que ya no está. De ahí son estas dos frases.",[0,1]]},
+
+{"n":"Buda y los monjes",
+"w":[
+["pudñäkte","pudñëkte","Buda","","Pud- es Buda y ñäkte, dios."],
+["ñakte","ñakte","dios","",""],
+["ṣamāne","shamane","monje","","De la misma palabra india que, muy lejos, quizá dio «chamán»."],
+["pelaikne","pelaikne","ley/doctrina","",""],
+["käṣṣī","këshi","maestro","",""],
+["akalṣälle","akalshël-le","alumno","",""]],
+"f":[
+["spantai","spantai","con confianza","",""],
+["käṣṣi","këshi","maestro (otra grafía)","",""],
+["weṃ","wen","que hable","",""],
+["yopsā","yopsa","entró","",""],
+["rine","rine","en la ciudad","",""]],
+"p":[
+["spantai käṣṣi weṃ","spantai këshi wen","Que el maestro hable con confianza",[]],
+["yopsā pudñäkte rine","yopsa pudñëkte rine","Buda entró en la ciudad",[]]],
+"g":["Monasterios","Kucha era un gran centro budista, con cuevas pintadas y miles de monjes. De allí era Kumarajiva, que tradujo al chino textos que se siguen leyendo hoy. Käṣṣī traduce la palabra india para maestro y suena distinta de todas las demás lenguas de la familia.",[0]]},
+
+{"n":"Verbos I",
+"w":[
+["lkātsi","lkatsi","ver","",""],
+["klyauṣtsi","klyaushtsi","oír","",""],
+["wentsi","wentsi","decir","",""],
+["yāmtsi","yamtsi","hacer","",""],
+["yatsi","yatsi","ir","",""],
+["aitsi","aitsi","dar","",""]],
+"f":[
+["poyśiṃś","poyshinsh","al que todo lo sabe","",""],
+["ānande","anande","Ánanda","",""],
+["llek","l-lek","otro","",""],
+["tu","tu","eso","",""],
+["campäṃ","champën","puede","",""]],
+"p":[
+["akalṣälle weṣṣäṃ","akalshël-le weshën","El alumno dice",[]],
+["weña poyśiṃś ānande","weña poyshinsh anande","Ánanda le dijo al que todo lo sabe",[]],
+["mā llek tu campäṃ","ma l-lek tu champën","Otro no puede eso",[]]],
+"g":["Dijo, dice","Weṣṣäṃ, dice; weña, dijo; weskeṃ, dicen; weñāre, dijeron. El pasado suele acabar en -a para uno y en -re para varios. Fíjate en lyama, se sentó; masa, se fue; klyauṣāre, oyeron.",[0,1]]},
+
+{"n":"Verbos II",
+"w":[
+["lantsi","lantsi","salir","",""],
+["rintsi","rintsi","dejar/abandonar","",""],
+["kärsatsi","kërsatsi","saber","",""],
+["nestsi","nestsi","ser","",""],
+["cmetsi","chmetsi","nacer","",""],
+["tsälpātsi","tsëlpatsi","liberarse","",""]],
+"f":[
+["pkārsa","pkarsa","sabe (es una orden)","",""],
+["klyomai","klyomai","noble señor","",""],
+["lyama","lyama","se sentó","",""],
+["śama","shama","se levantó","",""],
+["mas'","mas","fue","",""],
+["orkäntai","orkëntai","de un lado a otro","",""]],
+"p":[
+["te pkārsa klyomai","te pkarsa klyomai","Sabe esto, noble señor",[]],
+["lyama śama mas' orkäntai","lyama shama mas orkëntai","Se sentó, se levantó, fue de un lado a otro",[]]],
+"g":["Salir de casa","«Salir de casa», ostmeṃ lantsi, es hacerse monje: dejar la familia y los bienes. Por eso sale tanto en los textos.",[]]},
+
+{"n":"Ropa y adornos",
+"w":[
+["wastsi","wastsi","ropa/vestido","","Como «vestir»."],
+["kampāl","kampal","capa/manto","",""],
+["carke","charke","guirnalda","",""],
+["naumiye","naumiye","joya","",""],
+["klautsaiñe","klautsaiñe","pendiente","","De klautso, oreja."],
+["kenek","kenek","tela de algodón","",""]],
+"f":[
+["śarye","sharye","de encima","",""],
+["wassi","wassi","ropa (otra grafía)","",""],
+["rutkāte","rutkate","se quitó","",""],
+["snai","snai","sin","",""]],
+"p":[
+["śarye wassi rutkāte","sharye wassi rutkate","Se quitó la ropa de encima",[]],
+["snai peri","snai peri","Sin deuda",[]]],
+"g":["Cómo vestían","En las pinturas de Kizil los nobles de Kucha llevan abrigos largos con solapas y ribetes, cinturón de placas y espada, y muchos tienen el pelo claro. Ellas, mangas anchas y corpiños ajustados.",[0]]},
+
+{"n":"Escribir y saber",
+"w":[
+["parso","parso","carta","",""],
+["akṣār","akshar","sílaba/letra","",""],
+["keś","kesh","número/cuenta","",""],
+["empreṃ","empren","verdad","",""],
+["waike","waike","mentira","",""],
+["aiśamñe","aishamñe","sabiduría","",""]],
+"f":[
+["weṣṣälle","weshël-le","que se ha de decir","",""],
+["watkäṣṣäṃ","watkëshën","manda","",""],
+["upādhyāye","upadyaye","el maestro (título indio)","",""]],
+"p":[
+["mā ste waike weṣṣälle","ma ste waike weshël-le","No hay que decir mentiras",[]],
+["mäkte watkäṣṣäṃ upādhyāye","mëkte watkëshën upadyaye","Como manda el maestro",[]]],
+"g":["La letra","El tocario se escribía de izquierda a derecha, con una letra venida de la India, el brahmi, sobre hojas alargadas de papel, tablillas y paredes. En la sección de letras está la escritura madre.",[0]]},
+
+{"n":"Los sentidos",
+"w":[
+["were","were","olor","",""],
+["śūke","shuke","sabor","",""],
+["klene","klene","sonido","",""],
+["kene","kene","melodía","",""],
+["newe","newe","rugido","",""],
+["ersna","ersna","forma/belleza","",""]],
+"f":[
+["erene","erene","de aspecto","",""],
+["kartstsa","kartstsa","buena","",""],
+["werene","werene","de olor","",""],
+["śukene","shukene","de sabor","",""]],
+"p":[
+["iṅkauṃ kästwer","inkaun këstwer","Día y noche",[]],
+["erene kartstsa werene kartstsa śukene kartstsa","erene kartstsa werene kartstsa shukene kartstsa","Buena de aspecto, buena de olor y buena de sabor",[]]],
+"g":["Con qué música","Los poemas llevan escrito al principio el nombre de la melodía con que se cantaban. La música de Kucha hizo furor en la corte china de los Tang, con sus laúdes y tambores.",[]]},
+
+{"n":"El cuento de las gachas",
+"w":[
+["rṣāke","rshake","sabio/ermitaño","",""],
+["pintwāt","pintwat","limosna","",""],
+["śaiṣṣe","shaishe","mundo","",""],
+["cmel","chmel","nacimiento","",""],
+["śpālmeṃ","shpalmen","excelente/el mejor","",""],
+["bram-ñäkte","bramñëkte","el dios Brahma","",""]],
+"f":[
+["sam","sam","ese sabio","",""],
+["posa","posa","más que todos","",""],
+["purwar","purwar","acepta","",""],
+["wesanmeṃ","wesanmen","de nosotros","",""],
+["pinwāt","pinwat","limosna (otra grafía)","",""],
+["rṣāka","rshaka","sabio (al llamarlo)","",""]],
+"p":[
+["sam rṣāke posa śpālmeṃ ste","sam rshake posa shpalmen ste","Ese sabio es el mejor de todos",[]],
+["purwar wesanmeṃ pinwāt rṣāka","purwar wesanmen pinwat rshaka","Acepta limosna de nosotros, sabio",[]]],
+"g":["Dos hermanas y un plato","Las hermanas Nanda y Nandábala hacen unas gachas y quieren darlas al mejor sabio del mundo. Los dioses se disfrazan de sabios y las van mandando a otro mejor, hasta que encuentran, sentado junto al río, al que será Buda. Estas dos frases son de ese cuento, el manuscrito THT 107.",[1,0]]}]}

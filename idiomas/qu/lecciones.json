@@ -1,0 +1,631 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, presentarse, la familia, la casa, comer, contar, el cielo y los animales.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]],
+["A1","Por el Qhapaq Ñan","Cantar, querer, el camino, el trabajo, el mercado, las montañas y los incas.",[16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Rimaykullayki",
+"w":[
+["rimaykullayki","rimaykulláyki","hola (te hablo)","",""],
+["allillanchu","allillánchu","qué tal","",""],
+["allillanmi","allillánmi","muy bien","",""],
+["arí","arí","sí","",""],
+["mana","mána","no","",""],
+["tupananchiskama","tupananchiskáma","hasta que nos encontremos","",""]],
+"f":[
+],
+"p":[
+["Rimaykullayki.","rimaykulláyki","Hola.",[]],
+["Allillanchu?","allillánchu","¿Qué tal?",[]],
+["Allillanmi.","allillánmi","Muy bien.",[]],
+["Tupananchiskama!","tupananchiskáma","¡Hasta que nos encontremos!",[]]],
+"g":["La lengua de los incas","El quechua es la lengua indígena más hablada de América: unos ocho millones de personas, en Perú, Bolivia, Ecuador y más países. Los incas la extendieron por los Andes, y antes ya se hablaba en la costa. Este curso sigue el de Cuzco. La fuerza va casi siempre en la penúltima sílaba.",[]]},
+
+{"n":"Imaynataq kashanki?",
+"w":[
+["imaynataq","imaynátaj","cómo","",""],
+["kashanki","kashánki","estás","",""],
+["kashani","kasháni","estoy","",""],
+["allinmi","allínmi","bien","",""],
+["ñuqa","ñóqa","yo","",""],
+["qan","qan","tú","",""]],
+"f":[
+["llakisqan","llakésqan","triste","",""],
+["kusikushani","kusikusháni","estoy contento","",""]],
+"p":[
+["Imaynataq kashanki?","imaynátaj kashánki","¿Cómo estás?",[]],
+["Allinmi kashani.","allínmi kasháni","Estoy bien.",[]],
+["Llakisqan kashani.","llakésqan kasháni","Estoy triste.",[]],
+["Kusikushani.","kusikusháni","Estoy contento.",[]]],
+"g":["Todo va detrás","En quechua las palabras crecen por la cola. -ni es yo, -nki es tú: kashani, kashanki. Y -mi, en allinmi, quiere decir «lo sé yo mismo»: si te lo han contado, se dice de otra manera, con -si.",[0,1,2]]},
+
+{"n":"Sutiy",
+"w":[
+["suti","súti","nombre","",""],
+["sutiyki","sutíyki","tu nombre","",""],
+["sutiy","sútiy","mi nombre","",""],
+["imataq","imátaj","qué","",""],
+["pitaq","pítaj","quién","",""],
+["pay","pay","él/ella","",""]],
+"f":[
+["Jack","yak","Jack","",""],
+["kay","kay","esto/este","",""],
+["chay","chay","eso/ese","",""]],
+"p":[
+["Imataq sutiyki?","imátaj sutíyki","¿Cuál es tu nombre?",[]],
+["Jack sutiy.","yak sútiy","Mi nombre es Jack.",[]],
+["Pitaq pay?","pítaj pay","¿Quién es él?",[]],
+["Imataq kay?","imátaj kay","¿Qué es esto?",[]],
+["Imataq chay?","imátaj chay","¿Qué es eso?",[]]],
+"g":["Mi y tu, al final","-y es mío y -yki es tuyo: suti, sutiy, sutiyki. No hay género: pay vale para él y para ella. Tampoco hace falta el verbo ser: Jack sutiy.",[0,1,2]]},
+
+{"n":"Runasimi",
+"w":[
+["runasimi","runasími","quechua (lengua de la gente)","",""],
+["simi","sími","boca/lengua","",""],
+["rimani","rimáni","hablo","",""],
+["yachani","yacháni","sé","",""],
+["yachakuni","yachakúni","aprendo","",""],
+["runa","rúna","persona","",""]],
+"f":[
+["runasimita","runasimíta","quechua (al hablarlo)","",""],
+["yachanichu","yachaníchu","sé (al negar)","",""],
+["kanki","kánki","eres","",""]],
+"p":[
+["Ñuqa rimani.","ñóqa rimáni","Yo hablo.",[]],
+["Yachakuni runasimita.","yachakúni runasimíta","Aprendo quechua.",[]],
+["Mana yachanichu.","mána yachaníchu","No sé.",[]],
+["Runa kanki.","rúna kánki","Eres una persona.",[]]],
+"g":["La boca de la gente","Runa es la persona, y simi, la boca: runasimi, la lengua de la gente. Así la llaman los que la hablan. Para negar se abraza el verbo: mana… -chu. Y -ta marca a quién o qué: runasimita.",[1,2]]},
+
+{"n":"Maymanta?",
+"w":[
+["maymantataq","maymantátaj","de dónde","",""],
+["maypitaq","maypítaj","dónde","",""],
+["llaqta","llájta","pueblo","",""],
+["tiyakuni","tiyakúni","vivo (en un sitio)","",""],
+["hamuy","jámuy","ven","",""],
+["wasi","huási","casa","",""]],
+"f":[
+["hamunki","jamúnki","vienes","",""],
+["llaqtapi","llajtápi","en el pueblo","",""],
+["haku","jáku","vamos","",""],
+["wasiyta","huasíyta","a mi casa","",""]],
+"p":[
+["Maymantataq kanki?","maymantátaj kánki","¿De dónde eres?",[]],
+["Maymantataq hamunki?","maymantátaj jamúnki","¿De dónde vienes?",[]],
+["Kay llaqtapi tiyakuni.","kay llajtápi tiyakúni","Vivo en este pueblo.",[]],
+["Haku wasiyta!","jáku huasíyta","¡Vamos a mi casa!",[]]],
+"g":["En, de, a","-pi es en, -manta es de, desde, y -man es hacia: llaqtapi, en el pueblo; llaqtamanta, del pueblo; llaqtaman, al pueblo. No hay preposiciones: son todas colas.",[0,2]]},
+
+{"n":"Ayllu",
+"w":[
+["ayllu","áyllu","familia/comunidad","",""],
+["mama","máma","madre","",""],
+["tayta","táyta","padre","",""],
+["wawa","huáhua","bebé","",""],
+["warmi","huármi","mujer","",""],
+["qhari","qhári","hombre","",""]],
+"f":[
+["mamayki","mamáyki","tu madre","",""],
+["kashan","káshan","está","",""],
+["hayk'an","jáyk'an","cuántos","",""],
+["wawqiykikuna","huauqeykikúna","tus hermanos","",""],
+["warmiyuq","huarmíyoj","con esposa","",""],
+["kankichu","kankíchu","eres (al preguntar)","",""]],
+"p":[
+["Maypitaq mamayki kashan?","maypítaj mamáyki káshan","¿Dónde está tu madre?",[]],
+["Hayk'an wawqiykikuna?","jáyk'an huauqeykikúna","¿Cuántos son tus hermanos?",[]],
+["Warmiyuq kankichu?","huarmíyoj kankíchu","¿Eres hombre con esposa?",[]],
+["Wawa kanki.","huáhua kánki","Eres un bebé.",[]]],
+"g":["El ayllu","Es la familia grande y también la comunidad que comparte tierras. El hombre llama wawqi a su hermano y pana a su hermana; la mujer los llama tura y ñaña. De wawa, bebé, viene «guagua» en los Andes.",[0,1,2]]},
+
+{"n":"Wasi",
+"w":[
+["wasiy","huásiy","mi casa","",""],
+["wasiyki","huasíyki","tu casa","",""],
+["punku","púnku","puerta","",""],
+["nina","nína","fuego","",""],
+["mesa","mésa","mesa","",""],
+["sumaq","súmaj","hermoso","",""]],
+"f":[
+["wasiykichu","huasiykíchu","tu casa (al preguntar)","",""],
+["wasiqa","huaséqa","la casa (de la que hablo)","",""],
+["sumaqmi","sumájmi","es hermoso","",""],
+["chayqa","cháyqa","eso (de lo que hablo)","",""],
+["taytay","táytay","mi padre","",""],
+["wasiypi","huasíypi","en mi casa","",""]],
+"p":[
+["Chay wasiykichu?","chay huasiykíchu","¿Esa es tu casa?",[]],
+["Arí, chayqa wasiy.","arí cháyqa huásiy","Sí, esa es mi casa.",[]],
+["Kay wasiqa sumaqmi.","kay huaséqa sumájmi","Esta casa es hermosa.",[]],
+["Taytay wasiypi kashan.","táytay huasíypi káshan","Mi padre está en mi casa.",[]]],
+"g":["En cuanto a la casa","-qa señala de qué se está hablando: wasiqa, «la casa, digo». Y -chu, al final, pregunta: wasiykichu, ¿tu casa? Las casas incas se hacían con piedras encajadas sin mezcla, y no cabe un cuchillo entre ellas.",[0,2,3]]},
+
+{"n":"Mikhuy",
+"w":[
+["mikhuy","míkhuy","comer/comida","",""],
+["papa","pápa","patata","",""],
+["aycha","áycha","carne","",""],
+["sara","sára","maíz","",""],
+["t'anta","t'ánta","pan","",""],
+["mikhuni","mikhúni","como (yo)","",""]],
+"f":[
+["mikhusun","mikhúsun","comeremos","",""],
+["aychata","aycháta","carne (al comerla)","",""],
+["mikhuyta","mikhúyta","comer (al quererlo)","",""],
+["munankichu","munankíchu","quieres (al preguntar)","",""]],
+"p":[
+["Ñuqa mikhuni.","ñóqa mikhúni","Yo como.",[]],
+["Haku mikhusun.","jáku mikhúsun","Vamos, comeremos.",[]],
+["Ñuqa aychata mikhuni.","ñóqa aycháta mikhúni","Yo como carne.",[]],
+["Mikhuyta munankichu?","mikhúyta munankíchu","¿Quieres comer?",[]]],
+"g":["Tres mil papas","Papa es quechua, y en los Andes hay más de tres mil clases. También son quechuas cancha, choclo, quinua, llama, cóndor, puma, pampa y carpa. La kh lleva un soplo, y la t' de t'anta, un chasquido.",[1,2,3]]},
+
+{"n":"Unu",
+"w":[
+["unu","únu","agua","",""],
+["quñi","qóñi","caliente","",""],
+["chiri","chíri","frío","",""],
+["kuka","kúka","coca","",""],
+["aqha","áqha","chicha (de maíz)","",""],
+["upyay","úpyay","beber","",""]],
+"f":[
+["kanchu","kánchu","¿hay?","",""],
+["yakuqa","yakóqa","el agua (otra palabra)","",""],
+["kawsachin","kausáchin","da vida","",""],
+["kukachata","kukacháta","coquita","",""],
+["akuykuni","akuykúni","masco","",""]],
+"p":[
+["Unu kanchu?","únu kánchu","¿Hay agua?",[]],
+["Quñi unu kanchu?","qóñi únu kánchu","¿Hay agua caliente?",[]],
+["Yakuqa kawsachin.","yakóqa kausáchin","El agua da vida.",[]],
+["Ñuqa kukachata akuykuni.","ñóqa kukacháta akuykúni","Yo masco coquita.",[]]],
+"g":["Unu y yaku","En Cuzco el agua es unu, y en Ayacucho y otros sitios, yaku. La hoja de coca se masca desde hace miles de años contra el hambre y el mal de altura, y se ofrece a la tierra. Con -cha se dice con cariño: kukacha.",[1,2,3]]},
+
+{"n":"Huk, iskay, kinsa",
+"w":[
+["huk","juj","uno","",""],
+["iskay","ískay","dos","",""],
+["kinsa","kínsa","tres","",""],
+["tawa","táhua","cuatro","",""],
+["pisqa","pésqa","cinco","",""],
+["suqta","sójta","seis","",""]],
+"f":[
+["takishanku","takishánku","están cantando","",""]],
+"p":[
+["Huk, iskay, kinsa.","juj ískay kínsa","Uno, dos, tres.",[]],
+["Huk, iskay, kinsa, tawa, pisqa.","juj ískay kínsa táhua pésqa","Uno, dos, tres, cuatro, cinco.",[]],
+["Iskay warmi takishanku.","ískay huármi takishánku","Dos mujeres están cantando.",[]],
+["Tawa runa takishanku.","táhua rúna takishánku","Cuatro personas están cantando.",[]]],
+"g":["Las cuatro partes juntas","De tawa, cuatro, sale Tawantinsuyu, «las cuatro regiones juntas», el nombre que los incas daban a su país. Detrás de un número no hace falta plural: iskay warmi, dos mujer.",[2,3]]},
+
+{"n":"Hayk'a wata?",
+"w":[
+["qanchis","qánchis","siete","",""],
+["pusaq","púsaj","ocho","",""],
+["isqun","ésqon","nueve","",""],
+["chunka","chúnka","diez","",""],
+["pachak","páchaj","cien","",""],
+["wata","huáta","año","",""]],
+"f":[
+["hayk'a","jáyk'a","cuánto","",""],
+["watayuqtaq","huatayójtaj","con años (al preguntar)","",""],
+["hukniyuq","jujníyoj","con uno","",""]],
+"p":[
+["Hayk'a watayuqtaq kanki?","jáyk'a huatayójtaj kánki","¿Cuántos años tienes?",[]],
+["Iskay chunka.","ískay chúnka","Veinte.",[]],
+["Chunka hukniyuq.","chúnka jujníyoj","Once.",[]]],
+"g":["Diez con uno","Los números son limpísimos: chunka hukniyuq, «diez con uno»; iskay chunka, dos dieces. Los incas los guardaban en khipus, cuerdas con nudos que contaban de diez en diez.",[0,1,2]]},
+
+{"n":"P'unchay",
+"w":[
+["p'unchay","p'únchay","día","",""],
+["tuta","túta","noche","",""],
+["kunan","kúnan","ahora/hoy","",""],
+["paqarin","paqárin","mañana","",""],
+["killa","kílla","luna/mes","",""],
+["inti","ínti","sol","",""]],
+"f":[
+["allin","állin","buen","",""],
+["paqarinkama","paqarinkáma","hasta mañana","",""],
+["k'anchan","k'ánchan","brilla","",""]],
+"p":[
+["Allin p'unchay.","állin p'únchay","Buen día.",[]],
+["Allin tuta.","állin túta","Buena noche.",[]],
+["Paqarinkama.","paqarinkáma","Hasta mañana.",[]],
+["Kunan inti k'anchan.","kúnan ínti k'ánchan","Hoy brilla el sol.",[]]],
+"g":["El futuro está detrás","Pacha es a la vez el tiempo y el mundo. Y ñawpa, delante, sirve para lo pasado, porque lo ya vivido se ve; lo que viene, qhipa, está a la espalda. Inti, el sol, era el padre de los incas.",[2,3]]},
+
+{"n":"Pacha",
+"w":[
+["pacha","pácha","tierra/tiempo","",""],
+["para","pára","lluvia","",""],
+["rit'i","rít'i","nieve","",""],
+["wayra","huáyra","viento","",""],
+["quyllur","qóyllur","estrella","",""],
+["phuyu","phúyu","nube","",""]],
+"f":[
+["parashan","paráshan","está lloviendo","",""],
+["rit'ishan","rit'íshan","está nevando","",""],
+["alalaw","alaláu","¡qué frío!","",""],
+["achachaw","achacháu","¡qué calor!","",""]],
+"p":[
+["Parashan.","paráshan","Está lloviendo.",[]],
+["Rit'ishan.","rit'íshan","Está nevando.",[]],
+["Alalaw!","alaláu","¡Qué frío!",[]],
+["Achachaw!","achacháu","¡Qué calor!",[]],
+["Pacha mama.","pácha máma","Madre tierra.",[]]],
+"g":["Alalaw, achachaw","El quechua tiene un grito para cada cosa: alalaw, frío; achachaw, calor o quemazón; ananaw, dolor; añañaw, qué rico. A la Pachamama se le da de beber antes que a nadie, echando un chorrito al suelo.",[2,3,4]]},
+
+{"n":"Llimp'ikuna",
+"w":[
+["puka","púka","rojo","",""],
+["yana","yána","negro","",""],
+["yuraq","yúraj","blanco","",""],
+["q'umir","q'ómir","verde","",""],
+["anqas","ánqas","azul","",""],
+["q'illu","q'éllu","amarillo","",""]],
+"f":[
+["manzana","manzána","manzana","",""],
+["pukami","pukámi","es rojo","",""],
+["michiqa","michéqa","el gato (del que hablo)","",""],
+["yanam","yánam","es negro","",""]],
+"p":[
+["Kay manzana pukami.","kay manzána pukámi","Esta manzana es roja.",[]],
+["Michiqa yanam.","michéqa yánam","El gato es negro.",[]],
+["Manzana kanki.","manzána kánki","Eres una manzana.",[]]],
+"g":["Mi o m","-mi, lo que sé de primera mano, se queda en -m detrás de vocal: yana, yanam. La q' y la k' se dicen con un golpe seco, sin aire de los pulmones. Con las lanas teñidas de estos colores se teje la historia de cada pueblo.",[0,1]]},
+
+{"n":"Uywakuna",
+"w":[
+["allqu","állqo","perro","",""],
+["michi","míchi","gato","",""],
+["llama","lláma","llama","",""],
+["kuntur","kúntur","cóndor","",""],
+["puma","púma","puma","",""],
+["challwa","chállhua","pez","",""]],
+"f":[
+["allquyqa","allqóyqa","mi perro (del que hablo)","",""],
+["hatunmi","jatúnmi","es grande","",""],
+["llamachu","llamáchu","¿una llama?","",""]],
+"p":[
+["Allquyqa hatunmi.","allqóyqa jatúnmi","Mi perro es grande.",[]],
+["Llamachu?","llamáchu","¿Una llama?",[]],
+["Allqu kanki.","állqo kánki","Eres un perro.",[]]],
+"g":["Cielo, tierra y mundo de abajo","El cóndor, el puma y la serpiente, amaru, son los tres mundos andinos: el de arriba, este y el de dentro. Dicen que Cuzco se trazó con forma de puma. Llama y cóndor las aprendimos del quechua.",[0,1]]},
+
+{"n":"Kurku",
+"w":[
+["uma","úma","cabeza","",""],
+["ñawi","ñáhui","ojo","",""],
+["maki","máki","mano","",""],
+["chaki","cháki","pie","",""],
+["sunqu","sónqo","corazón","",""],
+["rinri","rínri","oreja","",""]],
+"f":[
+["unqushani","onqosháni","estoy enfermo","",""],
+["ananaw","ananáu","¡qué dolor!","",""],
+["yanapaway","yanapáhuay","ayúdame","",""],
+["urpichay","urpíchay","palomita mía","",""],
+["sunquy","sónqoy","mi corazón","",""]],
+"p":[
+["Unqushani.","onqosháni","Estoy enfermo.",[]],
+["Ananaw!","ananáu","¡Qué dolor!",[]],
+["Yanapaway!","yanapáhuay","¡Ayúdame!",[]],
+["Urpichay sunquy.","urpíchay sónqoy","Palomita mía, mi corazón.",[]]],
+"g":["Gracias de corazón","Urpichay sunquy, palomita de mi corazón, es una forma muy fina de dar las gracias. Junto a la q, la i y la u se abren: sunqu suena «sónqo».",[3]]},
+
+{"n":"Taki",
+"w":[
+["takiy","tákiy","cantar/canción","",""],
+["tusuy","túsuy","bailar","",""],
+["takini","takíni","canto","",""],
+["tusuni","tusúni","bailo","",""],
+["raymi","ráymi","fiesta","",""],
+["pinkuyllu","pinkúyllu","flauta larga","",""]],
+"f":[
+["takisun","takísun","cantaremos","",""],
+["tususun","tusúsun","bailaremos","",""],
+["takiyqa","takéyqa","la canción","",""],
+["tusuchin","tusúchin","hace bailar","",""]],
+"p":[
+["Ñuqa takini.","ñóqa takíni","Yo canto.",[]],
+["Ñuqa tusuni.","ñóqa tusúni","Yo bailo.",[]],
+["Haku takisun.","jáku takísun","Vamos, cantaremos.",[]],
+["Haku tususun.","jáku tusúsun","Vamos, bailaremos.",[]],
+["Takiyqa tusuchin.","takéyqa tusúchin","La canción hace bailar.",[]]],
+"g":["Hacer que otro haga","-chi es «hacer que»: tusun, baila; tusuchin, hace bailar. El 24 de junio se celebra en Cuzco el Inti Raymi, la fiesta del sol, justo cuando empieza a alargar el día.",[2,3,4]]},
+
+{"n":"Munay",
+"w":[
+["munay","múnay","querer","",""],
+["munani","munáni","quiero","",""],
+["munayki","munáyki","te quiero","",""],
+["munasqay","munásqay","mi amor","",""],
+["much'ay","múch'ay","besar","",""],
+["khuyay","khúyay","amar con ternura","",""]],
+"f":[
+["munawanki","munahuánki","me quieres","",""],
+["munanichu","munaníchu","quiero (al negar)","",""],
+["payta","páyta","a él/a ella","",""]],
+"p":[
+["Munayki.","munáyki","Te quiero.",[]],
+["Arí, munawanki.","arí munahuánki","Sí, me quieres.",[]],
+["Payta munani.","páyta munáni","Lo quiero a él.",[]],
+["Mana munanichu.","mána munaníchu","No quiero.",[]]],
+"g":["Los dos en una palabra","El verbo dice quién quiere y a quién: munayki, yo a ti; munawanki, tú a mí. Munay es también «precioso»: munay warmi, mujer preciosa.",[0,1]]},
+
+{"n":"Ñan",
+"w":[
+["riy","riy","ir/ve","",""],
+["ñan","ñan","camino","",""],
+["puriy","púriy","caminar","",""],
+["purini","puríni","camino (yo)","",""],
+["paña","páña","derecha","",""],
+["lluq'i","llóq'e","izquierda","",""]],
+"f":[
+["pañaman","pañáman","a la derecha","",""],
+["muyuriy","muyúriy","gira","",""],
+["lluq'iman","lloq'éman","a la izquierda","",""],
+["maymantaq","maymántaj","adónde","",""],
+["rishanki","rishánki","estás yendo","",""]],
+"p":[
+["Ñuqa purini.","ñóqa puríni","Yo camino.",[]],
+["Pañaman muyuriy.","pañáman muyúriy","Gira a la derecha.",[]],
+["Lluq'iman muyuriy.","lloq'éman muyúriy","Gira a la izquierda.",[]],
+["Maymantaq rishanki?","maymántaj rishánki","¿Adónde estás yendo?",[]]],
+"g":["Qhapaq Ñan","El Camino Real de los incas sumaba más de 30.000 kilómetros, con puentes colgantes de paja trenzada. El de Q'eswachaka se vuelve a tejer cada junio, como hace quinientos años. Sin rueda ni caballos: a pie.",[1,2,3]]},
+
+{"n":"Yachay wasi",
+"w":[
+["yachay wasi","yáchay huási","escuela","",""],
+["yachay","yáchay","saber","",""],
+["ñawinchay","ñahuínchay","leer","",""],
+["qillqay","qéllqay","escribir","",""],
+["yachachiq","yacháchej","maestro","",""],
+["tapuy","tápuy","preguntar","",""]],
+"f":[
+["risaq","rísaj","iré","",""],
+["yachaywasiman","yachayhuasíman","a la escuela","",""],
+["ñawinchani","ñahuincháni","leo","",""],
+["mayistru","mayístru","maestro (del español)","",""]],
+"p":[
+["Ñuqa risaq yachaywasiman.","ñóqa rísaj yachayhuasíman","Yo iré a la escuela.",[]],
+["Ñuqa ñawinchani.","ñóqa ñahuincháni","Yo leo.",[]],
+["Pitaq mayistru?","pítaj mayístru","¿Quién es el maestro?",[]]],
+"g":["La casa del saber","Yachay wasi era ya la escuela de los nobles incas en Cuzco. Leer, ñawinchay, sale de ñawi, ojo: «ojear». El primer diccionario quechua lo imprimió en 1560, en Valladolid, fray Domingo de Santo Tomás.",[0,1]]},
+
+{"n":"Llank'ay",
+"w":[
+["llank'ay","llánk'ay","trabajar","",""],
+["chakra","chájra","campo de cultivo","",""],
+["ruway","rúhuay","hacer","",""],
+["away","áhuay","tejer","",""],
+["mink'a","mínk'a","trabajo entre todos","",""],
+["tarpuy","tárpuy","sembrar","",""]],
+"f":[
+["ruwashanki","ruhuashánki","estás haciendo","",""],
+["runakuna","runakúna","la gente","",""],
+["llank'an","llánk'an","trabaja","",""],
+["aylluypaq","ayllúypaj","para mi familia","",""],
+["llank'ani","llank'áni","trabajo (yo)","",""]],
+"p":[
+["Imataq ruwashanki?","imátaj ruhuashánki","¿Qué estás haciendo?",[]],
+["Runakuna llank'an.","runakúna llánk'an","La gente trabaja.",[]],
+["Aylluypaq llank'ani.","ayllúypaj llank'áni","Trabajo para mi familia.",[]]],
+"g":["Mink'a y ayni","La mink'a es el trabajo de todos para todos: un techo, una acequia, un camino. Después hay comida y música. -kuna hace el plural: runa, runakuna. Chakra es de donde viene «chacra».",[0,1,2]]},
+
+{"n":"Qhatu",
+"w":[
+["qhatu","qhátu","mercado","",""],
+["qullqi","qóllqe","dinero/plata","",""],
+["rantiy","rántiy","comprar","",""],
+["p'acha","p'ácha","ropa","",""],
+["lliklla","llíjlla","manta (de la espalda)","",""],
+["ch'ullu","ch'úllu","gorro (con orejeras)","",""]],
+"f":[
+["mayk'apitaq","mayk'apítaj","a cuánto está","",""],
+["pesoslla","pesóslla","solo pesos","",""],
+["valen","bálen","vale","",""],
+["liwruta","liurúta","libro (al comprarlo)","",""],
+["rantirqani","ranterqáni","compré","",""]],
+"p":[
+["P'acha allinmi.","p'ácha allínmi","La ropa está bien.",[]],
+["Mayk'apitaq kay papa?","mayk'apítaj kay pápa","¿A cuánto está esta patata?",[]],
+["Iskay pesoslla valen.","ískay pesóslla bálen","Vale solo dos pesos.",[]],
+["Huk liwruta rantirqani.","juj liurúta ranterqáni","Compré un libro.",[]]],
+"g":["-lla, con cariño","-lla quiere decir «solo, nada más», y además suaviza: por eso en el español de los Andes se oye tanto «nomasito». Hace el pasado -rqa: rantini, compro; rantirqani, compré.",[1,2,3]]},
+
+{"n":"Samay",
+"w":[
+["puñuy","púñuy","dormir","",""],
+["puñuni","puñúni","duermo","",""],
+["samay","sámay","descansar/aliento","",""],
+["samarikuy","samaríkuy","descansa","",""],
+["tiyay","tíyay","siéntate","",""],
+["musquy","mósqoy","soñar","",""]],
+"f":[
+["laruypi","larúypi","a mi lado","",""]],
+"p":[
+["Ñuqa puñuni.","ñóqa puñúni","Yo duermo.",[]],
+["Samarikuy.","samaríkuy","Descansa.",[]],
+["Hamuy, laruypi tiyay!","jámuy larúypi tíyay","Ven, ¡siéntate a mi lado!",[]]],
+"g":["Una lengua cortés","-ri y -yku ablandan las órdenes: samay es descansa, y samarikuy, descansa un poquito, anda. Samay es también el aliento, el soplo de vida.",[1,2]]},
+
+{"n":"Warmakuna",
+"w":[
+["warma","huárma","niño","",""],
+["pukllay","pújllay","jugar","",""],
+["asiy","ásiy","reír","",""],
+["waqay","huáqay","llorar","",""],
+["wiñay","huíñay","crecer/siempre","",""],
+["kusi","kúsi","alegre","",""]],
+"f":[
+["warmakunaqa","huarmakunáqa","los niños","",""],
+["pukllachunku","pujllachúnku","que jueguen","",""],
+["mikhuyqa","mikhóyqa","la comida","",""],
+["wiñachin","huiñáchin","hace crecer","",""],
+["llakikuyqa","llakikóyqa","la tristeza","",""],
+["waqachin","huaqáchin","hace llorar","",""]],
+"p":[
+["Warmakunaqa pukllachunku!","huarmakunáqa pujllachúnku","¡Los niños, que jueguen!",[]],
+["Mikhuyqa wiñachin.","mikhóyqa huiñáchin","La comida hace crecer.",[]],
+["Llakikuyqa waqachin.","llakikóyqa huaqáchin","La tristeza hace llorar.",[]]],
+"g":["El llanto y la risa","Otra vez -chi, «hacer que». En los Andes los niños iban envueltos en la lliklla, a la espalda de su madre, y a los dos años se les cortaba el pelo por primera vez en una fiesta, el rutuchikuy.",[0,1,2]]},
+
+{"n":"Ama",
+"w":[
+["ama","áma","no (al prohibir)","",""],
+["sua","súa","ladrón","",""],
+["llulla","llúlla","mentiroso","",""],
+["qilla","qélla","perezoso","",""],
+["llakiy","llákiy","pena","",""],
+["manchay","mánchay","miedo","",""]],
+"f":[
+["hamuychu","jamúychu","vengas","",""],
+["riychischu","riychíschu","os vayáis","",""],
+["kutin","kútin","otra vez","",""],
+["rimapay","rimápay","háblame","",""]],
+"p":[
+["Ama sua, ama llulla, ama qilla.","áma súa áma llúlla áma qélla","No seas ladrón, no seas mentiroso, no seas perezoso.",[]],
+["Ama hamuychu.","áma jamúychu","No vengas.",[]],
+["Ama riychischu.","áma riychíschu","No os vayáis.",[]],
+["Kutin rimapay.","kútin rimápay","Háblame otra vez.",[]]],
+"g":["Tres reglas","«Ama sua, ama llulla, ama qilla» se conoce como la ley de los incas, y Bolivia la puso en su Constitución. Los historiadores no están seguros de que sea tan antigua: no sale en las primeras crónicas.",[0,1,2]]},
+
+{"n":"Urqukuna",
+"w":[
+["urqu","órqo","montaña","",""],
+["mayu","máyu","río","",""],
+["qucha","qócha","lago","",""],
+["sach'a","sách'a","árbol","",""],
+["rumi","rúmi","piedra","",""],
+["t'ika","t'íka","flor","",""]],
+"f":[
+["mallkimanta","mallkimánta","del árbol","",""],
+["urmaymun","urmáymun","cae","",""],
+["hatun","játun","grande","",""],
+["kan","kan","hay","",""]],
+"p":[
+["Manzana mallkimanta urmaymun.","manzána mallkimánta urmáymun","La manzana cae del árbol.",[]],
+["Allin runakuna kan kay llaqtapi.","állin runakúna kan kay llajtápi","Hay buena gente en este pueblo.",[]],
+["Chay hatun wasiykichu?","chay játun huasiykíchu","¿Esa es tu casa grande?",[]]],
+"g":["Los apus","Las montañas altas son apus, señores que cuidan del pueblo, y se les habla. Machu Picchu es «montaña vieja», y Huayna Picchu, «montaña joven». En Cuzco, el del Ausangate es el más respetado.",[0]]},
+
+{"n":"Imayna?",
+"w":[
+["huch'uy","júch'uy","pequeño","",""],
+["suni","súni","largo/alto","",""],
+["mawk'a","máuk'a","viejo (de cosas)","",""],
+["musuq","músoj","nuevo","",""],
+["ancha","áncha","muy","",""],
+["karu","káru","lejos","",""]],
+"f":[
+["payqa","páyqa","él (del que hablo)","",""],
+["Pidrum","pídrum","es Pedro","",""],
+["paymi","páymi","él es","",""]],
+"p":[
+["Payqa suni.","páyqa súni","Él es alto.",[]],
+["Ancha allinmi.","áncha allínmi","Muy bien.",[]],
+["Kay runa Pidrum.","kay rúna pídrum","Esta persona es Pedro.",[]],
+["Paymi allin runa.","páymi állin rúna","Él es una buena persona.",[]]],
+"g":["Pedro en quechua","El quechua solo tiene tres vocales, a, i, u, y al tomar palabras del español las acomoda: Pidru, liwru, mayistru. Los adjetivos van siempre delante: allin runa, buena persona.",[2,3]]},
+
+{"n":"Kutimuy",
+"w":[
+["mayk'aq","máyk'aj","cuándo","",""],
+["ripuy","rípuy","irse","",""],
+["kutimuy","kutímuy","vuelve","",""],
+["qunqay","qónqay","olvidar","",""],
+["suyay","súyay","esperar","",""],
+["sapa","sápa","cada/solo","",""]],
+"f":[
+["llakikuyki","llakikúyki","te extraño","",""],
+["hayk'aqtaq","jayk'ájtaj","cuándo (al preguntar)","",""],
+["ripunki","ripúnki","te vas","",""],
+["munaptiyki","munaptíyki","si tú quieres","",""],
+["kutimusaq","kutimúsaj","volveré","",""]],
+"p":[
+["Ñuqa llakikuyki.","ñóqa llakikúyki","Yo te extraño.",[]],
+["Hayk'aqtaq ripunki?","jayk'ájtaj ripúnki","¿Cuándo te vas?",[]],
+["Munaptiyki kutimusaq.","munaptíyki kutimúsaj","Si tú quieres, volveré.",[]]],
+"g":["El harawi","El harawi era el canto triste de los incas, el de las despedidas, y de él sale el yaraví. -pti es «si» o «cuando» con otra persona: munaptiyki, si tú quieres.",[0,2]]},
+
+{"n":"Inkakuna",
+"w":[
+["Inka","ínka","inca","",""],
+["suyu","súyu","región","",""],
+["khipu","khípu","cuerdas con nudos","",""],
+["chaski","cháski","mensajero","",""],
+["apu","ápu","señor/montaña sagrada","",""],
+["quri","qóri","oro","",""]],
+"f":[
+["allinta","allínta","bien (hacerlo)","",""],
+["khipuy","khípuy","anuda","",""],
+["watuta","huatúta","el cordón","",""],
+["kutillan","kutíllan","solo veces","",""],
+["Machupikchutaqa","machupijchutáqa","a Machu Picchu","",""],
+["rirqani","rerqáni","fui","",""]],
+"p":[
+["Allinta khipuy chay watuta!","allínta khípuy chay huatúta","¡Anuda bien ese cordón!",[]],
+["Iskay kutillan Machupikchutaqa rirqani.","ískay kutíllan machupijchutáqa rerqáni","Fui a Machu Picchu solo dos veces.",[]],
+["Arí, haku!","arí jáku","¡Sí, vamos!",[]]],
+"g":["Los chaskis","Corrían por relevos, con un khipu y el recado de memoria, y un mensaje iba de Quito a Cuzco en unos diez días. Inka era solo el rey. El último que resistió, Túpac Amaru, murió en 1572.",[0,1]]},
+
+{"n":"Ayni",
+"w":[
+["yanapay","yanápay","ayudar","",""],
+["ayni","áyni","hoy por ti, mañana por mí","",""],
+["masi","mási","compañero","",""],
+["kuska","kúska","juntos","",""],
+["sulpayki","sulpáyki","gracias","",""],
+["allichu","allíchu","por favor","",""]],
+"f":[
+["pampachaykuway","pampachaykúhuay","perdóname","",""],
+["manam","mánam","no (con fuerza)","",""],
+["sapallaykichu","sapallaykíchu","tú solo","",""]],
+"p":[
+["Sulpayki.","sulpáyki","Gracias.",[]],
+["Allichu.","allíchu","Por favor.",[]],
+["Pampachaykuway.","pampachaykúhuay","Perdóname.",[]],
+["Manam sapallaykichu kashanki!","mánam sapallaykíchu kashánki","¡No estás tú solo!",[]]],
+"g":["Ayni","Hoy te ayudo yo con tu casa y mañana tú con la mía: es la ley no escrita de los pueblos andinos, y vale también con la tierra, que da si se le da.",[3]]},
+
+{"n":"Kawsay",
+"w":[
+["kawsay","káusay","vida/vivir","",""],
+["wañuy","huáñuy","muerte/morir","",""],
+["yuyay","yúyay","recuerdo/pensar","",""],
+["machu","máchu","viejo (de personas)","",""],
+["paqariy","paqáriy","nacer/amanecer","",""],
+["sami","sámi","dicha","",""]],
+"f":[
+["yuyarinichu","yuyariníchu","me acuerdo (al negar)","",""],
+["takishani","takisháni","estoy cantando","",""],
+["kawsanaypaq","kausanáypaj","para vivir","",""],
+["nipay","nípay","dímelo","",""]],
+"p":[
+["Mana yuyarinichu.","mána yuyariníchu","No me acuerdo.",[]],
+["Takishani kawsanaypaq.","takisháni kausanáypaj","Estoy cantando para vivir.",[]],
+["Kutin nipay.","kútin nípay","Dímelo otra vez.",[]]],
+"g":["Sumaq kawsay","«Buen vivir», vivir en paz con la gente y con la tierra: la idea está en la Constitución de Ecuador. El segundo ejemplo podría ser el lema de un músico callejero.",[1]]},
+
+{"n":"Wiñaypaq",
+"w":[
+["wiñaypaq","huiñáypaj","para siempre","",""],
+["illariy","illáriy","alba","",""],
+["kusikuy","kusíkuy","alegría","",""],
+["qhapaq","qhápaj","poderoso","",""],
+["hawa","jáhua","fuera/encima","",""],
+["ukhu","úkhu","dentro","",""]],
+"f":[
+["paqarimushan","paqarimúshan","está amaneciendo","",""],
+["illarimushan","illarimúshan","está clareando","",""],
+["rimaspay","rimáspay","cuando hablo","",""],
+["kusikuni","kusikúni","me alegro","",""],
+["kutikama","kutikáma","hasta la vez","",""]],
+"p":[
+["Paqarimushan, illarimushan.","paqarimúshan illarimúshan","Está amaneciendo, está clareando.",[]],
+["Rimaspay runasimita, kusikuni.","rimáspay runasimíta kusikúni","Cuando hablo quechua, me alegro.",[]],
+["Huk kutikama!","juj kutikáma","¡Hasta otra vez!",[]]],
+"g":["Has llegado al final","Ya sabes lo principal del quechua: que todo se dice por la cola. En «Poemas» tienes un poema inca que copió el Inca Garcilaso y el canto más antiguo impreso en América a varias voces. Tupananchiskama!",[0,1]]}]}

@@ -1,0 +1,378 @@
+{"niveles":[
+["First words","Say hello, say who you are, counting, eating, speaking and the house."],
+["Flower and song","Work, the sky, colours, Mexico-Tenochtitlan, animals and the verses of Nezahualcoyotl."]],
+
+"lecciones":[
+{"w":[
+["hello","NEEL-tseh"],
+["yes","KEH-mahkh"],
+["no/not","AHKH-moh"],
+["my friend","NEEK-nyoo"],
+["thank you/thanks","tlah-sokh-kah-MAH-tee"],
+["have a good day","mah KWAH-lee toh-NAH-lee"]],
+"f":[
+["how","ken"],
+["you are (now)","TEE-kah"]],
+"p":[
+["Hello, my friend!","NEEL-tseh NEEK-nyoo"],
+["How are you?","ken TEE-kah"],
+["Have a good day!","mah KWAH-lee toh-NAH-lee"]],
+"g":["The language of the Mexica","Nahuatl is spoken today by about a million and a half people in Mexico, in many varieties. This course teaches the classical one, that of the 16th century, of the codices and the poems; today's is similar, but changes from village to village. Final tl is a single sound, and the stress falls on the last syllable but one: in the guide it is in capitals."]},
+
+{"w":[
+["my name is","noh-TOH-kah"],
+["your name is","moh-TOH-kah"],
+["I","NEH-hwahtl"],
+["you","TEH-hwahtl"],
+["he/she","YEH-hwahtl"],
+["name","toh-KIGHTL"]],
+"f":[
+["Paul","POW-loh"],
+["Mary","mah-REE-ah"],
+["Teresa","teh-REH-sah"]],
+"p":[
+["What is your name?","ken moh-TOH-kah"],
+["My name is Paul.","noh-TOH-kah POW-loh"],
+["My name is not Mary. My name is Teresa.","AHKH-moh noh-TOH-kah mah-REE-ah noh-TOH-kah teh-REH-sah"]],
+"g":["My and your, in front","No- is my, mo- is your and i- is his or her: notoca, motoca, itoca. When you add the owner, the word loses its tail: tocaitl, name, becomes -toca."]},
+
+{"w":[
+["person","TLAH-kahtl"],
+["woman","SEE-hwahtl"],
+["child/noble","PEE-lee"],
+["I am a person","nee-TLAH-kahtl"],
+["I am a woman","nee-SEE-hwahtl"],
+["I am Mexica","nee-meh-SHEEKH-kahtl"]],
+"f":[
+["I am an orphan","NEEK-notl"]],
+"p":[
+["I am a person.","nee-TLAH-kahtl"],
+["I am a woman.","nee-SEE-hwahtl"],
+["I am Mexica.","nee-meh-SHEEKH-kahtl"],
+["I am an orphan.","NEEK-notl"]],
+"g":["One word, one sentence","There is no verb to be: you stick ni-, I, in front of the noun and that's it. Cihuatl, woman; nicihuatl, I am a woman. The people we call Aztecs today called themselves Mexica."]},
+
+{"w":[
+["this","EE-neen"],
+["the","een"],
+["dog","eets-KWEEN-tlee"],
+["dog (another word)","CHEE-chee"],
+["puma","MEES-tlee"],
+["rabbit","TOCH-tlee"]],
+"f":[
+["big","hway"],
+["which","KAHKH-tlee"],
+["your dog","moh-EETS-kween"],
+["swims","mah-neh-LOH-ah"]],
+"p":[
+["This is a dog.","EE-neen eets-KWEEN-tlee"],
+["This dog is big.","EE-neen eets-KWEEN-tlee hway"],
+["Which is your dog?","KAHKH-tlee moh-EETS-kween"],
+["Does the dog swim?","mah-neh-LOH-ah een CHEE-chee"]],
+"g":["The hairless dog","The xoloitzcuintli is the Mexican hairless dog. It was believed to guide the dead across the river of the other world. English coyote and ocelot are Nahuatl words: coyotl and ocelotl."]},
+
+{"w":[
+["one","seh"],
+["two","OH-meh"],
+["three","yay"],
+["four","NAH-hwee"],
+["five","mah-KWEE-lee"],
+["twenty","sem-poh-HWAH-lee"]],
+"f":[
+["I have","neek-PEE-ah"],
+["cats","MEES-ton"],
+["Tom","tom"],
+["has","kee-PEE-ah"],
+["his children","ee-PEEL-hwahn"]],
+"p":[
+["I have two cats.","neek-PEE-ah OH-meh MEES-ton"],
+["Tom has his three children.","tom kee-PEE-ah yay ee-PEEL-hwahn"]],
+"g":["By twenties","They counted in scores: cempohualli is “one count”. With 400, tzontli, “head of hair”, and 8,000, xiquipilli, “sack”, they got very far. The Spanish brought cats, and they were named “little puma”."]},
+
+{"w":[
+["food","tlah-KWAH-lee"],
+["meat","NAH-kahtl"],
+["tortilla","tlahsh-KAH-lee"],
+["water","ahtl"],
+["chocolate","shoh-KOH-lahtl"],
+["eats","KEE-kwah"]],
+"f":[
+["it is that","kah"]],
+"p":[
+["The child eats meat.","een PEE-lee KEE-kwah NAH-kahtl"],
+["The child eats meat, he does.","KEE-kwah NAH-kahtl een PEE-lee"],
+["It is meat that the child eats.","kah NAH-kahtl een KEE-kwah een PEE-lee"]],
+"g":["The order tells you something else","Words move around depending on what you want to stress. The normal thing is to start with the verb. English chocolate, tomato, avocado, cacao, chilli, chia, shack and mesquite come, or may come, from Nahuatl."]},
+
+{"w":[
+["I am hungry","nee-mah-YAH-nah"],
+["you are hungry","tee-mah-YAH-nah"],
+["chilli","CHEE-lee"],
+["bean","etl"],
+["tomato","TOH-mahtl"],
+["avocado","ah-HWAH-kahtl"]],
+"f":[
+["no longer","AH-ok"],
+["eat (order)","shee-TLAH-kwah"]],
+"p":[
+["Are you hungry?","tee-mah-YAH-nah"],
+["I am hungry!","nee-mah-YAH-nah"],
+["I am no longer hungry.","AH-ok nee-mah-YAH-nah"],
+["May you eat well!","mah shee-TLAH-kwah KWAH-lee"]],
+"g":["I, you, and an order","Ni- is I, ti- is you, and xi- is for giving orders: xitlacua, eat. Ma in front makes it kind: may you eat well. X sounds like sh, as in the Spanish of those days; that is why Mexico is written with an x."]},
+
+{"w":[
+["Nahuatl/clear-sounding","NAH-hwahtl"],
+["word/language","tlahkh-TOH-lee"],
+["you speak","tee-tlahkh-TOH-ah"],
+["I know it","neek-MAH-tee"],
+["I understand it/I hear it","neek-KAH-kee"],
+["paper","AH-mahtl"]],
+"f":[
+["fast","ee-SYOO-kah"],
+["again","oh-KSEH-pah"],
+["speak (order)","shee-TLAHKH-toh"],
+["slowly","YOH-leek"]],
+"p":[
+["You speak fast.","TEH-hwahtl tee-tlahkh-TOH-ah ee-SYOO-kah"],
+["I do not understand it.","AHKH-moh neek-KAH-kee"],
+["Please speak again.","mah oh-KSEH-pah shee-TLAHKH-toh"],
+["Speak slowly.","YOH-leek shee-TLAHKH-toh"]],
+"g":["What sounds good","Nahuatl means “sonorous, clear”. Nic- is “I it”: nicmati, I know it. The books of the Mexica, painted on bark paper, amatl, were nearly all burnt; the friars and their Nahua pupils then wrote thousands of pages in Latin letters."]},
+
+{"w":[
+["house","KAH-lee"],
+["my house","NOH-chahn"],
+["town/city","ahl-TEH-petl"],
+["mountain/hill","TEH-petl"],
+["road/path","OKH-tlee"],
+["mat","PEH-tlahtl"]],
+"f":[
+["over there","OM-pah"],
+["on/in","EE-pahn"],
+["comes","hweets"]],
+"p":[
+["My house is over there.","OM-pah NOH-chahn"],
+["This is where the road comes.","EE-neen een EE-pahn hweets OKH-tlee"]],
+"g":["Water and hill","Altepetl, city, is atl and tepetl together: water and hill, what you need to live. The glyph of each city was a hill with something on top: Coatepec, that of the snake; Chapultepec, that of the grasshopper."]},
+
+{"w":[
+["work/job","TEH-keetl"],
+["I work","nee-teh-KEE-tee"],
+["you work","tee-teh-KEE-tee"],
+["where","KAHM-pah"],
+["land/earth","TLAH-lee"],
+["maize field","MEE-lee"]],
+"f":[
+["strong/hard","chee-KAH-hwahk"],
+["I will work","nee-teh-KEE-tees"],
+["what","tlen"],
+["colour","tlah-PAH-lee"]],
+"p":[
+["Where do you work?","KAHM-pah tee-teh-KEE-tee"],
+["I will work hard!","chee-KAH-hwahk nee-teh-KEE-tees"],
+["What colour is the earth?","tlen tlah-PAH-lee TLAH-lee"]],
+"g":["The milpa and the chinampa","The future is made with -z: nitequiti, I work; nitequitiz, I will work. Milpa is “in the field”. On the lakes they farmed chinampas, gardens of mud and roots won from the water; some are left in Xochimilco."]},
+
+{"w":[
+["sun","toh-NAH-tyoo"],
+["moon/month","METS-tlee"],
+["star","see-TLAH-leen"],
+["sky","eel-HWEE-kahtl"],
+["wind","eh-KHEH-kahtl"],
+["rain","KYAH-hweetl"]],
+"f":[
+["goes in","kah-LAH-kee"],
+["a lot","hwel"],
+["the wind blew","eh-KHEH-kahk"],
+["now/today","AHSH-kahn"],
+["very","SEN-kah"],
+["it is sunny","TOH-nah"]],
+"p":[
+["The sun goes in (it sets).","kah-LAH-kee toh-NAH-tyoo"],
+["The wind blew a lot and hard.","hwel chee-KAH-hwahk eh-KHEH-kahk"],
+["Today it is very sunny.","AHSH-kahn SEN-kah TOH-nah"]],
+"g":["The fifth sun","They said that there had been four suns before, ended by jaguars, wind, rain of fire and water. Ours is the fifth, Nahui Ollin, and it will end in earthquakes. So that it would rise, a poor, sick god threw himself on the fire."]},
+
+{"w":[
+["white","EES-tahk"],
+["black","TLEEL-teek"],
+["red","chee-CHEEL-teek"],
+["yellow","KOS-teek"],
+["green","shoh-SHOK-teek"],
+["blue","teh-SHOKH-teek"]],
+"f":[
+["is pretty","kwahl-NEH-see"],
+["perhaps? (asking)","kweesh"],
+["you all are coming","ahn-HWEE-tsekh"]],
+"p":[
+["This woman is very pretty.","SEN-kah kwahl-NEH-see EE-neen SEE-hwahtl"],
+["Are you all coming, perhaps?","kweesh ahn-HWEE-tsekh"]],
+"g":["The black ink and the red","In tlilli in tlapalli, “the black, the red”, is writing and wisdom. Nahuatl likes to say one thing with two: in xochitl in cuicatl, flower and song, is poetry; in atl in tepetl, water and hill, the city."]},
+
+{"w":[
+["flower","SHOH-cheetl"],
+["song","KWEE-kahtl"],
+["my heart","noh-YOH-loh"],
+["on earth","tlahl-TEEK-pahk"],
+["green feather/quetzal","keh-TSAH-lee"],
+["jade","chahl-CHEE-hweetl"]],
+"f":[
+["I see","nee-KEET-tah"],
+["may it not","MAH-kah"],
+["wither","kweh-tlah-HWEE-ah"],
+["he (with respect)","yekh-HWAH-tseen"]],
+"p":[
+["There is a flower on earth.","SHOH-cheetl een tlahl-TEEK-pahk"],
+["He is my heart.","yekh-HWAH-tseen noh-YOH-loh"],
+["I hear the song, I see the flower.","neek-KAH-kee een KWEE-kahtl nee-KEET-tah een SHOH-cheetl"],
+["May it not wither on earth!","MAH-kah een kweh-tlah-HWEE-ah een tlahl-TEEK-pahk"]],
+"g":["Flower and song","The last two are from a poem attributed to Nezahualcoyotl, king of Texcoco, who died in 1472. You have all of it under “Poems”. They were sung to the huehuetl, an upright drum, and the teponaztli, a hollow log."]},
+
+{"w":[
+["head","kwightl"],
+["face/eye","EESH-tlee"],
+["mouth","KAH-mahtl"],
+["hand","mightl"],
+["foot","EEKS-heetl"],
+["heart","YOH-lotl"]],
+"f":[
+["hurts","koh-KOH-ah"],
+["hurts you","meets-koh-KOH-hwah"],
+["your throat","moh-TOS-kee"]],
+"p":[
+["It does not hurt.","AHKH-moh koh-KOH-ah"],
+["Does your throat hurt?","meets-koh-KOH-hwah moh-TOS-kee"]],
+"g":["Face and heart","In ixtli in yollotl, “the face, the heart”, is the whole person. A teacher was someone who gave others a face. Nahua doctors knew hundreds of plants; Martín de la Cruz wrote them down in 1552."]},
+
+{"w":[
+["my mother","noh-NAHN-tseen"],
+["my father","noh-TAHKH-tseen"],
+["child (hers)","KOH-netl"],
+["friend","eek-NYOO-tlee"],
+["girl","eech-POCH-tlee"],
+["boy","tel-POCH-tlee"]],
+"f":[
+["with","EE-kah"],
+["my wife","noh-SEE-hwahtl"]],
+"p":[
+["My father with my mother.","noh-TAHKH-tseen EE-kah noh-NAHN-tseen"],
+["My wife.","noh-SEE-hwahtl"]],
+"g":["-tzin, with respect and affection","-tzin does for both: nonantzin, my dear mother, my lady mother. That is why Mexican Spanish is full of little endings such as madrecita and ahorita. Malintzin, the interpreter of Cortés, bore the same -tzin."]},
+
+{"w":[
+["Mexico","meh-SHEEKH-koh"],
+["Tenochtitlan","teh-noch-TEE-tlahn"],
+["king (he who speaks)","tlahkh-toh-AH-nee"],
+["temple","teh-oh-KAH-lee"],
+["eagle","KWOW-tlee"],
+["prickly pear","NOCH-tlee"]],
+"f":[
+["are","KAH-tekh"],
+["women","SEE-hwahkh"],
+["in your house (with respect)","moh-chahn-TSEEN-koh"],
+["among the rushes","tol-TSAH-lahn"],
+["among the reeds","ah-kah-TSAH-lahn"]],
+"p":[
+["The women are in Mexico.","EE-pahn meh-SHEEKH-koh KAH-tekh een SEE-hwahkh"],
+["In your house, among the rushes, among the reeds.","moh-chahn-TSEEN-koh een tol-TSAH-lahn een ah-kah-TSAH-lahn"]],
+"g":["Among rushes, among reeds","That is what they called Tenochtitlan, the city in the middle of the lake, founded where an eagle landed on a prickly pear. It is what appears on the flag of Mexico. Tlahtoani, king, is “he who speaks”."]},
+
+{"w":[
+["axolotl","ah-SHOH-lotl"],
+["coyote","KOH-yotl"],
+["jaguar","oh-SEH-lotl"],
+["bird","TOH-totl"],
+["fish","MEE-cheen"],
+["lizard","kwets-PAH-leen"]],
+"f":[
+["all/every","NOH-chee"],
+["can","HWEH-lee"],
+["lay eggs","ah-teh-TLAH-sah"],
+["once","SEP-pah"],
+["you have seen","oh-tee-KEET-tahk"]],
+"p":[
+["Have you perhaps once seen an axolotl?","kweesh SEP-pah oh-tee-KEET-tahk seh ah-SHOH-lotl"],
+["Every lizard can lay eggs.","NOH-chee kwets-PAH-leen HWEH-lee ah-teh-TLAH-sah"]],
+"g":["The god who hid in the water","They tell that Xolotl didn't want to die and ran away: he turned into maize, into maguey and, at last, into an axolotl, and there he was caught. An axolotl can grow a leg back, and in the wild it only survives in Xochimilco."]},
+
+{"w":[
+["always/forever","noh-CHEE-pah"],
+["a moment","ah-CHEE-kah"],
+["here","NEE-kahn"],
+["life","neh-mee-LEES-tlee"],
+["death","mee-KEES-tlee"],
+["wise person","tlah-mah-TEE-nee"]],
+"f":[
+["not (in songs)","ahn"],
+["only","sahn"],
+["already/now","yeh"]],
+"p":[
+["Not forever on earth:","ahn noh-CHEE-pah tlahl-TEEK-pahk"],
+["only a moment here.","sahn ah-CHEE-kah yeh NEE-kahn"]],
+"g":["You have reached the end","These are Nezahualcoyotl's most famous lines. “Though it be jade it breaks, though it be gold it shatters, though it be quetzal feathers it tears”, he goes on. Now you can read the whole poem. ¡Tlazohcamati!"]}],
+
+"poemas":{"titulo":"In xochitl in cuicatl","texto":"“Flower and song”: that is what the Nahua called poetry. Two poems attributed to Nezahualcoyotl, explained word by word. Tap a line to see what it says.",
+"poemas":[
+{"a":"Attributed to Nezahualcoyotl",
+"d":"15th century, copied in the 16th",
+"c":"Nezahualcoyotl, “fasting coyote”, was king of Texcoco, an architect and a poet. The poems were kept by heart, and written down after the conquest: it isn't certain that they are his.",
+"v":[
+["At last my heart understands it:","keen ok kah tlah-MAH-tee noh-YOH-loh",[["at last","keen"],["knows","tlah-MAH-tee"],["my heart","noh-YOH-loh"]]],
+["I hear a song,","neek-KAH-kee een KWEE-kahtl",[["I hear it","neek-KAH-kee"],["song","KWEE-kahtl"]]],
+["I see a flower.","nee-KEET-tah een SHOH-cheetl",[["I see it","nee-KEET-tah"],["flower","SHOH-cheetl"]]],
+["May it not wither on earth!","MAH-kah een kweh-tlah-HWEE-ah een tlahl-TEEK-pahk",[["may it not","MAH-kah"],["withers","kweh-tlah-HWEE-ah"],["on earth","tlahl-TEEK-pahk"]]]],
+"q":[
+["Who understands at last?","His heart","The king","The flower"],
+["What does he wish?","That the flower may not wither","That it may rain","To win the war"]]},
+
+{"a":"Attributed to Nezahualcoyotl",
+"d":"15th century, copied in the 16th",
+"c":"The best-known Nahuatl poem: nothing lasts, neither the hardest thing nor the most beautiful. Jade, gold and quetzal feathers were the most precious things there were.",
+"v":[
+["I say it, I, Nezahualcoyotl:","nee-kee-TOH-ah nee neh-sah-hwahl-KOH-yotl",[["I say it","nee-kee-TOH-ah"],["who fasts","neh-SAH-hwahl"],["coyote","KOH-yotl"]]],
+["do we truly live on earth?","kweesh ok NEH-lee neh-MOH-hwah een tlahl-TEEK-pahk",[["perhaps","kweesh"],["truly","NEH-lee"],["people live","neh-MOH-hwah"]]],
+["Not forever on earth:","ahn noh-CHEE-pah tlahl-TEEK-pahk",[["forever","noh-CHEE-pah"]]],
+["only a moment here.","sahn ah-CHEE-kah yeh NEE-kahn",[["only","sahn"],["a moment","ah-CHEE-kah"],["here","NEE-kahn"]]],
+["Though it be jade, it breaks;","tel kah chahl-CHEE-hweetl noh shah-MAH-nee",[["jade","chahl-CHEE-hweetl"],["breaks","shah-MAH-nee"]]],
+["though it be gold, it shatters;","noh teh-oh-KWEE-tlahtl een tlah-PAH-nee",[["gold","teh-oh-KWEE-tlahtl"],["shatters","tlah-PAH-nee"]]],
+["though it be quetzal feathers, they tear.","noh keh-TSAH-lee pos-TEH-kee",[["quetzal feather","keh-TSAH-lee"],["breaks","pos-TEH-kee"]]],
+["Not forever on earth:","ahn noh-CHEE-pah tlahl-TEEK-pahk"],
+["only a moment here.","sahn ah-CHEE-kah yeh NEE-kahn"]],
+"q":[
+["How long are we on earth?","A moment","Forever","A hundred years"],
+["What breaks though it is hard?","Jade","Water","The song"],
+["What shatters though it is precious?","Gold","The temple","The earth"]]}]},
+
+"info":{
+"familia": [
+"Uto-Aztecan",
+"Nahuan",
+"Nahuatl"
+],
+"hablantes": "About 1,650,000",
+"detalle": "These are today's, according to the Mexican census of 2020, spread over some thirty varieties. This course teaches Classical Nahuatl, the one written in the 16th century in the Valley of Mexico. A speaker today recognises a lot, but their language has changed.",
+"historia": [
+"The Nahua came from the north in waves. The last, the Mexica, founded Tenochtitlan on an island in the lake around 1325, and their language became that of trade all over Mesoamerica.",
+"After the conquest of 1521, the Nahua quickly learnt to write in Latin letters. Friar Bernardino de Sahagún and his Nahua pupils filled twelve books with their history and customs: the Florentine Codex.",
+"From there came thousands of letters, wills and poems. The grammar by Andrés de Olmos is from 1547, earlier than the first French grammar printed in France. Since 2003 it has been a national language of Mexico, together with 67 other indigenous languages."
+],
+"fuentes": [
+[
+"Wikipedia: Nahuatl",
+"https://en.wikipedia.org/wiki/Nahuatl"
+],
+[
+"Wikipedia: Classical Nahuatl",
+"https://en.wikipedia.org/wiki/Classical_Nahuatl"
+],
+[
+"Wikipedia: Nezahualcoyotl",
+"https://en.wikipedia.org/wiki/Nezahualcoyotl_(tlatoani)"
+]
+]
+},
+
+"arte":"Tenochtitlan in the middle of the lake, with the Great Temple and the snowy volcanoes behind. In front, an eagle on a prickly pear, chinampas with flowers and a canoe",
+
+"creditos":"# Sources of the Nahuatl course\n\nVariety: Classical Nahuatl of the Valley of Mexico, 16th century, in a spelling with no lines over long vowels and with h for the glottal stop. It is not any of today's varieties.\n\nSentences: none of them is made up. Some are pieces of longer ones.\n\n- [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). They are mostly sentences written today in Classical Nahuatl by enthusiasts, mixed with others copied from old texts. They have not been checked one by one.\n- A poem attributed to Nezahualcoyotl, read on the Spanish [Wikipedia](https://es.wikipedia.org/wiki/Poes%C3%ADa_n%C3%A1huatl).\n\nThe spelling has been made uniform: no lines, and ahmo, huei and cihuatl always the same.\n\nWords: chosen from memory. They have not been checked one by one against a dictionary.\n\nPoems: “Quin oc ca tlamati noyollo”, from the same page, and “Niquitoa”, quoted from memory and not compared with an edition. Both are attributed to Nezahualcoyotl; they were copied in the 16th century and scholars debate who wrote them.\n\nIt is shorter than the other courses, 18 lessons, because there are fewer sentences with a reliable translation.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. Translations, pronunciation, grammar and culture notes were written for the course. No specialist or speaker has reviewed them. The pronunciation was adapted from the Spanish version of the course.\n\nFlag: our own design. Nahuatl has no flag. It is a chimalli, a round shield with quetzal feathers and a stepped fret, on red. It does not represent any community. Cover and border: drawn for the app.\n=etiquetas\n\n## Niltze\n- ¡Niltze, nicniuh! — Hello, my friend! (Tatoeba)\n- ¿Quen tica? — How are you? (Tatoeba)\n- ¡Ma cualli tonalli! — Have a good day! (Tatoeba)\n\n## Notoca\n- ¿Quen motoca? — What is your name? (Tatoeba)\n- Notoca Paulo. — My name is Paul. (Tatoeba)\n- Ahmo notoca Maria. Notoca Teresa. — My name is not Mary. My name is Teresa. (Tatoeba)\n\n## Nitlacatl\n- Nitlacatl. — I am a person. (Tatoeba)\n- Nicihuatl. — I am a woman. (Tatoeba)\n- Nimexihcatl. — I am Mexica. (Tatoeba)\n- Nicnotl. — I am an orphan. (Tatoeba)\n\n## Itzcuintli\n- Inin itzcuintli. — This is a dog. (Tatoeba)\n- Inin itzcuintli huei. — This dog is big. (Tatoeba)\n- ¿Cahtli moitzcuin? — Which is your dog? (Tatoeba)\n- ¿Maneloa in chichi? — Does the dog swim? (Tatoeba)\n\n## Ce, ome, yei\n- Nicpia ome mizton. — I have two cats. (Tatoeba)\n- Tom quipia yei ipilhuan. — Tom has his three children. (Tatoeba)\n\n## Tlacualli\n- In pilli quicua nacatl. — The child eats meat. (Tatoeba)\n- Quicua nacatl in pilli. — The child eats meat, he does. (Tatoeba)\n- Ca nacatl in quicua in pilli. — It is meat that the child eats. (Tatoeba)\n\n## Nimayana\n- ¿Timayana? — Are you hungry? (Tatoeba)\n- ¡Nimayana! — I am hungry! (Tatoeba)\n- Aoc nimayana. — I am no longer hungry. (Tatoeba)\n- ¡Ma xitlacua cualli! — May you eat well! (Tatoeba)\n\n## Nahuatlahtolli\n- Tehuatl titlahtoa iciuhca. — You speak fast. (Tatoeba)\n- Ahmo niccaqui. — I do not understand it. (Tatoeba)\n- Ma occepa xitlahto. — Please speak again. (Tatoeba)\n- Yolic xitlahto. — Speak slowly. (Tatoeba)\n\n## Calli\n- Ompa nochan. — My house is over there. (Tatoeba)\n- Inin in ipan huitz ohtli. — This is where the road comes. (Tatoeba)\n\n## Tequitl\n- ¿Campa titequiti? — Where do you work? (Tatoeba)\n- ¡Chicahuac nitequitiz! — I will work hard! (Tatoeba)\n- ¿Tlen tlapalli tlalli? — What colour is the earth? (Tatoeba)\n\n## Ilhuicatl\n- Calaqui tonatiuh. — The sun goes in (it sets). (Tatoeba)\n- Huel chicahuac ehecac. — The wind blew a lot and hard. (Tatoeba)\n- Axcan cenca tona. — Today it is very sunny. (Tatoeba)\n\n## Tlapalli\n- Cenca cualneci inin cihuatl. — This woman is very pretty. (Tatoeba)\n- ¿Cuix anhuitzeh? — Are you all coming, perhaps? (Tatoeba)\n\n## In xochitl in cuicatl\n- Xochitl in tlalticpac. — There is a flower on earth. (Tatoeba)\n- Yehhuatzin noyollo. — He is my heart. (Tatoeba)\n- Niccaqui in cuicatl, niquitta in xochitl. — I hear the song, I see the flower. (poema atribuido a Nezahualcóyotl)\n- ¡Maca in cuetlahuia in tlalticpac! — May it not wither on earth! (poema atribuido a Nezahualcóyotl)\n\n## Tonacayo\n- Ahmo cocoa. — It does not hurt. (Tatoeba)\n- ¿Mitzcocohua motozqui? — Does your throat hurt? (Tatoeba)\n\n## Notahtzin, nonantzin\n- Notahtzin ica nonantzin. — My father with my mother. (Tatoeba)\n- Nocihuatl. — My wife. (Tatoeba)\n\n## Mexihco\n- Ipan Mexihco cateh in cihuah. — The women are in Mexico. (Tatoeba)\n- Mochantzinco in toltzallan, in acatzallan. — In your house, among the rushes, among the reeds. (Tatoeba)\n\n## Yolcameh\n- ¿Cuix ceppa otiquittac ce axolotl? — Have you perhaps once seen an axolotl? (Tatoeba)\n- Nochi cuetzpalin hueli atetlaza. — Every lizard can lay eggs. (Tatoeba)\n\n## Zan achica ye nican\n- An nochipa tlalticpac: — Not forever on earth: (Tatoeba)\n- zan achica ye nican. — only a moment here. (Tatoeba)\n"}

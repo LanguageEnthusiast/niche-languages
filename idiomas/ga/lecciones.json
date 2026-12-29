@@ -1,0 +1,634 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, presentarse, la familia, comer y beber, contar, el tiempo y la salud.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]],
+["A1","Con san Patricio","La ciudad, el campo, el trabajo, la música y muchos refranes.",[16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Dia duit",
+"w":[
+["dia duit","día dit","hola","",""],
+["slán","sloon","adiós","",""],
+["go raibh maith agat","go rev mah agát","gracias","",""],
+["le do thoil","le do hel","por favor","",""],
+["fáilte","fóiltie","bienvenida","",""],
+["sláinte","slóintie","salud","",""]],
+"f":[
+["leat","liat","contigo","",""],
+["romhat","róot","ante ti","",""],
+["oíche mhaith","íije wah","buenas noches","",""]],
+"p":[
+["Dia duit.","día dit","Hola.",[]],
+["Slán leat!","sloon liat","¡Adiós! (ve con salud)",[]],
+["Fáilte romhat.","fóiltie róot","Bienvenida (ante ti).",[]],
+["Oíche mhaith!","íije wah","¡Buenas noches!",[]]],
+"g":["Dios contigo","Dia duit quiere decir «Dios contigo», y se contesta Dia is Muire duit, «Dios y María contigo». Slán es sano y salvo: el que se va te desea salud. El irlandés es una lengua celta, prima del gaélico escocés y más lejana del galés.",[]]},
+
+{"n":"Conas atá tú?",
+"w":[
+["conas","cónas","cómo","",""],
+["tá","too","está","",""],
+["mé","mee","yo","",""],
+["tú","tuu","tú","",""],
+["maith","mah","bueno/bien","",""],
+["tuirseach","tírshaj","cansado","",""]],
+"f":[
+["atá","atóo","que está","",""],
+["agus","águs","y","",""],
+["tusa","túsa","tú (con fuerza)","",""]],
+"p":[
+["Conas atá tú?","cónas atóo tuu","¿Cómo estás?",[]],
+["Tá mé tuirseach.","too mee tírshaj","Estoy cansado.",[]],
+["Go maith.","go mah","Bien.",[]],
+["Agus tusa?","águs túsa","¿Y tú?",[]]],
+"g":["El verbo va delante","Tá mé tuirseach es «estoy yo cansado»: primero el verbo y luego quién. Cada región saluda a su manera: conas atá tú en el sur, cén chaoi a bhfuil tú en el oeste, cad é mar atá tú en el norte.",[0,1]]},
+
+{"n":"Is mise",
+"w":[
+["is","is","es","",""],
+["mise","míshe","yo (con fuerza)","",""],
+["ainm","ánim","nombre","",""],
+["cad","cod","qué","",""],
+["cé","kee","quién","",""],
+["é","ee","él","",""]],
+"f":[
+["Tom","tom","Tom","",""],
+["an","an","el/la/¿acaso?","",""],
+["dochtúir","dojtúur","médico","",""]],
+"p":[
+["Is mise Tom.","is míshe tom","Soy Tom.",[]],
+["Cad is ainm duit?","cod is ánim dit","¿Cuál es tu nombre?",[]],
+["Cad é?","cod ee","¿Qué?",[]],
+["An dochtúir é?","an dojtúur ee","¿Es médico?",[]]],
+"g":["Dos verbos ser","Como en español, hay dos: tá para cómo estás y is para lo que eres. Is mise Tom, soy Tom. An, delante de la frase, la convierte en pregunta.",[0,1,3]]},
+
+{"n":"Gaeilge",
+"w":[
+["Gaeilge","guéelguie","irlandés","",""],
+["Béarla","béerla","inglés","",""],
+["labhraím","láuriim","hablo","",""],
+["ní","ñii","no","",""],
+["foghlaim","fóulam","aprender","",""],
+["beagán","biogóon","un poco","",""]],
+"f":[
+["thuigim","híguim","entiendo","",""],
+["táim","tóim","estoy","",""],
+["ag","eg","en (haciendo)","",""],
+["bhfuil","wil","está (tras an)","",""]],
+"p":[
+["Labhraím Béarla.","láuriim béerla","Hablo inglés.",[]],
+["Ní thuigim.","ñii híguim","No entiendo.",[]],
+["Táim ag foghlaim.","tóim eg fóulam","Estoy aprendiendo.",[]],
+["An bhfuil Béarla agat?","an wil béerla agát","¿Hablas inglés?",[]]],
+"g":["¿Hay inglés contigo?","Saber una lengua se dice «tenerla contigo»: an bhfuil Béarla agat, ¿hay inglés contigo? No hay palabra suelta para sí ni para no: se repite el verbo, tá o níl.",[1,2,3]]},
+
+{"n":"Cá as?",
+"w":[
+["cá","cóo","dónde","",""],
+["as","as","de (origen)","",""],
+["Éire","éerie","Irlanda","",""],
+["tír","chiir","país","",""],
+["cathair","cáhir","ciudad","",""],
+["baile","bólie","pueblo","",""]],
+"f":[
+["sé","shee","él (tras el verbo)/seis","",""],
+["Éireannach","éerinaj","irlandés (persona)","",""]],
+"p":[
+["Cá as duit?","cóo as dit","¿De dónde eres?",[]],
+["Cá bhfuil sé?","cóo wil shee","¿Dónde está?",[]],
+["An Éireannach tú?","an éerinaj tuu","¿Eres irlandés?",[]]],
+"g":["Baile, el Bally de los mapas","Baile es pueblo, y por eso hay miles de sitios en Irlanda que empiezan por Bally o Balla. Dublín, en irlandés, es Baile Átha Cliath: el pueblo del vado de las cañas.",[0,1,2]]},
+
+{"n":"An teaghlach",
+"w":[
+["teaghlach","chálaj","familia","",""],
+["máthair","móohir","madre","",""],
+["athair","áhir","padre","",""],
+["deartháir","driháar","hermano","",""],
+["deirfiúr","drifúur","hermana","",""],
+["mac","mak","hijo","",""]],
+"f":[
+["agam","agúm","conmigo","",""],
+["seo","sho","este/esta","",""],
+["mo","mo","mi","",""],
+["mhadra","wádra","perro (tras mo)","",""],
+["cara","cára","amigo","",""]],
+"p":[
+["Tá teaghlach agam.","too chálaj agúm","Tengo familia.",[]],
+["Tá cara agam.","too cára agúm","Tengo un amigo.",[]],
+["Seo mo mhadra.","sho mo wádra","Este es mi perro.",[]]],
+"g":["Mac y Ó","Tener es «estar conmigo»: tá teaghlach agam. En los apellidos, Mac es hijo y Ó, nieto o descendiente: Mac Cárthaigh, Ó Néill. Las mujeres llevan Nic o Ní, que viene de iníon, hija.",[0,1,2]]},
+
+{"n":"An teach",
+"w":[
+["teach","chaj","casa","",""],
+["doras","dóras","puerta","",""],
+["tine","chínie","fuego","",""],
+["seomra","shóomra","habitación","",""],
+["leaba","liába","cama","",""],
+["cathaoir","cahíir","silla","",""]],
+"f":[
+["dún","duun","cierra","",""],
+["tar","tar","ven","",""],
+["isteach","ishtiáj","adentro","",""],
+["suí","sii","sentarse/siéntate","",""],
+["síos","shíis","abajo","",""]],
+"p":[
+["Dún an doras!","duun an dóras","¡Cierra la puerta!",[]],
+["Tar isteach.","tar ishtiáj","Ven adentro.",[]],
+["Suí síos.","sii shíis","Siéntate.",[]]],
+"g":["Con turba y sin prisa","En las casas de campo el fuego de turba no se apagaba nunca, y a su lado el que contaba historias, el seanchaí, pasaba la noche hablando. Teach es casa, y «en casa» se dice sa bhaile.",[0,1,2]]},
+
+{"n":"Bia",
+"w":[
+["bia","bía","comida","",""],
+["arán","aróon","pan","",""],
+["bainne","bónie","leche","",""],
+["uisce","íshkie","agua","",""],
+["feoil","fióol","carne","",""],
+["iasc","íesc","pescado","",""]],
+"f":[
+["ólaim","óolim","bebo","",""],
+["braon","breen","gota","",""],
+["níl","ñiil","no está/no hay","",""],
+["ocras","ócras","hambre","",""],
+["orm","órom","sobre mí","",""],
+["tart","tart","sed","",""]],
+"p":[
+["Ólaim uisce.","óolim íshkie","Bebo agua.",[]],
+["Tá braon bainne agam.","too breen bónie agúm","Tengo una gota de leche.",[]],
+["Níl ocras orm.","ñiil ócras órom","No tengo hambre.",[]],
+["Níl tart orm.","ñiil tart órom","No tengo sed.",[]]],
+"g":["Hambre encima","Lo que se siente está «sobre mí»: tá ocras orm, hay hambre sobre mí. Igual la pena, el miedo o el resfriado. Uisce beatha, agua de vida, es el origen de la palabra whiskey.",[1,2,3]]},
+
+{"n":"Tae",
+"w":[
+["tae","tee","té","",""],
+["caife","cáfe","café","",""],
+["fíon","fíin","vino","",""],
+["beoir","bíor","cerveza","",""],
+["siúcra","shúucra","azúcar","",""],
+["cupán","cupóon","taza","",""]],
+"f":[
+["uaim","úem","quiero (de mí)","",""],
+["marbh","márav","muerto","",""],
+["le","le","con/por","",""],
+["gan","gan","sin","",""]],
+"p":[
+["Níl tae uaim.","ñiil tee úem","No quiero té.",[]],
+["Bainne? Siúcra?","bónie shúucra","¿Leche? ¿Azúcar?",[]],
+["Ólaim fíon.","óolim fíin","Bebo vino.",[]],
+["Marbh le tae agus marbh gan é.","márav le tee águs márav gan ee","Muerto por el té y muerto sin él.",[]]],
+"g":["El país del té","Los irlandeses están entre los que más té beben del mundo, siempre con leche. El refrán se ríe de ellos: con té, malo, y sin té, peor.",[0,3]]},
+
+{"n":"Aon, dó, trí",
+"w":[
+["aon","iin","uno","",""],
+["dó","doo","dos","",""],
+["trí","trii","tres","",""],
+["ceathair","kiáhir","cuatro","",""],
+["cúig","cúuig","cinco","",""],
+["seacht","shajt","siete","",""]],
+"f":[
+["a","a","(delante del número)","",""],
+["chlog","jlog","reloj","",""],
+["déag","déeg","dieci-","",""]],
+"p":[
+["Tá sé a ceathair a chlog.","too shee a kiáhir a jlog","Son las cuatro.",[]],
+["Trí déag.","trii déeg","Trece.",[]],
+["Seacht déag.","shajt déeg","Diecisiete.",[]]],
+"g":["Seis es sé","Falta el seis, que se dice sé y suena igual que «él». Al contar se pone a delante: a haon, a dó, a trí. Y para contar personas hay otros números: duine, beirt, triúr.",[0,1,2]]},
+
+{"n":"Céad míle fáilte",
+"w":[
+["ocht","ojt","ocho","",""],
+["naoi","nii","nueve","",""],
+["deich","deí","diez","",""],
+["fiche","fíje","veinte","",""],
+["céad","kéed","cien","",""],
+["míle","míilie","mil","",""]],
+"f":[
+["am","aam","tiempo (que pasa)","",""],
+["againn","aguín","con nosotros","",""]],
+"p":[
+["Ocht déag.","ojt déeg","Dieciocho.",[]],
+["Naoi déag.","nii déeg","Diecinueve.",[]],
+["Níl am againn.","ñiil aam aguín","No tenemos tiempo.",[]]],
+"g":["Cien mil bienvenidas","Céad míle fáilte es el saludo de bienvenida del país entero: lo verás en puertas, tabernas y aeropuertos. Antes se contaba por veintenas, como en francés.",[2]]},
+
+{"n":"An aimsir",
+"w":[
+["aimsir","áimshir","tiempo (que hace)","",""],
+["báisteach","bóoshtaj","lluvia","",""],
+["grian","grían","sol","",""],
+["gaoth","guii","viento","",""],
+["sneachta","shñájta","nieve","",""],
+["fuar","fúer","frío","",""]],
+"f":[
+["fliuch","flioj","mojado","",""],
+["gile","guílie","más brillante","",""],
+["ghrian","grían","sol (tras an)","",""],
+["ná","noo","que (al comparar)","",""],
+["ghealach","yalój","luna (tras an)","",""],
+["lá","loo","día","",""]],
+"p":[
+["Tá mé fliuch.","too mee flioj","Estoy mojado.",[]],
+["Lá maith!","loo mah","¡Buen día!",[]],
+["Is gile an ghrian ná an ghealach.","is guílie an grían noo an yalój","El sol es más brillante que la luna.",[]]],
+"g":["La h que ablanda","Grian, an ghrian; gealach, an ghealach: tras el artículo, los nombres femeninos meten una h y suenan más suaves. Es la lenición. En Irlanda llueve más de 150 días al año, y en el oeste, más de 225.",[2]]},
+
+{"n":"Inniu agus amárach",
+"w":[
+["inniu","iníu","hoy","",""],
+["inné","inié","ayer","",""],
+["amárach","amáraj","mañana","",""],
+["anois","anísh","ahora","",""],
+["arís","arísh","otra vez","",""],
+["riamh","ríev","nunca (hasta hoy)","",""]],
+"f":[
+["tosaím","tósiim","empiezo","",""],
+["bhí","vii","era/estaba","",""],
+["abair","ábir","di","",""]],
+"p":[
+["Tosaím amárach.","tósiim amáraj","Empiezo mañana.",[]],
+["Bhí sé inné.","vii shee inié","Era ayer.",[]],
+["Agus anois?","águs anísh","¿Y ahora?",[]],
+["Abair arís?","ábir arísh","¿Di otra vez?",[]],
+["Suí síos anois.","sii shíis anísh","Siéntate ahora.",[]]],
+"g":["Bhí, tá, beidh","Era, es y será: tres verbos cortos que resuelven media conversación. Bhí sirve de «era» y de «estaba».",[0,1]]},
+
+{"n":"An tseamróg",
+"w":[
+["dubh","duv","negro","",""],
+["bán","boon","blanco","",""],
+["dearg","diárag","rojo","",""],
+["gorm","górom","azul","",""],
+["glas","glas","verde","",""],
+["deas","dias","bonito","",""]],
+"f":[
+["cén","keen","cuál/qué","",""],
+["dath","dah","color","",""],
+["tseamróg","tiamróog","trébol (tras an)","",""],
+["ghlas","glas","verde (cambiado)","",""],
+["bheag","vyog","pequeño (cambiado)","",""],
+["gúna","gúuna","vestido","",""]],
+"p":[
+["Cén dath é?","keen dah ee","¿De qué color es?",[]],
+["An tseamróg ghlas bheag.","an tiamróog glas vyog","El trébol verde y pequeño.",[]],
+["Gúna deas.","gúuna dias","Vestido bonito.",[]]],
+"g":["El trébol de san Patricio","Cuentan que Patricio explicó la Trinidad con un trébol: tres hojas y un solo tallo. Seamróg es «trebolito», de seamair, trébol. El 17 de marzo se lleva en la solapa y luego se «ahoga» en el último vaso.",[1]]},
+
+{"n":"An corp",
+"w":[
+["ceann","kiáun","cabeza/uno","",""],
+["lámh","loov","mano","",""],
+["súil","súuil","ojo","",""],
+["béal","béel","boca","",""],
+["croí","crii","corazón","",""],
+["cluas","clúes","oreja","",""]],
+"f":[
+["binn","biin","dulce (al oído)","",""],
+["ina thost","ína host","en silencio","",""],
+["maireann","máran","vive","",""],
+["éadrom","éedrom","ligero","",""],
+["i bhfad","i wod","mucho tiempo/lejos","",""]],
+"p":[
+["Tá croí agam.","too crii agúm","Tengo corazón.",[]],
+["Is binn béal ina thost.","is biin béel ína host","Es dulce la boca en silencio.",[]],
+["Maireann croí éadrom i bhfad.","máran crii éedrom i wod","El corazón ligero vive mucho tiempo.",[]]],
+"g":["En boca cerrada","El irlandés tiene miles de refranes, y la gente los suelta en mitad de la conversación. El primero es de la familia de «en boca cerrada no entran moscas»; el segundo, un consejo de salud.",[1,2]]},
+
+{"n":"Tinn",
+"w":[
+["tinn","chiin","enfermo","",""],
+["ospidéal","ospidéel","hospital","",""],
+["pian","píen","dolor","",""],
+["cógas","cóogas","medicina","",""],
+["brón","broon","pena","",""],
+["cúramach","cúuramaj","cuidadoso","",""]],
+"f":[
+["bí","bii","sé (tú)","",""]],
+"p":[
+["Tá mé tinn.","too mee chiin","Estoy enfermo.",[]],
+["Cá bhfuil ospidéal?","cóo wil ospidéel","¿Dónde está el hospital?",[]],
+["Tá brón orm.","too broon órom","Lo siento (hay pena sobre mí).",[]],
+["Bí cúramach!","bii cúuramaj","¡Ten cuidado!",[]]],
+"g":["Pena encima","Para pedir perdón se dice tá brón orm, hay pena sobre mí. La policía es An Garda Síochána, la guardia de la paz, y la gente la llama sencillamente los gardaí.",[2,3]]},
+
+{"n":"Sa bhaile mór",
+"w":[
+["sráid","srooid","calle","",""],
+["siopa","shópa","tienda","",""],
+["óstán","óostoon","hotel","",""],
+["bialann","bíalan","restaurante","",""],
+["leithreas","léjras","servicio","",""],
+["séipéal","shéepéel","capilla","",""]],
+"f":[
+["anseo","anshó","aquí","",""],
+["cas","cos","gira","",""],
+["ar chlé","er jlee","a la izquierda","",""],
+["ar dheis","er yesh","a la derecha","",""]],
+"p":[
+["Tá bialann anseo.","too bíalan anshó","Hay un restaurante aquí.",[]],
+["Cá bhfuil an leithreas?","cóo wil an léjras","¿Dónde está el servicio?",[]],
+["Cas ar chlé.","cos er jlee","Gira a la izquierda.",[]],
+["Cas ar dheis.","cos er yesh","Gira a la derecha.",[]]],
+"g":["Fir y Mná","En las puertas de los servicios pone Fir, hombres, y Mná, mujeres: el que se fía de las letras del inglés se equivoca de puerta. Los letreros de las carreteras van en las dos lenguas.",[1,2,3]]},
+
+{"n":"Cnoic agus sléibhte",
+"w":[
+["cnoc","cnok","colina","",""],
+["cnoic","cnik","colinas","",""],
+["sliabh","shlíev","montaña","",""],
+["abhainn","áuin","río","",""],
+["crann","craun","árbol","",""],
+["plandaí","plándii","plantas","",""]],
+"f":[
+["iad","íed","ellos/ellas","",""],
+["na","na","los/las","",""],
+["uainn","úeñ","de nosotros","",""],
+["airde","árdie","más alto","",""],
+["in Éirinn","in éerin","en Irlanda","",""],
+["fásann","fóosan","crece/crecen","",""]],
+"p":[
+["Is glas iad na cnoic i bhfad uainn.","is glas íed na cnik i wod úeñ","Son verdes las colinas lejos de nosotros.",[]],
+["An cnoc is airde in Éirinn.","an cnok is árdie in éerin","La colina más alta en Irlanda.",[]],
+["Fásann plandaí.","fóosan plándii","Las plantas crecen.",[]]],
+"g":["La hierba del vecino","Las colinas lejanas siempre parecen más verdes. La más alta de Irlanda es Corrán Tuathail, 1038 metros, en Kerry. Sliabh aparece en los mapas como Slieve, y cnoc, como Knock.",[0,1]]},
+
+{"n":"Ainmhithe",
+"w":[
+["cat","cot","gato","",""],
+["capall","cápal","caballo","",""],
+["bó","boo","vaca","",""],
+["caora","kíira","oveja","",""],
+["éan","éen","pájaro","",""],
+["muc","muk","cerdo","",""]],
+"f":[
+["aithníonn","aníin","reconoce","",""],
+["ciaróg","kíroog","escarabajo","",""],
+["eile","élie","otro","",""],
+["ólann","óolan","bebe","",""],
+["ciúin","kiúun","callado","",""],
+["leis","lesh","también/con él","",""]],
+"p":[
+["An cat mé?","an cot mee","¿Soy un gato?",[]],
+["Aithníonn ciaróg ciaróg eile.","aníin kíroog kíroog élie","Un escarabajo reconoce a otro escarabajo.",[]],
+["Ólann an cat ciúin bainne leis.","óolan an cot kiúun bónie lesh","El gato callado también bebe leche.",[]]],
+"g":["Dios los cría","El refrán del escarabajo es nuestro «Dios los cría y ellos se juntan». El del gato avisa: cuidado con el que no dice nada. Una leyenda cuenta que Patricio echó a las serpientes; en realidad, nunca las hubo.",[1,2]]},
+
+{"n":"Airgead",
+"w":[
+["airgead","árigued","dinero","",""],
+["daor","diir","caro","",""],
+["saor","siir","barato/libre","",""],
+["mála","móola","bolsa","",""],
+["leabhar","liáur","libro","",""],
+["ríomhaire","ríivarie","ordenador","",""]],
+"f":[
+["chaill","jail","perdió","",""],
+["mhála","wóola","bolsa (tras mo)","",""],
+["bhíonn","víin","suele estar","",""],
+["amadáin","amadóin","de un tonto","",""],
+["ina phóca","ína fóoca","en su bolsillo","",""]],
+"p":[
+["Chaill mé mo mhála.","jail mee mo wóola","Perdí mi bolsa.",[]],
+["Tá ríomhaire uaim.","too ríivarie úem","Quiero un ordenador.",[]],
+["Ní bhíonn airgead amadáin i bhfad ina phóca.","ñii víin árigued amadóin i wod ína fóoca","El dinero de un tonto no suele estar mucho tiempo en su bolsillo.",[]]],
+"g":["Un presente para la costumbre","Además de tá, está ahora, existe bíonn, suele estar. Los irlandeses lo echan tanto de menos en inglés que dicen he does be. Airgead es dinero y plata, como en galés arian.",[0,2]]},
+
+{"n":"Obair",
+"w":[
+["obair","óbir","trabajo","",""],
+["múinteoir","múuntior","maestro","",""],
+["feirmeoir","férimyoor","granjero","",""],
+["scríobh","shkriiv","escribir/escribió","",""],
+["léamh","léev","leer","",""],
+["oifig","ífig","oficina","",""]],
+"f":[
+["mhaith","wah","bueno (cambiado)","",""],
+["molann","mólan","alaba","",""],
+["fear","fiar","hombre","",""],
+["tús","tuus","principio","",""],
+["leath na hoibre","liaj na hébrie","la mitad del trabajo","",""],
+["siad","shíed","ellos (tras el verbo)","",""]],
+"p":[
+["Obair mhaith!","óbir wah","¡Buen trabajo!",[]],
+["Molann an obair an fear.","mólan an óbir an fiar","El trabajo alaba al hombre.",[]],
+["Tús maith leath na hoibre.","tuus mah liaj na hébrie","Buen principio, la mitad del trabajo.",[]],
+["Scríobh siad leabhar.","shkriiv shíed liáur","Escribieron un libro.",[]]],
+"g":["Hablan las obras","Molann an obair an fear: a uno lo alaba lo que hace, no lo que dice. Entre los libros más viejos de Irlanda está el de Kells, hacia el año 800, con más adornos que letras.",[1,2]]},
+
+{"n":"Taisteal",
+"w":[
+["bus","bos","autobús","",""],
+["traein","treen","tren","",""],
+["carr","caar","coche","",""],
+["bóthar","bóohar","carretera","",""],
+["ticéad","tikéed","billete","",""],
+["turas","túras","viaje","",""]],
+"f":[
+["fada","fáda","largo","",""],
+["rachaidh","ráji","irá","",""],
+["linn","liing","con nosotros (al ir)","",""],
+["abhaile","awálie","a casa","",""]],
+"p":[
+["Turas fada?","túras fáda","¿Un viaje largo?",[]],
+["Cá rachaidh an bus seo?","cóo ráji an bos sho","¿Adónde irá este autobús?",[]],
+["Seo linn!","sho liing","¡Vámonos!",[]],
+["Tar abhaile.","tar awálie","Ven a casa.",[]]],
+"g":["El camino de las vacas","Bóthar, carretera, viene de bó, vaca: era el camino por el que cabían dos, una a lo largo y otra atravesada. El autobús del centro lleva escrito An Lár.",[1,2]]},
+
+{"n":"Ceol",
+"w":[
+["ceol","kiool","música","",""],
+["amhrán","auróon","canción","",""],
+["damhsa","dáusa","baile","",""],
+["fidil","fíidil","violín","",""],
+["cláirseach","clóorshaj","arpa","",""],
+["féile","féelie","festival","",""]],
+"f":[
+["chanaim","jánim","canto","",""],
+["bímis","bíimish","estemos","",""],
+["spraoi","sprii","diversión","",""],
+["canfaidh","cónhi","cantará","",""],
+["Pua","púa","Pua","",""]],
+"p":[
+["Ní chanaim.","ñii jánim","No canto.",[]],
+["Bímis ag spraoi!","bíimish eg sprii","¡Vamos a divertirnos!",[]],
+["Canfaidh Pua.","cónhi púa","Pua cantará.",[]]],
+"g":["El arpa del escudo","Irlanda es el único país que tiene un instrumento por emblema: el arpa. En una sesión, seisiún, cada uno saca su violín o su flauta en la taberna, y nadie dirige. Craic, el buen rato, es lo que se busca.",[1]]},
+
+{"n":"An bhliain",
+"w":[
+["maidin","mádin","mañana (la parte del día)","",""],
+["tráthnóna","troonóona","tarde","",""],
+["seachtain","shójtin","semana","",""],
+["mí","mii","mes","",""],
+["bliain","blíen","año","",""],
+["samhradh","sáura","verano","",""]],
+"f":[
+["dá","doo","por muy","",""],
+["fhada","áda","largo (cambiado)","",""],
+["tagann","tágan","llega","",""],
+["Nollaig Shona","nólik jóna","feliz Navidad","",""]],
+"p":[
+["Maidin mhaith!","mádin wah","¡Buena mañana!",[]],
+["Tráthnóna maith.","troonóona mah","Buena tarde.",[]],
+["Dá fhada an lá tagann an tráthnóna.","doo áda an loo tágan an troonóona","Por muy largo que sea el día, llega la tarde.",[]],
+["Nollaig Shona!","nólik jóna","¡Feliz Navidad!",[]]],
+"g":["Cuatro fiestas celtas","El año se partía con Samhain, que hoy es Halloween, Imbolc, el día de santa Brígida, Bealtaine y Lúnasa. Tres de ellas son todavía los nombres de los meses de noviembre, mayo y agosto.",[2]]},
+
+{"n":"Grá",
+"w":[
+["grá","groo","amor","",""],
+["póg","poog","beso","",""],
+["bean","bian","mujer","",""],
+["buachaill","búajil","chico","",""],
+["cailín","colíin","chica","",""],
+["cronaím","cróniim","echo de menos","",""]],
+"f":[
+["thú","huu","a ti/tú","",""],
+["dom","dom","a mí","",""]],
+"p":[
+["Cronaím thú.","cróniim huu","Te echo de menos.",[]],
+["An bhfuil grá agat dom?","an wil groo agát dom","¿Me tienes amor?",[]],
+["Is buachaill thú.","is búajil huu","Eres un chico.",[]]],
+"g":["Mo chuisle","Para decir «te quiero» hay muchas maneras: tá grá agam duit, tengo amor para ti; mo ghrá thú, eres mi amor. Y palabras de cariño: a stór, tesoro; a chroí, corazón; mo chuisle, mi pulso.",[1]]},
+
+{"n":"Daoine",
+"w":[
+["duine","dínie","persona","",""],
+["daoine","díinie","gente","",""],
+["óige","óoguie","juventud","",""],
+["aois","iish","edad","",""],
+["ciall","kíel","juicio","",""],
+["neart","ñart","fuerza","",""]],
+"f":[
+["scáth","scooj","sombra/amparo","",""],
+["a chéile","a jéelie","uno del otro","",""],
+["mhaireann","wáran","vive (cambiado)","",""],
+["mol","mol","alaba (tú)","",""],
+["tiocfaidh","chóki","vendrá","",""],
+["sí","shii","ella","",""]],
+"p":[
+["I scáth a chéile a mhaireann na daoine.","i scooj a jéelie a wáran na díinie","La gente vive al amparo uno del otro.",[]],
+["Mol an óige agus tiocfaidh sí.","mol an óoguie águs chóki shii","Alaba a la juventud y ella vendrá.",[]],
+["An duine thú?","an dínie huu","¿Eres una persona?",[]]],
+"g":["La sombra del otro","Scáth es sombra y también amparo: nadie vive solo. Es quizá el refrán más citado de Irlanda, junto con el segundo, que cuelga en la pared de muchas escuelas.",[0,1]]},
+
+{"n":"Seanfhocail",
+"w":[
+["focal","fócal","palabra","",""],
+["fiacail","fíkil","diente","",""],
+["scéal","shkéel","cuento/noticia","",""],
+["fírinne","fíirinie","verdad","",""],
+["locht","lojt","defecto","",""],
+["searbh","shárav","amargo","",""]],
+"f":[
+["níor","ñíir","no (en pasado)","",""],
+["bhris","vrish","rompió","",""],
+["minic","mínik","muchas veces","",""],
+["fhírinne","íirinie","verdad (tras an)","",""],
+["saoi","sii","sabio","",""]],
+"p":[
+["Níor bhris focal maith fiacail riamh.","ñíir vrish fócal mah fíkil ríev","Una buena palabra nunca rompió un diente.",[]],
+["Is minic an fhírinne searbh.","is mínik an íirinie shárav","La verdad es amarga muchas veces.",[]],
+["Ní bhíonn saoi gan locht.","ñii víin sii gan lojt","No hay sabio sin defecto.",[]]],
+"g":["Palabra vieja","Refrán es seanfhocal, «palabra vieja». Para negar en pasado se usa níor en lugar de ní, y fh no suena nada: fhírinne se lee «írine».",[0,1,2]]},
+
+{"n":"Is fearr",
+"w":[
+["caisleán","cashlóon","castillo","",""],
+["bothán","bohóon","cabaña","",""],
+["stuaim","stúem","maña","",""],
+["rith","rih","correr/carrera","",""],
+["tosú","tósuu","comienzo","",""],
+["lag","lag","débil","",""]],
+"f":[
+["fearr","fiaar","mejor","",""],
+["drochsheasamh","drójjasav","mala resistencia","",""],
+["bíonn","bíin","suele ser","",""],
+["gach","gaj","cada","",""]],
+"p":[
+["Is fearr stuaim ná neart.","is fiaar stúem noo ñart","Es mejor maña que fuerza.",[]],
+["Is fearr rith maith ná drochsheasamh.","is fiaar rih mah noo drójjasav","Es mejor una buena carrera que una mala resistencia.",[]],
+["Bíonn gach tosú lag.","bíin gaj tósuu lag","Todo comienzo suele ser débil.",[]]],
+"g":["Más vale maña","Is fearr… ná, es mejor… que, es la horma de cientos de refranes. El segundo dice que una retirada a tiempo es una victoria. Hay otro para tener paciencia: los castillos se construyen poco a poco.",[0,1,2]]},
+
+{"n":"Naomh Pádraig",
+"w":[
+["naomh","neev","santo","",""],
+["seamróg","shamróog","trébol","",""],
+["nathair","náhir","serpiente","",""],
+["sagart","ságart","cura","",""],
+["cros","cros","cruz","",""],
+["Críost","críist","Cristo","",""]],
+"f":[
+["Dhia","yía","Dios (al llamarlo)","",""],
+["liom","lium","conmigo (al lado)","",""],
+["romham","róom","delante de mí","",""]],
+"p":[
+["Is sagart é.","is ságart ee","Es cura.",[]],
+["A Dhia!","a yía","¡Dios!",[]],
+["Críost liom, Críost romham.","críist lium críist róom","Cristo conmigo, Cristo delante de mí.",[]]],
+"g":["Patricio no era irlandés","Nació en Gran Bretaña en el siglo V. A los dieciséis años unos piratas lo vendieron como esclavo en Irlanda; escapó, y volvió de obispo. La oración que lleva su nombre, la «coraza», está en «Poemas».",[2]]},
+
+{"n":"An teanga",
+"w":[
+["teanga","chánga","lengua","",""],
+["eolas","óolas","conocimiento","",""],
+["caint","caint","hablar (el)","",""],
+["coisíocht","coshíijt","andar (el)","",""],
+["ceist","kesht","pregunta","",""],
+["freagra","friágra","respuesta","",""]],
+"f":[
+["bhriste","vríshtie","roto (cambiado)","",""],
+["cliste","clíshtie","listo","",""],
+["éasca","éesca","más fácil","",""],
+["dtuigeann","díguen","entiende (tras an)","",""]],
+"p":[
+["Is fearr Gaeilge bhriste ná Béarla cliste.","is fiaar guéelguie vríshtie noo béerla clíshtie","Es mejor irlandés roto que inglés listo.",[]],
+["Is éasca caint ná coisíocht.","is éesca caint noo coshíijt","Hablar es más fácil que andar.",[]],
+["An dtuigeann tú?","an díguen tuu","¿Entiendes?",[]]],
+"g":["Tír gan teanga, tír gan anam","«País sin lengua, país sin alma». Se estudia en todas las escuelas, pero a diario la hablan pocos, sobre todo en la costa oeste: esas comarcas se llaman Gaeltacht. El primer refrán es para quien no se atreve.",[0,1]]},
+
+{"n":"Sa bhaile",
+"w":[
+["tinteán","chinchóon","hogar (de la lumbre)","",""],
+["suaimhneas","súevñes","tranquilidad","",""],
+["clann","claun","hijos","",""],
+["óg","oog","joven","",""],
+["sean","shan","viejo","",""],
+["codladh","cóla","sueño","",""]],
+"f":[
+["mar","mar","como","",""],
+["do","do","tu","",""],
+["thinteán","hinchóon","hogar (cambiado)","",""],
+["féin","feen","propio/mismo","",""],
+["fan","fan","quédate","",""],
+["seanfhear","shániar","hombre viejo","",""]],
+"p":[
+["Níl aon tinteán mar do thinteán féin.","ñiil iin chinchóon mar do hinchóon feen","No hay ningún hogar como tu propio hogar.",[]],
+["Fan abhaile.","fan awálie","Quédate en casa.",[]],
+["Is seanfhear é.","is shániar ee","Es un hombre viejo.",[]]],
+"g":["Clann, el clan","Clann son los hijos, y de ahí viene «clan»: todos los que descienden de uno. El refrán lo bordan y lo cuelgan sobre la chimenea.",[0]]},
+
+{"n":"Éire go deo",
+"w":[
+["saol","seel","vida","",""],
+["laoch","leej","héroe","",""],
+["réalta","réelta","estrella","",""],
+["saoirse","síirshe","libertad","",""],
+["Gael","gueel","gaélico (persona)","",""],
+["todhchaí","táujii","futuro","",""]],
+"f":[
+["cur","cur","poner","",""],
+["chéile","jéelie","juntos","",""],
+["iomaí","úmii","muchos","",""],
+["cor","cor","giro","",""],
+["sa","sa","en el/en la","",""],
+["beidh","bei","será/habrá","",""]],
+"p":[
+["Ní neart go cur le chéile.","ñii ñart go cur le jéelie","No hay fuerza hasta ponerse juntos.",[]],
+["Is iomaí cor sa saol.","is úmii cor sa seel","Hay muchos giros en la vida.",[]],
+["Beidh lá eile.","bei loo élie","Habrá otro día.",[]]],
+"g":["Has llegado al final","Éire go deo, Irlanda para siempre. El segundo refrán se dice cuando la vida sorprende, y el tercero, cuando sale mal: ya habrá otro día. Ya puedes leer los poemas. Slán agus beannacht!",[0,1,2]]}]}

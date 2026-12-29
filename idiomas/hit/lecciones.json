@@ -1,0 +1,467 @@
+{"niveles":[
+["A0","Primeras tablillas","Leer cuneiforme sílaba a sílaba, comer pan y beber agua, la familia, la casa, el cielo y el cuerpo.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16]],
+["A1","El país de Hatti","Reyes, guerras, leyes, dioses que se enfadan y la boda de un rey contada por él mismo.",[17,18,19,20,21,22,23]]],
+
+"lecciones":[
+{"n":"Saludos de carta",
+"w":[
+["𒀸𒋗𒌌","aššul","saludo","as su ul","Es el que se mandaba por carta. De la misma familia que 𒀀𒀸𒋗𒍑 (āššuš).","assul"],
+["𒀀𒀸𒋗𒍑","āššuš","bueno/querido","a as su us","","aassus"],
+["𒀀𒊏𒀸","āraš","amigo","a ra as","","aaras"],
+["𒈾𒀜𒋫","natta","no","na at ta","Casi siempre lo escribían en acadio, 𒌑𒌌 (ul), y lo leían natta.","natta"],
+["𒉡","nu","y/pues","nu","Abre casi todas las frases.","nu"],
+["𒆠𒉡𒌦","kinun","ahora","ki nu un","","kinun"]],
+"f":[
+["𒃰𒋾𒋾","kattiti","contigo","","","kattiti"],
+["𒄷𒌋𒈠𒀭","ḫūman","todo","","","juuman"],
+["𒅆𒂟𒅔","SIG₅-in","bien","","","SIG₅-in"],
+["𒂊𒌍𒁺","ēšdu","que esté/que sea","","","eesdu"],
+["𒌑𒌌","natta","no (con otros signos)","","La misma palabra, escrita de otra manera.","natta"]],
+"p":[
+["𒃰𒋾𒋾 𒄷𒌋𒈠𒀭 𒅆𒂟𒅔 𒂊𒌍𒁺","kattiti ḫūman SIG₅-in ēšdu","Que todo esté bien contigo",[],"kattiti juuman SIG₅-in eesdu"],
+["𒌑𒌌 𒅆𒂟𒅔","natta SIG₅-in","No está bien",[],"natta SIG₅-in"]],
+"g":["Cómo están las lecciones","El hitita es la lengua indoeuropea escrita más antigua. Se escribía en cuneiforme, tomado de Mesopotamia: cada signo es una sílaba. Debajo va la transcripción de los estudiosos y, en «Se lee», cómo sonaba más o menos: la š era seguramente una s; la ḫ, una jota; la z, ts. No sabemos dónde iba el acento. Algunas palabras las escribían en sumerio o en acadio y las leían en hitita, como quien escribe & y lee «y». No conocemos el «hola» de la calle: este saludo es de las cartas entre escribas, de hacia 1400 antes de Cristo.",[]]},
+
+{"n":"Preguntas",
+"w":[
+["𒆪𒅖","kuiš","quién/el que","ku is","Es pariente de «quién».","kuis"],
+["𒆪𒀉","kuit","qué/lo que","ku it","","kuit"],
+["𒆪𒉿𒁉","kuwapi","dónde/cuándo","ku wa pi","","kuwapi"],
+["𒆪𒂊𒄑","kuēz","de dónde","ku e ets","","kueets"],
+["𒈠𒄴𒄩𒀭","māḫḫan","cómo/como","ma aj ja an","","maajan"],
+["𒆠𒅖𒊭𒀭","kiššan","así","ki is sa an","","kissan"]],
+"f":[
+["𒆠𒄿𒈠","kīma","y esto","","","kiima"],
+["𒄿𒅀𒀜𒁷","iyatten","habéis hecho","","","iyatten"],
+["𒄿𒅀𒀭𒍣𒈠","iyanzima","y hacen","","","iyantsima"],
+["𒈨𒈠𒄴𒄷𒌦","memaḫḫun","dije","","","memajun"],
+["𒆧𒊭𒀭","kiššan","así (con otros signos)","","La misma palabra, escrita de otra manera.","kissan"]],
+"p":[
+["𒆠𒄿𒈠 𒆪𒀉 𒄿𒅀𒀜𒁷","kīma kuit iyatten","¿Qué es esto que habéis hecho?",[],"kiima kuit iyatten"],
+["𒄿𒅀𒀭𒍣𒈠 𒆪𒉿𒁉","iyanzima kuwapi","¿Y dónde las hacen?",[],"iyantsima kuwapi"],
+["𒆧𒊭𒀭 𒈨𒈠𒄴𒄷𒌦","kiššan memaḫḫun","Así dije",[],"kissan memajun"]],
+"g":["Palabras que se pegan","El hitita pega palabras muy cortas al final de la primera de la frase. Con -ma se dice «pero» o «y»: iyanzi, hacen; iyanzima, y hacen. Con -wa se avisa de que alguien está hablando, como unas comillas: kinunawa, «ahora».",[0,1]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["𒌑𒊌","ūk","yo","u uk","Cuando recibe la acción, 𒄠𒈬𒊌 (ammuk).","uuk"],
+["𒍣𒅅","zik","tú","tsi ik","Cuando recibe la acción, 𒌅𒊌 (tuk).","tsik"],
+["𒀀𒉺𒀀𒀸","apāš","él/ella/ese","a pa a as","Hombre o mujer se dicen igual.","apaas"],
+["𒌑𒂊𒌍","wēš","nosotros/nosotras","u e es","","wees"],
+["𒋗𒈨𒌍","šumeš","vosotros/vosotras","su me es","","sumes"],
+["𒅗𒀀𒀸","kāš","este/esta","ka a as","","kaas"]],
+"f":[
+["𒍣𒅅𒉿","zikwa","tú (al citar)","","","tsikwa"],
+["𒌨𒁇𒊏","URBARRA","lobo","","","URBARRA"],
+["𒆠𒊭𒀜","kišat","te has vuelto","","","kisat"],
+["𒉡𒌓𒋫","nutta","y a ti","","","nutta"],
+["𒀭𒈨𒌍","šiwanneš","los dioses","","","siwannes"],
+["𒉺𒄴𒊭𒀭𒁕𒊒","paḫšandaru","que guarden","","","pajsandaru"]],
+"p":[
+["𒍣𒅅𒉿 𒌨𒁇𒊏 𒆠𒊭𒀜","zikwa UR.BAR.RA kišat","Tú te has vuelto lobo",[],"tsikwa UR.BAR.RA kisat"],
+["𒉡𒌓𒋫 𒀭𒈨𒌍 𒉺𒄴𒊭𒀭𒁕𒊒","nutta šiwanneš paḫšandaru","Que los dioses te guarden",[],"nutta siwannes pajsandaru"]],
+"g":["Ni él ni ella","En hitita no hay masculino y femenino. Hay cosas vivas o que se mueven, y cosas quietas. La primera frase es de las leyes: es lo que se le dice a quien rapta a una mujer y causa muertes; queda fuera de la ley, como un lobo. En mayúsculas va lo que escribían en sumerio cuando no es seguro cómo lo leían: UR.BAR.RA es lobo.",[0]]},
+
+{"n":"La familia",
+"w":[
+["𒀜𒋫𒀸","attaš","padre","at ta as","","attas"],
+["𒀭𒈾𒀸","annaš","madre","an na as","","annas"],
+["𒄷𒄴𒄩𒀸","ḫuḫḫaš","abuelo","ju uj ja as","","jujas"],
+["𒌉𒀸","DUMU-aš","hijo/niño","DUMU as","No se sabe cómo lo leían.","DUMU-as"],
+["𒌉𒊩","DUMU.MUNUS","hija/niña","DUMU MUNUS","«Niño» y «mujer». Tampoco se sabe la lectura.","DUMU.MUNUS"],
+["𒋀𒀸","negnaš","hermano","ŠEŠ as","Se escribe con el signo sumerio de hermano.","negnas"]],
+"f":[
+["𒀭𒉡𒍑","annuš","madres","","","annus"],
+["𒀜𒌅𒍑","attuš","padres","","","attus"],
+["𒄿𒂊𒀉","iēt","hizo/trató como","","","ieet"],
+["𒀭𒈾𒀸𒊭","annašša","y la madre","","","annassa"]],
+"p":[
+["𒀭𒉡𒍑 𒀜𒌅𒍑 𒄿𒂊𒀉","annuš attuš iēt","Los trató como a madres y padres",[],"annus attus ieet"],
+["𒀜𒋫𒀸 𒀭𒈾𒀸𒊭","attaš annašša","El padre y la madre",[],"attas annassa"]],
+"g":["Mamá y papá","Attaš y annaš vienen del habla de los niños, como nuestro «tata» y «nana». «Y» se puede pegar detrás: annašša, y la madre. Varios que reciben la acción acaban en -uš: attuš, annuš. La primera frase es del rey Anitta, que presume de haber tratado bien a los vencidos.",[1]]},
+
+{"n":"La gente",
+"w":[
+["𒀭𒌅𒉿𒄴𒄩𒀸","antuwaḫḫaš","persona","an tu wa aj ja as","","antuwajas"],
+["𒇽𒀸","pišnaš","hombre/marido","LÚ as","","pisnas"],
+["𒅖𒄩𒀀𒀸","išḫāš","dueño/señor","is ja a as","","isjaas"],
+["𒅖𒄩𒀸𒊭𒊏𒀸","išḫaššaraš","dueña/señora","is ja as sa ra as","Se saca de 𒅖𒄩𒀀𒀸 (išḫāš) con -ššaraš, que hace el femenino.","isjassaras"],
+["𒌑𒈾𒀜𒊑𒆷𒀸","unattallaš","mercader","u na at tal la as","","unattal-las"],
+["𒂵𒂊𒈾𒀸","gaenaš","pariente político","ga e na as","","gaenas"]],
+"f":[
+["𒈾𒀭","nan","y lo","","","nan"],
+["𒅖𒄭𒅖𒅆","išḫišši","a su dueño","","","isjissi"],
+["𒂕𒉺","āppa","de vuelta","","","aappa"],
+["𒉺𒀀𒄿","pāi","da","","","paai"],
+["𒌉𒆷𒀭","DUMU-lan","niño (complemento directo)","","","DUMU-lan"],
+["𒄬𒍣𒌍𒊺𒌍𒋫","ḫalzeššešta","llamabas","","","jaltsessesta"]],
+"p":[
+["𒈾𒀭 𒅖𒄭𒅖𒅆 𒂕𒉺 𒉺𒀀𒄿","nan išḫišši āppa pāi","Y lo da de vuelta a su dueño",[],"nan isjissi aappa paai"],
+["𒌉𒆷𒀭 𒄬𒍣𒌍𒊺𒌍𒋫","DUMU-lan ḫalzeššešta","Llamabas niño",[],"DUMU-lan jaltsessesta"]],
+"g":["Insultos de rey","La segunda frase es de una carta del rey Mursili II al rey de Arzawa, que se burlaba de él por ser joven. «Me llamabas niño», le escribe, «ahora ven y luchemos». Y le ganó la guerra.",[1]]},
+
+{"n":"Comer",
+"w":[
+["𒃻𒀸","NINDA-aš","pan","NINDA as","Se escribe con el signo sumerio del pan.","NINDA-as"],
+["𒄬𒆠𒅖","ḫalkiš","grano/cebada","jal ki is","","jalkis"],
+["𒈨𒈠𒀠","memal","harina gorda","me ma al","","memal"],
+["𒊭𒈠𒇻","šamalu","manzana","sa ma lu","","samalu"],
+["𒅗𒀀𒀸𒍝","kāšza","hambre","ka a as tsa","","kaastsa"],
+["𒂊𒄑𒍝𒊍𒍣","ēzzazzi","come","e ets tsa ats tsi","Como el latín edere, comer.","eetsatsi"]],
+"f":[
+["𒃻𒀭","NINDA-an","pan (complemento directo)","","","NINDA-an"],
+["𒂊𒄑𒍝𒀜𒋼𒉌","ēzzatteni","coméis/comeréis","","","eetsatteni"],
+["𒂊𒋼𒅕","eter","comieron","","","eter"],
+["𒉈","ne","ellos","","","ne"],
+["𒅖𒁉𒄿𒂊𒅕","išpiyer","se hartaron","","","ispiyer"]],
+"p":[
+["𒉡 𒃻𒀭 𒂊𒄑𒍝𒀜𒋼𒉌","nu NINDA-an ēzzatteni","Y comeréis pan",[],"nu NINDA-an eetsatteni"],
+["𒂊𒋼𒅕 𒉈 𒌑𒌌 𒅖𒁉𒄿𒂊𒅕","eter ne natta išpiyer","Comieron y no se hartaron",[],"eter ne natta ispiyer"]],
+"g":["La frase que lo descifró todo","En 1915 nadie entendía el hitita. Bedřich Hrozný sabía que el primer signo era «pan» en sumerio, vio detrás ezzatteni, que le recordó al latín edere y al alemán essen, y luego wātar. Entendió: «ahora comeréis pan y beberéis agua». Así se supo que era una lengua indoeuropea. La segunda mitad está en la lección siguiente.",[0]]},
+
+{"n":"Beber",
+"w":[
+["𒉿𒀀𒋻","wātar","agua","wa a tar","Como el inglés water.","waatar"],
+["𒃾𒀸","wiyanaš","vino","GEŠTIN as","Está emparentado con «vino».","wiyanas"],
+["𒅆𒄿𒂊𒌍𒊬","šiēššar","cerveza","si i e es sar","","sieessar"],
+["𒄷𒌋𒌒𒈦","ḫūppar","cuenco","ju u up par","","juuppar"],
+["𒅆𒉺𒀭𒋾","šipanti","ofrece bebida a un dios","si pa an ti","De la misma raíz viene «esponsales».","sipanti"],
+["𒂊𒆪𒍣","ekuzi","bebe","e ku tsi","","ekutsi"]],
+"f":[
+["𒉿𒀀𒋻𒈠","wātarma","y agua","","","waatarma"],
+["𒂊𒆪𒌓𒋼𒉌","ekutteni","bebéis/beberéis","","","ekutteni"],
+["𒃾","wiyanan","vino (complemento directo)","","","wiyanan"],
+["𒈨𒈠𒄿","memai","dice","","","memai"]],
+"p":[
+["𒉿𒀀𒋻𒈠 𒂊𒆪𒌓𒋼𒉌","wātarma ekutteni","Y beberéis agua",[],"waatarma ekutteni"],
+["𒉡 𒃾 𒅆𒉺𒀭𒋾 𒉡 𒈨𒈠𒄿","nu wiyanan šipanti nu memai","Ofrece vino y dice",[],"nu wiyanan sipanti nu memai"]],
+"g":["Brindar","El vino, la cerveza y el agua se vertían en el suelo o en un vaso para los dioses, y eso es šipanti. En las fiestas el rey y la reina «bebían a los dioses», uno por uno, con música de lira.",[1]]},
+
+{"n":"La casa",
+"w":[
+["𒁉𒂊𒅕","pēr","casa","pe e er","Se escribe a menudo 𒂍𒅕 (É-er).","peer"],
+["𒄩𒀸𒊭𒀀𒀸","ḫāššaš","hogar/fogón","ja as sa a as","","jaassas"],
+["𒇻𒌓𒋫𒅖","luttaiš","ventana","lu ut ta is","","luttais"],
+["𒀀𒀸𒅗𒀸","āškaš","puerta/calle","a as ka as","","aaskas"],
+["𒉺𒄴𒄯","paḫḫur","fuego","pa aj jur","Como el griego pyr y el inglés fire.","pajur"],
+["𒅖𒋫𒈾𒈾𒀸","ištananaš","altar","is ta na na as","","istananas"]],
+"f":[
+["𒄑𒇻𒌓𒋫𒀀𒍑","luttāuš","ventanas","","","luttaaus"],
+["𒄰𒈠𒊏𒀀𒀸","kammarāš","niebla","","","kammaraas"],
+["𒄑𒁁","ēpta","se apoderó de/tomó","","","eepta"],
+["𒈭𒄷𒅖","tuḫḫuiš","humo","","","tujuis"],
+["𒂍𒅕","pēr","casa (con otros signos)","","La misma palabra, escrita de otra manera.","peer"]],
+"p":[
+["𒄑𒇻𒌓𒋫𒀀𒍑 𒄰𒈠𒊏𒀀𒀸 𒄑𒁁","luttāuš kammarāš ēpta","La niebla se apoderó de las ventanas",[],"luttaaus kammaraas eepta"],
+["𒂍𒅕 𒈭𒄷𒅖 𒄑𒁁","pēr tuḫḫuiš ēpta","El humo se apoderó de la casa",[],"peer tujuis eepta"]],
+"g":["Signos que no se leen","Delante de algunas palabras hay un signo que solo avisa de qué son: 𒄑 (GIŠ) para lo que es de madera, 𒌷 (URU) para ciudades, 𒀭 (D) para dioses. No se pronuncian. Por eso la primera frase empieza con el de madera y la transcripción, no.",[0]]},
+
+{"n":"Contar",
+"w":[
+["𒁹𒅖","1-iš","uno","1 is","No se sabe cómo lo leían.","1-is"],
+["𒈫𒍑","2-uš","dos","2 us","No se sabe seguro. Tān, por segunda vez, da una pista.","2-us"],
+["𒐈𒂊𒌍","teriēš","tres","3 e es","","teriees"],
+["𒈪𒂊𒉿𒀸","miyawaš","cuatro","mi e wa as","Es el más raro: no se parece al de ninguna otra lengua de la familia, salvo el luvita.","miyawas"],
+["𒀀𒀭𒆠","ānki","una vez","a an ki","","aanki"],
+["𒋫𒀀𒀭","tān","por segunda vez/otra vez","ta a an","","taan"]],
+"f":[
+["𒐊","5","cinco","","","5"],
+["𒋀𒈨𒌍𒋗","negneššeš","sus hermanos","","","negnesses"],
+["𒐉","4","cuatro (en cifra)","","","4"],
+["𒊕𒁺","SAGDU","cabezas/personas","","","SAGDU"]],
+"p":[
+["𒐊 𒋀𒈨𒌍𒋗","5 negneššeš","Sus cinco hermanos",[],"5 negnesses"],
+["𒐉 𒊕𒁺 𒉺𒀀𒄿","4 SAG.DU pāi","Da cuatro personas",[],"4 SAG.DU paai"]],
+"g":["Números sin nombre","Los hititas escribían los números con cifras: una cuña, uno; dos cuñas, dos. Como casi nunca los escribieron con letras, de muchos no sabemos cómo sonaban. De «los mil dioses de Hatti» hablaban ellos mismos: adoptaban los de todos sus vecinos.",[]]},
+
+{"n":"El cielo",
+"w":[
+["𒉈𒁉𒅖","nēpiš","cielo","ne pi is","Es pariente de «nebuloso» y de «nube».","neepis"],
+["𒀭𒌓𒍑","ištanuš","sol/dios Sol","D UTU us","","istanus"],
+["𒅈𒈠𒀸","armaš","luna","ar ma as","","armas"],
+["𒄩𒀸𒋼𒅕𒍝","ḫašterza","estrella","ja as te er tsa","Como el griego astér, el de «astro».","jastertsa"],
+["𒄷𒌋𒉿𒀭𒍝","ḫuwanza","viento","ju u wa an tsa","Tan pariente de «viento» como parece.","juwantsa"],
+["𒀠𒉺𒀸","alpaš","nube","al pa as","","alpas"]],
+"f":[
+["𒃲𒅖𒍝","šallišza","el gran","","","sal-listsa"],
+["𒂡𒀭","EZEN₄-an","fiesta (complemento directo)","","","EZEN₄-an"],
+["𒄑𒆗𒈪𒊭𒈾𒀭","kalmišanan","rayo (complemento directo)","","","kalmisanan"],
+["𒅆𒅀𒀀𒀉","šiyāit","lanzó","","","siyaait"]],
+"p":[
+["𒃲𒅖𒍝 𒀭𒌓𒍑 𒂡𒀭 𒄿𒂊𒀉","šallišza ištanuš EZEN₄-an iēt","El gran dios Sol dio una fiesta",[],"sal-listsa istanus EZEN₄-an ieet"],
+["𒉡 𒄑𒆗𒈪𒊭𒈾𒀭 𒅆𒅀𒀀𒀉","nu kalmišanan šiyāit","Y lanzó un rayo",[],"nu kalmisanan siyaait"]],
+"g":["El dios de la tormenta","El dios principal era el de la tormenta, que llevaba un rayo en la mano e iba en un carro tirado por toros. El rey Anitta maldice a quien repueble Hattusa: «que lo golpee el dios de la tormenta del cielo». Es de uno de los textos indoeuropeos más antiguos que se conservan. Nadie le hizo caso, y Hattusa fue la capital.",[]]},
+
+{"n":"Días y años",
+"w":[
+["𒅖𒉺𒀭𒍝","išpanza","noche","is pa an tsa","","ispantsa"],
+["𒌓𒊍","šiwaz","día","UD ats","De la misma raíz que «día» y que «dios».","siwats"],
+["𒄀𒅎𒈠𒀭𒍝","gimmanza","invierno","gui im ma an tsa","De la misma raíz que «invierno» e «Himalaya».","guimmantsa"],
+["𒅗𒊒𒌑","karū","antes/ya","ka ru u","","karuu"],
+["𒉆𒈠","namma","luego/además","nam ma","","namma"],
+["𒈬𒄰𒍝","wettanza","año","MU KAM tsa","De la misma raíz que «viejo» y «vetusto».","wettantsa"]],
+"f":[
+["𒌷𒄩𒀜𒌅𒅆","Ḫattuši","en Hattusa/a Hattusa","","","jattusi"],
+["𒌑𒉿𒉡𒌦","uwanun","vine","","","uwanun"],
+["𒄀𒅎𒈠𒀭𒁕𒊑𒅀𒉡𒌦","gimmandariyanun","pasé el invierno","","","guimmandariyanun"],
+["𒅖𒉺𒀭𒁲","išpandi","de noche","","","ispandi"],
+["𒈾𒀝𒆠𒀉","nakkit","por la fuerza","","","nakkit"],
+["𒁕𒀀𒀸","dāš","tomó","","","daas"]],
+"p":[
+["𒉆𒈠 𒌷𒄩𒀜𒌅𒅆 𒌑𒉿𒉡𒌦","namma Ḫattuši uwanun","Luego vine a Hattusa",[],"namma jattusi uwanun"],
+["𒉡 𒌷𒄩𒀜𒌅𒅆 𒄀𒅎𒈠𒀭𒁕𒊑𒅀𒉡𒌦","nu Ḫattuši gimmandariyanun","Y pasé el invierno en Hattusa",[],"nu jattusi guimmandariyanun"],
+["𒅖𒉺𒀭𒁲 𒈾𒀝𒆠𒀉 𒁕𒀀𒀸","išpandi nakkit dāš","La tomó de noche, por la fuerza",[],"ispandi nakkit daas"]],
+"g":["Hattusa","La capital estaba en el centro de la actual Turquía, a unos mil metros de altura, con murallas de seis kilómetros y puertas con leones y esfinges de piedra. En sus archivos aparecieron unos treinta mil trozos de tablillas. Con el final -i se dice «en»: Ḫattuši, en Hattusa; išpandi, de noche.",[2,1]]},
+
+{"n":"La tierra",
+"w":[
+["𒋼𒂊𒃷","tēkan","tierra","te e kan","","teekan"],
+["𒋫𒀀𒊒","tāru","madera/árbol","ta a ru","Como el inglés tree.","taaru"],
+["𒀀𒊒𒈾𒀸","arunaš","mar","a ru na as","","arunas"],
+["𒌑𒂊𒂖𒇻𒍑","welluš","prado","u e el lu us","","wel-lus"],
+["𒌓𒉈𒂊","utnē","país","ut ne e","","utnee"],
+["𒁍𒊒𒌓","purut","barro","pu ru ut","","purut"]],
+"f":[
+["𒌑𒂊𒊭𒌍","wēšaeš","pastos","","","weesaes"],
+["𒄩𒀀𒋼𒅕","ḫāter","se secaron","","","jaater"],
+["𒈾𒀸𒋫","našta","y entonces","","","nasta"],
+["𒈦𒀸𒁺𒍑","paršduš","brotes","","","parsdus"],
+["𒌑𒂊𒄑𒍣","wezzi","sale/viene","","","wetsi"]],
+"p":[
+["𒌑𒂊𒊭𒌍 𒄩𒀀𒋼𒅕","wēšaeš ḫāter","Los pastos se secaron",[],"weesaes jaater"],
+["𒈾𒀸𒋫 𒈦𒀸𒁺𒍑 𒌑𒌌 𒌑𒂊𒄑𒍣","našta paršduš natta wezzi","Y no salen brotes",[],"nasta parsdus natta wetsi"]],
+"g":["Cuando el dios se enfada","Estas frases son del mito de Telepinu, el dios de los cultivos. Un día se enfada, se calza los zapatos al revés y se marcha. Todo se seca. Los dioses mandan a buscarlo a un águila y no lo encuentra; al final lo despierta, de un picotazo, una abeja.",[]]},
+
+{"n":"Animales",
+"w":[
+["𒄩𒀀𒊏𒀸","ḫāraš","águila","ja a ra as","","jaaras"],
+["𒄯𒁖𒂵𒀸","ḫartaggaš","oso","jar tag ga as","Como el griego árktos, el de «ártico».","jartaggas"],
+["𒄞𒍑","GU₄-uš","vaca","GU₄ us","","GU₄-us"],
+["𒇻𒍑","UDU-uš","oveja","UDU us","","UDU-us"],
+["𒆪𒉿𒀸","kuwaš","perro","ku wa as","Como «can».","kuwas"],
+["𒈲𒀸","MUŠ-aš","serpiente","MUŠ as","Quizá la leían illuyankaš, que es también el dragón de sus mitos.","MUŠ-as"]],
+"f":[
+["𒇻𒍑𒍝","UDU-ušza","la oveja, por su cuenta","","","UDU-ustsa"],
+["𒃢𒍪","SILA₄-ZU","su cordero","","","SILA₄-ZU"],
+["𒈪𒅎𒈠𒀸","mimmaš","rechazó","","","mimmas"],
+["𒄞𒈠","GU₄-ma","y la vaca","","","GU₄-ma"],
+["𒀫𒋗","AMAR-ŠU","su ternero","","","AMAR-ŠU"]],
+"p":[
+["𒇻𒍑𒍝 𒃢𒍪 𒈪𒅎𒈠𒀸","UDU-ušza SILA₄-ZU mimmaš","La oveja rechazó a su cordero",[],"UDU-ustsa SILA₄-ZU mimmas"],
+["𒄞𒈠 𒀫𒋗 𒈪𒅎𒈠𒀸","GU₄-ma AMAR-ŠU mimmaš","La vaca rechazó a su ternero",[],"GU₄-ma AMAR-ŠU mimmas"]],
+"g":["Matar una serpiente","Una ley decía que si alguien mata una serpiente y a la vez dice el nombre de otro, paga una multa de plata, porque es brujería. Los nombres de los animales de granja iban siempre en sumerio, y por eso no sabemos bien cómo los decían.",[0]]},
+
+{"n":"El cuerpo",
+"w":[
+["𒄩𒅈𒊭𒅈","ḫaršar","cabeza","ja ar sa ar","","jarsar"],
+["𒀀𒄿𒅖","aiš","boca","a i is","De la misma raíz que «oral».","ais"],
+["𒆷𒀀𒆷𒀸","lālaš","lengua","la a la as","También el habla.","laalas"],
+["𒆠𒌍𒊬","keššar","mano","ki es sar","Como el griego kheir, el de «quirófano».","kessar"],
+["𒄊𒀸","pataš","pie","GÌR as","De la misma raíz que «pie» y «pedal».","patas"],
+["𒂵𒂵𒀀𒀸","gagāš","diente","ga ga a as","","gagaas"]],
+"f":[
+["𒃽𒅀","išḫaššaraš-miš","mi señora","","","isjassarasmis"],
+["𒋗𒍝","kiššaraz","de la mano","","","kissarats"],
+["𒈾𒀜𒈬","natmu","y ellos ante mí","","","natmu"],
+["𒃰𒋫𒀭","kattan","abajo","","","kattan"],
+["𒄩𒀀𒇷𒄿𒂊𒅕","ḫāliyer","se arrodillaron","","","jaaliyer"],
+["𒄊𒈨𒌍𒀸","pataš","pie (con otros signos)","","La misma palabra, escrita de otra manera.","patas"]],
+"p":[
+["𒃽𒅀 𒋗𒍝 𒄑𒁁","išḫaššaraš-miš kiššaraz ēpta","Mi señora me tomó de la mano",[],"isjassarasmis kissarats eepta"],
+["𒈾𒀜𒈬 𒄊𒈨𒌍𒀸 𒃰𒋫𒀭 𒄩𒀀𒇷𒄿𒂊𒅕","natmu pataš kattan ḫāliyer","Y ellos se arrodillaron abajo, a mis pies",[],"natmu patas kattan jaaliyer"]],
+"g":["Una pista en cada palabra","Muchas veces escribían el signo sumerio y detrás solo el final hitita, para saber en qué forma leerlo: 𒄊𒀸 (GÌR-aš) es pataš, el pie. Es como escribir 1.º y leer «primero».",[1]]},
+
+{"n":"La salud",
+"w":[
+["𒂊𒌍𒄯","ēšḫar","sangre","e es jar","","eesjar"],
+["𒊮𒅕","kēr","corazón","ŠÀ er","De la misma raíz que «corazón» y «cardíaco».","keer"],
+["𒄩𒀸𒋫𒄿","ḫaštāi","hueso","ja as ta i","De la misma raíz que «hueso».","jastaai"],
+["𒄷𒅖𒉿𒀭𒍝","ḫuišwanza","vivo","ju is wa an tsa","","juiswantsa"],
+["𒄭𒅔𒃷","ḫinkan","peste/muerte","ji in kan","","jinkan"],
+["𒅖𒄩𒄴𒊒","išḫaḫru","lágrimas","is ja aj ru","","isjajru"]],
+"f":[
+["𒆪𒀉𒈠𒀀𒈾𒀸","kuitmānaš","hasta que él","","","kuitmaanas"],
+["𒆷𒀀𒊍𒍣𒀜𒋫","lāzziatta","se cure","","","laatsiatta"],
+["𒊮𒊍𒈠","kardazma","de mi corazón","","","kardatsma"],
+["𒆷𒄴𒆷𒄴𒄭𒈠𒀭","laḫlaḫḫiman","angustia","","","lajlajiman"],
+["𒋻𒄴𒈪","tarḫmi","puedo vencer","","","tarjmi"]],
+"p":[
+["𒆪𒀉𒈠𒀀𒈾𒀸 𒆷𒀀𒊍𒍣𒀜𒋫","kuitmānaš lāzziatta","Hasta que se cure",[],"kuitmaanas laatsiatta"],
+["𒊮𒊍𒈠 𒆷𒄴𒆷𒄴𒄭𒈠𒀭 𒌑𒌌 𒋻𒄴𒈪","kardazma laḫlaḫḫiman natta tarḫmi","No puedo vencer la angustia de mi corazón",[],"kardatsma lajlajiman natta tarjmi"]],
+"g":["La oración de la peste","Mursili II reinó durante veinte años de peste. Se conservan las oraciones con las que pide a los dioses que paren: «¿Qué es esto que habéis hecho?», les pregunta. Con el final -az se dice «de» o «por»: ḫinganaz, por la peste.",[1]]},
+
+{"n":"Cómo es",
+"w":[
+["𒄯𒆠𒅖","ḫarkiš","blanco","jar ki is","De la misma raíz que «argentino», de plata.","jarkis"],
+["𒁕𒀭𒆪𒅖","dankuiš","negro/oscuro","da an ku is","","dankuis"],
+["𒊩𒇷𒅖","šalliš","grande","sal li is","","sal-lis"],
+["𒋼𒂊𒁍𒍑","tēpuš","pequeño/poco","te e pu us","","teepus"],
+["𒉈𒂊𒉿𒀸","nēwaš","nuevo","ne e wa as","","neewas"],
+["𒈦𒆪𒍑","parkuš","alto","par ku us","","parkus"]],
+"f":[
+["𒉡𒍝","nuza","y yo","","","nutsa"],
+["𒄷𒌋𒈠𒀭𒁕𒀸𒁁","ḫūmandašpat","de todos","","","juumandaspat"],
+["𒂕𒄑𒍣𒅖","appezziš","el último/el más pequeño","","","appetsis"],
+["𒂊𒋗𒌦","ešun","era","","","esun"],
+["𒈬𒄰𒄭𒀀","MUKAMḪIA","años","","","MUKAMḪIA"],
+["𒈠𒉌𒅔𒆪𒉿𒀭𒋼𒌍","maninkuwanteš","cortos","","","maninkuwantes"]],
+"p":[
+["𒉡𒍝 𒄷𒌋𒈠𒀭𒁕𒀸𒁁 𒂕𒄑𒍣𒅖 𒌉𒀸 𒂊𒋗𒌦","nuza ḫūmandašpat appezziš DUMU-aš ešun","Yo era el más pequeño de todos",[],"nutsa juumandaspat appetsis DUMU-as esun"],
+["𒈬𒄰𒄭𒀀 𒈠𒉌𒅔𒆪𒉿𒀭𒋼𒌍","MU.KAM.ḪI.A maninkuwanteš","Los años son cortos",[],"MU.KAM.ḪI.A maninkuwantes"]],
+"g":["Blanco, nuevo, vino","Con cuatro mil años encima, se siguen pareciendo: nēwaš y nuevo, wiyanaš y vino, pataš y pie, kēr y corazón. Ešun es «yo era», de ēšzi, es: la misma raíz que «es».",[0]]},
+
+{"n":"De camino",
+"w":[
+["𒆜𒀸","palšaš","camino","KASKAL as","","palsas"],
+["𒅕𒄩𒀸","irḫaš","frontera","ir ja as","","irjas"],
+["𒌷𒀸","ḫappiraš","ciudad","URU as","","jappiras"],
+["𒉺𒄑𒍣","paizzi","va","pa its tsi","","paitsi"],
+["𒌑𒄑𒍣","wizzi","viene","u its tsi","","witsi"],
+["𒅈𒀸𒍣","aršzi","fluye","ar as tsi","","arstsi"]],
+"f":[
+["𒀭𒋼𒇷𒁉𒉡𒊭","Telepinuša","y Telepinu","","","telepinusa"],
+["𒅈𒄩","arḫa","lejos","","","arja"],
+["𒄿𒅀𒀭𒉌𒅖","iyanniš","se marchó","","","iyannis"],
+["𒉆𒈠𒀸","nammaš","luego ella","","","nammas"],
+["𒊭𒆪𒉌𒅀","šakuniya","a la fuente","","","sakuniya"]],
+"p":[
+["𒀭𒋼𒇷𒁉𒉡𒊭 𒅈𒄩 𒄿𒅀𒀭𒉌𒅖","Telepinuša arḫa iyanniš","Y Telepinu se marchó",[],"telepinusa arja iyannis"],
+["𒉆𒈠𒀸 𒊭𒆪𒉌𒅀 𒉺𒄑𒍣","nammaš šakuniya paizzi","Luego ella va a la fuente",[],"nammas sakuniya paitsi"]],
+"g":["Rivales de Egipto","Los hititas y los egipcios se enfrentaron en Qadesh hacia 1274 antes de Cristo, con miles de carros. Años después, Hattusili III y Ramsés II firmaron la paz: es el tratado de paz más antiguo que se conserva de los dos lados.",[]]},
+
+{"n":"El rey",
+"w":[
+["𒈗𒍑","ḫaššuš","rey","LUGAL us","","jassus"],
+["𒊩𒈗𒀸","ḫaššuššaraš","reina","MUNUS LUGAL as","Es rey con -ššaraš, el femenino.","jassussaras"],
+["𒉺𒀭𒆪𒍑","pankuš","asamblea/todos","pa an ku us","El consejo que podía juzgar hasta al rey.","pankus"],
+["𒅖𒄭𒌑𒌌","išḫiūl","tratado","is ji u ul","","isjiuul"],
+["𒇷𒅔𒂵𒅖","lingaiš","juramento","li in ga is","","lingais"],
+["𒄯𒍣","ḫarzi","tiene","jar tsi","","jartsi"]],
+"f":[
+["𒆠𒊭𒊒","kišaru","que se haga/que sea","","","kisaru"],
+["𒄠𒈨𒂖","ammel","de mí","","","ammel"],
+["𒀀𒀊𒉺𒀭","āppan","después","","","aappan"],
+["𒆠𒄿𒊭𒊑","kīšari","se haga/sea","","","kiisari"],
+["𒌅𒇷𒅀𒀭","tuliyan","consejo","","","tuliyan"],
+["𒄬𒍣𒄴𒄷𒌦","ḫalziḫḫun","convoqué","","","jaltsijun"]],
+"p":[
+["𒉡 𒈗𒍑 𒀀𒉺𒀀𒀸 𒆠𒊭𒊒","nu ḫaššuš apāš kišaru","Que ese sea rey",[],"nu jassus apaas kisaru"],
+["𒆪𒅖 𒄠𒈨𒂖 𒀀𒀊𒉺𒀭 𒈗𒍑 𒆠𒄿𒊭𒊑","kuiš ammel āppan ḫaššuš kīšari","El que sea rey después de mí",[],"kuis ammel aappan jassus kiisari"],
+["𒌅𒇷𒅀𒀭 𒄬𒍣𒄴𒄷𒌦","tuliyan ḫalziḫḫun","Convoqué al consejo",[],"tuliyan jaltsijun"]],
+"g":["Poner orden","La primera frase es del rey Telepinu, que se llamaba como el dios. Cansado de que en palacio se mataran por el trono, dejó escrito quién heredaba: el hijo de primer rango; si no, el de segundo; si no, el marido de la hija mayor.",[0,1]]},
+
+{"n":"La guerra",
+"w":[
+["𒍝𒄴𒄩𒅖","zaḫḫaiš","batalla","tsa aj ja is","","tsajais"],
+["𒌅𒊻𒍣𒅖","tuzziš","ejército","tu uts tsi is","","tutsis"],
+["𒉿𒀠𒄴𒍣","walaḫzi","golpea/ataca","wa al aj tsi","","walajtsi"],
+["𒋻𒄴𒍣","tarḫzi","vence","tar aj tsi","","tarjtsi"],
+["𒆪𒂗𒍣","kuenzi","mata","ku en tsi","","kuentsi"],
+["𒉺𒄴𒊭𒊑","paḫšari","protege","pa aj sa ri","","pajsari"]],
+"f":[
+["𒉡𒉿","nuwa","y (al citar)","","","nuwa"],
+["𒍝𒄴𒄭𒅀𒌋𒉿𒀸𒋫𒋾","zaḫḫiyawaštati","luchemos","","","tsajiyawastati"],
+["𒈾𒀭𒃷","nankan","y a él","","","nankan"],
+["𒆪𒂊𒂗𒉌𒅕","kuennir","mataron","","","kuennir"],
+["𒄑𒆗𒈪𒊭𒈾𒀸","kalmišanaš","rayo","","","kalmisanas"],
+["𒉺𒀉","pait","fue","","","pait"]],
+"p":[
+["𒉡𒉿 𒍝𒄴𒄭𒅀𒌋𒉿𒀸𒋫𒋾","nuwa zaḫḫiyawaštati","Y luchemos",[],"nuwa tsajiyawastati"],
+["𒈾𒀭𒃷 𒆪𒂊𒂗𒉌𒅕","nankan kuennir","Y lo mataron",[],"nankan kuennir"],
+["𒉡 𒄑𒆗𒈪𒊭𒈾𒀸 𒉺𒀉","nu kalmišanaš pait","Y el rayo fue",[],"nu kalmisanas pait"]],
+"g":["Un príncipe para Egipto","«Y lo mataron»: una reina viuda de Egipto, quizá la de Tutankamón, pidió por carta al rey hitita un hijo para casarse. Él mandó al príncipe Zannanza, que murió por el camino. Hubo guerra, y con los prisioneros llegó la peste.",[1]]},
+
+{"n":"Los dioses",
+"w":[
+["𒅆𒄿𒌑𒍑","šīuš","dios","si i u us","De la misma raíz que «dios» y que Zeus.","siius"],
+["𒀭𒅎𒀸","Tarḫunnaš","dios de la tormenta","D IŠKUR as","","tarjunnas"],
+["𒉿𒀸𒇥","waštul","pecado/culpa","wa as tul","","wastul"],
+["𒊭𒂵𒀀𒅖","šagāiš","presagio","sa ga a is","","sagaais"],
+["𒀬","SÍSKUR","ofrenda","SÍSKUR","En sumerio.","SÍSKUR"],
+["𒈾𒄴𒊭𒊏𒊍","naḫšaraz","temor/respeto","na aj sa ra ats","","najsarats"]],
+"f":[
+["𒆪𒀉𒆠","kuitki","ninguna","","","kuitki"],
+["𒀀𒀸𒋫","āšta","quedó","","","aasta"],
+["𒉡𒉿𒊏𒀸𒈬","nuwarašmu","y él, para mí (al citar)","","","nuwarasmu"],
+["𒇽𒊭𒀭𒆪𒌦𒉌𒅖","šankunniš","sacerdote","","","sankunnis"]],
+"p":[
+["𒉿𒀸𒇥 𒌑𒌌 𒆪𒀉𒆠 𒀀𒀸𒋫","waštul natta kuitki āšta","No quedó culpa ninguna",[],"wastul natta kuitki aasta"],
+["𒉡𒉿𒊏𒀸𒈬 𒇽𒊭𒀭𒆪𒌦𒉌𒅖 𒂊𒌍𒁺","nuwarašmu šankunniš ēšdu","Que sea mi sacerdote",[],"nuwarasmu sankunnis eesdu"]],
+"g":["Barro del río","En un ritual para curar, una mujer sabia habla a la diosa de la orilla del río. Coge barro de la orilla y de la fuente, frota con él al enfermo y le pide a la diosa que se lleve lo malo. Muchas de estas curanderas tienen nombre en las tablillas.",[]]},
+
+{"n":"El mito de Telepinu",
+"w":[
+["𒄰𒈠𒊏𒀀𒀸","kammarāš","niebla","kam ma ra a as","","kammaraas"],
+["𒈭𒄷𒅖","tuḫḫuiš","humo","tuj ju is","","tujuis"],
+["𒈥𒈥𒊏𒀸","marmarraš","pantano","mar mar ra as","","marmarras"],
+["𒅖𒁉𒅀𒋻","išpiyatar","hartura/abundancia","is pi ya tar","","ispiyatar"],
+["𒄭𒄿𒆷𒀸","ḫīlaš","patio","ji i la as","","jiilas"],
+["𒅈𒈠𒌋𒉿𒀭𒍝","armawanza","embarazada","ar ma u wa an tsa","","armawantsa"]],
+"f":[
+["𒈥𒈥𒊑","marmarri","en el pantano","","","marmarri"],
+["𒀭𒁕𒀭","andan","dentro","","","andan"],
+["𒌑𒇷𒅖𒋫","ulišta","se escondió","","","ulista"],
+["𒆳𒅀","utniya","en el país","","","utniya"],
+["𒆠𒄿𒊭𒋾","kīšati","hubo","","","kiisati"]],
+"p":[
+["𒈥𒈥𒊑 𒀭𒁕𒀭 𒌑𒇷𒅖𒋫","marmarri andan ulišta","Se escondió en el pantano",[],"marmarri andan ulista"],
+["𒉡 𒆳𒅀 𒀭𒁕𒀭 𒅗𒀀𒀸𒍝 𒆠𒄿𒊭𒋾","nu utniya andan kāšza kīšati","Y en el país hubo hambre",[],"nu utniya andan kaastsa kiisati"]],
+"g":["El dios vuelve","Con miel, aceite y palabras, una diosa calma a Telepinu. La niebla suelta las ventanas, el humo suelta la casa, y la oveja vuelve a querer a su cordero. Las mismas frases del principio se repiten al revés: así se arreglaba el mundo.",[0,1]]},
+
+{"n":"Lo que se hace",
+"w":[
+["𒂊𒌍𒍣","ēšzi","es/está","e es tsi","De la misma raíz que «es».","eestsi"],
+["𒄿𒅀𒍣","iyazi","hace","i ya tsi","","iyatsi"],
+["𒈨𒈠𒄿","memai","dice","me ma i","","memai"],
+["𒉺𒀀𒄿","pāi","da","pa a i","","paai"],
+["𒁕𒀀𒄿","dāi","toma","da a i","","daai"],
+["𒀀𒍑𒍣","aušzi","ve","a us tsi","","austsi"]],
+"f":[
+["𒇷𒂊","lē","no (para prohibir)","","","lee"],
+["𒆪𒅔𒆠","kuinki","a nadie","","","kuinki"],
+["𒆪𒂗𒋾","kuenti","mates","","","kuenti"],
+["𒁹","1","un/uno","","","1"],
+["𒃻𒋝","NINDASIG","pan fino","","","NINDASIG"],
+["𒈦𒅆𒅀","paršiya","parte","","","parsiya"]],
+"p":[
+["𒇷𒂊 𒆪𒅔𒆠 𒆪𒂗𒋾","lē kuinki kuenti","No mates a nadie",[],"lee kuinki kuenti"],
+["𒉡 𒁹 𒃻𒋝 𒈦𒅆𒅀","nu 1 NINDA.SIG paršiya","Parte un pan fino",[],"nu 1 NINDA.SIG parsiya"]],
+"g":["Prohibir","Para negar hay dos palabras: natta es «no» y lē, «no lo hagas». Lē va con el verbo en presente: lē kuenti, no mates. Los verbos acaban en -mi o -ḫi cuando hablo yo, y en -zi o -i cuando es él: esas dos familias de verbos han dado muchos quebraderos de cabeza a los lingüistas.",[0]]},
+
+{"n":"Las leyes",
+"w":[
+["𒁖𒆪","takku","si (en las leyes)","tak ku","Solo sale en los textos antiguos. Luego se usó 𒈠𒀀𒀭 (mān).","takku"],
+["𒆪𒍑𒊭𒀭","kuššan","precio/paga","ku us sa an","","kussan"],
+["𒊬𒉌𒅅𒍣𒅋","šarnikzil","compensación","sar ni ik tsi il","","sarniktsil"],
+["𒋫𒀀𒄿𒄑𒍣","tāyezzi","roba","ta a i ets tsi","","taayetsi"],
+["𒌑𒂊𒈪𒄑𒍣","wemiezzi","encuentra","u e mi ets tsi","","wemietsi"],
+["𒈠𒀀𒀭","mān","si/cuando","ma a an","","maan"]],
+"f":[
+["𒇽𒀀𒍪𒅀","LÚAZU-ya","y del médico","","","LÚAZU-ya"],
+["𒀀𒉺𒀀𒀸𒁁","apāšpat","él mismo","","","apaaspat"],
+["𒈾𒀸","naš","y él","","","nas"],
+["𒇽𒅎𒍪𒀸","LÚNÍZU-aš","ladrón","","","LÚNÍZU-as"],
+["𒆠𒄿𒊭","kīša","se convierte en","","","kiisa"]],
+"p":[
+["𒇽𒀀𒍪𒅀 𒆪𒍑𒊭𒀭 𒀀𒉺𒀀𒀸𒁁 𒉺𒀀𒄿","LÚ.A.ZU-ya kuššan apāšpat pāi","Y la paga del médico la da él mismo",[],"LÚ.A.ZU-ya kussan apaaspat paai"],
+["𒈾𒀸 𒇽𒅎𒍪𒀸 𒆠𒄿𒊭","naš LÚ.NÍ.ZU-aš kīša","Y se convierte en ladrón",[],"nas LÚ.NÍ.ZU-as kiisa"]],
+"g":["Pagar en vez de vengarse","Las leyes hititas, de hacia 1650 a 1500 antes de Cristo, casi siempre mandan compensar: tanto de plata, tantas personas para trabajar. El que hiere a otro le pone un sustituto en su casa y paga al médico. Todas empiezan por takku, si.",[0]]},
+
+{"n":"Decir y escribir",
+"w":[
+["𒁾𒁉","tuppi","tablilla","tup pi","Viene del sumerio, por el acadio.","tuppi"],
+["𒆷𒀀𒈠𒀭","lāman","nombre","la a ma an","Es la misma palabra que «nombre», con la n cambiada.","laaman"],
+["𒌓𒋻","uttar","asunto/palabra","ut tar","","uttar"],
+["𒈨𒈪𒅀𒀸","memiyaš","dicho","me mi ya as","","memiyas"],
+["𒄩𒇻𒂵𒀸","ḫalugaš","mensaje","ja lu ga as","","jalugas"],
+["𒀀𒀸𒅆𒅀𒋻","āššiyatar","amor","a as si ya tar","De 𒀀𒀸𒋗𒍑 (āššuš), querido.","aassiyatar"]],
+"f":[
+["𒉡𒍑𒅆","nušši","y le","","","nussi"],
+["𒄩𒀜𒊏𒀀𒉡𒌦","ḫatrānun","escribí","","","jatraanun"],
+["𒉡𒍑𒈠𒀸","nušmaš","y a vosotros","","","nusmas"],
+["𒇷𒅎","LĪM","mil","","","liim"],
+["𒀸𒋗𒇷","aššuli","con cariño","","","assuli"]],
+"p":[
+["𒉡𒍑𒅆 𒄩𒀜𒊏𒀀𒉡𒌦","nušši ḫatrānun","Le escribí",[],"nussi jatraanun"],
+["𒉡𒍑𒈠𒀸 𒇷𒅎 𒀭𒈨𒌍 𒀸𒋗𒇷 𒉺𒄴𒊭𒀭𒁕𒊒","nušmaš LĪM šiwanneš aššuli paḫšandaru","Que los mil dioses os guarden con cariño",[],"nusmas liim siwannes assuli pajsandaru"]],
+"g":["Puduhepa","Hattusili III cuenta que la diosa les dio, a él y a su mujer, Puduhepa, āššiyatar, amor. Ella, hija de un sacerdote, fue una de las reinas más poderosas de la época: firmaba tratados con su propio sello y se escribía con Ramsés II.",[]]}]}

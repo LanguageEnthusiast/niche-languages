@@ -1,0 +1,648 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, presentarse, la familia, comer y beber, contar, el tiempo y la salud.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]],
+["A1","Las Highlands","El pueblo, los valles, el trabajo, la música, el mar, los clanes y los refranes.",[16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Halò",
+"w":[
+["halò","jaló","hola","",""],
+["madainn mhath","mátiñ va","buenos días","",""],
+["feasgar math","fésker ma","buenas tardes","",""],
+["oidhche mhath","óije va","buenas noches","",""],
+["tapadh leat","tápa lejt","gracias","",""],
+["tìoraidh","chíiri","hasta luego","",""]],
+"f":[
+],
+"p":[
+["Madainn mhath.","mátiñ va","Buenos días.",[]],
+["Feasgar math!","fésker ma","¡Buenas tardes!",[]],
+["Oidhche mhath.","óije va","Buenas noches.",[]],
+["Tapadh leat!","tápa lejt","¡Gracias!",[]]],
+"g":["La lengua de las Highlands","El gaélico llegó a Escocia desde Irlanda hacia el siglo V, y los dos se parecen como el español y el portugués. Aquí los acentos van al revés: à, no á. Marcan que la vocal es larga, y la fuerza cae siempre en la primera sílaba.",[]]},
+
+{"n":"Ciamar a tha thu?",
+"w":[
+["ciamar","kímar","cómo","",""],
+["tha","ja","está","",""],
+["thu","u","tú","",""],
+["mi","mi","yo","",""],
+["gu math","gu ma","bien","",""],
+["sgìth","skii","cansado","",""]],
+"f":[
+["a","a","que","",""],
+["glè","glee","muy","",""],
+["bheil","vel","está (al preguntar)","",""],
+["chan eil","jan el","no está","",""]],
+"p":[
+["Ciamar a tha thu?","kímar a ja u","¿Cómo estás?",[]],
+["Tha mi gu math!","ja mi gu ma","¡Estoy bien!",[]],
+["Tha mi glè sgìth.","ja mi glee skii","Estoy muy cansado.",[]],
+["A bheil thu sgìth?","a vel u skii","¿Estás cansado?",[]],
+["Chan eil mi sgìth.","jan el mi skii","No estoy cansado.",[]]],
+"g":["Tres caras de un verbo","Estar cambia de cara: tha, está; a bheil, ¿está?; chan eil, no está. No hay sí ni no: a «a bheil?» se contesta tha o chan eil. La th suena como una h: tha, «ja».",[1,3,4]]},
+
+{"n":"Is mise",
+"w":[
+["is","is","es","",""],
+["mise","míshe","yo (con fuerza)","",""],
+["cò","coo","quién","",""],
+["dè","yee","qué","",""],
+["ainm","énem","nombre","",""],
+["'s","s","es (corto)","",""]],
+"f":[
+["Jack","yak","Jack","",""],
+["thusa","úsa","tú (con fuerza)","",""],
+["sin","shin","eso","",""]],
+"p":[
+["Is mise Jack.","is míshe yak","Soy Jack.",[]],
+["Cò thusa?","coo úsa","¿Quién eres tú?",[]],
+["Dè a tha sin?","yee a ja shin","¿Qué es eso?",[]]],
+"g":["Mise y thusa","Mi y thu tienen forma fuerte, mise y thusa, para decir «yo, y no otro». Is se gasta tanto que queda en 's: 's mise Jack.",[0,1]]},
+
+{"n":"Gàidhlig",
+"w":[
+["Gàidhlig","gáalik","gaélico escocés","",""],
+["Beurla","bíarla","inglés","",""],
+["beagan","békan","un poco","",""],
+["agam","ákam","conmigo","",""],
+["cànanan","cáananan","lenguas","",""],
+["tuigidh","túiki","entiendo","",""]],
+"f":[
+["agad","ákat","contigo","",""],
+["toigh","toi","agradable","",""],
+["leam","lem","para mí","",""]],
+"p":[
+["Tha beagan Gàidhlig agam.","ja békan gáalik ákam","Tengo un poco de gaélico.",[]],
+["A bheil Beurla agad?","a vel bíarla ákat","¿Hablas inglés?",[]],
+["Tuigidh mi sin!","túiki mi shin","¡Entiendo eso!",[]],
+["Is toigh leam cànanan!","is toi lem cáananan","¡Me gustan las lenguas!",[]]],
+"g":["Es agradable para mí","Hablar una lengua es tenerla contigo: tha Gàidhlig agam. Y gustar se dice «es agradable para mí»: is toigh leam. En algunos sitios dicen is toil leam o is caomh leam.",[0,1,3]]},
+
+{"n":"Càite?",
+"w":[
+["càite","cáachie","dónde","",""],
+["Alba","álapa","Escocia","",""],
+["baile","bále","pueblo","",""],
+["taigh","tái","casa","",""],
+["eilean","élan","isla","",""],
+["tìr","chiir","tierra","",""]],
+"f":[
+["Chòrn","joorn","Cornualles","",""],
+["Thòmais","jóomish","de Tomás","",""],
+["an","an","el/la","",""],
+["mòr","moor","grande","",""],
+["a'","a","la/el","",""]],
+"p":[
+["Càite bheil a' Chòrn?","cáachie vel a joorn","¿Dónde está Cornualles?",[]],
+["Sin taigh Thòmais.","shin tái jóomish","Esa es la casa de Tomás.",[]],
+["Tha an taigh mòr.","ja an tái moor","La casa es grande.",[]]],
+"g":["El nombre de Escocia","Alba es Escocia, y era el nombre del reino que unió a gaélicos y pictos en el siglo IX. En los mapas, bal- es baile, pueblo, inver- es inbhir, desembocadura, y ben, beinn, montaña.",[1,2]]},
+
+{"n":"Teaghlach",
+"w":[
+["màthair","máahir","madre","",""],
+["athair","áhir","padre","",""],
+["bràthair","bráahir","hermano","",""],
+["piuthar","píuar","hermana","",""],
+["mac","majk","hijo","",""],
+["nighean","ñían","hija/chica","",""]],
+"f":[
+["am","am","el (ante b, f, m, p)","",""],
+["mar","mar","como","",""],
+["t-athair","táhir","padre (tras an)","",""],
+["mo phiuthar","mo fíuar","mi hermana","",""],
+["ainmeil","énemel","famoso","",""]],
+"p":[
+["Am mac mar an t-athair.","am majk mar an táhir","El hijo, como el padre.",[]],
+["A' nighean mar a màthair.","a ñían mar a máahir","La hija, como su madre.",[]],
+["Tha mo phiuthar ainmeil.","ja mo fíuar énemel","Mi hermana es famosa.",[]]],
+"g":["Clan quiere decir hijos","Clann son los hijos, y el clan, los hijos de un mismo antepasado: los MacDonald, hijos de Dòmhnall; los MacLeod, de Leòd. Las mujeres llevan Nic: NicDhòmhnaill.",[0,1]]},
+
+{"n":"An taigh",
+"w":[
+["doras","dóras","puerta","",""],
+["teine","chéñe","fuego","",""],
+["leabaidh","lépi","cama","",""],
+["bòrd","boorsht","mesa","",""],
+["seòmar","shóomar","habitación","",""],
+["uinneag","úñak","ventana","",""]],
+"f":[
+["dùin","duuñ","cierra","",""],
+["teth","che","caliente","",""],
+["dorcha","dóroja","oscuro","",""],
+["blàth","blaa","templado","",""],
+["beag","bek","pequeño","",""],
+["againn","ákin","con nosotros","",""]],
+"p":[
+["Dùin an doras sin.","duuñ an dóras shin","Cierra esa puerta.",[]],
+["Tha an teine teth.","ja an chéñe che","El fuego está caliente.",[]],
+["Tha an seòmar dorcha.","ja an shóomar dóroja","La habitación es oscura.",[]],
+["Tha an taigh blàth.","ja an tái blaa","La casa está templada.",[]],
+["Tha taigh beag againn.","ja tái bek ákin","Tenemos una casa pequeña.",[]]],
+"g":["Cuidado con la casita","Taigh beag es una casa pequeña, pero an taigh beag, con artículo, es el retrete. Las casas viejas de las islas, las taighean dubha, tenían techo de turba y el fuego en medio.",[1,4]]},
+
+{"n":"Biadh",
+"w":[
+["biadh","bíagh","comida","",""],
+["aran","áran","pan","",""],
+["bainne","báñe","leche","",""],
+["uisge","úshkie","agua","",""],
+["càise","cáshe","queso","",""],
+["ìm","íim","mantequilla","",""]],
+"f":[
+["feumaidh","féemi","necesito","",""],
+["toil","tol","agrado","",""],
+["leat","lejt","para ti","",""],
+["ithe","íje","comer","",""],
+["ag","ek","en (haciendo)","",""],
+["cha","ja","no (con verbo)","",""]],
+"p":[
+["Feumaidh mi uisge.","féemi mi úshkie","Necesito agua.",[]],
+["An toil leat càise?","an tol lejt cáshe","¿Te gusta el queso?",[]],
+["Cha toigh leam càise.","ja toi lem cáshe","No me gusta el queso.",[]],
+["'S toigh leam ithe.","s toi lem íje","Me gusta comer.",[]],
+["Tha mi ag ithe.","ja mi ek íje","Estoy comiendo.",[]]],
+"g":["Haggis y avena","El plato nacional es el haggis, un embutido de asadura de oveja con avena, con nabos y patatas. Se come el 25 de enero, la noche de Burns, con gaita y un poema recitado al embutido.",[1,2,4]]},
+
+{"n":"Deoch",
+"w":[
+["deoch","yoj","bebida","",""],
+["tì","tii","té","",""],
+["cofaidh","cófi","café","",""],
+["fìon","fíin","vino","",""],
+["leann","líaun","cerveza","",""],
+["uisge-beatha","úshkie-béha","whisky","",""]],
+"f":[
+["fheàrr","yaar","mejor","",""],
+["òl","ool","beber","",""],
+["càil","caal","nada","",""]],
+"p":[
+["'S fheàrr leam cofaidh.","s yaar lem cófi","Prefiero café.",[]],
+["Tha mi ag òl.","ja mi ek ool","Estoy bebiendo.",[]],
+["Chan òl mise càil.","jan ool míshe caal","Yo no bebo nada.",[]]],
+"g":["Agua de vida","Uisge-beatha es agua de vida, como «aguardiente», y del principio de esa palabra, uisge, salió whisky. Al brindar se dice slàinte mhath, buena salud.",[0,1]]},
+
+{"n":"Aon, dhà, trì",
+"w":[
+["aon","en","uno","",""],
+["dhà","gaa","dos","",""],
+["trì","trii","tres","",""],
+["ceithir","kéhir","cuatro","",""],
+["còig","cooik","cinco","",""],
+["mionaid","mínach","minuto","",""]],
+"f":[
+["dà","daa","dos (ante nombre)","",""],
+["chat","jajt","gato (cambiado)","",""],
+["cat","cajt","gato","",""],
+["geal","guíal","blanco","",""],
+["aice","éjkie","con ella","",""],
+["fuirich","fúrij","espera","",""]],
+"p":[
+["Tha dà chat agam.","ja daa jajt ákam","Tengo dos gatos.",[]],
+["Tha cat geal aice.","ja cajt guíal éjkie","Ella tiene un gato blanco.",[]],
+["Fuirich mionaid.","fúrij mínach","Espera un minuto.",[]]],
+"g":["Dos gato","Detrás de dà el nombre va en singular y se ablanda: cat, dà chat. Con agam, agad, aige, aice se dice quién lo tiene: conmigo, contigo, con él, con ella.",[0,1]]},
+
+{"n":"Gu fichead",
+"w":[
+["sia","shía","seis","",""],
+["seachd","shajk","siete","",""],
+["ochd","ojk","ocho","",""],
+["naoi","nui","nueve","",""],
+["deich","yéij","diez","",""],
+["fichead","fíjit","veinte","",""]],
+"f":[
+["pàisde","páashchie","niño","",""],
+["deug","yíak","dieci-","",""]],
+"p":[
+["A ceithir deug.","a kéhir yíak","Catorce.",[]],
+["A seachd deug.","a shajk yíak","Diecisiete.",[]],
+["Tha fichead pàisde aice.","ja fíjit páashchie éjkie","Ella tiene veinte niños.",[]]],
+"g":["De veinte en veinte","Antes se contaba por veintenas: cuarenta es dà fhichead, dos veintes, y noventa, ceithir fichead 's a deich, cuatro veintes y diez. Como en francés, y como en euskera.",[0,1]]},
+
+{"n":"An t-sìde",
+"w":[
+["sìde","shíiyie","tiempo (que hace)","",""],
+["grian","gríean","sol","",""],
+["gaoth","goo","viento","",""],
+["sneachd","shñejk","nieve","",""],
+["fuar","fúar","frío","",""],
+["tioram","chíram","seco","",""]],
+"f":[
+["e","e","él","",""],
+["droch","droj","mal","",""],
+["shìde","jíiyie","tiempo (cambiado)","",""],
+["ann","aun","en ello/ahí","",""],
+["latha","láa","día","",""],
+["brèagha","bría","bonito","",""]],
+"p":[
+["Tha e fuar.","ja e fúar","Hace frío.",[]],
+["'S toil leam sneachd.","s tol lem shñejk","Me gusta la nieve.",[]],
+["Tha droch shìde ann.","ja droj jíiyie aun","Hace mal tiempo.",[]],
+["Tha latha brèagha ann.","ja láa bría aun","Hace un día bonito.",[]]],
+"g":["Cuatro estaciones en un día","El tiempo «está ahí»: tha latha brèagha ann, hay un día bonito en ello. Hay montones de palabras para la lluvia; smirr es la que casi no moja y te cala.",[2,3]]},
+
+{"n":"An-diugh",
+"w":[
+["an-diugh","anyú","hoy","",""],
+["an-dè","anyé","ayer","",""],
+["a-màireach","amáaraj","mañana","",""],
+["a-nis","anísh","ahora","",""],
+["nochd","nojk","esta noche","",""],
+["Dihaoine","yijúuñe","viernes","",""]],
+"f":[
+["chaochail","júujil","murió","",""],
+["abair","ábir","di/vaya","",""],
+["tig","chik","vendrás","",""],
+["bha","va","estaba/fue","",""]],
+"p":[
+["Abair latha.","ábir láa","¡Vaya día!",[]],
+["Bha latha math ann.","va láa ma aun","Fue un buen día.",[]],
+["Chaochail e an-dè.","júujil e anyé","Murió ayer.",[]],
+["An tig thu nochd?","an chik u nojk","¿Vendrás esta noche?",[]]],
+"g":["El día del ayuno","Los días empiezan por Di-: Diluain, Dimàirt, y los del ayuno: Diciadain, primer ayuno; Diardaoin, entre dos ayunos; Dihaoine, ayuno. Los nombres son de los monjes, y son iguales en Irlanda.",[1,3]]},
+
+{"n":"Dathan",
+"w":[
+["dubh","du","negro","",""],
+["dearg","yérak","rojo","",""],
+["gorm","górom","azul","",""],
+["uaine","úañe","verde","",""],
+["buidhe","búye","amarillo","",""],
+["falt","falt","pelo","",""]],
+"f":[
+["brògan","bróogan","zapatos","",""],
+["geala","guíala","blancos","",""],
+["oirre","órie","sobre ella","",""],
+["fada","fáta","largo","",""],
+["òlaidh","óoli","beberá","",""],
+["ise","íshe","ella","",""]],
+"p":[
+["Tha falt fada oirre.","ja falt fáta órie","Tiene el pelo largo (ella).",[]],
+["Bha brògan geala oirre.","va bróogan guíala órie","Llevaba zapatos blancos (ella).",[]],
+["Òlaidh ise fìon dearg.","óoli íshe fíin yérak","Ella beberá vino tinto.",[]]],
+"g":["Zapatos sobre ella","Lo que se lleva puesto, igual que el pelo, está «sobre» uno: orm, ort, air, oirre. Gorm es azul y también el verde de la hierba, y dearg, el rojo vivo; para el pelo se dice ruadh, y de ahí Rob Roy.",[0,1]]},
+
+{"n":"Bodhaig",
+"w":[
+["ceann","kíaun","cabeza","",""],
+["làmh","laav","mano","",""],
+["sùil","suul","ojo","",""],
+["cridhe","críye","corazón","",""],
+["cluas","clúas","oreja","",""],
+["beul","bíal","boca","",""]],
+"f":[
+["chridhe-sa","jríye-sa","corazón mío","",""],
+["briste","bríshtie","roto","",""],
+["brùite","brúushtie","magullado","",""],
+["mhulad","vúlat","pena","",""]],
+"p":[
+["Tha mo chridhe-sa briste brùite.","ja mo jríye-sa bríshtie brúushtie","Mi corazón está roto y magullado.",[]],
+["'S mòr mo mhulad.","s moor mo vúlat","Es grande mi pena.",[]],
+["Tha a falt fada.","ja a falt fáta","Su pelo es largo (de ella).",[]]],
+"g":["Versos de verdad","Los dos primeros son de canciones viejas: «El barquero» y la nana de una viuda a su marido, Griogal, decapitado en 1570. Las tienes en «Poemas». Ceann es cabeza y punta: Kintyre es Cinn Tìre, el cabo de la tierra.",[0,1]]},
+
+{"n":"Tinn",
+"w":[
+["tinn","chiiñ","enfermo","",""],
+["duilich","dúlij","apenado","",""],
+["ospadal","óspadal","hospital","",""],
+["dotair","dójter","médico","",""],
+["eagal","ékal","miedo","",""],
+["cadal","cádal","sueño","",""]],
+"f":[
+["orm","órom","sobre mí","",""],
+["na","na","no (al prohibir)/que","",""],
+["gabh","gav","toma","",""],
+["dragh","drag","preocupación","",""]],
+"p":[
+["Tha mi tinn.","ja mi chiiñ","Estoy enfermo.",[]],
+["Tha mi duilich.","ja mi dúlij","Lo siento.",[]],
+["Tha eagal orm.","ja ékal órom","Tengo miedo.",[]],
+["Na gabh dragh!","na gav drag","¡No te preocupes!",[]]],
+"g":["Miedo encima","El miedo, el hambre y la sed van «sobre mí»: tha eagal orm. Para prohibir se pone na delante: na gabh dragh, no tomes preocupación.",[2,3]]},
+
+{"n":"Am baile",
+"w":[
+["bùth","buu","tienda","",""],
+["sgoil","skol","escuela","",""],
+["sràid","straach","calle","",""],
+["eaglais","éklish","iglesia","",""],
+["bus","bus","autobús","",""],
+["rathad","ráat","carretera","",""]],
+"f":[
+["chathair","jáhir","ciudad (tras a')","",""],
+["aire","árie","cuidado","",""],
+["air","er","sobre/en","",""],
+["mall","maul","lento","",""],
+["nas saoire","nas súurie","más barato","",""]],
+"p":[
+["Tha a' chathair mòr.","ja a jáhir moor","La ciudad es grande.",[]],
+["Aire air an rathad!","árie er an ráat","¡Cuidado en la carretera!",[]],
+["Tha am bus mall.","ja am bus maul","El autobús es lento.",[]],
+["Tha am bus nas saoire.","ja am bus nas súurie","El autobús es más barato.",[]]],
+"g":["Carreteras de un carril","En las islas muchas carreteras tienen un solo carril, con ensanches para apartarse, y se saluda con la mano al que espera. Edimburgo es Dùn Èideann, y Glasgow, Glaschu.",[1,3]]},
+
+{"n":"Beanntan is glinn",
+"w":[
+["beinn","béiñ","montaña","",""],
+["gleann","glíaun","valle","",""],
+["loch","loj","lago","",""],
+["abhainn","ávin","río","",""],
+["craobh","cruuv","árbol","",""],
+["muir","mur","mar","",""]],
+"f":[
+["èist","eesht","escucha","",""],
+["ri","ri","a","",""],
+["nam beann","nam bíaun","de las montañas","",""],
+["sa","sa","en el/en la","",""],
+["ghàrradh","gáarag","jardín (cambiado)","",""]],
+"p":[
+["Èist ri gaoth nam beann.","eesht ri goo nam bíaun","Escucha el viento de las montañas.",[]],
+["Tha mi sa ghàrradh.","ja mi sa gáarag","Estoy en el jardín.",[]],
+["Tha e tioram.","ja e chíram","Está seco.",[]]],
+"g":["Ben Nevis y Loch Ness","Beinn Nibheis, 1345 metros, es la montaña más alta de las islas británicas. El refrán entero dice: escucha el viento de las montañas hasta que bajen las aguas. O sea, paciencia.",[0]]},
+
+{"n":"Beathaichean",
+"w":[
+["cù","cuu","perro","",""],
+["each","ej","caballo","",""],
+["bò","boo","vaca","",""],
+["caora","cúra","oveja","",""],
+["iasg","íesk","pez/pescado","",""],
+["eun","ían","pájaro","",""]],
+"f":[
+["math","ma","bueno","",""],
+["dhut","gut","para ti (bien)","",""],
+["ìth","iij","come (con no)","",""],
+["shàth","jaa","hartura","",""],
+["ach","aj","sino","",""],
+["ith","ij","come (tú)","",""]],
+"p":[
+["Tha iasg math dhut.","ja íesk ma gut","El pescado es bueno para ti.",[]],
+["Chan ìth a shàth ach an cù.","jan iij a jaa aj an cuu","No come hasta hartarse sino el perro.",[]],
+["Ith e!","ij e","¡Cómelo!",[]]],
+"g":["Vacas con flequillo","La vaca de las Highlands, bò Ghàidhealach, tiene cuernos largos y un flequillo que le tapa los ojos y la protege de la lluvia y de los mosquitos. El animal nacional de Escocia, en cambio, es el unicornio.",[0,1]]},
+
+{"n":"Bùthan",
+"w":[
+["airgead","érikit","dinero","",""],
+["prìs","priish","precio","",""],
+["baga","bága","bolsa","",""],
+["leabhar","líor","libro","",""],
+["faclair","fájkler","diccionario","",""],
+["ùr","uur","nuevo","",""]],
+"f":[
+["phrìs","friish","precio (cambiado)","",""],
+["seo","sho","esto/este","",""],
+["sean","shen","viejo","",""],
+["gu leòr","gu lioor","bastante","",""]],
+"p":[
+["Dè a' phrìs?","yee a friish","¿Cuál es el precio?",[]],
+["Dè na tha seo?","yee na ja sho","¿Cuánto es esto?",[]],
+["Tha an leabhar sean.","ja an líor shen","El libro es viejo.",[]],
+["Tha am faclair beag.","ja am fájkler bek","El diccionario es pequeño.",[]],
+["Tha gu leòr agam.","ja gu lioor ákam","Tengo bastante.",[]]],
+"g":["Galore","Gu leòr, bastante, de sobra, pasó al inglés como galore. También son gaélicas slogan, grito de guerra, y trousers. Los bancos escoceses hacen sus propios billetes.",[1,4]]},
+
+{"n":"Obair",
+"w":[
+["obair","óbir","trabajo","",""],
+["oileanach","úlanaj","estudiante","",""],
+["tidsear","tícher","maestro","",""],
+["iasgair","íesker","pescador","",""],
+["leughadh","léevag","leer","",""],
+["sgrìobhadh","skríivag","escribir","",""]],
+"f":[
+["nam","nam","en mi","",""],
+["sgrìobh","skriiv","escribieron","",""],
+["iad","íat","ellos","",""]],
+"p":[
+["Tha mi ag obair.","ja mi ek óbir","Estoy trabajando.",[]],
+["Tha mi a' leughadh.","ja mi a léevag","Estoy leyendo.",[]],
+["Tha mi nam oileanach.","ja mi nam úlanaj","Soy estudiante.",[]],
+["Sgrìobh iad leabhar.","skriiv íat líor","Escribieron un libro.",[]]],
+"g":["Estoy en mi estudiante","Para decir lo que uno es de oficio: tha mi nam oileanach, «estoy en mi estudiante». Así de rara y así de normal. A' y ag son el «-ndo» gaélico: a' leughadh, leyendo; ag obair, trabajando.",[0,1,2]]},
+
+{"n":"Siubhal",
+"w":[
+["càr","caar","coche","",""],
+["trèana","tréana","tren","",""],
+["tiocaid","tíjkach","billete","",""],
+["bàta","báajta","barco","",""],
+["slighe","shlíye","camino","",""],
+["plèana","pléana","avión","",""]],
+"f":[
+["ticeadan","tíjkatan","billetes","",""],
+["aca","ájka","con ellos","",""],
+["fhir","ir","hombre (al llamarlo)","",""],
+["bhàta","váahta","barco (cambiado)","",""],
+["falbh","fálav","irse","",""]],
+"p":[
+["A bheil càr agad?","a vel caar ákat","¿Tienes coche?",[]],
+["Chan eil ticeadan aca.","jan el tíjkatan ájka","No tienen billetes.",[]],
+["Feumaidh mi falbh.","féemi mi fálav","Tengo que irme.",[]],
+["Fhir a' bhàta!","ir a váahta","¡Barquero!",[]]],
+"g":["Llamar a la gente","Al llamar a alguien, su nombre cambia: fear, fhir; Seumas, a Sheumais, que en inglés quedó en Hamish; Màiri, a Mhàiri, que quedó en Vari. La fh no suena: fhir se lee «ir».",[3]]},
+
+{"n":"Ceòl",
+"w":[
+["ceòl","kióol","música","",""],
+["òran","óoran","canción","",""],
+["pìob","piip","gaita","",""],
+["fìdheall","fíial","violín","",""],
+["dannsa","dáunsa","baile","",""],
+["cèilidh","kéeli","fiesta (con música)","",""]],
+"f":[
+["urrainn","úriñ","posible","",""],
+["snàmh","snaav","nadar","",""],
+["dhomh","goo","para mí (poder)","",""],
+["leum","leem","saltar","",""]],
+"p":[
+["Is toil leam ceòl.","is tol lem kióol","Me gusta la música.",[]],
+["An urrainn dhut snàmh?","an úriñ gut snaav","¿Puedes nadar?",[]],
+["'S urrainn dhomh leum.","s úriñ goo leem","Puedo saltar.",[]]],
+"g":["Una visita","Cèilidh era una visita al vecino, con cuentos y canciones junto al fuego, y hoy es un baile con música en directo. La música más seria de gaita, lenta y larga, se llama pìobaireachd.",[0,1,2]]},
+
+{"n":"A' bhliadhna",
+"w":[
+["bliadhna","blíana","año","",""],
+["mìos","míis","mes","",""],
+["seachdain","shájkiñ","semana","",""],
+["geamhradh","guéurag","invierno","",""],
+["samhradh","sáurag","verano","",""],
+["foghar","fóar","otoño","",""]],
+"f":[
+["Nollaig","nólik","Navidad","",""],
+["Chridheil","jríyel","alegre","",""],
+["meal","mial","disfruta","",""],
+["do","do","tu","",""],
+["naidheachd","náiajk","noticia","",""]],
+"p":[
+["Bliadhna math ùr!","blíana ma uur","¡Feliz año nuevo!",[]],
+["Nollaig Chridheil!","nólik jríyel","¡Feliz Navidad!",[]],
+["Meal do naidheachd.","mial do náiajk","Enhorabuena (disfruta tu noticia).",[]]],
+"g":["Hogmanay","La gran fiesta es Nochevieja, Oidhche Challainn. Trae suerte que el primero en pisar tu casa en el año nuevo sea un hombre moreno con carbón, pan y whisky. La Navidad ni siquiera fue festiva hasta 1958.",[0,2]]},
+
+{"n":"Gaol",
+"w":[
+["gaol","gool","amor","",""],
+["pòg","pook","beso","",""],
+["leannan","líanan","novio/novia","",""],
+["bean","ben","mujer/esposa","",""],
+["toilichte","tólijche","contento","",""],
+["brònach","bróonaj","triste","",""]],
+"f":[
+["ort","orsht","sobre ti","",""],
+["thoir","jor","da","",""],
+["pòs","poos","casarás","",""],
+["nach","naj","¿no?/que no","",""]],
+"p":[
+["Tha gaol agam ort.","ja gool ákam orsht","Te quiero.",[]],
+["Thoir pòg dhomh.","jor pook goo","Dame un beso.",[]],
+["Am pòs thu mi?","am poos u mi","¿Te casarás conmigo?",[]],
+["Nach eil thu toilichte?","naj el u tólijche","¿No estás contento?",[]]],
+"g":["Tengo amor sobre ti","Tha gaol agam ort es, palabra por palabra, «hay amor conmigo sobre ti». Palabras de cariño: m' eudail, mi tesoro; a ghràidh, amor.",[0,1]]},
+
+{"n":"Daoine",
+"w":[
+["duine","dúñe","persona","",""],
+["daoine","dúuñe","gente","",""],
+["clann","claun","hijos","",""],
+["caraid","cárich","amigo","",""],
+["fear","fer","hombre/uno","",""],
+["àrd","aarsht","alto","",""]],
+"f":[
+["aig","ek","con (alguien)","",""],
+["Tòmas","tóomas","Tomás","",""],
+["coinnichidh","cóñiji","se encontrarán","",""],
+["far","far","donde","",""],
+["coinnich","coñij","encuentran","",""],
+["cnuic","crujk","colinas","",""]],
+"p":[
+["Tha am fear àrd.","ja am fer aarsht","El hombre es alto.",[]],
+["Tha clann aig Tòmas.","ja claun ek tóomas","Tomás tiene hijos.",[]],
+["Coinnichidh na daoine far nach coinnich na cnuic.","cóñiji na dúuñe far naj coñij na crujk","La gente se encontrará donde las colinas no se encuentran.",[]]],
+"g":["El mundo es un pañuelo","Es el mismo refrán que en irlandés y en galés: las montañas no se mueven, pero dos personas siempre acaban encontrándose. Se dice al ver a un conocido donde menos lo esperas.",[2]]},
+
+{"n":"Seanfhacail",
+"w":[
+["facal","fájkal","palabra","",""],
+["fìrinn","fíiriñ","verdad","",""],
+["gliocas","glíjkas","sabiduría","",""],
+["tòiseachadh","tóoshajag","empezar","",""],
+["luch","luj","ratón","",""],
+["fhathast","háhast","todavía","",""]],
+"f":[
+["bhriste","vríshtie","roto (cambiado)","",""],
+["chiste","jíshtie","ataúd (cambiado)","",""],
+["thrian","trían","tercios","",""],
+["tionnsgnadh","chúnskna","comienzo","",""],
+["fios","fis","conocimiento","",""],
+["a-staigh","astái","en casa/adentro","",""]],
+"p":[
+["Is fheàrr Gàidhlig bhriste na Gàidhlig sa chiste.","is yaar gáalik vríshtie na gáalik sa jíshtie","Es mejor gaélico roto que gaélico en el ataúd.",[]],
+["Is dà thrian tionnsgnadh.","is daa trían chúnskna","El comienzo son dos tercios.",[]],
+["Tha fios aig an luch nach eil an cat a-staigh.","ja fis ek an luj naj el an cajt astái","El ratón sabe que el gato no está en casa.",[]]],
+"g":["Mejor roto que muerto","El primer refrán es el que se les dice a los que aprenden: habla, aunque lo hables mal. En Escocia lo saben unas 130.000 personas algo, y a diario muchas menos, sobre todo en las Hébridas.",[0,1,2]]},
+
+{"n":"A' Ghàidhealtachd",
+"w":[
+["claidheamh","cláiev","espada","",""],
+["breacan","bréjkan","tartán","",""],
+["fèileadh","féelag","kilt","",""],
+["caisteal","cáshtial","castillo","",""],
+["agus","águs","y","",""],
+["saor","suur","libre","",""]],
+"f":[
+["gheall","yaul","prometió","",""],
+["siud","shut","aquello","",""],
+["rìomhach","ríivaj","precioso","",""],
+["chluich","jlúij","jugó","",""],
+["Seumas","shéemas","Seumas","",""],
+["le","le","con","",""]],
+"p":[
+["Saor Alba!","suur álapa","¡Escocia libre!",[]],
+["Gheall e siud agus breacan rìomhach.","yaul e shut águs bréjkan ríivaj","Prometió aquello y un tartán precioso.",[]],
+["Chluich Seumas le claidheamh.","jlúij shéemas le cláiev","Seumas jugó con una espada.",[]]],
+"g":["Prohibido el kilt","Tras la derrota de Culloden, en 1746, el Gobierno prohibió el kilt y el tartán a los hombres de las Highlands durante treinta y seis años. Claymore es claidheamh mòr, espada grande. Los cuadros fijos por clan son sobre todo del siglo XIX.",[1,2]]},
+
+{"n":"Am muir",
+"w":[
+["cladach","clátaj","orilla","",""],
+["tonn","taun","ola","",""],
+["seòl","shool","vela","",""],
+["iasgach","íeskaj","pesca","",""],
+["ròn","roon","foca","",""],
+["reul","ríal","estrella","",""]],
+"f":[
+["tuig","tuik","entiende (tú)","",""],
+["thus'","us","tú (con fuerza, corto)","",""],
+["t-eathar","chéhar","bote (tras an)","",""],
+["shoraidh","jóri","despedida (cambiado)","",""],
+["slàn","slaan","sano","",""],
+["leisgeul","léshkial","disculpa","",""]],
+"p":[
+["Tuig thus' an t-eathar, 's tuigidh an t-eathar thu.","tuik us an chéhar s túiki an chéhar u","Entiende tú al bote, y el bote te entenderá.",[]],
+["Mo shoraidh slàn leat.","mo jóri slaan lejt","Mi adiós y salud contigo.",[]],
+["Gabh mo leisgeul.","gav mo léshkial","Disculpa (toma mi disculpa).",[]]],
+"g":["La mujer foca","En las islas cuentan que las focas, ròin, se quitan la piel en la playa y son personas. Si un hombre esconde la piel, la mujer foca se queda con él, hasta que la encuentra y vuelve al mar.",[0,1]]},
+
+{"n":"Fàilte",
+"w":[
+["fàilte","fáalchie","bienvenida","",""],
+["dùthaich","dúuhij","país","",""],
+["nàbaidh","náabi","vecino","",""],
+["dachaigh","dájii","hogar","",""],
+["aoigh","ui","huésped","",""],
+["slàinte","sláañchie","salud","",""]],
+"f":[
+["romhad","róat","ante ti","",""],
+["thalla","jála","vete","",""],
+["dhachaigh","gájii","a casa","",""],
+["bheatha","véha","vida (cambiado)","",""]],
+"p":[
+["Fàilte romhad.","fáalchie róat","Bienvenida (ante ti).",[]],
+["Thalla dhachaigh.","jála gájii","Vete a casa.",[]],
+["'S e do bheatha.","s e do véha","De nada (es tu vida).",[]]],
+"g":["Es tu vida","De nada se dice 's e do bheatha, literalmente «es tu vida». La hospitalidad era ley: hasta al enemigo se le daba techo. Por eso no se olvida la matanza de Glencoe, en 1692, cuando los huéspedes mataron a los MacDonald.",[0,2]]},
+
+{"n":"Math dha-rìribh",
+"w":[
+["laghach","lóoaj","amable","",""],
+["luath","lúa","rápido","",""],
+["doirbh","dóriv","difícil","",""],
+["furasta","fúrasta","fácil","",""],
+["cudromach","cúdromaj","importante","",""],
+["sgoinneil","skóñel","estupendo","",""]],
+"f":[
+["uabhasach","úavasaj","terriblemente/muy","",""],
+["feuch","fíaj","prueba","",""],
+["a-rithist","ariísht","otra vez","",""]],
+"p":[
+["Tha seo doirbh.","ja sho dóriv","Esto es difícil.",[]],
+["Tha seo cudromach.","ja sho cúdromaj","Esto es importante.",[]],
+["Tha seo sgoinneil!","ja sho skóñel","¡Esto es estupendo!",[]],
+["Tha thu uabhasach laghach.","ja u úavasaj lóoaj","Eres muy amable.",[]],
+["Feuch a-rithist e.","fíaj ariísht e","Pruébalo otra vez.",[]]],
+"g":["Terriblemente bueno","Uabhasach es terrible, y sirve de «muy»: uabhasach math, terriblemente bueno. No hace falta verbo ser distinto para las cosas: tha seo doirbh, esto está difícil.",[0,3]]},
+
+{"n":"Alba gu bràth",
+"w":[
+["bràth","braaj","siempre (el fin)","",""],
+["saorsa","súursa","libertad","",""],
+["gaisgeach","gáshkiaj","héroe","",""],
+["cluaran","clúaran","cardo","",""],
+["Gàidheal","gáyal","gaélico (persona)","",""],
+["dòchas","dóojas","esperanza","",""]],
+"f":[
+["triùir","triúur","tres (personas)","",""],
+["thig","jik","vienen","",""],
+["gun","gun","sin","",""],
+["iarraidh","íari","pedir","",""],
+["eud","íat","celos","",""]],
+"p":[
+["Triùir a thig gun iarraidh: gaol, eud is eagal.","triúur a jik gun íari gool íat is ékal","Tres que vienen sin pedirlo: amor, celos y miedo.",[]],
+["Tha latha sgoinneil ann.","ja láa skóñel aun","Hace un día estupendo.",[]],
+["Mar sin leat!","mar shin lejt","¡Hasta luego!",[]]],
+"g":["Has llegado al final","Alba gu bràth, Escocia para siempre. El cardo es su flor: cuentan que un vikingo descalzo lo pisó de noche, gritó y despertó al campamento. Ya puedes leer las canciones de «Poemas». Tìoraidh!",[0,2]]}]}

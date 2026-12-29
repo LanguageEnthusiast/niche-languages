@@ -1,0 +1,492 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself and say what you have, what you like and what the weather is like."],
+["Everyday life","Say what you do, what you want and what you did; buy clothes and get around town."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["day","deedh"],
+["good/well","dah"],
+["hello/good day","deedh dah","The all-day greeting."],
+["thank you/thanks","mör rahs"],
+["please","mahr playg","Literally “if it pleases”."]],
+"p":[
+["Hello, how are you?","deedh dah FAH-tlah GEH-nes"],
+["Fine, thank you","dah yoo mör rahs"],
+["A coffee, please","KOH-fee mahr playg"]],
+"g":["How to read the pronunciation","Under each word there is an approximate pronunciation. Capitals mark the stressed syllable. Kh is the ch in Scottish loch, and dh is the th in this. There are two sounds English lacks: ü, the French u, ee with rounded lips; and ö, eh with rounded lips."]},
+
+{"n":"Morning and night",
+"w":[
+["night","nohs"],
+["morning","MEE-tin"],
+["good morning","MEE-tin dah","Only in the morning."],
+["good night","nohs dhah","Da becomes dha after a feminine noun such as nos."],
+["goodbye","dyoo GEH-nes","Literally “God with you”."]],
+"p":[
+["How are you today?","FAH-tlah GEH-nes HEH-dhyoo"],
+["Good night, Mum","nohs dhah MAH-mik"],
+["Hello, Tom","deedh dah tom"]]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","mee"],
+["you","tee","In questions it is usually ta: “piw os ta?”."],
+["he","ayv"],
+["she","hee"],
+["who","pyoo"]],
+"p":[
+["Who are you?","pyoo ohs tah"],
+["Who is he?","pyoo yoo ayv"],
+["Who is she?","pyoo yoo hee"]]},
+
+{"n":"Your name and how you are",
+"w":[
+["name","HAH-noh"],
+["happy/glad","LOH-wen"],
+["tired","skwith"],
+["married","deh-MEH-dhis"],
+["ill/sick","klahv"]],
+"p":[
+["What is your name?","peeth yoo dhah HAH-noh"],
+["I am happy","LOH-wen ohv"],
+["He is ill","ayv yoo klahv"],
+["Are you married?","ohs deh-MEH-dhis"]],
+"g":["What matters goes first","Ov is I am; os, you are; yw, he, she or it is. Whatever you want to stress goes before the verb: “lowen ov” is, word for word, “happy am I”."]},
+
+{"n":"The family",
+"w":[
+["mother/mum","mahm"],
+["father/dad","tahs"],
+["brother","BROH-der"],
+["sister","khwohr"],
+["son","mahb"],
+["daughter","mirkh"]],
+"p":[
+["She is my sister","hee yoo oh khwohr"],
+["He is my brother","ayv yoo oh BROH-der"],
+["This is my father","hem yoo oh thahs"],
+["Is she your mother?","yoo hee dhah vahm"]],
+"g":["The first letter changes","After certain words, the first letter of a noun changes. Tas, father, becomes thas after ow, my. Mamm, mother, becomes vamm after dha, your. This is called mutation, and it does not change the meaning."]},
+
+{"n":"People",
+"w":[
+["man/person","dayn"],
+["woman","BEH-nin"],
+["child","flohkh"],
+["boy","mow"],
+["girl","MOH-wes"]],
+"p":[
+["I am a woman","BEH-nin ohv"],
+["I see the boy","mee ah wayl ahn mow"],
+["The boy was tired","skwith oh ahn mow"]],
+"g":["An: the","There is just one article, an, for “the”. There is no word for “a”: “benyn ov” is “I am a woman”, word for word “woman am I”."]},
+
+{"n":"Eating",
+"w":[
+["bread","BAH-rah"],
+["cheese","kös"],
+["meat","keeg"],
+["fish","peesk"],
+["apple","AH-vahl"],
+["food","bohs"]],
+"p":[
+["I like bread","dah yoo GEH-nev BAH-rah"],
+["I like cheese","dah yoo GEH-nev kös"],
+["Fish, please","peesk mahr playg"],
+["This is food","bohs yoo HEH-mah"]],
+"g":["I like it","“Da yw genev” is, word for word, “good is with me”: I like. With genes, with you, it becomes you like. You have already seen it in “fatla genes?”, “how [is it] with you?”."]},
+
+{"n":"Drinking",
+"w":[
+["water","dohr"],
+["milk","layth"],
+["coffee","KOH-fee"],
+["tea","tay"],
+["wine","gween"],
+["beer","KOH-rev"]],
+"p":[
+["I like coffee","dah yoo GEH-nev KOH-fee"],
+["I hate milk","kahs yoo GEH-nev layth"],
+["A tea, please","tay mahr playg"],
+["Cold water, please","dohr yayn mahr playg"]],
+"g":["I like and I hate","Kas means hatred and works just like da: “da yw genev koffi”, I like coffee; “kas yw genev leth”, I hate milk."]},
+
+{"n":"Animals",
+"w":[
+["dog","kee"],
+["cat","kahth","It is feminine, even if the cat is a tom."],
+["horse","mahrkh"],
+["cow","bükh"],
+["bird","EH-dhen"],
+["animal","eh-NEH-vahl"]],
+"p":[
+["This is a dog","hem yoo kee"],
+["Is that a cat?","yoo HOH-nah kahth"],
+["I have a cow","ee-MAH bükh dhim"],
+["I have a dog","ee-MAH kee dhim"]]},
+
+{"n":"More than one",
+"w":[
+["dogs","kön","Plural of ki."],
+["cats","KAH-thes","Plural of kath."],
+["horses","merkh","Plural of margh."],
+["apples","ah-VAH-loh","Plural of aval."],
+["children","FLEH-khes","Plural of flogh."]],
+"p":[
+["I like dogs","dah yoo GEH-nev kön"],
+["I like apples","dah yoo GEH-nev ah-VAH-loh"],
+["Do you like horses?","yoo dah GEH-nes merkh"],
+["I like children","dah yoo GEH-nev FLEH-khes"]],
+"g":["Plurals","There is no single plural ending. Some words add something: kath, kathes; aval, avalow. Others change inside, like man and men: margh, mergh. And some are irregular: ki, keun. The best thing is to learn each word with its plural."]},
+
+{"n":"This and that",
+"w":[
+["this","HEH-mah","For a feminine noun, homma."],
+["that","HEH-nah","For a feminine noun, honna."],
+["big/large","brahs"],
+["small/little","BEE-khahn"],
+["new","NOH-weedh"],
+["old","kohth"]],
+"p":[
+["What is this?","peeth yoo HEH-mah"],
+["This is big","brahs yoo HEH-mah"],
+["This is new","hem yoo NOH-weedh"],
+["It is a small dog","kee BEE-khahn yoo"]],
+"g":["The adjective comes after","Unlike in English, the adjective follows the noun: ki byghan, dog small. Before yw, hemma and henna are usually shortened: hemm yw, henn yw."]},
+
+{"n":"Pretty, ugly, white, black",
+"w":[
+["pretty/beautiful","tayg"],
+["ugly","HAH-ger"],
+["white","gwin"],
+["black","dü"],
+["cold","yayn"],
+["hot/warm","tom"]],
+"p":[
+["My dog is white","gwin yoo oh hee"],
+["Your horse is pretty","tayg yoo dhah vahrkh"],
+["That is ugly","HAH-ger yoo HEH-nah"],
+["It is hot","tom yoo"]],
+"g":["My dog and your horse","Mutations again: ki, dog, becomes hi after ow, my; margh, horse, becomes vargh after dha, your. Do not mix up this hi with hi, she."]},
+
+{"n":"Numbers 1 to 5",
+"w":[
+["one","OH-nahn"],
+["two","dehw","With feminine nouns, diw."],
+["three","tree","With feminine nouns, teyr."],
+["four","PEH-swahr","With feminine nouns, peder."],
+["five","pimp"]],
+"p":[
+["It is five o'clock","pimp ör yoo"],
+["Three coffees, please","tree HOH-fee mahr playg"],
+["I have four children","ee-MAH PEH-swahr flohkh dhim"]],
+"g":["Counting things","After a number the noun stays singular: peswar flogh, four child. Some numbers also change the first letter: koffi, but tri hoffi."]},
+
+{"n":"Numbers 6 to 10",
+"w":[
+["six","khwekh"],
+["seven","sayth"],
+["eight","eth"],
+["nine","now"],
+["ten","deg"],
+["hour","ör"]],
+"p":[
+["What time is it?","pee ör yoo"],
+["It is seven o'clock now","sayth ör yoo LEH-min"],
+["He is eight years old","eth blohdh yoo ayv"],
+["She has ten children","ee-MAH DHEH-dhee deg flohkh"]],
+"g":["Time and age","Both use yw, is: “seyth eur yw”, seven hour it is. For age you say bloodh, years of age: “eth bloodh yw ev”, eight years he is."]},
+
+{"n":"Here and there",
+"w":[
+["here","OH-mah"],
+["there","EH-nah"],
+["house","chee"],
+["school","skohl"],
+["home/town","tray"],
+["restaurant","BOS-tee","From boos, food, and chi, house."]],
+"p":[
+["There is a restaurant here","ee-MAH BOS-tee OH-mah"],
+["Where is your school?","PLEH-mah dhah skohl"],
+["Where is your house?","PLEH-mah dhah dyee"],
+["Is he at home?","ü-see ayv tray"]],
+"g":["Where is it","Ple’ma is “where is”. After dha, your, chi becomes ji, but skol does not change: not every letter mutates."]},
+
+{"n":"Around town",
+"w":[
+["book","LEE-ver"],
+["car","kahr"],
+["hotel","OS-tel"],
+["kitchen","KEH-gin"],
+["bank","ahr-KHAHN-tee","From arghans, money."]],
+"p":[
+["Where is the book?","PLEH-mah ahn LEE-ver"],
+["Where is the hotel?","PLEH-mahn OS-tel"],
+["Where is the kitchen?","PLEH-mahn GEH-gin"],
+["Where is the cat?","PLEH-mah ahn gahth"]],
+"g":["An changes letters too","After an, many feminine nouns change their first letter: kegin, but an gegin; kath, but an gath. Masculine ones do not: an lyver. And ple’ma an can be joined up as ple’ma’n."]},
+
+{"n":"I am hungry",
+"w":[
+["there is/there are","ee-MAH"],
+["to me/for me","dhim"],
+["hunger","nohn"],
+["thirst","SEH-khes"],
+["friend","KOH-weth"]],
+"p":[
+["I am hungry","ee-MAH nohn dhim"],
+["I am thirsty","ee-MAH SEH-khes dhim"],
+["I have a friend","ee-MAH dhim KOH-weth"]],
+"g":["To have is “there is to me”","There is no verb like our have. You say that something is there for you: “yma nown dhymm”, there is hunger to me."]},
+
+{"n":"Are you thirsty?",
+"w":[
+["is there (in questions)/there is","ös","Also in negatives: nyns eus."],
+["to you/for you","dhees"],
+["fear","ohn"],
+["money/silver","AHR-khahns","It is also the metal, silver."],
+["memory","kohv"]],
+"p":[
+["Are you thirsty?","ös SEH-khes dhees"],
+["I am not hungry","nins ös nohn dhim"],
+["Do you have money?","ös AHR-khahns dhees"],
+["Do you remember?","ös kohv dhees"],
+["He is afraid","ee-MAH ohn DHOH-dhoh"]],
+"g":["Asking and saying no","In questions yma becomes eus: “eus seghes dhis?”, is there thirst to you? For the negative you say nyns eus: “nyns eus nown dhymm”, I am not hungry."]},
+
+{"n":"What the weather is like",
+"w":[
+["weather","KEH-wer","With the article, an gewer."],
+["today","HEH-dhyoo"],
+["rain","glow"],
+["snow","erkh"],
+["sun","hohl"],
+["wind","gwins"]],
+"p":[
+["The weather is lovely today","tayg yoo ahn GEH-wer HEH-dhyoo"],
+["It is raining","ee-MAH oh kül glow"],
+["The wind is cold today","yayn yoo ahn gwins HEH-dhyoo"],
+["I like snow","dah yoo GEH-nev erkh"]],
+"g":["To be doing something","Ow before a verb is like our -ing. “Yma ow kul glaw” is “it is doing rain”. The verb is gul, to do, which becomes kul after ow."]},
+
+{"n":"Yesterday, now, tomorrow",
+"w":[
+["yesterday","day"],
+["now","LEH-min"],
+["tomorrow","ah-VOH-roh"],
+["winter","gwahv"],
+["summer","hahv"]],
+"p":[
+["Come now","dös LEH-min"],
+["I am leaving tomorrow","mee ah DHEE-berth ah-VOH-roh"],
+["Do you like summer?","yoo dah GEH-nes hahv"],
+["I like winter","dah yoo GEH-nev gwahv"]]},
+
+{"n":"Sorry, I do not understand",
+"w":[
+["excuse me/sorry","gahv dhim","Literally “forgive me”. You can also use it to get someone's attention."],
+["I am sorry","drohg yoo GEH-nev","Word for word, “it is bad with me”."],
+["understand/to understand","kon-VEH-dhes"],
+["speak/to speak","KEHW-sel"],
+["slow/slowly","lent","More slowly is lenta."],
+["English","SOHS-nek"]],
+"p":[
+["Excuse me, please","gahv dhim mahr playg"],
+["I do not understand","nee gon-VEH-dhahv"],
+["I do not know","nee won"],
+["Speak more slowly, please","kohs LEN-tah mahr playg"],
+["Can you speak English?","ah woh-DHES-tah KEHW-sel SOHS-nek"]],
+"g":["Saying no","To make a sentence negative, put ny before the verb, and its first letter changes. Konvedhav, I understand, becomes ny gonvedhav, I do not understand. With the verb to be and with “to have” you already know the other form, nyns: nyns eus."]},
+
+{"n":"Shopping and asking for help",
+"w":[
+["how much","pee-GEH-mis"],
+["buy/to buy","PREH-nah"],
+["help/to help","GWEH-res"],
+["lost","KEH-lis"],
+["doctor","MEH-dhek"],
+["hospital","KLAHV-dyee","From klav, ill, and chi, house."]],
+"p":[
+["How much is this?","pee-GEH-mis yoo HEH-mah"],
+["Can you help me?","ah IL-tah oh GWEH-res"],
+["I am lost","KEH-lis ohv"],
+["Where is the toilet?","PLEH-mah ahn BIS-vah"],
+["Where is the hospital?","PLEH-mah ahn KLAHV-dyee"]]},
+
+{"n":"Monday to Friday",
+"w":[
+["week","SAY-then"],
+["Monday","dee-LÜN"],
+["Tuesday","dee-MÖRTH"],
+["Wednesday","dee-MER-kher"],
+["Thursday","dee-YOH"],
+["Friday","dee-GWEH-ner"]],
+"p":[
+["Today is Monday","dee-LÜN yoo HEH-dhyoo"],
+["Today is Friday","dee-GWEH-ner yoo HEH-dhyoo"],
+["I have to leave on Monday","rays yoo dhim DEE-berth dee lün"]],
+"g":["The same planets","The days come from Latin: dy’Lun is the Moon's day, like our Monday; dy’Meurth is Mars's day, dy’Yow is Jupiter's. English did the same with its own gods: Tiw, Thor. Dy is a form of dydh, day."]},
+
+{"n":"A birthday party",
+"w":[
+["Saturday","dee-SAH-dorn"],
+["Sunday","dee-SÜL","The Sun's day, as in English."],
+["tonight","HAH-neth"],
+["birthday","pen-BLOHDH","From penn, head or end, and bloodh, years of age."],
+["party","keh-VEH-wee"]],
+"p":[
+["Happy birthday","pen-BLOHDH LOH-wen"],
+["I work on Sunday","mee ah oo-RAH oh-BEH-ree dee sül"],
+["I hate parties","kahs yoo GEH-nev keh-VEH-oo-yoh"],
+["We are leaving tonight","nee ah DHEE-berth HAH-neth"]]},
+
+{"n":"Clothes",
+"w":[
+["clothes","DEE-lahs"],
+["shirt","krees"],
+["shoes","es-KEE-syoh","One shoe is eskis."],
+["coat","KOH-tah"],
+["hat","haht"],
+["wear/put on/to wear","GWIS-kah"]],
+"p":[
+["I like clothes","dah yoo GEH-nev DEE-lahs"],
+["Do you want to buy a shirt?","ah VIN-tah PREH-nah krees"],
+["This coat is warm","tom yoo ahn KOH-tah mah"],
+["I hate his hat","kahs yoo GEH-nev ee haht"]],
+"g":["This one, that one","To say “this” you put an in front and ma behind: an kota ma, this coat. With na instead of ma it is “that”: an kota na."]},
+
+{"n":"What I am doing now",
+"w":[
+["eat/to eat","DEE-bree"],
+["drink/to drink","AY-vah"],
+["read/to read","REH-dyah"],
+["write/to write","SKREE-fah"],
+["sleep/to sleep","KOS-kah"],
+["work/to work","oh-BEH-ree"]],
+"p":[
+["He is reading","ee-MAH ayv oh REH-dyah"],
+["I am sleeping","ith EH-sov vee oh KOS-kah"],
+["I am eating","ith EH-sov vee oh TEE-bree"],
+["I am writing","ith EH-sov vee oh SKREE-fah"]],
+"g":["To be doing","Ow before a verb is our “-ing”: ow redya, reading. It hardens some consonants: dybri, to eat, becomes ow tybri, eating. I am is yth esov vy; he is, yma ev."]},
+
+{"n":"Moving about and having fun",
+"w":[
+["run/to run","POH-nyah"],
+["swim/to swim","NÖ-vyah"],
+["walk/to walk","KER-dhes"],
+["sing/to sing","KAH-nah"],
+["dance/to dance","DON-syah"],
+["travel/to travel","VYAH-dyah"]],
+"p":[
+["She runs","hee ah oo-RAH POH-nyah"],
+["I swim","mee ah oo-RAH NÖ-vyah"],
+["I am singing","ith EH-sov oh KAH-nah"],
+["Can you swim?","ah IL-tah NÖ-vyah"],
+["I want to travel","mee ah vin VYAH-dyah"]],
+"g":["Doing a run","The easiest way to use a verb is with “do”: my a wra neuvya is, word for word, “I do swim”, I swim. Only the person changes: hi a wra ponya, she runs."]},
+
+{"n":"I want to, I can, I have to",
+"w":[
+["go/to go","mohs"],
+["come/to come","dohs"],
+["wait/to wait","GOR-tos"],
+["learn/teach/to learn","DIS-kee"],
+["play/to play","GWAH-ree"]],
+"p":[
+["I want to go","mee ah vin mohs"],
+["I want to learn","mee ah vin DIS-kee"],
+["She can come","hee ah il dohs"],
+["We have to go","rays yoo dheen mohs"]],
+"g":["Three very useful phrases","My a vynn plus a verb is “I want to”; my a yll, “I can”; res yw dhymm, “I have to”, literally “there is need to me”. With dhyn instead of dhymm, “we have to”."]},
+
+{"n":"What I did",
+"w":[
+["do/make/to do","gwül"],
+["see/to see","GWEH-les"],
+["find/get/to find","KAH-vos"],
+["forget/to forget","ahn-KAY-vee"],
+["know/to know","GODH-vos"]],
+"p":[
+["I forgot","mee ah oo-RÜG ahn-KAY-vee"],
+["I waited","mee ah oo-RÜG GOR-tos"],
+["I saw the dog","mee ah WEH-lahs ahn kee"],
+["I ran home","mee ah BOH-nyahs tray"]],
+"g":["I did and I saw","For the past, just change wra to wrug: my a wrug gortos, I waited, like “I did wait”. The verb itself can also carry it, with -as: my a welas, I saw; my a bonyas, I ran."]},
+
+{"n":"Around the village",
+"w":[
+["road/way","fordh"],
+["station","GOR-sahv"],
+["market","MAHR-khahs"],
+["bridge","pons"],
+["library","lee-VER-vah","From lyver, book."],
+["church","EH-glos"]],
+"p":[
+["Where is the station?","PLEH-mah ahn GOR-sahv"],
+["Where is the market?","PLEH-mah ahn VAHR-khahs"],
+["Where is the bridge?","PLEH-mah ahn pons"],
+["Where is the library?","PLEH-mah ahn lee-VER-vah"]],
+"g":["The market changes its letter","After an, the, singular feminine words change their first letter: marghas becomes an varghas. Masculine ones, like pons, stay as they are."]},
+
+{"n":"Inside the house",
+"w":[
+["room","STEH-vel"],
+["door","DAH-rahs"],
+["bed","GWEH-lee"],
+["chair","KAH-dor"],
+["garden","LOH-wahrth"]],
+"p":[
+["The door is open","EE-gor yoo ahn DAH-rahs"],
+["This room is quiet","KOH-sel yoo ahn STEH-vel mah"],
+["This chair is ugly","HAH-ger yoo ahn GAH-dor mah"],
+["This bed is heavy","pohs yoo ahn GWEH-lee mah"]]},
+
+{"n":"Something sweet",
+"w":[
+["sweet/kind","khwayg"],
+["cake","TEH-sen"],
+["honey","mayl"],
+["butter","ah-MAH-nin"],
+["eggs","OH-yoh"],
+["chocolate","CHOH-klet"]],
+"p":[
+["This is sweet","khwayg yoo HOH-mah"],
+["I like cake","dah yoo GEH-nev TEH-sen"],
+["I like honey","dah yoo GEH-nev mayl"],
+["Where is the butter?","PLEH-mahn ah-MAH-nin"],
+["Do you like chocolate?","yoo dah GEH-nes CHOH-klet"]]}],
+
+"info":{
+"familia": [
+"Indo-European",
+"Celtic",
+"Brythonic"
+],
+"hablantes": "About 500 fluent speakers",
+"detalle": "Estimates range from 300 to 500 people who speak it fluently, with a few thousand more who know some. In the 2021 census of England and Wales, 563 people gave it as their main language.",
+"historia": [
+"It comes from the Celtic language spoken in Britain before the Anglo-Saxons arrived. Its closest relative is Breton.",
+"It retreated before English, especially after the English prayer book was imposed in 1549. It stopped being handed down at the end of the 18th century; Dolly Pentreath, a fish seller who died in 1777, is remembered as one of its last speakers.",
+"In 1904 Henry Jenner published a handbook and its revival began. The United Kingdom recognised it in 2002, a common spelling was agreed in 2008, and in 2010 UNESCO stopped listing it as extinct."
+],
+"fuentes": [
+[
+"Wikipedia: Cornish language",
+"https://en.wikipedia.org/wiki/Cornish_language"
+],
+[
+"Wikipedia: Dolly Pentreath",
+"https://en.wikipedia.org/wiki/Dolly_Pentreath"
+],
+[
+"Minority Rights Group: Cornish",
+"https://minorityrights.org/communities/cornish/"
+]
+]
+},
+
+"arte":"Celtic knotwork frame with a cross and the Cornish greeting dydh da, hello",
+
+"creditos":"# Sources of the Cornish course\n\nSentences: from [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). Only punctuation and apostrophes have been changed. The translations were written for the course.\n\nWords: checked one by one in the [Akademi Kernewek dictionary](https://cornishdictionary.org.uk) and compared with [Wiktionary](https://en.wiktionary.org/wiki/Category:Cornish_lemmas). The approximate pronunciation starts from Wiktionary's phonetics (CC BY-SA 4.0) and was adapted from the Spanish version. The grammar and notes were written for the course.\n\nFlag, cover and knotwork: drawn for the app.\n\n## Hello and thank you\n- Dydh da, fatla genes? ([14104385](https://tatoeba.org/en/sentences/show/14104385), Lily_at_School)\n- Da yw, meur ras ([14107133](https://tatoeba.org/en/sentences/show/14107133), opalandwoof)\n- Koffi, mar pleg ([5976747](https://tatoeba.org/en/sentences/show/5976747), Kevre)\n\n## Morning and night\n- Fatla genes hedhyw? ([3327143](https://tatoeba.org/en/sentences/show/3327143), pne)\n- Nos dha, Mammik ([3280737](https://tatoeba.org/en/sentences/show/3280737), pne)\n- Dydh da, Tom ([5008043](https://tatoeba.org/en/sentences/show/5008043), Kevre)\n\n## I, you, he, she\n- Piw os ta? ([3290518](https://tatoeba.org/en/sentences/show/3290518), pne)\n- Piw yw ev? ([5977988](https://tatoeba.org/en/sentences/show/5977988), Kevre)\n- Piw yw hi? ([5977986](https://tatoeba.org/en/sentences/show/5977986), Kevre)\n\n## Your name and how you are\n- Pyth yw dha hanow? ([3303495](https://tatoeba.org/en/sentences/show/3303495), pne)\n- Lowen ov ([2997808](https://tatoeba.org/en/sentences/show/2997808), pne)\n- Ev yw klav ([3018958](https://tatoeba.org/en/sentences/show/3018958), pne)\n- Os demedhys? ([3973058](https://tatoeba.org/en/sentences/show/3973058), pennsans)\n\n## The family\n- Hi yw ow hwor ([3301884](https://tatoeba.org/en/sentences/show/3301884), pne)\n- Ev yw ow broder ([3301869](https://tatoeba.org/en/sentences/show/3301869), pne)\n- Hemm yw ow thas ([3298329](https://tatoeba.org/en/sentences/show/3298329), pne)\n- Yw hi dha vamm? ([5979941](https://tatoeba.org/en/sentences/show/5979941), Kevre)\n\n## People\n- Benyn ov ([3323442](https://tatoeba.org/en/sentences/show/3323442), pne)\n- My a wel an maw ([3326897](https://tatoeba.org/en/sentences/show/3326897), pne)\n- Skwith o an maw ([3925086](https://tatoeba.org/en/sentences/show/3925086), pne)\n\n## Eating\n- Da yw genev bara ([5976501](https://tatoeba.org/en/sentences/show/5976501), Kevre)\n- Da yw genev keus ([5976521](https://tatoeba.org/en/sentences/show/5976521), Kevre)\n- Pysk, mar pleg ([5008039](https://tatoeba.org/en/sentences/show/5008039), Kevre)\n- Boos yw hemma ([6052720](https://tatoeba.org/en/sentences/show/6052720), Kevre)\n\n## Drinking\n- Da yw genev koffi ([5976503](https://tatoeba.org/en/sentences/show/5976503), Kevre)\n- Kas yw genev leth ([5977583](https://tatoeba.org/en/sentences/show/5977583), Kevre)\n- Te, mar pleg ([5976735](https://tatoeba.org/en/sentences/show/5976735), Kevre)\n- Dowr yeyn, mar pleg ([6059701](https://tatoeba.org/en/sentences/show/6059701), Kevre)\n\n## Animals\n- Hemm yw ki ([2980700](https://tatoeba.org/en/sentences/show/2980700), pne)\n- Yw honna kath? ([6059133](https://tatoeba.org/en/sentences/show/6059133), Kevre)\n- Yma bugh dhymm ([3805364](https://tatoeba.org/en/sentences/show/3805364), pne)\n- Yma ki dhymm ([5976844](https://tatoeba.org/en/sentences/show/5976844), Kevre)\n\n## More than one\n- Da yw genev keun ([5976471](https://tatoeba.org/en/sentences/show/5976471), Kevre)\n- Da yw genev avalow ([5976478](https://tatoeba.org/en/sentences/show/5976478), Kevre)\n- Yw da genes mergh? ([5977226](https://tatoeba.org/en/sentences/show/5977226), Kevre)\n- Da yw genev fleghes ([5976511](https://tatoeba.org/en/sentences/show/5976511), Kevre)\n\n## This and that\n- Pyth yw hemma? ([3421285](https://tatoeba.org/en/sentences/show/3421285), pne)\n- Bras yw hemma ([6052746](https://tatoeba.org/en/sentences/show/6052746), Kevre)\n- Hemm yw nowydh ([6052737](https://tatoeba.org/en/sentences/show/6052737), Kevre)\n- Ki byghan yw ([5977016](https://tatoeba.org/en/sentences/show/5977016), Kevre)\n\n## Pretty, ugly, white, black\n- Gwynn yw ow hi ([5976841](https://tatoeba.org/en/sentences/show/5976841), Kevre)\n- Teg yw dha vargh ([3280846](https://tatoeba.org/en/sentences/show/3280846), pne)\n- Hager yw henna ([6059034](https://tatoeba.org/en/sentences/show/6059034), Kevre)\n- Tomm yw ([3290450](https://tatoeba.org/en/sentences/show/3290450), pne)\n\n## Numbers 1 to 5\n- Pymp eur yw ([5977864](https://tatoeba.org/en/sentences/show/5977864), Kevre)\n- Tri hoffi, mar pleg ([6075321](https://tatoeba.org/en/sentences/show/6075321), Kevre)\n- Yma peswar flogh dhymm ([6075290](https://tatoeba.org/en/sentences/show/6075290), Kevre)\n\n## Numbers 6 to 10\n- Py eur yw? ([5205344](https://tatoeba.org/en/sentences/show/5205344), Palores)\n- Seyth eur yw lemmyn ([6075129](https://tatoeba.org/en/sentences/show/6075129), Kevre)\n- Eth bloodh yw ev ([6075123](https://tatoeba.org/en/sentences/show/6075123), Kevre)\n- Yma dhedhi deg flogh ([3050384](https://tatoeba.org/en/sentences/show/3050384), pne)\n\n## Here and there\n- Yma bosti omma ([3033516](https://tatoeba.org/en/sentences/show/3033516), pne)\n- Ple’ma dha skol? ([3298397](https://tatoeba.org/en/sentences/show/3298397), pne)\n- Ple’ma dha ji? ([3075151](https://tatoeba.org/en/sentences/show/3075151), pne)\n- Usi ev tre? ([3313665](https://tatoeba.org/en/sentences/show/3313665), pne)\n\n## Around town\n- Ple’ma an lyver? ([6054950](https://tatoeba.org/en/sentences/show/6054950), Kevre)\n- Ple’ma’n ostel? ([2499509](https://tatoeba.org/en/sentences/show/2499509), pne)\n- Ple’ma’n gegin? ([3298193](https://tatoeba.org/en/sentences/show/3298193), pne)\n- Ple’ma an gath? ([6054977](https://tatoeba.org/en/sentences/show/6054977), Kevre)\n\n## I am hungry\n- Yma nown dhymm ([5205305](https://tatoeba.org/en/sentences/show/5205305), Palores)\n- Yma seghes dhymm ([2981134](https://tatoeba.org/en/sentences/show/2981134), pne)\n- Yma dhymm koweth ([2980722](https://tatoeba.org/en/sentences/show/2980722), pne)\n\n## Are you thirsty?\n- Eus seghes dhis? ([6031206](https://tatoeba.org/en/sentences/show/6031206), Kevre)\n- Nyns eus nown dhymm ([2994732](https://tatoeba.org/en/sentences/show/2994732), pne)\n- Eus arghans dhis? ([3345427](https://tatoeba.org/en/sentences/show/3345427), pne)\n- Eus kov dhis? ([6052690](https://tatoeba.org/en/sentences/show/6052690), Kevre)\n- Yma own dhodho ([3319756](https://tatoeba.org/en/sentences/show/3319756), pne)\n\n## What the weather is like\n- Teg yw an gewer hedhyw ([5978049](https://tatoeba.org/en/sentences/show/5978049), Kevre)\n- Yma ow kul glaw ([3289805](https://tatoeba.org/en/sentences/show/3289805), pne)\n- Yeyn yw an gwyns hedhyw ([5976396](https://tatoeba.org/en/sentences/show/5976396), Kevre)\n- Da yw genev ergh ([5976407](https://tatoeba.org/en/sentences/show/5976407), Kevre)\n\n## Yesterday, now, tomorrow\n- Deus lemmyn ([5976336](https://tatoeba.org/en/sentences/show/5976336), Kevre)\n- My a dhiberth a-vorow ([6078251](https://tatoeba.org/en/sentences/show/6078251), Kevre)\n- Yw da genes hav? ([5977184](https://tatoeba.org/en/sentences/show/5977184), Kevre)\n- Da yw genev gwav ([5976477](https://tatoeba.org/en/sentences/show/5976477), Kevre)\n\n## Sorry, I do not understand\n- Gav dhymm, mar pleg ([3101738](https://tatoeba.org/en/sentences/show/3101738), pne)\n- Ny gonvedhav ([6052838](https://tatoeba.org/en/sentences/show/6052838), Kevre)\n- Ny wonn ([3003012](https://tatoeba.org/en/sentences/show/3003012), pne)\n- Kows lenta, mar pleg ([5979880](https://tatoeba.org/en/sentences/show/5979880), Kevre)\n- A wodhesta kewsel Sowsnek? ([1979966](https://tatoeba.org/en/sentences/show/1979966), Sisial)\n\n## Shopping and asking for help\n- Pygemmys yw hemma? ([8117886](https://tatoeba.org/en/sentences/show/8117886), SteCymru14)\n- A yll’ta ow gweres? ([3290471](https://tatoeba.org/en/sentences/show/3290471), pne)\n- Kellys ov ([5979894](https://tatoeba.org/en/sentences/show/5979894), Kevre)\n- Ple’ma an bisva? ([6054949](https://tatoeba.org/en/sentences/show/6054949), Kevre)\n- Ple’ma an klavji? ([6054978](https://tatoeba.org/en/sentences/show/6054978), Kevre)\n\n## Monday to Friday\n- Dy’Lun yw hedhyw ([5205348](https://tatoeba.org/en/sentences/show/5205348), Palores)\n- Dy’Gwener yw hedhyw ([5205354](https://tatoeba.org/en/sentences/show/5205354), Palores)\n- Res yw dhymm diberth dy Lun ([6075855](https://tatoeba.org/en/sentences/show/6075855), Kevre)\n\n## A birthday party\n- Penn-bloodh lowen ([14104390](https://tatoeba.org/en/sentences/show/14104390), opalandwoof)\n- My a wra oberi dy Sul ([5979908](https://tatoeba.org/en/sentences/show/5979908), Kevre)\n- Kas yw genev kevewiow ([5977554](https://tatoeba.org/en/sentences/show/5977554), Kevre)\n- Ni a dhiberth haneth ([6078250](https://tatoeba.org/en/sentences/show/6078250), Kevre)\n\n## Clothes\n- Da yw genev dillas ([5976505](https://tatoeba.org/en/sentences/show/5976505), Kevre)\n- A vynn’ta prena krys? ([3280988](https://tatoeba.org/en/sentences/show/3280988), pne)\n- Tomm yw an kota ma ([6052811](https://tatoeba.org/en/sentences/show/6052811), Kevre)\n- Kas yw genev y hatt ([5977629](https://tatoeba.org/en/sentences/show/5977629), Kevre)\n\n## What I am doing now\n- Yma ev ow redya ([3421337](https://tatoeba.org/en/sentences/show/3421337), pne)\n- Yth esov vy ow koska ([5979062](https://tatoeba.org/en/sentences/show/5979062), Kevre)\n- Yth esov vy ow tybri ([5979038](https://tatoeba.org/en/sentences/show/5979038), Kevre)\n- Yth esov vy ow skrifa ([5979042](https://tatoeba.org/en/sentences/show/5979042), Kevre)\n\n## Moving about and having fun\n- Hi a wra ponya ([5977961](https://tatoeba.org/en/sentences/show/5977961), Kevre)\n- My a wra neuvya ([6078048](https://tatoeba.org/en/sentences/show/6078048), Kevre)\n- Yth esov ow kana ([3339205](https://tatoeba.org/en/sentences/show/3339205), pne)\n- A yll’ta neuvya? ([3280823](https://tatoeba.org/en/sentences/show/3280823), pne)\n- My a vynn viajya ([5978631](https://tatoeba.org/en/sentences/show/5978631), Kevre)\n\n## I want to, I can, I have to\n- My a vynn mos ([5978602](https://tatoeba.org/en/sentences/show/5978602), Kevre)\n- My a vynn dyski ([5978592](https://tatoeba.org/en/sentences/show/5978592), Kevre)\n- Hi a yll dos ([2997997](https://tatoeba.org/en/sentences/show/2997997), pne)\n- Res yw dhyn mos ([5977371](https://tatoeba.org/en/sentences/show/5977371), Kevre)\n\n## What I did\n- My a wrug ankevi ([6078019](https://tatoeba.org/en/sentences/show/6078019), Kevre)\n- My a wrug gortos ([6078014](https://tatoeba.org/en/sentences/show/6078014), Kevre)\n- My a welas an ki ([5976855](https://tatoeba.org/en/sentences/show/5976855), Kevre)\n- My a bonyas tre ([6078299](https://tatoeba.org/en/sentences/show/6078299), Kevre)\n\n## Around the village\n- Ple’ma an gorsav? ([6054954](https://tatoeba.org/en/sentences/show/6054954), Kevre)\n- Ple’ma an varghas? ([6054980](https://tatoeba.org/en/sentences/show/6054980), Kevre)\n- Ple’ma an pons? ([6054969](https://tatoeba.org/en/sentences/show/6054969), Kevre)\n- Ple’ma an lyverva? ([6054951](https://tatoeba.org/en/sentences/show/6054951), Kevre)\n\n## Inside the house\n- Ygor yw an daras ([3290060](https://tatoeba.org/en/sentences/show/3290060), pne)\n- Kosel yw an stevel ma ([6052818](https://tatoeba.org/en/sentences/show/6052818), Kevre)\n- Hager yw an gador ma ([6052793](https://tatoeba.org/en/sentences/show/6052793), Kevre)\n- Poos yw an gweli ma ([6052825](https://tatoeba.org/en/sentences/show/6052825), Kevre)\n\n## Something sweet\n- Hweg yw homma ([6052767](https://tatoeba.org/en/sentences/show/6052767), Kevre)\n- Da yw genev tesen ([5976473](https://tatoeba.org/en/sentences/show/5976473), Kevre)\n- Da yw genev mel ([5976502](https://tatoeba.org/en/sentences/show/5976502), Kevre)\n- Ple’ma’n amanyn? ([6059698](https://tatoeba.org/en/sentences/show/6059698), Kevre)\n- Yw da genes choklet? ([5977210](https://tatoeba.org/en/sentences/show/5977210), Kevre)\n"}

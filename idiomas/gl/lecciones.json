@@ -1,0 +1,594 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, preguntar, la familia, la feria, los animales, contar y el tiempo que hace.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","Terra e mar","Días, viajes, trabajo y salud, meigas y castros, y la morriña.",[22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["ola","óla","hola","",""],
+["adeus","adéus","adiós","",""],
+["grazas","grázas","gracias","",""],
+["si","si","sí","",""],
+["non","non","no","",""],
+["ben","ben","bien","",""]],
+"f":[
+["estou","estóu","estoy","",""],
+["moi","moi","muy","",""],
+["está","está","está","",""],
+["e","e","y","",""]],
+"p":[
+["Estou moi ben","estóu moi ben","Estoy muy bien",[]],
+["Non, está ben","non está ben","No, está bien",[]],
+["Non e non","non e non","No y no",[]]],
+"g":["Cómo se lee","El gallego viene del latín y es hermano del portugués: hasta el siglo XIV fueron la misma lengua. Se lee casi como el castellano, con dos cambios. La x suena como la sh de «show»: xente, gente, se dice shénte. Y la nh, que es la n de «tango»: unha, una, suena únga, con la g casi sin oírse. Los signos de pregunta y de exclamación van solo al final. Debajo de cada palabra tienes una guía, con una tilde en la sílaba fuerte.",[]]},
+
+{"n":"Saludos",
+"w":[
+["bo día","bo día","buenos días","","En singular."],
+["boa tarde","bóa tárde","buenas tardes","",""],
+["boa noite","bóa nóite","buenas noches","",""],
+["deica logo","déica lógo","hasta luego","","También ata logo."],
+["por favor","por fabór","por favor","",""],
+["parabéns","parabéns","enhorabuena","",""]],
+"f":[
+["do","do","del","",""],
+["á","á","a la","",""],
+["que","que","qué","",""],
+["fermosa","fermósa","hermosa","",""]],
+"p":[
+["Ola, por favor","óla por fabór","Hola, por favor",[]],
+["Do día á noite","do día á nóite","Del día a la noche",[]],
+["Que fermosa noite!","que fermósa nóite","¡Qué hermosa noche!",[]]],
+"g":["Do, da, no, na","Las palabras pequeñas se juntan: de y o hacen do; en y a hacen na; a y a hacen á, con tilde. El artículo es muy corto: o, el; a, la; os, los; as, las.",[1]]},
+
+{"n":"Preguntas",
+"w":[
+["quen","quen","quién","",""],
+["onde","ónde","dónde","",""],
+["cando","cándo","cuándo","",""],
+["como","cómo","cómo","",""],
+["canto","cánto","cuánto","",""],
+["por que","por que","por qué","",""]],
+"f":[
+["es","es","eres","",""],
+["de","de","de","",""],
+["son","son","soy/son","",""],
+["é","é","es","",""]],
+"p":[
+["Quen es?","quen es","¿Quién eres?",[]],
+["Onde está?","ónde está","¿Dónde está?",[]],
+["De onde son?","de ónde son","¿De dónde son?",[]],
+["Canto é?","cánto é","¿Cuánto es?",[]]],
+"g":["Es, é, son","El verbo ser: eu son, ti es, el é, nós somos, vós sodes, eles son. Fíjate: es no es «es», sino «eres». Y son vale para «soy» y para «son».",[0,2,3]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["eu","eu","yo","",""],
+["ti","ti","tú/ti","",""],
+["el","el","él","",""],
+["ela","éla","ella","",""],
+["nós","nós","nosotros/nosotras","",""],
+["vós","bós","vosotros/vosotras","",""]],
+"f":[
+["para","pára","para","",""]],
+"p":[
+["Quen es ti?","quen es ti","¿Quién eres tú?",[]],
+["Si, son eu","si son eu","Sí, soy yo",[]],
+["Onde está el?","ónde está el","¿Dónde está él?",[]],
+["É para ela","é pára éla","Es para ella",[]]],
+"g":["El y o","El es «él», la persona. El artículo «el» es o: o pai, el padre. Al principio despista, pero se coge enseguida.",[2]]},
+
+{"n":"Cómo estás",
+"w":[
+["contento","conténto","contento","",""],
+["canso","cánso","cansado","",""],
+["só","só","solo","",""],
+["triste","tríste","triste","",""],
+["enfermo","enférmo","enfermo","",""],
+["farto","fárto","harto","",""]],
+"f":[
+["estaba","estába","estaba","",""]],
+"p":[
+["Estou canso!","estóu cánso","¡Estoy cansado!",[]],
+["El estaba triste","el estába tríste","Él estaba triste",[]],
+["Eu estou farto","eu estóu fárto","Yo estoy harto",[]]],
+"g":["Canso, no cansado","Algunos participios son más cortos que en castellano: canso, cansado; pago, pagado; entregue, entregado. En femenino, cansa, farta, soa.",[0]]},
+
+{"n":"El idioma",
+"w":[
+["nome","nóme","nombre","",""],
+["lingua","língua","lengua/idioma","",""],
+["palabra","palábra","palabra","",""],
+["galego","galégo","gallego","",""],
+["amigo","amígo","amigo","",""],
+["falar","falár","hablar","",""]],
+"f":[
+["fala","fála","habla","",""],
+["teño","téño","tengo","",""],
+["un","un","un/uno","",""],
+["o","o","el","",""],
+["a","a","la/a","",""],
+["nosa","nósa","nuestra","",""]],
+"p":[
+["Fala galego?","fála galégo","¿Habla gallego?",[]],
+["Teño un amigo","téño un amígo","Tengo un amigo",[]],
+["O galego é a nosa lingua","o galégo é a nósa língua","El gallego es nuestra lengua (la nuestra lengua)",[]]],
+"g":["A nosa lingua","Delante de mi, tu, su y nuestro va el artículo: a nosa lingua, «la nuestra lengua»; o meu amigo, «el mi amigo». Lo hablan unos dos millones y medio de personas, en Galicia y en los bordes de Asturias, León y Zamora.",[2]]},
+
+{"n":"La familia",
+"w":[
+["pai","pai","padre","",""],
+["nai","nai","madre","",""],
+["irmán","irmán","hermano","",""],
+["irmá","irmá","hermana","",""],
+["fillo","fíllo","hijo","",""],
+["filla","fílla","hija","",""]],
+"f":[
+["meu","meu","mi (de una cosa masculina)","",""],
+["miña","míña","mi (de una cosa femenina)","",""],
+["unha","únga","una","",""]],
+"p":[
+["O meu fillo","o meu fíllo","Mi hijo (el mi hijo)",[]],
+["A miña nai","a míña nai","Mi madre (la mi madre)",[]],
+["Teño unha filla","téño únga fílla","Tengo una hija",[]],
+["Onde está o pai?","ónde está o pai","¿Dónde está el padre?",[]]],
+"g":["F donde el castellano perdió la f","Fillo es hijo; facer, hacer; falar, hablar; fame, hambre; formiga, hormiga. Y donde el castellano tiene una j, muchas veces hay ll: fillo, muller, ollo, vello.",[0,2]]},
+
+{"n":"La gente",
+"w":[
+["home","óme","hombre","",""],
+["muller","mullér","mujer","",""],
+["neno","néno","niño","",""],
+["xente","shénte","gente","",""],
+["vello","béllo","viejo","",""],
+["rapaz","rapáz","chico","",""]],
+"f":[
+["feito","féito","hecho","",""]],
+"p":[
+["Eu son un home","eu son un óme","Yo soy un hombre",[]],
+["Son un home moi vello","son un óme moi béllo","Soy un hombre muy viejo",[]],
+["Onde está o rapaz?","ónde está o rapáz","¿Dónde está el chico?",[]],
+["Ben feito, rapaz","ben féito rapáz","Bien hecho, chico",[]]],
+"g":["Rapaz y rapaza","Rapaz es chico, y rapaza, chica. También se dice neno y nena, y en muchos sitios cativo, para los más pequeños. Home se usa mucho para hablarle a alguien, como «hombre».",[3]]},
+
+{"n":"La casa",
+"w":[
+["casa","cása","casa","",""],
+["cuarto","cuárto","cuarto","",""],
+["chave","chábe","llave","",""],
+["cama","cáma","cama","",""],
+["xanela","shanéla","ventana","",""],
+["mesa","mésa","mesa","",""]],
+"f":[
+["na","na","en la","",""],
+["esa","ésa","esa","",""],
+["escureceu","escurecéu","se oscureció","",""]],
+"p":[
+["Estou na casa","estóu na cása","Estoy en casa (en la casa)",[]],
+["Esa é a miña mesa?","ésa é a míña mésa","¿Esa es mi mesa? (la mi mesa)",[]],
+["O cuarto escureceu","o cuárto escurecéu","El cuarto se oscureció",[]]],
+"g":["Chave, chamar, chuvia","Lo que en castellano empieza por ll, en gallego empieza por ch: chave, llave; chamar, llamar; chuvia, lluvia; cheo, lleno.",[]]},
+
+{"n":"Comer",
+"w":[
+["pan","pan","pan","",""],
+["auga","áuga","agua","",""],
+["leite","léite","leche","",""],
+["ovo","óbo","huevo","",""],
+["queixo","quéisho","queso","",""],
+["comer","comér","comer","",""]],
+"f":[
+["gústame","gústame","me gusta","",""],
+["quero","quéro","quiero","",""],
+["contigo","contígo","contigo","",""],
+["imos","ímos","vamos a","",""]],
+"p":[
+["Gústame o pan","gústame o pan","Me gusta el pan",[]],
+["Quero auga","quéro áuga","Quiero agua",[]],
+["Contigo, pan e ovo","contígo pan e óbo","Contigo, pan y huevo",[]],
+["Que imos comer?","que ímos comér","¿Qué vamos a comer?",[]]],
+"g":["Gústame","El pronombre va detrás del verbo y pegado a él: gústame, «gústame», me gusta. Pero salta delante si la frase empieza por non, que, quen y otras palabras así: non me gusta. «Contigo, pan e ovo» es como nuestro «contigo, pan y cebolla».",[0,2]]},
+
+{"n":"En la feria",
+"w":[
+["viño","bíño","vino","",""],
+["polbo","pólbo","pulpo","",""],
+["peixe","péishe","pescado/pez","",""],
+["carne","cárne","carne","",""],
+["mazá","mazá","manzana","",""],
+["empanada","empanáda","empanada","",""]],
+"f":[
+["feira","féira","feria","",""],
+["boa","bóa","buena","",""],
+["clase","cláse","clase","",""]],
+"p":[
+["Queixo, empanada e polbo á feira","quéisho empanáda e pólbo á féira","Queso, empanada y pulpo a la feria",[]],
+["A carne é boa para comer","a cárne é bóa pára comér","La carne es buena para comer",[]],
+["Que clase de peixe?","que cláse de péishe","¿Qué clase de pescado?",[]]],
+"g":["Polbo á feira","Lo preparan las polbeiras en grandes calderos de cobre: pulpo cocido, cortado con tijera sobre un plato de madera, con aceite, sal gorda y pimentón. Se llama «a la feria» porque se comía en las ferias de ganado, tierra adentro.",[0]]},
+
+{"n":"Animales",
+"w":[
+["can","can","perro","",""],
+["gato","gáto","gato","",""],
+["vaca","báca","vaca","",""],
+["ovella","obélla","oveja","",""],
+["porco","pórco","cerdo","",""],
+["burro","búrro","burro","",""]],
+"f":[
+["ten","ten","tiene","",""],
+["caza","cáza","caza","",""],
+["con","con","con","",""],
+["hai","ai","hay","",""],
+["tus-tus","tús-tus","tus tus (para llamar al perro)","",""]],
+"p":[
+["Non é un gato","non é un gáto","No es un gato",[]],
+["Quen non ten can, caza con gato","quen non ten can cáza con gáto","Quien no tiene perro, caza con gato",[]],
+["A can vello non hai tus-tus","a can béllo non ai tús-tus","A perro viejo no hay tus tus",[]]],
+"g":["Dos refranes","«Quien no tiene perro, caza con gato»: hay que arreglarse con lo que hay. «A perro viejo no hay tus tus»: a quien ya sabe, no se le engaña. El gallego tiene miles de refranes, y muchos hablan de animales y del tiempo.",[1,2]]},
+
+{"n":"Contar",
+"w":[
+["dous","dous","dos","","En femenino, dúas."],
+["tres","tres","tres","",""],
+["catro","cátro","cuatro","",""],
+["cinco","cínco","cinco","",""],
+["seis","seis","seis","",""],
+["número","número","número","",""]],
+"f":[
+["os","os","los","",""]],
+"p":[
+["Un, dous, tres!","un dous tres","¡Uno, dos, tres!",[]],
+["Cinco a dous","cínco a dous","Cinco a dos",[]],
+["Os catro","os cátro","Los cuatro",[]]],
+"g":["Dous e dúas","El uno y el dos cambian con lo que se cuenta: un can, unha vaca; dous cans, dúas vacas. Los demás no cambian.",[0]]},
+
+{"n":"Contar más",
+"w":[
+["sete","séte","siete","",""],
+["oito","óito","ocho","",""],
+["nove","nóbe","nueve","",""],
+["dez","dez","diez","",""],
+["cen","cen","cien","",""],
+["mil","mil","mil","",""]],
+"f":[
+["as","as","las","",""],
+["da","da","de la","",""],
+["entre","éntre","entre","",""]],
+"p":[
+["Son as sete","son as séte","Son las siete",[]],
+["Son as dez da noite","son as dez da nóite","Son las diez de la noche",[]],
+["Non, entre as sete e as oito","non éntre as séte e as óito","No, entre las siete y las ocho",[]]],
+"g":["Sin ie ni ue","El gallego no parte las vocales como el castellano: sete, siete; nove, nueve; dez, diez; terra, tierra; porta, puerta; ovo, huevo. Es una de las formas más rápidas de adivinar palabras.",[0,1]]},
+
+{"n":"Los colores",
+"w":[
+["branco","bránco","blanco","",""],
+["negro","négro","negro","",""],
+["vermello","berméllo","rojo","",""],
+["verde","bérde","verde","",""],
+["azul","azúl","azul","",""],
+["amarelo","amarélo","amarillo","",""]],
+"f":[
+["sobre","sóbre","sobre (de carta)","",""],
+["cheiro","chéiro","olor","",""]],
+"p":[
+["O pan branco non é para ti","o pan bránco non é pára ti","El pan blanco no es para ti",[]],
+["O sobre é azul","o sóbre é azúl","El sobre es azul",[]],
+["É un cheiro amarelo","é un chéiro amarélo","Es un olor amarillo",[]]],
+"g":["Br, pr, cr","Donde el castellano tiene bl, pl o cl, el gallego puede tener br, pr, cr: branco, blanco; praia, playa; cravo, clavo; obrigado, obligado.",[0]]},
+
+{"n":"El cuerpo",
+"w":[
+["ollo","óllo","ojo","",""],
+["man","man","mano","",""],
+["cabeza","cabéza","cabeza","",""],
+["boca","bóca","boca","",""],
+["dedo","dédo","dedo","",""],
+["pelo","pélo","pelo","",""]],
+"f":[
+["dáme","dáme","dame","",""],
+["dóeme","dóeme","me duele","",""],
+["abre","ábre","abre","",""]],
+"p":[
+["Dáme a man","dáme a man","Dame la mano",[]],
+["Que ten na man?","que ten na man","¿Qué tiene en la mano?",[]],
+["Dóeme a cabeza","dóeme a cabéza","Me duele la cabeza",[]],
+["Abre a boca","ábre a bóca","Abre la boca",[]]],
+"g":["Mans, cans, pans","Man es mano, can es perro. En plural se añade una s: mans, cans, pans. En algunas zonas se oye cas o cais.",[0]]},
+
+{"n":"La tierra",
+"w":[
+["monte","mónte","monte","",""],
+["río","río","río","",""],
+["mar","mar","mar","",""],
+["árbore","árbore","árbol","",""],
+["bosque","bósque","bosque","",""],
+["camiño","camíño","camino","",""]],
+"f":[
+["vou","bou","voy","",""],
+["en","en","en","",""],
+["cae","cáe","cae","",""],
+["camiñamos","camiñámos","caminamos","",""],
+["polo","pólo","por el","",""]],
+"p":[
+["Vou en camiño","bou en camíño","Voy en camino",[]],
+["A árbore cae","a árbore cáe","El árbol cae",[]],
+["Camiñamos polo bosque","camiñámos pólo bósque","Caminamos por el bosque",[]]],
+"g":["A árbore, o leite","Algunas palabras cambian de género: a árbore, el árbol; o leite, la leche; o sal, la sal; a ponte, el puente; o sangue, la sangre. El camino más famoso es, claro, o Camiño de Santiago.",[1]]},
+
+{"n":"Animales del monte",
+"w":[
+["lobo","lóbo","lobo","",""],
+["oso","óso","oso","",""],
+["raposo","rapóso","zorro","","También golpe."],
+["paxaro","pasháro","pájaro","",""],
+["cervo","cérbo","ciervo","",""],
+["gaivota","gaibóta","gaviota","",""]],
+"f":[
+["come","cóme","come","",""],
+["grande","gránde","grande","",""],
+["aí","aí","ahí","",""]],
+"p":[
+["Lobo non come lobo","lóbo non cóme lóbo","Lobo no come lobo",[]],
+["Ti, paxaro grande","ti pasháro gránde","Tú, pájaro grande",[]],
+["Hai un paxaro aí","ai un pasháro aí","Hay un pájaro ahí",[]]],
+"g":["A rapa das bestas","En los montes gallegos viven miles de caballos en libertad. Una vez al año, en la rapa das bestas, los vecinos los bajan a un corral de piedra, el curro, para cortarles las crines y curarlos.",[]]},
+
+{"n":"El tiempo que hace",
+"w":[
+["sol","sol","sol","",""],
+["chuvia","chúbia","lluvia","",""],
+["neve","nébe","nieve","",""],
+["vento","bénto","viento","",""],
+["frío","frío","frío","",""],
+["néboa","néboa","niebla","",""]],
+"f":[
+["fai","fai","hace","",""],
+["tes","tes","tienes","",""],
+["sae","sáe","sale","",""]],
+"p":[
+["Fai vento?","fai bénto","¿Hace viento?",[]],
+["Tes frío?","tes frío","¿Tienes frío?",[]],
+["Sol e auga","sol e áuga","Sol y agua",[]],
+["Sae o sol?","sáe o sol","¿Sale el sol?",[]]],
+"g":["Cien maneras de llover","Hay decenas de palabras para la lluvia: orballo y poalla, la muy fina; chuvasco, la que cae de golpe; treboada, la de tormenta. Y cuando para, escampa.",[0]]},
+
+{"n":"Cuándo",
+"w":[
+["hoxe","óshe","hoy","",""],
+["mañá","mañá","mañana","",""],
+["onte","ónte","ayer","",""],
+["agora","agóra","ahora","",""],
+["sempre","sémpre","siempre","",""],
+["nunca","núnca","nunca","",""]],
+"f":[
+["chove","chóbe","llueve","",""],
+["chega","chéga","llega","",""],
+["se","se","se","",""],
+["sabe","sábe","sabe","",""]],
+"p":[
+["Que día é hoxe?","que día é óshe","¿Qué día es hoy?",[]],
+["Hoxe non chove","óshe non chóbe","Hoy no llueve",[]],
+["Sempre chega tarde","sémpre chéga tárde","Siempre llega tarde",[]],
+["Nunca se sabe","núnca se sábe","Nunca se sabe",[]]],
+"g":["Hoxe, onte, mañá","Hoxe, hoy, se dice óshe. Anteayer es antonte, y pasado mañana, pasadomañá.",[0,1]]},
+
+{"n":"Las estaciones",
+"w":[
+["primavera","primabéra","primavera","",""],
+["verán","berán","verano","",""],
+["outono","outóno","otoño","",""],
+["inverno","inbérno","invierno","",""],
+["mes","mes","mes","",""],
+["ano","áno","año","",""]],
+"f":[
+["maio","máio","mayo","",""],
+["parece","paréce","parece","",""],
+["arrecende","arrecénde","huele bien","",""]],
+"p":[
+["O mes de maio","o mes de máio","El mes de mayo",[]],
+["Non parece verán?","non paréce berán","¿No parece verano?",[]],
+["Arrecende a primavera","arrecénde a primabéra","Huele bien a primavera",[]]],
+"g":["Arrecender","Oler es cheirar; oler bien, arrecender. Una sola palabra para el olor del pan, de la hierba cortada o de la primavera. El 17 de mayo es el Día das Letras Galegas.",[0,2]]},
+
+{"n":"Aquí y allí",
+"w":[
+["aquí","aquí","aquí","",""],
+["alí","alí","allí","",""],
+["arriba","arríba","arriba","",""],
+["abaixo","abáisho","abajo","",""],
+["dentro","déntro","dentro","",""],
+["fóra","fóra","fuera","",""]],
+"f":[
+["vai","bai","va/hace (el tiempo)","",""],
+["lonxe","lónshe","lejos","",""]],
+"p":[
+["Estou aquí abaixo","estóu aquí abáisho","Estoy aquí abajo",[]],
+["Fóra vai frío","fóra bai frío","Fuera hace frío",[]],
+["Lonxe de alí","lónshe de alí","Lejos de allí",[]],
+["Fóra de aquí!","fóra de aquí","¡Fuera de aquí!",[]]],
+"g":["Vai frío","El tiempo se dice con ir o con facer: vai frío o fai frío, hace frío; vai calor, hace calor. Has llegado al final del A0.",[1]]},
+
+{"n":"La semana",
+"w":[
+["luns","luns","lunes","",""],
+["martes","mártes","martes","",""],
+["mércores","mércores","miércoles","",""],
+["xoves","shóbes","jueves","",""],
+["venres","bénres","viernes","",""],
+["semana","semána","semana","",""]],
+"f":[
+["ou","ou","o","",""],
+["mercado","mercádo","mercado","",""]],
+"p":[
+["Hoxe é martes","óshe é mártes","Hoy es martes",[]],
+["Mañá é mércores","mañá é mércores","Mañana es miércoles",[]],
+["Luns ou martes","luns ou mártes","Lunes o martes",[]],
+["O día de mercado é o xoves","o día de mercádo é o shóbes","El día de mercado es el jueves",[]]],
+"g":["Dos formas de nombrarlos","Faltan sábado y domingo, que son iguales. Hay otra serie, más antigua, que comparte con el portugués: segunda feira, terza feira, corta feira... La usan sobre todo escritores.",[0,1,3]]},
+
+{"n":"La ropa",
+"w":[
+["roupa","róupa","ropa","",""],
+["zapato","zapáto","zapato","",""],
+["vestido","bestído","vestido","",""],
+["chaqueta","chaquéta","chaqueta","",""],
+["abrigo","abrígo","abrigo","",""],
+["paraugas","paráugas","paraguas","",""]],
+"f":[
+["máis","máis","más","",""],
+["leva","léba","lleva","",""]],
+"p":[
+["Non teño máis roupa","non téño máis róupa","No tengo más ropa",[]],
+["Que ten na chaqueta?","que ten na chaquéta","¿Qué tiene en la chaqueta?",[]],
+["Leva o paraugas!","léba o paráugas","¡Lleva el paraguas!",[]],
+["É un zapato!","é un zapáto","¡Es un zapato!",[]]],
+"g":["Ou, ei","El gallego guarda ou y ei donde el castellano tiene o y e: roupa, ropa; ouro, oro; pouco, poco; queixo, queso; leite, leche; primeiro, primero.",[0]]},
+
+{"n":"De viaje",
+"w":[
+["tren","tren","tren","",""],
+["coche","cóche","coche","",""],
+["viaxe","biáshe","viaje","","En femenino: a viaxe."],
+["chegar","chegár","llegar","",""],
+["ir","ir","ir","",""],
+["marchar","marchár","irse","",""]],
+"f":[
+["perdoa","perdóa","perdona","",""]],
+"p":[
+["Boa viaxe!","bóa biáshe","¡Buen viaje!",[]],
+["Teño que marchar","téño que marchár","Tengo que irme",[]],
+["Non teño coche","non téño cóche","No tengo coche",[]],
+["Vou chegar tarde","bou chegár tárde","Voy a llegar tarde",[]],
+["Perdoa por chegar tarde","perdóa por chegár tárde","Perdona por llegar tarde",[]]],
+"g":["Vou chegar","El futuro cercano va sin «a»: vou chegar, voy a llegar; imos comer, vamos a comer. Viaxe, mensaxe y paisaxe, como todas las que acaban en -axe, son femeninas.",[0,3]]},
+
+{"n":"La escuela",
+"w":[
+["escola","escóla","escuela","",""],
+["mestre","méstre","maestro","",""],
+["libro","líbro","libro","",""],
+["ler","ler","leer","",""],
+["escribir","escribír","escribir","",""],
+["aprender","aprendér","aprender","",""]],
+"f":[
+["fun","fun","fui","",""],
+["pensa","pénsa","piensa","",""],
+["era","éra","era","",""]],
+"p":[
+["Fun á escola","fun á escóla","Fui a la escuela",[]],
+["Teño que escribir","téño que escribír","Tengo que escribir",[]],
+["Que pensa do meu libro?","que pénsa do meu líbro","¿Qué piensa de mi libro? (del mi libro)",[]],
+["O meu home era mestre de escola","o meu óme éra méstre de escóla","Mi marido era maestro de escuela (el mi hombre)",[]]],
+"g":["Fun, foi","El gallego no dice «he ido», sino fun, fui. Y tampoco «he comido»: comín, comí. Solo hay un pasado, y sirve para hoy y para hace un año. O meu home, «mi hombre», es también mi marido.",[0,3]]},
+
+{"n":"Querer y poder",
+"w":[
+["querer","querér","querer","",""],
+["poder","podér","poder","",""],
+["saber","sabér","saber","",""],
+["facer","facér","hacer","",""],
+["dicir","dicír","decir","",""],
+["vir","bir","venir","",""]],
+"f":[
+["podo","pódo","puedo","",""]],
+"p":[
+["Querer é poder","querér é podér","Querer es poder",[]],
+["Grazas por vir","grázas por bir","Gracias por venir",[]],
+["Que podo facer?","que pódo facér","¿Qué puedo hacer?",[]],
+["Non hai máis que dicir","non ai máis que dicír","No hay más que decir",[]]],
+"g":["Un infinitivo con persona","El gallego tiene algo que casi ninguna lengua tiene: el infinitivo se conjuga. Para eu facer, para faceres ti, para facermos nós: para que yo haga, para que hagas tú, para que hagamos nosotros.",[1]]},
+
+{"n":"Trabajo y dinero",
+"w":[
+["traballo","trabállo","trabajo","",""],
+["traballar","traballár","trabajar","",""],
+["cartos","cártos","dinero","",""],
+["mercar","mercár","comprar","",""],
+["tenda","ténda","tienda","",""],
+["pagar","pagár","pagar","",""]],
+"f":[
+["preciso","precíso","necesito","",""]],
+"p":[
+["Non teño cartos","non téño cártos","No tengo dinero",[]],
+["Hai que mercar leite","ai que mercár léite","Hay que comprar leche",[]],
+["Estou canso de traballar","estóu cánso de traballár","Estoy cansado de trabajar",[]],
+["Preciso traballar","precíso traballár","Necesito trabajar",[]]],
+"g":["Cartos","El dinero se llama cartos, por una moneda antigua, el cuarto. También se dice diñeiro. El que no tiene un duro non ten un can, «no tiene un perro».",[0]]},
+
+{"n":"Lo que gusta",
+"w":[
+["gustar","gustár","gustar","",""],
+["xogar","shogár","jugar","",""],
+["soñar","soñár","soñar","",""],
+["cantar","cantár","cantar","",""],
+["música","música","música","",""],
+["festa","fésta","fiesta","",""]],
+"f":[
+["acabouse","acabóuse","se acabó","",""],
+["encárgome","encárgome","me encargo","",""],
+["convidoume","conbidóume","me invitó","",""]],
+"p":[
+["Acabouse a festa","acabóuse a fésta","Se acabó la fiesta",[]],
+["Eu encárgome da música","eu encárgome da música","Yo me encargo de la música",[]],
+["Convidoume á festa","conbidóume á fésta","Me invitó a la fiesta",[]],
+["Que festa máis boa","que fésta máis bóa","Qué fiesta más buena",[]]],
+"g":["Acabouse, convidoume","En el pasado, él hace acaba en -ou: acabou, acabó; cantou, cantó. Con el pronombre detrás: acabouse, se acabó; convidoume, me invitó.",[0,2]]},
+
+{"n":"La salud",
+"w":[
+["dormir","dormír","dormir","",""],
+["fame","fáme","hambre","",""],
+["sede","séde","sed","",""],
+["médico","médico","médico","",""],
+["saúde","saúde","salud","","También se dice al brindar."],
+["dor","dor","dolor","","En femenino: a dor."]],
+"f":[
+["necesito","necesíto","necesito (también así)","",""],
+["duro","dúro","duro","",""]],
+"p":[
+["Teño fame","téño fáme","Tengo hambre",[]],
+["Teño sede","téño séde","Tengo sed",[]],
+["Necesito un médico","necesíto un médico","Necesito un médico",[]],
+["Cando hai fame non hai pan duro","cándo ai fáme non ai pan dúro","Cuando hay hambre no hay pan duro",[]]],
+"g":["Dor, cor, calor","Dolor es dor y color es cor: el gallego perdió la l entre vocales. Por eso lúa es luna y avoa es abuela, que perdieron la n y la l del latín.",[3]]},
+
+{"n":"Meigas y castros",
+"w":[
+["meiga","méiga","bruja","",""],
+["trasno","trásno","duende","",""],
+["moura","móura","mora encantada","","Hada que guarda tesoros en los castros."],
+["castro","cástro","castro","","Poblado fortificado de la Edad del Hierro."],
+["lenda","lénda","leyenda","",""],
+["pedra","pédra","piedra","",""]],
+"f":[
+["creo","créo","creo","",""],
+["nas","nas","en las","",""],
+["meigas","méigas","brujas","",""],
+["pero","péro","pero","",""],
+["habelas","abélas","haberlas","",""],
+["hainas","áinas","las hay","",""]],
+"p":[
+["Non creo nas meigas, pero habelas hainas!","non créo nas méigas péro abélas áinas","¡No creo en las brujas, pero haberlas, las hay!",[]],
+["É unha pedra?","é únga pédra","¿Es una piedra?",[]],
+["Onde está agora?","ónde está agóra","¿Dónde está ahora?",[]]],
+"g":["Habelas hainas","Es el dicho más famoso de Galicia. Habelas hainas junta el verbo y el pronombre: habe-las, haberlas; hai-nas, las hay. En los castros, los poblados redondos de antes de los romanos, dice la leyenda que viven los mouros, bajo tierra, con sus tesoros.",[0,2]]},
+
+{"n":"La tierra y la morriña",
+"w":[
+["morriña","morríña","nostalgia","","De la tierra, sobre todo."],
+["terra","térra","tierra","",""],
+["gaita","gáita","gaita","",""],
+["saudade","saudáde","añoranza","",""],
+["volver","bolbér","volver","",""],
+["corazón","corazón","corazón","",""]],
+"f":[
+["galega","galéga","gallega","",""],
+["xira","shíra","gira","",""]],
+"p":[
+["Teño morriña da miña terra galega","téño morríña da míña térra galéga","Tengo morriña de mi tierra gallega",[]],
+["Non podo volver","non pódo bolbér","No puedo volver",[]],
+["Eu teño corazón!","eu téño corazón","¡Yo tengo corazón!",[]],
+["A Terra xira","a térra shíra","La Tierra gira",[]]],
+"g":["Has llegado al final","Millones de gallegos emigraron, sobre todo a América, y la morriña es la palabra de los que se fueron. Más abajo tienes tres poemas: el adiós de Rosalía de Castro, el mar de Vigo de hace ocho siglos y los pinos de Pondal. Has llegado al final del A1.",[0,1]]}]}

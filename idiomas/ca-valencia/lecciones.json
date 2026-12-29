@@ -1,0 +1,496 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, presentarte, hablar de tu familia y de tu casa, y decir qué tienes y qué tiempo hace.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","Lo cotidiano","Quedar un día, comprar ropa, decir qué puedes o quieres hacer y contar lo que has hecho.",[22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["hola","óla","hola","",""],
+["gràcies","grásies","gracias","",""],
+["per favor","per favór","por favor","",""],
+["sí","si","sí","",""],
+["no","no","no","",""],
+["bé","be","bien","",""]],
+"p":[
+["Moltes gràcies","móltes grásies","Muchas gracias",[]],
+["No, gràcies","no grásies","No, gracias",[]],
+["Gràcies per tot","grásies per tot","Gracias por todo",[]],
+["Sí, puc","si puk","Sí, puedo",[]]],
+"g":["Cómo leer la pronunciación","Debajo de cada palabra tienes cómo suena. La tilde marca la sílaba fuerte. La è y la ò son una e y una o abiertas, con la boca más grande. La dy es la j inglesa de John; la sh, la de show, y la z zumba, como una abeja. La v se dice con los dientes sobre el labio en buena parte de tierras valencianas. Las vocales no se relajan nunca: se dicen tan claras como en español.",[0,2]]},
+
+{"n":"Saludos y despedidas",
+"w":[
+["bon dia","bòn día","buenos días","","En singular."],
+["bona vesprada","bòna vespráda","buenas tardes","","La vesprada es la tarde."],
+["bona nit","bòna nit","buenas noches","",""],
+["adeu","adéu","adiós","",""],
+["com","kom","cómo","",""],
+["i","i","y","",""]],
+"p":[
+["Bon dia, què vol?","bòn día ke vòl","Buenos días, ¿qué desea?",[]],
+["Com estàs?","kom estás","¿Cómo estás?",[]],
+["Bona nit a tothom","bòna nit a totòm","Buenas noches a todos",[]],
+["Fins demà","fins demá","Hasta mañana",[]]],
+"g":["La i latina","«Y» se escribe siempre i, también delante de otra i. La ny es nuestra ñ, y la ç suena como la s: plaça, plasa.",[2]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["jo","yo","yo","",""],
+["tu","tu","tú","","Sin tilde."],
+["ell","ell","él","",""],
+["ella","élla","ella","",""],
+["nosaltres","nozáltres","nosotros/nosotras","",""],
+["vosaltres","vozáltres","vosotros/vosotras","",""]],
+"p":[
+["Qui ets tu?","ki ets tu","¿Quién eres tú?",[]],
+["Tu parles","tu párles","Tú hablas",[]],
+["Ella parla molt","élla párla molt","Ella habla mucho",[]],
+["Nosaltres mengem arròs","nozáltres mendyém arròs","Nosotros comemos arroz",[]]],
+"g":["Soc, eres, és","Ser es: soc, soy; ets o eres, eres; és, es; som, somos; sou, sois; són, son. En la calle oirás más eres; ets es la otra forma correcta. Para cómo estás se usa estar: estic, estàs, està.",[0]]},
+
+{"n":"Cómo te sientes",
+"w":[
+["content","kontént","contento","","Ella: contenta."],
+["trist","trist","triste","",""],
+["cansat","kansát","cansado","","Ella: cansada."],
+["malalt","malált","enfermo","","Ella: malalta."],
+["casat","kazát","casado","","Ella: casada."]],
+"p":[
+["Està content?","está kontént","¿Está contento?",[]],
+["Hui estic ben cansada","ui estík ben kansáda","Hoy estoy muy cansada",[]],
+["Estàs cansat?","estás kansát","¿Estás cansado?",[]],
+["Sembla trista","sémbla trísta","Parece triste",[]],
+["Ell estava malalt la setmana passada","ell estáva malált la semána pasáda","Él estuvo enfermo la semana pasada",["La setmana passada ell estava malalt"]]],
+"g":["-at y -ada","Lo que en español acaba en -ado, aquí acaba en -at: cansat, casat, parlat. En femenino vuelve la d: cansada, casada. La d final se dice siempre t: verd, vèrt.",[1,2]]},
+
+{"n":"Nombre y lengua",
+"w":[
+["nom","nòm","nombre","",""],
+["llengua","lléngua","lengua/idioma","",""],
+["valencià","valensiá","valenciano","","Ella: valenciana."],
+["amic","amík","amigo","","Una amiga es amiga."],
+["qui","ki","quién/quien","",""],
+["parlar","parlár","hablar","",""]],
+"p":[
+["Em dic Sally","em dik sálli","Me llamo Sally",[]],
+["En València es parla valencià i espanyol","en valènsia es párla valensiá i españòl","En Valencia se habla valenciano y español",[]],
+["Amb qui parles?","am ki párles","¿Con quién hablas?",[]],
+["Quina llengua estàs aprenent?","kína lléngua estás aprenént","¿Qué lengua estás aprendiendo?",[]],
+["Som bons amics","som bòns amíks","Somos buenos amigos",[]]],
+"g":["Em dic","Me llamo se dice em dic, «me digo». Con otras personas: et dius, te llamas; es diu, se llama. Yo hablo es parle: en valenciano el yo de estos verbos acaba en -e.",[0,2]]},
+
+{"n":"La familia",
+"w":[
+["pare","páre","padre","",""],
+["mare","máre","madre","",""],
+["germà","dyermá","hermano","",""],
+["germana","dyermána","hermana","",""],
+["fill","fill","hijo","",""],
+["filla","fílla","hija","",""]],
+"p":[
+["Ho sap la teua mare?","u sap la téua máre","¿Lo sabe tu madre?",["La teua mare ho sap"]],
+["El meu germà viu a Boston","el meu dyermá viu a bóston","Mi hermano vive en Boston",[]],
+["Ton pare és alt","ton páre es alt","Tu padre es alto",[]],
+["Quants fills tens?","kuans fills tens","¿Cuántos hijos tienes?",[]],
+["Tenim dues filles","tením dúes fílles","Tenemos dos hijas",[]]],
+"g":["La meua, la teua, la seua","El posesivo lleva artículo: el meu germà, mi hermano; la teua mare, tu madre. Las formas meua, teua y seua son las propias del valenciano. Con la familia hay otra más corta: ton pare, tu padre; ma mare, mi madre.",[0,1,2]]},
+
+{"n":"Personas",
+"w":[
+["home","òme","hombre","",""],
+["dona","dòna","mujer","",""],
+["xiquet","chikét","niño","",""],
+["xiqueta","chikéta","niña","",""],
+["gent","dyent","gente","",""],
+["iaio","yáyo","abuelo","","La abuela es la iaia. También avi y àvia."]],
+"p":[
+["Eixe xiquet no s'hi veu sense ulleres","éishe chikét no s'i veu sénse ulléres","Ese niño no ve sin gafas",[]],
+["Conec esta xiqueta","konék ésta chikéta","Conozco a esta niña",[]],
+["La gent està parlant","la dyent está parlánt","La gente está hablando",[]],
+["L'home jove és metge","l'òme dyóve es médye","El hombre joven es médico",[]]],
+"g":["Este, eixe, aquell","Igual que en español hay tres distancias: este, este; eixe, ese; aquell, aquel. En femenino: esta, eixa, aquella. Y para «esto» y «eso», açò y això.",[0,1]]},
+
+{"n":"Comer",
+"w":[
+["pa","pa","pan","",""],
+["formatge","formádye","queso","",""],
+["carn","karn","carne","",""],
+["peix","peish","pescado/pez","",""],
+["ou","òu","huevo","","Huevos: ous."],
+["arròs","arròs","arroz","",""]],
+"p":[
+["Un poc de pa i mantega","un pòk de pa i mantéga","Un poco de pan y mantequilla",[]],
+["La paella de la meua àvia està boníssima","la paélla de la méua ávia está bonísima","La paella de mi abuela está buenísima",[]],
+["Em vaig menjar el formatge","em vach mendyár el formádye","Me comí el queso",[]],
+["Les gallines fan ous","les gallínes fan òus","Las gallinas ponen huevos",[]],
+["Els gats prefereixen el peix a la carn","els gats preferéishen el peish a la karn","Los gatos prefieren el pescado a la carne",[]]],
+"g":["Vaig menjar no es «voy a comer»","Vaig y el infinitivo hablan del pasado: em vaig menjar el formatge, me comí el queso. Así con todos: vaig, vas, va, vam, vau, van. Es la forma más corriente de contar lo que pasó.",[2]]},
+
+{"n":"Beber",
+"w":[
+["aigua","áigua","agua","",""],
+["llet","llet","leche","",""],
+["café","kafé","café","",""],
+["vi","vi","vino","",""],
+["cervesa","servéza","cerveza","",""],
+["orxata","orcháta","horchata","","De chufa, que es xufa. Se toma con fartons."]],
+"p":[
+["Bec aigua perquè tinc set","bek áigua perké tink sèt","Bebo agua porque tengo sed",[]],
+["Vols una cervesa?","vòls úna servéza","¿Quieres una cerveza?",[]],
+["No bevem llet","no bevém llet","No bebemos leche",[]],
+["La veritat està en el vi","la veritát está en el vi","La verdad está en el vino",[]],
+["No m'ha agradat mai sucar fartons en l'orxata","no m'a agradát mai sukár fartóns en l'orcháta","Nunca me ha gustado mojar fartons en la horchata",[]]],
+"g":["La x de xiquet y de orxata","Al principio de palabra, y detrás de consonante, la x suena como nuestra ch: xiquet, chikét; orxata, orcháta. Detrás de una i, en cambio, es la sh: peix, eixe, caixa.",[4]]},
+
+{"n":"La casa",
+"w":[
+["casa","káza","casa","",""],
+["porta","pòrta","puerta","",""],
+["finestra","finéstra","ventana","",""],
+["llit","llit","cama","",""],
+["taula","táula","mesa","",""],
+["cadira","kadíra","silla","",""]],
+"p":[
+["Estic a casa","estík a káza","Estoy en casa",[]],
+["Puc obrir la porta?","puk obrír la pòrta","¿Puedo abrir la puerta?",[]],
+["El gat dorm sota la taula","el gat dòrm sóta la táula","El gato duerme debajo de la mesa",["Sota la taula dorm el gat"]],
+["Necessitem tres cadires més","nesesitém tres kadíres mes","Necesitamos tres sillas más",[]],
+["Hi ha una flor sobre la taula","i a úna flòr sóbre la táula","Hay una flor sobre la mesa",["Sobre la taula hi ha una flor"]]],
+"g":["Hi ha","Hay es hi ha, y la hi no suena: se dice i á. Sirve para uno y para muchos: hi ha una flor, hi ha tres cadires.",[4]]},
+
+{"n":"Animales",
+"w":[
+["gos","gos","perro","",""],
+["gat","gat","gato","",""],
+["cavall","kaváll","caballo","",""],
+["vaca","váka","vaca","",""],
+["ocell","oséll","pájaro","","En la calle se dice sobre todo pardal."],
+["burro","búrro","burro","",""]],
+"p":[
+["Té un gos i sis gats","te un gos i sis gats","Tiene un perro y seis gatos",[]],
+["Este és un cavall","éste es un kaváll","Este es un caballo",[]],
+["Els ocells canten","els osélls kánten","Los pájaros cantan",[]],
+["El gos va espantar els xiquets","el gos va espantár els chikéts","El perro asustó a los niños",[]],
+["El meu gos ve sempre amb mi","el meu gos ve sémpre am mi","Mi perro viene siempre conmigo",["El meu gos sempre ve amb mi"]]],
+"g":["La s que zumba","Entre dos vocales, la s suena zumbada: casa, káza; cervesa, servéza. Para el sonido de la s normal se escribe ss: passar, pasár.",[]]},
+
+{"n":"Cómo son las cosas",
+"w":[
+["gran","gran","grande/mayor","",""],
+["menut","menút","pequeño","","También petit."],
+["jove","dyóve","joven","",""],
+["vell","vell","viejo","",""],
+["bonic","boník","bonito","",""],
+["roín","roín","malo","",""]],
+"p":[
+["Quin gos més gran!","kin gos mes gran","¡Qué perro más grande!",[]],
+["És un home vell","es un òme vell","Es un hombre viejo",[]],
+["Li agrada la flor més bonica","li agráda la flòr mes boníka","Le gusta la flor más bonita",[]],
+["Tens un germà gran?","tens un dyermá gran","¿Tienes un hermano mayor?",[]],
+["Ahir vaig començar un llibre nou","aír vach komensár un llíbre nòu","Ayer empecé un libro nuevo",["Vaig començar un llibre nou ahir"]]],
+"g":["Quin, quina","Qué, delante de un nombre, es quin o quina: quin gos més gran!, ¡qué perro más grande!; quina hora és?, ¿qué hora es? La persona mayor es gran, y la pequeña, menuda.",[0,3]]},
+
+{"n":"Los colores",
+"w":[
+["blanc","blank","blanco","","Blanca, para lo femenino."],
+["negre","négre","negro","",""],
+["roig","ròch","rojo","","Roja, para lo femenino."],
+["blau","blau","azul","","Blava, para lo femenino."],
+["verd","vèrt","verde","",""],
+["groc","gròk","amarillo","","Groga, para lo femenino."]],
+"p":[
+["El sol és groc","el sòl es gròk","El sol es amarillo",[]],
+["El seu llibre és roig","el seu llíbre es ròch","Su libro es rojo",[]],
+["També tinc un gos negre","també tink un gos négre","También tengo un perro negro",[]],
+["L'esperança és verda","l'esperánsa es vèrda","La esperanza es verde",[]],
+["Tens un vestit blanc?","tens un vestít blank","¿Tienes un vestido blanco?",[]]],
+"g":["La ig de roig","Al final de palabra, -ig suena como nuestra ch: roig, ròch; maig, mayo, mách. Es una de las letras más curiosas de la lengua.",[1]]},
+
+{"n":"Números del 1 al 5",
+"w":[
+["un","un","un/uno","","Al contar sin nombre, u."],
+["dos","dos","dos","","Con lo femenino, dues o dos."],
+["tres","tres","tres","",""],
+["quatre","kuátre","cuatro","",""],
+["cinc","sink","cinco","",""]],
+"p":[
+["Tens dues flors","tens dúes flòrs","Tienes dos flores",[]],
+["Ell té tres filles","ell te tres fílles","Él tiene tres hijas",[]],
+["Ell parla cinc llengües","ell párla sink lléngues","Él habla cinco lenguas",[]],
+["Al Japó hi ha quatre estacions cada any","al dyapó i a kuátre estasións káda añ","En Japón hay cuatro estaciones cada año",[]]],
+"g":["Qu y qü","Qua se lee kua: quatre, kuátre; quant, kuant. En cambio, que y qui son como en español. Para que la u se oiga delante de e o i se ponen dos puntos: qüestió.",[3]]},
+
+{"n":"Números del 6 al 10",
+"w":[
+["sis","sis","seis","",""],
+["set","sèt","siete","","También es la sed: tinc set, tengo sed."],
+["huit","uit","ocho","","En otras zonas, vuit."],
+["nou","nòu","nueve","","También es nuevo."],
+["deu","dèu","diez","",""],
+["hora","òra","hora","",""]],
+"p":[
+["Quina hora és?","kína òra es","¿Qué hora es?",[]],
+["Aviat seran les sis","aviát serán les sis","Pronto serán las seis",[]],
+["Truca'm demà a les nou","trúka'm demá a les nòu","Llámame mañana a las nueve",["Demà truca'm a les nou"]],
+["Hi havia deu ous en total","i avía dèu òus en totál","Había diez huevos en total",[]],
+["Huit i huit fan setze, i setze trenta-dos","uit i uit fan sédze i sédze trénta-dos","Ocho y ocho son dieciséis, y dieciséis, treinta y dos",[]]],
+"g":["La hora","Se pregunta quina hora és? y se contesta con són les: són les nou, son las nueve. Con la una, és la una. La h no suena nunca: huit, uit; hora, òra.",[0,1]]},
+
+{"n":"Sitios",
+"w":[
+["ciutat","siutát","ciudad","",""],
+["carrer","karrér","calle","","Es masculino: el carrer."],
+["escola","eskòla","escuela","",""],
+["tenda","ténda","tienda","",""],
+["ací","así","aquí","",""],
+["on","on","dónde/donde","",""]],
+"p":[
+["On és el servici?","on es el servísi","¿Dónde está el servicio?",[]],
+["Ací tens la teua bossa","así tens la téua bósa","Aquí tienes tu bolsa",[]],
+["M'alegra que estigues ací","m'alégra ke estígues así","Me alegra que estés aquí",[]],
+["Odie eixa escola","odíe éisha eskòla","Odio esa escuela",[]],
+["Un riu divideix la ciutat","un riu dividéish la siutát","Un río divide la ciudad",[]]],
+"g":["Ací, ahí, allí","Las tres distancias, como en español: ací, aquí; ahí, ahí; allí o allà, allí. Fíjate en odie, odio: el yo en -e es muy valenciano. Parle, hablo; cante, canto.",[1,3]]},
+
+{"n":"La naturaleza",
+"w":[
+["muntanya","muntáña","montaña","",""],
+["mar","mar","mar","","En valenciano es corriente en femenino: la mar."],
+["riu","riu","río","",""],
+["arbre","árbre","árbol","",""],
+["flor","flòr","flor","",""],
+["camp","kamp","campo","",""]],
+"p":[
+["Visc a prop de la mar","visk a pròp de la mar","Vivo cerca del mar",[]],
+["Vivim a les muntanyes","vivím a les muntáñes","Vivimos en las montañas",[]],
+["Ella seia sota un arbre","élla séya sóta un árbre","Ella estaba sentada bajo un árbol",[]],
+["Per què està prohibit nadar en este riu?","per ke está proibít nadár en éste riu","¿Por qué está prohibido nadar en este río?",[]]],
+"g":["La ny y la ll","La ny es nuestra ñ: muntanya, any, Espanya. La ll se dice con la lengua pegada al paladar, también al final: vall, fill, cavall.",[1]]},
+
+{"n":"Qué tiempo hace",
+"w":[
+["sol","sòl","sol","",""],
+["pluja","plúdya","lluvia","",""],
+["neu","neu","nieve","",""],
+["vent","vent","viento","",""],
+["fred","fret","frío","",""],
+["calor","kalór","calor","","Es femenina: la calor."]],
+"p":[
+["Fa fred","fa fret","Hace frío",[]],
+["Quina calor que fa!","kína kalór ke fa","¡Qué calor hace!",[]],
+["Plou a bots i barrals","plòu a bots i barráls","Llueve a cántaros",[]],
+["Per què és blanca la neu?","per ke es blánka la neu","¿Por qué es blanca la nieve?",["Per què la neu és blanca"]],
+["Hui no fa tan bon oratge com ahir","ui no fa tan bòn orádye kom aír","Hoy no hace tan buen tiempo como ayer",[]]],
+"g":["El oratge","El tiempo que hace es l'oratge, una palabra muy valenciana: fa bon oratge, hace buen tiempo. Llover a cántaros es ploure a bots i barrals: a odres y barriles.",[2,4]]},
+
+{"n":"Tengo hambre",
+"w":[
+["fam","fam","hambre","",""],
+["por","pòr","miedo","",""],
+["diners","dinérs","dinero","","En plural."],
+["llibre","llíbre","libro","",""],
+["clau","klau","llave","",""]],
+"p":[
+["Sempre tinc fam","sémpre tink fam","Siempre tengo hambre",["Tinc fam sempre"]],
+["Encara tinc set","enkára tink sèt","Todavía tengo sed",[]],
+["Tinc por d'anar tot sol","tink pòr d'anár tot sòl","Tengo miedo de ir solo",[]],
+["Quants diners tens?","kuans dinérs tens","¿Cuánto dinero tienes?",[]],
+["Dona'm les claus del cotxe","dòna'm les klaus del kóche","Dame las llaves del coche",[]]],
+"g":["Tinc, tens, té","Tener es: tinc, tengo; tens, tienes; té, tiene; tenim, tenemos; teniu, tenéis; tenen, tienen. Ojo con por: es miedo, y nuestro por suele ser per.",[0,2,3]]},
+
+{"n":"Ayer, hoy, mañana",
+"w":[
+["hui","ui","hoy","","En otras zonas, avui."],
+["ahir","aír","ayer","",""],
+["demà","demá","mañana (el día siguiente)/mañana","",""],
+["matí","matí","mañana (parte del día)/mañana","",""],
+["ara","ára","ahora","",""],
+["sempre","sémpre","siempre","",""]],
+"p":[
+["Què vas fer ahir?","ke vas fer aír","¿Qué hiciste ayer?",["Ahir què vas fer"]],
+["Demà és diumenge","demá es diuméndye","Mañana es domingo",[]],
+["Començaré esta vesprada","komensaré ésta vespráda","Empezaré esta tarde",["Esta vesprada començaré"]],
+["Ara tens fam?","ára tens fam","¿Ahora tienes hambre?",["Tens fam ara"]],
+["El vaig vore ahir","el vach vóre aír","Lo vi ayer",["Ahir el vaig vore"]]],
+"g":["Vore","Ver es vore, la forma propia del valenciano; también verás veure. El futuro es muy parecido al español: començaré, empezaré; vindré, vendré.",[2,4]]},
+
+{"n":"Perdón, no entiendo",
+"w":[
+["perdó","perdó","perdón","",""],
+["entendre","enténdre","entender","",""],
+["saber","sabér","saber","",""],
+["poc","pòk","poco","",""],
+["castellà","kastellá","castellano/español","",""],
+["per què","per ke","por qué","","Porque es perquè, junto."]],
+"p":[
+["No ho sé","no u se","No lo sé",[]],
+["No entenc el que vols dir","no enténk el ke vòls dir","No entiendo lo que quieres decir",[]],
+["Parla més alt!","párla mes alt","¡Habla más alto!",[]],
+["Aquell xiquet és un poc tímid","akéll chikét es un pòk tímit","Aquel niño es un poco tímido",[]],
+["Per què tantes paraules?","per ke tántes paráules","¿Por qué tantas palabras?",[]]],
+"g":["Ho","Ho es «lo» cuando hablamos de algo que no es una cosa concreta: no ho sé, no lo sé; ho entenc, lo entiendo. Suena u u o, según el sitio.",[0]]},
+
+{"n":"Comprar y pedir ayuda",
+"w":[
+["quant","kuant","cuánto","",""],
+["comprar","komprár","comprar","",""],
+["car","kar","caro","",""],
+["ajuda","adyúda","ayuda","",""],
+["metge","médye","médico","","Una médica es metgessa."],
+["hospital","ospitál","hospital","",""]],
+"p":[
+["Quant costen les pomes?","kuant kòsten les pómes","¿Cuánto cuestan las manzanas?",[]],
+["El peix és car","el peish es kar","El pescado es caro",[]],
+["Pots ajudar-me, per favor?","pòts adyudár-me per favór","¿Puedes ayudarme, por favor?",["Per favor, pots ajudar-me"]],
+["Puc emprar el telèfon?","puk emprár el telèfon","¿Puedo usar el teléfono?",[]],
+["Ens cal ajuda","ens kal adyúda","Necesitamos ayuda",[]]],
+"g":["Cal","Cal es hace falta: ens cal ajuda, nos hace falta ayuda; no cal, no hace falta. Es una palabra corta que resuelve mucho.",[4]]},
+
+{"n":"De lunes a viernes",
+"w":[
+["setmana","semána","semana","",""],
+["dilluns","dillúns","lunes","",""],
+["dimarts","dimáts","martes","",""],
+["dimecres","dimékres","miércoles","",""],
+["dijous","didyòus","jueves","",""],
+["divendres","divèndres","viernes","",""]],
+"p":[
+["Som a dimecres","som a dimékres","Estamos a miércoles",[]],
+["Truca'm dilluns","trúka'm dillúns","Llámame el lunes",[]],
+["El dilluns és un dia dur","el dillúns es un día dur","El lunes es un día duro",[]],
+["Va nevar de dilluns a divendres","va nevár de dillúns a divèndres","Nevó de lunes a viernes",[]]],
+"g":["Di-, el día","Todos los días empiezan por di-, que es «día»: dilluns, el de la luna; dimarts, el de Marte; dimecres, el de Mercurio. El sábado es dissabte, y el domingo, diumenge.",[1,2]]},
+
+{"n":"Fiestas y cumpleaños",
+"w":[
+["dissabte","disápte","sábado","",""],
+["diumenge","diuméndye","domingo","",""],
+["aniversari","aniversári","cumpleaños","",""],
+["festa","fésta","fiesta","",""],
+["falla","fálla","falla","","El monumento que se quema por San José. Las Fallas son les Falles."],
+["any","añ","año","",""]],
+"p":[
+["Feliç aniversari, estimat amic","felís aniversári estimát amík","Feliz cumpleaños, querido amigo",[]],
+["Tenim una festa demà a la nit","tením úna fésta demá a la nit","Tenemos una fiesta mañana por la noche",["Demà a la nit tenim una festa"]],
+["Cada diumenge juga a golf","káda diuméndye dyúga a golf","Todos los domingos juega al golf",["Juga a golf cada diumenge"]],
+["Es casarà l'any que ve","es kazará l'añ ke ve","Se casará el año que viene",["L'any que ve es casarà"]]],
+"g":["El que viene","L'any que ve es el año que viene, y la setmana que ve, la semana que viene. Ve es viene, y vénen o venen, vienen.",[3]]},
+
+{"n":"La ropa",
+"w":[
+["camisa","kamíza","camisa","",""],
+["pantalons","pantalóns","pantalones","",""],
+["vestit","vestít","vestido","",""],
+["abric","abrík","abrigo","",""],
+["barret","barrét","sombrero","",""],
+["sabata","sabáta","zapato","","Zapatos: sabates."]],
+"p":[
+["Ell renta els pantalons","ell rénta els pantalóns","Él lava los pantalones",[]],
+["Em vaig traure les sabates","em vach tráure les sabátes","Me quité los zapatos",[]],
+["Vaig vore al xiquet de sabates roges","vach vóre al chikét de sabátes ròdyes","Vi al niño de los zapatos rojos",[]],
+["Abans d'eixir posa't l'abric o et constiparàs","abáns d'eishír póza't l'abrík o et konstiparás","Antes de salir ponte el abrigo o te constiparás",["Posa't l'abric abans d'eixir o et constiparàs"]]],
+"g":["Eixir, traure, vore","Tres verbos muy valencianos: eixir, salir; traure, sacar o quitar; vore, ver. En otras zonas dicen sortir, treure y veure.",[1,2,3]]},
+
+{"n":"Verbos de cada día",
+"w":[
+["menjar","mendyár","comer","",""],
+["beure","béure","beber","",""],
+["dormir","dormír","dormir","",""],
+["treballar","treballár","trabajar","",""],
+["llegir","lledyír","leer","",""],
+["escriure","eskríure","escribir","",""]],
+"p":[
+["Hem de beure més aigua","em de béure mes áigua","Tenemos que beber más agua",[]],
+["He d'anar a dormir","e d'anár a dormír","Tengo que irme a dormir",[]],
+["Jo vull escriure un llibre","yo vull eskríure un llíbre","Yo quiero escribir un libro",[]],
+["Llig açò a la nit","llich asò a la nit","Lee esto por la noche",[]],
+["Ell treballa al laboratori","ell trebálla al laboratòri","Él trabaja en el laboratorio",[]]],
+"g":["Tengo que","La obligación se dice con haver de: he de, tengo que; has de, tienes que; hem de, tenemos que. Tindre que se oye mucho, pero es calco del español.",[0,1]]},
+
+{"n":"Poder, querer, ir",
+"w":[
+["poder","podér","poder","",""],
+["voler","volér","querer","",""],
+["haver de","avér de","tener que/deber","",""],
+["anar","anár","ir","",""],
+["vindre","víndre","venir","","También venir."],
+["eixir","eishír","salir","",""]],
+"p":[
+["Vull anar al Japó","vull anár al dyapó","Quiero ir a Japón",[]],
+["He de fer açò","e de fer asò","Tengo que hacer esto",[]],
+["Puc ajudar-te?","puk adyudár-te","¿Puedo ayudarte?",[]],
+["No has de venir demà","no as de venír demá","No tienes que venir mañana",["Demà no has de venir"]],
+["Quan isques tanca la porta, per favor","kuan ískes tánka la pòrta per favór","Cuando salgas cierra la puerta, por favor",["Per favor, tanca la porta quan isques"]]],
+"g":["Vull, puc, vaig","Son irregulares, como en español: vull, vols, vol, quiero, quieres, quiere; puc, pots, pot, puedo, puedes, puede; vaig, vas, va, voy, vas, va. Vaig a casa es voy a casa: sin infinitivo detrás, vaig es presente.",[0,2]]},
+
+{"n":"Lo que ha pasado",
+"w":[
+["fet","fet","hecho","",""],
+["vist","vist","visto","",""],
+["menjat","mendyát","comido","",""],
+["anat","anát","ido","",""],
+["vingut","vingút","venido","",""],
+["comprat","komprát","comprado","",""]],
+"p":[
+["Ja he menjat prou","dya e mendyát pròu","Ya he comido bastante",[]],
+["L'he vist un milió de vegades","l'e vist un milió de vegádes","Lo he visto un millón de veces",[]],
+["Ha anat molt lluny","a anát molt lluñ","Ha ido muy lejos",[]],
+["Has desdejunat hui?","as desdedyunát ui","¿Has desayunado hoy?",["Hui has desdejunat"]]],
+"g":["He menjat y vaig menjar","Para lo de hoy se usa haver: he menjat, he comido. Para lo de ayer, vaig menjar, comí. Es el mismo reparto que en buena parte de España.",[0,3]]},
+
+{"n":"Encontrar el camino",
+"w":[
+["esquerra","eskèrra","izquierda","",""],
+["dreta","dréta","derecha","",""],
+["lluny","lluñ","lejos","",""],
+["prop","pròp","cerca","",""],
+["estació","estasió","estación","",""],
+["església","esglézia","iglesia","",""]],
+"p":[
+["Gireu a l'esquerra al semàfor","dyiréu a l'eskèrra al semáfor","Girad a la izquierda en el semáforo",["Al semàfor gireu a l'esquerra"]],
+["Només vull estar prop de tu","només vull estár pròp de tu","Solo quiero estar cerca de ti",[]],
+["Sudàfrica és lluny","sudáfrika es lluñ","Sudáfrica está lejos",[]]],
+"g":["L' y d'","Delante de vocal, el artículo y de pierden la suya: l'esquerra, la izquierda; l'home, el hombre; d'aigua, de agua. En plural no: els homes, les esquerres.",[0]]},
+
+{"n":"En la mesa",
+"w":[
+["sal","sal","sal","",""],
+["sucre","súkre","azúcar","",""],
+["oli","òli","aceite","",""],
+["poma","póma","manzana","",""],
+["creïlla","kreílla","patata","","En otras zonas, patata."],
+["ganivet","ganivét","cuchillo","",""]],
+"p":[
+["Vols sucre?","vòls súkre","¿Quieres azúcar?",[]],
+["Bec el te sense sucre","bek el te sénse súkre","Bebo el té sin azúcar",[]],
+["A la taula hi ha una poma","a la táula i a úna póma","En la mesa hay una manzana",["Hi ha una poma a la taula"]],
+["Quan vages al mercat enrecorda't de comprar creïlles","kuan vádyes al merkát enrekòrda't de komprár kreílles","Cuando vayas al mercado acuérdate de comprar patatas",[]]],
+"g":["La diéresis","Los dos puntos avisan de que las vocales van en sílabas distintas: creïlla, kre-í-lla. La palabra viene de criadilla, por el parecido con la trufa.",[3]]},
+
+{"n":"El cuerpo",
+"w":[
+["cap","kap","cabeza","","También es jefe y ningún."],
+["ull","ull","ojo","",""],
+["boca","bóka","boca","",""],
+["mà","ma","mano","","Manos: mans."],
+["cama","káma","pierna","",""],
+["peu","pèu","pie","",""]],
+"p":[
+["Tanca els ulls i dorm-te","tánka els ulls i dòrm-te","Cierra los ojos y duérmete",[]],
+["Li estrenyé la mà al seu amic","li estreñé la ma al seu amík","Le estrechó la mano a su amigo",[]],
+["La llet em provoca mal de panxa","la llet em provòka mal de páncha","La leche me da dolor de barriga",[]]],
+"g":["Falsos amigos","La cama es la pierna, y nuestra cama es el llit. Y mal de panxa, mal de cap o mal de queixal son dolor de barriga, de cabeza y de muelas.",[2]]},
+
+{"n":"Las estaciones y el cielo",
+"w":[
+["primavera","primavéra","primavera","",""],
+["estiu","estíu","verano","",""],
+["tardor","tardór","otoño","",""],
+["hivern","ivèrn","invierno","",""],
+["lluna","llúna","luna","",""],
+["estrela","estrèla","estrella","","También estrella."]],
+"p":[
+["Allà fa fred, fins i tot a l'estiu","allá fa fret fins i tot a l'estíu","Allí hace frío, incluso en verano",[]],
+["Dorm com un ós a l'hivern","dòrm kom un os a l'ivèrn","Duerme como un oso en invierno",[]],
+["Les vacances d'estiu arribaran aviat","les vakánses d'estíu arribarán aviát","Las vacaciones de verano llegarán pronto",["Aviat arribaran les vacances d'estiu"]],
+["Som pols d'estrelles","som pols d'estrélles","Somos polvo de estrellas",[]]]}]}

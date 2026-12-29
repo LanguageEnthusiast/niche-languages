@@ -1,0 +1,629 @@
+{"niveles":[
+["A0","Primeros pasos","Presentarse, la familia, la casa, comer y beber, contar, los días y la salud.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]],
+["A1","De Salónica al mundo","Comprar, leer, la ciudad, el amor, los cantos tradicionales y la vida.",[16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Shalom",
+"w":[
+["shalom","shalóm","hola","","Es hebreo: paz."],
+["mersi","mérsi","gracias","","Del francés."],
+["si","si","sí","",""],
+["no","no","no","",""],
+["bienvenidos","bienbenídos","bienvenidos","",""],
+["ayde","áyde","venga","","Del turco."]],
+"f":[
+],
+"p":[
+["Shalom!","shalóm","¡Hola!",[]],
+["Mersi!","mérsi","¡Gracias!",[]],
+["Bienvenidos!","bienbenídos","¡Bienvenidos!",[]],
+["Ayde!","áyde","¡Venga!",[]]],
+"g":["La lengua que se llevaron en 1492","Cuando los Reyes Católicos expulsaron a los judíos, muchos se fueron al Imperio otomano y al norte de África, y siguieron hablando su castellano durante cinco siglos. Lo llaman judeoespañol, ladino, djudezmo o spanyolit. En esta lección ya hay hebreo, francés y turco: así es la lengua.",[]]},
+
+{"n":"Komo te yamas?",
+"w":[
+["komo","kómo","cómo/como","",""],
+["te yamas","te yámas","te llamas","",""],
+["me yamo","me yámo","me llamo","",""],
+["vos yamash","bos yamásh","os llamáis/se llama usted","",""],
+["ken","ken","quién","",""],
+["so","so","soy","",""]],
+"f":[
+["yo","yo","yo","",""],
+["Tom","tom","Tom","",""]],
+"p":[
+["Komo te yamas?","kómo te yámas","¿Cómo te llamas?",[]],
+["Komo vos yamash?","kómo bos yamásh","¿Cómo se llama usted?",[]],
+["Me yamo Tom.","me yámo tom","Me llamo Tom.",[]],
+["Ken so yo?","ken so yo","¿Quién soy yo?",[]]],
+"g":["Se escribe como suena","Hoy se escribe con letras latinas y muy sencillo: k para el sonido de casa y queso, sh como en inglés, dj como la y fuerte de «yo», y la j como la francesa. Antes se escribía en letras hebreas.",[0,1]]},
+
+{"n":"Avlar",
+"w":[
+["avlo","áblo","hablo","",""],
+["avlas","áblas","hablas","",""],
+["avlash","ablásh","habláis/habla usted","",""],
+["djudeo-espanyol","dyudéo españól","judeoespañol","",""],
+["inglez","inglés","inglés","",""],
+["entiendo","entiéndo","entiendo","",""]],
+"f":[
+["muy","muy","muy","",""],
+["avagar","abagár","despacio","",""]],
+"p":[
+["Vos avlash djudeo-espanyol?","bos ablásh dyudéo españól","¿Habla usted judeoespañol?",[]],
+["Entiendo, mersi.","entiéndo mérsi","Entiendo, gracias.",[]],
+["No entiendo.","no entiéndo","No entiendo.",[]],
+["Avlas muy avagar.","áblas muy abagár","Hablas muy despacio.",[]]],
+"g":["Vos es usted","En judeoespañol no existe «usted». A una persona de respeto se le dice vos, como en tiempos de Cervantes, y el verbo acaba en -sh: vos avlash. La misma forma sirve para «vosotros».",[0,3]]},
+
+{"n":"De onde sos?",
+"w":[
+["onde","ónde","dónde","",""],
+["sos","sos","eres","",""],
+["sosh","sosh","sois/es usted","",""],
+["es","es","es","",""],
+["moro","móro","vivo (en un sitio)","",""],
+["de","de","de","",""]],
+"f":[
+["en","en","en","",""],
+["Estambol","estamból","Estambul","",""],
+["Gresia","grésia","Grecia","",""],
+["ermoza","ermósa","hermosa","",""]],
+"p":[
+["De onde sos?","de ónde sos","¿De dónde eres?",[]],
+["De onde sosh?","de ónde sosh","¿De dónde es usted?",[]],
+["Moro en Estambol.","móro en estamból","Vivo en Estambul.",[]],
+["Gresia es ermoza.","grésia es ermósa","Grecia es hermosa.",[]]],
+"g":["So, sos, sosh","En 1492 en Castilla aún se decía so, do, vo y estó, sin la y. Aquí se quedó así. Estambul, Esmirna y sobre todo Salónica fueron las grandes ciudades sefardíes.",[0,1,2]]},
+
+{"n":"La famiya",
+"w":[
+["padre","pádre","padre","",""],
+["madre","mádre","madre","",""],
+["ermano","ermáno","hermano","",""],
+["ermana","ermána","hermana","",""],
+["ijo","ízho","hijo","",""],
+["ija","ízha","hija","",""]],
+"f":[
+["mi","mi","mi","",""],
+["esta","está","está/esta","",""],
+["aki","akí","aquí","",""],
+["muestra","muéstra","nuestra","",""]],
+"p":[
+["Mi padre esta aki.","mi pádre está akí","Mi padre está aquí.",[]],
+["Onde esta mi ijo?","ónde está mi ízho","¿Dónde está mi hijo?",[]],
+["Onde esta muestra ija?","ónde está muéstra ízha","¿Dónde está nuestra hija?",[]]],
+"g":["La j de ija","La j de ijo y mujer suena como la j francesa, el sonido que tenía el castellano antes de que apareciera nuestra jota. Y nuestro se dice muestro, con m, como mozotros.",[1,2]]},
+
+{"n":"La nona",
+"w":[
+["nona","nóna","abuela","","Del italiano."],
+["mishpaha","mishpajá","familia","","Del hebreo."],
+["kriaturas","kriatúras","niños","",""],
+["primo","prímo","primo","",""],
+["ombre","ómbre","hombre","",""],
+["mujer","muzhér","mujer","",""]],
+"f":[
+["tiene","tiéne","tiene","",""],
+["eya","éya","ella","",""],
+["la","la","la","",""],
+["una","úna","una","",""],
+["alta","álta","alta","",""]],
+"p":[
+["Eya tiene kriaturas.","éya tiéne kriatúras","Ella tiene niños.",[]],
+["Es mi primo.","es mi prímo","Es mi primo.",[]],
+["La mishpaha es la mishpaha.","la mishpajá es la mishpajá","La familia es la familia.",[]],
+["Sos una mujer alta.","sos úna muzhér álta","Eres una mujer alta.",[]]],
+"g":["Palabras de todas partes","El castellano antiguo es la base, pero cada puerto dejó algo: nona es italiana, mishpaha es hebrea. La h del hebreo se dice como nuestra j suave.",[2,3]]},
+
+{"n":"En kaza",
+"w":[
+["kaza","kása","casa","",""],
+["puerta","puérta","puerta","",""],
+["meza","mésa","mesa","",""],
+["yave","yábe","llave","",""],
+["avre","ábre","abre","",""],
+["kamareta","kamaréta","habitación","",""]],
+"f":[
+["trae","tráe","trae","",""],
+["alimpia","alímpia","limpia (tú)","",""],
+["limpia","límpia","limpia (sin suciedad)","",""]],
+"p":[
+["Avre la puerta!","ábre la puérta","¡Abre la puerta!",[]],
+["Trae la yave.","tráe la yábe","Trae la llave.",[]],
+["Alimpia la kamareta.","alímpia la kamaréta","Limpia la habitación.",[]],
+["Esta meza esta limpia.","está mésa está límpia","Esta mesa está limpia.",[]]],
+"g":["La s que zumba","En kaza y meza la z es una s sonora, con zumbido, como en francés o en catalán. El castellano la tenía en 1492 y la perdió cien años después. Se cuenta que algunas familias guardaron la llave de su casa de Toledo.",[0,1]]},
+
+{"n":"A la meza",
+"w":[
+["pan","pan","pan","",""],
+["agua","água","agua","",""],
+["leche","léche","leche","",""],
+["karne","kárne","carne","",""],
+["kezo","késo","queso","",""],
+["guevo","guébo","huevo","",""]],
+"f":[
+["kero","kéro","quiero","",""],
+["bever","bebér","beber","",""],
+["tenemos","tenémos","tenemos","",""],
+["muncha","múncha","mucha","",""],
+["puedo","puédo","puedo","",""],
+["komer","komér","comer","",""]],
+"p":[
+["Kero bever agua.","kéro bebér água","Quiero beber agua.",[]],
+["Tenemos muncha agua.","tenémos múncha água","Tenemos mucha agua.",[]],
+["No puedo komer kezo.","no puédo komér késo","No puedo comer queso.",[]]],
+"g":["Muncho y guevo","Muncho, guevo y ansina no son errores: así hablaba mucha gente en el siglo XV, y así se oye todavía en pueblos de España y de América. En la cocina sefardí mandan las borekas, las empanadas de queso o berenjena.",[0,1]]},
+
+{"n":"Un kave",
+"w":[
+["kave","kabé","café","","Del turco."],
+["chay","chay","té","","Del turco."],
+["findjan","findján","taza","","Del turco."],
+["vino","bíno","vino","",""],
+["bira","bíra","cerveza","",""],
+["yeno","yéno","lleno","",""]],
+"f":[
+["el","el","el/él","",""],
+["otra","ótra","otra","",""],
+["te rogo","te rógo","por favor (te ruego)","",""],
+["me plaze","me pláse","me gusta","",""],
+["este","éste","este","",""]],
+"p":[
+["Trae chay.","tráe chay","Trae té.",[]],
+["El findjan esta yeno.","el findján está yéno","La taza está llena.",[]],
+["Otra bira, te rogo.","ótra bíra te rógo","Otra cerveza, por favor.",[]],
+["Me plaze este findjan.","me pláse éste findján","Me gusta esta taza.",[]]],
+"g":["El turco de la cocina","Lo del café vino del turco, porque el café lo conocieron allí. Me plaze, me place, es la manera normal de decir me gusta.",[1,3]]},
+
+{"n":"Las frutas",
+"w":[
+["mansana","mansána","manzana","",""],
+["portokal","portokál","naranja","","Del turco."],
+["tomates","tomátes","tomates","",""],
+["kolorada","koloráda","roja","",""],
+["amariya","amaríya","amarilla","",""],
+["mavi","mabí","azul","","Del turco."]],
+"f":[
+["keres","kéres","quieres","",""],
+["un","un","un","",""],
+["komi","komí","comí","",""],
+["i","i","y","",""],
+["mar","mar","mar","",""],
+["era","éra","era","",""]],
+"p":[
+["Keres un portokal?","kéres un portokál","¿Quieres una naranja?",[]],
+["Komi una mansana.","komí úna mansána","Comí una manzana.",[]],
+["La mansana es kolorada i amariya.","la mansána es koloráda i amaríya","La manzana es roja y amarilla.",[]],
+["La mar era mavi.","la mar éra mabí","La mar era azul.",[]]],
+"g":["Portugal en turco","La naranja dulce la trajeron los portugueses, y en turco, griego y árabe se llama como ellos: portakal, portokali. En judeoespañol es masculina: un portokal.",[0,2]]},
+
+{"n":"Los animales",
+"w":[
+["perro","pérro","perro","",""],
+["gato","gáto","gato","",""],
+["kavayo","kabáyo","caballo","",""],
+["pasharo","pasháro","pájaro","",""],
+["blanko","blánko","blanco","",""],
+["preto","préto","negro","",""]],
+"f":[
+["tengo","téngo","tengo","",""],
+["chiko","chíko","pequeño","",""],
+["los","los","los","",""],
+["pasharos","pasháros","pájaros","",""],
+["bolan","bólan","vuelan","",""]],
+"p":[
+["Tengo un perro preto.","téngo un pérro préto","Tengo un perro negro.",[]],
+["Este kavayo no es blanko.","éste kabáyo no es blánko","Este caballo no es blanco.",[]],
+["No, el gato no es chiko.","no el gáto no es chíko","No, el gato no es pequeño.",[]],
+["Los pasharos bolan.","los pasháros bólan","Los pájaros vuelan.",[]]],
+"g":["Pasharo con sh","El castellano antiguo escribía páxaro y dixo, y la x sonaba sh. Aquí sigue igual: pasharo, disho, kashon. Preto, negro, es como en portugués.",[0,3]]},
+
+{"n":"Uno, dos, tres",
+"w":[
+["uno","úno","uno","",""],
+["dos","dos","dos","",""],
+["tres","tres","tres","",""],
+["kuatro","kuátro","cuatro","",""],
+["sinko","sínko","cinco","",""],
+["sesh","sesh","seis","",""]],
+"f":[
+["gatos","gátos","gatos","",""],
+["reyina","reyína","reina","",""],
+["teniya","tenía","tenía","",""],
+["ijas","ízhas","hijas","",""]],
+"p":[
+["Trae dos.","tráe dos","Trae dos.",[]],
+["Tengo dos gatos.","téngo dos gátos","Tengo dos gatos.",[]],
+["La reyina teniya tres ijas.","la reyína tenía tres ízhas","La reina tenía tres hijas.",[]]],
+"g":["Sesh y siete","Seis es sesh; luego vienen siete, ocho, mueve y diez. La tercera frase es el principio de un cuento: los sefardíes guardaron romances y cuentos que en España se habían olvidado.",[1,2]]},
+
+{"n":"Los diyas",
+"w":[
+["oy","oy","hoy","",""],
+["ayer","ayér","ayer","",""],
+["amanyana","amañána","mañana","",""],
+["alhad","aljád","domingo","","Del árabe."],
+["djueves","dyuébes","jueves","",""],
+["shabat","shabát","sábado","","Del hebreo."]],
+"f":[
+["fue","fue","fue","",""],
+["lavoro","labóro","trabajo (yo)","",""],
+["kada","káda","cada","",""],
+["diya","día","día","",""],
+["salvo","sálbo","menos","",""],
+["yamame","yamáme","llámame","",""]],
+"p":[
+["Oy es djueves.","oy es dyuébes","Hoy es jueves.",[]],
+["Ayer fue alhad.","ayér fue aljád","Ayer fue domingo.",[]],
+["Yamame amanyana.","yamáme amañána","Llámame mañana.",[]],
+["Lavoro kada diya, salvo el shabat.","labóro káda día sálbo el shabát","Trabajo cada día, menos el sábado.",[]]],
+"g":["El domingo no es del Señor","Dominicus quiere decir «del Señor» para los cristianos, así que los judíos de España decían alhad, la palabra árabe para el primer día. El sábado es shabat, y no se trabaja.",[1,3]]},
+
+{"n":"Kuando?",
+"w":[
+["kuando","kuándo","cuándo/cuando","",""],
+["agora","agóra","ahora","",""],
+["siempre","siémpre","siempre","",""],
+["nunka","núnka","nunca","",""],
+["ya","ya","ya","",""],
+["ainda","aínda","aún","",""]],
+"f":[
+["estamos","estámos","estamos","",""],
+["estas","estás","estás","",""],
+["livre","líbre","libre","",""],
+["kantas","kántas","cantas","",""]],
+"p":[
+["Kuando? Nunka.","kuándo núnka","¿Cuándo? Nunca.",[]],
+["Ainda estamos aki.","aínda estámos akí","Aún estamos aquí.",[]],
+["Estas livre agora?","estás líbre agóra","¿Estás libre ahora?",[]],
+["Siempre kantas.","siémpre kántas","Siempre cantas.",[]]],
+"g":["Ainda, como en portugués","Muchos judíos castellanos pasaron por Portugal antes de seguir viaje, y otros eran portugueses: de ahí ainda y preto. Agora es la forma vieja de ahora.",[1,2]]},
+
+{"n":"El puerpo",
+"w":[
+["kavesa","kabésa","cabeza","",""],
+["ojos","ózhos","ojos","",""],
+["boka","bóka","boca","",""],
+["mano","máno","mano","",""],
+["tripa","trípa","barriga","",""],
+["korason","korasón","corazón","",""]],
+"f":[
+["me erguele","me erguéle","me duele","",""],
+["buen","buen","buen","",""],
+["serada","seráda","cerrada","",""],
+["entra","éntra","entra","",""],
+["moshka","móshka","mosca","",""]],
+"p":[
+["Me erguele la kavesa.","me erguéle la kabésa","Me duele la cabeza.",[]],
+["Me erguele la tripa.","me erguéle la trípa","Me duele la barriga.",[]],
+["El tiene buen korason.","el tiéne buen korasón","Él tiene buen corazón.",[]],
+["En boka serada no entra moshka.","en bóka seráda no éntra móshka","En boca cerrada no entra mosca.",[]]],
+"g":["Doler y oler","Lo que duele, erguele: la palabra cambió de forma por el camino. Cuerpo se dice kuerpo o puerpo. El refrán es el mismo que en España, y allí lo siguen diciendo.",[0,3]]},
+
+{"n":"Hazino",
+"w":[
+["hazino","jasíno","enfermo","","Del árabe."],
+["hazina","jasína","enferma","",""],
+["ospital","ospitál","hospital","",""],
+["frio","frio","frío","",""],
+["fambre","fámbre","hambre","",""],
+["sano","sáno","sano","",""]],
+"f":[
+["esto","ésto","estoy/esto","",""],
+["tienes","tiénes","tienes","",""],
+["aze","áse","hace","",""],
+["refua shelema","refuá shelemá","que te mejores","",""]],
+"p":[
+["Esto hazino.","ésto jasíno","Estoy enfermo.",[]],
+["Tienes frio?","tiénes frio","¿Tienes frío?",[]],
+["Aze frio.","áse frio","Hace frío.",[]],
+["No tenemos fambre.","no tenémos fámbre","No tenemos hambre.",[]],
+["Refua shelema!","refuá shelemá","¡Que te mejores!",[]]],
+"g":["La f de fambre","Fambre, favlar, fijo: en algunas ciudades, como Salónica, se guardó la f del latín, y en otras se perdió. Refua shelema es hebreo, «curación completa», y se le dice a un enfermo.",[0,4]]},
+
+{"n":"Las paras",
+"w":[
+["paras","páras","dinero","","Del turco."],
+["merkar","merkár","comprar","",""],
+["karas","káras","caras","",""],
+["kuanto","kuánto","cuánto","",""],
+["araba","arába","coche","","Del turco."],
+["emportante","emportánte","importante","",""]],
+"f":[
+["las","las","las","",""],
+["son","son","son","",""],
+["todo","tódo","todo","",""],
+["mansanas","mansánas","manzanas","",""],
+["arabas","arábas","coches","",""]],
+"p":[
+["Kero merkar mansanas.","kéro merkár mansánas","Quiero comprar manzanas.",[]],
+["Las arabas son karas.","las arábas son káras","Los coches son caros.",[]],
+["Las paras no son todo.","las páras no son tódo","El dinero no es todo.",[]],
+["La agua es emportante.","la água es emportánte","El agua es importante.",[]]],
+"g":["La agua","Se dice la agua, sin cambiar el artículo. Para es una moneda turca, y paras, en plural, el dinero. Araba era el carro, y luego el coche.",[1,2,3]]},
+
+{"n":"Los livros",
+"w":[
+["livro","líbro","libro","",""],
+["kalem","kalém","lápiz","","Del turco."],
+["meldar","meldár","leer","",""],
+["eskola","eskóla","escuela","",""],
+["palavras","palábras","palabras","",""],
+["lingua","língua","lengua","",""]],
+"f":[
+["akeyo","akéyo","aquello","",""],
+["tu","tu","tu","",""],
+["tuyo","túyo","tuyo","",""],
+["emportantes","emportántes","importantes","",""],
+["fransez","fransés","francés","",""]],
+"p":[
+["Akeyo es tu livro.","akéyo es tu líbro","Aquello es tu libro.",[]],
+["Este kalem es tuyo?","éste kalém es túyo","¿Este lápiz es tuyo?",[]],
+["Me plaze meldar.","me pláse meldár","Me gusta leer.",[]],
+["Las palavras son emportantes.","las palábras son emportántes","Las palabras son importantes.",[]],
+["Fransez es una lingua ermoza.","fransés es úna língua ermósa","El francés es una lengua hermosa.",[]]],
+"g":["Meldar, no leer","Meldar viene del griego y ya la usaban los judíos de España para leer los libros sagrados. Desde 1860 unas escuelas francesas, las de la Alianza, enseñaron a miles de niños sefardíes: por eso hay tanto francés.",[2,4]]},
+
+{"n":"Ambezarse",
+"w":[
+["ambezarme","ambesárme","aprender (yo)","",""],
+["ebreo","ebréo","hebreo","",""],
+["difisil","difísil","difícil","",""],
+["kolay","koláy","fácil","","Del turco."],
+["muzika","músika","música","",""],
+["tardjuman","tardyumán","traductor","","Del turco."]],
+"f":[
+["ambezando","ambesándo","aprendiendo","",""],
+["muevas","muébas","nuevas","",""],
+["kozas","kósas","cosas","",""],
+["nadar","nadár","nadar","",""]],
+"p":[
+["Me esto ambezando el djudeo-espanyol.","me ésto ambesándo el dyudéo españól","Estoy aprendiendo el judeoespañol.",[]],
+["El ebreo es una lingua difisil.","el ebréo es úna língua difísil","El hebreo es una lengua difícil.",[]],
+["Me plaze ambezarme muevas kozas.","me pláse ambesárme muébas kósas","Me gusta aprender cosas nuevas.",[]],
+["Nadar es kolay.","nadár es koláy","Nadar es fácil.",[]]],
+"g":["Trujamán","Ambezar es el «avezar» castellano, acostumbrar. Tardjuman es la misma palabra que trujamán, el intérprete de los romances, y que el dragomán de los viajeros.",[0,2]]},
+
+{"n":"La djente",
+"w":[
+["amigos","amígos","amigos","",""],
+["vezinos","besínos","vecinos","",""],
+["muchacha","muchácha","chica","",""],
+["djente","dyénte","gente","",""],
+["mozotros","mosótros","nosotros","",""],
+["pas","pas","paz","",""]],
+"f":[
+["somos","sómos","somos","",""],
+["viejos","biézhos","viejos","",""],
+["eramos","erámos","éramos","",""],
+["kere","kére","quiere","",""]],
+"p":[
+["Somos viejos amigos.","sómos biézhos amígos","Somos viejos amigos.",[]],
+["Eramos vezinos.","erámos besínos","Éramos vecinos.",[]],
+["La djente kere pas.","la dyénte kére pas","La gente quiere paz.",[]]],
+"g":["Una ciudad que hablaba ladino","En Salónica los sefardíes eran casi la mitad de la ciudad, y el puerto cerraba los sábados. En 1943 los nazis deportaron a Auschwitz a unos 45.000, casi todos. Con ellos se fue la mayor parte de los hablantes.",[2]]},
+
+{"n":"Kantar",
+"w":[
+["kantar","kantár","cantar","",""],
+["baylo","báylo","bailo","",""],
+["djugar","dyugár","jugar","",""],
+["fiesta","fiésta","fiesta","",""],
+["kante","kánte","canción","",""],
+["alegre","alégre","alegre","",""]],
+"f":[
+["ven","ben","ven","",""],
+["a","a","a","",""],
+["kon","kon","con","",""],
+["kantan","kántan","cantan","",""]],
+"p":[
+["No baylo.","no báylo","No bailo.",[]],
+["Me plaze djugar.","me pláse dyugár","Me gusta jugar.",[]],
+["Ven a kantar kon mi.","ben a kantár kon mi","Ven a cantar conmigo.",[]],
+["Los pasharos kantan.","los pasháros kántan","Los pájaros cantan.",[]]],
+"g":["Las que guardaron los romances","Las canciones pasaban de madres a hijas: nanas, romances de reyes, cantos de boda. En los años 1900 los recogieron en Marruecos y los Balcanes, y había versos que en España ya nadie sabía.",[2]]},
+
+{"n":"La sivdad",
+"w":[
+["sivdad","sibdád","ciudad","",""],
+["kaleja","kalézha","calle","",""],
+["kal","kal","sinagoga","",""],
+["otel","otél","hotel","",""],
+["banka","bánka","banco","",""],
+["plasa","plása","plaza","",""]],
+"f":[
+["ir","ir","ir","",""],
+["al","al","al","",""],
+["ayi","ayí","allí","",""],
+["bivir","bibír","vivir","",""],
+["estrecha","estrécha","estrecha","",""]],
+"p":[
+["Kero ir al otel.","kéro ir al otél","Quiero ir al hotel.",[]],
+["El kal esta ayi.","el kal está ayí","La sinagoga está allí.",[]],
+["Kero bivir en la sivdad.","kéro bibír en la sibdád","Quiero vivir en la ciudad.",[]],
+["La kaleja es muy estrecha.","la kalézha es muy estrécha","La calle es muy estrecha.",[]]],
+"g":["Una sinagoga por ciudad","Kal viene del hebreo kahal, comunidad. En Salónica cada kal llevaba el nombre de donde venían: Kastilya, Aragon, Katalan, Toledo. Sivdad guarda la v de civitatem, que en ciudad se hizo u.",[1,3]]},
+
+{"n":"El kamino",
+"w":[
+["derecha","derécha","derecha","",""],
+["siedra","siédra","izquierda","",""],
+["abolta","abólta","gira","",""],
+["kamina","kamína","camina","",""],
+["kampo","kámpo","campo","",""],
+["montanyas","montáñas","montañas","",""]],
+"f":[
+["lentamente","lentaménte","lentamente","",""],
+["bivimos","bibímos","vivimos","",""]],
+"p":[
+["Abolta a la derecha.","abólta a la derécha","Gira a la derecha.",[]],
+["Kamina lentamente.","kamína lentaménte","Camina lentamente.",[]],
+["Bivimos en las montanyas.","bibímos en las montáñas","Vivimos en las montañas.",[]]],
+"g":["Siedra, no izquierda","Izquierda es una palabra de origen vasco. En judeoespañol se dice siedra, hermana de nuestra siniestra. Caminar es sencillamente andar: aún se usa así en América.",[0]]},
+
+{"n":"El syelo",
+"w":[
+["syelo","syélo","cielo","",""],
+["luna","lúna","luna","",""],
+["estreya","estréya","estrella","",""],
+["sol","sol","sol","",""],
+["luz","lus","luz","",""],
+["arvol","árbol","árbol","",""]],
+"f":[
+["planta","plánta","planta","",""],
+["ay","ay","hay","",""],
+["izlas","íslas","islas","",""],
+["disho","dísho","dijo","",""],
+["sea","séa","sea","",""],
+["Dio","dio","Dios","",""]],
+"p":[
+["La luna no es una estreya.","la lúna no es úna estréya","La luna no es una estrella.",[]],
+["Planta un arvol.","plánta un árbol","Planta un árbol.",[]],
+["Ay izlas en la mar.","ay íslas en la mar","Hay islas en la mar.",[]],
+["Disho el Dio, sea la luz!","dísho el dio séa la lus","¡Dijo Dios, sea la luz!",[]]],
+"g":["El Dio, sin s","Dios lleva una s que a los sefardíes les sonaba a plural, y Dios es uno solo: por eso dicen el Dio. La última frase es del principio de la Biblia.",[3]]},
+
+{"n":"El tiempo",
+"w":[
+["inyeva","iñéba","nieva","",""],
+["amanese","amanése","amanece","",""],
+["luvya","lúbya","lluvia","",""],
+["invierno","inbiérno","invierno","",""],
+["verano","beráno","verano","",""],
+["tiempo","tiémpo","tiempo","",""]],
+"f":[
+["inyevando","iñebándo","nevando","",""],
+["aziya","asía","hacía","",""]],
+"p":[
+["Inyeva.","iñéba","Nieva.",[]],
+["Esta inyevando.","está iñebándo","Está nevando.",[]],
+["Amanese.","amanése","Amanece.",[]],
+["Aziya frio?","asía frio","¿Hacía frío?",[]]],
+"g":["La y que aparece","Entre dos vocales se escribe una y que apenas suena: aziya, diya, teniya. En inyeva y luvya se ha colado de verdad: ny es nuestra ñ, «iñéva».",[1,3]]},
+
+{"n":"Muestro Dio",
+"w":[
+["rey","rey","rey","",""],
+["sinyor","siñór","señor","",""],
+["bendicho","bendícho","bendito","",""],
+["kerido","kerído","querido","",""],
+["salvador","salbadór","salvador","",""],
+["djuderia","dyudería","judería","",""]],
+"f":[
+["non","non","no (antiguo)","",""],
+["muestro","muéstro","nuestro","",""]],
+"p":[
+["Non komo muestro Dio.","non kómo muéstro dio","No (hay) como nuestro Dios.",[]],
+["Ken komo muestro rey.","ken kómo muéstro rey","Quién como nuestro rey.",[]],
+["Bendicho muestro sinyor.","bendícho muéstro siñór","Bendito nuestro señor.",[]],
+["Padre kerido, padre bendicho.","pádre kerído pádre bendícho","Padre querido, padre bendito.",[]]],
+"g":["El ladino de los rezos","Al traducir la Biblia y los rezos se seguía el hebreo palabra por palabra. A esa lengua, que nadie hablaba en la calle, algunos la llaman ladino en sentido estricto. Este canto se cierra cada shabat en la sinagoga.",[0,1,2]]},
+
+{"n":"El rey Nimrod",
+"w":[
+["saliya","salía","salía","",""],
+["mirava","mirába","miraba","",""],
+["estreyeriya","estreyería","cielo estrellado","",""],
+["vido","bído","vio","",""],
+["santa","sánta","santa","",""],
+["naser","nasér","nacer","",""]],
+"f":[
+["Nimrod","nimród","Nimrod","",""]],
+"p":[
+["Kuando el rey Nimrod al kampo saliya,","kuándo el rey nimród al kámpo salía","Cuando el rey Nimrod al campo salía,",[]],
+["mirava en el syelo i en la estreyeriya.","mirába en el syélo i en la estreyería","miraba en el cielo y en el cielo estrellado.",[]],
+["Vido una luz santa en la djuderia.","bído úna lus sánta en la dyudería","Vio una luz santa en la judería.",[]]],
+"g":["La más cantada","Cuenta el nacimiento de Abraham, padre de los judíos, como si fuera en una judería de España. La versión que se canta hoy es de Tánger, de hacia 1890. La tienes en «Poemas».",[0,1,2]]},
+
+{"n":"La vida",
+"w":[
+["vida","bída","vida","",""],
+["muerte","muérte","muerte","",""],
+["kurta","kúrta","corta","",""],
+["bivo","bíbo","vivo","",""],
+["verdad","berdád","verdad","",""],
+["mentira","mentíra","mentira","",""]],
+"f":[
+["ansi","ánsi","así","",""]],
+"p":[
+["La vida es kurta.","la bída es kúrta","La vida es corta.",[]],
+["La agua es vida.","la água es bída","El agua es vida.",[]],
+["La verdad ainda es emportante.","la berdád aínda es emportánte","La verdad aún es importante.",[]],
+["Ansi es la vida!","ánsi es la bída","¡Así es la vida!",[]]],
+"g":["Ansí","Ansí la escribía Santa Teresa. Muchas palabras que en España suenan a pueblo o a libro antiguo aquí son las de todos los días: agora, ansí, vido, mesmo.",[3]]},
+
+{"n":"El amor",
+"w":[
+["amor","amór","amor","",""],
+["bodas","bódas","bodas","",""],
+["namorados","namorádos","enamorados","",""],
+["kazate","kasáte","cásate","",""],
+["flor","flor","flor","",""],
+["bezaron","besáron","besaron","",""]],
+"f":[
+["se","se","se","",""],
+["merkando","merkándo","comprando","",""]],
+"p":[
+["El amor es amor.","el amór es amór","El amor es amor.",[]],
+["Los namorados se bezaron.","los namorádos se besáron","Los enamorados se besaron.",[]],
+["Kazate kon mi.","kasáte kon mi","Cásate conmigo.",[]],
+["Esto merkando una flor.","ésto merkándo úna flor","Estoy comprando una flor.",[]]],
+"g":["Kon mi","No hay conmigo ni contigo: se dice kon mi y kon ti. Las bodas duraban una semana, y había canciones para cada momento, desde el baño de la novia hasta la mesa.",[2,3]]},
+
+{"n":"El lavoro",
+"w":[
+["lavorar","laborár","trabajar","",""],
+["menester","menestér","necesidad","",""],
+["problem","problém","problema","",""],
+["avokato","abokáto","abogado","",""],
+["ayudo","ayúdo","ayuda","",""],
+["echo","écho","trabajo (asunto)","",""]],
+"f":[
+["todos","tódos","todos","",""],
+["tienen","tiénen","tienen","",""]],
+"p":[
+["Me plaze lavorar.","me pláse laborár","Me gusta trabajar.",[]],
+["Tengo menester de un tardjuman.","téngo menestér de un tardyumán","Tengo necesidad de un traductor.",[]],
+["Todos tienen menester de paras.","tódos tiénen menestér de páras","Todos tienen necesidad de dinero.",[]],
+["Es un problem?","es un problém","¿Es un problema?",[]]],
+"g":["Tener menester","Necesitar es tener menester de, como en los clásicos: «no he menester». Lavorar viene del italiano.",[1,2]]},
+
+{"n":"Mashala!",
+"w":[
+["mashala","mashalá","qué bien (ojalá dure)","","Del árabe, por el turco."],
+["mazaloza","masalósa","afortunada","","Del hebreo, con cola castellana."],
+["bohor","bojór","primogénito","","Del hebreo."],
+["haragan","jaragán","vago","",""],
+["bovo","bóbo","tonto","",""],
+["mazal","masál","suerte","","Del hebreo."]],
+"f":[
+],
+"p":[
+["Mashala!","mashalá","¡Qué bien!",[]],
+["Sos muy mazaloza.","sos muy masalósa","Eres muy afortunada.",[]],
+["Es el bohor.","es el bojór","Es el primogénito.",[]],
+["Sos muy haragan.","sos muy jaragán","Eres muy vago.",[]],
+["El rey es un bovo.","el rey es un bóbo","El rey es un tonto.",[]]],
+"g":["Hebreo con cola castellana","De mazal, suerte en hebreo, sale mazalozo, con el -oso castellano. Mashala se dice al ver un niño guapo o algo bueno, para que no le echen mal de ojo.",[1]]},
+
+{"n":"El mundo",
+"w":[
+["mundo","múndo","mundo","",""],
+["puevlo","puéblo","pueblo","",""],
+["paiz","país","país","",""],
+["Espanya","espáña","España","",""],
+["Selanik","selaník","Salónica","",""],
+["aya","áya","allá","",""]],
+"f":[
+["sufisiente","sufisiénte","suficiente","",""],
+["munchas","múnchas","muchas","",""],
+["linguas","línguas","lenguas","",""],
+["moramos","morámos","vivimos (en un sitio)","",""]],
+"p":[
+["El mundo es un puevlo.","el múndo es un puéblo","El mundo es un pueblo.",[]],
+["Una lingua nunka es sufisiente.","úna língua núnka es sufisiénte","Una lengua nunca es suficiente.",[]],
+["Ay munchas linguas en el mundo.","ay múnchas línguas en el múndo","Hay muchas lenguas en el mundo.",[]],
+["Onde moramos, aya esta muestro paiz.","ónde morámos áya está muéstro país","Donde vivimos, allá está nuestro país.",[]]],
+"g":["Has llegado al final","Hoy lo hablan sobre todo personas mayores, en Israel y en Turquía, y hay grupos en internet donde se escribe a diario. Desde 2015 una ley reconoció la nacionalidad española a los descendientes. Ya puedes leer los poemas.",[1,2,3]]}]}

@@ -1,0 +1,62 @@
+{"titulo":"Poemas",
+"texto":"Ocho siglos de poesía gallega, explicada palabra por palabra. Toca cada verso para ver qué dice.",
+
+"poemas":[
+{"a":"Martín Codax",
+"n":"Ondas do mar de Vigo",
+"d":"Siglo XIII",
+"c":"Una cantiga de amigo: la canta una muchacha que espera a su amado mirando el mar de Vigo. Es de las pocas cantigas que han llegado con su música. Está en gallego medieval, cuando gallego y portugués eran una sola lengua.",
+"v":[
+["Ondas do mar de Vigo,","óndas do mar de bígo","Olas del mar de Vigo,",[["ondas","óndas","olas"],["mar","mar","mar"]]],
+["se vistes meu amigo?","se bístes meu amígo","¿habéis visto a mi amigo?",[["vistes","bístes","visteis"],["amigo","amígo","amigo, amado"]]],
+["E ai Deus, se verrá cedo!","e ai deus se berrá cédo","¡Y ay Dios, si vendrá pronto!",[["Deus","deus","Dios"],["verrá","berrá","vendrá"],["cedo","cédo","pronto"]]],
+["Ondas do mar levado,","óndas do mar lebádo","Olas del mar alzado,",[["levado","lebádo","alzado, revuelto"]]],
+["se vistes meu amado?","se bístes meu amádo","¿habéis visto a mi amado?",[["amado","amádo","querido"]]],
+["E ai Deus, se verrá cedo!","e ai deus se berrá cédo","¡Y ay Dios, si vendrá pronto!",[]]],
+"q":[
+["¿A quién le pregunta?","A las olas","A su madre","A una gaviota"],
+["¿Qué quiere saber?","Si volverá pronto su amigo","Si hará buen tiempo","Dónde está Vigo"]]},
+
+{"a":"Rosalía de Castro",
+"n":"Adiós, ríos; adiós, fontes",
+"d":"Cantares gallegos, 1863",
+"c":"El adiós de un emigrante. El libro abrió el Rexurdimento, el renacer del gallego escrito, y por el día en que está fechado, el 17 de mayo, se celebra el Día das Letras Galegas. La ortografía está puesta en la actual.",
+"v":[
+["Adiós, ríos; adiós, fontes;","adiós ríos adiós fóntes","Adiós, ríos; adiós, fuentes;",[["ríos","ríos","ríos"],["fontes","fóntes","fuentes"]]],
+["adiós, regatos pequenos;","adiós regátos pequénos","adiós, arroyos pequeños;",[["regatos","regátos","arroyos"],["pequenos","pequénos","pequeños"]]],
+["adiós, vista dos meus ollos:","adiós bísta dos meus óllos","adiós, vista de mis ojos:",[["vista","bísta","vista"],["ollos","óllos","ojos"]]],
+["non sei cando nos veremos.","non sei cándo nos berémos","no sé cuándo nos veremos.",[["sei","sei","sé"],["veremos","berémos","veremos"]]],
+["Miña terra, miña terra,","míña térra míña térra","Tierra mía, tierra mía,",[["terra","térra","tierra"]]],
+["terra donde me eu criei,","térra dónde me eu criei","tierra donde me crie,",[["criei","criei","crié"]]],
+["hortiña que quero tanto,","ortíña que quéro tánto","huertecita que quiero tanto,",[["hortiña","ortíña","huertecita"],["quero","quéro","quiero"],["tanto","tánto","tanto"]]],
+["figueiriñas que prantei.","figueiríñas que prantéi","higueritas que planté.",[["figueiriñas","figueiríñas","higueritas"],["prantei","prantéi","planté"]]]],
+"q":[
+["¿Qué le pasa al que habla?","Se va de su tierra","Vuelve a su casa","Está enfermo"],
+["¿Qué plantó?","Higueras","Pinos","Viñas"],
+["¿Qué no sabe?","Cuándo volverá a verlos","Adónde va","Leer"]]},
+
+{"a":"Rosalía de Castro",
+"n":"Negra sombra",
+"d":"Follas novas, 1880",
+"c":"Una sombra que no la deja nunca y que nadie sabe del todo qué es. Con la música de Xoán Montes es una de las canciones más conocidas de Galicia. La ortografía está puesta en la actual.",
+"v":[
+["Cando penso que te fuches,","cándo pénso que te fúches","Cuando pienso que te fuiste,",[["cando","cándo","cuando"],["penso","pénso","pienso"],["fuches","fúches","fuiste"]]],
+["negra sombra que me asombras,","négra sómbra que me asómbras","negra sombra que me asombras,",[["sombra","sómbra","sombra"],["asombras","asómbras","asombras"]]],
+["ó pé dos meus cabezales","ó pé dos meus cabezáles","al pie de mis cabezales",[["pé","pé","pie"],["cabezales","cabezáles","almohadas"]]],
+["tornas facéndome mofa.","tórnas facéndome mófa","vuelves haciéndome burla.",[["tornas","tórnas","vuelves"],["facéndome","facéndome","haciéndome"],["mofa","mófa","burla"]]]],
+"q":[
+["¿Dónde aparece la sombra?","Junto a la cama","En el bosque","En el mar"],
+["¿Qué le hace?","Burlarse","Cantar","Llorar"]]},
+
+{"a":"Eduardo Pondal",
+"n":"Os pinos",
+"d":"1890",
+"c":"El principio del himno de Galicia. Los rumorosos son los pinos, que suenan con el viento de la costa, a la luz de la luna. Breogán es el rey de leyenda de los antiguos celtas gallegos.",
+"v":[
+["Que din os rumorosos","que din os rumorósos","¿Qué dicen los rumorosos",[["din","din","dicen"],["rumorosos","rumorósos","rumorosos, los pinos"]]],
+["na costa verdecente,","na cósta berdecénte","en la costa verdeante,",[["costa","cósta","costa"],["verdecente","berdecénte","que verdea"]]],
+["ao raio transparente","áo ráio transparénte","al rayo transparente",[["raio","ráio","rayo"],["transparente","transparénte","transparente"]]],
+["do prácido luar?","do prácido luar","de la plácida luz de la luna?",[["prácido","prácido","plácido"],["luar","luar","luz de la luna"]]]],
+"q":[
+["¿Quiénes son los rumorosos?","Los pinos","Los ríos","Los pájaros"],
+["¿Qué luz hay?","La de la luna","La del sol","La de un faro"]]}]}

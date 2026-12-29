@@ -1,0 +1,5 @@
+{"portada":{"svg":"portada.svg"},
+"tema":"tema.css",
+"equivalencia":{"titulo":"En runas","boton":"Runas","pregunta":"¿Cómo se escribe en runas?"},
+
+"sobrantes":{"palabras":["skip","úlfr","konungr","sverð","borg","gull","hestr"],"evitar":["ek","þú","hann","hon","vér","þér","þeir","þau","ok","en","at","á","í","ór","er","em","ert","var","váru","vel","eigi","ekki","nú","þá","þar","hér","hvat","hvar","sá","sú","þat","it","inn","minn","síns","sinn","mér","þér","sér","skal","vil","vill","má","mjǫk","æ","til","frá","með","við","um","of"]}}

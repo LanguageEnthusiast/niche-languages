@@ -1,0 +1,19 @@
+{"voz":"Todas se pueden escuchar, con voz sintética.",
+"portada":{"svg":"portada.svg"},
+"tema":"tema.css",
+
+"escritura":{"ignorar":"\u200c","puntuacion":"؟،","noUnen":"ادذرزژو","union":"\u200d"},
+"omitibles":["من"],
+"sobrantes":{"letras":"بپتثجچحخدرزسشمنکلی","evitar":["من","تو","او","ما","شما","تا"],"palabras":["بد","سیب","پدر","کوچک","کتاب","آب"]},
+
+"audio":[
+{"archivo":"voz.json","w":[0,84],"p":[0,52]},
+{"archivo":"voz2.json","w":[85,204],"p":[53,150]},
+{"archivo":"voz3.json","w":[205,316],"p":[151,240],"x":[0,2]},
+{"archivo":"voz4.json","w":[317,483],"p":[241,332]},
+{"archivo":"voz5.json","t":[0,50],"v":[0,27]},
+{"archivo":"voz6.json","w":[484,737],"p":[333,401]},
+{"archivo":"voz7.json","w":[738,910],"p":[402,444]},
+{"archivo":"voz8.json","c":[0,81]},
+{"archivo":"voz9.json","w":[911,1049],"p":[445,495],"t":[51,56]},
+{"archivo":"voz10.json","w":[1050,1114],"p":[496,534]}]}

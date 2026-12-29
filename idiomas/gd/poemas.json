@@ -1,0 +1,39 @@
+{"titulo":"Òrain",
+"texto":"Dos canciones de las Highlands, explicadas palabra por palabra. Toca cada verso para ver qué dice.",
+
+"poemas":[
+{"a":"Sìne NicFhionnlaigh",
+"n":"Fear a' bhàta",
+"d":"Hacia 1780",
+"c":"«El barquero». La compuso una muchacha de la isla de Lewis enamorada de un pescador. Dicen que al final se casaron. Na hóro eile no quiere decir nada: es para cantar.",
+"v":[
+["Fhir a' bhàta, na hóro eile,","ir a váahta na hóoro éle","Barquero, na hóro eile,",[["fhir","ir","hombre"],["bhàta","váahta","barco"]]],
+["mo shoraidh slàn leat 's gach àit' an tèid thu.","mo jóri slaan lejt s gaj aach an chéej u","mi adiós y salud contigo, vayas donde vayas.",[["shoraidh","jóri","despedida"],["slàn","slaan","sano"],["gach","gaj","cada"],["àit'","aach","lugar"]]],
+["'S tric mi sealltainn on chnoc as àirde","s triijk mi shéltiñ on jrojk as áarshche","Muchas veces miro desde la colina más alta",[["tric","triijk","a menudo"],["sealltainn","shéltiñ","mirar"],["chnoc","jrojk","colina"],["àirde","áarshche","más alta"]]],
+["dh'fheuch am faic mi fear a' bhàta.","yíaj am fájk mi fer a váahta","a ver si veo al barquero.",[["faic","fájk","veo"],["fear","fer","hombre"]]],
+["An tig thu 'n-diugh, no 'n tig thu màireach?","an chik u nyuu no n chik u máaraj","¿Vendrás hoy o vendrás mañana?",[["tig","chik","vendrás"],["'n-diugh","nyuu","hoy"],["màireach","máaraj","mañana"]]],
+["'S mur tig thu idir, gur truagh a tha mi.","s mur chik u íichir gur trúag a ja mi","Y si no vienes, qué desgraciada soy.",[["mur","mur","si no"],["truagh","trúag","desgraciada"]]],
+["Tha mo chridhe-sa briste brùite,","ja mo jríye-sa bríshtie brúushtie","Mi corazón está roto y magullado,",[["chridhe","","corazón"],["briste","bríshtie","roto"],["brùite","brúushtie","magullado"]]],
+["'s tric na deòir a' ruith om shùilean.","s triijk na chióor a ruij om húulan","a menudo las lágrimas corren de mis ojos.",[["deòir","chióor","lágrimas"],["ruith","ruij","correr"],["shùilean","húulan","ojos"]]]],
+"q":[
+["¿Desde dónde mira?","Desde una colina","Desde el barco","Desde la iglesia"],
+["¿A quién espera?","Al barquero","A su padre","A un soldado"],
+["¿Cómo está su corazón?","Roto","Contento","Frío"]]},
+
+{"a":"Tradicional",
+"n":"Griogal Cridhe",
+"d":"Hacia 1570",
+"c":"Una nana y un lamento a la vez. Mòr Chaimbeul se lo canta a su hijo: el padre, Griogal MacGregor, fue decapitado por orden de la propia familia de ella.",
+"v":[
+["'S ged tha mi gun ubhlan agam,","s guet ja mi gun úulan ákam","Y aunque yo no tenga manzanas,",[["ged","guet","aunque"],["gun","gun","sin"],["ubhlan","úulan","manzanas"]]],
+["'s ubhlan uil' aig càch,","s úulan ul ek caaj","y los demás las tengan todas,",[["uil'","ul","todas"],["càch","caaj","los demás"]]],
+["'s ann tha m' ubhal cùbhraidh grinn,","s aun ja m úal cúuri griiñ","mi manzana es fragante y hermosa,",[["ubhal","úal","manzana"],["cùbhraidh","cúuri","fragante"],["grinn","griiñ","hermosa"]]],
+["'s cùl a chinn ri làr.","s cuul a jiiñ ri laar","y su cabeza está contra el suelo.",[["cùl a chinn","cuul a jiiñ","la nuca"],["làr","laar","suelo"]]],
+["Nuair a bhios mnathan òg' a' bhaile","núer a vis mráhan ook a vále","Cuando las mujeres jóvenes del pueblo",[["nuair","núer","cuando"],["mnathan","mráhan","mujeres"],["bhaile","vále","pueblo"]]],
+["nochd nan cadal sèimh,","nojk nan cádal sheev","duerman esta noche su sueño tranquilo,",[["nochd","nojk","esta noche"],["cadal","cádal","sueño"],["sèimh","sheev","tranquilo"]]],
+["'s ann bhios mis' air bruaich do lice","s aun vis mish er brúej do líjke","yo estaré al borde de tu losa",[["bruaich","brúej","borde"],["lice","líjke","losa"]]],
+["a' bualadh mo dhà làimh.","a búalag mo gaa laiv","golpeando mis dos manos.",[["bualadh","búalag","golpear"],["dhà","gaa","dos"],["làimh","laiv","manos"]]]],
+"q":[
+["¿Quién canta?","La viuda","El hijo","Un gaitero"],
+["¿Quién es «su manzana»?","Griogal, su marido","Su hijo","El pueblo"],
+["¿Dónde pasará la noche?","Junto a la tumba","En la cama","En el barco"]]}]}

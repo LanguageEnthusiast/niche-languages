@@ -1,0 +1,682 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself, family, food and drink, counting, the weather and health."],
+["With Saint Patrick","The city, the countryside, work, music and lots of proverbs."]],
+
+"lecciones":[
+{"w":[
+["hello","DEE-ah dit"],
+["goodbye/bye","slohn"],
+["thank you/thanks","goh rev mah ah-GAHT"],
+["please","leh doh hel"],
+["welcome","FOYL-tyeh"],
+["cheers/health","SLOYN-tyeh"]],
+"f":[
+["with you","lyaht"],
+["before you","roht"],
+["good night","EE-kheh wah"]],
+"p":[
+["Hello.","DEE-ah dit"],
+["Goodbye! (go safely)","slohn lyaht"],
+["Welcome (before you).","FOYL-tyeh roht"],
+["Good night!","EE-kheh wah"]],
+"g":["God to you","Dia duit means “God to you”, and you answer Dia is Muire duit, “God and Mary to you”. Slán is safe and sound: the person leaving wishes you well. Irish is a Celtic language, a cousin of Scottish Gaelic and more distantly of Welsh."]},
+
+{"w":[
+["how","KOH-nahs"],
+["is (state)/is","toh"],
+["I/me","may"],
+["you","too"],
+["good/well","mah"],
+["tired","TIR-shahkh"]],
+"f":[
+["that is","ah-TOH"],
+["and","AH-goos"],
+["you (stressed)","TOO-sah"]],
+"p":[
+["How are you?","KOH-nahs ah-TOH too"],
+["I am tired.","toh may TIR-shahkh"],
+["Well.","goh mah"],
+["And you?","AH-goos TOO-sah"]],
+"g":["The verb goes in front","Tá mé tuirseach is “am I tired”: first the verb and then who. Each region has its own greeting: conas atá tú in the south, cén chaoi a bhfuil tú in the west, cad é mar atá tú in the north."]},
+
+{"w":[
+["is (identity)/am","is"],
+["I (stressed)/me (stressed)","MEE-sheh"],
+["name","AH-nim"],
+["what","kod"],
+["who","kay"],
+["he/him/it","ay"]],
+"f":[
+["Tom","tom"],
+["the/is it…?","ahn"],
+["doctor","dokh-TOOR"]],
+"p":[
+["I am Tom.","is MEE-sheh tom"],
+["What is your name?","kod is AH-nim dit"],
+["What?","kod ay"],
+["Is he a doctor?","ahn dokh-TOOR ay"]],
+"g":["Two verbs for “is”","Irish splits our verb to be in two: tá for how you are, and is for what you are. Is mise Tom, I am Tom. An, in front of the sentence, turns it into a question."]},
+
+{"w":[
+["Irish","GAYL-gyeh"],
+["English","BAYR-lah"],
+["I speak","LOW-reem"],
+["not","nyee"],
+["learn/learning","FOH-lahm"],
+["a little","byoh-GOHN"]],
+"f":[
+["I understand","HEE-gim"],
+["I am","toym"],
+["at (doing)","eg"],
+["is (after an)","wil"]],
+"p":[
+["I speak English.","LOW-reem BAYR-lah"],
+["I do not understand.","nyee HEE-gim"],
+["I am learning.","toym eg FOH-lahm"],
+["Do you speak English?","ahn wil BAYR-lah ah-GAHT"]],
+"g":["Is there English at you?","To know a language is to “have it at you”: an bhfuil Béarla agat, is there English at you? There is no single word for yes or no: you repeat the verb, tá or níl."]},
+
+{"w":[
+["where","koh"],
+["from","ahs"],
+["Ireland","AY-ryeh"],
+["country","cheer"],
+["city","KAH-hir"],
+["town/village","BOH-lyeh"]],
+"f":[
+["he (after the verb)/six","shay"],
+["Irish (person)/Irishman","AY-ree-nahkh"]],
+"p":[
+["Where are you from?","koh ahs dit"],
+["Where is he?","koh wil shay"],
+["Are you Irish?","ahn AY-ree-nahkh too"]],
+"g":["Baile, the Bally on the map","Baile is town, and that is why thousands of places in Ireland start with Bally or Balla. Dublin, in Irish, is Baile Átha Cliath: the town of the hurdled ford."]},
+
+{"w":[
+["family","CHAH-lahkh"],
+["mother","MOH-hir"],
+["father","AH-hir"],
+["brother","dree-HAHR"],
+["sister","dree-FOOR"],
+["son","mahk"]],
+"f":[
+["at me","ah-GOOM"],
+["this","shoh"],
+["my","moh"],
+["dog (after mo)","WAH-drah"],
+["friend","KAH-rah"]],
+"p":[
+["I have a family.","toh CHAH-lahkh ah-GOOM"],
+["I have a friend.","toh KAH-rah ah-GOOM"],
+["This is my dog.","shoh moh WAH-drah"]],
+"g":["Mac and Ó","To have is “to be at me”: tá teaghlach agam. In surnames, Mac is son and Ó is grandson or descendant: Mac Cárthaigh, Ó Néill. Women use Nic or Ní, which comes from iníon, daughter."]},
+
+{"w":[
+["house","chahkh"],
+["door","DOH-rahs"],
+["fire","CHEE-nyeh"],
+["room","SHOHM-rah"],
+["bed","LYAH-bah"],
+["chair","kah-HEER"]],
+"f":[
+["close/shut","doon"],
+["come","tahr"],
+["in (inwards)/in","ish-TYAHKH"],
+["sit","see"],
+["down","shees"]],
+"p":[
+["Close the door!","doon ahn DOH-rahs"],
+["Come in.","tahr ish-TYAHKH"],
+["Sit down.","see shees"]],
+"g":["Turf and no hurry","In country houses the turf fire never went out, and beside it the storyteller, the seanchaí, talked the night away. Teach is house, but “at home” is sa bhaile."]},
+
+{"w":[
+["food","BEE-ah"],
+["bread","ah-ROHN"],
+["milk","BOH-nyeh"],
+["water","ISH-kyeh"],
+["meat","fyohl"],
+["fish","EE-esk"]],
+"f":[
+["I drink","OH-lim"],
+["drop","brayn"],
+["is not","nyeel"],
+["hunger","OH-krahs"],
+["on me","OH-rom"],
+["thirst","tahrt"]],
+"p":[
+["I drink water.","OH-lim ISH-kyeh"],
+["I have a drop of milk.","toh brayn BOH-nyeh ah-GOOM"],
+["I am not hungry.","nyeel OH-krahs OH-rom"],
+["I am not thirsty.","nyeel tahrt OH-rom"]],
+"g":["Hunger on top","What you feel is “on me”: tá ocras orm, there is hunger on me. The same goes for sorrow, fear or a cold. Uisce beatha, water of life, is where the word whiskey comes from."]},
+
+{"w":[
+["tea","tay"],
+["coffee","KAH-feh"],
+["wine","feen"],
+["beer","BEE-or"],
+["sugar","SHOO-krah"],
+["cup","koo-POHN"]],
+"f":[
+["from me (wanting)/from me","OO-em"],
+["dead","MAH-rahv"],
+["with/by","leh"],
+["without","gahn"]],
+"p":[
+["I do not want tea.","nyeel tay OO-em"],
+["Milk? Sugar?","BOH-nyeh SHOO-krah"],
+["I drink wine.","OH-lim feen"],
+["Dead with tea and dead without it.","MAH-rahv leh tay AH-goos MAH-rahv gahn ay"]],
+"g":["Tea country","The Irish are among the biggest tea drinkers in the world, and always with milk. The proverb laughs at them: bad with tea, and worse without it."]},
+
+{"w":[
+["one","een"],
+["two","doh"],
+["three","tree"],
+["four","KYAH-hir"],
+["five","kooyg"],
+["seven","shahkht"]],
+"f":[
+["(before a number)","ah"],
+["clock","khlog"],
+["-teen","dayg"]],
+"p":[
+["It is four o'clock.","toh shay ah KYAH-hir ah khlog"],
+["Thirteen.","tree dayg"],
+["Seventeen.","shahkht dayg"]],
+"g":["Six is sé","Six is missing here: it is sé, and it sounds just like “he”. When counting you put a in front: a haon, a dó, a trí. And there are other numbers for counting people: duine, beirt, triúr."]},
+
+{"w":[
+["eight","okht"],
+["nine","nee"],
+["ten","deh-EE"],
+["twenty","FEE-kheh"],
+["hundred","kayd"],
+["thousand","MEE-lyeh"]],
+"f":[
+["time","ahm"],
+["at us","ah-GIN"]],
+"p":[
+["Eighteen.","okht dayg"],
+["Nineteen.","nee dayg"],
+["We have no time.","nyeel ahm ah-GIN"]],
+"g":["A hundred thousand welcomes","Céad míle fáilte is the whole country's welcome: you will see it on doors, in pubs and at airports. People used to count in twenties, like “three score and ten”."]},
+
+{"w":[
+["weather","EYEM-shir"],
+["rain","BOHSH-tahkh"],
+["sun","GREE-ahn"],
+["wind","gee"],
+["snow","SHNYAHKH-tah"],
+["cold","FOO-er"]],
+"f":[
+["wet","flyokh"],
+["brighter","GEE-lyeh"],
+["sun (after an)","GREE-ahn"],
+["than","noh"],
+["moon (after an)","yah-LOKH"],
+["day","loh"]],
+"p":[
+["I am wet.","toh may flyokh"],
+["Good day!","loh mah"],
+["The sun is brighter than the moon.","is GEE-lyeh ahn GREE-ahn noh ahn yah-LOKH"]],
+"g":["The h that softens","Grian, an ghrian; gealach, an ghealach: after the article, feminine nouns take an h and sound softer. This is lenition. It rains on more than 150 days a year in Ireland, and in the west on more than 225."]},
+
+{"w":[
+["today","ee-NYOO"],
+["yesterday","ee-NYEH"],
+["tomorrow","ah-MAH-rahkh"],
+["now","ah-NISH"],
+["again","ah-RISH"],
+["ever/never","REE-ev"]],
+"f":[
+["I start/I begin","TOH-seem"],
+["was","vee"],
+["say","AH-bir"]],
+"p":[
+["I start tomorrow.","TOH-seem ah-MAH-rahkh"],
+["It was yesterday.","vee shay ee-NYEH"],
+["And now?","AH-goos ah-NISH"],
+["Say again?","AH-bir ah-RISH"],
+["Sit down now.","see shees ah-NISH"]],
+"g":["Bhí, tá, beidh","Was, is and will be: three short verbs that get you through half a conversation."]},
+
+{"w":[
+["black","doov"],
+["white","bohn"],
+["red","DYAH-rahg"],
+["blue","GOH-rom"],
+["green","glahs"],
+["nice/pretty","dyahs"]],
+"f":[
+["which/what","kayn"],
+["colour","dah"],
+["shamrock (after an)","tyahm-ROHG"],
+["green (changed)","glahs"],
+["small (changed)","vyog"],
+["dress","GOO-nah"]],
+"p":[
+["What colour is it?","kayn dah ay"],
+["The small green shamrock.","ahn tyahm-ROHG glahs vyog"],
+["A nice dress.","GOO-nah dyahs"]],
+"g":["Saint Patrick's shamrock","They say Patrick explained the Trinity with a shamrock: three leaves and one stem. Seamróg is “little clover”, from seamair, clover. On 17 March people wear it on their lapel and then “drown” it in the last glass."]},
+
+{"w":[
+["head/one","kyown"],
+["hand","lohv"],
+["eye","sooyl"],
+["mouth","bayl"],
+["heart","kree"],
+["ear","KLOO-es"]],
+"f":[
+["sweet (to the ear)","been"],
+["in silence/silent","EE-nah host"],
+["lives","MAH-rahn"],
+["light (not heavy)/light","AY-drom"],
+["a long time/far","ee wod"]],
+"p":[
+["I have a heart.","toh kree ah-GOOM"],
+["Sweet is a mouth in silence.","is been bayl EE-nah host"],
+["A light heart lives a long time.","MAH-rahn kree AY-drom ee wod"]],
+"g":["Silence is golden","Irish has thousands of proverbs, and people drop them into the middle of a conversation. The first is a relative of “silence is golden”; the second is health advice."]},
+
+{"w":[
+["ill/sick","cheen"],
+["hospital","os-pee-DAYL"],
+["pain","PEE-en"],
+["medicine","KOH-gahs"],
+["sorrow","brohn"],
+["careful","KOO-rah-mahkh"]],
+"f":[
+["be","bee"]],
+"p":[
+["I am ill.","toh may cheen"],
+["Where is the hospital?","koh wil os-pee-DAYL"],
+["I am sorry (there is sorrow on me).","toh brohn OH-rom"],
+["Be careful!","bee KOO-rah-mahkh"]],
+"g":["Sorrow on top","To say sorry you say tá brón orm, there is sorrow on me. The police are An Garda Síochána, the guard of the peace, and people simply call them the gardaí."]},
+
+{"w":[
+["street","sroyd"],
+["shop","SHOH-pah"],
+["hotel","OHS-tohn"],
+["restaurant","BEE-ah-lahn"],
+["toilet","LEH-hrahs"],
+["chapel","SHAY-PAYL"]],
+"f":[
+["here","ahn-SHOH"],
+["turn","kos"],
+["to the left/left","er khlay"],
+["to the right/right","er yesh"]],
+"p":[
+["There is a restaurant here.","toh BEE-ah-lahn ahn-SHOH"],
+["Where is the toilet?","koh wil ahn LEH-hrahs"],
+["Turn left.","kos er khlay"],
+["Turn right.","kos er yesh"]],
+"g":["Fir and Mná","Toilet doors say Fir, men, and Mná, women: if you trust the English-looking letters, you go through the wrong door. Road signs are in both languages."]},
+
+{"w":[
+["hill","knok"],
+["hills","knik"],
+["mountain","SHLEE-ev"],
+["river","AH-ween"],
+["tree","krown"],
+["plants","PLAHN-dee"]],
+"f":[
+["they/them","EE-ed"],
+["the (plural)","nah"],
+["from us","OO-en"],
+["highest","AHR-dyeh"],
+["in Ireland","in AY-rin"],
+["grow/grows","FOH-sahn"]],
+"p":[
+["Green are the hills far from us.","is glahs EE-ed nah knik ee wod OO-en"],
+["The highest hill in Ireland.","ahn knok is AHR-dyeh in AY-rin"],
+["Plants grow.","FOH-sahn PLAHN-dee"]],
+"g":["The neighbour's grass","Faraway hills are always greener. The highest one in Ireland is Corrán Tuathail, 1,038 metres, in Kerry. Sliabh shows up on maps as Slieve, and cnoc as Knock."]},
+
+{"w":[
+["cat","kot"],
+["horse","KAH-pahl"],
+["cow","boh"],
+["sheep","KEE-rah"],
+["bird","ayn"],
+["pig","mook"]],
+"f":[
+["recognises","ah-NEEN"],
+["beetle","KEE-rohg"],
+["other/another","EH-lyeh"],
+["drinks","OH-lahn"],
+["quiet","kyoon"],
+["too/with him","lesh"]],
+"p":[
+["Am I a cat?","ahn kot may"],
+["A beetle recognises another beetle.","ah-NEEN KEE-rohg KEE-rohg EH-lyeh"],
+["The quiet cat drinks milk too.","OH-lahn ahn kot kyoon BOH-nyeh lesh"]],
+"g":["Birds of a feather","The beetle proverb is our “birds of a feather flock together”. The cat one is a warning: beware of the one who says nothing. Legend has it that Patrick drove out the snakes; in fact there never were any."]},
+
+{"w":[
+["money","AH-ree-ged"],
+["expensive/dear","deer"],
+["cheap","seer"],
+["bag","MOH-lah"],
+["book","lyowr"],
+["computer","REE-vah-ryeh"]],
+"f":[
+["lost","khighl"],
+["bag (after mo)","WOH-lah"],
+["is usually","veen"],
+["of a fool","ah-mah-DOYN"],
+["in his pocket","EE-nah FOH-kah"]],
+"p":[
+["I lost my bag.","khighl may moh WOH-lah"],
+["I want a computer.","toh REE-vah-ryeh OO-em"],
+["A fool's money is not usually a long time in his pocket.","nyee veen AH-ree-ged ah-mah-DOYN ee wod EE-nah FOH-kah"]],
+"g":["A tense for habits","Besides tá, is right now, there is bíonn, usually is. The Irish miss it so much in English that they say he does be. Airgead is money and silver, like Welsh arian."]},
+
+{"w":[
+["work","OH-bir"],
+["teacher","MOON-tyor"],
+["farmer","FEH-ree-myohr"],
+["write/wrote","shkreev"],
+["read/reading","layv"],
+["office","EE-fig"]],
+"f":[
+["good (changed)","wah"],
+["praises","MOH-lahn"],
+["man","fyahr"],
+["start","toos"],
+["half of the work","lyah nah HEB-ryeh"],
+["they (after the verb)","SHEE-ed"]],
+"p":[
+["Good work!","OH-bir wah"],
+["The work praises the man.","MOH-lahn ahn OH-bir ahn fyahr"],
+["A good start is half of the work.","toos mah lyah nah HEB-ryeh"],
+["They wrote a book.","shkreev SHEE-ed lyowr"]],
+"g":["Deeds speak","Molann an obair an fear: what praises you is what you do, not what you say. One of the oldest books in Ireland is the Book of Kells, from around 800, with more ornament than letters."]},
+
+{"w":[
+["bus","bos"],
+["train","trayn"],
+["car","kahr"],
+["road","BOH-hahr"],
+["ticket","tee-KAYD"],
+["journey/trip","TOO-rahs"]],
+"f":[
+["long","FAH-dah"],
+["will go","RAH-khee"],
+["with us (going)","leeng"],
+["home/homewards","ah-WAH-lyeh"]],
+"p":[
+["A long journey?","TOO-rahs FAH-dah"],
+["Where will this bus go?","koh RAH-khee ahn bos shoh"],
+["Let's go!","shoh leeng"],
+["Come home.","tahr ah-WAH-lyeh"]],
+"g":["The cow road","Bóthar, road, comes from bó, cow: it was a way wide enough for two, one lengthways and one across. The bus to the centre says An Lár."]},
+
+{"w":[
+["music","kyohl"],
+["song","ow-ROHN"],
+["dance","DOW-sah"],
+["fiddle/violin","FEE-dil"],
+["harp","KLOHR-shahkh"],
+["festival","FAY-lyeh"]],
+"f":[
+["I sing","KHAH-nim"],
+["let us be","BEE-mish"],
+["fun","spree"],
+["will sing","KON-hee"],
+["Pua","POO-ah"]],
+"p":[
+["I do not sing.","nyee KHAH-nim"],
+["Let us have fun!","BEE-mish eg spree"],
+["Pua will sing.","KON-hee POO-ah"]],
+"g":["The harp on the coat of arms","Ireland is the only country with a musical instrument as its emblem: the harp. In a session, seisiún, everyone brings out a fiddle or flute in the pub, and nobody is in charge. Craic, a good time, is what it is all about."]},
+
+{"w":[
+["morning","MAH-din"],
+["afternoon/evening","troh-NOH-nah"],
+["week","SHOKH-tin"],
+["month","mee"],
+["year","BLEE-en"],
+["summer","SOW-rah"]],
+"f":[
+["however","doh"],
+["long (changed)","AH-dah"],
+["comes","TAH-gahn"],
+["Merry Christmas/happy Christmas","NOH-lik HOH-nah"]],
+"p":[
+["Good morning!","MAH-din wah"],
+["Good afternoon.","troh-NOH-nah mah"],
+["However long the day, the evening comes.","doh AH-dah ahn loh TAH-gahn ahn troh-NOH-nah"],
+["Merry Christmas!","NOH-lik HOH-nah"]],
+"g":["Four Celtic feasts","The year was divided by Samhain, today's Halloween, Imbolc, Saint Brigid's day, Bealtaine and Lúnasa. Three of them are still the names of months: November, May and August."]},
+
+{"w":[
+["love","groh"],
+["kiss","pohg"],
+["woman","byahn"],
+["boy","BOO-ah-khil"],
+["girl","koh-LEEN"],
+["I miss","KROH-neem"]],
+"f":[
+["you (object)/you","hoo"],
+["for me/to me","dom"]],
+"p":[
+["I miss you.","KROH-neem hoo"],
+["Do you have love for me?","ahn wil groh ah-GAHT dom"],
+["You are a boy.","is BOO-ah-khil hoo"]],
+"g":["Mo chuisle","There are many ways to say “I love you”: tá grá agam duit, I have love for you; mo ghrá thú, you are my love. And terms of endearment: a stór, treasure; a chroí, heart; mo chuisle, my pulse."]},
+
+{"w":[
+["person","DEE-nyeh"],
+["people","DEE-nyeh"],
+["youth","OH-gyeh"],
+["age","eesh"],
+["sense","KEE-el"],
+["strength","nyahrt"]],
+"f":[
+["shadow/shelter","skoh"],
+["each other","ah KHAY-lyeh"],
+["live (changed)","WAH-rahn"],
+["praise","mol"],
+["will come","CHOH-kee"],
+["she","shee"]],
+"p":[
+["People live in each other's shelter.","ee skoh ah KHAY-lyeh ah WAH-rahn nah DEE-nyeh"],
+["Praise youth and it will come.","mol ahn OH-gyeh AH-goos CHOH-kee shee"],
+["Are you a person?","ahn DEE-nyeh hoo"]],
+"g":["One another's shadow","Scáth is shadow and also shelter: nobody lives alone. It may be the most quoted proverb in Ireland, along with the second one, which hangs on the wall of many schools."]},
+
+{"w":[
+["word","FOH-kahl"],
+["tooth","FEE-kil"],
+["story/news","shkayl"],
+["truth","FEE-ree-nyeh"],
+["fault","lokht"],
+["bitter","SHAH-rahv"]],
+"f":[
+["not (in the past)","nyeer"],
+["broke","vrish"],
+["often","MEE-nik"],
+["truth (after an)","EE-ree-nyeh"],
+["wise man","see"]],
+"p":[
+["A good word never broke a tooth.","nyeer vrish FOH-kahl mah FEE-kil REE-ev"],
+["The truth is often bitter.","is MEE-nik ahn EE-ree-nyeh SHAH-rahv"],
+["There is no wise man without a fault.","nyee veen see gahn lokht"]],
+"g":["Old word","Proverb is seanfhocal, “old word”. To make the past negative you use níor instead of ní, and fh is completely silent: fhírinne is read “írine”."]},
+
+{"w":[
+["castle","kah-SHLOHN"],
+["cabin","boh-HOHN"],
+["skill/cleverness","STOO-em"],
+["run/running","rih"],
+["beginning","TOH-soo"],
+["weak","lahg"]],
+"f":[
+["better","fyahr"],
+["bad stand","DROKH-khah-sahv"],
+["usually is","been"],
+["every","gahkh"]],
+"p":[
+["Skill is better than strength.","is fyahr STOO-em noh nyahrt"],
+["A good run is better than a bad stand.","is fyahr rih mah noh DROKH-khah-sahv"],
+["Every beginning is usually weak.","been gahkh TOH-soo lahg"]],
+"g":["Brains over brawn","Is fearr… ná, … is better than, is the mould for hundreds of proverbs. The second one says there is no shame in running away. There is another for patience: castles are built bit by bit."]},
+
+{"w":[
+["saint","nayv"],
+["shamrock","shahm-ROHG"],
+["snake","NAH-hir"],
+["priest","SAH-gahrt"],
+["cross","kros"],
+["Christ","kreest"]],
+"f":[
+["God (calling him)","YEE-ah"],
+["with me (beside)","lyoom"],
+["before me","rohm"]],
+"p":[
+["He is a priest.","is SAH-gahrt ay"],
+["Oh God!","ah YEE-ah"],
+["Christ with me, Christ before me.","kreest lyoom kreest rohm"]],
+"g":["Patrick was not Irish","He was born in Britain in the 5th century. When he was sixteen, pirates sold him as a slave in Ireland; he escaped, and came back as a bishop. The prayer that bears his name, the “breastplate”, is in “Poems”."]},
+
+{"w":[
+["language/tongue","CHAHN-gah"],
+["knowledge","OH-lahs"],
+["talking","kighnt"],
+["walking","koh-SHEEKHT"],
+["question","kesht"],
+["answer","FRYAH-grah"]],
+"f":[
+["broken (changed)","VRISH-tyeh"],
+["clever","KLISH-tyeh"],
+["easier","AYS-kah"],
+["understand (after an)","DEE-gen"]],
+"p":[
+["Broken Irish is better than clever English.","is fyahr GAYL-gyeh VRISH-tyeh noh BAYR-lah KLISH-tyeh"],
+["Talking is easier than walking.","is AYS-kah kighnt noh koh-SHEEKHT"],
+["Do you understand?","ahn DEE-gen too"]],
+"g":["Tír gan teanga, tír gan anam","“A country without a language, a country without a soul”. Every school teaches it, but few people speak it day to day, mostly on the west coast: those districts are called the Gaeltacht. The first proverb is for anyone too shy to try."]},
+
+{"w":[
+["hearth/fireside","chin-CHOHN"],
+["peace/tranquillity","SOO-ev-nyes"],
+["children","klown"],
+["young","ohg"],
+["old","shahn"],
+["sleep","KOH-lah"]],
+"f":[
+["like","mahr"],
+["your","doh"],
+["hearth (changed)","hin-CHOHN"],
+["own","fayn"],
+["stay","fahn"],
+["old man","SHAH-nyahr"]],
+"p":[
+["There is no hearth like your own hearth.","nyeel een chin-CHOHN mahr doh hin-CHOHN fayn"],
+["Stay at home.","fahn ah-WAH-lyeh"],
+["He is an old man.","is SHAH-nyahr ay"]],
+"g":["Clann, the clan","Clann means children, and that is where “clan” comes from: everyone descended from one person. People embroider the proverb and hang it over the fireplace."]},
+
+{"w":[
+["life","sayl"],
+["hero","laykh"],
+["star","RAYL-tah"],
+["freedom","SEER-sheh"],
+["Gael","gayl"],
+["future","TOW-khee"]],
+"f":[
+["put/putting","koor"],
+["together","KHAY-lyeh"],
+["many","OO-mee"],
+["twist/turn","kor"],
+["in the","sah"],
+["will be","bay"]],
+"p":[
+["There is no strength until we come together.","nyee nyahrt goh koor leh KHAY-lyeh"],
+["There are many twists in life.","is OO-mee kor sah sayl"],
+["There will be another day.","bay loh EH-lyeh"]],
+"g":["You have reached the end","Éire go deo, Ireland for ever. The second proverb is for when life surprises you, and the third for when it goes wrong: there will be another day. Now you can read the poems. Slán agus beannacht!"]}],
+
+"poemas":{"texto":"Saint Patrick's prayer, the most recited poem in Ireland and one by Pearse, explained word by word. Tap a line to see what it says.",
+"poemas":[
+{"a":"Traditional",
+"d":"Saint Patrick's breastplate",
+"c":"A few lines of the prayer that tradition attributes to Patrick, though it is two or three centuries later. People said it like a suit of armour before setting out on a journey. This is modern Irish.",
+"v":[
+["Christ with me, Christ before me,","kreest lyoom kreest rohm",[["with me","lyoom"],["before me","rohm"]]],
+["Christ behind me, Christ within me,","kreest ee moh YEE-ah kreest ish-TIKH OO-nahm",[["behind me","ee moh YEE-ah"],["inside","ish-TIKH"],["in me","OO-nahm"]]],
+["Christ beneath me, Christ above me,","kreest foom kreest os moh khyoon",[["beneath me","foom"],["above me","os moh khyoon"]]],
+["Christ on my right, Christ on my left.","kreest er moh yesh kreest er moh khlay",[["right","yesh"],["left","khlay"]]]],
+"q":[
+["Where is Christ, according to the prayer?","Everywhere","Only in front","In the church"],
+["What was a lúireach?","A breastplate","A boat","A shamrock"]]},
+
+{"a":"Attributed to Antoine Ó Raifteirí",
+"d":"19th century",
+"c":"Raifteirí was a blind poet who went from house to house with his fiddle. They say someone asked who that musician was, and he answered with these lines. An admirer may have written them after his death.",
+"v":[
+["I am Raifteirí, the poet,","MEE-sheh RAHF-teh-ree ahn FEE-lyeh",[["I","MEE-sheh"],["poet","FEE-lyeh"]]],
+["full of hope and love,","lohn DOH-khish is groh",[["full","lohn"],["of hope","DOH-khish"],["love","groh"]]],
+["with eyes without light,","leh SOOY-lyeh gahn SOH-lahs",[["eyes","SOOY-lyeh"],["without","gahn"],["light","SOH-lahs"]]],
+["with calm without torment.","leh KYOO-nahs gahn kroh",[["calm","KYOO-nahs"],["torment","kroh"]]],
+["Going west on my journey","eg dol SHEE-er er MAHSH-ter",[["going","eg dol"],["westwards","SHEE-er"],["journey",""]]],
+["by the light of my heart,","leh SOH-lahs moh khree",[["heart","khree"]]],
+["weak and tired","fown AH-goos TIR-shahkh",[["weak","fown"],["tired","TIR-shahkh"]]],
+["to the end of my road.","goh DEH-ryeh moh hlee",[["end","DEH-ryeh"],["road","hlee"]]],
+["Look at me now","faykh ah-NISH may",[["look","faykh"],["now","ah-NISH"]]],
+["with my back to the wall,","is moh khool leh BAH-lah",[["back","khool"],["wall","BAH-lah"]]],
+["playing music","eg SHEH-nim kyoyl",[["playing","SHEH-nim"],["of music","kyoyl"]]],
+["to empty pockets.","doh FOH-kee FOH-lahv",[["pockets","FOH-kee"],["empty","FOH-lahv"]]]],
+"q":[
+["What is wrong with his eyes?","They have no light","They are blue","They are crying"],
+["Who does he play for?","Empty pockets","The king","Nobody"],
+["What light does he walk by?","His heart's","The moon's","A candle's"]]},
+
+{"d":"1912",
+"c":"Ireland is speaking. An Chailleach Bhéarra is an immortal old woman of legend, and Cú Chulainn is the great hero. The author, Patrick Pearse, was shot in 1916 for the Easter Rising.",
+"v":[
+["I am Ireland:","MEE-sheh AY-ryeh",[["Ireland","AY-ryeh"]]],
+["I am older than the Old Woman of Beare.","SHEE-nyyeh may noh ahn KHAH-lyahkh VAY-rah",[["older","SHEE-nyyeh"],["old woman, hag","KHAH-lyahkh"]]],
+["Great my glory:","mohr moh glohr",[["great","mohr"],["glory","glohr"]]],
+["I who bore Cú Chulainn the brave.","may ah roog koo KHOO-lin KROH-gah",[["bore","roog"],["brave","KROH-gah"]]],
+["Great my shame:","mohr moh nohr",[["shame","nohr"]]],
+["my own children sold their mother.","moh khlown fayn ah yeel ah MOH-hir",[["children","khlown"],["sold","yeel"],["mother","MOH-hir"]]],
+["I am Ireland:","MEE-sheh AY-ryeh"],
+["I am lonelier than the Old Woman of Beare.","OO-eg-nyee may noh ahn KHAH-lyahkh VAY-rah",[["lonelier","OO-eg-nyee"]]]],
+"q":[
+["Who is speaking?","Ireland","Cú Chulainn","A queen"],
+["Why is she ashamed?","Her children sold her","She lost a war","She is poor"]]}]},
+
+"info":{
+"familia": [
+"Indo-European",
+"Celtic",
+"Insular Celtic",
+"Goidelic"
+],
+"hablantes": "About 70,000 every day",
+"detalle": "Almost two million say they know it, because it is taught in every school, but far fewer use it outside class. It is the first official language of Ireland and, since 2007, an official language of the European Union too.",
+"historia": [
+"There are inscriptions in ogham, an alphabet of notches on the edges of stones, from the 4th century. The monks who came after Saint Patrick wrote it in Latin letters: it is one of the oldest literatures in Europe.",
+"Under English rule it lost ground, and the Great Famine of 1845 to 1852 hit its speakers hardest of all: a million people died and another million emigrated.",
+"The Gaelic League was founded in 1893 to revive it, and with independence, in 1922, it became the national language. It has radio, its own television channel and more and more schools that teach everything in Irish."
+],
+"fuentes": [
+[
+"Wikipedia: Irish language",
+"https://en.wikipedia.org/wiki/Irish_language"
+],
+[
+"Wikipedia: Saint Patrick",
+"https://en.wikipedia.org/wiki/Saint_Patrick"
+]
+]
+},
+
+"arte":"Green hills of Ireland with a round tower, a stone Celtic cross, a rainbow and sheep. In front, shamrocks and a harp",
+
+"creditos":"# Sources of the Irish course\n\nVariety: standard Irish, without following any one dialect.\n\nSentences: none of them is made up.\n\n- [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). We cannot tell whether all its authors are native speakers.\n- Mozilla's [Common Voice](https://github.com/common-voice/common-voice/tree/main/server/data/ga-IE): proverbs and examples given to the public domain (CC0). They come without a translation: the translations were made for the course.\n- The [Wikivoyage](https://en.wikivoyage.org/wiki/Irish_phrasebook) phrasebook and proverbs from [Wikiquote](https://en.wikiquote.org/wiki/Irish_proverbs), CC BY-SA.\n- A line from Saint Patrick's Breastplate.\n\nWords: chosen from memory. They have not been checked one by one against a dictionary; many of them also appear in the sentences.\n\nPoems, in the public domain, quoted from memory and not checked against an edition: Saint Patrick's Breastplate in modern Irish, “Mise Raifteirí” (attributed) and part of “Mise Éire”, by Pádraig Mac Piarais (1879-1916).\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them. The pronunciation was adapted from the Spanish version of the course. It is only approximate: Irish has sounds English does not, and it varies a lot from region to region.\n\nFlag: the flag of Ireland, drawn for the app. Cover and border: drawn for the app.\n\n## Dia duit\n- Dia duit. — Hello. ([Tatoeba 627070](https://tatoeba.org/en/sentences/show/627070), niq)\n- Slán leat! — Goodbye! (go safely) ([Tatoeba 7804566](https://tatoeba.org/en/sentences/show/7804566), eo_as)\n- Fáilte romhat. — Welcome (before you). ([Tatoeba 5599790](https://tatoeba.org/en/sentences/show/5599790), anonymous)\n- Oíche mhaith! — Good night! ([Tatoeba 7804527](https://tatoeba.org/en/sentences/show/7804527), eo_as)\n\n## Conas atá tú?\n- Conas atá tú? — How are you? ([Tatoeba 5137625](https://tatoeba.org/en/sentences/show/5137625), Balamax)\n- Tá mé tuirseach. — I am tired. ([Tatoeba 14098113](https://tatoeba.org/en/sentences/show/14098113), Lily_at_School)\n- Go maith. — Well. ([Tatoeba 4521758](https://tatoeba.org/en/sentences/show/4521758), Gaeltacht)\n- Agus tusa? — And you? ([Tatoeba 7801438](https://tatoeba.org/en/sentences/show/7801438), eo_as)\n\n## Is mise\n- Is mise Tom. — I am Tom. ([Tatoeba 14102108](https://tatoeba.org/en/sentences/show/14102108), Lily_at_School)\n- Cad is ainm duit? — What is your name? ([Tatoeba 5155036](https://tatoeba.org/en/sentences/show/5155036), kemushi69)\n- Cad é? — What? ([Tatoeba 5563716](https://tatoeba.org/en/sentences/show/5563716), anonymous)\n- An dochtúir é? — Is he a doctor? ([Tatoeba 10317422](https://tatoeba.org/en/sentences/show/10317422), koala)\n\n## Gaeilge\n- Labhraím Béarla. — I speak English. ([Tatoeba 3265045](https://tatoeba.org/en/sentences/show/3265045), biber)\n- Ní thuigim. — I do not understand. ([Tatoeba 4606555](https://tatoeba.org/en/sentences/show/4606555), Choctaw_Irish)\n- Táim ag foghlaim. — I am learning. ([Tatoeba 10317315](https://tatoeba.org/en/sentences/show/10317315), koala)\n- An bhfuil Béarla agat? — Do you speak English? (Wikivoyage)\n\n## Cá as?\n- Cá as duit? — Where are you from? (Wikivoyage. Original: «Cá as duit? OR Cé as thú?»)\n- Cá bhfuil sé? — Where is he? (Common Voice)\n- An Éireannach tú? — Are you Irish? ([Tatoeba 10354434](https://tatoeba.org/en/sentences/show/10354434), mbm)\n\n## An teaghlach\n- Tá teaghlach agam. — I have a family. ([Tatoeba 9464316](https://tatoeba.org/en/sentences/show/9464316), anonymous)\n- Tá cara agam. — I have a friend. ([Tatoeba 7804818](https://tatoeba.org/en/sentences/show/7804818), eo_as)\n- Seo mo mhadra. — This is my dog. ([Tatoeba 10317425](https://tatoeba.org/en/sentences/show/10317425), koala)\n\n## An teach\n- Dún an doras! — Close the door! ([Tatoeba 8117841](https://tatoeba.org/en/sentences/show/8117841), SteCymru14)\n- Tar isteach. — Come in. ([Tatoeba 7801398](https://tatoeba.org/en/sentences/show/7801398), eo_as)\n- Suí síos. — Sit down. ([Tatoeba 12093573](https://tatoeba.org/en/sentences/show/12093573), mollydot)\n\n## Bia\n- Ólaim uisce. — I drink water. ([Tatoeba 7067950](https://tatoeba.org/en/sentences/show/7067950), azraelgnosis)\n- Tá braon bainne agam. — I have a drop of milk. (Common Voice)\n- Níl ocras orm. — I am not hungry. ([Tatoeba 7804865](https://tatoeba.org/en/sentences/show/7804865), eo_as)\n- Níl tart orm. — I am not thirsty. ([Tatoeba 7805168](https://tatoeba.org/en/sentences/show/7805168), eo_as)\n\n## Tae\n- Níl tae uaim. — I do not want tea. ([Tatoeba 10317295](https://tatoeba.org/en/sentences/show/10317295), koala)\n- Bainne? Siúcra? — Milk? Sugar? ([Tatoeba 7801471](https://tatoeba.org/en/sentences/show/7801471), eo_as)\n- Ólaim fíon. — I drink wine. ([Tatoeba 8586078](https://tatoeba.org/en/sentences/show/8586078), anonymous)\n- Marbh le tae agus marbh gan é. — Dead with tea and dead without it. (Common Voice)\n\n## Aon, dó, trí\n- Tá sé a ceathair a chlog. — It is four o'clock. (Common Voice)\n- Trí déag. — Thirteen. (Wikivoyage)\n- Seacht déag. — Seventeen. (Wikivoyage)\n\n## Céad míle fáilte\n- Ocht déag. — Eighteen. (Wikivoyage)\n- Naoi déag. — Nineteen. (Wikivoyage)\n- Níl am againn. — We have no time. ([Tatoeba 10329747](https://tatoeba.org/en/sentences/show/10329747), mollydot)\n\n## An aimsir\n- Tá mé fliuch. — I am wet. ([Tatoeba 12818648](https://tatoeba.org/en/sentences/show/12818648), JimiYoru)\n- Lá maith! — Good day! ([Tatoeba 7804575](https://tatoeba.org/en/sentences/show/7804575), eo_as)\n- Is gile an ghrian ná an ghealach. — The sun is brighter than the moon. (Common Voice)\n\n## Inniu agus amárach\n- Tosaím amárach. — I start tomorrow. ([Tatoeba 626922](https://tatoeba.org/en/sentences/show/626922), niq)\n- Bhí sé inné. — It was yesterday. ([Tatoeba 7805163](https://tatoeba.org/en/sentences/show/7805163), eo_as)\n- Agus anois? — And now? ([Tatoeba 626862](https://tatoeba.org/en/sentences/show/626862), niq)\n- Abair arís? — Say again? ([Tatoeba 7801360](https://tatoeba.org/en/sentences/show/7801360), eo_as)\n- Suí síos anois. — Sit down now. ([Tatoeba 12093574](https://tatoeba.org/en/sentences/show/12093574), mollydot)\n\n## An tseamróg\n- Cén dath é? — What colour is it? ([Tatoeba 7804817](https://tatoeba.org/en/sentences/show/7804817), eo_as)\n- An tseamróg ghlas bheag. — The small green shamrock. (Common Voice)\n- Gúna deas. — A nice dress. ([Tatoeba 7801555](https://tatoeba.org/en/sentences/show/7801555), eo_as)\n\n## An corp\n- Tá croí agam. — I have a heart. ([Tatoeba 7804859](https://tatoeba.org/en/sentences/show/7804859), eo_as)\n- Is binn béal ina thost. — Sweet is a mouth in silence. (Common Voice)\n- Maireann croí éadrom i bhfad. — A light heart lives a long time. (Common Voice)\n\n## Tinn\n- Tá mé tinn. — I am ill. ([Tatoeba 5015864](https://tatoeba.org/en/sentences/show/5015864), cailleachnangadhair)\n- Cá bhfuil ospidéal? — Where is the hospital? ([Tatoeba 7805146](https://tatoeba.org/en/sentences/show/7805146), eo_as)\n- Tá brón orm. — I am sorry (there is sorrow on me). ([Tatoeba 7804959](https://tatoeba.org/en/sentences/show/7804959), eo_as)\n- Bí cúramach! — Be careful! ([Tatoeba 2795456](https://tatoeba.org/en/sentences/show/2795456), Balamax)\n\n## Sa bhaile mór\n- Tá bialann anseo. — There is a restaurant here. ([Tatoeba 7804856](https://tatoeba.org/en/sentences/show/7804856), eo_as)\n- Cá bhfuil an leithreas? — Where is the toilet? ([Tatoeba 14102267](https://tatoeba.org/en/sentences/show/14102267), Lily_at_School)\n- Cas ar chlé. — Turn left. (Wikivoyage)\n- Cas ar dheis. — Turn right. (Wikivoyage)\n\n## Cnoic agus sléibhte\n- Is glas iad na cnoic i bhfad uainn. — Green are the hills far from us. (Common Voice)\n- An cnoc is airde in Éirinn. — The highest hill in Ireland. (Common Voice)\n- Fásann plandaí. — Plants grow. ([Tatoeba 10258377](https://tatoeba.org/en/sentences/show/10258377), eo_as)\n\n## Ainmhithe\n- An cat mé? — Am I a cat? ([Tatoeba 9965179](https://tatoeba.org/en/sentences/show/9965179), anonymous)\n- Aithníonn ciaróg ciaróg eile. — A beetle recognises another beetle. (Common Voice)\n- Ólann an cat ciúin bainne leis. — The quiet cat drinks milk too. (Common Voice)\n\n## Airgead\n- Chaill mé mo mhála. — I lost my bag. (Wikivoyage)\n- Tá ríomhaire uaim. — I want a computer. ([Tatoeba 8290368](https://tatoeba.org/en/sentences/show/8290368), eo_as)\n- Ní bhíonn airgead amadáin i bhfad ina phóca. — A fool's money is not usually a long time in his pocket. (Common Voice)\n\n## Obair\n- Obair mhaith! — Good work! ([Tatoeba 7801926](https://tatoeba.org/en/sentences/show/7801926), eo_as)\n- Molann an obair an fear. — The work praises the man. (Common Voice)\n- Tús maith leath na hoibre. — A good start is half of the work. (Common Voice)\n- Scríobh siad leabhar. — They wrote a book. ([Tatoeba 12226443](https://tatoeba.org/en/sentences/show/12226443), anonymous)\n\n## Taisteal\n- Turas fada? — A long journey? ([Tatoeba 7801922](https://tatoeba.org/en/sentences/show/7801922), eo_as)\n- Cá rachaidh an bus seo? — Where will this bus go? (Wikivoyage. Original: «Cá rachaidh an traein/bus seo?»)\n- Seo linn! — Let's go! ([Tatoeba 10696589](https://tatoeba.org/en/sentences/show/10696589), EoghanM)\n- Tar abhaile. — Come home. ([Tatoeba 7801401](https://tatoeba.org/en/sentences/show/7801401), eo_as)\n\n## Ceol\n- Ní chanaim. — I do not sing. ([Tatoeba 2712366](https://tatoeba.org/en/sentences/show/2712366), anonymous)\n- Bímis ag spraoi! — Let us have fun! ([Tatoeba 10696606](https://tatoeba.org/en/sentences/show/10696606), EoghanM)\n- Canfaidh Pua. — Pua will sing. ([Tatoeba 3899582](https://tatoeba.org/en/sentences/show/3899582), turklehceleri)\n\n## An bhliain\n- Maidin mhaith! — Good morning! ([Tatoeba 1577316](https://tatoeba.org/en/sentences/show/1577316), Tekn33k)\n- Tráthnóna maith. — Good afternoon. ([Tatoeba 7801911](https://tatoeba.org/en/sentences/show/7801911), eo_as)\n- Dá fhada an lá tagann an tráthnóna. — However long the day, the evening comes. (Common Voice)\n- Nollaig Shona! — Merry Christmas! ([Tatoeba 5670084](https://tatoeba.org/en/sentences/show/5670084), anonymous)\n\n## Grá\n- Cronaím thú. — I miss you. ([Tatoeba 11099291](https://tatoeba.org/en/sentences/show/11099291), Kroger)\n- An bhfuil grá agat dom? — Do you have love for me? (Common Voice)\n- Is buachaill thú. — You are a boy. ([Tatoeba 8239919](https://tatoeba.org/en/sentences/show/8239919), SadeceTurkce)\n\n## Daoine\n- I scáth a chéile a mhaireann na daoine. — People live in each other's shelter. (Common Voice)\n- Mol an óige agus tiocfaidh sí. — Praise youth and it will come. (Common Voice)\n- An duine thú? — Are you a person? (Common Voice)\n\n## Seanfhocail\n- Níor bhris focal maith fiacail riamh. — A good word never broke a tooth. (Common Voice)\n- Is minic an fhírinne searbh. — The truth is often bitter. (Common Voice)\n- Ní bhíonn saoi gan locht. — There is no wise man without a fault. (Common Voice)\n\n## Is fearr\n- Is fearr stuaim ná neart. — Skill is better than strength. (Common Voice)\n- Is fearr rith maith ná drochsheasamh. — A good run is better than a bad stand. (Common Voice)\n- Bíonn gach tosú lag. — Every beginning is usually weak. (Common Voice)\n\n## Naomh Pádraig\n- Is sagart é. — He is a priest. (Common Voice)\n- A Dhia! — Oh God! ([Tatoeba 10258389](https://tatoeba.org/en/sentences/show/10258389), eo_as)\n- Críost liom, Críost romham. — Christ with me, Christ before me. (Saint Patrick’s Breastplate)\n\n## An teanga\n- Is fearr Gaeilge bhriste ná Béarla cliste. — Broken Irish is better than clever English. (Common Voice)\n- Is éasca caint ná coisíocht. — Talking is easier than walking. (Common Voice)\n- An dtuigeann tú? — Do you understand? ([Tatoeba 5599882](https://tatoeba.org/en/sentences/show/5599882), anonymous)\n\n## Sa bhaile\n- Níl aon tinteán mar do thinteán féin. — There is no hearth like your own hearth. (Common Voice)\n- Fan abhaile. — Stay at home. ([Tatoeba 8716147](https://tatoeba.org/en/sentences/show/8716147), anonymous)\n- Is seanfhear é. — He is an old man. ([Tatoeba 10471382](https://tatoeba.org/en/sentences/show/10471382), koala)\n\n## Éire go deo\n- Ní neart go cur le chéile. — There is no strength until we come together. (Common Voice)\n- Is iomaí cor sa saol. — There are many twists in life. (Common Voice)\n- Beidh lá eile. — There will be another day. (Common Voice. Original: «Beidh lá eile ag an bPaorach»)\n"}

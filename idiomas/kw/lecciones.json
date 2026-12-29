@@ -1,0 +1,459 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, presentarte y decir qué tienes, qué te gusta y qué tiempo hace.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","Lo cotidiano","Decir qué haces, qué quieres y qué hiciste; comprar ropa y moverte por el pueblo.",[22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["dydh","diidh","día","",""],
+["da","daa","bueno/buena/bien","",""],
+["dydh da","diidh daa","hola/buen día","","El saludo de todo el día."],
+["meur ras","möör raas","gracias","",""],
+["mar pleg","mar pleeg","por favor","","Literalmente «si agrada»."]],
+"p":[
+["Dydh da, fatla genes?","diidh daa fátla guénes","Hola, ¿cómo estás?",[]],
+["Da yw, meur ras","daa iu möör raas","Bien, gracias",[]],
+["Koffi, mar pleg","kófi mar pleeg","Un café, por favor",[]]],
+"g":["Cómo leer la pronunciación","Debajo de cada palabra hay una pronunciación aproximada, para leerla como en español. La vocal doble es larga y la h se aspira un poco. La j es suave y la z, como en España. Hay tres sonidos nuevos: dh es la d de «cada»; ü, la u francesa, una i con los labios de u; ö, una e con los labios de o.",[0,1]]},
+
+{"n":"Mañana y noche",
+"w":[
+["nos","noos","noche","",""],
+["myttin","mítin","mañana (parte del día)/mañana","",""],
+["myttin da","mítin daa","buenos días","","Solo por la mañana."],
+["nos dha","noos dha","buenas noches","","Da pasa a dha detrás de un nombre femenino, como nos."],
+["duw genes","díu guénes","adiós","","Literalmente «Dios contigo»."]],
+"p":[
+["Fatla genes hedhyw?","fátla guénes hédhiu","¿Cómo estás hoy?",[]],
+["Nos dha, Mammik","noos dha mámik","Buenas noches, mamá",[]],
+["Dydh da, Tom","diidh daa tom","Hola, Tom",[]]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["my","mii","yo","",""],
+["ty","tii","tú","","En las preguntas suele ser ta: «piw os ta?»."],
+["ev","eev","él","",""],
+["hi","hii","ella","",""],
+["piw","píu","quién","",""]],
+"p":[
+["Piw os ta?","píu oos ta","¿Quién eres tú?",[]],
+["Piw yw ev?","píu iu eev","¿Quién es él?",[]],
+["Piw yw hi?","píu iu hii","¿Quién es ella?",[]]]},
+
+{"n":"Cómo te llamas y cómo estás",
+"w":[
+["hanow","hánou","nombre","",""],
+["lowen","lóuen","contento/contenta/feliz","",""],
+["skwith","skuíz","cansado/cansada","",""],
+["demedhys","demédhis","casado/casada","",""],
+["klav","klaav","enfermo/enferma","",""]],
+"p":[
+["Pyth yw dha hanow?","piiz iu dha hánou","¿Cómo te llamas?",[]],
+["Lowen ov","lóuen oov","Estoy contento",[]],
+["Ev yw klav","eev iu klaav","Él está enfermo",[]],
+["Os demedhys?","oos demédhis","¿Estás casado?",[]]],
+"g":["Ser y estar son lo mismo","Ov es soy o estoy; os, eres o estás; yw, es o está. Lo que quieres destacar va delante del verbo: «lowen ov» es, palabra por palabra, «contento estoy».",[1,2]]},
+
+{"n":"La familia",
+"w":[
+["mamm","mam","madre/mamá","",""],
+["tas","taas","padre/papá","",""],
+["broder","bróder","hermano","",""],
+["hwor","juoor","hermana","",""],
+["mab","maab","hijo","",""],
+["myrgh","mirj","hija","",""]],
+"p":[
+["Hi yw ow hwor","hii iu ou juoor","Ella es mi hermana",[]],
+["Ev yw ow broder","eev iu ou bróder","Él es mi hermano",[]],
+["Hemm yw ow thas","hem iu ou zaas","Este es mi padre",[]],
+["Yw hi dha vamm?","iu hii dha vam","¿Es ella tu madre?",[]]],
+"g":["La primera letra cambia","Detrás de ciertas palabras, la primera letra del nombre cambia. Tas, padre, pasa a thas detrás de ow, mi. Mamm, madre, pasa a vamm detrás de dha, tu. Se llama mutación y no altera el significado.",[2,3]]},
+
+{"n":"Personas",
+"w":[
+["den","deen","hombre/persona","",""],
+["benyn","bénin","mujer","",""],
+["flogh","flooj","niño/niña","",""],
+["maw","mau","chico/muchacho","",""],
+["mowes","móues","chica/muchacha","",""]],
+"p":[
+["Benyn ov","bénin oov","Soy una mujer",[]],
+["My a wel an maw","mii a ueel an mau","Veo al chico",[]],
+["Skwith o an maw","skuíz oo an mau","El chico estaba cansado",[]]],
+"g":["An: el, la, los, las","Hay un solo artículo, an, para el, la, los y las. En cambio, un y una no se dicen: «benyn ov» es «soy mujer» y también «soy una mujer».",[1,0]]},
+
+{"n":"Comer",
+"w":[
+["bara","bára","pan","",""],
+["keus","köös","queso","",""],
+["kig","kiig","carne","",""],
+["pysk","piisk","pescado/pez","",""],
+["aval","ával","manzana","",""],
+["boos","boos","comida","",""]],
+"p":[
+["Da yw genev bara","daa iu guénev bára","Me gusta el pan",[]],
+["Da yw genev keus","daa iu guénev köös","Me gusta el queso",[]],
+["Pysk, mar pleg","piisk mar pleeg","Pescado, por favor",[]],
+["Boos yw hemma","boos iu héma","Esto es comida",[]]],
+"g":["Me gusta","«Da yw genev» es, palabra por palabra, «bueno es conmigo»: me gusta. Con genes, contigo, pasa a ser te gusta. Ya lo has visto en «fatla genes?», «¿cómo [va] contigo?».",[0,1]]},
+
+{"n":"Beber",
+"w":[
+["dowr","dour","agua","",""],
+["leth","leez","leche","",""],
+["koffi","kófi","café","",""],
+["te","tee","té","",""],
+["gwin","guiin","vino","",""],
+["korev","kórev","cerveza","",""]],
+"p":[
+["Da yw genev koffi","daa iu guénev kófi","Me gusta el café",[]],
+["Kas yw genev leth","kaas iu guénev leez","Odio la leche",[]],
+["Te, mar pleg","tee mar pleeg","Un té, por favor",[]],
+["Dowr yeyn, mar pleg","dour yein mar pleeg","Agua fría, por favor",[]]],
+"g":["Me gusta y odio","Kas significa odio y se usa igual que da: «da yw genev koffi», me gusta el café; «kas yw genev leth», odio la leche.",[0,1]]},
+
+{"n":"Animales",
+"w":[
+["ki","kii","perro","",""],
+["kath","kaaz","gato/gata","","Es femenino, aunque el gato sea macho."],
+["margh","marj","caballo","",""],
+["bugh","büüj","vaca","",""],
+["edhen","édhen","pájaro","",""],
+["eneval","enéval","animal","",""]],
+"p":[
+["Hemm yw ki","hem iu kii","Esto es un perro",[]],
+["Yw honna kath?","iu hóna kaaz","¿Eso es un gato?",[]],
+["Yma bugh dhymm","imá büüj dhim","Tengo una vaca",[]],
+["Yma ki dhymm","imá kii dhim","Tengo un perro",[]]]},
+
+{"n":"Más de uno",
+"w":[
+["keun","köön","perros","","Plural de ki."],
+["kathes","kázes","gatos/gatas","","Plural de kath."],
+["mergh","merj","caballos","","Plural de margh."],
+["avalow","aválou","manzanas","","Plural de aval."],
+["fleghes","fléjes","niños/niñas","","Plural de flogh."]],
+"p":[
+["Da yw genev keun","daa iu guénev köön","Me gustan los perros",[]],
+["Da yw genev avalow","daa iu guénev aválou","Me gustan las manzanas",[]],
+["Yw da genes mergh?","iu daa guénes merj","¿Te gustan los caballos?",[]],
+["Da yw genev fleghes","daa iu guénev fléjes","Me gustan los niños",[]]],
+"g":["Los plurales","No hay una sola terminación para el plural. Unas palabras añaden algo: kath, kathes; aval, avalow. Otras cambian por dentro: margh, mergh. Y algunas son irregulares: ki, keun. Lo mejor es aprender cada palabra con su plural.",[1,2]]},
+
+{"n":"Esto y eso",
+"w":[
+["hemma","héma","esto/este","","Para un nombre femenino, homma."],
+["henna","héna","eso/ese","","Para un nombre femenino, honna."],
+["bras","braas","grande","",""],
+["byghan","bíjan","pequeño/pequeña","",""],
+["nowydh","nóuidh","nuevo/nueva","",""],
+["koth","kooz","viejo/vieja/antiguo","",""]],
+"p":[
+["Pyth yw hemma?","piiz iu héma","¿Qué es esto?",[]],
+["Bras yw hemma","braas iu héma","Esto es grande",[]],
+["Hemm yw nowydh","hem iu nóuidh","Esto es nuevo",[]],
+["Ki byghan yw","kii bíjan iu","Es un perro pequeño",[]]],
+"g":["El adjetivo va detrás","Como en español, el adjetivo sigue al nombre: ki byghan, perro pequeño. Delante de yw, hemma y henna suelen acortarse: hemm yw, henn yw.",[3,2]]},
+
+{"n":"Bonito, feo, blanco, negro",
+"w":[
+["teg","teeg","bonito/bonita/hermoso","",""],
+["hager","háguer","feo/fea","",""],
+["gwynn","guin","blanco/blanca","",""],
+["du","düü","negro/negra","",""],
+["yeyn","yein","frío/fría","",""],
+["tomm","tom","caliente/cálido","",""]],
+"p":[
+["Gwynn yw ow hi","guin iu ou hii","Mi perro es blanco",[]],
+["Teg yw dha vargh","teeg iu dha varj","Tu caballo es bonito",[]],
+["Hager yw henna","háguer iu héna","Eso es feo",[]],
+["Tomm yw","tom iu","Hace calor",[]]],
+"g":["Mi perro y tu caballo","Otra vez las mutaciones: ki, perro, pasa a hi detrás de ow, mi; margh, caballo, pasa a vargh detrás de dha, tu. No confundas este hi con hi, ella.",[0,1]]},
+
+{"n":"Números del 1 al 5",
+"w":[
+["onan","ónan","uno","",""],
+["dew","deu","dos","","Con nombres femeninos, diw."],
+["tri","trii","tres","","Con nombres femeninos, teyr."],
+["peswar","pésuar","cuatro","","Con nombres femeninos, peder."],
+["pymp","pimp","cinco","",""]],
+"p":[
+["Pymp eur yw","pimp öör iu","Son las cinco",[]],
+["Tri hoffi, mar pleg","trii hófi mar pleeg","Tres cafés, por favor",[]],
+["Yma peswar flogh dhymm","imá pésuar flooj dhim","Tengo cuatro hijos",[]]],
+"g":["Contar cosas","Detrás de un número, el nombre va en singular: peswar flogh, cuatro niños. Algunos números cambian además la primera letra: koffi, pero tri hoffi.",[2,1]]},
+
+{"n":"Números del 6 al 10",
+"w":[
+["hwegh","juej","seis","",""],
+["seyth","seiz","siete","",""],
+["eth","ez","ocho","",""],
+["naw","nau","nueve","",""],
+["deg","deg","diez","",""],
+["eur","öör","hora","",""]],
+"p":[
+["Py eur yw?","pii öör iu","¿Qué hora es?",[]],
+["Seyth eur yw lemmyn","seiz öör iu lémin","Ahora son las siete",[]],
+["Eth bloodh yw ev","ez bloodh iu eev","Él tiene ocho años",[]],
+["Yma dhedhi deg flogh","imá dhédhi deg flooj","Ella tiene diez hijos",[]]],
+"g":["La hora y la edad","Las dos usan yw, es: «seyth eur yw», siete horas es. Para la edad se dice bloodh, años de edad: «eth bloodh yw ev», ocho años es él.",[1,2]]},
+
+{"n":"Aquí y allí",
+"w":[
+["omma","óma","aquí","",""],
+["ena","éna","allí","",""],
+["chi","chii","casa","",""],
+["skol","skool","escuela","",""],
+["tre","tree","hogar/pueblo/en casa","",""],
+["bosti","bósti","restaurante","","De boos, comida, y chi, casa."]],
+"p":[
+["Yma bosti omma","imá bósti óma","Aquí hay un restaurante",[]],
+["Ple’ma dha skol?","pléma dha skool","¿Dónde está tu escuela?",[]],
+["Ple’ma dha ji?","pléma dha dyii","¿Dónde está tu casa?",[]],
+["Usi ev tre?","üsi eev tree","¿Está él en casa?",[]]],
+"g":["Dónde está","Ple’ma es «dónde está». Detrás de dha, tu, chi pasa a ji, pero skol no cambia: no todas las letras mutan.",[1,2]]},
+
+{"n":"Por la ciudad",
+"w":[
+["lyver","líver","libro","",""],
+["karr","kar","coche","",""],
+["ostel","óstel","hotel","",""],
+["kegin","kéguin","cocina","",""],
+["arghanti","arjánti","banco (de dinero)/banco","","De arghans, dinero."]],
+"p":[
+["Ple’ma an lyver?","pléma an líver","¿Dónde está el libro?",[]],
+["Ple’ma’n ostel?","pléman óstel","¿Dónde está el hotel?",[]],
+["Ple’ma’n gegin?","pléman guéguin","¿Dónde está la cocina?",[]],
+["Ple’ma an gath?","pléma an gaaz","¿Dónde está el gato?",[]]],
+"g":["An también cambia letras","Detrás de an, muchos nombres femeninos cambian la primera letra: kegin, pero an gegin; kath, pero an gath. Los masculinos no: an lyver. Y ple’ma an se puede juntar en ple’ma’n.",[2,0]]},
+
+{"n":"Tengo hambre",
+"w":[
+["yma","imá","hay/está","",""],
+["dhymm","dhim","a mí/para mí","",""],
+["nown","noun","hambre","",""],
+["seghes","séjes","sed","",""],
+["koweth","kóuez","amigo/compañero","",""]],
+"p":[
+["Yma nown dhymm","imá noun dhim","Tengo hambre",["Yma dhymm nown"]],
+["Yma seghes dhymm","imá séjes dhim","Tengo sed",["Yma dhymm seghes"]],
+["Yma dhymm koweth","imá dhim kóuez","Tengo un amigo",["Yma koweth dhymm"]]],
+"g":["Tener es «haber a uno»","No hay un verbo tener como el nuestro. Se dice que algo hay para ti: «yma nown dhymm», hay hambre para mí.",[0,2]]},
+
+{"n":"¿Tienes sed?",
+"w":[
+["eus","öös","hay (en preguntas)/hay","","También en las negaciones: nyns eus."],
+["dhis","dhiis","a ti/para ti","",""],
+["own","oun","miedo","",""],
+["arghans","árjans","dinero/plata","","Es también el metal, la plata."],
+["kov","koov","recuerdo/memoria","",""]],
+"p":[
+["Eus seghes dhis?","öös séjes dhiis","¿Tienes sed?",["Eus dhis seghes"]],
+["Nyns eus nown dhymm","nins öös noun dhim","No tengo hambre",["Nyns eus dhymm nown"]],
+["Eus arghans dhis?","öös árjans dhiis","¿Tienes dinero?",["Eus dhis arghans"]],
+["Eus kov dhis?","öös koov dhiis","¿Te acuerdas?",["Eus dhis kov"]],
+["Yma own dhodho","imá oun dhódho","Él tiene miedo",["Yma dhodho own"]]],
+"g":["Preguntar y negar","En las preguntas, yma se cambia por eus: «eus seghes dhis?», ¿hay sed para ti? Para negar se dice nyns eus: «nyns eus nown dhymm», no tengo hambre.",[0,1]]},
+
+{"n":"Qué tiempo hace",
+"w":[
+["kewer","kéuer","tiempo (que hace)/tiempo","","Con el artículo, an gewer."],
+["hedhyw","hédhiu","hoy","",""],
+["glaw","glau","lluvia","",""],
+["ergh","erj","nieve","",""],
+["howl","houl","sol","",""],
+["gwyns","guins","viento","",""]],
+"p":[
+["Teg yw an gewer hedhyw","teeg iu an guéuer hédhiu","Hoy hace buen tiempo",[]],
+["Yma ow kul glaw","imá ou küül glau","Está lloviendo",[]],
+["Yeyn yw an gwyns hedhyw","yein iu an guins hédhiu","Hoy el viento es frío",[]],
+["Da yw genev ergh","daa iu guénev erj","Me gusta la nieve",[]]],
+"g":["Estar haciendo algo","Ow delante de un verbo es como nuestro -ando o -iendo. «Yma ow kul glaw» es «está haciendo lluvia». El verbo es gul, hacer, que detrás de ow pasa a kul.",[1]]},
+
+{"n":"Ayer, ahora, mañana",
+"w":[
+["de","dee","ayer","",""],
+["lemmyn","lémin","ahora","",""],
+["a-vorow","avórou","mañana (el día siguiente)/mañana","",""],
+["gwav","guaav","invierno","",""],
+["hav","haav","verano","",""]],
+"p":[
+["Deus lemmyn","döös lémin","Ven ahora",[]],
+["My a dhiberth a-vorow","mii a dhíberz avórou","Me voy mañana",[]],
+["Yw da genes hav?","iu daa guénes haav","¿Te gusta el verano?",[]],
+["Da yw genev gwav","daa iu guénev guaav","Me gusta el invierno",[]]]},
+
+{"n":"Perdón, no entiendo",
+"w":[
+["gav dhymm","gaav dhim","perdón/perdona/disculpa","","Literalmente «perdóname». Sirve también para llamar la atención."],
+["drog yw genev","droog iu guénev","lo siento","","Palabra por palabra, «malo es conmigo»."],
+["konvedhes","konvédhes","entender/comprender","",""],
+["kewsel","kéusel","hablar","",""],
+["lent","lent","lento/despacio","","Más despacio es lenta."],
+["Sowsnek","sóusnek","inglés","",""]],
+"p":[
+["Gav dhymm, mar pleg","gaav dhim mar pleeg","Perdóname, por favor",[]],
+["Ny gonvedhav","ni gonvédhav","No entiendo",[]],
+["Ny wonn","ni uon","No lo sé",[]],
+["Kows lenta, mar pleg","kous lénta mar pleeg","Habla más despacio, por favor",[]],
+["A wodhesta kewsel Sowsnek?","a uodhésta kéusel sóusnek","¿Sabes hablar inglés?",[]]],
+"g":["Decir que no","Para negar se pone ny delante del verbo, y su primera letra cambia. Konvedhav, entiendo, pasa a ny gonvedhav, no entiendo. Con el verbo ser y con «tener» ya conoces la otra forma, nyns: nyns eus.",[1,2]]},
+
+{"n":"Comprar y pedir ayuda",
+"w":[
+["pygemmys","piguémis","cuánto","",""],
+["prena","préna","comprar","",""],
+["gweres","guéres","ayuda/ayudar","",""],
+["kellys","kélis","perdido/perdida","",""],
+["medhek","médhek","médico/doctor","",""],
+["klavji","klávdyi","hospital","","De klav, enfermo, y chi, casa."]],
+"p":[
+["Pygemmys yw hemma?","piguémis iu héma","¿Cuánto cuesta esto?",[]],
+["A yll’ta ow gweres?","a ílta ou guéres","¿Puedes ayudarme?",[]],
+["Kellys ov","kélis oov","Me he perdido",[]],
+["Ple’ma an bisva?","pléma an bísva","¿Dónde está el baño?",[]],
+["Ple’ma an klavji?","pléma an klávdyi","¿Dónde está el hospital?",[]]]},
+
+{"n":"De lunes a viernes",
+"w":[
+["seythen","séizen","semana","",""],
+["dy’Lun","dilüün","lunes","",""],
+["dy’Meurth","dimöörz","martes","",""],
+["dy’Mergher","dimérjer","miércoles","",""],
+["dy’Yow","diyóu","jueves","",""],
+["dy’Gwener","diguéner","viernes","",""]],
+"p":[
+["Dy’Lun yw hedhyw","dilüün iu hédhiu","Hoy es lunes",[]],
+["Dy’Gwener yw hedhyw","diguéner iu hédhiu","Hoy es viernes",[]],
+["Res yw dhymm diberth dy Lun","rees iu dhim díberz dii lüün","Tengo que irme el lunes",[]]],
+"g":["Los mismos planetas","Los días vienen del latín, como los nuestros: dy’Lun es el de la Luna, dy’Meurth el de Marte, dy’Yow el de Júpiter. Dy es una forma de dydh, día.",[0,1]]},
+
+{"n":"Fiesta de cumpleaños",
+"w":[
+["dy’Sadorn","disádorn","sábado","",""],
+["dy’Sul","disüül","domingo","","El día del Sol."],
+["haneth","hánez","esta noche","",""],
+["penn-bloodh","penbloodh","cumpleaños","","De penn, cabeza o final, y bloodh, años de edad."],
+["kevewi","kevéui","fiesta","",""]],
+"p":[
+["Penn-bloodh lowen","penbloodh lóuen","Feliz cumpleaños",[]],
+["My a wra oberi dy Sul","mii a uraa obéri dii süül","Trabajo el domingo",[]],
+["Kas yw genev kevewiow","kaas iu guénev kevéuiou","Odio las fiestas",[]],
+["Ni a dhiberth haneth","nii a dhíberz hánez","Nos vamos esta noche",[]]]},
+
+{"n":"La ropa",
+"w":[
+["dillas","dílas","ropa","",""],
+["krys","kriis","camisa","",""],
+["eskisyow","eskísyou","zapatos","","Un zapato es eskis."],
+["kota","kóta","abrigo","",""],
+["hatt","hat","sombrero/gorro","",""],
+["gwiska","guíska","vestir/ponerse/llevar puesto","",""]],
+"p":[
+["Da yw genev dillas","daa iu guénev dílas","Me gusta la ropa",[]],
+["A vynn’ta prena krys?","a vínta préna kriis","¿Quieres comprar una camisa?",[]],
+["Tomm yw an kota ma","tom iu an kóta maa","Este abrigo es calentito",[]],
+["Kas yw genev y hatt","kaas iu guénev i hat","Odio su sombrero",[]]],
+"g":["Este, ese","Para decir «este» se pone an delante y ma detrás: an kota ma, este abrigo. Con na en lugar de ma es «ese»: an kota na.",[2]]},
+
+{"n":"Lo que hago ahora",
+"w":[
+["dybri","díbri","comer","",""],
+["eva","éeva","beber","",""],
+["redya","rédya","leer","",""],
+["skrifa","skrífa","escribir","",""],
+["koska","kóska","dormir","",""],
+["oberi","obéri","trabajar","",""]],
+"p":[
+["Yma ev ow redya","imá eev ou rédya","Él está leyendo",[]],
+["Yth esov vy ow koska","iz ésov vii ou kóska","Estoy durmiendo",[]],
+["Yth esov vy ow tybri","iz ésov vii ou tíbri","Estoy comiendo",[]],
+["Yth esov vy ow skrifa","iz ésov vii ou skrífa","Estoy escribiendo",[]]],
+"g":["Estar haciendo","Ow delante de un verbo es nuestro «-ando»: ow redya, leyendo. Con él, algunas consonantes se endurecen: dybri, comer, pasa a ow tybri, comiendo. Estoy es yth esov vy; él está, yma ev.",[0,2]]},
+
+{"n":"Moverse y divertirse",
+"w":[
+["ponya","pónya","correr","",""],
+["neuvya","nöövya","nadar","",""],
+["kerdhes","kérdhes","caminar/andar","",""],
+["kana","kána","cantar","",""],
+["donsya","dónsya","bailar","",""],
+["viajya","viádya","viajar","",""]],
+"p":[
+["Hi a wra ponya","hii a uraa pónya","Ella corre",[]],
+["My a wra neuvya","mii a uraa nöövya","Yo nado",[]],
+["Yth esov ow kana","iz ésov ou kána","Estoy cantando",[]],
+["A yll’ta neuvya?","a ílta nöövya","¿Sabes nadar?",[]],
+["My a vynn viajya","mii a vin viádya","Quiero viajar",[]]],
+"g":["Hacer correr","La manera más fácil de usar un verbo es con «hacer»: my a wra neuvya es, palabra por palabra, «yo hago nadar», yo nado. Solo cambia quién: hi a wra ponya, ella corre.",[0,1]]},
+
+{"n":"Quiero, puedo, tengo que",
+"w":[
+["mos","moos","ir","",""],
+["dos","doos","venir","",""],
+["gortos","górtos","esperar","",""],
+["dyski","díski","aprender/enseñar","",""],
+["gwari","guári","jugar","",""]],
+"p":[
+["My a vynn mos","mii a vin moos","Quiero ir",[]],
+["My a vynn dyski","mii a vin díski","Quiero aprender",[]],
+["Hi a yll dos","hii a il doos","Ella puede venir",[]],
+["Res yw dhyn mos","rees iu dhiin moos","Tenemos que ir",[]]],
+"g":["Tres frases muy útiles","My a vynn y el verbo es «quiero»; my a yll, «puedo»; res yw dhymm, «tengo que», literalmente «es necesario para mí». Con dhyn en vez de dhymm, «tenemos que».",[0,2,3]]},
+
+{"n":"Lo que hice",
+"w":[
+["gul","güül","hacer","",""],
+["gweles","guéles","ver","",""],
+["kavos","kávos","encontrar/conseguir","",""],
+["ankevi","ankéevi","olvidar","",""],
+["godhvos","gódhvos","saber","",""]],
+"p":[
+["My a wrug ankevi","mii a urüüg ankéevi","Me olvidé",[]],
+["My a wrug gortos","mii a urüüg górtos","Esperé",[]],
+["My a welas an ki","mii a uélas an kii","Vi al perro",[]],
+["My a bonyas tre","mii a bónyas tree","Corrí a casa",[]]],
+"g":["Hice y vi","Para el pasado basta cambiar wra por wrug: my a wrug gortos, esperé. También puede llevarlo el propio verbo, con -as: my a welas, vi; my a bonyas, corrí.",[1,2]]},
+
+{"n":"Por el pueblo",
+"w":[
+["fordh","fordh","camino/carretera","",""],
+["gorsav","górsav","estación","",""],
+["marghas","márjas","mercado","",""],
+["pons","pons","puente","",""],
+["lyverva","livérva","biblioteca","","De lyver, libro."],
+["eglos","églos","iglesia","",""]],
+"p":[
+["Ple’ma an gorsav?","pléma an górsav","¿Dónde está la estación?",[]],
+["Ple’ma an varghas?","pléma an várjas","¿Dónde está el mercado?",[]],
+["Ple’ma an pons?","pléma an pons","¿Dónde está el puente?",[]],
+["Ple’ma an lyverva?","pléma an livérva","¿Dónde está la biblioteca?",[]]],
+"g":["El mercado cambia de letra","Tras an, el, la, las palabras femeninas en singular cambian su primera letra: marghas pasa a an varghas. Las masculinas, como pons, se quedan igual.",[1,2]]},
+
+{"n":"Dentro de casa",
+"w":[
+["stevel","stével","habitación/cuarto","",""],
+["daras","dáaras","puerta","",""],
+["gweli","guéli","cama","",""],
+["kador","kádor","silla","",""],
+["lowarth","lóuarz","jardín","",""]],
+"p":[
+["Ygor yw an daras","ígor iu an dáaras","La puerta está abierta",[]],
+["Kosel yw an stevel ma","kósel iu an stével maa","Esta habitación es tranquila",[]],
+["Hager yw an gador ma","háguer iu an gádor maa","Esta silla es fea",[]],
+["Poos yw an gweli ma","poos iu an guéli maa","Esta cama es pesada",[]]]},
+
+{"n":"Algo dulce",
+"w":[
+["hweg","jueeg","dulce/agradable","",""],
+["tesen","tésen","pastel/tarta","",""],
+["mel","meel","miel","",""],
+["amanyn","amánin","mantequilla","",""],
+["oyow","óyou","huevos","",""],
+["choklet","chóklet","chocolate","",""]],
+"p":[
+["Hweg yw homma","jueeg iu hóma","Esto es dulce",[]],
+["Da yw genev tesen","daa iu guénev tésen","Me gusta el pastel",[]],
+["Da yw genev mel","daa iu guénev meel","Me gusta la miel",[]],
+["Ple’ma’n amanyn?","pléman amánin","¿Dónde está la mantequilla?",[]],
+["Yw da genes choklet?","iu daa guénes chóklet","¿Te gusta el chocolate?",[]]]}]}

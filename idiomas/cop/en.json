@@ -1,0 +1,500 @@
+{"niveles":[
+["The elder said","Introduce yourself, the family, asking questions, eating and drinking, counting and the city, with sentences from the monks of the desert."],
+["The White Monastery","The desert, animals, the Nile, books, peace and the farewell."]],
+
+"lecciones":[
+{"n":"Who is it?",
+"w":[
+["name","rahn"],
+["I","ah-nok"],
+["you","en-tok","To a woman, ⲛⲧⲟ."],
+["he","en-tof"],
+["she","en-tos"],
+["who","neem"]],
+"f":[
+["his name","peh-frahn"],
+["is","peh"],
+["Eutropios","ehw-troh-pyos"]],
+"p":[
+["Who is it?","neem peh"],
+["His name is Eutropios","peh-frahn peh ehw-troh-pyos"]],
+"g":["The last stage of Egyptian","Coptic is the Egyptian of the pyramids, three thousand years later. In the 3rd century they left the hieroglyphs and began to write it in Greek letters, plus a few of their own. Here you have the Sahidic dialect, that of the south, which was the literary language. The sentences are real: lives of saints, sermons and sayings of monks."]},
+
+{"n":"The family",
+"w":[
+["father","yoht"],
+["mother","mow"],
+["son","SHAY-reh"],
+["daughter","SHAY-reh"],
+["brother","son","It is also what monks call each other."],
+["sister","SOH-neh"]],
+"f":[
+["oh","oh"],
+["the brother","pson"],
+["John","yoh-khah-nays"],
+["my son","pah-SHAY-reh"],
+["dear","eh-meh-reet"]],
+"p":[
+["Oh, brother!","oh pson"],
+["Oh, John, my dear son!","oh yoh-khah-nays pah-SHAY-reh eh-meh-reet"]],
+"g":["Everything is stuck on in front","The article and the possessive are stuck on at the start: ⲥⲟⲛ, brother; ⲡⲥⲟⲛ, the brother. ϣⲏⲣⲉ, son; ⲡⲁϣⲏⲣⲉ, my son; ⲡⲉϥϣⲏⲣⲉ, his son. With feminine words, ⲡ changes to ⲧ."]},
+
+{"n":"Light and darkness",
+"w":[
+["light","woyn"],
+["darkness","kah-keh"],
+["sun","ray","It is the name of the god Ra."],
+["moon","ohkh"],
+["star","syoo"],
+["eye","bahl"]],
+"f":[
+["the light","pwoyn"],
+["of my eyes","eh-nah-bahl"],
+["out/come out","eh-bol"],
+["from a light","kheh-nwoyn"],
+["the sun","pray"]],
+"p":[
+["Oh, light of my eyes!","oh pwoyn eh-nah-bahl"],
+["It is light come out from a light","woyn peh eh-bol kheh-nwoyn"],
+["Oh, sun!","oh pray"]],
+"g":["Ra is still there","ⲡⲣⲏ, the sun, is the very name of the god Ra. Many Coptic words can be recognised in the hieroglyphs: it was because he knew Coptic that Champollion was able to decipher them in 1822."]},
+
+{"n":"Knowing",
+"w":[
+["know/to know","sohn"],
+["word/speak","shah-cheh"],
+["listen/hear","SOH-tem"],
+["say/sing","choh"],
+["truth","meh"],
+["wise","sah-beh"]],
+"f":[
+["I do … not know","en-tee-sohn","The negation is two pieces: ⲛ- in front and ⲁⲛ behind."],
+["not (after the verb)","ahn"],
+["I will tell you","tee-nah-tah-mok"],
+["we","ah-non"],
+["wise men","khen-sah-beh"]],
+"p":[
+["I do not know","en-tee-sohn ahn"],
+["Listen, I will tell you","SOH-tem ah-nok tee-nah-tah-mok"],
+["We are wise men","ah-non khen-sah-beh"]],
+"g":["I know not","As in French, not is split in two and hugs the verb: ⲛϯⲥⲟⲟⲩⲛ ⲁⲛ. And “to be” is sometimes left out: we, wise men. The author puts it in the mouths of some conceited people."]},
+
+{"n":"The elder said",
+"w":[
+["why","et-behw"],
+["don't do it","em-POHR"],
+["yes","seh"],
+["where","tohn"],
+["what","oo"],
+["elder","kheh-lyoh","In the monks' texts, the master."]],
+"f":[
+["the brother said","peh-chep-son"],
+["to him","nahf"],
+["that","cheh"],
+["the elder said","peh-chahp-kheh-lyoh"],
+["he said","peh-chahf"]],
+"p":[
+["The brother said to him: why?","peh-chep-son nahf cheh et-behw"],
+["The elder said to him: don't do it","peh-chahp-kheh-lyoh nahf cheh em-POHR"],
+["He said yes","peh-chahf cheh seh"]],
+"g":["The Desert Fathers","In the 4th century thousands of Egyptians went to live in the desert. Monasteries were born there. A disciple asked, the elder answered with a short sentence, and someone wrote it down: these are the Sayings of the Fathers, where this conversation comes from."]},
+
+{"n":"The body",
+"w":[
+["head","ah-peh"],
+["hand","kyeech"],
+["foot","weh-RAY-teh"],
+["heart/mind","khayt"],
+["mouth","tah-proh"],
+["ear","MAH-cheh"]],
+"f":[
+["greet","ahs-pah-zeh"],
+["him","eh-mof"],
+["his hands","eh-nef-kyeech"],
+["and his feet","meh-neh-foo-RAY-teh"],
+["woe","woy"],
+["to me/these things","ny"]],
+"p":[
+["Greet him","ahs-pah-zeh eh-mof"],
+["Greet his hands and his feet","ahs-pah-zeh eh-nef-kyeech meh-neh-foo-RAY-teh"],
+["Woe to me!","woy ny"]],
+"g":["How to receive a guest","They are rules for a young monk: whoever arrives is greeted with a kiss on the hands and feet, washed, and not asked where they come from. ⲁⲥⲡⲁⲍⲉ is a Greek word: one in five Coptic words is."]},
+
+{"n":"Bread and water",
+"w":[
+["bread","oyk"],
+["water","moh"],
+["wine","ayrp"],
+["fish","tebt"],
+["salt","kheh-moo"],
+["honey","eh-BYOH"]],
+"f":[
+["do not eat","emp-RWOHM"],
+["while the sun is","eh-reh-PRAY"],
+["outside","en-bol"],
+["we ate bread","ah-nweh-moyk"],
+["together/with one another","meh-neh-neh-RAYW"]],
+"p":[
+["Do not eat while the sun is outside","emp-RWOHM eh-reh-PRAY en-bol"],
+["We ate bread together","ah-nweh-moyk meh-neh-neh-RAYW"]],
+"g":["The verb starts with the time","ⲁ- in front marks the past, then comes the person and then the verb: ⲁ-ⲛ-ⲟⲩⲱⲙ, we ate. To forbid, put ⲙⲡⲣ-. The first sentence is a rule for a young monk: in the desert people ate once a day, after sunset."]},
+
+{"n":"Hunger and thirst",
+"w":[
+["be hungry/to be hungry","kheh-koh"],
+["be thirsty/to be thirsty","ee-beh"],
+["eat/to eat","wohm"],
+["drink/to drink","soh"],
+["stranger","sheh-moh"],
+["poor","KHAY-keh"]],
+"f":[
+["I was hungry","eyekh-koh"],
+["for/because","gahr"],
+["you gave me food","ah-teh-tent-moy"],
+["I was thirsty","eye-ee-beh"],
+["you gave me drink","ah-teh-ten-tsoy"]],
+"p":[
+["For I was hungry and you gave me food","eyekh-koh gahr ah-teh-tent-moy"],
+["I was thirsty and you gave me drink","eye-ee-beh ah-teh-ten-tsoy"]],
+"g":["A whole sentence in one word","ⲁⲧⲉⲧⲛⲧⲙⲟⲓ splits like this: ⲁ, past; ⲧⲉⲧⲛ, you all; ⲧⲙⲟ, give food; ⲓ, to me. It is from the Gospel of Matthew, quoted in a sermon. You have the whole text under “Poems”."]},
+
+{"n":"Counting to six",
+"w":[
+["one","wah"],
+["two","snow"],
+["three","shoh-ment"],
+["four","ftoh"],
+["five","tyoo"],
+["six","soh"]],
+"f":[
+["times","en-sop"],
+["a day","eh-MAY-neh"],
+["there were three","neh-reh-shoh-ment"],
+["sons (after a number)","en-SHAY-reh"],
+["who were","shohp"],
+["for them","now"]],
+"p":[
+["Twice a day","en-sop snow eh-MAY-neh"],
+["There were three sons who were for them","neh-reh-shoh-ment en-SHAY-reh shohp now"]],
+"g":["There is no “to have”","In Coptic things are for someone: they had three sons is, word for word, “three sons there were for them”. Twice a day, morning and evening, is how often a monk had to visit a sick brother."]},
+
+{"n":"By day and by night",
+"w":[
+["seven","sahshf"],
+["eight","shmoon"],
+["nine","pseet"],
+["ten","mayt"],
+["day","khoh"],
+["year","rom-peh"]],
+"f":[
+["by day","em-peh-khoh"],
+["and by night","men-tehw-SHAY"],
+["on what","kheh-nahsh"],
+["day (after “what”)","en-khoh"]],
+"p":[
+["By day and by night","em-peh-khoh men-tehw-SHAY"],
+["On what day?","kheh-nahsh en-khoh"]],
+"g":["The months of the pharaohs","The Coptic calendar has twelve months of thirty days and a small one of five or six. It starts in Thout, the month of the god Thoth, in September. Egyptian farmers still use it to know when to sow. The years are counted from 284, the era of the martyrs."]},
+
+{"n":"The city",
+"w":[
+["house","ay"],
+["door","roh"],
+["city","poh-lees"],
+["road/way","khyay"],
+["go/to go","bohk"],
+["get up","tohn"]],
+"f":[
+["and let us go","en-ten-BOHK"],
+["the city","tpoh-lees"],
+["and (second in line)/and/but","deh"],
+["whole","tayrs"],
+["trembled","ahs-noyn"]],
+"p":[
+["Get up and let us go","tohn en-ten-BOHK"],
+["And the whole city trembled","tpoh-lees deh tayrs ahs-noyn"]],
+"g":["Pharaoh is “great house”","ⲏⲓ, house, is the ancient pr of “per-aa”, the great house, the palace: that is where pharaoh comes from. Rakote, ⲣⲁⲕⲟⲧⲉ, is what the Copts went on calling Alexandria, after the village that was there before Alexander. The city that trembles is that of the “Passion of Saint Victor”, because of the crowd that comes to see the emperor."]},
+
+{"n":"The monastery",
+"w":[
+["pray/to pray","shlayl"],
+["sit down/to sit","kheh-MOHS"],
+["god","noo-teh"],
+["lord","choys"],
+["church","ek-KLAY-syah"],
+["monk","moh-nah-kos"]],
+"f":[
+["and let us pray","en-ten-SHLAYL"],
+["when they prayed","en-teh-roo-SHLAYL"],
+["they sat down","owkh-MOHS"]],
+"p":[
+["Get up and let us pray","tohn en-ten-SHLAYL"],
+["And when they prayed, they sat down","en-teh-roo-SHLAYL deh owkh-MOHS"]],
+"g":["ⲛⲟⲩⲧⲉ, from the pharaohs to mass","The word for God is the same one the priests of Amun used for theirs: netjer. Today there are millions of Coptic Christians in Egypt. They speak Arabic, but in their churches they sing in Coptic; the one used there is the northern dialect, Bohairic."]},
+
+{"n":"The desert",
+"w":[
+["desert","chah-yeh"],
+["mountain","toh"],
+["palm tree","beh-neh"],
+["tree","shayn"],
+["place","mah"],
+["land/earth","kahkh"]],
+"f":[
+["I got up","eye-TOHN"],
+["I went","eye-ee"],
+["let's go","mah-ron"],
+["from this place","khem-pee-mah"],
+["I left","eye-BOHK"],
+["to this wilderness","eh-tyeh-RAY-myah"]],
+"p":[
+["I got up and went out","eye-TOHN eye-ee eh-bol"],
+["Get up, let's go out from this place","tohn mah-ron eh-bol khem-pee-mah"],
+["I left for this wilderness","eye-BOHK eh-tyeh-RAY-myah"]],
+"g":["The oasis and the word oasis","Oasis comes from Egyptian: in Coptic it is ⲟⲩⲁϩⲉ. The story is that of a hermit who found a cave, a spring and a palm tree that gave him twelve bunches of dates a year, one a month."]},
+
+{"n":"Animals",
+"w":[
+["lion","mwee"],
+["sheep","eh-soh"],
+["horse","khtoh"],
+["cat","eh-moo"],
+["dog","oo-khor"],
+["crocodile","em-sahkh"]],
+"f":[
+["the lion (direct object)","emp-mwee"],
+["and the she-bear","men-tahrks"],
+["three (joined)","en-shoh-ment"]],
+"p":[
+["The lion and the she-bear","emp-mwee men-tahrks"],
+["Three times","en-shoh-ment en-sop"]],
+"g":["Miaow in Egyptian","ⲉⲙⲟⲩ, cat, imitates the animal: in the time of the pharaohs it was miu. And ⲙⲥⲁϩ, crocodile, lives on in Arabic timsah. The first sentence is about David, who as a shepherd killed the lion and the she-bear."]},
+
+{"n":"On the ship",
+"w":[
+["wind","tayw"],
+["ship","choy"],
+["river","yeh-roh"],
+["sea","tah-lah-ssah"],
+["sailor","nayf"],
+["net","shneh"]],
+"f":[
+["came","ah-fee"],
+["a wind (after the verb)","enk-yyoo-TAYW"],
+["good","eh-nah-noof"],
+["left (he)","ahf-BOHK"],
+["the sailor (after the verb)","en-kyeep-NAYF"],
+["of the ship","emp-choy"]],
+"p":[
+["There came a good wind","ah-fee enk-yyoo-TAYW eh-nah-noof"],
+["The sailor of the ship left","ahf-BOHK en-kyeep-NAYF emp-choy"]],
+"g":["The Nile is “the river”","ⲉⲓⲉⲣⲟ, big river, is the Nile, with no other name: in the Hebrew Bible it became ye'or. ⲛϭⲓ warns you who does the action when it comes after the verb: it came, namely, a good wind."]},
+
+{"n":"The emperor",
+"w":[
+["man/person","ROH-meh"],
+["woman","skhee-meh"],
+["friend","shbayr"],
+["servant","khem-khahl"],
+["emperor/king","eh-rroh"],
+["write/to write","skhy"]],
+"f":[
+["the servant (after the verb)","en-kyeepkhm-khahl"],
+["the son","PSHAY-reh"],
+["of the emperor","em-peh-rroh"]],
+"p":[
+["And the servant left","ahf-BOHK deh en-kyeepkhm-khahl"],
+["He is the son of the emperor","PSHAY-reh peh em-peh-rroh"]],
+"g":["The great house again","ⲣⲣⲟ, king, is the word pharaoh worn down by use: per-aa, prro. On hearing it the Copts thought the p was the article and took it off. Diocletian, who persecuted the Christians, appears in many of these stories."]},
+
+{"n":"Books",
+"w":[
+["book","CHOH-meh"],
+["window","shoosht"],
+["teaching","sboh"],
+["gold","noob"],
+["silver","khaht"],
+["temple","er-peh"]],
+"f":[
+["he saw","ahf-now"],
+["the window (as object)","ep-shoosht"],
+["full","ef-mekh"],
+["of books","en-CHOH-meh"],
+["it is written","fsaykh"]],
+"p":[
+["For he saw the window full of books","ahf-now gahr ep-shoosht ef-mekh en-CHOH-meh"],
+["For it is written","fsaykh gahr"]],
+"g":["The first books with pages","The Copts were among the first to sew leaves together instead of rolling papyrus. In 1945 some farmers at Nag Hammadi found in a jar thirteen books from the 4th century, with gospels that were thought lost, all in Coptic."]},
+
+{"n":"Peace and joy",
+"w":[
+["peace","ee-ray-nay"],
+["rejoice/joy","rah-sheh"],
+["bless/to bless","smoo"],
+["fear","khoh-teh"],
+["love/to love","meh-reh"],
+["life","ohnkh"]],
+"f":[
+["us","eh-ron"],
+["amen","khah-MAYN"],
+["in peace","kheh-nwee-ray-nay"],
+["of God","en-tep-noo-teh"],
+["with him","eh-neh-mahf"]],
+"p":[
+["Bless us, amen","smoo eh-ron khah-MAYN"],
+["In peace of God, amen","kheh-nwee-ray-nay en-tep-noo-teh khah-MAYN"],
+["Rejoice with him","rah-sheh eh-neh-mahf"]],
+"g":["From the key of life to the cross","ⲱⲛϩ, life, is ankh, the sign like a cross with a handle that the gods hold in their hands. The Copts took it as a Christian cross: it is called the crux ansata."]},
+
+{"n":"Children of light",
+"w":[
+["walk/to walk","MOH-sheh"],
+["big/great","noky"],
+["small/little","kwee"],
+["new","beh-rreh"],
+["old (of things)","ahs"],
+["purify/to purify","teb-boh"]],
+"f":[
+["like/as","khohs"],
+["and","ah-WOH"],
+["of light","em-pwoyn"],
+["they resemble","ehw-ten-TOHN"],
+["the light (after “resemble”)","eh-pwoyn"]],
+"p":[
+["Walk like children of light","MOH-sheh khohs SHAY-reh em-pwoyn"],
+["And they resemble the light by day","ah-WOH ehw-ten-TOHN eh-pwoyn em-peh-khoh"]],
+"g":["Shenoute","The best Coptic writer was Shenoute, who ran the White Monastery, near Sohag, for more than sixty years, between the 4th and 5th centuries. He wrote furious sermons against the rich, the pagans and lazy monks."]},
+
+{"n":"Farewell",
+"w":[
+["health/salvation","oo-chy","This is how people said goodbye in letters."],
+["beloved","meh-reet"],
+["world","kos-mos"],
+["guard/to guard","khah-rekh"],
+["for ever","shah-eh-nekh"],
+["die/death","moo"]],
+"f":[
+["in the Lord","khemp-choys"],
+["my beloved","pah-meh-reet"],
+["all","TAY-roo"],
+["will perish","seh-nah-tah-koh"]],
+"p":[
+["Health in the Lord, my beloved son","oo-chy khemp-choys pah-meh-reet en-SHAY-reh"],
+["All these things will perish","ny TAY-roo seh-nah-tah-koh"]],
+"g":["When it stopped being spoken","Arabic arrived in the 7th century and little by little replaced it. In some villages of Upper Egypt it was spoken perhaps until the 17th century. With it ended a language that had been written for four thousand years in a row: no other has such a long history."]}],
+
+"poemas":{"titulo":"Texts","texto":"A lament, a piece of the Gospel and the Lord's Prayer sung today in Coptic churches, explained word by word. Tap a line to see what it says.",
+"poemas":[
+{"a":"Life of John Kalybites",
+"n":"The mother's lament",
+"d":"Anonymous, before the year 1000",
+"c":"John, son of a rich family, runs away from home to become a monk. This is what his mother says when the servant comes back without him. It is prose, but it sounds like a funeral song.",
+"v":[
+["Woe to me!","woy ny",[["woe",""],["to me",""]]],
+["Who has taken the lamp of my heart?","neem peh en-tahf-fee em-pah-KHAYBS en-KHAYT",[["who",""],["the one who took",""],["my lamp",""],["of womb, of heart",""]]],
+["I do not know.","en-tee-sohn ahn",[["I do not know",""]]],
+["Who has taken my beloved son,","neem peh en-tahf-fee em-pah-meh-reet en-SHAY-reh",[["my beloved (direct object)",""],["son",""]]],
+["the beloved of my soul?","pmeh-reet en-tahp-see-KAY",[["the beloved",""],["of my soul",""]]],
+["Oh, John, my dear son!","oh yoh-khah-nays pah-SHAY-reh eh-meh-reet",[["my son",""],["dear",""]]],
+["Oh, light of my eyes!","oh pwoyn eh-nah-bahl",[["the light",""],["of my eyes",""]]]],
+"q":[
+["Whom is she weeping for?","Her son","Her father","A monk"],
+["What was John to her?","The light of her eyes","The sun of her house","The salt of the sea"]]},
+
+{"a":"Gospel of Matthew",
+"n":"I was hungry",
+"d":"Chapter 25, quoted in a sermon",
+"c":"What the king will say to the righteous on the last day. The preacher quotes it in his own way, not following the Bible letter by letter. In the lessons you have already read the first two lines.",
+"v":[
+["For I was hungry and you gave me food;","eyekh-koh gahr ah-teh-tent-moy",[["I was hungry",""],["for",""],["you gave me food",""]]],
+["I was thirsty and you gave me drink;","eye-ee-beh ah-teh-ten-tsoy",[["I was thirsty",""],["you gave me drink",""]]],
+["I was a stranger and you took me in;","eh-nyoh en-sheh-moh ah-teh-ten-shopt eh-ROH-ten",[["I was",""],["stranger",""],["you received me",""],["among you",""]]],
+["I was naked and you clothed me;","ee-kay-kah-khayw ah-teh-ten-tee khyoht",[["being naked",""],["you put",""],["on me",""]]],
+["I was ill and you visited me;","ee-SHOH-neh neh peh ah-teh-tenkym-pah-shee-neh",[["being ill",""],["you visited me",""]]],
+["I was in prison and you came to me.","nee-khem-pesh-teh-koh ah-tet-nee shah-roy",[["I was in prison",""],["you came",""],["to me",""]]]],
+"q":[
+["Where was he when they went to see him?","In prison","In the desert","On a ship"],
+["What did they give him when he was thirsty?","Drink","A net","A book"]]},
+
+{"a":"Prayer",
+"d":"Traditional, in Bohairic",
+"c":"The Lord's Prayer in the northern dialect, that of the Coptic mass today. You will see letters and words that are a little different: ϧ is a strong kh, and “great” or “heaven” change shape. It goes as far as tomorrow's bread.",
+"v":[
+["Our Father who art in heaven,","peh-NYOHT et-khen nee-PAY-wee",[["our father",""],["who is in",""],["the heavens",""]]],
+["hallowed be thy name,","mah-ref-too-boh en-cheh peh-krahn",[["let it be hallowed",""],["your name",""]]],
+["thy kingdom come,","mah-reh-see en-cheh tek-meh-too-roh",[["let it come",""],["your kingdom",""]]],
+["thy will be done,","peh-tekh-nahk mah-ref-SHOH-pee",[["what you want",""],["let it happen",""]]],
+["as in heaven, also on earth.","em-PRAY-tee khen tpeh nem khee-chen pee-kah-khee",[["as",""],["heaven",""],["and",""],["on",""],["the earth",""]]],
+["Our bread of tomorrow give us today.","peh-NOYK en-teh rahs-tee mayf nahn em-poh",[["our bread",""],["tomorrow",""],["give it",""],["to us",""],["today",""]]]],
+"q":[
+["Which bread is asked for?","Tomorrow's","Yesterday's","That of the poor"],
+["Where is the father?","In heaven","On earth","In the house"]]}]},
+
+"alfabeto":{"texto":"There are 30 letters in this dialect: 24 come from Greek and 6 from Demotic, which was the quick way of writing the hieroglyphs. They are written from left to right, unjoined and with no true capitals. In the manuscripts there are no spaces, and a line over a consonant warns that it makes a syllable all by itself, as in ⲣⲣⲟ, “erro”; here it isn't written. Nobody has heard Sahidic spoken: the sound is reconstructed. Tap a letter to see its name and an example.",
+"letras":[
+["alpha","a","Greek alpha. It is worth 1."],
+["","b","Beta. Soft, almost v, between vowels. It is worth 2."],
+["","g","Almost only in Greek words. It is worth 3."],
+["","d","Also almost only in Greek words. It is worth 4."],
+["","e","A short e. It is worth 5."],
+["","z, s","Very rare. It is worth 7."],
+["","long e","It looks like an H, but it is a vowel. It is worth 8."],
+["","t","A t with a puff of breath, or ⲧ and ϩ together. It is worth 9."],
+["","i","With a ⲉ in front, ⲉⲓ, it sounds the same. It is worth 10."],
+["","k","As in kilo. It is worth 20."],
+["","l","The l in leaf. It is worth 30."],
+["","m","The m in man. It is worth 40."],
+["","n","The n in net. Before another consonant it sounds “en”. It is worth 50."],
+["","ks","It sounds like x. It is worth 60."],
+["","o","A short o. It is worth 70."],
+["","p","The p. Stuck on in front it means “the”. It is worth 80."],
+["","r","It looks like a p, but it is the r. It is worth 100."],
+["","s","It looks like a c, but it is the s. It is worth 200."],
+["","t","The t. Stuck on in front it means “the”, for feminine words. It is worth 300."],
+["","u, i","After another vowel it sounds u. With ⲟ, ⲟⲩ, it is the oo in moon. It is worth 400."],
+["","p","A p with a puff of breath. In Greek words, f. It is worth 500."],
+["","k","A k with a puff of breath, almost only in Greek words. It is worth 600."],
+["","ps","Two sounds in one letter. It is worth 700."],
+["","long o","Omega. It is worth 800."],
+["","sh","The sh in show. It is the first of the Egyptian ones."],
+["","f","It comes from the hieroglyph of the viper. At the end of a verb it means “he”. It is worth 90."],
+["","h","The h in house."],
+["janja","ch","The ch in church, or the j in John."],
+["","ky, ch","Between k and ch: it is written ky. In the northern dialect it is a ch."],
+["","ti","The only letter that is a syllable. It is also the verb to give."]],
+"grupos":[
+"They are the A, B, E, Z and H you know, rounded. Careful with ⲏ: it is a long e.",
+"ⲕ, ⲙ and ⲛ can be read without thinking.",
+"The ones that mislead: ⲣ is r, ⲥ is s and ⲩ is usually u.",
+"ⲭ, ⲯ and ⲱ turn up little, except omega.",
+"The Egyptian ones: none comes from Greek. There is another, ϧ, a strong kh, which Sahidic doesn't use."],
+"ejemplos":["Philagrios, a monk"],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Afroasiatic",
+"Egyptian"
+],
+"hablantes": "Nobody from birth for some three hundred years",
+"detalle": "It is the last stage of the language of the pharaohs. The Coptic Church still sings it at mass, in the northern Bohairic dialect, and there are families and groups trying to speak it again. This course teaches Sahidic, that of the south, which was the literary language until the 11th century.",
+"historia": [
+"Egyptian began to be written around 3200 BC. In the 2nd and 3rd centuries the Christians of Egypt left the ancient script and used the Greek alphabet with a few more letters: that is Coptic.",
+"From the 4th to the 7th centuries there are Bibles, lives of saints, letters, recipes and the Gnostic texts of Nag Hammadi. Shenoute of Atripe was its best writer.",
+"The Arabs conquered Egypt in 641, and Arabic became the language of the administration and then everyone's. In Upper Egypt Coptic held out longer, perhaps until the 17th century. In 1822 it helped Champollion decipher the hieroglyphs."
+],
+"fuentes": [
+[
+"Wikipedia: Coptic language",
+"https://en.wikipedia.org/wiki/Coptic_language"
+],
+[
+"Coptic Scriptorium",
+"https://copticscriptorium.org/"
+]
+]
+},
+
+"arte":"A Coptic monastery in the desert, with domes and two towers with crosses, palm trees, the Nile with a felucca and a monk reading a book",
+
+"creditos":"# Sources of the Coptic course\n\nVariety: Sahidic, in the spelling of the edited texts. Without the lines over consonants.\n\nSentences: none is made up. They come from texts from the 4th century onwards.\n\n- [Coptic Scriptorium](https://copticscriptorium.org), read in the corpus [UD Coptic Scriptorium](https://github.com/UniversalDependencies/UD_Coptic-Scriptorium), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). From that corpus nothing of Sahidica has been used (Gospel of Mark and 1 Corinthians), which is © 2000-2006 J. Warren Wells and has terms of its own.\n- Many sentences are pieces of a longer one. ϫⲉ has been separated from the following word and the punctuation removed.\n- Translations: written for the course, with the one in the corpus in view. For “I was hungry”, “He said yes” and one or two more, the corpus has no translation.\n\nWords: chosen from memory, not checked one by one against a dictionary.\n\nTransliteration and pronunciation guide: worked out by a program. The sound of Sahidic is reconstructed and approximate.\n\nTexts: the “Life of John Kalybites” and the quotation from Matthew 25, from the same corpus; the Lord's Prayer in Bohairic, from the article [Coptic script](https://en.wikipedia.org/wiki/Coptic_script).\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. Translations, pronunciation, grammar and culture notes were written for the course. No specialist has reviewed them.\n\nFlag: our own drawing with a Coptic cross. It isn't the flag of any organisation. Cover and border: drawn for the app.\n\nThe code of each sentence is that of the corpus.\n=etiquetas\n\n## Who is it?\n- ⲛⲓⲙ ⲡⲉ — Who is it? (life_john_kalybites-life_john_kal_01_s0120)\n- ⲡⲉϥⲣⲁⲛ ⲡⲉ ⲉⲩⲧⲣⲟⲡⲓⲟⲥ — His name is Eutropios (life_john_kalybites-life_john_kal_01_s0006)\n\n## The family\n- ⲱ ⲡⲥⲟⲛ — Oh, brother! (pseudo_flavianus-psflavianus_encomium_01_s0054)\n- ⲱ ⲓⲱϩⲁⲛⲛⲏⲥ ⲡⲁϣⲏⲣⲉ ⲙⲙⲉⲣⲓⲧ — Oh, John, my dear son! (life_john_kalybites-life_john_kal_01_s0124)\n\n## Light and darkness\n- ⲱ ⲡⲟⲩⲟⲉⲓⲛ ⲛⲛⲁⲃⲁⲗ — Oh, light of my eyes! (life_john_kalybites-life_john_kal_01_s0125)\n- ⲟⲩⲟⲉⲓⲛ ⲡⲉ ⲉⲃⲟⲗ ϩⲛⲟⲩⲟⲉⲓⲛ — It is light come out from a light (pseudo_ephrem-psephrem_letter_s0094)\n- ⲱ ⲡⲣⲏ — Oh, sun! (proclus_homilies-proclus_13_easter_s0081)\n\n## Knowing\n- ⲛϯⲥⲟⲟⲩⲛ ⲁⲛ — I do not know (life_john_kalybites-life_john_kal_01_s0121)\n- ⲥⲱⲧⲙ ⲁⲛⲟⲕ ϯⲛⲁⲧⲁⲙⲟⲕ — Listen, I will tell you (pseudo_flavianus-psflavianus_encomium_01_s0016)\n- ⲁⲛⲟⲛ ϩⲉⲛⲥⲁⲃⲉ — We are wise men (besa_letters-to_thieving_nuns_s0032)\n\n## The elder said\n- ⲡⲉϫⲉⲡⲥⲟⲛ ⲛⲁϥ ϫⲉ ⲉⲧⲃⲉⲟⲩ — The brother said to him: why? (apophthegmata_patrum-AP_133_n303_words_s0003)\n- ⲡⲉϫⲁⲡϩⲗⲗⲟ ⲛⲁϥ ϫⲉ ⲙⲡⲱⲣ — The elder said to him: don't do it (apophthegmata_patrum-AP_133_n303_words_s0002)\n- ⲡⲉϫⲁϥ ϫⲉ ⲥⲉ — He said yes (apophthegmata_patrum-AP_126_n132_pigs_s0014)\n\n## The body\n- ⲁⲥⲡⲁⲍⲉ ⲙⲙⲟϥ — Greet him (pseudo_ephrem-psephrem_letter_s0078)\n- ⲁⲥⲡⲁⲍⲉ ⲛⲛⲉϥϭⲓϫ ⲙⲛⲛⲉϥⲟⲩⲣⲏⲏⲧⲉ — Greet his hands and his feet (pseudo_ephrem-psephrem_letter_s0081)\n- ⲟⲩⲟⲓ ⲛⲁⲓ — Woe to me! (life_john_kalybites-life_john_kal_01_s0119)\n\n## Bread and water\n- ⲙⲡⲣⲟⲩⲱⲙ ⲉⲣⲉⲡⲣⲏ ⲛⲃⲟⲗ — Do not eat while the sun is outside (pseudo_ephrem-psephrem_letter_s0061)\n- ⲁⲛⲟⲩⲉⲙⲟⲉⲓⲕ ⲙⲛⲛⲉⲛⲉⲣⲏⲩ — We ate bread together (life_onnophrius-life_onnophrius_01_s0041)\n\n## Hunger and thirst\n- ⲁⲓϩⲕⲟ ⲅⲁⲣ ⲁⲧⲉⲧⲛⲧⲙⲟⲓ — For I was hungry and you gave me food (pseudo_athanasius_discourses-mercy_judgment_s0071)\n- ⲁⲓⲉⲓⲃⲉ ⲁⲧⲉⲧⲛⲧⲥⲟⲓ — I was thirsty and you gave me drink (pseudo_athanasius_discourses-mercy_judgment_s0072)\n\n## Counting to six\n- ⲛⲥⲟⲡ ⲥⲛⲁⲩ ⲙⲙⲏⲛⲉ — Twice a day (pseudo_ephrem-psephrem_letter_s0064)\n- ⲛⲉⲣⲉϣⲟⲙⲛⲧ ⲛϣⲏⲣⲉ ϣⲟⲟⲡ ⲛⲁⲩ — There were three sons who were for them (life_john_kalybites-life_john_kal_01_s0008)\n\n## By day and by night\n- ⲙⲡⲉϩⲟⲟⲩ ⲙⲛⲧⲉⲩϣⲏ — By day and by night (pseudo_ephrem-psephrem_letter_s0071)\n- ϩⲛⲁϣ ⲛϩⲟⲟⲩ — On what day? (proclus_homilies-proclus_13_easter_s0047)\n\n## The city\n- ⲧⲱⲟⲩⲛ ⲛⲧⲛⲃⲱⲕ — Get up and let us go (life_john_kalybites-life_john_kal_01_s0097)\n- ⲧⲡⲟⲗⲓⲥ ⲇⲉ ⲧⲏⲣⲥ ⲁⲥⲛⲟⲉⲓⲛ — And the whole city trembled (martyrdom_victor-martyrdom_victor_01_s0047)\n\n## The monastery\n- ⲧⲱⲟⲩⲛ ⲛⲧⲛϣⲗⲏⲗ — Get up and let us pray (pseudo_flavianus-psflavianus_encomium_01_s0093)\n- ⲛⲧⲉⲣⲟⲩϣⲗⲏⲗ ⲇⲉ ⲁⲩϩⲙⲟⲟⲥ — And when they prayed, they sat down (pseudo_flavianus-psflavianus_encomium_01_s0094)\n\n## The desert\n- ⲁⲓⲧⲱⲟⲩⲛ ⲁⲓⲉⲓ ⲉⲃⲟⲗ — I got up and went out (life_onnophrius-life_onnophrius_01_s0050)\n- ⲧⲱⲟⲩⲛ ⲙⲁⲣⲟⲛ ⲉⲃⲟⲗ ϩⲙⲡⲉⲓⲙⲁ — Get up, let's go out from this place (life_onnophrius-life_onnophrius_01_s0047)\n- ⲁⲓⲃⲱⲕ ⲉϯⲉⲣⲏⲙⲓⲁ — I left for this wilderness (life_onnophrius-life_onnophrius_01_s0050)\n\n## Animals\n- ⲙⲡⲙⲟⲩⲓ ⲙⲛⲧⲁⲣⲝ — The lion and the she-bear (pseudo_flavianus-psflavianus_encomium_01_s0037)\n- ⲛϣⲟⲙⲛⲧ ⲛⲥⲟⲡ — Three times (life_cyrus-life_cyrus_01_s0010)\n\n## On the ship\n- ⲁϥⲉⲓ ⲛϭⲓⲟⲩⲧⲏⲩ ⲉⲛⲁⲛⲟⲩϥ — There came a good wind (life_john_kalybites-life_john_kal_01_s0100)\n- ⲁϥⲃⲱⲕ ⲛϭⲓⲡⲛⲉⲉϥ ⲙⲡϫⲟⲉⲓ — The sailor of the ship left (life_john_kalybites-life_john_kal_01_s0101)\n\n## The emperor\n- ⲁϥⲃⲱⲕ ⲇⲉ ⲛϭⲓⲡϩⲙϩⲁⲗ — And the servant left (life_john_kalybites-life_john_kal_01_s0107)\n- ⲡϣⲏⲣⲉ ⲡⲉ ⲙⲡⲣⲣⲟ — He is the son of the emperor (life_cyrus-life_cyrus_01_s0063)\n\n## Books\n- ⲁϥⲛⲁⲩ ⲅⲁⲣ ⲉⲡϣⲟⲩϣⲧ ⲉϥⲙⲉϩ ⲛϫⲱⲱⲙⲉ — For he saw the window full of books (apophthegmata_patrum-AP_028_serapion_02_s0004)\n- ϥⲥⲏϩ ⲅⲁⲣ — For it is written (pseudo_ephrem-psephrem_letter_s0058)\n\n## Peace and joy\n- ⲥⲙⲟⲩ ⲉⲣⲟⲛ ϩⲁⲙⲏⲛ — Bless us, amen (life_onnophrius-life_onnophrius_01_s0002)\n- ϩⲛⲟⲩⲉⲓⲣⲏⲛⲏ ⲛⲧⲉⲡⲛⲟⲩⲧⲉ ϩⲁⲙⲏⲛ — In peace of God, amen (pseudo_flavianus-psflavianus_encomium_01_s0006)\n- ⲣⲁϣⲉ ⲛⲙⲙⲁϥ — Rejoice with him (pseudo_ephrem-psephrem_letter_s0077)\n\n## Children of light\n- ⲙⲟⲟϣⲉ ϩⲱⲥ ϣⲏⲣⲉ ⲙⲡⲟⲩⲟⲉⲓⲛ — Walk like children of light (besa_letters-on_vigilance_s0005)\n- ⲁⲩⲱ ⲉⲩⲧⲛⲧⲱⲛ ⲉⲡⲟⲩⲟⲉⲓⲛ ⲙⲡⲉϩⲟⲟⲩ — And they resemble the light by day (shenoute_a22-a22_YA421-428_s0014)\n\n## Farewell\n- ⲟⲩϫⲁⲓ ϩⲙⲡϫⲟⲉⲓⲥ ⲡⲁⲙⲉⲣⲓⲧ ⲛϣⲏⲣⲉ — Health in the Lord, my beloved son (pseudo_ephrem-psephrem_letter_s0105)\n- ⲛⲁⲓ ⲧⲏⲣⲟⲩ ⲥⲉⲛⲁⲧⲁⲕⲟ — All these things will perish (martyrdom_victor-martyrdom_victor_01_s0081)\n"}

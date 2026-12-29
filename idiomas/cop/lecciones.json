@@ -1,0 +1,384 @@
+{"niveles":[
+["A0","Dijo el anciano","Presentarse, la familia, preguntar, comer y beber, contar y la ciudad, con frases de los monjes del desierto.",[0,1,2,3,4,5,6,7,8,9,10,11]],
+["A1","El monasterio blanco","El desierto, los animales, el Nilo, los libros, la paz y la despedida.",[12,13,14,15,16,17,18,19]]],
+
+"lecciones":[
+{"n":"¿Quién es?",
+"w":[
+["ⲣⲁⲛ","ran","nombre","","","ran"],
+["ⲁⲛⲟⲕ","anok","yo","","","anok"],
+["ⲛⲧⲟⲕ","ntok","tú","","A una mujer, ⲛⲧⲟ.","entok"],
+["ⲛⲧⲟϥ","ntof","él","","","entof"],
+["ⲛⲧⲟⲥ","ntos","ella","","","entos"],
+["ⲛⲓⲙ","nim","quién","","","nim"]],
+"f":[
+["ⲡⲉϥⲣⲁⲛ","pefran","su nombre","","","pefran"],
+["ⲡⲉ","pe","es","","","pe"],
+["ⲉⲩⲧⲣⲟⲡⲓⲟⲥ","eutropios","Eutropio","","","eutropios"]],
+"p":[
+["ⲛⲓⲙ ⲡⲉ","nim pe","¿Quién es?",[],"nim pe"],
+["ⲡⲉϥⲣⲁⲛ ⲡⲉ ⲉⲩⲧⲣⲟⲡⲓⲟⲥ","pefran pe eutropios","Su nombre es Eutropio",[],"pefran pe eutropios"]],
+"g":["La última etapa del egipcio","El copto es el egipcio de las pirámides, tres mil años después. En el siglo III dejaron los jeroglíficos y empezaron a escribirlo con letras griegas, más siete propias. Aquí tienes el dialecto sahídico, el del sur, que fue la lengua literaria. Las frases son reales: vidas de santos, sermones y sentencias de monjes.",[]]},
+
+{"n":"La familia",
+"w":[
+["ⲉⲓⲱⲧ","eiōt","padre","","","yoot"],
+["ⲙⲁⲁⲩ","maau","madre","","","maau"],
+["ϣⲏⲣⲉ","šēre","hijo","","","sheere"],
+["ϣⲉⲉⲣⲉ","šeere","hija","","","sheere"],
+["ⲥⲟⲛ","son","hermano","","Así se llaman también los monjes entre ellos.","son"],
+["ⲥⲱⲛⲉ","sōne","hermana","","","soone"]],
+"f":[
+["ⲱ","ō","oh","","","oo"],
+["ⲡⲥⲟⲛ","pson","el hermano","","","pson"],
+["ⲓⲱϩⲁⲛⲛⲏⲥ","iōhannēs","Juan","","","ioojannees"],
+["ⲡⲁϣⲏⲣⲉ","pašēre","mi hijo","","","pasheere"],
+["ⲙⲙⲉⲣⲓⲧ","mmerit","querido","","","emmerit"]],
+"p":[
+["ⲱ ⲡⲥⲟⲛ","ō pson","¡Oh, hermano!",[],"oo pson"],
+["ⲱ ⲓⲱϩⲁⲛⲛⲏⲥ ⲡⲁϣⲏⲣⲉ ⲙⲙⲉⲣⲓⲧ","ō iōhannēs pašēre mmerit","¡Oh, Juan, mi hijo querido!",[],"oo ioojannees pasheere emmerit"]],
+"g":["Todo va pegado delante","El artículo y el posesivo se pegan al principio: ⲥⲟⲛ, hermano; ⲡⲥⲟⲛ, el hermano. ϣⲏⲣⲉ, hijo; ⲡⲁϣⲏⲣⲉ, mi hijo; ⲡⲉϥϣⲏⲣⲉ, su hijo. Con las femeninas, la ⲡ se cambia por ⲧ.",[0,1]]},
+
+{"n":"Luz y oscuridad",
+"w":[
+["ⲟⲩⲟⲉⲓⲛ","ouoein","luz","","","woin"],
+["ⲕⲁⲕⲉ","kake","oscuridad","","","kake"],
+["ⲣⲏ","rē","sol","","Es el nombre del dios Ra.","ree"],
+["ⲟⲟϩ","ooh","luna","","","ooj"],
+["ⲥⲓⲟⲩ","siou","estrella","","","siu"],
+["ⲃⲁⲗ","bal","ojo","","","bal"]],
+"f":[
+["ⲡⲟⲩⲟⲉⲓⲛ","pouoein","la luz","","","puoin"],
+["ⲛⲛⲁⲃⲁⲗ","nnabal","de mis ojos","","","ennabal"],
+["ⲉⲃⲟⲗ","ebol","fuera/salido","","","ebol"],
+["ϩⲛⲟⲩⲟⲉⲓⲛ","hnouoein","de una luz","","","jenuoin"],
+["ⲡⲣⲏ","prē","el sol","","","pree"]],
+"p":[
+["ⲱ ⲡⲟⲩⲟⲉⲓⲛ ⲛⲛⲁⲃⲁⲗ","ō pouoein nnabal","¡Oh, luz de mis ojos!",[],"oo puoin ennabal"],
+["ⲟⲩⲟⲉⲓⲛ ⲡⲉ ⲉⲃⲟⲗ ϩⲛⲟⲩⲟⲉⲓⲛ","ouoein pe ebol hnouoein","Es luz salida de una luz",[],"woin pe ebol jenuoin"],
+["ⲱ ⲡⲣⲏ","ō prē","¡Oh, sol!",[],"oo pree"]],
+"g":["Ra sigue ahí","ⲡⲣⲏ, el sol, es el mismo nombre del dios Ra. Muchas palabras coptas se reconocen en los jeroglíficos: gracias a que sabía copto, Champollion pudo descifrarlos en 1822.",[2]]},
+
+{"n":"Saber",
+"w":[
+["ⲥⲟⲟⲩⲛ","sooun","saber","","","soun"],
+["ϣⲁϫⲉ","šače","palabra/hablar","","","shache"],
+["ⲥⲱⲧⲙ","sōtm","escucha/oír","","","sootem"],
+["ϫⲱ","čō","decir/cantar","","","choo"],
+["ⲙⲉ","me","verdad","","","me"],
+["ⲥⲁⲃⲉ","sabe","sabio","","","sabe"]],
+"f":[
+["ⲛϯⲥⲟⲟⲩⲛ","ntisooun","no sé","","La negación son dos piezas: ⲛ- delante y ⲁⲛ detrás.","entisoun"],
+["ⲁⲛ","an","no (tras el verbo)","","","an"],
+["ϯⲛⲁⲧⲁⲙⲟⲕ","tinatamok","te lo contaré","","","tinatamok"],
+["ⲁⲛⲟⲛ","anon","nosotros","","","anon"],
+["ϩⲉⲛⲥⲁⲃⲉ","hensabe","unos sabios","","","jensabe"]],
+"p":[
+["ⲛϯⲥⲟⲟⲩⲛ ⲁⲛ","ntisooun an","No sé",[],"entisoun an"],
+["ⲥⲱⲧⲙ ⲁⲛⲟⲕ ϯⲛⲁⲧⲁⲙⲟⲕ","sōtm anok tinatamok","Escucha, yo te lo contaré",[],"sootem anok tinatamok"],
+["ⲁⲛⲟⲛ ϩⲉⲛⲥⲁⲃⲉ","anon hensabe","Nosotros somos unos sabios",[],"anon jensabe"]],
+"g":["No sé, no","Como en francés, el no se parte en dos y abraza al verbo: ⲛϯⲥⲟⲟⲩⲛ ⲁⲛ. Y «ser» a veces no se dice: nosotros, unos sabios. Quien lo escribe lo pone en boca de unos presumidos.",[0,2]]},
+
+{"n":"Dijo el anciano",
+"w":[
+["ⲉⲧⲃⲉⲟⲩ","etbeou","por qué","","","etbeu"],
+["ⲙⲡⲱⲣ","mpōr","no lo hagas","","","empoor"],
+["ⲥⲉ","se","sí","","","se"],
+["ⲧⲱⲛ","tōn","dónde","","","toon"],
+["ⲟⲩ","ou","qué","","","u"],
+["ϩⲗⲗⲟ","hllo","anciano","","En los textos de monjes, el maestro.","jello"]],
+"f":[
+["ⲡⲉϫⲉⲡⲥⲟⲛ","pečepson","dijo el hermano","","","pechepson"],
+["ⲛⲁϥ","naf","le (a él)","","","naf"],
+["ϫⲉ","če","que","","","che"],
+["ⲡⲉϫⲁⲡϩⲗⲗⲟ","pečaphllo","dijo el anciano","","","pechapjello"],
+["ⲡⲉϫⲁϥ","pečaf","dijo","","","pechaf"]],
+"p":[
+["ⲡⲉϫⲉⲡⲥⲟⲛ ⲛⲁϥ ϫⲉ ⲉⲧⲃⲉⲟⲩ","pečepson naf če etbeou","El hermano le dijo: ¿por qué?",[],"pechepson naf che etbeu"],
+["ⲡⲉϫⲁⲡϩⲗⲗⲟ ⲛⲁϥ ϫⲉ ⲙⲡⲱⲣ","pečaphllo naf če mpōr","El anciano le dijo: no lo hagas",[],"pechapjello naf che empoor"],
+["ⲡⲉϫⲁϥ ϫⲉ ⲥⲉ","pečaf če se","Dijo que sí",[],"pechaf che se"]],
+"g":["Los padres del desierto","En el siglo IV miles de egipcios se fueron a vivir al desierto. Allí nacieron los monasterios. Un discípulo preguntaba, el anciano contestaba una frase corta, y alguien la apuntaba: son los Apotegmas de los Padres, de donde sale esta conversación.",[0,1]]},
+
+{"n":"El cuerpo",
+"w":[
+["ⲁⲡⲉ","ape","cabeza","","","ape"],
+["ϭⲓϫ","kyič","mano","","","kyich"],
+["ⲟⲩⲉⲣⲏⲧⲉ","ouerēte","pie","","","wereete"],
+["ϩⲏⲧ","hēt","corazón/mente","","","jeet"],
+["ⲧⲁⲡⲣⲟ","tapro","boca","","","tapro"],
+["ⲙⲁⲁϫⲉ","maače","oreja","","","maache"]],
+"f":[
+["ⲁⲥⲡⲁⲍⲉ","aspaze","saluda","","","aspaze"],
+["ⲙⲙⲟϥ","mmof","a él","","","emmof"],
+["ⲛⲛⲉϥϭⲓϫ","nnefkyič","sus manos","","","ennefkyich"],
+["ⲙⲛⲛⲉϥⲟⲩⲣⲏⲏⲧⲉ","mnnefourēēte","y sus pies","","","mennefureete"],
+["ⲟⲩⲟⲓ","ouoi","ay","","","woi"],
+["ⲛⲁⲓ","nai","de mí/estas cosas","","","nai"]],
+"p":[
+["ⲁⲥⲡⲁⲍⲉ ⲙⲙⲟϥ","aspaze mmof","Salúdalo a él",[],"aspaze emmof"],
+["ⲁⲥⲡⲁⲍⲉ ⲛⲛⲉϥϭⲓϫ ⲙⲛⲛⲉϥⲟⲩⲣⲏⲏⲧⲉ","aspaze nnefkyič mnnefourēēte","Saluda sus manos y sus pies",[],"aspaze ennefkyich mennefureete"],
+["ⲟⲩⲟⲓ ⲛⲁⲓ","ouoi nai","¡Ay de mí!",[],"woi nai"]],
+"g":["Cómo recibir a un huésped","Son reglas para un monje joven: al que llega se le saluda con un beso en las manos y en los pies, se le lava y no se le pregunta de dónde viene. ⲁⲥⲡⲁⲍⲉ es palabra griega: de cada cinco palabras coptas, una lo es.",[1]]},
+
+{"n":"Pan y agua",
+"w":[
+["ⲟⲉⲓⲕ","oeik","pan","","","oik"],
+["ⲙⲟⲟⲩ","moou","agua","","","mou"],
+["ⲏⲣⲡ","ērp","vino","","","eerp"],
+["ⲧⲃⲧ","tbt","pez","","","tebt"],
+["ϩⲙⲟⲩ","hmou","sal","","","jemu"],
+["ⲉⲃⲓⲱ","ebiō","miel","","","ebioo"]],
+"f":[
+["ⲙⲡⲣⲟⲩⲱⲙ","mprouōm","no comas","","","empruoom"],
+["ⲉⲣⲉⲡⲣⲏ","ereprē","estando el sol","","","erepree"],
+["ⲛⲃⲟⲗ","nbol","en la calle/ahí fuera","","","enbol"],
+["ⲁⲛⲟⲩⲉⲙⲟⲉⲓⲕ","anouemoeik","comimos pan","","","anuemoik"],
+["ⲙⲛⲛⲉⲛⲉⲣⲏⲩ","mnnenerēu","juntos/unos con otros","","","mennenereeu"]],
+"p":[
+["ⲙⲡⲣⲟⲩⲱⲙ ⲉⲣⲉⲡⲣⲏ ⲛⲃⲟⲗ","mprouōm ereprē nbol","No comas estando el sol ahí fuera",[],"empruoom erepree enbol"],
+["ⲁⲛⲟⲩⲉⲙⲟⲉⲓⲕ ⲙⲛⲛⲉⲛⲉⲣⲏⲩ","anouemoeik mnnenerēu","Comimos pan juntos",[],"anuemoik mennenereeu"]],
+"g":["El verbo empieza por el tiempo","ⲁ- delante marca el pasado, luego va la persona y luego el verbo: ⲁ-ⲛ-ⲟⲩⲱⲙ, comimos. Para prohibir se pone ⲙⲡⲣ-. La primera frase es una regla para un monje joven: en el desierto se comía una vez al día, después de ponerse el sol.",[0,1]]},
+
+{"n":"Hambre y sed",
+"w":[
+["ϩⲕⲟ","hko","tener hambre","","","jeko"],
+["ⲉⲓⲃⲉ","eibe","tener sed","","","ibe"],
+["ⲟⲩⲱⲙ","ouōm","comer","","","woom"],
+["ⲥⲱ","sō","beber","","","soo"],
+["ϣⲙⲙⲟ","šmmo","extranjero","","","shemmo"],
+["ϩⲏⲕⲉ","hēke","pobre","","","jeeke"]],
+"f":[
+["ⲁⲓϩⲕⲟ","aihko","tuve hambre","","","aijko"],
+["ⲅⲁⲣ","gar","pues","","","gar"],
+["ⲁⲧⲉⲧⲛⲧⲙⲟⲓ","atetntmoi","me disteis de comer","","","atetentmoi"],
+["ⲁⲓⲉⲓⲃⲉ","aieibe","tuve sed","","","aiibe"],
+["ⲁⲧⲉⲧⲛⲧⲥⲟⲓ","atetntsoi","me disteis de beber","","","atetentsoi"]],
+"p":[
+["ⲁⲓϩⲕⲟ ⲅⲁⲣ ⲁⲧⲉⲧⲛⲧⲙⲟⲓ","aihko gar atetntmoi","Pues tuve hambre y me disteis de comer",[],"aijko gar atetentmoi"],
+["ⲁⲓⲉⲓⲃⲉ ⲁⲧⲉⲧⲛⲧⲥⲟⲓ","aieibe atetntsoi","Tuve sed y me disteis de beber",[],"aiibe atetentsoi"]],
+"g":["Una frase entera en una palabra","ⲁⲧⲉⲧⲛⲧⲙⲟⲓ se parte así: ⲁ, pasado; ⲧⲉⲧⲛ, vosotros; ⲧⲙⲟ, dar de comer; ⲓ, a mí. Es del Evangelio de Mateo, citado en un sermón. El texto entero lo tienes en «Poemas».",[0,1]]},
+
+{"n":"Contar hasta seis",
+"w":[
+["ⲟⲩⲁ","oua","uno","","","wa"],
+["ⲥⲛⲁⲩ","snau","dos","","","snau"],
+["ϣⲟⲙⲛⲧ","šomnt","tres","","","shoment"],
+["ϥⲧⲟⲟⲩ","ftoou","cuatro","","","ftou"],
+["ϯⲟⲩ","tiou","cinco","","","tiu"],
+["ⲥⲟⲟⲩ","soou","seis","","","sou"]],
+"f":[
+["ⲛⲥⲟⲡ","nsop","veces","","","ensop"],
+["ⲙⲙⲏⲛⲉ","mmēne","al día","","","emmeene"],
+["ⲛⲉⲣⲉϣⲟⲙⲛⲧ","nerešomnt","eran tres","","","nereshoment"],
+["ⲛϣⲏⲣⲉ","nšēre","hijos (tras un número)","","","ensheere"],
+["ϣⲟⲟⲡ","šoop","que había","","","shoop"],
+["ⲛⲁⲩ","nau","para ellos","","","nau"]],
+"p":[
+["ⲛⲥⲟⲡ ⲥⲛⲁⲩ ⲙⲙⲏⲛⲉ","nsop snau mmēne","Dos veces al día",[],"ensop snau emmeene"],
+["ⲛⲉⲣⲉϣⲟⲙⲛⲧ ⲛϣⲏⲣⲉ ϣⲟⲟⲡ ⲛⲁⲩ","nerešomnt nšēre šoop nau","Eran tres hijos los que había para ellos",[],"nereshoment ensheere shoop nau"]],
+"g":["No existe «tener»","En copto las cosas están para alguien: tenían tres hijos es, palabra por palabra, «tres hijos había para ellos». Dos veces al día, mañana y tarde, es lo que tenía que visitar un monje al hermano enfermo.",[0,1]]},
+
+{"n":"De día y de noche",
+"w":[
+["ⲥⲁϣϥ","sašf","siete","","","sashf"],
+["ϣⲙⲟⲩⲛ","šmoun","ocho","","","shmun"],
+["ⲯⲓⲧ","psit","nueve","","","psit"],
+["ⲙⲏⲧ","mēt","diez","","","meet"],
+["ϩⲟⲟⲩ","hoou","día","","","jou"],
+["ⲣⲟⲙⲡⲉ","rompe","año","","","rompe"]],
+"f":[
+["ⲙⲡⲉϩⲟⲟⲩ","mpehoou","de día","","","empejou"],
+["ⲙⲛⲧⲉⲩϣⲏ","mnteušē","y de noche","","","menteushee"],
+["ϩⲛⲁϣ","hnaš","en qué","","","jenash"],
+["ⲛϩⲟⲟⲩ","nhoou","día (tras «qué»)","","","enjou"]],
+"p":[
+["ⲙⲡⲉϩⲟⲟⲩ ⲙⲛⲧⲉⲩϣⲏ","mpehoou mnteušē","De día y de noche",[],"empejou menteushee"],
+["ϩⲛⲁϣ ⲛϩⲟⲟⲩ","hnaš nhoou","¿En qué día?",[],"jenash enjou"]],
+"g":["Los meses de los faraones","El calendario copto tiene doce meses de treinta días y uno pequeño de cinco o seis. Empieza en Thout, el mes del dios Thot, en septiembre. Los campesinos egipcios aún lo usan para saber cuándo sembrar. Los años se cuentan desde el 284, la era de los mártires.",[0]]},
+
+{"n":"La ciudad",
+"w":[
+["ⲏⲓ","ēi","casa","","","eei"],
+["ⲣⲟ","ro","puerta","","","ro"],
+["ⲡⲟⲗⲓⲥ","polis","ciudad","","","polis"],
+["ϩⲓⲏ","hiē","camino","","","jiee"],
+["ⲃⲱⲕ","bōk","ve/ir","","","book"],
+["ⲧⲱⲟⲩⲛ","tōoun","levántate","","","tooun"]],
+"f":[
+["ⲛⲧⲛⲃⲱⲕ","ntnbōk","y marchémonos","","","entenbook"],
+["ⲧⲡⲟⲗⲓⲥ","tpolis","la ciudad","","","tpolis"],
+["ⲇⲉ","de","pero/y (detrás)","","","de"],
+["ⲧⲏⲣⲥ","tērs","entera","","","teers"],
+["ⲁⲥⲛⲟⲉⲓⲛ","asnoein","tembló","","","asnoin"]],
+"p":[
+["ⲧⲱⲟⲩⲛ ⲛⲧⲛⲃⲱⲕ","tōoun ntnbōk","Levántate y marchémonos",[],"tooun entenbook"],
+["ⲧⲡⲟⲗⲓⲥ ⲇⲉ ⲧⲏⲣⲥ ⲁⲥⲛⲟⲉⲓⲛ","tpolis de tērs asnoein","Y la ciudad entera tembló",[],"tpolis de teers asnoin"]],
+"g":["Faraón es «casa grande»","ⲏⲓ, casa, es el antiguo pr de «per-aa», la casa grande, el palacio: de ahí viene faraón. Rakote, ⲣⲁⲕⲟⲧⲉ, es como los coptos siguieron llamando a Alejandría, por la aldea que había antes de Alejandro. La ciudad que tiembla es la de la «Pasión de san Víctor», por el gentío que acude a ver al emperador.",[1]]},
+
+{"n":"El monasterio",
+"w":[
+["ϣⲗⲏⲗ","šlēl","rezar","","","shleel"],
+["ϩⲙⲟⲟⲥ","hmoos","siéntate/sentarse","","","jemoos"],
+["ⲛⲟⲩⲧⲉ","noute","dios","","","nute"],
+["ϫⲟⲉⲓⲥ","čoeis","señor","","","chois"],
+["ⲉⲕⲕⲗⲏⲥⲓⲁ","ekklēsia","iglesia","","","ekkleesia"],
+["ⲙⲟⲛⲁⲭⲟⲥ","monakhos","monje","","","monakos"]],
+"f":[
+["ⲛⲧⲛϣⲗⲏⲗ","ntnšlēl","y recemos","","","entenshleel"],
+["ⲛⲧⲉⲣⲟⲩϣⲗⲏⲗ","nteroušlēl","cuando rezaron","","","enterushleel"],
+["ⲁⲩϩⲙⲟⲟⲥ","auhmoos","se sentaron","","","aujmoos"]],
+"p":[
+["ⲧⲱⲟⲩⲛ ⲛⲧⲛϣⲗⲏⲗ","tōoun ntnšlēl","Levántate y recemos",[],"tooun entenshleel"],
+["ⲛⲧⲉⲣⲟⲩϣⲗⲏⲗ ⲇⲉ ⲁⲩϩⲙⲟⲟⲥ","nteroušlēl de auhmoos","Y cuando rezaron, se sentaron",[],"enterushleel de aujmoos"]],
+"g":["ⲛⲟⲩⲧⲉ, de los faraones a la misa","La palabra para Dios es la misma que usaban los sacerdotes de Amón para los suyos: netjer. Hoy en Egipto hay millones de cristianos coptos. Hablan árabe, pero en sus iglesias se canta en copto; el que usan allí es el dialecto del norte, el bohaírico.",[0,1]]},
+
+{"n":"El desierto",
+"w":[
+["ϫⲁⲓⲉ","čaie","desierto","","","chaie"],
+["ⲧⲟⲟⲩ","toou","monte","","","tou"],
+["ⲃⲛⲛⲉ","bnne","palmera","","","benne"],
+["ϣⲏⲛ","šēn","árbol","","","sheen"],
+["ⲙⲁ","ma","lugar","","","ma"],
+["ⲕⲁϩ","kah","tierra","","","kaj"]],
+"f":[
+["ⲁⲓⲧⲱⲟⲩⲛ","aitōoun","me levanté","","","aitooun"],
+["ⲁⲓⲉⲓ","aiei","fui","","","aii"],
+["ⲙⲁⲣⲟⲛ","maron","vámonos","","","maron"],
+["ϩⲙⲡⲉⲓⲙⲁ","hmpeima","de este lugar","","","jempima"],
+["ⲁⲓⲃⲱⲕ","aibōk","me marché","","","aibook"],
+["ⲉϯⲉⲣⲏⲙⲓⲁ","etierēmia","a este yermo","","","etiereemia"]],
+"p":[
+["ⲁⲓⲧⲱⲟⲩⲛ ⲁⲓⲉⲓ ⲉⲃⲟⲗ","aitōoun aiei ebol","Me levanté y me fui fuera",[],"aitooun aii ebol"],
+["ⲧⲱⲟⲩⲛ ⲙⲁⲣⲟⲛ ⲉⲃⲟⲗ ϩⲙⲡⲉⲓⲙⲁ","tōoun maron ebol hmpeima","Levántate, vámonos fuera de este lugar",[],"tooun maron ebol jempima"],
+["ⲁⲓⲃⲱⲕ ⲉϯⲉⲣⲏⲙⲓⲁ","aibōk etierēmia","Me marché a este yermo",[],"aibook etiereemia"]],
+"g":["El oasis y la palabra oasis","Oasis viene del egipcio: en copto es ⲟⲩⲁϩⲉ. La historia es la de un ermitaño que encontró una cueva, una fuente y una palmera que le daba doce racimos al año, uno por mes.",[0,1,2]]},
+
+{"n":"Animales",
+"w":[
+["ⲙⲟⲩⲓ","moui","león","","","mui"],
+["ⲉⲥⲟⲟⲩ","esoou","oveja","","","esou"],
+["ϩⲧⲟ","hto","caballo","","","jto"],
+["ⲉⲙⲟⲩ","emou","gato","","","emu"],
+["ⲟⲩϩⲟⲣ","ouhor","perro","","","ujor"],
+["ⲙⲥⲁϩ","msah","cocodrilo","","","emsaj"]],
+"f":[
+["ⲙⲡⲙⲟⲩⲓ","mpmoui","al león","","","empmui"],
+["ⲙⲛⲧⲁⲣⲝ","mntarks","y a la osa","","","mentarks"],
+["ⲛϣⲟⲙⲛⲧ","nšomnt","tres (enlazado)","","","enshoment"]],
+"p":[
+["ⲙⲡⲙⲟⲩⲓ ⲙⲛⲧⲁⲣⲝ","mpmoui mntarks","Al león y a la osa",[],"empmui mentarks"],
+["ⲛϣⲟⲙⲛⲧ ⲛⲥⲟⲡ","nšomnt nsop","Tres veces",[],"enshoment ensop"]],
+"g":["Miau en egipcio","ⲉⲙⲟⲩ, gato, imita al animal: en tiempos de los faraones era miu. Y ⲙⲥⲁϩ, cocodrilo, sigue vivo en el árabe timsah. La primera frase habla de David, que de pastor mató al león y a la osa.",[0]]},
+
+{"n":"En el barco",
+"w":[
+["ⲧⲏⲩ","tēu","viento","","","teeu"],
+["ϫⲟⲉⲓ","čoei","barco","","","choi"],
+["ⲉⲓⲉⲣⲟ","eiero","río","","","yero"],
+["ⲑⲁⲗⲁⲥⲥⲁ","thalassa","mar","","","talassa"],
+["ⲛⲉⲉϥ","neef","marinero","","","neef"],
+["ϣⲛⲉ","šne","red","","","shne"]],
+"f":[
+["ⲁϥⲉⲓ","afei","llegó","","","afi"],
+["ⲛϭⲓⲟⲩⲧⲏⲩ","nkyioutēu","un viento (detrás del verbo)","","","enkyiuteeu"],
+["ⲉⲛⲁⲛⲟⲩϥ","enanouf","bueno","","","enanuf"],
+["ⲁϥⲃⲱⲕ","afbōk","se marchó","","","afbook"],
+["ⲛϭⲓⲡⲛⲉⲉϥ","nkyipneef","el marinero (detrás del verbo)","","","enkyipneef"],
+["ⲙⲡϫⲟⲉⲓ","mpčoei","del barco","","","empchoi"]],
+"p":[
+["ⲁϥⲉⲓ ⲛϭⲓⲟⲩⲧⲏⲩ ⲉⲛⲁⲛⲟⲩϥ","afei nkyioutēu enanouf","Llegó un viento bueno",[],"afi enkyiuteeu enanuf"],
+["ⲁϥⲃⲱⲕ ⲛϭⲓⲡⲛⲉⲉϥ ⲙⲡϫⲟⲉⲓ","afbōk nkyipneef mpčoei","El marinero del barco se marchó",[],"afbook enkyipneef empchoi"]],
+"g":["El Nilo es «el río»","ⲉⲓⲉⲣⲟ, río grande, es el Nilo, sin más nombre: en la Biblia hebrea quedó como ye'or. ⲛϭⲓ avisa de quién hace la acción cuando va detrás del verbo: llegó, a saber, un viento bueno.",[0]]},
+
+{"n":"El emperador",
+"w":[
+["ⲣⲱⲙⲉ","rōme","hombre/persona","","","roome"],
+["ⲥϩⲓⲙⲉ","shime","mujer","","","sjime"],
+["ϣⲃⲏⲣ","šbēr","amigo","","","shbeer"],
+["ϩⲙϩⲁⲗ","hmhal","siervo","","","jemjal"],
+["ⲣⲣⲟ","rro","emperador/rey","","","erro"],
+["ⲥϩⲁⲓ","shai","escribir","","","sjai"]],
+"f":[
+["ⲛϭⲓⲡϩⲙϩⲁⲗ","nkyiphmhal","el siervo (detrás del verbo)","","","enkyipjmjal"],
+["ⲡϣⲏⲣⲉ","pšēre","el hijo","","","psheere"],
+["ⲙⲡⲣⲣⲟ","mprro","del emperador","","","emperro"]],
+"p":[
+["ⲁϥⲃⲱⲕ ⲇⲉ ⲛϭⲓⲡϩⲙϩⲁⲗ","afbōk de nkyiphmhal","Y el siervo se marchó",[],"afbook de enkyipjmjal"],
+["ⲡϣⲏⲣⲉ ⲡⲉ ⲙⲡⲣⲣⲟ","pšēre pe mprro","Es el hijo del emperador",[],"psheere pe emperro"]],
+"g":["Otra vez la casa grande","ⲣⲣⲟ, rey, es la palabra faraón gastada por el uso: per-aa, prro. Al oírla, los coptos creyeron que la p era el artículo y la quitaron. Diocleciano, que persiguió a los cristianos, sale en muchas de estas historias.",[1]]},
+
+{"n":"Libros",
+"w":[
+["ϫⲱⲱⲙⲉ","čōōme","libro","","","choome"],
+["ϣⲟⲩϣⲧ","šoušt","ventana","","","shusht"],
+["ⲥⲃⲱ","sbō","enseñanza","","","sboo"],
+["ⲛⲟⲩⲃ","noub","oro","","","nub"],
+["ϩⲁⲧ","hat","plata","","","jat"],
+["ⲣⲡⲉ","rpe","templo","","","erpe"]],
+"f":[
+["ⲁϥⲛⲁⲩ","afnau","vio","","","afnau"],
+["ⲉⲡϣⲟⲩϣⲧ","epšoušt","la ventana (como objeto)","","","epshusht"],
+["ⲉϥⲙⲉϩ","efmeh","llena","","","efmej"],
+["ⲛϫⲱⲱⲙⲉ","nčōōme","de libros","","","enchoome"],
+["ϥⲥⲏϩ","fsēh","está escrito","","","fseej"]],
+"p":[
+["ⲁϥⲛⲁⲩ ⲅⲁⲣ ⲉⲡϣⲟⲩϣⲧ ⲉϥⲙⲉϩ ⲛϫⲱⲱⲙⲉ","afnau gar epšoušt efmeh nčōōme","Pues vio la ventana llena de libros",[],"afnau gar epshusht efmej enchoome"],
+["ϥⲥⲏϩ ⲅⲁⲣ","fsēh gar","Pues está escrito",[],"fseej gar"]],
+"g":["Los primeros libros con hojas","Los coptos fueron de los primeros en coser hojas en vez de enrollar papiros. En 1945 unos campesinos de Nag Hammadi encontraron en una tinaja trece libros del siglo IV, con evangelios que se creían perdidos, todos en copto.",[0]]},
+
+{"n":"Paz y alegría",
+"w":[
+["ⲉⲓⲣⲏⲛⲏ","eirēnē","paz","","","ireenee"],
+["ⲣⲁϣⲉ","raše","alégrate/alegría","","","rashe"],
+["ⲥⲙⲟⲩ","smou","bendice/bendecir","","","smu"],
+["ϩⲟⲧⲉ","hote","miedo","","","jote"],
+["ⲙⲉⲣⲉ","mere","amar","","","mere"],
+["ⲱⲛϩ","ōnh","vida","","","oonj"]],
+"f":[
+["ⲉⲣⲟⲛ","eron","nos","","","eron"],
+["ϩⲁⲙⲏⲛ","hamēn","amén","","","jameen"],
+["ϩⲛⲟⲩⲉⲓⲣⲏⲛⲏ","hnoueirēnē","en paz","","","jenuireenee"],
+["ⲛⲧⲉⲡⲛⲟⲩⲧⲉ","ntepnoute","de Dios","","","entepnute"],
+["ⲛⲙⲙⲁϥ","nmmaf","con él","","","enemmaf"]],
+"p":[
+["ⲥⲙⲟⲩ ⲉⲣⲟⲛ ϩⲁⲙⲏⲛ","smou eron hamēn","Bendícenos, amén",[],"smu eron jameen"],
+["ϩⲛⲟⲩⲉⲓⲣⲏⲛⲏ ⲛⲧⲉⲡⲛⲟⲩⲧⲉ ϩⲁⲙⲏⲛ","hnoueirēnē ntepnoute hamēn","En paz de Dios, amén",[],"jenuireenee entepnute jameen"],
+["ⲣⲁϣⲉ ⲛⲙⲙⲁϥ","raše nmmaf","Alégrate con él",[],"rashe enemmaf"]],
+"g":["De la llave de la vida a la cruz","ⲱⲛϩ, vida, es anj, el signo con forma de cruz con asa que llevan los dioses en la mano. Los coptos lo tomaron como cruz cristiana: se llama cruz ansada.",[1]]},
+
+{"n":"Hijos de la luz",
+"w":[
+["ⲙⲟⲟϣⲉ","mooše","andad/andar","","","mooshe"],
+["ⲛⲟϭ","noky","grande","","","noky"],
+["ⲕⲟⲩⲓ","koui","pequeño","","","kui"],
+["ⲃⲣⲣⲉ","brre","nuevo","","","berre"],
+["ⲁⲥ","as","viejo (de cosas)","","","as"],
+["ⲧⲃⲃⲟ","tbbo","purificar","","","tebbo"]],
+"f":[
+["ϩⲱⲥ","hōs","como","","","joos"],
+["ⲁⲩⲱ","auō","y","","","auoo"],
+["ⲙⲡⲟⲩⲟⲉⲓⲛ","mpouoein","de la luz","","","empuoin"],
+["ⲉⲩⲧⲛⲧⲱⲛ","eutntōn","se parecen","","","eutentoon"],
+["ⲉⲡⲟⲩⲟⲉⲓⲛ","epouoein","a la luz","","","epuoin"]],
+"p":[
+["ⲙⲟⲟϣⲉ ϩⲱⲥ ϣⲏⲣⲉ ⲙⲡⲟⲩⲟⲉⲓⲛ","mooše hōs šēre mpouoein","Andad como hijos de la luz",[],"mooshe joos sheere empuoin"],
+["ⲁⲩⲱ ⲉⲩⲧⲛⲧⲱⲛ ⲉⲡⲟⲩⲟⲉⲓⲛ ⲙⲡⲉϩⲟⲟⲩ","auō eutntōn epouoein mpehoou","Y se parecen a la luz de día",[],"auoo eutentoon epuoin empejou"]],
+"g":["Shenute","El mejor escritor copto fue Shenute, que dirigió el Monasterio Blanco, cerca de Sohag, más de sesenta años, entre los siglos IV y V. Escribía sermones furiosos contra los ricos, los paganos y los monjes flojos.",[0]]},
+
+{"n":"Que te vaya bien",
+"w":[
+["ⲟⲩϫⲁⲓ","oučai","salud/salvación","","Así se despedían en las cartas.","uchai"],
+["ⲙⲉⲣⲓⲧ","merit","amado","","","merit"],
+["ⲕⲟⲥⲙⲟⲥ","kosmos","mundo","","","kosmos"],
+["ϩⲁⲣⲉϩ","hareh","guardar","","","jarej"],
+["ϣⲁⲉⲛⲉϩ","šaeneh","para siempre","","","shaenej"],
+["ⲙⲟⲩ","mou","morir/muerte","","","mu"]],
+"f":[
+["ϩⲙⲡϫⲟⲉⲓⲥ","hmpčoeis","en el Señor","","","jempchois"],
+["ⲡⲁⲙⲉⲣⲓⲧ","pamerit","mi amado","","","pamerit"],
+["ⲧⲏⲣⲟⲩ","tērou","todos/todas","","","teeru"],
+["ⲥⲉⲛⲁⲧⲁⲕⲟ","senatako","se perderán","","","senatako"]],
+"p":[
+["ⲟⲩϫⲁⲓ ϩⲙⲡϫⲟⲉⲓⲥ ⲡⲁⲙⲉⲣⲓⲧ ⲛϣⲏⲣⲉ","oučai hmpčoeis pamerit nšēre","Salud en el Señor, mi amado hijo",[],"uchai jempchois pamerit ensheere"],
+["ⲛⲁⲓ ⲧⲏⲣⲟⲩ ⲥⲉⲛⲁⲧⲁⲕⲟ","nai tērou senatako","Todas estas cosas se perderán",[],"nai teeru senatako"]],
+"g":["Cuándo se dejó de hablar","El árabe llegó en el siglo VII, y poco a poco lo fue sustituyendo. En algunos pueblos del Alto Egipto se habló quizá hasta el siglo XVII. Con él se acabó una lengua que se había escrito cuatro mil años seguidos: ninguna otra tiene una historia tan larga.",[0,1]]}]}

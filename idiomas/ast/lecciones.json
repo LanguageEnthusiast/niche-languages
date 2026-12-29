@@ -1,0 +1,981 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar, hablar de tu familia y de tu casa, comer en la sidrería, contar, y decir qué tiempo hace.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","Por el camino","Días, ropa, viajes, escuela, trabajo y salud, decir lo que te gusta y leer refranes y leyendas.",[22,23,24,25,26,27,28,29,30,31]],
+["A2","Más asturiano","La ciudad, la hora, el amor, el trabajo, el campo y los recuerdos, y dar tu opinión.",[32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47]]],
+
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["hola","óla","hola","",""],
+["gracies","grácies","gracias","",""],
+["sí","sí","sí","",""],
+["non","non","no","","Para contestar. Delante de un verbo se dice nun."],
+["bien","bien","bien","",""],
+["adiós","adiós","adiós","",""]],
+"f":[
+["munches","múnches","muchas","",""],
+["amiga","amíga","amiga","",""],
+["paezme","paézme","me parece","",""]],
+"p":[
+["¡Hola, amiga!","óla amíga","¡Hola, amiga!",[]],
+["¡Munches gracies!","múnches grácies","¡Muchas gracias!",[]],
+["Paezme bien, sí","paézme bien sí","Me parece bien, sí",[]]],
+"g":["Cómo se lee","El asturiano, o bable, viene del latín, como el castellano, y se lee casi igual. Lo que más cambia es la x, que suena como la sh de «show»: xente, gente, se dice shénte. La ll y la y suenan como en castellano, y la h no suena. Muchas palabras acaban en -u donde el castellano tiene -o: perru, gatu, amigu. Y muchos femeninos plurales acaban en -es: gracies, cases. Debajo de cada palabra tienes una guía, con una tilde en la sílaba fuerte.",[]]},
+
+{"n":"Saludos",
+"w":[
+["bonos díes","bónos díes","buenos días","",""],
+["bones tardes","bónes tárdes","buenas tardes","",""],
+["bones nueches","bónes nuéches","buenas noches","",""],
+["hasta llueu","ásta llueu","hasta luego","",""],
+["por favor","por fabór","por favor","",""],
+["norabona","norabóna","enhorabuena","",""]],
+"f":[
+["dormíi","dormíi","dormid","",""],
+["a","a","a","",""],
+["tolos","tólos","todos los","",""],
+["pasaxeros","pasashéros","pasajeros","",""],
+["feliz","felíz","feliz","",""],
+["cumpleaños","cumpleáños","cumpleaños","",""]],
+"p":[
+["Bones nueches, dormíi bien","bónes nuéches dormíi bien","Buenas noches, dormid bien",[]],
+["Bonos díes a tolos pasaxeros","bónos díes a tólos pasashéros","Buenos días a todos los pasajeros",[]],
+["¡Feliz cumpleaños!","felíz cumpleáños","¡Feliz cumpleaños!",[]]],
+"g":["Todo junto","Tolos es «todos los» en una sola palabra; tolos díes, todos los días. En femenino, toles. El asturiano junta mucho las palabras pequeñas, y lo irás viendo en cada lección.",[1]]},
+
+{"n":"Preguntas",
+"w":[
+["quién","quién","quién","",""],
+["qué","qué","qué","",""],
+["ónde","ónde","dónde","",""],
+["cuándo","cuándo","cuándo","",""],
+["cómo","cómo","cómo","",""],
+["por qué","por qué","por qué","",""]],
+"f":[
+["faes","fáes","haces","",""],
+["nun","nun","no (con verbo)","",""],
+["lo","lo","lo","",""],
+["dixisti","dishísti","dijiste","",""],
+["se","se","se","",""],
+["llama","lláma","llama","",""]],
+"p":[
+["¿Qué faes?","qué fáes","¿Qué haces?",[]],
+["¿Cómo se llama?","cómo se lláma","¿Cómo se llama?",[]],
+["¿Por qué nun lo dixisti?","por qué nun lo dishísti","¿Por qué no lo dijiste?",[]]],
+"g":["Non y nun","Hay dos noes: non, para contestar, y nun, delante del verbo. Y fíjate en faes: donde el castellano perdió la f del latín, el asturiano la guarda. Facer es hacer; falar, hablar; fíu, hijo; fame, hambre.",[0,2]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["yo","yo","yo","",""],
+["tu","tu","tú","","Sin tilde."],
+["elli","élli","él","","También se oye él."],
+["ella","élla","ella","",""],
+["nós","nós","nosotros/nosotras","","También nosotros y nosotres."],
+["vós","bós","vosotros/vosotras","","También vosotros y vosotres."]],
+"f":[
+["soi","soi","soy","",""],
+["esi","ési","ese","",""],
+["ta","ta","está","",""],
+["amurniada","amurniáda","triste (ella)","",""],
+["facía","facía","hacía","",""],
+["cerveza","cerbéza","cerveza","",""]],
+"p":[
+["Soi yo","soi yo","Soy yo",[]],
+["Sí, esi soi yo","sí ési soi yo","Sí, ese soy yo",[]],
+["Ella ta amurniada","élla ta amurniáda","Ella está triste",[]],
+["Elli facía cerveza","élli facía cerbéza","Él hacía cerveza",[]]],
+"g":["Ser y tar","Como en castellano, hay dos verbos. Ser: soi, yes, ye, somos, sois, son. Y tar, que es estar sin el «es-»: toi, tas, ta, tamos, tais, tán.",[0,2]]},
+
+{"n":"¿Cómo estás?",
+"w":[
+["contentu","conténtu","contento","",""],
+["cansáu","cansáu","cansado","",""],
+["tranquilu","tranquílu","tranquilo","",""],
+["fartu","fártu","harto","",""],
+["solu","sólu","solo","",""],
+["malu","málu","malo","","Lo contrario es bonu, bueno."]],
+"f":[
+["toi","toi","estoy","",""],
+["mui","mui","muy","",""],
+["contigo","contígo","contigo","",""],
+["de","de","de","",""],
+["dicite","dicíte","decirte","",""],
+["que","que","que","",""]],
+"p":[
+["Toi cansáu","toi cansáu","Estoy cansado",[]],
+["Toi mui contentu contigo","toi mui conténtu contígo","Estoy muy contento contigo",[]],
+["Toi fartu de dicite que non","toi fártu de dicíte que non","Estoy harto de decirte que no",[]]],
+"g":["De -ado a -áu","Lo que en castellano acaba en -ado aquí acaba en -áu: cansáu, casáu. En femenino es -ada: cansada. Y lo que acaba en -ido, en -íu: perdíu, perdido.",[0]]},
+
+{"n":"Nombre y lengua",
+"w":[
+["nome","nóme","nombre","",""],
+["llingua","llíngua","lengua/idioma","",""],
+["pallabra","pallábra","palabra","",""],
+["asturianu","asturiánu","asturiano","",""],
+["amigu","amígu","amigo","",""],
+["falar","falár","hablar","",""]],
+"f":[
+["tien","tien","tiene","",""],
+["yes","yes","eres","",""],
+["pa","pa","para","",""],
+["tengo","téngo","tengo","",""],
+["un","un","un","",""],
+["chinu","chínu","chino","",""]],
+"p":[
+["¿Qué nome tien?","qué nóme tien","¿Qué nombre tiene?",[]],
+["¿Quién yes tu pa falar?","quién yes tu pa falár","¿Quién eres tú para hablar?",[]],
+["Tengo un amigu chinu","téngo un amígu chínu","Tengo un amigo chino",[]]],
+"g":["La ll del principio","Muchas palabras que en castellano empiezan por l, aquí empiezan por ll: llingua, lengua; lleche, leche; llobu, lobo; llibru, libro. Es una de las señas del asturiano.",[]]},
+
+{"n":"La familia",
+"w":[
+["pá","pá","papá/padre","","También padre."],
+["ma","ma","mamá/madre","","También madre."],
+["hermanu","ermánu","hermano","",""],
+["hermana","ermána","hermana","",""],
+["fíu","fíu","hijo","",""],
+["fía","fía","hija","",""]],
+"f":[
+["ye","ye","es","",""],
+["la","la","la","",""],
+["mio","mio","mi","",""],
+["ye'l","yel","es el","",""],
+["to","to","tu (de ti)","",""],
+["xeniu","shéniu","genio","",""]],
+"p":[
+["Ella nun ye la mio hermana","élla nun ye la mio ermána","Ella no es mi hermana (la mi hermana)",[]],
+["¿Quién ye'l to pá?","quién yel to pá","¿Quién es tu padre (el tu padre)?",[]],
+["Mio pá ye un xeniu","mio pá ye un shéniu","Mi padre es un genio",[]]],
+"g":["La mio casa","El asturiano pone artículo delante de mi, tu y su: la mio casa, «la mi casa»; el to perru, «el tu perro». Con la familia más cercana se puede quitar: mio pá, to ma. Y el artículo el se pega a la vocal que tiene delante: ye el se escribe ye'l.",[0,1,2]]},
+
+{"n":"La gente",
+"w":[
+["home","óme","hombre","",""],
+["muyer","muyér","mujer","",""],
+["neñu","néñu","niño","","También nenu."],
+["xente","shénte","gente","",""],
+["vieyu","biéyu","viejo","",""],
+["mozu","mózu","joven/mozo","",""]],
+"f":[
+["paez","paéz","parece","",""],
+["yera","yéra","era","",""],
+["una","úna","una","",""],
+["intelixente","intelishénte","inteligente","",""],
+["hai","ai","hay","",""],
+["perdíu","perdíu","perdido","",""]],
+"p":[
+["Paez un home","paéz un óme","Parece un hombre",[]],
+["Yera una muyer intelixente","yéra úna muyér intelishénte","Era una mujer inteligente",[]],
+["Hai un neñu perdíu","ai un néñu perdíu","Hay un niño perdido",[]]],
+"g":["Donde esperas una j","El sonido de la j castellana no es propio del asturiano. Donde el castellano dice gente o inteligente, aquí hay una x: xente, intelixente. Y donde dice mujer o viejo, una y: muyer, vieyu.",[1]]},
+
+{"n":"La casa",
+"w":[
+["casa","cása","casa","",""],
+["cuartu","cuártu","cuarto/habitación","",""],
+["llave","llábe","llave","",""],
+["cama","cáma","cama","",""],
+["ventana","bentána","ventana","",""],
+["mesa","mésa","mesa","",""]],
+"f":[
+["ú","ú","dónde está","",""],
+["les","les","las","",""],
+["llaves","llábes","llaves","",""],
+["nel","nel","en el","",""],
+["siéntome","siéntome","me siento","",""],
+["na","na","en la","",""]],
+"p":[
+["¿Ú les llaves?","ú les llábes","¿Dónde están las llaves?",[]],
+["Toi solu nel cuartu","toi sólu nel cuártu","Estoy solo en el cuarto",[]],
+["Siéntome solu na casa","siéntome sólu na cása","Me siento solo en la casa",[]]],
+"g":["Nel y na","En se junta con el artículo: nel, en el; na, en la; nos, en los; nes, en las. Y para preguntar dónde está algo basta con ú, sin verbo: ¿ú les llaves? Fíjate también en siéntome: el «me» va detrás del verbo, no delante.",[0,1,2]]},
+
+{"n":"Comer",
+"w":[
+["pan","pan","pan","",""],
+["agua","água","agua","",""],
+["lleche","lléche","leche","",""],
+["güevu","güébu","huevo","",""],
+["quesu","quésu","queso","",""],
+["xintar","shintár","comer (al mediodía)","","Comer, en general, es comer."]],
+"f":[
+["nuevu","nuébu","nuevo","",""],
+["y","i","y","",""],
+["ensin","ensín","sin","",""],
+["malo","málo","malo (el queso, el agua...)","",""],
+["xintando","shintándo","comiendo","",""],
+["pasta","pásta","pasta","",""]],
+"p":[
+["Toi xintando pasta","toi shintándo pásta","Estoy comiendo pasta",[]],
+["Mozu nuevu, pan y güevu","mózu nuébu pan i güébu","Mozo nuevo, pan y huevo",[]],
+["Quesu ensin pan ye malo","quésu ensín pan ye málo","Queso sin pan es malo",[]]],
+"g":["Malu, mala, malo","El asturiano tiene algo que casi ninguna otra lengua tiene: el neutro de materia. Las cosas que no se cuentan, como el queso, la leche, el agua o la gente, llevan el adjetivo en -o, sean masculinas o femeninas. Un quesu malu es una pieza mala; quesu malo, queso en general. Por eso se dice lleche frío y agua fresco.",[2]]},
+
+{"n":"En la sidrería",
+"w":[
+["chigre","chígre","sidrería/bar","",""],
+["sidra","sídra","sidra","",""],
+["fabada","fabáda","fabada","","Se hace con fabes, unas alubias blancas y grandes."],
+["mazana","mazána","manzana","",""],
+["pexe","péshe","pez/pescado","",""],
+["carne","cárne","carne","",""]],
+"f":[
+["barato","baráto","barato (la carne, el pan...)","",""],
+["comimos","comímos","comimos","",""],
+["mazanes","mazánes","manzanas","",""],
+["asturiana","asturiána","asturiana","",""],
+["meyor","meyór","mejor","",""]],
+"p":[
+["La carne ye barato","la cárne ye baráto","La carne es barata",[]],
+["Comimos les mazanes","comímos les mazánes","Comimos las manzanas",[]],
+["La fabada asturiana ye la meyor","la fabáda asturiána ye la meyór","La fabada asturiana es la mejor",[]]],
+"g":["La carne ye barato","No es un error: la carne no se cuenta, así que el adjetivo va en neutro, barato, aunque carne sea femenino. En el chigre, la sidra se escancia: se tira desde lo alto en un culín, un poco cada vez, y se bebe de un trago.",[0]]},
+
+{"n":"Animales de casa",
+"w":[
+["perru","pérru","perro","",""],
+["gatu","gátu","gato","",""],
+["vaca","báca","vaca","",""],
+["oveya","obéya","oveja","",""],
+["gochu","góchu","cerdo","",""],
+["burru","búrru","burro","",""]],
+"f":[
+["el","el","el","",""],
+["muerde","muérde","muerde","",""],
+["valgo","bálgo","valgo","",""],
+["más","más","más","",""],
+["muerra'l","muérral","muera el","",""],
+["muerra","muérra","muera","",""]],
+"p":[
+["¿El to perru muerde?","el to pérru muérde","¿Tu perro muerde?",[]],
+["Yo pa burru valgo más que tu","yo pa búrru bálgo más que tu","Yo para burro valgo más que tú",[]],
+["Muerra'l gatu, muerra fartu","muérral gátu muérra fártu","Muera el gato, muera harto",[]]],
+"g":["Perros, no perrus","La -u es solo del singular. En plural vuelve la o: perru, perros; gatu, gatos; gochu, gochos. Y los femeninos en -a hacen el plural en -es: vaca, vaques; oveya, oveyes.",[]]},
+
+{"n":"Contar",
+"w":[
+["ún","ún","uno","","Delante de un nombre, un."],
+["dos","dos","dos","",""],
+["trés","trés","tres","","Delante de un nombre se escribe sin tilde: tres díes."],
+["cuatro","cuátro","cuatro","",""],
+["cinco","cínco","cinco","",""],
+["seis","seis","seis","",""]],
+"f":[
+["xaponés","shaponés","japonés","",""],
+["vocales","bocáles","vocales","",""],
+["queden","quéden","quedan","",""],
+["namás","namás","nada más/solo","",""],
+["páxines","páshines","páginas","",""]],
+"p":[
+["Un, dos, trés, cuatro, cinco, seis","un dos trés cuátro cínco seis","Uno, dos, tres, cuatro, cinco, seis",[]],
+["El xaponés tien cinco vocales","el shaponés tien cínco bocáles","El japonés tiene cinco vocales",[]],
+["Queden namás que dos páxines","quéden namás que dos páshines","Quedan nada más que dos páginas",[]]],
+"g":["Namás","Namás es «nada más», y se usa a todas horas para decir solo o solamente. También se dice namái.",[2]]},
+
+{"n":"Contar más",
+"w":[
+["siete","siéte","siete","",""],
+["ocho","ócho","ocho","",""],
+["nueve","nuébe","nueve","",""],
+["diez","diez","diez","",""],
+["cien","cien","cien","",""],
+["mil","mil","mil","",""]],
+"f":[
+["despiértame","despiértame","despiértame","",""],
+["lleves","llébes","llevas","",""],
+["años","áños","años","",""],
+["en","en","en","",""],
+["Xapón","shapón","Japón","",""]],
+"p":[
+["Despiértame a les ocho","despiértame a les ócho","Despiértame a las ocho",[]],
+["Lleves diez años en Xapón","llébes diez áños en shapón","Llevas diez años en Japón",[]],
+["Siete, ocho, nueve, diez","siéte ócho nuébe diez","Siete, ocho, nueve, diez",[]]],
+"g":["Lleves, faes, tienes","La a de muchas terminaciones se vuelve e cuando detrás va una s o una n: tu lleves, llevas; elles lleven, llevan. Es lo mismo que pasa en cases y en vaques.",[1]]},
+
+{"n":"Los colores",
+"w":[
+["blancu","bláncu","blanco","",""],
+["negru","négru","negro","",""],
+["coloráu","coloráu","rojo","","También roxu, que puede ser rojizo o rubio."],
+["verde","bérde","verde","",""],
+["azul","azúl","azul","",""],
+["mariellu","mariéllu","amarillo","",""]],
+"f":[
+["l'océanu","locéanu","el océano","",""],
+["grande","gránde","grande","",""],
+["color","colór","color","",""],
+["primariu","primáriu","primario","",""],
+["guapa","guápa","guapa","",""]],
+"p":[
+["L'océanu ye mui grande y azul","locéanu ye mui gránde i azúl","El océano es muy grande y azul",[]],
+["El coloráu ye un color primariu","el coloráu ye un colór primáriu","El rojo es un color primario",[]],
+["Yera mui guapa","yéra mui guápa","Era muy guapa",[]]],
+"g":["Blancu, blanca, blanco","Los colores tienen las tres formas. Un perru blancu, una vaca blanca, y lo que no se cuenta, en -o: lleche blanco, ñeve blanco. El azul y el amarillo son los colores de la bandera: una cruz amarilla sobre azul.",[]]},
+
+{"n":"El cuerpo",
+"w":[
+["güeyu","güéyu","ojo","",""],
+["mano","máno","mano","",""],
+["cabeza","cabéza","cabeza","",""],
+["boca","bóca","boca","",""],
+["deu","deu","dedo","",""],
+["pelo","pélo","pelo","",""]],
+"f":[
+["míra-y","míra-i","mírale","",""],
+["los","los","los","",""],
+["güeyos","güéyos","ojos","",""],
+["míren-y","míren-i","le miran","",""],
+["muevo","muébo","muevo","",""],
+["llau","llau","lado","",""]],
+"p":[
+["Míra-y los güeyos","míra-i los güéyos","Mírale los ojos",[]],
+["Míren-y el deu","míren-i el deu","Le miran el dedo",[]],
+["Muevo la cabeza a un llau","muébo la cabéza a un llau","Muevo la cabeza a un lado",[]]],
+"g":["Güeyu, güevu, güei","Donde el castellano empieza por o o por hue, el asturiano suele tener güe: güeyu, ojo; güevu, huevo; güei, hoy. Y «le» se dice -y, pegado al verbo con un guion: míra-y, mírale. «Les» es -yos.",[0,1]]},
+
+{"n":"La tierra",
+"w":[
+["monte","mónte","monte","",""],
+["ríu","ríu","río","",""],
+["mar","mar","mar","",""],
+["árbol","árbol","árbol","",""],
+["viesca","biésca","bosque","",""],
+["camín","camín","camino","",""]],
+"f":[
+["vien","bien","viene","",""],
+["del","del","del","",""],
+["baxa","básha","baja","",""],
+["pel","pel","por el","",""],
+["subir","subír","subir","",""],
+["al","al","al","",""]],
+"p":[
+["El pexe vien del ríu","el péshe bien del ríu","El pez viene del río",[]],
+["Baxa pel camín","básha pel camín","Baja por el camino",[]],
+["Tengo de subir al árbol","téngo de subír al árbol","Tengo que subir al árbol",[]]],
+"g":["Tengo de subir","Para decir que hay que hacer algo se dice tener que o tener de: tengo que subir, tengo de subir. Y por también se junta con el artículo: pel camín, por el camino; pela viesca, por el bosque.",[1,2]]},
+
+{"n":"Los animales del monte",
+"w":[
+["osu","ósu","oso","",""],
+["llobu","llóbu","lobo","",""],
+["raposu","rapósu","zorro","",""],
+["corzu","córzu","corzo","",""],
+["xabaril","shabaríl","jabalí","",""],
+["páxaru","pásharu","pájaro","",""]],
+"f":[
+["son","son","son","",""],
+["cabres","cábres","cabras","",""],
+["val","bal","vale","",""],
+["dalo","dálo","darlo","",""],
+["qu'al","qual","que al","",""],
+["terrible","terríble","terrible","",""]],
+"p":[
+["¿Qué son seis cabres pa un llobu?","qué son seis cábres pa un llóbu","¿Qué son seis cabras para un lobo?",[]],
+["Val más dalo al llobu qu'al raposu","bal más dálo al llóbu qual rapósu","Más vale darlo al lobo que al zorro",[]],
+["Ye terrible","ye terríble","Es terrible",[]]],
+"g":["El osu de Asturias","En los montes de Asturias vive la mayor parte de los osos pardos de la península. El osu sale en muchos cuentos, y uno mató, según la crónica, al rey Favila, el hijo de Pelayo, en el año 739.",[]]},
+
+{"n":"El tiempo",
+"w":[
+["sol","sol","sol","",""],
+["orbayu","orbáyu","llovizna","","La lluvia fina de Asturias. Orbayar es lloviznar."],
+["ñeve","ñébe","nieve","",""],
+["vientu","biéntu","viento","",""],
+["fríu","fríu","frío","",""],
+["calor","calór","calor","","En femenino: la calor."]],
+"f":[
+["nes","nes","en las","",""],
+["cais","cais","calles","",""],
+["obreru","obréru","obrero","",""],
+["forma","fórma","forma","",""],
+["d'enerxía","denershía","de energía","",""]],
+"p":[
+["Hai ñeve nes cais","ai ñébe nes cais","Hay nieve en las calles",[]],
+["El sol ye'l meyor obreru","el sol yel meyór obréru","El sol es el mejor obrero",[]],
+["La calor ye una forma d'enerxía","la calór ye úna fórma denershía","El calor es una forma de energía",[]]],
+"g":["El apóstrofo","El asturiano quita vocales al hablar y también al escribir. De enerxía es d'enerxía; la agua, l'agua; que había, qu'había. Y el artículo el, detrás de vocal, se queda en 'l: ye'l meyor.",[1,2]]},
+
+{"n":"¿Cuándo?",
+"w":[
+["güei","güei","hoy","",""],
+["mañana","mañána","mañana","",""],
+["ayeri","ayéri","ayer","",""],
+["agora","agóra","ahora","",""],
+["siempre","siémpre","siempre","",""],
+["enxamás","enshamás","nunca","","También nunca."]],
+"f":[
+["día","día","día","",""],
+["llueve","lluébe","llueve","",""],
+["xarraos","sharráos","cántaros/jarras llenas","",""],
+["fueu","fueu","fuego","",""],
+["peligrosu","peligrósu","peligroso","",""]],
+"p":[
+["Güei ye'l mio día","güei yel mio día","Hoy es mi día",[]],
+["Güei llueve a xarraos","güei lluébe a sharráos","Hoy llueve a cántaros",[]],
+["El fueu siempre ye peligrosu","el fueu siémpre ye peligrósu","El fuego siempre es peligroso",[]]],
+"g":["Llover a xarraos","Un xarráu es una jarra llena, así que llover a xarraos es llover a jarras: a cántaros. Lo contrario es orbayar, cuando cae esa lluvia tan fina que no parece que moje.",[1]]},
+
+{"n":"Las estaciones",
+"w":[
+["primavera","primabéra","primavera","",""],
+["branu","bránu","verano","",""],
+["seronda","serónda","otoño","",""],
+["iviernu","ibiérnu","invierno","",""],
+["mes","mes","mes","",""],
+["añu","áñu","año","",""]],
+"f":[
+["xineru","shinéru","enero","",""],
+["tol","tol","todo el","",""],
+["ciclu","cíclu","ciclo","",""],
+["estación","estación","estación","",""],
+["variable","bariáble","variable","",""]],
+"p":[
+["Ye'l ciclu de la primavera","yel cíclu de la primabéra","Es el ciclo de la primavera",[]],
+["La seronda ye una estación mui variable","la serónda ye úna estación mui bariáble","El otoño es una estación muy variable",[]],
+["Xineru branu, iviernu tol añu","shinéru bránu ibiérnu tol áñu","Enero verano, invierno todo el año",[]]],
+"g":["Refranes del tiempo","La última frase es un refrán: si en enero hace tiempo de verano, el frío durará todo el año. Casi todos los refranes del campo asturiano hablan de los meses: xineru, febreru, marzu, abril, mayu, xunu, xunetu, agostu, setiembre, ochobre, payares, avientu.",[2]]},
+
+{"n":"Aquí y allí",
+"w":[
+["equí","equí","aquí","",""],
+["ellí","ellí","allí","",""],
+["arriba","arríba","arriba","",""],
+["abaxo","abásho","abajo","",""],
+["dientro","diéntro","dentro","",""],
+["fuera","fuéra","fuera","",""]],
+"f":[
+["quedes","quédes","te quedas","",""],
+["voi","boi","voy a","",""],
+["quedar","quedár","quedarme","",""],
+["con","con","con","",""],
+["vi","bi","vi","",""],
+["daquién","daquién","alguien","",""]],
+"p":[
+["¿Quedes equí?","quédes equí","¿Te quedas aquí?",[]],
+["Voi quedar equí con vós","boi quedár equí con bós","Voy a quedarme aquí con vosotros",[]],
+["Vi a daquién fuera","bi a daquién fuéra","Vi a alguien fuera",[]]],
+"g":["Voi quedar","Para decir lo que vas a hacer no hace falta la «a»: voi quedar, voy a quedarme; vamos ganar, vamos a ganar. Has llegado al final del A0.",[1]]},
+
+{"n":"La semana",
+"w":[
+["llunes","llúnes","lunes","",""],
+["xueves","shuébes","jueves","",""],
+["vienres","biénres","viernes","",""],
+["sábadu","sábadu","sábado","",""],
+["domingu","domíngu","domingo","",""],
+["selmana","selmána","semana","",""]],
+"f":[
+["vémonos","bémonos","nos vemos","",""],
+["domingueru","dominguéru","dominguero","",""],
+["quier","quier","quiere","",""],
+["ser","ser","ser","",""]],
+"p":[
+["Vémonos la selmana que vien","bémonos la selmána que bien","Nos vemos la semana que viene",[]],
+["Mozu domingueru nun quier llunes","mózu dominguéru nun quier llúnes","Mozo dominguero no quiere lunes",[]],
+["Tolos díes, a nun ser los xueves y vienres","tólos díes a nun ser los shuébes i biénres","Todos los días, a no ser los jueves y viernes",[]]],
+"g":["Los siete días","Faltan martes y miércoles, que son iguales que en castellano. Vémonos, «nos vemos»: el pronombre va detrás del verbo cuando la frase empieza por él. Si hay un nun o una pregunta delante, pasa delante: nun nos vemos.",[0]]},
+
+{"n":"La ropa",
+"w":[
+["ropa","rópa","ropa","",""],
+["zapatu","zapátu","zapato","",""],
+["madreña","madréña","zueco de madera","","Se lleva encima del zapato para pisar barro."],
+["vistíu","bistíu","vestido","",""],
+["chaqueta","chaquéta","chaqueta","",""],
+["paragües","parágües","paraguas","",""]],
+"f":[
+["esa","ésa","esa","",""],
+["ehí","eí","ahí","",""],
+["eso","éso","eso","",""]],
+"p":[
+["La mio ropa ta ehí","la mio rópa ta eí","Mi ropa está ahí",[]],
+["Esa chaqueta ye de mio","ésa chaquéta ye de mio","Esa chaqueta es mía (de mío)",[]],
+["¿Eso ye un vistíu nuevu?","éso ye un bistíu nuébu","¿Eso es un vestido nuevo?",[]]],
+"g":["Ye de mio","«Es mío» se dice ye de mio o ye mio; «es tuyo», ye de to. Las madreñes, de madera de abedul, castaño o haya, tienen tres tacos por debajo para no hundirse en el barro. Aún se usan en los pueblos.",[1]]},
+
+{"n":"De viaje",
+"w":[
+["tren","tren","tren","",""],
+["coche","cóche","coche","",""],
+["viaxe","biáshe","viaje","",""],
+["llegar","llegár","llegar","",""],
+["dir","dir","ir","",""],
+["colar","colár","irse/marcharse","",""]],
+"f":[
+["llevóme","llebóme","me llevó","",""],
+["vamos","bámos","vamos a","",""],
+["quies","quies","quieres","",""],
+["daqué","daqué","algo","",""],
+["fai","fai","hace","",""],
+["falta","fálta","falta","",""]],
+"p":[
+["Vamos colar","bámos colár","Vamos a irnos",[]],
+["El viaxe llevóme dos díes","el biáshe llebóme dos díes","El viaje me llevó dos días",[]],
+["Y yo voi dir contigo","i yo boi dir contígo","Y yo voy a ir contigo",[]],
+["Nun fai falta dir","nun fai fálta dir","No hace falta ir",[]],
+["¿Quies dir a xintar daqué?","quies dir a shintár daqué","¿Quieres ir a comer algo?",[]]],
+"g":["Ir es dir","El verbo ir lleva una d: dir. Se conjuga voi, vas, va, vamos, vais, van. Colar es irse, y se oye mucho: ¡colamos!, ¡nos vamos!",[0,2,3]]},
+
+{"n":"En la escuela",
+"w":[
+["escuela","escuéla","escuela","",""],
+["maestru","maéstru","maestro","",""],
+["llibru","llíbru","libro","",""],
+["lleer","lleér","leer","",""],
+["escribir","escribír","escribir","",""],
+["deprender","deprendér","aprender","","También enseñar."]],
+"f":[
+["esto","ésto","esto","",""],
+["tienes","tiénes","tienes","",""],
+["dalgún","dalgún","algún","",""],
+["yá","yá","ya","",""],
+["escribo","escríbo","escribo","",""],
+["tanto","tánto","tanto","",""]],
+"p":[
+["Esa ye la mio escuela","ésa ye la mio escuéla","Esa es mi escuela",[]],
+["Mio pá ye maestru","mio pá ye maéstru","Mi padre es maestro",[]],
+["Tengo que escribir esto","téngo que escribír ésto","Tengo que escribir esto",[]],
+["¿Tienes dalgún llibru pa lleer?","tiénes dalgún llíbru pa lleér","¿Tienes algún libro para leer?",[]],
+["Yá nun escribo tanto","yá nun escríbo tánto","Ya no escribo tanto",[]]],
+"g":["Algo, alguien, algún","Estas palabras llevan una d delante: daqué o dalgo, algo; daquién, alguien; dalgún, algún; dalguna vegada, alguna vez. En las escuelas de Asturias el asturiano es una asignatura voluntaria desde 1984.",[3]]},
+
+{"n":"Querer y poder",
+"w":[
+["querer","querér","querer","",""],
+["poder","podér","poder","",""],
+["saber","sabér","saber","",""],
+["facer","facér","hacer","",""],
+["dicir","dicír","decir","",""],
+["venir","benír","venir","",""]],
+"f":[
+["va","ba","va a","",""],
+["sé","sé","sé","",""],
+["si","si","si","",""],
+["van","ban","van a","",""],
+["ellos","éllos","ellos","",""],
+["saben","sáben","saben","",""]],
+"p":[
+["Tengo que facer esto","téngo que facér ésto","Tengo que hacer esto",[]],
+["Elli nun va venir güei","élli nun ba benír güei","Él no va a venir hoy",[]],
+["Nun sé si van venir","nun sé si ban benír","No sé si van a venir",[]],
+["Ellos nun saben ónde ta","éllos nun sáben ónde ta","Ellos no saben dónde está",[]]],
+"g":["Quiero, pueo, sé","Querer: quiero, quies, quier. Poder: puedo o pueo, pues, pue. Saber: sé, sabes, sabe. Facer: fago, faes, fai. Dicir: digo, dices, diz. Muchas terceras personas pierden la vocal del final: quier, tien, vien, diz.",[1]]},
+
+{"n":"Trabajo y dinero",
+"w":[
+["trabayu","trabáyu","trabajo","",""],
+["trabayar","trabayár","trabajar","",""],
+["perres","pérres","dinero","","Perra era una moneda de cinco o diez céntimos."],
+["mercar","mercár","comprar","",""],
+["tienda","tiénda","tienda","",""],
+["pagar","pagár","pagar","",""]],
+"f":[
+["quiero","quiéro","quiero","",""],
+["inda","índa","todavía","",""],
+["atopé","atopé","encontré","",""],
+["cayen","cáyen","caen","",""],
+["cielu","ciélu","cielo","",""]],
+"p":[
+["Nun quiero trabayar mañana","nun quiéro trabayár mañána","No quiero trabajar mañana",[]],
+["Inda nun atopé trabayu","índa nun atopé trabáyu","Todavía no encontré trabajo",[]],
+["Les perres nun cayen del cielu","les pérres nun cáyen del ciélu","El dinero no cae del cielo (caen)",[]]],
+"g":["No he encontrado, no encontré","El asturiano de siempre no tiene «he encontrado»: dice atopé, encontré, tanto si fue ayer como si fue hace un minuto. Por eso en Asturias, hablando castellano, también se oye «¿ya comiste?».",[1]]},
+
+{"n":"Lo que te gusta",
+"w":[
+["prestar","prestár","gustar/dar gusto","",""],
+["xugar","shugár","jugar","",""],
+["suañar","suañár","soñar","",""],
+["cantar","cantár","cantar","",""],
+["música","música","música","",""],
+["fiesta","fiésta","fiesta","",""]],
+"f":[
+["préstame","préstame","me gusta","",""],
+["fútbol","fútbol","fútbol","",""],
+["pue","pue","puede","",""],
+["homes","ómes","hombres","",""],
+["présta-yos","présta-yos","les gusta","",""]],
+"p":[
+["Préstame xugar al fútbol","préstame shugár al fútbol","Me gusta jugar al fútbol",[]],
+["Un home pue suañar, ¿non?","un óme pue suañár non","Un hombre puede soñar, ¿no?",[]],
+["A tolos homes présta-yos falar","a tólos ómes présta-yos falár","A todos los hombres les gusta hablar",[]]],
+"g":["¡Prestóme!","Prestar es una de las palabras más queridas de Asturias. No es dejar dinero, sino dar gusto: préstame, me gusta, me sienta bien; prestóme, me gustó mucho; prestosu, agradable. Se oye también cuando se habla castellano: «me presta».",[0,2]]},
+
+{"n":"La salud",
+"w":[
+["salú","salú","salud","","También se dice al brindar."],
+["médicu","médicu","médico","",""],
+["fame","fáme","hambre","",""],
+["sede","séde","sed","",""],
+["mancar","mancár","hacer daño","",""],
+["dormir","dormír","dormir","",""]],
+"f":[
+["pues","pues","puedes","",""],
+["cuéstame","cuéstame","me cuesta","",""],
+["muncho","múncho","mucho","",""],
+["pela","péla","por la","",""],
+["nueche","nuéche","noche","",""],
+["marcho","márcho","me marcho","",""]],
+"p":[
+["Tengo fame","téngo fáme","Tengo hambre",[]],
+["¿Por qué nun pues dormir?","por qué nun pues dormír","¿Por qué no puedes dormir?",[]],
+["Cuéstame muncho dormir pela nueche","cuéstame múncho dormír péla nuéche","Me cuesta mucho dormir por la noche",[]],
+["Marcho pa la cama, toi cansáu","márcho pa la cáma toi cansáu","Me marcho para la cama, estoy cansado",[]]],
+"g":["Mancar","Mancar es hacer daño: manquéme, me hice daño; esti zapatu máncame, este zapato me hace daño. Otra palabra que en Asturias se usa también en castellano.",[]]},
+
+{"n":"Hadas y duendes",
+"w":[
+["xana","shána","hada de las fuentes","",""],
+["trasgu","trásgu","duende de la casa","",""],
+["cuélebre","cuélebre","serpiente con alas/dragón","",""],
+["nuberu","nubéru","señor de las nubes","",""],
+["guaxa","guásha","vieja vampira","","También es la lechuza."],
+["lleenda","lleénda","leyenda","",""]],
+"f":[
+["naquel","naquél","en aquel","",""],
+["valle","bálle","valle","",""],
+["vieyo","biéyo","vieja (la gente)","",""],
+["dicía","dicía","decía","",""],
+["qu'había","quabía","que había","",""],
+["dixo","dísho","dijo","",""]],
+"p":[
+["Naquel valle la xente vieyo dicía qu'había una xana","naquél bálle la shénte biéyo dicía quabía úna shána","En aquel valle la gente vieja decía que había una xana",[]],
+["Yá sé lo que dixo la Guaxa","yá sé lo que dísho la guásha","Ya sé lo que dijo la Guaxa",[]],
+["Nun sé quién ye","nun sé quién ye","No sé quién es",[]]],
+"g":["Seres de la mitología","La xana vive en fuentes y cuevas, y peina su melena rubia con un peine de oro. El trasgu lleva un gorro rojo, cojea y revuelve la casa por la noche. El cuélebre guarda tesoros. El nuberu trae las tormentas. La guaxa entra por el ojo de la cerradura a chupar la sangre. Y fíjate en la xente vieyo: otra vez el neutro de lo que no se cuenta.",[0]]},
+
+{"n":"Refranes",
+"w":[
+["refrán","refrán","refrán","",""],
+["valir","balír","valer","",""],
+["menos","ménos","menos","",""],
+["ganar","ganár","ganar","",""],
+["perder","perdér","perder","",""],
+["madrugar","madrugár","madrugar","",""]],
+"f":[
+["fabes","fábes","alubias","",""],
+["sidrina","sidrína","sidrita","",""],
+["gasolina","gasolína","gasolina","",""],
+["afuega","afuéga","ahoga","",""],
+["engorda","engórda","engorda","",""]],
+"p":[
+["Con fabes y sidrina nun fai falta gasolina","con fábes i sidrína nun fai fálta gasolína","Con alubias y sidrita no hace falta gasolina",[]],
+["Lo que nun afuega engorda","lo que nun afuéga engórda","Lo que no ahoga engorda",[]],
+["Nun la pues perder","nun la pues perdér","No la puedes perder",[]]],
+"g":["Has llegado al final","El final -ín, -ina hace las cosas pequeñas y queridas: sidrina, un culín de sidra; guapina; poquiñín. Es el más asturiano de los diminutivos. Has llegado al final del A1. ¡Puxa Asturies!, ¡arriba Asturias!",[0]]},
+
+{"n":"La ciudad",
+"w":[
+["cai","cai","calle","",""],
+["ciudá","ciudá","ciudad","",""],
+["pueblu","puéblu","pueblo","",""],
+["ilesia","ilésia","iglesia","",""],
+["barriu","bárriu","barrio","",""],
+["conceyu","concéyu","municipio","","También la reunión de vecinos."]],
+"f":[
+["esti","ésti","este","",""],
+["café","café","café","",""],
+["noble","nóble","noble","",""],
+["coses","cóses","cosas","",""]],
+"p":[
+["Esti ye'l camín hasta casa","ésti yel camín ásta cása","Este es el camino hasta casa",[]],
+["¿Hai un café ellí?","ai un café ellí","¿Hay un café allí?",[]],
+["Yera un pueblu noble","yéra un puéblu nóble","Era un pueblo noble",[]],
+["¿Cómo van les coses?","cómo ban les cóses","¿Cómo van las cosas?",[]]],
+"g":["El conceyu","Asturias no se divide en municipios, sino en conceyos, concejos: hay setenta y ocho. La palabra viene de la reunión de los vecinos, que decidían juntos los trabajos del pueblo. Al trabajo en común se le llama sestaferia, porque se hacía los viernes.",[]]},
+
+{"n":"Pensar",
+"w":[
+["pensar","pensár","pensar","",""],
+["creyer","creyér","creer","",""],
+["verdá","berdá","verdad","",""],
+["mentira","mentíra","mentira","",""],
+["idea","idéa","idea","",""],
+["razón","razón","razón","",""]],
+"f":[
+["nueva","nuéba","nueva","",""],
+["crees","crées","crees","",""],
+["posible","posíble","posible","",""]],
+"p":[
+["Ye la verdá","ye la berdá","Es la verdad",[]],
+["La idea nun ye nueva","la idéa nun ye nuéba","La idea no es nueva",[]],
+["¿Crees que ye posible?","crées que ye posíble","¿Crees que es posible?",[]],
+["Eso ye lo que tienes que pensar","éso ye lo que tiénes que pensár","Eso es lo que tienes que pensar",[]]],
+"g":["Verdá, ciudá, salú","La d del final no se escribe porque no se dice: verdá, ciudá, salú. En plural vuelve una e: verdaes, ciudaes.",[0]]},
+
+{"n":"La hora",
+"w":[
+["hora","óra","hora","",""],
+["media","média","media","",""],
+["minutu","minútu","minuto","",""],
+["momentu","moméntu","momento","",""],
+["tiempu","tiémpu","tiempo","",""],
+["priesa","priésa","prisa","",""]],
+"f":[
+["min","min","mí","",""],
+["aportar","aportár","llegar a un sitio","",""]],
+"p":[
+["En media hora toi ehí","en média óra toi eí","En media hora estoy ahí",[]],
+["A min llevóme un tiempu","a min llebóme un tiémpu","A mí me llevó un tiempo",[]],
+["Nun tengo priesa por aportar","nun téngo priésa por aportár","No tengo prisa por llegar",[]]],
+"g":["A min, a ti","A mí se dice a min, con una n que en castellano se perdió. A ti es igual. Aportar no es dar dinero, sino llegar, como un barco a puerto.",[1,2]]},
+
+{"n":"El amor",
+"w":[
+["amor","amór","amor","",""],
+["namoráu","namoráu","enamorado","",""],
+["besu","bésu","beso","",""],
+["casar","casár","casar","",""],
+["vida","bída","vida","",""],
+["señaldá","señaldá","nostalgia","","Echar de menos la tierra, a alguien o un tiempo que pasó."]],
+"f":[
+["l'amor","lamór","el amor","",""],
+["cura","cúra","cura","",""],
+["sentir","sentír","oír/sentir","",""],
+["voz","boz","voz","",""],
+["tar","tar","estar","",""]],
+"p":[
+["L'amor ye la cura","lamór ye la cúra","El amor es la cura",[]],
+["Toi bien namoráu","toi bien namoráu","Estoy bien enamorado",[]],
+["Préstame tar contigo","préstame tar contígo","Me gusta estar contigo",[]],
+["Préstame muncho sentir la to voz","préstame múncho sentír la to boz","Me gusta mucho oír tu voz (la tu voz)",[]]],
+"g":["Sentir y señaldá","Sentir es también oír: siéntote, te oigo. La señaldá es una tristeza dulce por lo que está lejos. No tiene una traducción exacta, como la saudade portuguesa o la morriña gallega.",[3]]},
+
+{"n":"Me duele",
+"w":[
+["doler","dolér","doler","",""],
+["rodiya","rodíya","rodilla","",""],
+["sangre","sángre","sangre","",""],
+["pie","pie","pie","",""],
+["estómagu","estómagu","estómago","",""],
+["malina","malína","mala/enferma (ella)","","Él, malín. Es malo en pequeño, con cariño."]],
+"f":[
+["ai","ai","ay","",""],
+["duel","duel","duele","",""],
+["too","tóo","todo","",""],
+["sangrándome","sangrándome","sangrándome","",""]],
+"p":[
+["¡Ai, qué malina toi!","ai qué malína toi","¡Ay, qué mala estoy!",[]],
+["Equí fuera duel too","equí fuéra duel tóo","Aquí fuera duele todo",[]],
+["Ta sangrándome la rodiya","ta sangrándome la rodíya","Está sangrándome la rodilla",[]]],
+"g":["Duel, quier, tien","Doler hace duel, sin la e del final. Es la misma regla de quier, tien, vien y diz. Too es «todo»; en femenino, toa; en plural, toos y toes.",[1]]},
+
+{"n":"Ver y mirar",
+"w":[
+["ver","ber","ver","",""],
+["mirar","mirár","mirar","",""],
+["escuchar","escuchár","escuchar","",""],
+["semeya","seméya","foto","","También parecido."],
+["lluz","lluz","luz","",""],
+["retratu","retrátu","retrato","",""]],
+"f":[
+["veo","béo","veo","",""],
+["apagaron","apagáron","apagaron","",""]],
+"p":[
+["¡Qué semeya más guapa!","qué seméya más guápa","¡Qué foto más guapa!",[]],
+["Sí, yá la veo","sí yá la béo","Sí, ya la veo",[]],
+["Apagaron la lluz","apagáron la lluz","Apagaron la luz",[]],
+["A ver qué pue facer","a ber qué pue facér","A ver qué puede hacer",[]]],
+"g":["Semeya","Una semeya es algo que se asemeja: por eso sirve para decir foto. Facer una semeya, hacer una foto.",[0]]},
+
+{"n":"Las lenguas",
+"w":[
+["inglés","inglés","inglés","",""],
+["francés","francés","francés","",""],
+["castellanu","castellánu","castellano","",""],
+["entender","entendér","entender","",""],
+["entruga","entrúga","pregunta","",""],
+["rempuesta","rempuésta","respuesta","",""]],
+"f":[
+["fálense","fálense","se hablan","",""],
+["llingües","llíngües","lenguas","",""],
+["falo","fálo","hablo","",""],
+["conozo","conózo","conozco","",""]],
+"p":[
+["Equí fálense munches llingües","equí fálense múnches llíngües","Aquí se hablan muchas lenguas",[]],
+["Nun falo castellanu","nun fálo castellánu","No hablo castellano",[]],
+["Yo conozo la rempuesta","yo conózo la rempuésta","Yo conozco la respuesta",[]],
+["El to francés ye terrible","el to francés ye terríble","Tu francés es terrible (el tu francés)",[]]],
+"g":["Conozo, merezo, naz","Los verbos en -cer no llevan la k de «conozco»: conozo, conozco; merezo, merezco. En Asturias se hablan tres lenguas: asturiano, castellano y, entre los ríos Navia y Eo, el eonaviego, muy cercano al gallego.",[0,2]]},
+
+{"n":"En la mesa",
+"w":[
+["platu","plátu","plato","",""],
+["vasu","básu","vaso","",""],
+["cuyar","cuyár","cuchara","",""],
+["sal","sal","sal","",""],
+["azucre","azúcre","azúcar","",""],
+["botella","botélla","botella","",""]],
+"f":[
+["bebo","bébo","bebo","",""],
+["apúrresme","apúrresme","me acercas","",""],
+["cuyares","cuyáres","cucharas","",""],
+["traime","tráime","tráeme","",""],
+["come","cóme","come","",""],
+["medra","médra","crece","",""]],
+"p":[
+["Nun bebo café","nun bébo café","No bebo café",[]],
+["¿Apúrresme les cuyares?","apúrresme les cuyáres","¿Me acercas las cucharas?",[]],
+["Traime esi vasu lleche","tráime ési básu lléche","Tráeme ese vaso de leche",[]],
+["Si nun se come, nun se medra","si nun se cóme nun se médra","Si no se come, no se crece",[]]],
+"g":["Un vasu lleche","Entre dos nombres, la de se suele perder: un vasu lleche, un vaso de leche; la casa conceyu, la casa del concejo; el cuartu los neños. Apurrir es alcanzar algo a alguien con la mano. No tiene una palabra igual en castellano.",[1,2]]},
+
+{"n":"Las cosas de casa",
+"w":[
+["caxa","cásha","caja","",""],
+["enriba","enríba","encima de","",""],
+["debaxo","debásho","debajo de","",""],
+["siella","siélla","silla","",""],
+["cocina","cocína","cocina","",""],
+["espeyu","espéyu","espejo","",""]],
+"f":[
+["salió","salió","salió","",""],
+["cestu","céstu","cesto","",""],
+["afayadizu","afayadízu","acogedor","",""],
+["aquel","aquél","aquel","",""]],
+"p":[
+["La caxa ta enriba la mesa","la cásha ta enríba la mésa","La caja está encima de la mesa",[]],
+["El gatu salió del cestu","el gátu salió del céstu","El gato salió del cesto",[]],
+["¡Qué afayadizu yera aquel cuartu!","qué afayadízu yéra aquél cuártu","¡Qué acogedor era aquel cuarto!",[]]],
+"g":["Enriba la mesa","Enriba, debaxo, delantre y tres van directas, sin de: enriba la mesa, encima de la mesa; tres la puerta, detrás de la puerta. Afayadizu es el sitio donde uno se encuentra a gusto. De ahí viene ¡afáyate!, siéntete en casa.",[0,2]]},
+
+{"n":"El trabajo",
+"w":[
+["xefe","shéfe","jefe","",""],
+["marineru","marinéru","marinero","",""],
+["cocineru","cocinéru","cocinero","",""],
+["llabrador","llabradór","labrador","",""],
+["mineru","minéru","minero","",""],
+["vecín","becín","vecino","",""]],
+"f":[
+["notábase","notábase","se notaba","",""],
+["ocupáu","ocupáu","ocupado","",""],
+["espada","espáda","espada","",""],
+["sabe","sábe","sabe","",""]],
+"p":[
+["Notábase que yera un home mui ocupáu","notábase que yéra un óme mui ocupáu","Se notaba que era un hombre muy ocupado",[]],
+["El mio vecín tien una espada en casa","el mio becín tien úna espáda en cása","Mi vecino tiene una espada en casa",[]],
+["La xente nun sabe lo que fai","la shénte nun sábe lo que fai","La gente no sabe lo que hace",[]]],
+"g":["Mineros y marineros","La mina marcó Asturias durante siglo y medio. «Santa Bárbara bendita», la canción de los mineros, se canta todavía en las fiestas. En la costa, los puertos vivían del bonito, la sardina y la ballena.",[]]},
+
+{"n":"De viaje",
+"w":[
+["barcu","bárcu","barco","",""],
+["avión","abión","avión","",""],
+["autobús","autobús","autobús","",""],
+["playa","pláya","playa","",""],
+["billete","billéte","billete","",""],
+["maleta","maléta","maleta","",""]],
+"f":[
+["uses","úses","usas","",""],
+["garrar","garrár","coger","",""],
+["l'autobús","lautobús","el autobús","",""],
+["me","me","me","",""],
+["París","parís","París","",""]],
+"p":[
+["¿Ónde ye'l barcu?","ónde yel bárcu","¿Dónde es el barco?",[]],
+["¿Por qué nun uses el mio avión?","por qué nun úses el mio abión","¿Por qué no usas mi avión? (el mi avión)",[]],
+["Tienes de garrar l'autobús","tiénes de garrár lautobús","Tienes que coger el autobús",[]],
+["Mañana me voi a París en coche","mañána me boi a parís en cóche","Mañana me voy a París en coche",[]]],
+"g":["Garrar","Coger es garrar o coyer: garrar l'autobús, garrar un taxi, garrar frío. En Asturias, garrar se oye también en castellano.",[2]]},
+
+{"n":"El campo",
+"w":[
+["prau","prau","prado","",""],
+["yerba","yérba","hierba","",""],
+["güerta","güérta","huerta","",""],
+["trigu","trígu","trigo","",""],
+["flor","flor","flor","",""],
+["horru","órru","hórreo","","El granero de madera sobre cuatro patas."]],
+"f":[
+["sema","séma","siembra","",""],
+["recueye","recuéye","recoge","",""],
+["alerxa","alérsha","alergia","",""],
+["tocín","tocín","tocino","",""],
+["d'oveya","dobéya","de oveja","",""]],
+"p":[
+["El que sema daqué recueye","el que séma daqué recuéye","El que siembra algo recoge",[]],
+["Tengo alerxa al trigu","téngo alérsha al trígu","Tengo alergia al trigo",[]],
+["El tocín nun ye d'oveya","el tocín nun ye dobéya","El tocino no es de oveja",[]]],
+"g":["L'horru","El hórreo está subido en cuatro pegollos de piedra o madera, con una losa encima de cada uno para que no suban los ratones. Dentro se guardan el maíz, las patatas y los jamones. La panera es igual, pero más grande y con más patas.",[0]]},
+
+{"n":"Ayudar",
+"w":[
+["ayudar","ayudár","ayudar","",""],
+["dexar","deshár","dejar","",""],
+["esperar","esperár","esperar","",""],
+["escoyer","escoyér","escoger","",""],
+["tener","tenér","tener","",""],
+["prometer","prometér","prometer","",""]],
+"f":[
+["ayúdote","ayúdote","te ayudo","",""],
+["nos","nos","nos","",""],
+["esperes","espéres","esperes","",""],
+["prometí","prometí","prometí","",""]],
+"p":[
+["Si quies, ayúdote yo","si quies ayúdote yo","Si quieres, te ayudo yo",[]],
+["Por favor, nun nos esperes","por fabór nun nos espéres","Por favor, no nos esperes",[]],
+["To pá nun pue escoyer","to pá nun pue escoyér","Tu padre no puede escoger",[]],
+["Eso nun ye lo que yo prometí facer","éso nun ye lo que yo prometí facér","Eso no es lo que yo prometí hacer",[]]],
+"g":["Ayúdote, nun nos esperes","El pronombre va detrás del verbo: ayúdote, te ayudo; préstame, me gusta. Pero detrás de nun, de que, de si o de una pregunta, salta delante: nun nos esperes, ¿por qué me llames?",[0,1]]},
+
+{"n":"El mundo",
+"w":[
+["mundu","múndu","mundo","",""],
+["país","país","país","",""],
+["guerra","guérra","guerra","",""],
+["paz","paz","paz","",""],
+["llei","llei","ley","",""],
+["persona","persóna","persona","",""]],
+"f":[
+["oficial","oficiál","oficial","",""],
+["complicada","complicáda","complicada","",""],
+["otra","ótra","otra","",""]],
+"p":[
+["Ye la llingua oficial del mundu","ye la llíngua oficiál del múndu","Es la lengua oficial del mundo",[]],
+["Ye una guerra complicada","ye úna guérra complicáda","Es una guerra complicada",[]],
+["Fuera de casa elli ye otra persona","fuéra de cása élli ye ótra persóna","Fuera de casa él es otra persona",[]],
+["Yes la meyor persona que conozo","yes la meyór persóna que conózo","Eres la mejor persona que conozco",[]]],
+"g":["¿Lengua oficial?","El asturiano no es oficial en Asturias. Una ley de 1998 permite usarlo con la administración y estudiarlo en la escuela, y hace años que se pide ¡oficialidá! en la calle.",[0]]},
+
+{"n":"Los recuerdos",
+"w":[
+["cuando","cuándo","cuando","",""],
+["enantes","enántes","antes","",""],
+["depués","depués","después","",""],
+["suañu","suáñu","sueño","",""],
+["escaecer","escaecér","olvidar","",""],
+["alcordase","alcordáse","acordarse","",""]],
+"f":[
+["igual","iguál","igual","",""],
+["yeres","yéres","eras","",""],
+["lloro","llóro","lloro","",""],
+["viví","bibí","viví","",""]],
+"p":[
+["Yes igual que to pá cuando yera mozu","yes iguál que to pá cuándo yéra mózu","Eres igual que tu padre cuando era joven",[]],
+["¿Quién yeres enantes de venir equí?","quién yéres enántes de benír equí","¿Quién eras antes de venir aquí?",[]],
+["Yo viví ellí un tiempu","yo bibí ellí un tiémpu","Yo viví allí un tiempo",[]],
+["Na nueche, depués de dormir, lloro","na nuéche depués de dormír llóro","En la noche, después de dormir, lloro",[]]],
+"g":["Yes y yeres","Presente: soi, yes, ye. Pasado: yera, yeres, yera. La y del principio es la diferencia con «eres» y «era»: yes es eres, y yeres es eras.",[0,1]]},
+
+{"n":"Vivir",
+"w":[
+["vivir","bibír","vivir","",""],
+["acabar","acabár","acabar","",""],
+["entamar","entamár","empezar","",""],
+["fácil","fácil","fácil","",""],
+["difícil","difícil","difícil","",""],
+["final","finál","final","",""]],
+"f":[
+["s'entama","sentáma","se empieza","",""],
+["s'acaba","sacába","se acaba","",""],
+["llora","llóra","llora","",""],
+["mama","máma","mama","",""],
+["palabra","palábra","palabra (también así)","",""]],
+"p":[
+["Hai que trabayar pa vivir, non vivir pa trabayar","ai que trabayár pa bibír non bibír pa trabayár","Hay que trabajar para vivir, no vivir para trabajar",[]],
+["Lo que nun s'entama nun s'acaba","lo que nun sentáma nun sacába","Lo que no se empieza no se acaba",[]],
+["El que nun llora nun mama","el que nun llóra nun máma","El que no llora no mama",[]],
+["Nun hai meyor palabra que la por dicir","nun ai meyór palábra que la por dicír","No hay mejor palabra que la por decir",[]]],
+"g":["Has llegado al final del A2","Cuatro refranes para acabar. Hay mucho más asturiano que leer: abajo tienes unas coplas de hace más de un siglo y el principio del primer poema de autor conocido, de 1639.",[1,2,3]]}]}

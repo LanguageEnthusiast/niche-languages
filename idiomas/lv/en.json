@@ -1,0 +1,527 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself, talk about your family and home, and say what you have and what the weather is like."],
+["Everyday life","Arrange a day, buy clothes, say what you can or want to do and tell what you have done."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello","svay-kee","To a single friend: sveiks, to a man, or sveika, to a woman."],
+["thank you/thanks","pahl-dyes"],
+["please","LOO-dzoo","It is also the answer to “thank you”: you're welcome."],
+["yes","yah"],
+["no","nay"],
+["well/fine","lah-bee"]],
+"p":[
+["Hello, children","svay-kee BAYR-nee"],
+["Fine, thank you","lah-bee pahl-dyes"],
+["Thank you very much","lyels pahl-dyes"],
+["A beer, please","ah-loo LOO-dzoo"]],
+"g":["How to read the guide","Under each word you can see how it sounds. The line over ū or ā means the vowel is long: hold it. Š is the sh in show; ž, the s in pleasure; c, the ts in cats; and r is rolled. The stress nearly always falls on the first syllable, so you will only see capitals when it doesn't."]},
+
+{"n":"Greetings through the day",
+"w":[
+["good morning","lah-BREET"],
+["good day/good afternoon","lahb-DEE-en","It works for nearly the whole day."],
+["good evening","lahb-VAH-kahr","Said on arriving."],
+["goodbye/see you","ooz reh-DZAY-shah-nwos","Among friends you often hear čau, for arriving and for leaving."],
+["how","kah"],
+["and","oon"]],
+"p":[
+["Good morning, pleased to meet you","lah-BREET yow-kee yeh-pah-ZEE-tyes"],
+["How do you feel?","kah YOO-tah-tyes"],
+["How is the soup?","kah zoo-pah"],
+["How do you know?","kah too zee-nee"]],
+"g":["Greetings break the rule","The greetings with lab-, good, are among the few words stressed on the second part: labrīt, labdien, labvakar. They are two words stuck together: rīts is morning; diena, day, and vakars, evening."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","es"],
+["you","too"],
+["he","veensh"],
+["she","vee-nyah"],
+["we","mays"],
+["you (plural or polite)/you all","yoos","It is also the polite way of speaking to one person."]],
+"p":[
+["I am a cat","es es-moo kah-kyees"],
+["Who are you?","kahs too eh-see"],
+["He is sleeping","veensh gooly"],
+["She does not speak","vee-nyah neh-roo-NAH"],
+["We are people","mays eh-sahm tseel-VAY-kee"]],
+"g":["I am, you are, he is","To be is: es esmu, I am; tu esi, you are; viņš ir, he is; mēs esam, we are; jūs esat, you all are. You can leave out the pronoun, above all with esmu."]},
+
+{"n":"How you feel",
+"w":[
+["happy","ly-MEEKS","For a woman: laimīga."],
+["tired","nwoh-goo-rees","For a woman: nogurusi."],
+["ill/sick","sleems","For a woman: slima."],
+["sad","skoomysh","For a woman: skumja."],
+["married","preh-TSAY-yyes","For a woman: precējusies."]],
+"p":[
+["I am tired","es-moo nwoh-goo-rees"],
+["He is ill","veensh eer sleems"],
+["Are you sad?","vy too eh-see skoomysh"],
+["He looks happy","veensh eezs-kah-TAHS ly-MEEKS"]],
+"g":["Vai opens the question","A yes or no question starts with vai, and the rest stays the same: tu esi skumjš, you are sad; vai tu esi skumjš?, are you sad?"]},
+
+{"n":"Name and language",
+"w":[
+["name/word","vahrts","It means both things."],
+["language","vah-lwoh-dah"],
+["Latvian","laht-vyeh-shoo","“In Latvian” is latviski."],
+["friend","drowks","A female friend is draudzene."],
+["who/what","kahs","It works for people and for things."],
+["speak/to speak","roo-NAHT"]],
+"p":[
+["My name is Sāra","mah-nee sowts SAH-rah"],
+["My name is Tom","mahns vahrts eer toms"],
+["What is your name?","kah teh-vee sowts"],
+["I speak Latvian","es roo-NAH-yoo laht-vees-kee"],
+["Tom is a good friend","toms eer lahps drowks"]],
+"g":["Tom is called Toms","Nearly all men's names end in -s, and foreign ones are adapted too: Tom is Toms. Mani sauc is “they call me”, and tevi sauc, “they call you”."]},
+
+{"n":"The family",
+"w":[
+["father","tayws","Dad is tētis."],
+["mother","MAH-teh","Mum is mamma."],
+["brother","BRAH-lees"],
+["sister","MAH-sah"],
+["son","dayls"],
+["daughter","may-tah"]],
+"p":[
+["He is my brother","veensh eer mahns BRAH-lees"],
+["I am your father","es es-moo tows tayws"],
+["Where is my son?","koor eer mahns dayls"],
+["My sister sings very well","mah-nah MAH-sah lywoh-tee lah-bee dzyed"],
+["Do you have a daughter?","vy tehw eer may-tah"]],
+"g":["-s for him, -a for her","Masculine words usually end in -s and feminine ones in -a or -e. My and your agree too: mans brālis, my brother; mana māsa, my sister; tavs and tava, your."]},
+
+{"n":"People",
+"w":[
+["man","VEE-ryeh-tees"],
+["woman","syeh-vyeh-teh"],
+["child","bayrns","Children: bērni."],
+["boy","zayns"],
+["girl","may-teh-neh"],
+["people","tseel-VAY-kee","One person is cilvēks."]],
+"p":[
+["The woman is reading","syeh-vyeh-teh lah-sah"],
+["Where is the man?","koor eer VEE-ryeh-tees"],
+["The boy is thirsty","zayns eer eez-SLAH-pees"],
+["The child is in bed","bayrns eer gool-TAH"],
+["Is it a boy or a girl?","vy tahs zayns vy may-teh-neh"]],
+"g":["No a, no the","Latvian has no articles: sieviete is woman, a woman and the woman. Nor does the verb change between “reads” and “is reading”: both are lasa."]},
+
+{"n":"Eating",
+"w":[
+["bread","my-zeh"],
+["cheese","syers"],
+["meat","gah-lyah"],
+["fish","zyoos","Several fish: zivis."],
+["egg","woh-lah","Eggs: olas."],
+["soup","zoo-pah"]],
+"p":[
+["I eat bread","es AY-doo my-zee"],
+["The cheese is yellow","syers eer dzel-tens"],
+["Meat or fish?","gah-lyoo vy zee-vees"],
+["We eat eggs","mays AY-dahm woh-lahs"],
+["This soup smells good","shee zoo-pah lah-bee smahr-zhwoh"]],
+"g":["Maize, maizi","Nouns change their ending according to their part in the sentence, as English he turns into him. What you eat, drink or want ends in -i or -u: maize, bread, but es ēdu maizi; gaļa, meat, but gaļu."]},
+
+{"n":"Drinking",
+"w":[
+["water","OO-dens"],
+["milk","pyens"],
+["coffee","kah-fee-yah"],
+["tea","TAY-yah"],
+["wine","veens"],
+["beer","ah-loos"]],
+"p":[
+["I drink water","es dzeh-roo OO-deh-nee"],
+["I want coffee","es gree-boo kah-fee-yoo"],
+["Coffee or tea?","kah-fee-yoo vy TAY-yoo"],
+["She drinks milk","vee-nyah dzer pyeh-noo"],
+["Do you want a beer?","vy too gree-bee ah-loo"]],
+"g":["Two uses of vai","Vai at the start opens a question; in the middle it is “or”: vai tu gribi alu?, do you want a beer?; kafiju vai tēju?, coffee or tea?"]},
+
+{"n":"The house",
+"w":[
+["house/home","MAH-yah"],
+["door","door-vees","It is always plural, like “scissors”."],
+["window","lwoks"],
+["bed","gool-tah"],
+["table","gahlts"],
+["chair","kraysls"]],
+"p":[
+["Come home","nahts mah-yahs"],
+["The window is open","lwoks eer vah-LYAH"],
+["That is a table","tahs eer gahlts"],
+["I have a big bed","mahn eer lyeh-lah gool-tah"],
+["The cat was sleeping on the table","kah-kyees goo-LAY-yah ooz gahl-dah"]],
+"g":["Inside, with no “in”","To say “in” you need no extra word: the ending gets longer. Gulta, bed; gultā, in bed. Skola, school; skolā, at school. Mājās is both at home and homewards."]},
+
+{"n":"Animals",
+"w":[
+["dog","soons"],
+["cat","kah-kyees"],
+["horse","zeerks"],
+["cow","gwohs"],
+["bird","pootns"],
+["donkey","AY-zeh-lees"]],
+"p":[
+["The dog is sleeping","soons gooly"],
+["I have a horse","mahn eer zeerks"],
+["Where is the cat?","koor eer kah-kyees"],
+["These are birds","shyeh eer poot-nee"],
+["Tom feeds the cows","toms bah-rwoh gwoh-vees"]],
+"g":["To me is","There is no verb “to have”: you say man ir, “to me is”. Man ir zirgs, I have a horse; tev ir, you have; viņam ir, he has; viņai ir, she has."]},
+
+{"n":"What things are like",
+"w":[
+["this","shees","With feminine words, šī."],
+["big","lyels"],
+["small/little","mahs"],
+["new/young","yowns"],
+["old","vets"],
+["pretty/handsome","skighsts"]],
+"p":[
+["This is a book","shee eer GRAH-mah-tah"],
+["It is new","tahs eer yowns"],
+["The table is old","gahlts eer vets"],
+["The sun is big","sow-leh eer lyeh-lah"],
+["What a pretty flower","tseek skighs-tah poo-kyeh"]],
+"g":["The sun is a she","Adjectives agree with the noun: -s for masculine words, -a for feminine ones. Things have a gender too: saule, the sun, is feminine, and galds, the table, masculine."]},
+
+{"n":"Colours",
+"w":[
+["white","bahlts"],
+["black","melns"],
+["red","sahr-kahns"],
+["blue","zeels"],
+["green","zahlysh"],
+["yellow","dzel-tens"]],
+"p":[
+["The cat is black","kah-kyees eer melns"],
+["I have a white cat","mahn eer bahlts kah-kyees"],
+["This flower is white","shee poo-kyeh eer bahl-tah"],
+["Tom also has a red car","toh-mahm eer ah-REE sahr-kah-nah ow-toh-mah-SHEE-nah"]],
+"g":["Balts and balta","A colour changes like any other adjective: balts kaķis, a white cat, but balta puķe, a white flower."]},
+
+{"n":"Numbers 1 to 5",
+"w":[
+["one/a/alone","vyens","With feminine words, viena."],
+["two","dee-vee","With feminine words, divas."],
+["three","trees"],
+["four","cheh-tree"],
+["five","pyeh-tsee"]],
+"p":[
+["I have two cats","mahn eer dee-vee kah-kyee"],
+["The room has two windows","ees-tah-by eer dee-vee lwoh-gee"],
+["Three years have already passed","yow pah-GAH-yoo-shee trees gah-dee"],
+["A square has four corners","kvah-DRAH-tahm eer cheh-tree STOO-ree"]],
+"g":["More than one","Masculine words in -s make their plural in -i: logs, window; logi, windows; kaķis, kaķi. Feminine ones in -a, with -s: ola, egg; olas, eggs."]},
+
+{"n":"Numbers 6 to 10",
+"w":[
+["six","seh-shee"],
+["seven","sep-tee-nyee"],
+["eight","ahs-twoh-nyee"],
+["nine","deh-vee-nyee"],
+["ten","des-meet"],
+["hour","stoon-dah"]],
+"p":[
+["She has seven sons","vee-ny eer sep-tee-nyee DAY-lee"],
+["I bought ten eggs","es nwoh-peer-koo des-meet woh-lahs"],
+["Four plus five is nine","cheh-tree ploos pyeh-tsee eer deh-vee-nyee"]]},
+
+{"n":"Places",
+"w":[
+["city","peel-SAY-tah"],
+["street","yeh-lah"],
+["school","skwoh-lah"],
+["shop","vay-kahls"],
+["here","shayt"],
+["where/where to","koor"]],
+"p":[
+["Dad is here","tayws eer shayt"],
+["Where is the woman?","koor eer syeh-vyeh-teh"],
+["New York is a big city","nyoo-YOR-kah eer lyeh-lah peel-SAY-tah"],
+["My dad works in a school","mahns TAY-tees strah-dah skwoh-LAH"]]},
+
+{"n":"Nature",
+"w":[
+["mountain/hill","kahlns"],
+["sea","YOO-rah"],
+["river","oo-peh"],
+["tree/wood","kwoks"],
+["flower","poo-kyeh"],
+["field","lowks"]],
+"p":[
+["There is a tree over there","toor eer kwoks"],
+["That tree is old","tahs kwoks eer vets"],
+["The flowers are in bloom","poo-kyes zyed"],
+["He sells flowers","veensh PAHR-dwod poo-kyes"]],
+"g":["There is and there isn't","Ir is also there is: tur ir koks, there is a tree over there. For the opposite, nav: isn't, or there isn't."]},
+
+{"n":"What the weather is like",
+"w":[
+["sun","sow-leh"],
+["rain","lyeh-toos"],
+["snow","snyeks"],
+["wind","vaysh"],
+["cold","owksts","“It is cold” is ir auksti."],
+["hot","kahrsts"]],
+"p":[
+["The sun is shining","speed sow-leh"],
+["It is very cold","eer lywoh-tee owks-tee"],
+["Will it be hot tomorrow?","vy reet boos kahrsts"],
+["Everyone likes snow","vee-syem pah-TEEK snyeks"],
+["The wind blows from the north","vaysh poosh nwoh zyeh-meh-lyem"]]},
+
+{"n":"I am hungry",
+"w":[
+["hungry","eez-sahl-tsees","For a woman: izsalkusi."],
+["thirsty","eez-SLAH-pees","For a woman: izslāpusi."],
+["fear","by-les"],
+["money","now-dah"],
+["book","GRAH-mah-tah"]],
+"p":[
+["I am hungry","es-moo eez-sahl-tsees"],
+["I am cold","mahn eer owks-tee"],
+["I am not afraid","mahn now bighl"],
+["I have money","mahn eer now-dah"],
+["I have no money","mahn now now-dahs"]],
+"g":["I have and I haven't","Man ir is I have, and man nav, I haven't. What is missing changes its ending: man ir nauda, but man nav naudas, like “I haven't of money”."]},
+
+{"n":"Yesterday, today, tomorrow",
+"w":[
+["today","shwoh-dyen"],
+["yesterday","vah-kahr"],
+["tomorrow","reet"],
+["morning","reets"],
+["now","tah-gahd"],
+["always","vyen-MAYR"]],
+"p":[
+["Today I am at home","shwoh-dyen es-moo mah-yahs"],
+["I saw her yesterday","es vee-nyoo vah-kahr reh-DZAY-yoo"],
+["It will not rain tomorrow","reet neh-LEES"],
+["You always look tired","too vyen-MAYR eezs-kah-tyes nwoh-goo-rees"]]},
+
+{"n":"Sorry, I do not understand",
+"w":[
+["sorry/excuse me","aht-vy-nwoh-yyet"],
+["understand/to understand","sah-prahst"],
+["know/to know","zee-NAHT"],
+["little (not much)","mahz"],
+["Spanish","SPAH-nyoo","“In Spanish” is spāniski."],
+["why","kah-payts"]],
+"p":[
+["I do not understand","es neh-sahp-rwoh-too"],
+["I do not know","es neh-zee-noo"],
+["Why am I here?","kah-payts es-moo shayt"],
+["The woman speaks Spanish","syeh-vyeh-teh roo-NAH SPAH-nees-kee"],
+["Slowly, please","LOO-dzoo lay-nahm"]],
+"g":["No, stuck to the verb","To say no, put ne- in front of the verb, in a single word: zinu, I know; nezinu, I don't know; saprotu, I understand; nesaprotu, I don't understand."]},
+
+{"n":"Shopping and asking for help",
+"w":[
+["how much/how many","tseek"],
+["buy/to buy","peerkt"],
+["expensive/dear","dahrks"],
+["help","pah-lee-dzee-bah"],
+["doctor","ahrsts"],
+["hospital","sleem-NEE-tsah","From slims, ill."]],
+"p":[
+["How much is it?","tseek tahs mah-KSAH"],
+["I need help","mahn vah-yahg pah-lee-dzee-boo"],
+["I need water","mahn vah-yahg OO-deh-nee"],
+["Help me, please","LOO-dzoo pah-LEE-dzee mahn"],
+["I am not a doctor","es NAYS-moo ahrsts"]],
+"g":["I need","Man vajag is “to me it is needed”, and works for nearly everything: man vajag ūdeni, I need water; man vajag palīdzību, I need help."]},
+
+{"n":"Monday to Friday",
+"w":[
+["week","neh-DAY-lyah"],
+["Monday","peerm-dyeh-nah"],
+["Tuesday","wotr-dyeh-nah"],
+["Wednesday","tresh-dyeh-nah"],
+["Thursday","tseh-toort-dyeh-nah"],
+["Friday","pyekt-dyeh-nah"]],
+"p":[
+["Today is Monday","shwoh-dyen eer peerm-dyeh-nah"],
+["Is it Tuesday today?","vy shwoh-dyen eer wotr-dyeh-nah"],
+["Next Thursday is a holiday","nah-kah-mah tseh-toort-dyeh-nah eer BREEV-dyeh-nah"],
+["Oh, it is Friday already","oh-khoh yow eer pyekt-dyeh-nah"]],
+"g":["First day, second day","The days are counted: diena is day, and in front goes the number. Pirmdiena, the first; otrdiena, the second; trešdiena, the third; ceturtdiena, the fourth, and piektdiena, the fifth."]},
+
+{"n":"Holidays and birthdays",
+"w":[
+["Saturday","sest-dyeh-nah","The sixth day."],
+["Sunday","SVAYT-dyeh-nah","The holy day."],
+["birthday","dzeem-shah-nahs dyeh-nah","Literally “day of birth”."],
+["festival/holidays","SVAYT-kee"],
+["month","MAY-neh-sees"],
+["year","gahts"]],
+"p":[
+["Today is Saturday","shwoh-dyen eer sest-dyeh-nah"],
+["Yesterday was Sunday","vah-kahr bee-yah SVAYT-dyeh-nah"],
+["Happy birthday","ly-MEE-goo dzeem-shah-nahs dyeh-noo"],
+["When is your birthday?","kahd eer tah-vah dzeem-shah-nahs dyeh-nah"],
+["Tomorrow is my birthday","reet eer mah-nah dzeem-shah-nahs dyeh-nah"]]},
+
+{"n":"Clothes",
+"w":[
+["shirt","krekls"],
+["trousers","bee-kses","It is always plural, as in English."],
+["dress","klay-tah"],
+["cap/hat","tseh-poo-reh"],
+["coat","MAY-teh-lees"],
+["shoe","koor-peh","Shoes: kurpes."]],
+"p":[
+["That is my shirt","tahs eer mahns krekls"],
+["Put your trousers on","ooz-velts bee-kses"],
+["I need new trousers","mahn vah-yahg yow-nahs bee-kses"],
+["I like your shoes","mahn pah-TEEK tah-vahs koor-pes"],
+["She is sewing a dress","vee-nyah shwee klay-too"]],
+"g":["I like it","Man patīk is “to me it pleases”: man, to me, and patīk, which doesn't change even if you like several things. Tev patīk, you like."]},
+
+{"n":"Everyday verbs",
+"w":[
+["eat/to eat","ayst"],
+["drink/to drink","dzert"],
+["sleep/to sleep","goo-LAYT"],
+["work/to work","strah-daht"],
+["read/to read","lah-SEET"],
+["write/to write","rahks-TEET"]],
+"p":[
+["Tom works in Boston","toms strah-dah bos-toh-NAH"],
+["I like sleeping","mahn pah-TEEK goo-LAYT"],
+["I can read","es vah-roo lah-SEET"],
+["Tom does not feel like eating","toh-mahm neh-gree-bahs ayst"]],
+"g":["I ends in -u, and little more","The infinitive ends in -t. With I, the verb ends in -u: strādāju, I work; lasu, I read; dzeru, I drink. For he, she and they the form is the same: strādā, works or work."]},
+
+{"n":"Can, want, go",
+"w":[
+["can/be able","vah-RAYT"],
+["want/to want","gree-BAYT"],
+["need/be necessary","vah-yah-DZAYT"],
+["go/walk/to go","yet"],
+["come/to come","nahkt"],
+["say/to say","taykt"]],
+"p":[
+["I cannot","es neh-vah-roo"],
+["I have to go","mahn YAH-yet"],
+["Are you going home?","too ay mah-yahs"],
+["Come back","nahts aht-pah-kahly"],
+["Can you close the door?","vy too vah-ree eyez-VAYRT door-vees"]],
+"g":["I have to","For duty the verb has a form of its own, with jā- in front: iet, to go; man jāiet, I have to go. The person who has the duty goes as in man ir: “to me”."]},
+
+{"n":"What has happened",
+"w":[
+["been","bee-yees","Of a woman, bijusi."],
+["seen","reh-DZAY-yees"],
+["eaten","AY-dees"],
+["gone","GAH-yees"],
+["come (already)","NAH-tsees"],
+["bought","peer-tsees"]],
+"p":[
+["I was tired","es bee-yoo nwoh-goo-rees"],
+["Everything was new","veess bee-yah yowns"],
+["I bought bread","es nwoh-peer-koo my-zee"],
+["I have seen them","es-moo reh-DZAY-yees vee-nyoos"],
+["I came on foot","es aht-NAH-tsoo kah-yahm"]],
+"g":["Two pasts","For what happened one verb is enough: biju, I was; nopirku, I bought. For “I have seen” you use to be, not to have: esmu redzējis, “I am seen”. A woman says esmu redzējusi."]},
+
+{"n":"Finding the way",
+"w":[
+["left/on the left","pah kray-see"],
+["right/on the right","pah lah-bee","Labi is also “well”."],
+["far","TAH-loo"],
+["near","too-voo"],
+["station","stah-tsee-yah"],
+["church","bahz-NEE-tsah"]],
+"p":[
+["Turn left","pahg-ryeh-zyes pah kray-see"],
+["Turn right","pahg-ryeh-zyes pah lah-bee"],
+["The beach is not far from the hotel","plood-mah-leh now TAH-loo nwoh vyes-NEE-tsahs"],
+["There were two bridges there","toor bee-yah dee-vee teel-tee"]]},
+
+{"n":"At the table",
+"w":[
+["salt","sahls"],
+["sugar","tsoo-koors"],
+["oil","eh-lyah"],
+["apple","AH-bwols"],
+["potato","kahr-too-peh-lees"],
+["knife","nah-zees"]],
+"p":[
+["The salt, please","SAH-lee LOO-dzoo"],
+["Do you want sugar?","vy gree-bee tsoo-koo-roo"],
+["He ate an apple","veensh ah-PAY-dah AH-bwoh-loo"],
+["That apple is big","tahs AH-bwols eer lyels"],
+["Tom had a knife","toh-mahm bee-yah nah-zees"]]},
+
+{"n":"The body",
+"w":[
+["head","gahl-vah"],
+["eye","ahts","Eyes: acis."],
+["mouth","moo-teh"],
+["hand/arm","rwoh-kah","It does for the whole arm."],
+["leg/foot","KAH-yah","It does for the whole leg."],
+["foot (the sole)/foot","PAY-dah"]],
+"p":[
+["My head hurts","mahn sahp gahl-vah"],
+["You have beautiful eyes","tehw eer skighs-tahs ah-tsees"],
+["Hands up","rwoh-kahs owg-SHAH"],
+["My hands are cold","mahn eer owks-tahs rwoh-kahs"]],
+"g":["It hurts me","Man sāp is “to me hurts”: man sāp galva, my head hurts; man sāp acis, my eyes hurt."]},
+
+{"n":"The seasons and the sky",
+"w":[
+["spring","pah-vah-sah-rees"],
+["summer","vah-sah-rah"],
+["autumn","roo-dens"],
+["winter","zyeh-mah"],
+["star","zvighgz-neh"],
+["moon","MAY-ness"]],
+"p":[
+["The stars shine","zvighgz-nes speed"],
+["Summer ends today","vah-sah-rah shwoh-dyen bay-dzahs"],
+["Tom does not like summer","toh-mahm neh-pah-TEEK vah-sah-rah"],
+["It snows in January","yahn-vah-ree snyeg"]]}],
+
+"info":{
+"familia": [
+"Indo-European",
+"Baltic",
+"East Baltic"
+],
+"hablantes": "About 1.5 million",
+"detalle": "As a mother tongue. With those who speak it as a second language, around 2 million, nearly all in Latvia.",
+"historia": [
+"Latvian and Lithuanian are the two Baltic languages that have survived as national languages, and they keep very old features of Indo-European.",
+"Its oldest written text is a hymn translated around 1530, and the oldest surviving book, a catechism from 1585. For centuries the land was ruled by Germans, Swedes and Russians.",
+"In Soviet times, Latvians went from 80% of the population in 1935 to 52% in 1989, and the language lost ground to Russian. Today it is the only official language of Latvia and one of those of the European Union."
+],
+"fuentes": [
+[
+"Wikipedia: Latvian language",
+"https://en.wikipedia.org/wiki/Latvian_language"
+],
+[
+"Ministerio de Educación de Letonia",
+"https://www.izm.gov.lv/en/node/157"
+],
+[
+"Omniglot: Latvian",
+"https://www.omniglot.com/writing/latvian.htm"
+],
+[
+"Latvian Ministry of Education",
+"https://www.izm.gov.lv/en/node/157"
+]
+]
+},
+
+"arte":"Two Latvian mittens with the star Auseklis, the sun, and the greeting sveiki, hello",
+
+"creditos":"# Sources of the Latvian course\n\nVariety: standard Latvian.\n\nSentences: from - [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). We cannot tell whether all its authors are native speakers.. Only punctuation and a few capital letters have been changed. The translations were written for the course.\n\nWords: checked one by one in [Wiktionary](https://en.wiktionary.org/wiki/Category:Latvian_lemmas) (CC BY-SA 4.0), which also gives the phonetics. The following have no entry of their own there, and come from their use on Tatoeba: `precējies`, `izslāpis`, `pa kreisi` and `pa labi`. The grammar, the notes and the approximate pronunciation were written for the course.\n\nFlag, cover and woven ribbon: drawn for the app, with traditional signs (Auseklis, Saule and Jumis).\n=etiquetas\n\n## Hello and thank you\n- Sveiki, bērni ([13832812](https://tatoeba.org/en/sentences/show/13832812), GemMonkey)\n- Labi, paldies ([11737274](https://tatoeba.org/en/sentences/show/11737274), lieknins)\n- Liels paldies ([13645222](https://tatoeba.org/en/sentences/show/13645222), GemMonkey)\n- Alu, lūdzu ([12510616](https://tatoeba.org/en/sentences/show/12510616), GemMonkey)\n\n## Greetings through the day\n- Labrīt, jauki iepazīties ([11444861](https://tatoeba.org/en/sentences/show/11444861), GemMonkey)\n- Kā jūtaties? ([3285667](https://tatoeba.org/en/sentences/show/3285667), anonymous)\n- Kā zupa? ([12211866](https://tatoeba.org/en/sentences/show/12211866), GemMonkey)\n- Kā tu zini? ([13844066](https://tatoeba.org/en/sentences/show/13844066), GemMonkey)\n\n## I, you, he, she\n- Es esmu kaķis ([2130365](https://tatoeba.org/en/sentences/show/2130365), Balamax)\n- Kas tu esi? ([13824761](https://tatoeba.org/en/sentences/show/13824761), GemMonkey)\n- Viņš guļ ([12483282](https://tatoeba.org/en/sentences/show/12483282), GemMonkey)\n- Viņa nerunā ([13832976](https://tatoeba.org/en/sentences/show/13832976), GemMonkey)\n- Mēs esam cilvēki ([13832656](https://tatoeba.org/en/sentences/show/13832656), GemMonkey)\n\n## How you feel\n- Esmu noguris ([12531931](https://tatoeba.org/en/sentences/show/12531931), GemMonkey)\n- Viņš ir slims ([12657077](https://tatoeba.org/en/sentences/show/12657077), GemMonkey)\n- Vai tu esi skumjš? ([13965611](https://tatoeba.org/en/sentences/show/13965611), GemMonkey)\n- Viņš izskatās laimīgs ([13096924](https://tatoeba.org/en/sentences/show/13096924), kaspars)\n\n## Name and language\n- Mani sauc Sāra ([13828037](https://tatoeba.org/en/sentences/show/13828037), GemMonkey)\n- Mans vārds ir Toms ([13975901](https://tatoeba.org/en/sentences/show/13975901), GemMonkey)\n- Kā tevi sauc? ([1082876](https://tatoeba.org/en/sentences/show/1082876), mz)\n- Es runāju latviski ([2725153](https://tatoeba.org/en/sentences/show/2725153), GemMonkey)\n- Toms ir labs draugs ([5942801](https://tatoeba.org/en/sentences/show/5942801), SilverBirdLV)\n\n## The family\n- Viņš ir mans brālis ([2051779](https://tatoeba.org/en/sentences/show/2051779), Balamax)\n- Es esmu tavs tēvs ([1769550](https://tatoeba.org/en/sentences/show/1769550), Balamax)\n- Kur ir mans dēls? ([2093725](https://tatoeba.org/en/sentences/show/2093725), Balamax)\n- Mana māsa ļoti labi dzied ([1066838](https://tatoeba.org/en/sentences/show/1066838), mz)\n- Vai tev ir meita? ([13832823](https://tatoeba.org/en/sentences/show/13832823), GemMonkey)\n\n## People\n- Sieviete lasa ([12093085](https://tatoeba.org/en/sentences/show/12093085), GemMonkey)\n- Kur ir vīrietis? ([12483174](https://tatoeba.org/en/sentences/show/12483174), GemMonkey)\n- Zēns ir izslāpis ([13857762](https://tatoeba.org/en/sentences/show/13857762), GemMonkey)\n- Bērns ir gultā ([13829729](https://tatoeba.org/en/sentences/show/13829729), GemMonkey)\n- Vai tas zēns vai meitene? ([1903301](https://tatoeba.org/en/sentences/show/1903301), Balamax)\n\n## Eating\n- Es ēdu maizi ([2725151](https://tatoeba.org/en/sentences/show/2725151), GemMonkey)\n- Siers ir dzeltens ([13857827](https://tatoeba.org/en/sentences/show/13857827), GemMonkey)\n- Gaļu vai zivis? ([11418616](https://tatoeba.org/en/sentences/show/11418616), GemMonkey)\n- Mēs ēdam olas ([11503570](https://tatoeba.org/en/sentences/show/11503570), GemMonkey)\n- Šī zupa labi smaržo ([12211871](https://tatoeba.org/en/sentences/show/12211871), GemMonkey)\n\n## Drinking\n- Es dzeru ūdeni ([2725104](https://tatoeba.org/en/sentences/show/2725104), GemMonkey)\n- Es gribu kafiju ([12906845](https://tatoeba.org/en/sentences/show/12906845), GemMonkey)\n- Kafiju vai tēju? ([12958256](https://tatoeba.org/en/sentences/show/12958256), GemMonkey)\n- Viņa dzer pienu ([12946549](https://tatoeba.org/en/sentences/show/12946549), GemMonkey)\n- Vai tu gribi alu? ([14010652](https://tatoeba.org/en/sentences/show/14010652), GemMonkey)\n\n## The house\n- Nāc mājās ([11737302](https://tatoeba.org/en/sentences/show/11737302), lieknins)\n- Logs ir vaļā ([13836700](https://tatoeba.org/en/sentences/show/13836700), GemMonkey)\n- Tas ir galds ([1050790](https://tatoeba.org/en/sentences/show/1050790), mz)\n- Man ir liela gulta ([13970867](https://tatoeba.org/en/sentences/show/13970867), GemMonkey)\n- Kaķis gulēja uz galda ([1774917](https://tatoeba.org/en/sentences/show/1774917), Balamax)\n\n## Animals\n- Suns guļ ([12957799](https://tatoeba.org/en/sentences/show/12957799), GemMonkey)\n- Man ir zirgs ([5933459](https://tatoeba.org/en/sentences/show/5933459), astru)\n- Kur ir kaķis? ([2792431](https://tatoeba.org/en/sentences/show/2792431), anonymous)\n- Šie ir putni ([12204335](https://tatoeba.org/en/sentences/show/12204335), GemMonkey)\n- Toms baro govis ([13834103](https://tatoeba.org/en/sentences/show/13834103), GemMonkey)\n\n## What things are like\n- Šī ir grāmata ([14000020](https://tatoeba.org/en/sentences/show/14000020), Balamax)\n- Tas ir jauns ([11496486](https://tatoeba.org/en/sentences/show/11496486), GemMonkey)\n- Galds ir vecs ([13857843](https://tatoeba.org/en/sentences/show/13857843), GemMonkey)\n- Saule ir liela ([2930828](https://tatoeba.org/en/sentences/show/2930828), SilverBirdLV)\n- Cik skaista puķe ([11380691](https://tatoeba.org/en/sentences/show/11380691), GemMonkey)\n\n## Colours\n- Kaķis ir melns ([13985748](https://tatoeba.org/en/sentences/show/13985748), GemMonkey)\n- Man ir balts kaķis ([2781161](https://tatoeba.org/en/sentences/show/2781161), Balamax)\n- Šī puķe ir balta ([12194588](https://tatoeba.org/en/sentences/show/12194588), GemMonkey)\n- Tomam ir arī sarkana automašīna ([12680230](https://tatoeba.org/en/sentences/show/12680230), anonymous)\n\n## Numbers 1 to 5\n- Man ir divi kaķi ([2909518](https://tatoeba.org/en/sentences/show/2909518), anonymous)\n- Istabai ir divi logi ([13815291](https://tatoeba.org/en/sentences/show/13815291), GemMonkey)\n- Jau pagājuši trīs gadi ([13958020](https://tatoeba.org/en/sentences/show/13958020), GemMonkey)\n- Kvadrātam ir četri stūri ([14097683](https://tatoeba.org/en/sentences/show/14097683), GemMonkey)\n\n## Numbers 6 to 10\n- Viņai ir septiņi dēli ([2528535](https://tatoeba.org/en/sentences/show/2528535), SilverBirdLV)\n- Es nopirku desmit olas ([13981131](https://tatoeba.org/en/sentences/show/13981131), GemMonkey)\n- Četri plus pieci ir deviņi ([12925862](https://tatoeba.org/en/sentences/show/12925862), GemMonkey)\n\n## Places\n- Tēvs ir šeit ([5933465](https://tatoeba.org/en/sentences/show/5933465), astru)\n- Kur ir sieviete? ([12093090](https://tatoeba.org/en/sentences/show/12093090), GemMonkey)\n- Ņujorka ir liela pilsēta ([13836008](https://tatoeba.org/en/sentences/show/13836008), GemMonkey)\n- Mans tētis strādā skolā ([13979307](https://tatoeba.org/en/sentences/show/13979307), ninefi)\n\n## Nature\n- Tur ir koks ([13896006](https://tatoeba.org/en/sentences/show/13896006), GemMonkey)\n- Tas koks ir vecs ([13896002](https://tatoeba.org/en/sentences/show/13896002), GemMonkey)\n- Puķes zied ([11420747](https://tatoeba.org/en/sentences/show/11420747), GemMonkey)\n- Viņš pārdod puķes ([13963909](https://tatoeba.org/en/sentences/show/13963909), GemMonkey)\n\n## What the weather is like\n- Spīd saule ([13092952](https://tatoeba.org/en/sentences/show/13092952), kaspars)\n- Ir ļoti auksti ([2525244](https://tatoeba.org/en/sentences/show/2525244), SilverBirdLV)\n- Vai rīt būs karsts? ([13961939](https://tatoeba.org/en/sentences/show/13961939), GemMonkey)\n- Visiem patīk sniegs ([13584919](https://tatoeba.org/en/sentences/show/13584919), GemMonkey)\n- Vējš pūš no ziemeļiem ([12461904](https://tatoeba.org/en/sentences/show/12461904), GemMonkey)\n\n## I am hungry\n- Esmu izsalcis ([13096181](https://tatoeba.org/en/sentences/show/13096181), kaspars)\n- Man ir auksti ([1070771](https://tatoeba.org/en/sentences/show/1070771), mz)\n- Man nav bail ([13374812](https://tatoeba.org/en/sentences/show/13374812), GemMonkey)\n- Man ir nauda ([11423898](https://tatoeba.org/en/sentences/show/11423898), GemMonkey)\n- Man nav naudas ([926935](https://tatoeba.org/en/sentences/show/926935), zvaigzne)\n\n## Yesterday, today, tomorrow\n- Šodien esmu mājās ([13840716](https://tatoeba.org/en/sentences/show/13840716), GemMonkey)\n- Es viņu vakar redzēju ([3008068](https://tatoeba.org/en/sentences/show/3008068), anonymous)\n- Rīt nelīs ([13837053](https://tatoeba.org/en/sentences/show/13837053), GemMonkey)\n- Tu vienmēr izskaties noguris ([2588372](https://tatoeba.org/en/sentences/show/2588372), UK)\n\n## Sorry, I do not understand\n- Es nesaprotu ([925057](https://tatoeba.org/en/sentences/show/925057), zvaigzne)\n- Es nezinu ([13379337](https://tatoeba.org/en/sentences/show/13379337), GemMonkey)\n- Kāpēc esmu šeit? ([13356314](https://tatoeba.org/en/sentences/show/13356314), anonymous)\n- Sieviete runā spāniski ([11406961](https://tatoeba.org/en/sentences/show/11406961), GemMonkey)\n- Lūdzu, lēnām ([11737285](https://tatoeba.org/en/sentences/show/11737285), lieknins)\n\n## Shopping and asking for help\n- Cik tas maksā? ([925038](https://tatoeba.org/en/sentences/show/925038), zvaigzne)\n- Man vajag palīdzību ([13694975](https://tatoeba.org/en/sentences/show/13694975), GemMonkey)\n- Man vajag ūdeni ([12928823](https://tatoeba.org/en/sentences/show/12928823), GemMonkey)\n- Lūdzu, palīdzi man ([13839401](https://tatoeba.org/en/sentences/show/13839401), GemMonkey)\n- Es neesmu ārsts ([2634721](https://tatoeba.org/en/sentences/show/2634721), GemMonkey)\n\n## Monday to Friday\n- Šodien ir pirmdiena ([3665312](https://tatoeba.org/en/sentences/show/3665312), GemMonkey)\n- Vai šodien ir otrdiena? ([13277881](https://tatoeba.org/en/sentences/show/13277881), GemMonkey)\n- Nākamā ceturtdiena ir brīvdiena ([922249](https://tatoeba.org/en/sentences/show/922249), zvaigzne)\n- Oho, jau ir piektdiena ([13717720](https://tatoeba.org/en/sentences/show/13717720), GemMonkey)\n\n## Holidays and birthdays\n- Šodien ir sestdiena ([5493719](https://tatoeba.org/en/sentences/show/5493719), robmen)\n- Vakar bija svētdiena ([2525226](https://tatoeba.org/en/sentences/show/2525226), SilverBirdLV)\n- Laimīgu dzimšanas dienu ([925018](https://tatoeba.org/en/sentences/show/925018), zvaigzne)\n- Kad ir tava dzimšanas diena? ([2589197](https://tatoeba.org/en/sentences/show/2589197), UK)\n- Rīt ir mana dzimšanas diena ([13252724](https://tatoeba.org/en/sentences/show/13252724), GemMonkey)\n\n## Clothes\n- Tas ir mans krekls ([14145082](https://tatoeba.org/en/sentences/show/14145082), GemMonkey)\n- Uzvelc bikses ([13096295](https://tatoeba.org/en/sentences/show/13096295), kaspars)\n- Man vajag jaunas bikses ([13831379](https://tatoeba.org/en/sentences/show/13831379), GemMonkey)\n- Man patīk tavas kurpes ([12946499](https://tatoeba.org/en/sentences/show/12946499), GemMonkey)\n- Viņa šuj kleitu ([13092889](https://tatoeba.org/en/sentences/show/13092889), kaspars)\n\n## Everyday verbs\n- Toms strādā Bostonā ([13981681](https://tatoeba.org/en/sentences/show/13981681), GemMonkey)\n- Man patīk gulēt ([13849995](https://tatoeba.org/en/sentences/show/13849995), GemMonkey)\n- Es varu lasīt ([13972714](https://tatoeba.org/en/sentences/show/13972714), GemMonkey)\n- Tomam negribas ēst ([13830489](https://tatoeba.org/en/sentences/show/13830489), GemMonkey)\n\n## Can, want, go\n- Es nevaru ([12998706](https://tatoeba.org/en/sentences/show/12998706), GemMonkey)\n- Man jāiet ([12520799](https://tatoeba.org/en/sentences/show/12520799), GemMonkey)\n- Tu ej mājās? ([13831639](https://tatoeba.org/en/sentences/show/13831639), GemMonkey)\n- Nāc atpakaļ ([2526661](https://tatoeba.org/en/sentences/show/2526661), UK)\n- Vai tu vari aizvērt durvis? ([2508327](https://tatoeba.org/en/sentences/show/2508327), UK)\n\n## What has happened\n- Es biju noguris ([12954153](https://tatoeba.org/en/sentences/show/12954153), GemMonkey)\n- Viss bija jauns ([11496488](https://tatoeba.org/en/sentences/show/11496488), GemMonkey)\n- Es nopirku maizi ([12963978](https://tatoeba.org/en/sentences/show/12963978), GemMonkey)\n- Esmu redzējis viņus ([13967301](https://tatoeba.org/en/sentences/show/13967301), GemMonkey)\n- Es atnācu kājām ([13962685](https://tatoeba.org/en/sentences/show/13962685), GemMonkey)\n\n## Finding the way\n- Pagriezies pa kreisi ([11737287](https://tatoeba.org/en/sentences/show/11737287), lieknins)\n- Pagriezies pa labi ([11737289](https://tatoeba.org/en/sentences/show/11737289), lieknins)\n- Pludmale nav tālu no viesnīcas ([12121685](https://tatoeba.org/en/sentences/show/12121685), GemMonkey)\n- Tur bija divi tilti ([13969882](https://tatoeba.org/en/sentences/show/13969882), GemMonkey)\n\n## At the table\n- Sāli, lūdzu ([11418533](https://tatoeba.org/en/sentences/show/11418533), GemMonkey)\n- Vai gribi cukuru? ([14114325](https://tatoeba.org/en/sentences/show/14114325), GemMonkey)\n- Viņš apēda ābolu ([13817062](https://tatoeba.org/en/sentences/show/13817062), GemMonkey)\n- Tas ābols ir liels ([11420807](https://tatoeba.org/en/sentences/show/11420807), GemMonkey)\n- Tomam bija nazis ([13817605](https://tatoeba.org/en/sentences/show/13817605), GemMonkey)\n\n## The body\n- Man sāp galva ([12946324](https://tatoeba.org/en/sentences/show/12946324), GemMonkey)\n- Tev ir skaistas acis ([926942](https://tatoeba.org/en/sentences/show/926942), zvaigzne)\n- Rokas augšā ([11737303](https://tatoeba.org/en/sentences/show/11737303), lieknins)\n- Man ir aukstas rokas ([12915423](https://tatoeba.org/en/sentences/show/12915423), GemMonkey)\n\n## The seasons and the sky\n- Zvaigznes spīd ([11420733](https://tatoeba.org/en/sentences/show/11420733), GemMonkey)\n- Vasara šodien beidzas ([13978917](https://tatoeba.org/en/sentences/show/13978917), ninefi)\n- Tomam nepatīk vasara ([14123771](https://tatoeba.org/en/sentences/show/14123771), GemMonkey)\n- Janvārī snieg ([12952443](https://tatoeba.org/en/sentences/show/12952443), GemMonkey)\n"}

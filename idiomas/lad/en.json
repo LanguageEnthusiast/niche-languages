@@ -1,0 +1,675 @@
+{"niveles":[
+["First steps","Introduce yourself, the family, the house, eating and drinking, counting, the days and health."],
+["From Salonika to the world","Shopping, reading, the city, love, traditional songs and life."]],
+
+"lecciones":[
+{"w":[
+["hello","shah-LOM","It is Hebrew: peace."],
+["thank you/thanks","MER-see","From French."],
+["yes","see"],
+["no/not","noh"],
+["welcome","byen-beh-NEE-dos"],
+["come on","EYE-deh","From Turkish."]],
+"f":[],
+"p":[
+["Hello!","shah-LOM"],
+["Thank you!","MER-see"],
+["Welcome!","vyen-veh-NEE-dos"],
+["Come on!","EYE-deh"]],
+"g":["The language they took along in 1492","When the Catholic Monarchs expelled the Jews from Spain, many went to the Ottoman Empire and North Africa, and went on speaking their Spanish for five centuries. They call it Judaeo-Spanish, Ladino, Djudezmo or Spanyolit. This lesson already has Hebrew, French and Turkish: that is what the language is like. The guide under each word puts the stressed syllable in capitals."]},
+
+{"w":[
+["how/like","KOH-moh"],
+["your name is","teh YAH-mahs"],
+["my name is","meh YAH-moh"],
+["your name is (plural or polite)","vos yah-MAHSH"],
+["who","ken"],
+["I am","soh"]],
+"f":[
+["I","yoh"],
+["Tom","tom"]],
+"p":[
+["What is your name?","KOH-moh teh YAH-mahs"],
+["What is your name, sir or madam?","KOH-moh vos yah-MAHSH"],
+["My name is Tom.","meh YAH-moh tom"],
+["Who am I?","ken soh yoh"]],
+"g":["Written as it sounds","Today it is written in Latin letters, and very simply: k for the hard c, sh as in English, dj for the j in John, and j for the s in pleasure. It used to be written in Hebrew letters. “My name is” is me yamo, “I call myself”."]},
+
+{"w":[
+["I speak","AH-vloh"],
+["you speak","AH-vlahs"],
+["you speak (plural or polite)","ah-VLAHSH"],
+["Judaeo-Spanish","joo-DEH-oh es-pah-NYOL"],
+["English","eeng-LEZ"],
+["I understand","en-TYEN-doh"]],
+"f":[
+["very","mwee"],
+["slowly","ah-vah-GAHR"]],
+"p":[
+["Do you speak Judaeo-Spanish, sir?","vos ah-VLAHSH joo-DEH-oh es-pah-NYOL"],
+["I understand, thank you.","en-TYEN-doh MER-see"],
+["I do not understand.","noh en-TYEN-doh"],
+["You speak very slowly.","AH-vlahs mwee ah-vah-GAHR"]],
+"g":["A polite you","To someone you respect you say vos, as in the time of Cervantes, and the verb ends in -sh: vos avlash. The same form does for “you all”. To a friend, tu, and the verb ends in -s: avlas."]},
+
+{"w":[
+["where","ON-deh"],
+["you are","sos"],
+["you are (plural or polite)","sosh"],
+["is","es"],
+["I live (somewhere)","MOH-roh"],
+["from/of","deh"]],
+"f":[
+["in/on","en"],
+["Istanbul","es-tahm-BOL"],
+["Greece","GREH-syah"],
+["beautiful","er-MOH-zah"]],
+"p":[
+["Where are you from?","deh ON-deh sos"],
+["Where are you from, sir?","deh ON-deh sosh"],
+["I live in Istanbul.","MOH-roh en es-tahm-BOL"],
+["Greece is beautiful.","GREH-syah es er-MOH-zah"]],
+"g":["So, sos, sosh","If you know Spanish: in 1492 people in Castile still said so, do, vo and estó, without the final y. Here it stayed that way. Istanbul, Izmir and above all Salonika were the great Sephardic cities."]},
+
+{"w":[
+["father","PAH-dreh"],
+["mother","MAH-dreh"],
+["brother","er-MAH-noh"],
+["sister","er-MAH-nah"],
+["son","EE-zhoh"],
+["daughter","EE-zhah"]],
+"f":[
+["my","mee"],
+["is (somewhere, somehow)/this","es-TAH"],
+["here","ah-KEE"],
+["our","MWES-trah"]],
+"p":[
+["My father is here.","mee PAH-dreh es-TAH ah-KEE"],
+["Where is my son?","ON-deh es-TAH mee EE-zhoh"],
+["Where is our daughter?","ON-deh es-TAH MWES-trah EE-zhah"]],
+"g":["The j of ija","The j in ijo and mujer sounds like the s in pleasure, the sound Spanish had before its throaty j appeared. And our is muestro, with an m, just as mozotros is we."]},
+
+{"w":[
+["grandmother","NOH-nah","From Italian."],
+["family","meesh-pah-KHAH","From Hebrew."],
+["children","kryah-TOO-rahs"],
+["cousin","PREE-moh"],
+["man","OM-breh"],
+["woman","moo-ZHER"]],
+"f":[
+["has","TYEH-neh"],
+["she","EH-yah"],
+["the (feminine)","lah"],
+["a (feminine)","OO-nah"],
+["tall","AHL-tah"]],
+"p":[
+["She has children.","EH-yah TYEH-neh kryah-TOO-rahs"],
+["He is my cousin.","es mee PREE-moh"],
+["Family is family.","lah meesh-pah-KHAH es lah meesh-pah-KHAH"],
+["You are a tall woman.","sos OO-nah moo-ZHER AHL-tah"]],
+"g":["Words from everywhere","Old Spanish is the base, but every port left something: nona is Italian, mishpaha is Hebrew. The Hebrew h is breathed out harder than in English, almost like the ch in loch."]},
+
+{"w":[
+["house/home","KAH-zah"],
+["door","PWER-tah"],
+["table","MEH-zah"],
+["key","YAH-veh"],
+["open","AH-vreh"],
+["room","kah-mah-REH-tah"]],
+"f":[
+["bring","TRAH-eh"],
+["clean (order)","ah-LEEM-pyah"],
+["clean (not dirty)","LEEM-pyah"]],
+"p":[
+["Open the door!","AH-vreh lah PWER-tah"],
+["Bring the key.","TRAH-eh lah YAH-veh"],
+["Clean the room.","ah-LEEM-pyah lah kah-mah-REH-tah"],
+["This table is clean.","es-TAH MEH-zah es-TAH LEEM-pyah"]],
+"g":["The s that buzzes","In kaza and meza the z buzzes, as in English zoo. Spanish had that sound in 1492 and lost it a hundred years later. The story goes that some families kept the key to their house in Toledo."]},
+
+{"w":[
+["bread","pahn"],
+["water","AH-gwah"],
+["milk","LEH-cheh"],
+["meat","KAHR-neh"],
+["cheese","KEH-zoh"],
+["egg","GEH-voh"]],
+"f":[
+["I want","KEH-roh"],
+["drink/to drink","beh-VER"],
+["we have","teh-NEH-mos"],
+["a lot of","MOON-chah"],
+["I can","PWEH-doh"],
+["eat/to eat","koh-MER"]],
+"p":[
+["I want to drink water.","KEH-roh beh-VER AH-gwah"],
+["We have a lot of water.","teh-NEH-mos MOON-chah AH-gwah"],
+["I cannot eat cheese.","noh PWEH-doh koh-MER KEH-zoh"]],
+"g":["Muncho and guevo","Muncho, much, guevo, egg, and ansina, so, are how many people spoke in 15th-century Spain, and you can still hear them in villages in Spain and Latin America. In the Sephardic kitchen the queens are borekas, pasties filled with cheese or aubergine."]},
+
+{"w":[
+["coffee","kah-VEH","From Turkish."],
+["tea","chy","From Turkish."],
+["cup","feen-JAHN","From Turkish."],
+["wine","VEE-noh"],
+["beer","BEE-rah"],
+["full","YEH-noh"]],
+"f":[
+["the/he","el"],
+["another","OH-trah"],
+["please (I beg you)","teh ROH-goh"],
+["I like","meh PLAH-zeh"],
+["this","ES-teh"]],
+"p":[
+["Bring tea.","TRAH-eh chy"],
+["The cup is full.","el feen-JAHN es-TAH YEH-noh"],
+["Another beer, please.","OH-trah BEE-rah teh ROH-goh"],
+["I like this cup.","meh PLAH-zeh ES-teh feen-JAHN"]],
+"g":["Kitchen Turkish","The coffee words came from Turkish, because that is where they met coffee. English coffee took the same road. Me plaze, “it pleases me”, is the normal way of saying I like."]},
+
+{"w":[
+["apple","mahn-SAH-nah"],
+["orange","por-toh-KAHL","From Turkish."],
+["tomatoes","toh-MAH-tes"],
+["red","koh-loh-RAH-dah"],
+["yellow","ah-mah-REE-yah"],
+["blue","mah-VEE","From Turkish."]],
+"f":[
+["you want","KEH-res"],
+["a","oon"],
+["I ate","koh-MEE"],
+["and","ee"],
+["sea","mahr"],
+["was","EH-rah"]],
+"p":[
+["Do you want an orange?","KEH-res oon por-toh-KAHL"],
+["I ate an apple.","koh-MEE OO-nah mahn-SAH-nah"],
+["The apple is red and yellow.","lah mahn-SAH-nah es koh-loh-RAH-dah ee ah-mah-REE-yah"],
+["The sea was blue.","lah mahr EH-rah mah-VEE"]],
+"g":["Portugal in Turkish","The Portuguese brought the sweet orange, and in Turkish, Greek and Arabic it bears their name: portakal, portokali. In Judaeo-Spanish it is masculine: un portokal."]},
+
+{"w":[
+["dog","PEH-rroh"],
+["cat","GAH-toh"],
+["horse","kah-VAH-yoh"],
+["bird","pah-SHAH-roh"],
+["white","BLAHN-koh"],
+["black","PREH-toh"]],
+"f":[
+["I have","TEN-goh"],
+["small/little","CHEE-koh"],
+["the (masculine plural)","los"],
+["birds","pah-SHAH-ros"],
+["fly","BOH-lahn"]],
+"p":[
+["I have a black dog.","TEN-goh oon PEH-rroh PREH-toh"],
+["This horse is not white.","ES-teh kah-VAH-yoh noh es BLAHN-koh"],
+["No, the cat is not small.","noh el GAH-toh noh es CHEE-koh"],
+["The birds fly.","los pah-SHAH-ros BOH-lahn"]],
+"g":["Pasharo with sh","Old Spanish wrote páxaro and dixo, and the x sounded sh. Here it still does: pasharo, bird; disho, he said; kashon, drawer. Preto, black, is as in Portuguese."]},
+
+{"w":[
+["one","OO-noh"],
+["two","dos"],
+["three","tres"],
+["four","KWAH-troh"],
+["five","SEEN-koh"],
+["six","sesh"]],
+"f":[
+["cats","GAH-tos"],
+["queen","reh-YEE-nah"],
+["had","teh-NEE-ah"],
+["daughters","EE-zhahs"]],
+"p":[
+["Bring two.","TRAH-eh dos"],
+["I have two cats.","TEN-goh dos GAH-tos"],
+["The queen had three daughters.","lah reh-YEE-nah teh-NEE-ah tres EE-zhahs"]],
+"g":["Sesh and then","Six is sesh; after it come siete, ocho, mueve and diez. The third sentence is the start of a tale: the Sephardim kept ballads and tales that had been forgotten in Spain."]},
+
+{"w":[
+["today","oy"],
+["yesterday","ah-YER"],
+["tomorrow","ah-mah-NYAH-nah"],
+["Sunday","ahl-KHAHD","From Arabic."],
+["Thursday","JWEH-ves"],
+["Saturday","shah-BAHT","From Hebrew."]],
+"f":[
+["went/was","fweh"],
+["I work","lah-VOH-roh"],
+["every","KAH-dah"],
+["day","DEE-ah"],
+["except","SAHL-voh"],
+["call me","yah-MAH-meh"]],
+"p":[
+["Today is Thursday.","oy es JWEH-ves"],
+["Yesterday was Sunday.","ah-YER fweh ahl-KHAHD"],
+["Call me tomorrow.","yah-MAH-meh ah-mah-NYAH-nah"],
+["I work every day, except on Saturday.","lah-VOH-roh KAH-dah DEE-ah SAHL-voh el shah-BAHT"]],
+"g":["Not the Lord's day","Spanish domingo comes from dominicus, “of the Lord”, a Christian name, so the Jews of Spain said alhad, the Arabic word for the first day. Saturday is shabat, the Sabbath, and nobody works."]},
+
+{"w":[
+["when","KWAHN-doh"],
+["now","ah-GOH-rah"],
+["always","SYEM-preh"],
+["never","NOON-kah"],
+["already","yah"],
+["still","ah-EEN-dah"]],
+"f":[
+["we are","es-TAH-mos"],
+["you are (now)","es-TAHS"],
+["free","LEE-vreh"],
+["you sing","KAHN-tahs"]],
+"p":[
+["When? Never.","KWAHN-doh NOON-kah"],
+["We are still here.","ah-EEN-dah es-TAH-mos ah-KEE"],
+["Are you free now?","es-TAHS LEE-vreh ah-GOH-rah"],
+["You always sing.","SYEM-preh KAHN-tahs"]],
+"g":["Ainda, as in Portuguese","Many Spanish Jews went through Portugal before travelling on, and others were Portuguese: that is where ainda and preto come from. Agora, now, is from Latin hac hora, at this hour."]},
+
+{"w":[
+["head","kah-VEH-sah"],
+["eyes","OH-zhos"],
+["mouth","BOH-kah"],
+["hand","MAH-noh"],
+["belly","TREE-pah"],
+["heart","koh-rah-SON"]],
+"f":[
+["hurts me","meh er-GEH-leh"],
+["good (before a noun)","bwen"],
+["closed","seh-RAH-dah"],
+["goes in","EN-trah"],
+["fly (insect)","MOSH-kah"]],
+"p":[
+["My head hurts.","meh er-GEH-leh lah kah-VEH-sah"],
+["My belly hurts.","meh er-GEH-leh lah TREE-pah"],
+["He has a good heart.","el TYEH-neh bwen koh-rah-SON"],
+["Into a closed mouth no fly goes.","en BOH-kah seh-RAH-dah noh EN-trah MOSH-kah"]],
+"g":["It hurts me","You say that a part of you hurts you: me erguele la kavesa. Body is kuerpo or puerpo. The proverb is the same as in Spain, where people still say it: keep your mouth shut and you'll stay out of trouble."]},
+
+{"w":[
+["ill/sick","khah-ZEE-noh","From Arabic."],
+["ill (she)","khah-ZEE-nah"],
+["hospital","os-pee-TAHL"],
+["cold","fryoh"],
+["hunger","FAHM-breh"],
+["healthy","SAH-noh"]],
+"f":[
+["I am (now)/this","ES-toh"],
+["you have","TYEH-nes"],
+["it is (weather)/makes","AH-zeh"],
+["get well soon","reh-FWAH sheh-leh-MAH"]],
+"p":[
+["I am ill.","ES-toh khah-ZEE-noh"],
+["Are you cold?","TYEH-nes fryoh"],
+["It is cold.","AH-zeh fryoh"],
+["We are not hungry.","noh teh-NEH-mos FAHM-breh"],
+["Get well soon!","reh-FWAH sheh-leh-MAH"]],
+"g":["The f of fambre","Fambre, hunger, as in famine; favlar, to speak; fijo, son, as in filial: in some cities, such as Salonika, the f of Latin was kept, and in others it was lost. Refua shelema is Hebrew, “complete healing”, and is said to someone ill."]},
+
+{"w":[
+["money","PAH-rahs","From Turkish."],
+["buy/to buy","mer-KAHR"],
+["expensive","KAH-rahs"],
+["how much","KWAHN-toh"],
+["car","ah-RAH-bah","From Turkish."],
+["important","em-por-TAHN-teh"]],
+"f":[
+["the (feminine plural)","lahs"],
+["are","son"],
+["everything","TOH-doh"],
+["apples","mahn-SAH-nahs"],
+["cars","ah-RAH-bahs"]],
+"p":[
+["I want to buy apples.","KEH-roh mer-KAHR mahn-SAH-nahs"],
+["Cars are expensive.","lahs ah-RAH-bahs son KAH-rahs"],
+["Money is not everything.","lahs PAH-rahs noh son TOH-doh"],
+["Water is important.","lah AH-gwah es em-por-TAHN-teh"]],
+"g":["Paras","Para is a Turkish coin, and paras, in the plural, money. Araba was the cart, and later the car."]},
+
+{"w":[
+["book","LEE-vroh"],
+["pencil","kah-LEM","From Turkish."],
+["read/to read","mel-DAHR"],
+["school","es-KOH-lah"],
+["words","pah-LAH-vrahs"],
+["language/tongue","LEEN-gwah"]],
+"f":[
+["that","ah-KEH-yoh"],
+["your","too"],
+["yours","TOO-yoh"],
+["important (plural)","em-por-TAHN-tes"],
+["French","frahn-SES"]],
+"p":[
+["That is your book.","ah-KEH-yoh es too LEE-vroh"],
+["Is this pencil yours?","ES-teh kah-LEM es TOO-yoh"],
+["I like reading.","meh PLAH-zeh mel-DAHR"],
+["Words are important.","lahs pah-LAH-vrahs son em-por-TAHN-tes"],
+["French is a beautiful language.","frahn-SES es OO-nah LEEN-gwah er-MOH-zah"]],
+"g":["Meldar, to read","Meldar comes from Greek, and the Jews of Spain already used it for reading the holy books. From 1860 some French schools, those of the Alliance, taught thousands of Sephardic children: that is why there is so much French."]},
+
+{"w":[
+["learn (I)/to learn","ahm-beh-ZAHR-meh"],
+["Hebrew","eh-BREH-oh"],
+["difficult","dee-FEE-seel"],
+["easy","koh-LY","From Turkish."],
+["music","MOO-zee-kah"],
+["translator","tahr-joo-MAHN","From Turkish."]],
+"f":[
+["learning","ahm-beh-ZAHN-doh"],
+["new (plural)","MWEH-vahs"],
+["things","KOH-sahs"],
+["swimming/to swim","nah-DAHR"]],
+"p":[
+["I am learning Judaeo-Spanish.","meh ES-toh ahm-beh-SAHN-doh el joo-DEH-oh es-pah-NYOL"],
+["Hebrew is a difficult language.","el eh-BREH-oh es OO-nah LEEN-gwah dee-FEE-seel"],
+["I like learning new things.","meh PLAH-zeh ahm-beh-ZAHR-meh MWEH-vahs KOH-sahs"],
+["Swimming is easy.","nah-DAHR es koh-LY"]],
+"g":["Dragoman","Tardjuman is the same word as dragoman, the interpreter who guided travellers in the East. Ambezar comes from Old Spanish avezar, to get used to."]},
+
+{"w":[
+["friends","ah-MEE-gos"],
+["neighbours","veh-SEE-nos"],
+["girl","moo-CHAH-chah"],
+["people","JEN-teh"],
+["we","moh-SOH-tros"],
+["peace","pahs"]],
+"f":[
+["we are (by nature)","SOH-mos"],
+["old (plural)","VYEH-zhos"],
+["we were","eh-RAH-mos"],
+["wants","KEH-reh"]],
+"p":[
+["We are old friends.","SOH-mos VYEH-zhos ah-MEE-gos"],
+["We were neighbours.","eh-RAH-mos veh-SEE-nos"],
+["People want peace.","lah JEN-teh KEH-reh pahs"]],
+"g":["A city that spoke Ladino","In Salonika the Sephardim were nearly half the city, and the port closed on Saturdays. In 1943 the Nazis deported some 45,000 of them to Auschwitz, nearly all. With them went most of the speakers."]},
+
+{"w":[
+["sing/to sing","kahn-TAHR"],
+["I dance","BY-loh"],
+["play/to play","joo-GAHR"],
+["party","FYES-tah"],
+["song","KAHN-teh"],
+["cheerful","ah-LEH-greh"]],
+"f":[
+["come","ven"],
+["to/at","ah"],
+["with","kon"],
+["they sing","KAHN-tahn"]],
+"p":[
+["I do not dance.","noh BY-loh"],
+["I like playing.","meh PLAH-zeh joo-GAHR"],
+["Come and sing with me.","ben ah kahn-TAHR kon mee"],
+["The birds sing.","los pah-SHAH-ros KAHN-tahn"]],
+"g":["The women who kept the ballads","Songs passed from mothers to daughters: lullabies, ballads of kings, wedding songs. Around 1900 they were collected in Morocco and the Balkans, and there were lines that nobody in Spain knew any more."]},
+
+{"w":[
+["city","seev-DAHD"],
+["street","kah-LEH-zhah"],
+["synagogue","kahl"],
+["hotel","oh-TEL"],
+["bank","BAHN-kah"],
+["square","PLAH-sah"]],
+"f":[
+["go/to go","eer"],
+["to the","ahl"],
+["there","ah-YEE"],
+["live/to live","bee-VEER"],
+["narrow","es-TREH-chah"]],
+"p":[
+["I want to go to the hotel.","KEH-roh eer ahl oh-TEL"],
+["The synagogue is there.","el kahl es-TAH ah-YEE"],
+["I want to live in the city.","KEH-roh bee-VEER en lah seev-DAHD"],
+["The street is very narrow.","lah kah-LEH-zhah es mwee es-TREH-chah"]],
+"g":["One synagogue for each city","Kal comes from Hebrew kahal, community. In Salonika each kal bore the name of the place its people came from: Kastilya, Aragon, Katalan, Toledo. Sivdad is city, from Latin civitatem."]},
+
+{"w":[
+["right","deh-REH-chah"],
+["left","SYEH-drah"],
+["turn","ah-BOL-tah"],
+["walk","kah-MEE-nah"],
+["countryside/field","KAHM-poh"],
+["mountains","mon-TAH-nyahs"]],
+"f":[
+["slowly (also this way)","len-tah-MEN-teh"],
+["we live","bee-BEE-mos"]],
+"p":[
+["Turn right.","ah-BOL-tah ah lah deh-REH-chah"],
+["Walk slowly.","kah-MEE-nah len-tah-MEN-teh"],
+["We live in the mountains.","vee-VEE-mos en lahs mon-TAH-nyahs"]],
+"g":["Siedra","Left is siedra, a cousin of sinister, which was simply “left” in Latin. Spanish izquierda, on the other hand, is a word of Basque origin."]},
+
+{"w":[
+["sky/heaven","SYEH-loh"],
+["moon","LOO-nah"],
+["star","es-TREH-yah"],
+["sun","sol"],
+["light","looz"],
+["tree","AHR-vol"]],
+"f":[
+["plant","PLAHN-tah"],
+["there are/there is","eye"],
+["islands","EE-slahs"],
+["said","DEE-shoh"],
+["let there be","SEH-ah"],
+["God","dyoh"]],
+"p":[
+["The moon is not a star.","lah LOO-nah noh es OO-nah es-TREH-yah"],
+["Plant a tree.","PLAHN-tah oon AHR-vol"],
+["There are islands in the sea.","eye EE-slahs en lah mahr"],
+["God said, let there be light!","DEE-shoh el dyoh SEH-ah lah looz"]],
+"g":["El Dio, with no s","Spanish Dios ends in an s that sounded like a plural to the Sephardim, and God is only one: that is why they say el Dio. The last sentence is from the beginning of the Bible."]},
+
+{"w":[
+["it snows","ee-NYEH-vah"],
+["day breaks/dawn breaks","ah-mah-NEH-seh"],
+["rain","LOO-vyah"],
+["winter","een-VYER-noh"],
+["summer","veh-RAH-noh"],
+["weather/time","TYEM-poh"]],
+"f":[
+["snowing","ee-nyeh-VAHN-doh"],
+["it was (weather)/made","ah-ZEE-ah"]],
+"p":[
+["It snows.","ee-NYEH-vah"],
+["It is snowing.","es-TAH ee-nyeh-VAHN-doh"],
+["Day is breaking.","ah-mah-NEH-seh"],
+["Was it cold?","ah-ZEE-ah fryoh"]],
+"g":["The y that turns up","Between two vowels a y is written that can hardly be heard: aziya, diya, teniya. In inyeva and luvya it has really slipped in: ny is the ny in canyon."]},
+
+{"w":[
+["king","ray"],
+["lord/sir","see-NYOR"],
+["blessed","ben-DEE-choh"],
+["beloved/dear","keh-REE-doh"],
+["saviour","sahl-vah-DOR"],
+["Jewish quarter","joo-deh-REE-ah"]],
+"f":[
+["not (old word)/there is none","non"],
+["our (masculine)","MWES-troh"]],
+"p":[
+["There is none like our God.","non KOH-moh MWES-troh dyoh"],
+["Who is like our king.","ken KOH-moh MWES-troh ray"],
+["Blessed our lord.","ben-DEE-choh MWES-troh see-NYOR"],
+["Beloved father, blessed father.","PAH-dreh keh-REE-doh PAH-dreh ben-DEE-choh"]],
+"g":["The Ladino of the prayers","When the Bible and the prayers were translated, the Hebrew was followed word by word. That language, which nobody spoke in the street, is what some call Ladino in the strict sense. This song closes each Sabbath service in the synagogue."]},
+
+{"w":[
+["went out","sah-LEE-ah"],
+["was looking","mee-RAH-vah"],
+["starry sky","es-treh-yeh-REE-ah"],
+["saw","VEE-doh"],
+["holy","SAHN-tah"],
+["be born/to be born","nah-SER"]],
+"f":[
+["Nimrod","neem-ROD"]],
+"p":[
+["When King Nimrod went out to the fields,","KWAHN-doh el ray neem-ROD ahl KAHM-poh sah-LEE-ah"],
+["he was looking at the sky and the starry heavens.","mee-RAH-vah en el SYEH-loh ee en lah es-treh-yeh-REE-ah"],
+["He saw a holy light in the Jewish quarter.","BEE-doh OO-nah looz SAHN-tah en lah joo-deh-REE-ah"]],
+"g":["The most sung","It tells of the birth of Abraham, father of the Jews, as if it had been in a Jewish quarter in Spain. The version sung today is from Tangier, from around 1890. You have it under “Poems”."]},
+
+{"w":[
+["life","VEE-dah"],
+["death","MWER-teh"],
+["short","KOOR-tah"],
+["alive","BEE-voh"],
+["truth","ver-DAHD"],
+["lie","men-TEE-rah"]],
+"f":[
+["so/like this","AHN-see"]],
+"p":[
+["Life is short.","lah VEE-dah es KOOR-tah"],
+["Water is life.","lah AH-gwah es VEE-dah"],
+["Truth is still important.","lah ver-DAHD ah-EEN-dah es em-por-TAHN-teh"],
+["That is life!","AHN-see es lah VEE-dah"]],
+"g":["Ansi","Saint Teresa of Ávila wrote ansí. Many words that in Spain sound rustic or like an old book are the everyday ones here: agora, now; ansí, so; vido, saw; mesmo, same."]},
+
+{"w":[
+["love","ah-MOR"],
+["wedding","BOH-dahs"],
+["sweethearts","nah-moh-RAH-dos"],
+["marry (order)","kah-ZAH-teh"],
+["flower","flor"],
+["kissed (they)","beh-ZAH-ron"]],
+"f":[
+["each other/himself","seh"],
+["buying","mer-KAHN-doh"]],
+"p":[
+["Love is love.","el ah-MOR es ah-MOR"],
+["The sweethearts kissed.","los nah-moh-RAH-dos seh beh-ZAH-ron"],
+["Marry me.","kah-ZAH-teh kon mee"],
+["I am buying a flower.","ES-toh mer-KAHN-doh OO-nah flor"]],
+"g":["Kon mi","With me is simply kon mi, and with you, kon ti. “Marry me” is “marry with me”. Weddings lasted a week, and there were songs for each moment, from the bride's bath to the table."]},
+
+{"w":[
+["work/to work","lah-voh-RAHR"],
+["need","meh-nes-TER"],
+["problem","proh-BLEM"],
+["lawyer","ah-voh-KAH-toh"],
+["help","ah-YOO-doh"],
+["job/business","EH-choh"]],
+"f":[
+["all/everyone","TOH-dos"],
+["they have","TYEH-nen"]],
+"p":[
+["I like working.","meh PLAH-zeh lah-voh-RAHR"],
+["I have need of a translator.","TEN-goh meh-nes-TER deh oon tahr-joo-MAHN"],
+["Everyone has need of money.","TOH-dos TYEH-nen meh-nes-TER deh PAH-rahs"],
+["Is it a problem?","es oon proh-BLEM"]],
+"g":["Having need","To need is tener menester de, “to have need of”, as in the Spanish classics. Lavorar comes from Italian; labour is its English cousin."]},
+
+{"w":[
+["how lovely (long may it last)","mah-shah-LAH","From Arabic, through Turkish."],
+["lucky (she)","mah-zah-LOH-zah","From Hebrew, with a Spanish tail."],
+["firstborn","boh-KHOR","From Hebrew."],
+["lazy","khah-rah-GAHN"],
+["fool/silly","BOH-voh"],
+["luck","mah-ZAHL","From Hebrew."]],
+"f":[],
+"p":[
+["How lovely!","mah-shah-LAH"],
+["You are very lucky.","sos mwee mah-zah-LOH-zah"],
+["He is the firstborn.","es el boh-KHOR"],
+["You are very lazy.","sos mwee khah-rah-GAHN"],
+["The king is a fool.","el ray es oon BOH-voh"]],
+"g":["Hebrew with a Spanish tail","From mazal, luck in Hebrew, as in mazel tov, comes mazalozo, with the Spanish -oso, as in English -ous. Mashala is said on seeing a pretty child or something good, to keep the evil eye away."]},
+
+{"w":[
+["world","MOON-doh"],
+["village","PWEH-vloh"],
+["country","pah-EEZ"],
+["Spain","es-PAH-nyah"],
+["Salonika","seh-lah-NEEK"],
+["over there","AH-yah"]],
+"f":[
+["enough","soo-fee-SYEN-teh"],
+["many (feminine)","MOON-chahs"],
+["languages","LEEN-gwahs"],
+["we dwell","moh-RAH-mos"]],
+"p":[
+["The world is a village.","el MOON-doh es oon PWEH-vloh"],
+["One language is never enough.","OO-nah LEEN-gwah NOON-kah es soo-fee-SYEN-teh"],
+["There are many languages in the world.","eye MOON-chahs LEEN-gwahs en el MOON-doh"],
+["Where we dwell, there is our country.","ON-deh moh-RAH-mos AH-yah es-TAH MWES-troh pah-EEZ"]],
+"g":["You have reached the end","Today it is spoken above all by older people, in Israel and Turkey, and there are groups on the internet where people write it every day. In 2015 a Spanish law offered nationality to the descendants of those expelled. Now you can read the poems."]}],
+
+"poemas":{"titulo":"Kantes","texto":"Three traditional Sephardic songs, explained word by word. Tap a line to see what it says.",
+"poemas":[
+{"a":"Traditional",
+"d":"Version from Tangier, around 1890",
+"c":"The beginning and the chorus of the best-known Sephardic song. Nimrod, king and astrologer, sees in the stars that Abraham is about to be born.",
+"v":[
+["When King Nimrod went out to the fields","KWAHN-doh el ray neem-ROD ahl KAHM-poh sah-LEE-ah",[["field","KAHM-poh"],["went out","sah-LEE-ah"]]],
+["he was looking at the sky and the starry heavens","mee-RAH-vah en el SYEH-loh ee en lah es-treh-yeh-REE-ah",[["sky","SYEH-loh"],["the stars together","es-treh-yeh-REE-ah"]]],
+["he saw a holy light in the Jewish quarter","VEE-doh OO-nah looz SAHN-tah en lah joo-deh-REE-ah",[["saw","VEE-doh"],["Jewish quarter","joo-deh-REE-ah"]]],
+["for Abraham our father was to be born.","keh AH-vyah deh nah-SER ah-brah-KHAHM ah-VEE-noo",[["be born","nah-SER"],["our father (Hebrew)","ah-VEE-noo"]]],
+["Abraham our father, beloved father,","ah-brah-KHAHM ah-VEE-noo PAH-dreh keh-REE-doh",[["beloved","keh-REE-doh"]]],
+["blessed father, light of Israel.","PAH-dreh ben-DEE-choh looz deh ee-srah-EL",[["blessed","ben-DEE-choh"],["light","looz"]]]],
+"q":[
+["Where was the king looking?","At the sky","In a book","At the sea"],
+["Where was the light?","In the Jewish quarter","In the palace","On the mountain"],
+["Who was about to be born?","Abraham","Nimrod","Moses"]]},
+
+{"a":"Traditional",
+"d":"Collected in Sofia, Bulgaria",
+"c":"A song of unhappy love. Simit is a Turkish bread ring, and Selanik, Salonika.",
+"v":[
+["For a girl so beautiful","por OO-nah NEE-nyah tahn fer-MOH-zah",[["girl","NEE-nyah"],["beautiful","fer-MOH-zah"]]],
+["I will give my soul","LAHL-mah yoh lah voh ah dahr",[["soul","AHL-mah"],["I am going to","voh"]]],
+["a knife with two edges","oon koo-CHEE-lyoh deh dos KOR-tes",[["knife","koo-CHEE-lyoh"],["edges","KOR-tes"]]],
+["went into my heart.","en el koh-rah-SON EN-troh",[["heart","koh-rah-SON"],["went in","EN-troh"]]],
+["Do not look at me for I am singing","noh meh MEE-res keh stoh kahn-TAHN-doh",[["look","MEE-res"],["singing","kahn-TAHN-doh"]]],
+["it is weeping that I want","es lyoh-RAHR keh KEH-roh yoh",[["weep","lyoh-RAHR"],["I want","KEH-roh"]]],
+["my sorrows are very great","los mees MAH-les son mwee GRAHN-des",[["sorrows","MAH-les"],["great","GRAHN-des"]]],
+["I cannot bear them.","noh los PWEH-doh som-por-TAHR",[["I can","PWEH-doh"],["bear","som-por-TAHR"]]]],
+"q":[
+["What does the singer want to do?","Weep","Sleep","Dance"],
+["What went into his heart?","A knife","An arrow","Light"],
+["What are his sorrows like?","Very great","Small","Old"]]},
+
+{"a":"Traditional",
+"d":"Synagogue song",
+"c":"It is the Ladino version of the Hebrew hymn Ein Keloheinu. It is sung at the end of the Sabbath service, and children learn it straight away.",
+"v":[
+["There is none like our God,","non KOH-moh MWES-troh dyoh",[["our","MWES-troh"],["God","dyoh"]]],
+["there is none like our Lord,","non KOH-moh MWES-troh see-NYOR",[["Lord","see-NYOR"]]],
+["there is none like our King,","non KOH-moh MWES-troh ray",[["King","ray"]]],
+["there is none like our Saviour.","non KOH-moh MWES-troh sahl-vah-DOR",[["Saviour","sahl-vah-DOR"]]],
+["Who is like our God,","ken KOH-moh MWES-troh dyoh",[["who","ken"]]],
+["who is like our Lord,","ken KOH-moh MWES-troh see-NYOR"],
+["who is like our King,","ken KOH-moh MWES-troh ray"],
+["who is like our Saviour.","ken KOH-moh MWES-troh sahl-vah-DOR"]],
+"q":[
+["Where is it sung?","In the synagogue","At weddings","At the port"],
+["Which of these does not appear?","Father","King","Lord"]]}]},
+
+"info":{
+"familia": [
+"Indo-European",
+"Italic",
+"Romance",
+"Ibero-Romance"
+],
+"hablantes": "Between 50,000 and 130,000",
+"detalle": "The figures vary a lot depending on who is counted. Nearly all are elderly and speak another language too. Unesco considers it severely endangered. A Spanish speaker understands nearly all of it at first hearing.",
+"historia": [
+"In 1492 the Catholic Monarchs expelled the Jews who refused to be baptised. Sultan Bayezid II took them in, and Salonika, Istanbul and Izmir filled with synagogues named after Spanish cities. Others stayed in Morocco, where their language is called Haketia.",
+"For four centuries it was written in Hebrew letters, and there were dozens of newspapers and novels. In the 1920s it switched to Latin letters.",
+"In 1943 the Nazis deported nearly all the Jews of Salonika, and with them the greatest centre of the language was lost. Since 1997 Israel has had a National Authority for Ladino, and the Real Academia Española is working with an academy of its own."
+],
+"fuentes": [
+[
+"Wikipedia en judeoespañol",
+"https://lad.wikipedia.org/wiki/Lingua_djudeo-espanyola"
+],
+[
+"Wikipedia: Judaeo-Spanish",
+"https://en.wikipedia.org/wiki/Judaeo-Spanish"
+]
+]
+},
+
+"arte":"Thessaloniki seen from the sea, with the White Tower, colourful houses and sailing boats at sunset. In front, an embroidered cloth with an old key and pomegranates",
+
+"creditos":"# Sources of the Judaeo-Spanish course\n\nVariety: Eastern Judaeo-Spanish (Turkey, Greece, Israel), in the spelling of the magazine Aki Yerushalayim, in Latin letters and without accents.\n\nSentences: none of them is made up. “Kuando? Nunka.” and “Padre kerido, padre bendicho” join two pieces of the same original.\n\n- [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). We cannot tell whether all its authors are native speakers.\n- Traditional songs, from the [Judaeo-Spanish Wikipedia](https://lad.wikipedia.org/wiki/Lingua_djudeo-espanyola), CC BY-SA.\n\nThe accents in some originals have been removed so that each word is always written the same way.\n\nWords: chosen from memory. They have not been checked one by one against a dictionary; many also appear in the sentences.\n\nSongs: traditional, from the same article.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them. The pronunciation was adapted from the Spanish version of the course.\n\nFlag: our own design. Judaeo-Spanish has no flag. The key recalls those of the houses they left in Spain, which tradition says some families kept, and pomegranates are a Jewish and Spanish motif. It does not represent any institution. Cover and border: drawn for the app, with the White Tower of Thessaloniki.\n=etiquetas\n\n## Shalom\n- Shalom! — Hello! ([Tatoeba 8294579](https://tatoeba.org/en/sentences/show/8294579), shekitten)\n- Mersi! — Thank you! ([Tatoeba 7953074](https://tatoeba.org/en/sentences/show/7953074), shekitten)\n- Bienvenidos! — Welcome! ([Tatoeba 7950735](https://tatoeba.org/en/sentences/show/7950735), shekitten)\n- Ayde! — Come on! ([Tatoeba 7950602](https://tatoeba.org/en/sentences/show/7950602), shekitten)\n\n## Komo te yamas?\n- Komo te yamas? — What is your name? ([Tatoeba 10337973](https://tatoeba.org/en/sentences/show/10337973), shekitten. Original: «\"Komo te yamas?\" \"Me yamo Tom.\"»)\n- Komo vos yamash? — What is your name, sir or madam? ([Tatoeba 7950869](https://tatoeba.org/en/sentences/show/7950869), shekitten)\n- Me yamo Tom. — My name is Tom. ([Tatoeba 10337973](https://tatoeba.org/en/sentences/show/10337973), shekitten. Original: «\"Komo te yamas?\" \"Me yamo Tom.\"»)\n- Ken so yo? — Who am I? ([Tatoeba 10166074](https://tatoeba.org/en/sentences/show/10166074), shekitten)\n\n## Avlar\n- Vos avlash djudeo-espanyol? — Do you speak Judaeo-Spanish, sir? ([Tatoeba 11337687](https://tatoeba.org/en/sentences/show/11337687), shekitten)\n- Entiendo, mersi. — I understand, thank you. ([Tatoeba 14152600](https://tatoeba.org/en/sentences/show/14152600), rul)\n- No entiendo. — I do not understand. ([Tatoeba 11427395](https://tatoeba.org/en/sentences/show/11427395), shekitten)\n- Avlas muy avagar. — You speak very slowly. ([Tatoeba 7956707](https://tatoeba.org/en/sentences/show/7956707), shekitten)\n\n## De onde sos?\n- De onde sos? — Where are you from? ([Tatoeba 7963793](https://tatoeba.org/en/sentences/show/7963793), shekitten)\n- De onde sosh? — Where are you from, sir? ([Tatoeba 7963792](https://tatoeba.org/en/sentences/show/7963792), shekitten)\n- Moro en Estambol. — I live in Istanbul. ([Tatoeba 7950904](https://tatoeba.org/en/sentences/show/7950904), shekitten)\n- Gresia es ermoza. — Greece is beautiful. ([Tatoeba 9033157](https://tatoeba.org/en/sentences/show/9033157), shekitten)\n\n## La famiya\n- Mi padre esta aki. — My father is here. ([Tatoeba 11170624](https://tatoeba.org/en/sentences/show/11170624), shekitten)\n- Onde esta mi ijo? — Where is my son? ([Tatoeba 11481942](https://tatoeba.org/en/sentences/show/11481942), shekitten)\n- Onde esta muestra ija? — Where is our daughter? ([Tatoeba 11483061](https://tatoeba.org/en/sentences/show/11483061), shekitten)\n\n## La nona\n- Eya tiene kriaturas. — She has children. ([Tatoeba 7956717](https://tatoeba.org/en/sentences/show/7956717), shekitten)\n- Es mi primo. — He is my cousin. ([Tatoeba 12126525](https://tatoeba.org/en/sentences/show/12126525), shekitten)\n- La mishpaha es la mishpaha. — Family is family. ([Tatoeba 10560768](https://tatoeba.org/en/sentences/show/10560768), shekitten)\n- Sos una mujer alta. — You are a tall woman. ([Tatoeba 13956376](https://tatoeba.org/en/sentences/show/13956376), rul)\n\n## En kaza\n- Avre la puerta! — Open the door! ([Tatoeba 8643438](https://tatoeba.org/en/sentences/show/8643438), shekitten)\n- Trae la yave. — Bring the key. ([Tatoeba 11578436](https://tatoeba.org/en/sentences/show/11578436), shekitten)\n- Alimpia la kamareta. — Clean the room. ([Tatoeba 11578509](https://tatoeba.org/en/sentences/show/11578509), shekitten)\n- Esta meza esta limpia. — This table is clean. ([Tatoeba 11483201](https://tatoeba.org/en/sentences/show/11483201), shekitten)\n\n## A la meza\n- Kero bever agua. — I want to drink water. ([Tatoeba 12068081](https://tatoeba.org/en/sentences/show/12068081), shekitten)\n- Tenemos muncha agua. — We have a lot of water. ([Tatoeba 12068079](https://tatoeba.org/en/sentences/show/12068079), shekitten)\n- No puedo komer kezo. — I cannot eat cheese. ([Tatoeba 11601517](https://tatoeba.org/en/sentences/show/11601517), shekitten)\n\n## Un kave\n- Trae chay. — Bring tea. ([Tatoeba 11578428](https://tatoeba.org/en/sentences/show/11578428), shekitten)\n- El findjan esta yeno. — The cup is full. ([Tatoeba 12002650](https://tatoeba.org/en/sentences/show/12002650), shekitten)\n- Otra bira, te rogo. — Another beer, please. ([Tatoeba 12973090](https://tatoeba.org/en/sentences/show/12973090), nuclearmaple)\n- Me plaze este findjan. — I like this cup. ([Tatoeba 12002654](https://tatoeba.org/en/sentences/show/12002654), shekitten)\n\n## Las frutas\n- Keres un portokal? — Do you want an orange? ([Tatoeba 7946803](https://tatoeba.org/en/sentences/show/7946803), shekitten)\n- Komi una mansana. — I ate an apple. ([Tatoeba 7954912](https://tatoeba.org/en/sentences/show/7954912), shekitten)\n- La mansana es kolorada i amariya. — The apple is red and yellow. ([Tatoeba 7927754](https://tatoeba.org/en/sentences/show/7927754), shekitten)\n- La mar era mavi. — The sea was blue. ([Tatoeba 11995892](https://tatoeba.org/en/sentences/show/11995892), shekitten)\n\n## Los animales\n- Tengo un perro preto. — I have a black dog. ([Tatoeba 8718494](https://tatoeba.org/en/sentences/show/8718494), shekitten. Original: «Tengo un perro preto grande.»)\n- Este kavayo no es blanko. — This horse is not white. ([Tatoeba 8777206](https://tatoeba.org/en/sentences/show/8777206), shekitten)\n- No, el gato no es chiko. — No, the cat is not small. ([Tatoeba 8263724](https://tatoeba.org/en/sentences/show/8263724), shekitten)\n- Los pasharos bolan. — The birds fly. ([Tatoeba 11578478](https://tatoeba.org/en/sentences/show/11578478), shekitten)\n\n## Uno, dos, tres\n- Trae dos. — Bring two. ([Tatoeba 11578432](https://tatoeba.org/en/sentences/show/11578432), shekitten)\n- Tengo dos gatos. — I have two cats. ([Tatoeba 8691678](https://tatoeba.org/en/sentences/show/8691678), shekitten)\n- La reyina teniya tres ijas. — The queen had three daughters. ([Tatoeba 13896818](https://tatoeba.org/en/sentences/show/13896818), rul)\n\n## Los diyas\n- Oy es djueves. — Today is Thursday. ([Tatoeba 7956695](https://tatoeba.org/en/sentences/show/7956695), shekitten)\n- Ayer fue alhad. — Yesterday was Sunday. ([Tatoeba 11296776](https://tatoeba.org/en/sentences/show/11296776), shekitten)\n- Yamame amanyana. — Call me tomorrow. ([Tatoeba 11619461](https://tatoeba.org/en/sentences/show/11619461), shekitten)\n- Lavoro kada diya, salvo el shabat. — I work every day, except on Saturday. ([Tatoeba 1656159](https://tatoeba.org/en/sentences/show/1656159), charlotte13)\n\n## Kuando?\n- Kuando? Nunka. — When? Never. ([Tatoeba 11189491](https://tatoeba.org/en/sentences/show/11189491), shekitten)\n- Ainda estamos aki. — We are still here. ([Tatoeba 8638424](https://tatoeba.org/en/sentences/show/8638424), shekitten)\n- Estas livre agora? — Are you free now? ([Tatoeba 7943203](https://tatoeba.org/en/sentences/show/7943203), shekitten)\n- Siempre kantas. — You always sing. ([Tatoeba 11469617](https://tatoeba.org/en/sentences/show/11469617), shekitten)\n\n## El puerpo\n- Me erguele la kavesa. — My head hurts. ([Tatoeba 11469596](https://tatoeba.org/en/sentences/show/11469596), shekitten)\n- Me erguele la tripa. — My belly hurts. ([Tatoeba 12597200](https://tatoeba.org/en/sentences/show/12597200), Iye_Tete)\n- El tiene buen korason. — He has a good heart. ([Tatoeba 12068011](https://tatoeba.org/en/sentences/show/12068011), shekitten)\n- En boka serada no entra moshka. — Into a closed mouth no fly goes. ([Tatoeba 8975232](https://tatoeba.org/en/sentences/show/8975232), shekitten)\n\n## Hazino\n- Esto hazino. — I am ill. ([Tatoeba 12068038](https://tatoeba.org/en/sentences/show/12068038), shekitten)\n- Tienes frio? — Are you cold? ([Tatoeba 11619469](https://tatoeba.org/en/sentences/show/11619469), shekitten)\n- Aze frio. — It is cold. ([Tatoeba 11619464](https://tatoeba.org/en/sentences/show/11619464), shekitten)\n- No tenemos fambre. — We are not hungry. ([Tatoeba 8774278](https://tatoeba.org/en/sentences/show/8774278), shekitten)\n- Refua shelema! — Get well soon! ([Tatoeba 10928806](https://tatoeba.org/en/sentences/show/10928806), shekitten)\n\n## Las paras\n- Kero merkar mansanas. — I want to buy apples. ([Tatoeba 13988384](https://tatoeba.org/en/sentences/show/13988384), rul)\n- Las arabas son karas. — Cars are expensive. ([Tatoeba 11469581](https://tatoeba.org/en/sentences/show/11469581), shekitten)\n- Las paras no son todo. — Money is not everything. ([Tatoeba 7956573](https://tatoeba.org/en/sentences/show/7956573), shekitten)\n- La agua es emportante. — Water is important. ([Tatoeba 12068075](https://tatoeba.org/en/sentences/show/12068075), shekitten)\n\n## Los livros\n- Akeyo es tu livro. — That is your book. ([Tatoeba 13896581](https://tatoeba.org/en/sentences/show/13896581), rul)\n- Este kalem es tuyo? — Is this pencil yours? ([Tatoeba 11934691](https://tatoeba.org/en/sentences/show/11934691), shekitten)\n- Me plaze meldar. — I like reading. ([Tatoeba 8774952](https://tatoeba.org/en/sentences/show/8774952), moman)\n- Las palavras son emportantes. — Words are important. ([Tatoeba 11118446](https://tatoeba.org/en/sentences/show/11118446), shekitten)\n- Fransez es una lingua ermoza. — French is a beautiful language. ([Tatoeba 11610251](https://tatoeba.org/en/sentences/show/11610251), shekitten)\n\n## Ambezarse\n- Me esto ambezando el djudeo-espanyol. — I am learning Judaeo-Spanish. ([Tatoeba 8588002](https://tatoeba.org/en/sentences/show/8588002), shekitten)\n- El ebreo es una lingua difisil. — Hebrew is a difficult language. ([Tatoeba 11939948](https://tatoeba.org/en/sentences/show/11939948), shekitten)\n- Me plaze ambezarme muevas kozas. — I like learning new things. ([Tatoeba 7943007](https://tatoeba.org/en/sentences/show/7943007), shekitten)\n- Nadar es kolay. — Swimming is easy. ([Tatoeba 7927784](https://tatoeba.org/en/sentences/show/7927784), shekitten)\n\n## La djente\n- Somos viejos amigos. — We are old friends. ([Tatoeba 12067947](https://tatoeba.org/en/sentences/show/12067947), shekitten)\n- Eramos vezinos. — We were neighbours. ([Tatoeba 13909287](https://tatoeba.org/en/sentences/show/13909287), rul)\n- La djente kere pas. — People want peace. ([Tatoeba 11715944](https://tatoeba.org/en/sentences/show/11715944), shekitten)\n\n## Kantar\n- No baylo. — I do not dance. ([Tatoeba 11427404](https://tatoeba.org/en/sentences/show/11427404), shekitten)\n- Me plaze djugar. — I like playing. ([Tatoeba 8774963](https://tatoeba.org/en/sentences/show/8774963), moman)\n- Ven a kantar kon mi. — Come and sing with me. ([Tatoeba 8746099](https://tatoeba.org/en/sentences/show/8746099), shekitten)\n- Los pasharos kantan. — The birds sing. ([Tatoeba 11578477](https://tatoeba.org/en/sentences/show/11578477), shekitten)\n\n## La sivdad\n- Kero ir al otel. — I want to go to the hotel. ([Tatoeba 11929179](https://tatoeba.org/en/sentences/show/11929179), shekitten)\n- El kal esta ayi. — The synagogue is there. ([Tatoeba 11844405](https://tatoeba.org/en/sentences/show/11844405), shekitten)\n- Kero bivir en la sivdad. — I want to live in the city. ([Tatoeba 1766737](https://tatoeba.org/en/sentences/show/1766737), charlotte13)\n- La kaleja es muy estrecha. — The street is very narrow. ([Tatoeba 11578475](https://tatoeba.org/en/sentences/show/11578475), shekitten)\n\n## El kamino\n- Abolta a la derecha. — Turn right. ([Tatoeba 11469593](https://tatoeba.org/en/sentences/show/11469593), shekitten)\n- Kamina lentamente. — Walk slowly. ([Tatoeba 11578502](https://tatoeba.org/en/sentences/show/11578502), shekitten)\n- Bivimos en las montanyas. — We live in the mountains. ([Tatoeba 13904502](https://tatoeba.org/en/sentences/show/13904502), rul)\n\n## El syelo\n- La luna no es una estreya. — The moon is not a star. ([Tatoeba 9015600](https://tatoeba.org/en/sentences/show/9015600), shekitten)\n- Planta un arvol. — Plant a tree. ([Tatoeba 11483213](https://tatoeba.org/en/sentences/show/11483213), shekitten)\n- Ay izlas en la mar. — There are islands in the sea. ([Tatoeba 10218772](https://tatoeba.org/en/sentences/show/10218772), shekitten)\n- Disho el Dio, sea la luz! — God said, let there be light! ([Tatoeba 14114532](https://tatoeba.org/en/sentences/show/14114532), rul)\n\n## El tiempo\n- Inyeva. — It snows. ([Tatoeba 11483125](https://tatoeba.org/en/sentences/show/11483125), shekitten)\n- Esta inyevando. — It is snowing. ([Tatoeba 11483128](https://tatoeba.org/en/sentences/show/11483128), shekitten)\n- Amanese. — Day is breaking. ([Tatoeba 11482862](https://tatoeba.org/en/sentences/show/11482862), shekitten)\n- Aziya frio? — Was it cold? ([Tatoeba 11619467](https://tatoeba.org/en/sentences/show/11619467), shekitten)\n\n## Muestro Dio\n- Non komo muestro Dio. — There is none like our God. (canto tradicional)\n- Ken komo muestro rey. — Who is like our king. (canto tradicional)\n- Bendicho muestro sinyor. — Blessed our lord. (canto tradicional)\n- Padre kerido, padre bendicho. — Beloved father, blessed father. (canto tradicional. Original: «Abraham Avinu, Padre kerido»)\n\n## El rey Nimrod\n- Kuando el rey Nimrod al kampo saliya, — When King Nimrod went out to the fields, (canto tradicional)\n- mirava en el syelo i en la estreyeriya. — he was looking at the sky and the starry heavens. (canto tradicional)\n- Vido una luz santa en la djuderia. — He saw a holy light in the Jewish quarter. (canto tradicional. Original: «vido una lus sankta en la [[máale djudia|djudería]]»)\n\n## La vida\n- La vida es kurta. — Life is short. ([Tatoeba 11489838](https://tatoeba.org/en/sentences/show/11489838), shekitten)\n- La agua es vida. — Water is life. ([Tatoeba 11427573](https://tatoeba.org/en/sentences/show/11427573), shekitten)\n- La verdad ainda es emportante. — Truth is still important. ([Tatoeba 13906696](https://tatoeba.org/en/sentences/show/13906696), rul. Original: «La verdad daínda es emportante.»)\n- Ansi es la vida! — That is life! ([Tatoeba 11469508](https://tatoeba.org/en/sentences/show/11469508), shekitten)\n\n## El amor\n- El amor es amor. — Love is love. ([Tatoeba 14051977](https://tatoeba.org/en/sentences/show/14051977), rul)\n- Los namorados se bezaron. — The sweethearts kissed. ([Tatoeba 11247667](https://tatoeba.org/en/sentences/show/11247667), shekitten)\n- Kazate kon mi. — Marry me. ([Tatoeba 8584714](https://tatoeba.org/en/sentences/show/8584714), shekitten)\n- Esto merkando una flor. — I am buying a flower. ([Tatoeba 13896950](https://tatoeba.org/en/sentences/show/13896950), rul)\n\n## El lavoro\n- Me plaze lavorar. — I like working. ([Tatoeba 8774960](https://tatoeba.org/en/sentences/show/8774960), moman)\n- Tengo menester de un tardjuman. — I have need of a translator. ([Tatoeba 8756433](https://tatoeba.org/en/sentences/show/8756433), shekitten)\n- Todos tienen menester de paras. — Everyone has need of money. ([Tatoeba 14120031](https://tatoeba.org/en/sentences/show/14120031), rul)\n- Es un problem? — Is it a problem? ([Tatoeba 8646273](https://tatoeba.org/en/sentences/show/8646273), shekitten)\n\n## Mashala!\n- Mashala! — How lovely! ([Tatoeba 9649869](https://tatoeba.org/en/sentences/show/9649869), shekitten)\n- Sos muy mazaloza. — You are very lucky. ([Tatoeba 1765773](https://tatoeba.org/en/sentences/show/1765773), charlotte13)\n- Es el bohor. — He is the firstborn. ([Tatoeba 7956701](https://tatoeba.org/en/sentences/show/7956701), shekitten)\n- Sos muy haragan. — You are very lazy. ([Tatoeba 10479762](https://tatoeba.org/en/sentences/show/10479762), shekitten)\n- El rey es un bovo. — The king is a fool. ([Tatoeba 13903317](https://tatoeba.org/en/sentences/show/13903317), rul)\n\n## El mundo\n- El mundo es un puevlo. — The world is a village. ([Tatoeba 11485797](https://tatoeba.org/en/sentences/show/11485797), shekitten)\n- Una lingua nunka es sufisiente. — One language is never enough. ([Tatoeba 8785968](https://tatoeba.org/en/sentences/show/8785968), shekitten)\n- Ay munchas linguas en el mundo. — There are many languages in the world. ([Tatoeba 11030590](https://tatoeba.org/en/sentences/show/11030590), shekitten)\n- Onde moramos, aya esta muestro paiz. — Where we dwell, there is our country. ([Tatoeba 8830573](https://tatoeba.org/en/sentences/show/8830573), shekitten)\n"}

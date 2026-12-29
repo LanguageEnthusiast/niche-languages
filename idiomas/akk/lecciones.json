@@ -1,0 +1,627 @@
+{"niveles":[
+["A0","Primeros pasos","Saludar como en las cartas babilonias, hablar de tu familia, de tu casa y del tiempo, y reconocer los signos más corrientes.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]],
+["A1","La ciudad de Marduk","Armas, dioses, leyes, verbos y viajes, y leer frases de Hammurabi y de Gilgamesh.",[22,23,24,25,26,27,28,29,30,31]]],
+
+"lecciones":[
+{"n":"Saludar",
+"w":[
+["𒋗𒌌𒈬𒌝","šulmum","salud/bienestar/paz","shu ul mu um","Es el saludo babilonio. De la misma familia que el hebreo shalom y el árabe salam.","shúlmum"],
+["𒀭𒈾","anna","sí","an na","","ánna"],
+["𒌑𒌌","ul","no","u ul","En las órdenes y con «si», 𒆷 (lā).","ul"],
+["𒁕𒄠𒆠𒅖","damqiš","bien","da am ki ish","","dámkish"],
+["𒄀𒅎𒆷𒀭𒉌","gimlanni","por favor","gui im la an ni","Palabra por palabra, «hazme un favor».","guimlánni"],
+["𒀀𒄯","amur","¡mira!/mira","a mur","","ámur"]],
+"f":[
+["𒀀𒈾","ana","a/para","","","ána"],
+["𒅗𒅆𒅎","kâšim","ti","","","káashim"],
+["𒇻","lū","que haya/que sea","","","luu"],
+["𒁍𒇻𒌓","buluṭ","vive","","","búlut"],
+["𒅀𒅆𒅎","yâšim","mí","","","yáashim"],
+["𒁮𒆠𒅖","damqiš","bien (con otros signos)","","La misma palabra, escrita de otra manera.","dámkish"]],
+"p":[
+["𒀀𒈾 𒅗𒅆𒅎 𒇻 𒋗𒌌𒈬𒌝","ana kâšim lū šulmum","¡Que haya salud para ti!",[],"ána káashim luu shúlmum"],
+["𒁍𒇻𒌓 𒁮𒆠𒅖","buluṭ damqiš","Vive bien",[],"búlut dámkish"],
+["𒀀𒈾 𒅀𒅆𒅎 𒋗𒌌𒈬𒌝","ana yâšim šulmum","Para mí, salud",[],"ána yáashim shúlmum"]],
+"g":["Cómo están las lecciones","El texto va en cuneiforme. Debajo tienes la transcripción que usan los estudiosos y, en «Se lee», cómo suena. Cada signo vale casi siempre por una sílaba: 𒋗𒌌𒈬𒌝 (šu-ul-mu-um) son cuatro signos. Los babilonios no separaban las palabras; aquí sí, para ayudarte. Las frases salen de cartas, leyes y poemas de hace entre tres mil y cuatro mil años.",[]]},
+
+{"n":"Preguntas",
+"w":[
+["𒈪𒉡𒌝","mīnum","qué","mi nu um","","míinum"],
+["𒈠𒀭𒉡𒌝","mannum","quién","ma an nu um","","mánnum"],
+["𒀀𒀀𒄿𒆠𒀀𒄠","ayyikīam","dónde","a a i ki a am","","ayyikíiam"],
+["𒆠𒄿","kī","cómo","ki i","","kii"],
+["𒀀𒅀𒌝","ayyum","cuál","a iu um","","áyyum"],
+["𒅇","u","y","u","","u"]],
+"f":[
+["𒀀𒈾𒆪","anāku","yo","","","anáaku"],
+["𒈨𒉆","mīnam","qué (complemento directo)","","","míinam"],
+["𒀀𒂵𒀊𒁉","aqabbi","digo/diré","","","akábbi"],
+["𒂊𒇷𒅀","elīya","sobre mí","","","elíiya"],
+["𒋾𒋗","tīšu","tienes","","","tíishu"],
+["𒈪𒉆","mīnam","qué (con otros signos)","","La misma palabra, escrita de otra manera.","míinam"]],
+"p":[
+["𒀀𒈾𒆪 𒈨𒉆 𒀀𒂵𒀊𒁉","anāku mīnam aqabbi","¿Qué digo yo?",["𒈨𒉆 𒀀𒈾𒆪 𒀀𒂵𒀊𒁉"],"anáaku míinam akábbi"],
+["𒈪𒉆 𒂊𒇷𒅀 𒋾𒋗","mīnam elīya tīšu","¿Qué tienes sobre mí? (¿Qué te debo?)",[],"míinam elíiya tíishu"]],
+"g":["Sin signos de pregunta","El cuneiforme no tiene comas, puntos ni interrogaciones: que es una pregunta se sabe por la palabra o por el tono. El verbo va casi siempre al final, como en la primera frase: «yo qué puedo decir». En la línea «Se lee», sh es la del inglés show; ts, una t y una s juntas; la z zumba, una vocal doble es larga y la tilde marca la sílaba fuerte.",[0]]},
+
+{"n":"Yo, tú, él, ella",
+"w":[
+["𒀀𒈾𒆪","anāku","yo","a na ku","","anáaku"],
+["𒀜𒋫","atta","tú (a un hombre)/tú","at ta","","átta"],
+["𒀜𒋾","atti","tú (a una mujer)/tú","at ti","","átti"],
+["𒋗𒌑","šū","él","shu u","También «ese».","shuu"],
+["𒅆𒄿","šī","ella","shi i","También «esa».","shii"],
+["𒉌𒄿𒉡","nīnu","nosotros/nosotras","ni i nu","","níinu"]],
+"f":[
+["𒋀𒎌","aḫḫū","hermanos","","","ájjuu"],
+["𒀭𒉌𒆠𒀀𒄠","annikīam","aquí","","","annikíiam"],
+["𒅖𒋼𒂗","ištēn","uno","","","ishtéen"],
+["𒉌𒉡","nīnu","nosotros (con otros signos)","","La misma palabra, escrita de otra manera.","níinu"]],
+"p":[
+["𒀀𒈾𒆪 𒅇 𒀜𒋫","anāku u atta","Tú y yo",[],"anáaku u átta"],
+["𒋀𒎌 𒉌𒄿𒉡","aḫḫū nīnu","Nosotros, hermanos",[],"ájjuu níinu"],
+["𒀭𒉌𒆠𒀀𒄠 𒉌𒉡","annikīam nīnu","Nosotros, aquí",[],"annikíiam níinu"],
+["𒉌𒄿𒉡 𒇻 𒅖𒋼𒂗","nīnu lū ištēn","Que nosotros seamos uno",[],"níinu luu ishtéen"]],
+"g":["No hace falta ser","El acadio no usa el verbo ser para decir qué es algo: «hermanos nosotros» es somos hermanos. Tú cambia según hables a un hombre, 𒀜𒋫 (atta), o a una mujer, 𒀜𒋾 (atti).",[1,2]]},
+
+{"n":"Cómo te sientes",
+"w":[
+["𒊭𒀠𒈬𒌝","šalmum","sano/entero","sha al mu um","De la misma raíz que 𒋗𒌌𒈬𒌝 (šulmum).","shálmum"],
+["𒈥𒍪𒌝","marṣum","enfermo","mar tsu um","","mártsum"],
+["𒁕𒀭𒉡𒌝","dannum","fuerte","da an nu um","También duro o difícil.","dánnum"],
+["𒄑𒍪𒌝","ezzum","furioso","ez zu um","","ézzum"],
+["𒅗𒀊𒌈","kabtum","importante/pesado","ka ab tum","También pesado.","kábtum"],
+["𒄩𒁺𒌝","ḫadûm","alegrarse","ja du um","","jadúum"]],
+"f":[
+["𒊭𒀠𒈠𒆪","šalmāku","estoy bien","","","shalmáaku"],
+["𒀭𒄩𒆪𒈠","anḫāku-ma","estoy cansado","","","anjáakuma"],
+["𒅅𒁉𒋗","iqbīšu","le dijo","","","ikbíishu"],
+["𒄑𒍣𒀉","ezzet","está furiosa","","","ézzet"],
+["𒌉𒊩","mārat","hija de","","","máarat"],
+["𒀭𒀀𒉏","Ānim","Anu, el dios del cielo","","","áanim"]],
+"p":[
+["𒀀𒈾𒆪 𒊭𒀠𒈠𒆪","anāku šalmāku","Yo estoy bien",[],"anáaku shalmáaku"],
+["𒀭𒄩𒆪𒈠 𒅅𒁉𒋗","anḫāku-ma iqbīšu","«Estoy cansado», le dijo",[],"anjáakuma ikbíishu"],
+["𒄑𒍣𒀉 𒌉𒊩 𒀭𒀀𒉏","ezzet mārat Ānim","Está furiosa la hija de Anu",[],"ézzet máarat áanim"]],
+"g":["Estoy en una palabra","El final -āku quiere decir «yo estoy» o «yo soy»: 𒊭𒀠𒈠𒆪 (šalmāku), estoy sano; 𒀭𒄩𒆪 (anḫāku), estoy cansado. Con -āta es «tú». La hija de Anu, el dios del cielo, es una diosa.",[0,1]]},
+
+{"n":"Nombre y lengua",
+"w":[
+["𒋗𒈬𒌝","šumum","nombre","shu mu um","También fama.","shúmum"],
+["𒇷𒊭𒉡𒌝","lišānum","lengua/idioma","li sha nu um","","lisháanum"],
+["𒀀𒉿𒌈","awātum","palabra/asunto","a wa tum","","awáatum"],
+["𒂵𒁍𒌑𒌝","qabûm","decir","ka bu u um","","kabúum"],
+["𒅁𒀸","ibrum","amigo/compañero","ib rum","","íbrum"],
+["𒀝𒅗𒁺𒌑𒌝","akkadûm","acadio","ak ka du u um","De la ciudad de Acad, que aún no se ha encontrado.","akkadúum"]],
+"f":[
+["𒀭𒄑","Gilgāmeš","Gilgamesh","","","guilgáamesh"],
+["𒋗𒈪","šumī","mi nombre","","","shúmii"],
+["𒈪𒅎𒈠","mimma","nada/algo","","","mímma"],
+["𒌑𒆷","ula","no (otra forma)","","","úla"],
+["𒆠𒈠","kīma","como","","","kíima"],
+["𒀝𒁍𒄣","aqbûkum","te dije","","","akbúukum"]],
+"p":[
+["𒀭𒄑 𒋗𒈪 𒀀𒈾𒆪","Gilgāmeš šumī anāku","Gilgamesh es mi nombre",[],"guilgáamesh shúmii anáaku"],
+["𒈪𒅎𒈠 𒌑𒆷 𒀀𒂵𒀊𒁉","mimma ula aqabbi","No diré nada",[],"mímma úla akábbi"],
+["𒆠𒈠 𒀝𒁍𒄣","kīma aqbûkum","Como te dije",[],"kíima akbúukum"]],
+"g":["Mi, tu, su","Los posesivos van pegados al final: 𒋗𒈪 (šumī), mi nombre; 𒇷𒅁𒁀𒅗 (libbaka), tu corazón; 𒅆𒅔𒈾𒋗 (šinnašu), su diente. No hay artículos: 𒋗𒈬𒌝 (šumum) es nombre, un nombre y el nombre.",[0]]},
+
+{"n":"La familia",
+"w":[
+["𒀀𒁍𒌝","abum","padre","a bu um","","ábum"],
+["𒌝𒈬𒌝","ummum","madre","um mu um","","úmmum"],
+["𒀀𒄷𒌝","aḫum","hermano","a ju um","Con un solo signo, 𒋀 (aḫum). También «uno» y «otro».","ájum"],
+["𒀀𒄩𒌈","aḫātum","hermana","a ja tum","","ajáatum"],
+["𒈠𒀸","mārum","hijo","ma rum","Con un solo signo, 𒌉 (mārum).","máarum"],
+["𒈠𒅈𒌈","mārtum","hija","ma ar tum","","máartum"]],
+"f":[
+["𒀀𒁉","abī","mi padre","","","ábii"],
+["𒌝𒈨𒉌","ummīni","nuestra madre","","","ummíini"],
+["𒀀𒄩𒄠","aḫam","al hermano/al otro","","","ájam"],
+["𒅎𒈠𒅈","immar","ve","","","ímmar"]],
+"p":[
+["𒀀𒁉 𒀜𒋫","abī atta","Tú eres mi padre",["𒀜𒋫 𒀀𒁉"],"ábii átta"],
+["𒌝𒈨𒉌 𒀜𒋾","ummīni atti","Tú eres nuestra madre",["𒀜𒋾 𒌝𒈨𒉌"],"ummíini átti"],
+["𒀀𒄷𒌝 𒀀𒄩𒄠 𒅎𒈠𒅈","aḫum aḫam immar","Un hermano ve al otro",[],"ájum ájam ímmar"]],
+"g":["Tres finales","El final dice el papel de la palabra: 𒀀𒄷𒌝 (aḫum), el que hace; 𒀀𒄩𒄠 (aḫam), el que recibe; 𒀀𒄭𒅎 (aḫim), de alguien o detrás de una preposición. Es el mismo sistema del árabe clásico.",[2]]},
+
+{"n":"Personas",
+"w":[
+["𒀀𒉿𒈝","awīlum","hombre/señor/persona","a wi lum","En las leyes, el hombre libre.","awíilum"],
+["𒀀𒉿𒅋𒌈","awīltum","mujer/señora","a wi il tum","","awíiltum"],
+["𒍪𒄩𒊒𒌝","ṣuḫārum","muchacho/niño","tsu ja ru um","","tsujáarum"],
+["𒊬𒊒𒌝","šarrum","rey","shar ru um","Casi siempre se escribe con un solo signo, 𒈗 (šarrum).","shárrum"],
+["𒉿𒅈𒁺𒌝","wardum","esclavo/siervo","wa ar du um","","wárdum"],
+["𒁕𒀀𒀀𒉡𒌝","dayyānum","juez","da a a nu um","","dayyáanum"]],
+"f":[
+["𒄀𒀉𒈠𒈝","gitmālum","perfecto","","","guitmáalum"],
+["𒊭","ša","de/que","","","sha"],
+["𒀀𒅆","ālim","la ciudad (tras «de»)","","","áalim"],
+["𒌅𒉺𒄠","ṭuppam","tablilla (complemento directo)","","","túppam"],
+["𒄿𒍣𒅁","īzib","dejó","","","íizib"],
+["𒈗","šarrum","rey (con otros signos)","","La misma palabra, escrita de otra manera.","shárrum"]],
+"p":[
+["𒈗 𒄀𒀉𒈠𒈝 𒀀𒈾𒆪","šarrum gitmālum anāku","Soy el rey perfecto",["𒀀𒈾𒆪 𒈗 𒄀𒀉𒈠𒈝"],"shárrum guitmáalum anáaku"],
+["𒈗 𒊭 𒀀𒅆","šarrum ša ālim","El rey de la ciudad",[],"shárrum sha áalim"],
+["𒁕𒀀𒀀𒉡𒌝 𒌅𒉺𒄠 𒄿𒍣𒅁","dayyānum ṭuppam īzib","El juez dejó una tablilla",[],"dayyáanum túppam íizib"]],
+"g":["Un signo, una palabra","Muchos signos valen también por una palabra entera, herencia de los sumerios, que inventaron la escritura. 𒈗 (šarrum) se dice šarrum, aunque en sumerio era lugal, «hombre grande». Con el tiempo reconocerás los más corrientes.",[1,0]]},
+
+{"n":"Comer",
+"w":[
+["𒀀𒅗𒈝","akalum","pan/comida","a ka lum","","ákalum"],
+["𒉡𒉡𒌝","nūnum","pescado/pez","nu nu um","","núunum"],
+["𒁲𒅖𒁍𒌝","dišpum","miel","di ish pu um","También el jarabe de dátil.","díshpum"],
+["𒊭𒄠𒉡𒌝","šamnum","aceite/grasa","sha am nu um","Con signos sumerios, 𒉌𒄑 (šamnum).","shámnum"],
+["𒅆𒅅𒌈","šiqdum","almendra","shi ik dum","","shíkdum"],
+["𒁕𒀊𒌈","ṭabtum","sal","ta ab tum","","tábtum"]],
+"f":[
+["𒅆𒅅𒁕𒄠","šiqdam","almendras (complemento directo)","","","shíkdam"],
+["𒋗𒁉𒇴","šūbilam","mándame","","","shúubilam"],
+["𒊺","ûm","cebada","","","uum"],
+["𒅆𒉺𒌈","šīpātum","lana","","","shiipáatum"],
+["𒉌𒄑","šaman","aceite de","","","sháman"],
+["𒁍𒁲","serdī","oliva","","","sérdii"]],
+"p":[
+["𒅇 𒅆𒅅𒁕𒄠 𒋗𒁉𒇴","u šiqdam šūbilam","Y mándame almendras",[],"u shíkdam shúubilam"],
+["𒊺 𒉌𒄑 𒅇 𒅆𒉺𒌈","ûm, šamnum u šīpātum","Cebada, aceite y lana",["𒉌𒄑 𒊺 𒅇 𒅆𒉺𒌈"],"uum shámnum u shiipáatum"],
+["𒉌𒄑 𒁍𒁲","šaman serdī","Aceite de oliva",[],"sháman sérdii"]],
+"g":["Cebada, aceite y lana","Eran las tres cosas con las que palacios y templos pagaban a su gente. La cebada, 𒊺 (ûm), servía también de dinero y de medida: un grano era el peso más pequeño.",[1]]},
+
+{"n":"Beber",
+"w":[
+["𒈬𒌑","mû","agua","mu u","Con un solo signo, 𒀀 (mû). Siempre va en plural.","muu"],
+["𒅆𒅗𒊒𒌝","šikarum","cerveza","shi ka ru um","La bebida de cada día, con más alimento que alcohol.","shíkarum"],
+["𒅗𒊏𒉡𒌝","karānum","vino/uva","ka ra nu um","","karáanum"],
+["𒅆𒄑𒁍𒌝","šizbum","leche","shi iz bu um","","shízbum"],
+["𒂵𒍪𒌝","kāsum","copa","ka su um","","káasum"],
+["𒁍𒌨𒌈","būrtum","pozo","bu ur tum","","búurtum"]],
+"f":[
+["𒈾𒊑𒅎","nārim","del río","","","náarim"],
+["𒊭𒀊𒇷𒁴","šaplītim","de abajo","","","shaplíitim"],
+["𒀀𒅗𒆷𒄠","akalam","pan (complemento directo)","","","ákalam"],
+["𒈨𒂊","mê","agua (complemento directo)","","","mee"],
+["𒂊𒇷𒅎𒈪","elemmi","pruebo","","","elémmi"]],
+"p":[
+["𒈬𒌑 𒈾𒊑𒅎 𒊭𒀊𒇷𒁴","mû nārim šaplītim","El agua del río de abajo",[],"muu náarim shaplíitim"],
+["𒀀𒅗𒆷𒄠 𒅇 𒈨𒂊 𒌑𒌌 𒂊𒇷𒅎𒈪","akalam u mê ul elemmi","No pruebo ni pan ni agua",["𒈨𒂊 𒅇 𒀀𒅗𒆷𒄠 𒌑𒌌 𒂊𒇷𒅎𒈪"],"ákalam u mee ul elémmi"]],
+"g":["La cerveza de palacio","Para decir «de», la primera palabra se acorta y la segunda acaba en -im: 𒅆𒅗𒊒𒌝 (šikarum), cerveza; 𒅆𒅗𒅈 𒂊𒅗𒀠𒇷𒅎 (šikar ēkallim), cerveza de palacio. También se puede unir con 𒊭 (ša): el rey de la ciudad, šarrum ša ālim.",[0]]},
+
+{"n":"La casa",
+"w":[
+["𒁉𒄿𒌈","bītum","casa/templo","bi i tum","Con un solo signo, 𒂍 (bītum). La casa de un dios es su templo.","bíitum"],
+["𒁕𒀠𒌈","daltum","puerta","da al tum","","dáltum"],
+["𒀀𒀊𒌈","aptum","ventana","a ap tum","","áptum"],
+["𒂊𒅕𒋗𒌝","eršum","cama","e er shu um","","érshum"],
+["𒉺𒀸𒋗𒊒𒌝","paššūrum","mesa","pa ash shu ru um","","pashshúurum"],
+["𒄿𒊭𒀀𒌈","išātum","fuego","i sha a tum","","isháatum"]],
+"f":[
+["𒋳𒈠","šumma","si","","","shúmma"],
+["𒁉𒌓","bītam","casa (complemento directo)","","","bíitam"],
+["𒅁𒇻𒍑","ipluš","abre un agujero en","","","íplush"],
+["𒁁𒂖","bēl","dueño de/señor de","","","beel"],
+["𒂍","bītim","la casa (tras «de»)","","","bíitim"]],
+"p":[
+["𒋳𒈠 𒀀𒉿𒈝 𒁉𒌓 𒅁𒇻𒍑","šumma awīlum bītam ipluš","Si un hombre abre un agujero en una casa",[],"shúmma awíilum bíitam íplush"],
+["𒁁𒂖 𒂍","bēl bītim","El dueño de la casa",[],"beel bíitim"]],
+"g":["Casas de barro","Las casas eran de ladrillo de adobe, así que los ladrones entraban haciendo un agujero en la pared. La primera frase es el principio de la ley 21 de Hammurabi, que castigaba con la muerte al que lo hacía.",[0]]},
+
+{"n":"Animales",
+"w":[
+["𒅗𒀠𒁍𒌝","kalbum","perro","ka al bu um","También insulto, y también «vuestro humilde servidor».","kálbum"],
+["𒋗𒊏𒉡𒌝","šurānum","gato","shu ra nu um","","shuráanum"],
+["𒀠𒁍𒌝","alpum","buey/toro","al pu um","","álpum"],
+["𒅎𒈨𒊒𒌝","immerum","oveja/carnero","im me ru um","","ímmerum"],
+["𒉈𒋗𒌝","nēšum","león","ne shu um","En la avenida de las procesiones de Babilonia había leones de ladrillo esmaltado.","néeshum"],
+["𒄑𒍮𒊒𒌝","iṣṣūrum","pájaro","its tsu ru um","","itstsúurum"]],
+"f":[
+["𒀠𒁉𒅎","alpim","del buey","","","álpim"],
+["𒈤𒊒𒌑𒌝","maḫrûm","anterior/primero","","","majrúum"],
+["𒇻𒀴","immeram","carnero (complemento directo)","","","ímmeram"],
+["𒇻𒃻𒄠","lušām","compraré","","","lusháam"],
+["𒌨𒂠","kalbum","perro (con otros signos)","","La misma palabra, escrita de otra manera.","kálbum"]],
+"p":[
+["𒀀𒈾𒆪 𒌨𒂠 𒅖𒋼𒂗","anāku kalbum ištēn","No soy más que un perro",[],"anáaku kálbum ishtéen"],
+["𒁁𒂖 𒀠𒁉𒅎 𒈤𒊒𒌑𒌝","bēl alpim maḫrûm","El anterior dueño del buey",[],"beel álpim majrúum"],
+["𒇻𒀴 𒇻𒃻𒄠","immeram lušām","Compraré un carnero",[],"ímmeram lusháam"]],
+"g":["Signos que no se leen","Algunos signos solo avisan de qué clase de cosa viene o acaba de pasar. 𒆠 (ki), tierra, va detrás de los nombres de ciudad, y una estrella, 𒀭 (dingir), que quiere decir dios, delante de los nombres de dioses. Ahí no se pronuncian.",[2]]},
+
+{"n":"Cómo son las cosas",
+"w":[
+["𒊏𒁍𒌑𒌝","rabûm","grande/mayor","ra bu u um","","rabúum"],
+["𒍢𒄴𒊒𒌝","ṣeḫrum","pequeño/joven","tse ej ru um","","tséjrum"],
+["𒌍𒋳","eššum","nuevo","esh shum","","éshshum"],
+["𒆷𒁉𒊒𒌝","labirum","viejo/antiguo","la bi ru um","","lábirum"],
+["𒁮𒆪𒌝","damqum","bueno/hermoso","dam ku um","","dámkum"],
+["𒈠𒀜𒄣","matqum","dulce","ma at kum","","mátkum"]],
+"f":[
+["𒊭𒀜𒌈","šattum","año","","","sháttum"],
+["𒁮𒂵𒀜","damqat","es buena","","","dámkat"],
+["𒀀𒉌𒀀𒌈","anniātum","estas cosas","","","anniáatum"],
+["𒉌𒉌","ilī","los dioses (tras «a» o «de»)","","","ílii"],
+["𒁕𒄠𒂵","damqā","son buenas","","","dámkaa"]],
+"p":[
+["𒊭𒀜𒌈 𒁮𒂵𒀜","šattum damqat","El año es bueno",[],"sháttum dámkat"],
+["𒀀𒉌𒀀𒌈 𒀀𒈾 𒉌𒉌 𒁕𒄠𒂵","anniātum ana ilī damqā","¿Son buenas estas cosas para los dioses?",[],"anniáatum ána ílii dámkaa"]],
+"g":["Femenino con t","El femenino se forma con una t: 𒊬𒊒𒌝 (šarrum), rey, y 𒊬𒊏𒌈 (šarratum), reina; 𒁮𒆪𒌝 (damqum), bueno, y damiqtum, buena. Es lo mismo que en árabe y en hebreo, sus parientes.",[0]]},
+
+{"n":"Colores, día y noche",
+"w":[
+["𒉿𒍮𒌑𒌝","peṣûm","blanco","pe tsu u um","","petsúum"],
+["𒍝𒀠𒈬𒌝","ṣalmum","negro","tsa al mu um","","tsálmum"],
+["𒊓𒈬𒌝","sāmum","rojo/marrón","sa mu um","También marrón.","sáamum"],
+["𒉿𒅈𒆪𒌝","warqum","verde/amarillo","wa ar ku um","El color de las plantas, del verde al amarillo.","wárkum"],
+["𒉡𒊒𒌝","nūrum","luz","nu ru um","","núurum"],
+["𒈬𒋗𒌝","mūšum","noche","mu shu um","","múushum"]],
+"f":[
+["𒈬𒊭𒄠","mūšam","de noche","","","múusham"],
+["𒌓𒊏𒄠","urram","de día","","","úrram"],
+["𒉿𒈩","pirit","pelo de","","","pírit"],
+["𒊕𒁺𒋙","qaqqadīšu","su cabeza","","","kakkadíishu"],
+["𒊓𒆳","sāmat","es roja","","","sáamat"]],
+"p":[
+["𒌨𒂠 𒊓𒈬𒌝","kalbum sāmum","Un perro marrón",[],"kálbum sáamum"],
+["𒈬𒊭𒄠 𒅇 𒌓𒊏𒄠","mūšam u urram","De noche y de día",["𒌓𒊏𒄠 𒅇 𒈬𒊭𒄠"],"múusham u úrram"],
+["𒉿𒈩 𒊕𒁺𒋙 𒊓𒆳","pirit qaqqadīšu sāmat","El pelo de su cabeza es rojo",[],"pírit kakkadíishu sáamat"]],
+"g":["El sol lo ve todo","𒀭𒌓 (Šamaš) era el dios del sol y también el de la justicia, porque desde arriba nada se le escapa. En la estela de las leyes, Hammurabi aparece de pie ante él.",[]]},
+
+{"n":"Números del 1 al 5",
+"w":[
+["𒅖𒋼𒂗","ištēn","uno","ish te en","Con cifras, una cuña: 𒁹 (1).","ishtéen"],
+["𒋛𒈾","šinā","dos","shi na","","shínaa"],
+["𒊭𒇲𒊭𒀜","šalāšat","tres","sha la sha at","","shaláashat"],
+["𒅕𒁁𒀉","erbet","cuatro","er be et","","érbet"],
+["𒄩𒄠𒊭𒀜","ḫamšat","cinco","ja am sha at","","jámshat"],
+["𒈠𒄴𒊒𒌑𒌝","maḫrûm","primero/anterior","ma aj ru u um","","majrúum"]],
+"f":[
+["𒅆𒉌𒋗","šinīšu","dos veces","","","shiníishu"],
+["𒊭𒈬𒌝","šamûm","lluvia","","","shamúum"],
+["𒄑𒉡𒌦","iznun","llovió","","","íznun"],
+["𒄿𒈾","ina","en/de cada","","","ína"],
+["𒈨𒌈","mêtum","cien","","","méetum"],
+["𒐊","ḫamšat","cinco (con otros signos)","","La misma palabra, escrita de otra manera.","jámshat"]],
+"p":[
+["𒅆𒉌𒋗 𒊭𒈬𒌝 𒄑𒉡𒌦","šinīšu šamûm iznun","Llovió dos veces",["𒊭𒈬𒌝 𒅆𒉌𒋗 𒄑𒉡𒌦"],"shiníishu shamúum íznun"],
+["𒄿𒈾 𒈨𒌈 𒐊","ina mêtum ḫamšat","Cinco de cada cien",[],"ína méetum jámshat"]],
+"g":["Contar de sesenta en sesenta","Los babilonios contaban en base sesenta. De ellos nos vienen los sesenta minutos de la hora y los trescientos sesenta grados del círculo. Las cifras son fáciles: una cuña vertical, 𒁹 (1), y una esquina, 𒌋 (10).",[1]]},
+
+{"n":"Números del 6 al 10",
+"w":[
+["𒅆𒅖𒊺𒀉","šeššet","seis","shi ish she et","","shéshshet"],
+["𒋛𒁉𒀉","sebet","siete","se bi it","","sébet"],
+["𒊓𒈠𒈾𒀜","samānat","ocho","sa ma na at","","samáanat"],
+["𒋾𒅆𒀉","tišīt","nueve","ti shi it","","tishíit"],
+["𒂊𒊺𒊑𒀉","ešeret","diez","e she re et","","ésheret"],
+["𒇷𒅎","līm","mil","li im","","liim"]],
+"f":[
+["𒎙","ešrā","veinte","","","éshraa"],
+["𒌓𒎌","ūmū","días","","","úumuu"],
+["𒆷","lā","no (con «desde que» o para prohibir)","","","laa"],
+["𒄿𒅋𒇷𒆪","illikū","pasaron/fueron","","","íl-likuu"],
+["𒌓𒌋𒄰","ešeret ūmī","diez días","","","ésheret úumii"],
+["𒅗𒀸𒁕𒆠","kašdāki","estaré contigo","","","kashdáaki"]],
+"p":[
+["𒎙 𒌓𒎌 𒆷 𒄿𒅋𒇷𒆪","ešrā ūmū lā illikū","No han pasado veinte días",[],"éshraa úumuu laa íl-likuu"],
+["𒀀𒈾 𒌓𒌋𒄰 𒅗𒀸𒁕𒆠","ana ešeret ūmī kašdāki","A los diez días estaré contigo",[],"ána ésheret úumii kashdáaki"]],
+"g":["Números parecidos a los del árabe","El acadio es una lengua semítica, prima del árabe y del hebreo. Se nota en los números: ḫamšat es ḫamsa en árabe, y samānat, ṯamāniya. Y también en palabras como 𒇷𒊭𒉡𒌝 (lišānum), lengua, que en árabe es lisān.",[1]]},
+
+{"n":"La ciudad",
+"w":[
+["𒀀𒈝","ālum","ciudad/pueblo","a lum","Con un solo signo, 𒌷 (ālum).","áalum"],
+["𒂊𒅗𒀠𒈝","ēkallum","palacio","e ka al lum","Del sumerio, «casa grande»: 𒂍𒃲 (ēkallum).","eekál-lum"],
+["𒍪𒌑𒄣","sūqum","calle","su u kum","De su familia es el árabe sūq, de donde viene zoco.","súukum"],
+["𒀀𒁍𒌌𒈝","abullum","puerta de la ciudad","a bu ul lum","","abúl-lum"],
+["𒁺𒊒𒌝","dūrum","muralla","du ru um","","dúurum"],
+["𒁀𒁍𒌝","bābum","entrada/portal","ba bu um","","báabum"]],
+"f":[
+["𒅗𒀊𒊑𒅎","kaprim","el pueblo (con «en»)","","","káprim"],
+["𒁀𒊒𒌝","bārûm","adivino","","","baarúum"],
+["𒄿𒁀𒀸𒅆","ibašši","hay","","","ibáshshi"]],
+"p":[
+["𒄿𒈾 𒅗𒀊𒊑𒅎 𒁀𒊒𒌝 𒌑𒌌 𒄿𒁀𒀸𒅆","ina kaprim bārûm ul ibašši","No hay adivino en el pueblo",[],"ína káprim baarúum ul ibáshshi"],
+["𒈗 𒊭 𒀀𒅆","šarrum ša ālim","El rey de la ciudad",[],"shárrum sha áalim"]],
+"g":["La puerta de los dioses","Los babilonios entendían el nombre de su ciudad como «puerta de dios», 𒆍𒀭𒊏𒆠 (Bābilim), de 𒁀𒁍𒌝 (bābum) e 𒄿𒈝 (ilum). Seguramente el nombre era más antiguo y ese significado se lo buscaron después.",[]]},
+
+{"n":"La naturaleza",
+"w":[
+["𒈾𒀀𒀸","nārum","río/canal","na a rum","También canal.","náarum"],
+["𒋾𒄠𒌈","tiāmtum","mar","ti am tum","De aquí viene Tiamat, el mar del principio del mundo.","tiáamtum"],
+["𒊭𒁺𒌝","šadûm","montaña","sha du um","","shadúum"],
+["𒄿𒍪𒌝","iṣum","árbol/madera","i tsu um","","ítsum"],
+["𒀊𒉡𒌝","abnum","piedra","ab nu um","","ábnum"],
+["𒅕𒍢𒌈","erṣetum","tierra","er tse tum","También el mundo de los muertos.","értsetum"]],
+"f":[
+["𒌑𒊒𒄴","uruḫ","camino de","","","úruj"],
+["𒊭𒁲𒅎","šadîm","la montaña (tras «de»)","","","shadíim"],
+["𒀭𒂗𒆤","Enlil","Enlil","","","énlil"],
+["𒊭𒈨𒂊","šamê","el cielo (tras «de»)","","","shamée"],
+["𒅕𒍢𒁴","erṣetim","la tierra (tras «de»)","","","értsetim"]],
+"p":[
+["𒌑𒊒𒄴 𒊭𒁲𒅎","uruḫ šadîm","El camino de la montaña",[],"úruj shadíim"],
+["𒀭𒂗𒆤 𒁁𒂖 𒊭𒈨𒂊 𒅇 𒅕𒍢𒁴","Enlil, bēl šamê u erṣetim","Enlil, señor del cielo y de la tierra",[],"énlil beel shamée u értsetim"]],
+"g":["Entre dos ríos","Mesopotamia es «entre ríos» en griego: el Tigris y el Éufrates. Los babilonios vivían de los canales, y descuidar el riego podía arruinar a los vecinos. Así empieza el código de Hammurabi, invocando a Enlil, señor del cielo y de la tierra.",[1]]},
+
+{"n":"El tiempo",
+"w":[
+["𒊭𒄠𒋗𒌝","šamšum","sol","sha am shu um","","shámshum"],
+["𒊭𒈬𒌝","šamûm","lluvia","sha mu um","","shamúum"],
+["𒊭𒈬𒌑","šamû","cielo","sha mu u","","shamúu"],
+["𒊭𒀸","šārum","viento","sha rum","","sháarum"],
+["𒉿𒅈𒄷𒌝","warḫum","luna/mes","wa ar ju um","La luna y el mes son la misma palabra.","wárjum"],
+["𒊭𒀠𒄖𒌝","šalgum","nieve","sha al gu um","","shálgum"]],
+"f":[
+["𒄿𒍝𒀭𒉡𒌦","izannun","lloverá","","","izánnun"],
+["𒌓𒈬𒌝","ūmum","el día","","","úumum"],
+["𒋙𒈠","irrup-ma","se nublará, y","","","irrúpma"],
+["𒊭𒈬𒌑𒌝","šamûm","lluvia (con otros signos)","","La misma palabra, escrita de otra manera.","shamúum"],
+["𒄿𒍝𒉡𒌦","izannun","lloverá (con otros signos)","","La misma palabra, escrita de otra manera.","izánnun"]],
+"p":[
+["𒊭𒈬𒌝 𒄿𒍝𒀭𒉡𒌦","šamûm izannun","Lloverá lluvia",[],"shamúum izánnun"],
+["𒌓𒈬𒌝 𒋙𒈠 𒊭𒈬𒌑𒌝 𒌑𒌌 𒄿𒍝𒉡𒌦","ūmum irrup-ma šamûm ul izannun","El día se nublará, y no lloverá",[],"úumum irrúpma shamúum ul izánnun"]],
+"g":["Presente y pasado","El verbo lleva la persona delante, y lo que cambia por dentro es el tiempo: 𒄿𒍝𒀭𒉡𒌦 (izannun), llueve o lloverá, con la n doble; 𒄑𒉡𒌦 (iznun), llovió. Presente y futuro son la misma forma.",[0,1]]},
+
+{"n":"Cuándo",
+"w":[
+["𒌑𒈬𒌝","ūmum","día","u mu um","","úumum"],
+["𒌓𒈠𒄠","ūmam","hoy","u ma am","","úumam"],
+["𒌨𒊏𒄠","urram","mañana","ur ra am","","úrram"],
+["𒄠𒊭𒅆","amšālim","ayer","am sha lim","","amsháalim"],
+["𒄿𒈾𒀭𒈾","inanna","ahora","i na an na","","inánna"],
+["𒊭𒀜𒌈","šattum","año","sha at tum","","sháttum"]],
+"f":[
+["𒈠𒄴𒊑𒅗","maḫrīka","contigo/delante de ti","","","majríika"],
+["𒅖𒌅","ištu","desde","","","íshtu"],
+["𒁕𒅈","dār","la eternidad","","","daar"],
+["𒀀𒈾𒀀𒆪","anāku","yo (con otros signos)","","La misma palabra, escrita de otra manera.","anáaku"]],
+"p":[
+["𒌨𒊏𒄠 𒈠𒄴𒊑𒅗 𒀀𒈾𒀀𒆪","urram maḫrīka anāku","Mañana, yo contigo",[],"úrram majríika anáaku"],
+["𒅖𒌅 𒁕𒅈","ištu dār","Desde la eternidad",[],"íshtu daar"]],
+"g":["El signo del sol","𒌓 (ūmum) es a la vez el sol y el día, y se lee de una manera o de otra según la frase. El dibujo original era un sol saliendo entre montañas. La primavera es «el frente del año», pān šattim.",[]]},
+
+{"n":"Saber y escribir",
+"w":[
+["𒂊𒁺𒌑𒌝","edûm","saber","e du u um","","edúum"],
+["𒊺𒈬𒌑𒌝","šemûm","oír/escuchar","she mu u um","","shemúum"],
+["𒀀𒈠𒀀𒀸","amārum","ver/leer","a ma a rum","Ver una tablilla es leerla.","amáarum"],
+["𒁾𒁍𒌝","ṭuppum","tablilla/carta","tup pu um","De arcilla húmeda, del tamaño de la mano.","túppum"],
+["𒃻𒁕𒀸","šaṭārum","escribir","sha ta rum","","shatáarum"],
+["𒁾𒊬𒀸","ṭupšarrum","escriba","tup shar rum","Del sumerio, «el que escribe tablillas».","tupshárrum"]],
+"f":[
+["𒋾𒁲","tīde","sabes","","","tíide"],
+["𒊭𒀜𒊒","šaṭru","está escrito","","","shátru"],
+["𒈬𒍑𒅆𒅋","muššil","copia","","","múshshil"],
+["𒌅𒌒𒊭𒊒𒌝","ṭupšarrum","escriba (con otros signos)","","La misma palabra, escrita de otra manera.","tupshárrum"]],
+"p":[
+["𒌅𒌒𒊭𒊒𒌝 𒀜𒋫 𒌅𒌒𒊭𒊒𒌝 𒀀𒈾𒆪","ṭupšarrum atta, ṭupšarrum anāku","¿Eres escriba? Soy escriba",[],"tupshárrum átta tupshárrum anáaku"],
+["𒀜𒋫 𒌑𒆷 𒋾𒁲","atta ula tīde","¿Tú no lo sabes?",[],"átta úla tíide"],
+["𒆠𒈠 𒊭𒀜𒊒 𒈬𒍑𒅆𒅋","kīma šaṭru muššil","Copia como está escrito",[],"kíima shátru múshshil"]],
+"g":["La casa de las tablillas","La escuela era 𒁉𒀉 𒁾𒉿𒅎 (bīt ṭuppim), la casa de la tablilla. Allí se aprendía copiando listas de signos y refranes. Los verbos se nombran por el infinitivo, que acaba en -um o en -ûm.",[0,2]]},
+
+{"n":"Comprar y vender",
+"w":[
+["𒅗𒊍𒁍𒌝","kaspum","plata/dinero","ka as pu um","No había monedas: la plata se pesaba.","káspum"],
+["𒄷𒊏𒍮𒌝","ḫurāṣum","oro","ju ra tsu um","","juráatsum"],
+["𒉿𒊒𒌝","werûm","cobre","we ru um","","werúum"],
+["𒁮𒂵𒊒𒌝","tamkārum","mercader","tam ka ru um","","tamkáarum"],
+["𒆠𒅖𒌈","qīštum","regalo","ki ish tum","","kíishtum"],
+["𒈾𒁕𒉡𒌝","nadānum","dar","na da nu um","","nadáanum"]],
+"f":[
+["𒆬𒌓","kaspam","plata (complemento directo)","","","káspam"],
+["𒂊𒇷𒅗","elīka","sobre ti","","","elíika"],
+["𒄿𒋗","īšu","tengo","","","íishu"],
+["𒉿𒊑𒅎","werîm","cobre (con «por»)","","","weríim"],
+["𒊭𒀀𒋾","šâti","ese","","","sháati"]],
+"p":[
+["𒆬𒌓 𒂊𒇷𒅗 𒄿𒋗","kaspam elīka īšu","Tengo plata sobre ti (me la debes)",[],"káspam elíika íishu"],
+["𒀀𒈾 𒉿𒊑𒅎 𒊭𒀀𒋾","ana werîm šâti","Por ese cobre",[],"ána weríim sháati"]],
+"g":["El cobre de Ea-nasir","La segunda frase es de una carta de hacia el año 1750 antes de Cristo, la reclamación más antigua que se conoce. Un tal Nanni escribe a Ea-nasir, mercader de Ur, porque le ha mandado cobre malo y ha tratado mal a sus mensajeros. La tablilla está en el Museo Británico.",[1]]},
+
+{"n":"Salud y ayuda",
+"w":[
+["𒁀𒆷𒌅𒌝","balāṭum","vida/vivir","ba la tu um","","baláatum"],
+["𒊭𒄠𒈬𒌝","šammum","hierba/medicina","sha am mu um","","shámmum"],
+["𒉿𒅆𒁍𒌝","wāšipum","exorcista","wa shi pu um","Curaba con conjuros; el médico usaba hierbas.","wáashipum"],
+["𒉺𒊏𒌈","parādum","asustarse","pa ra dum","","paráadum"],
+["𒉺𒃻𒄷𒌝","pašāḫum","calmarse","pa sha ju um","","pasháajum"],
+["𒈠𒊏𒍮𒌝","marāṣum","estar enfermo/doler","ma ra tsu um","También doler.","maráatsum"]],
+"f":[
+["𒊮𒅗","libbaka","tu corazón","","","líbbaka"],
+["𒄿𒈠𒅈𒊏𒊍","imarraṣ","le duele","","","imárrats"],
+["𒊺𒁉","šēpī","mi pie","","","shéepii"],
+["𒅎𒊏𒊍𒈠","imraṣ-ma","me dolía, y","","","imrátsma"],
+["𒅁𒋫𒊭𒄴𒈠","iptašaḫ-ma","se calmó, y","","","iptashájma"],
+["𒆷𒀀","lā","no (con otros signos)","","La misma palabra, escrita de otra manera.","laa"]],
+"p":[
+["𒊮𒅗 𒈪𒅎𒈠 𒆷𒀀 𒄿𒈠𒅈𒊏𒊍","libbaka mimma lā imarraṣ","Que nada le duela a tu corazón",[],"líbbaka mímma laa imárrats"],
+["𒊺𒁉 𒅎𒊏𒊍𒈠 𒅁𒋫𒊭𒄴𒈠 𒊭𒀠𒈠𒆪","šēpī imraṣ-ma iptašaḫ-ma šalmāku","Me dolía mi pie, y se calmó, y estoy bien",[],"shéepii imrátsma iptashájma shalmáaku"]],
+"g":["Tres consonantes","Casi todas las palabras salen de una raíz de tres consonantes. Con m-r-ṣ se hacen 𒈥𒍪𒌝 (marṣum), enfermo; 𒈠𒊏𒍮𒌝 (marāṣum), estar enfermo; 𒅎𒊏𒊍 (imraṣ), dolió. El -ma del final une una frase con la siguiente: y, pero, entonces.",[0,1]]},
+
+{"n":"Las armas",
+"w":[
+["𒅗𒀝𒄣","kakkum","arma","ka ak kum","","kákkum"],
+["𒂵𒀸𒌈","qaštum","arco","ka ash tum","","káshtum"],
+["𒌑𒍮","ūṣum","flecha","u tsum","","úutsum"],
+["𒁀𒀜𒊒𒌝","patrum","espada/puñal","pa at ru um","","pátrum"],
+["𒈜𒆏𒌈","narkabtum","carro de guerra","nar kab tum","De dos ruedas, tirado por caballos.","narkábtum"],
+["𒍝𒁍𒌝","ṣābum","tropa/soldados","tsa bu um","","tsáabum"]],
+"f":[
+["𒆠","qaqqarum","terreno/suelo","","","kákkarum"],
+["𒀉𒋾","itti","con","","","ítti"],
+["𒀲𒆳𒊏𒎌","sīsê","caballos","","","siisée"],
+["𒈪𒉆","mīnam","número","","","míinam"]],
+"p":[
+["𒆠 𒁕𒀭𒉡𒌝","qaqqarum dannum","Terreno fuerte",[],"kákkarum dánnum"],
+["𒀉𒋾 𒀲𒆳𒊏𒎌 𒆷 𒈪𒉆","itti sīsê lā mīnam","Con caballos, no hay número",[],"ítti siisée laa míinam"]],
+"g":["El burro de la montaña","El caballo se escribía 𒀲𒆳𒊏 (sīsûm): burro de la montaña, porque llegó tarde y de fuera. El signo 𒄑 (iṣum), madera, va delante de las cosas de madera, como las armas, y no se lee. Desear algo se dice con li-: 𒇷𒅖𒁉𒅕 (lišbir), que rompa.",[1]]},
+
+{"n":"Guerra y paz",
+"w":[
+["𒌓𒄩𒊒𒌝","tamḫārum","batalla","tam ja ru um","","tamjáarum"],
+["𒈾𒀝𒊒𒌝","nakrum","enemigo/extraño","na ak ru um","","nákrum"],
+["𒊓𒇷𒈬𒌝","salīmum","alianza/reconciliación","sa li mu um","","salíimum"],
+["𒍝𒁀𒌈","ṣabātum","agarrar/tomar","tsa ba tum","","tsabáatum"],
+["𒊺𒁉𒊒𒌝","šebērum","romper","she be ru um","","shebéerum"],
+["𒈬𒌈","mūtum","muerte","mu tum","","múutum"]],
+"f":[
+["𒆠","qaqqar","territorio de","","","kákkar"],
+["𒈾𒀝𒊑𒅎","nakrim","el enemigo (tras «de»)","","","nákrim"],
+["𒄑𒍝𒆪","ezzāku","soy el fiero","","","ezzáaku"],
+["𒈬𒈠","šattam-ma","este mismo año","","","shattámma"],
+["𒄿𒈠𒀜","imât","morirá","","","imáat"],
+["𒀭𒎌","ilī","los dioses (con otros signos)","","La misma palabra, escrita de otra manera.","ílii"]],
+"p":[
+["𒆠 𒈾𒀝𒊑𒅎","qaqqar nakrim","Territorio enemigo",[],"kákkar nákrim"],
+["𒄿𒈾 𒀭𒎌 𒄑𒍝𒆪","ina ilī ezzāku","En los dioses, soy el fiero",[],"ína ílii ezzáaku"],
+["𒈬𒈠 𒄿𒈠𒀜","šattam-ma imât","Morirá este mismo año",[],"shattámma imáat"]],
+"g":["Un signo con dos lecturas","𒆠 (qaqqarum) puede ser tierra o suelo, leído qaqqarum, y también la sílaba ki. 𒈬 (šattum) es año, pero también nombre. El lector decide por lo que hay alrededor; la última frase es de un augurio.",[0,2]]},
+
+{"n":"Los dioses",
+"w":[
+["𒄿𒈝","ilum","dios","i lum","Con un solo signo, una estrella: 𒀭 (ilum).","ílum"],
+["𒅋𒌈","iltum","diosa","il tum","","íltum"],
+["𒁉𒀉 𒄿𒇷𒅎","bīt ilim","templo","","La casa del dios.","biit ílim"],
+["𒅆𒅎𒌈","šīmtum","destino","shi im tum","Lo que los dioses han fijado.","shíimtum"],
+["𒆷𒈠𒊍𒋢𒌝","lamassum","espíritu protector","la ma as su um","Los toros alados con cabeza humana de los palacios asirios se llaman así.","lamássum"],
+["𒂊𒋼𒅎𒈬𒌝","eṭemmum","fantasma/espíritu","e te em mu um","","etémmum"]],
+"f":[
+["𒊭𒆷𒄠𒅗","šalāmka","tu salud","","","shaláamka"],
+["𒁕𒊑𒀀𒁴","dāriātim","siempre","","","daariáatim"],
+["𒀭𒀫𒌓","Marduk","Marduk","","","márduk"],
+["𒇷𒅅𒁉","liqbi","que ordene","","","líkbi"],
+["𒆧𒆳","kiššat","la totalidad de","","","kíshshat"]],
+"p":[
+["𒊭𒆷𒄠𒅗 𒀀𒈾 𒁕𒊑𒀀𒁴 𒀭𒀫𒌓 𒇷𒅅𒁉","šalāmka ana dāriātim Marduk liqbi","Que Marduk ordene tu salud para siempre",[],"shaláamka ána daariáatim márduk líkbi"],
+["𒂍 𒆧𒆳 𒀭𒎌","bīt kiššat ilī","La casa de la totalidad de los dioses",[],"biit kíshshat ílii"]],
+"g":["Marduk, el dios de Babilonia","𒀭𒀫𒌓 (Marduk) empezó siendo el dios de una ciudad modesta y acabó de rey de los dioses cuando Babilonia dominó el país. Las cartas empezaban deseando que él y el dios del sol dieran vida al destinatario.",[0]]},
+
+{"n":"Las leyes de Hammurabi",
+"w":[
+["𒁲𒉡𒌝","dīnum","juicio/sentencia","di nu um","","díinum"],
+["𒈪𒊭𒊒𒌝","mīšarum","justicia","mi sha ru um","","míisharum"],
+["𒅈𒉡𒌝","arnum","culpa/delito","ar nu um","","árnum"],
+["𒊬𒊏𒄣","šarrāqum","ladrón","shar ra kum","","sharráakum"],
+["𒋳𒈠","šumma","si","shum ma","Así empiezan casi todas las leyes.","shúmma"],
+["𒆪𒉡𒊌𒆪𒌝","kunukkum","sello","ku nu uk ku um","Un cilindro de piedra que se hacía rodar sobre la arcilla.","kunúkkum"]],
+"f":[
+["𒊬𒊏𒀝","šarrāq","es un ladrón","","","sharráak"],
+["𒀉𒁕𒀝","iddâk","será ejecutado","","","iddáak"],
+["𒈪𒊭𒊏𒄠","mīšaram","justicia (complemento directo)","","","míisharam"],
+["𒈠𒁴","mātim","el país (con «en»)","","","máatim"],
+["𒅖𒆪𒌦","iškun","puso/estableció","","","íshkun"]],
+"p":[
+["𒀀𒉿𒈝 𒋗𒌑 𒊬𒊏𒀝 𒀉𒁕𒀝","awīlum šū šarrāq iddâk","Ese hombre es un ladrón: será ejecutado",[],"awíilum shuu sharráak iddáak"],
+["𒈗 𒈪𒊭𒊏𒄠 𒀀𒈾 𒈠𒁴 𒅖𒆪𒌦","šarrum mīšaram ana mātim iškun","El rey estableció la justicia en el país",[],"shárrum míisharam ána máatim íshkun"]],
+"g":["Ojo por ojo","La ley 196 dice que a quien deja ciego de un ojo a otro señor le harán lo mismo. Pero no valía para todos: si la víctima era un esclavo, bastaba con pagar. La estela, de hacia 1750 antes de Cristo, está en el Louvre y tiene 282 leyes en la cuenta moderna.",[]]},
+
+{"n":"El cuerpo",
+"w":[
+["𒋡𒀝𒋡𒌈","qaqqadum","cabeza","ka ak ka dum","","kákkadum"],
+["𒄿𒉡𒌝","īnum","ojo/manantial","i nu um","También manantial.","íinum"],
+["𒊻𒉡𒌝","uznum","oreja/atención/sabiduría","uz nu um","También sabiduría: el sabio es el que escucha.","úznum"],
+["𒅆𒅔𒉡𒌝","šinnum","diente","shi in nu um","","shínnum"],
+["𒂵𒀀𒌈","qātum","mano","ka a tum","","káatum"],
+["𒊺𒂊𒁍𒌝","šēpum","pie","she e pu um","","shéepum"]],
+"f":[
+["𒅆𒅔𒈾𒋗","šinnašu","su diente","","","shínnashu"],
+["𒄿𒈾𒀜𒁺𒌑","inaddû","harán saltar","","","inaddúu"],
+["𒌑𒍪𒌦𒋗","uzuššu","su oreja","","","uzúshshu"],
+["𒄿𒈾𒀝𒆠𒋢","inakkisū","cortarán","","","inákkisuu"]],
+"p":[
+["𒅆𒅔𒈾𒋗 𒄿𒈾𒀜𒁺𒌑","šinnašu inaddû","Le harán saltar un diente a él",[],"shínnashu inaddúu"],
+["𒌑𒍪𒌦𒋗 𒄿𒈾𒀝𒆠𒋢","uzuššu inakkisū","Le cortarán la oreja",[],"uzúshshu inákkisuu"]],
+"g":["Diente por diente","La primera frase es el final de la ley 200. Los verbos con i- delante y -ū detrás son «ellos», y aquí equivalen a nuestro «le harán», sin decir quién: 𒄿𒈾𒀝𒆠𒋢 (inakkisū), cortarán.",[0]]},
+
+{"n":"Cada día",
+"w":[
+["𒍝𒆷𒀀𒈝","ṣalālum","dormir","tsa la a lum","","tsaláalum"],
+["𒂊𒉿𒋗𒌝","epēšum","hacer","e pe shu um","","epéeshum"],
+["𒊏𒈠𒀀𒆪𒌝","ramākum","bañarse","ra ma a ku um","","ramáakum"],
+["𒈾𒄷𒌝","nâḫum","descansar","na ju um","","náajum"],
+["𒁀𒆪𒌑𒌝","bakûm","llorar","ba ku u um","","bakúum"],
+["𒍝𒈠𒊒𒌝","zamārum","cantar","za ma ru um","","zamáarum"]],
+"f":[
+["𒇷𒅁𒁉","libbī","mi corazón","","","líbbii"],
+["𒅁𒊭𒄴","ipšaḫ","se calmó (corto)","","","ípshaj"],
+["𒊮𒁉𒅀","libbīya","mi corazón (tras «según»)","","","libbíiya"],
+["𒂊𒅁𒁍𒍑","eppuš","hago/haré","","","éppush"]],
+"p":[
+["𒇷𒅁𒁉 𒅁𒊭𒄴","libbī ipšaḫ","Mi corazón se calmó",[],"líbbii ípshaj"],
+["𒀀𒈾𒆪 𒆠𒄿 𒊮𒁉𒅀 𒂊𒅁𒁍𒍑","anāku kī libbīya eppuš","Yo hago según mi corazón",[],"anáaku kii libbíiya éppush"]],
+"g":["Yo, tú, él","La persona va delante del verbo: 𒂊𒅁𒁍𒍑 (eppuš), hago; teppuš, haces; ippuš, hace; nippuš, hacemos. «Mi corazón se calmó» es la manera babilonia de decir me tranquilicé.",[1,0]]},
+
+{"n":"Querer y tener",
+"w":[
+["𒇷𒅁𒁍𒌝","libbum","corazón/interior","li ib bu um","Allí estaban los deseos y también las ideas. Con un solo signo, 𒊮 (libbum).","líbbum"],
+["𒊏𒀀𒈬𒌝","râmum","amar/amor","ra a mu um","","ráamum"],
+["𒄿𒋗𒌑𒌝","išûm","tener","i shu u um","","ishúum"],
+["𒇷𒂊𒌑𒌝","lēʾûm","poder","le e u um","","leeúum"],
+["𒇷𒄣𒌑𒌝","leqûm","tomar","le ku u um","","lekúum"],
+["𒄷𒌑𒁺𒌝","ḫūdum","alegría","ju u du um","","júudum"]],
+"f":[
+["𒈠𒆷","mala","tanto como","","","mála"],
+["𒊮𒁉𒋗","libbīšu","su corazón","","","libbíishu"],
+["𒄿𒈠𒊍𒍢","imaṣṣi","alcanza a/puede","","","imátstsi"],
+["𒍮𒌝𒈠𒀀𒆪","ṣummâku","tengo sed","","","tsummáaku"],
+["𒊏𒄠𒅗","râmka","de tu amor","","","ráamka"],
+["𒇷𒅁𒁀𒅗","libbaka","tu corazón (con otros signos)","","La misma palabra, escrita de otra manera.","líbbaka"]],
+"p":[
+["𒋳𒈠 𒇷𒅁𒁀𒅗","šumma libbaka","Si es tu corazón (si quieres)",[],"shúmma líbbaka"],
+["𒈠𒆷 𒊮𒁉𒋗 𒄿𒈠𒊍𒍢","mala libbīšu imaṣṣi","Puede tanto como su corazón",[],"mála libbíishu imátstsi"],
+["𒍮𒌝𒈠𒀀𒆪 𒊏𒄠𒅗","ṣummâku râmka","Tengo sed de tu amor",["𒊏𒄠𒅗 𒍮𒌝𒈠𒀀𒆪"],"tsummáaku ráamka"]],
+"g":["Con el corazón","Para querer se usa el corazón: «si tu corazón», si quieres; «con la alegría de su corazón», porque quisieron. Es una fórmula de los contratos, para que quede claro que nadie obligó a nadie.",[0]]},
+
+{"n":"Ir y venir",
+"w":[
+["𒀀𒆷𒆪𒌝","alākum","ir/andar","a la ku um","","aláakum"],
+["𒄩𒅈𒊏𒉡𒌝","ḫarrānum","camino/viaje/caravana","ja ar ra nu um","Con un solo signo, un cruce de caminos: 𒆜 (ḫarrānum).","jarráanum"],
+["𒅗𒊭𒁺𒌝","kašādum","llegar/conquistar","ka sha du um","","kasháadum"],
+["𒉿𒍪𒌑𒌝","waṣûm","salir","wa tsu u um","","watsúum"],
+["𒂊𒍣𒂊𒁍𒌝","ezēbum","dejar/abandonar","e ze e bu um","","ezéebum"],
+["𒂊𒇷𒅁𒁍𒌝","eleppum","barco","e le ep pu um","","eléppum"]],
+"f":[
+["𒌌𒆷","ulla","anda","","","úl-la"],
+["𒀀𒇷𒅅","alik","ve (tú)","","","álik"],
+["𒌉","māru","hijo (al llamarlo)","","","máaru"],
+["𒁕𒈾𒀜","dannat","es difícil","","","dánnat"],
+["𒆜","ḫarrānum","camino (con otros signos)","","La misma palabra, escrita de otra manera.","jarráanum"]],
+"p":[
+["𒌌𒆷 𒀀𒇷𒅅 𒌉","ulla alik, māru","¡Anda, ve, hijo!",[],"úl-la álik máaru"],
+["𒆜 𒁕𒈾𒀜","ḫarrānum dannat","El camino es difícil",[],"jarráanum dánnat"]],
+"g":["Venir es ir hacia aquí","No hay un verbo distinto para venir: se añade -am al de ir. 𒋫𒀠𒆷𒀝 (tallak), vas; 𒋫𒀠𒆷𒅗𒄠 (tallakam), vienes. Lo mismo pasa con enviar: 𒋗𒌒𒊏𒄠 (šupram), escríbeme.",[]]},
+
+{"n":"Cartas de arcilla",
+"w":[
+["𒊭𒉺𒀸","šapārum","enviar/escribir una carta","sha pa rum","","shapáarum"],
+["𒅆𒅁𒀸","šiprum","mensaje/trabajo","shi ip rum","También trabajo.","shíprum"],
+["𒈠𒅈 𒅆𒅁𒊑","mār šipri","mensajero","","El hijo del mensaje.","maar shípri"],
+["𒁲𒁺𒌝","ṭīdum","arcilla/barro","ti du um","","tíidum"],
+["𒈪𒄭𒄑𒌈","miḫiṣtum","cuña/trazo","mi ji its tum","Cada marca de la caña en la arcilla.","mijítstum"],
+["𒈾𒊒𒌑𒌝","narûm","estela","na ru u um","","narúum"]],
+"f":[
+["𒋗𒇻𒌝𒅗","šulumka","cómo estás/tu salud","","","shulúmka"],
+["𒋗𒌒𒊏𒄠","šupram","escríbeme","","","shúpram"],
+["𒁾𒁉","ṭuppī","mi tablilla","","","túppii"],
+["𒀭𒉌𒄠","anniam","esta","","","ánniam"],
+["𒋫𒄠𒈠𒊒","tammaru","veas","","","támmaru"]],
+"p":[
+["𒊭𒀠𒈠𒆪 𒋗𒇻𒌝𒅗 𒋗𒌒𒊏𒄠","šalmāku, šulumka šupram","Estoy bien; escríbeme cómo estás tú",[],"shalmáaku shulúmka shúpram"],
+["𒆠𒈠 𒁾𒁉 𒀭𒉌𒄠 𒋫𒄠𒈠𒊒","kīma ṭuppī anniam tammaru","Como veas esta tablilla mía",[],"kíima túppii ánniam támmaru"]],
+"g":["Cuñas","Se escribía apretando una caña cortada en la arcilla blanda, y cada toque dejaba una cuña: por eso se llama cuneiforme, «en forma de cuña». Las cartas iban en un sobre también de arcilla. Un incendio no las destruye: las cuece y las conserva.",[1]]},
+
+{"n":"La torre y el diluvio",
+"w":[
+["𒍨𒄥𒊏𒌈","ziqqurratum","torre del templo/zigurat","zik kur ra tum","De aquí viene zigurat. La de Babilonia pudo inspirar la torre de Babel.","zikkúrratum"],
+["𒇷𒁉𒀉𒌈","libittum","ladrillo","li bi it tum","","libíttum"],
+["𒀀𒁍𒁍𒌝","abūbum","diluvio","a bu bu um","Lo cuentan los babilonios siglos antes que la Biblia.","abúubum"],
+["𒀊𒆗𒈝","apkallum","sabio","ap kal lum","","apkál-lum"],
+["𒋗𒌓𒌈","šuttum","sueño","shu ut tum","El que se sueña al dormir.","shúttum"],
+["𒈬𒍑𒄷𒍑𒋗𒌝","mušḫuššum","dragón/serpiente furiosa","mu ush ju ush shu um","El animal de Marduk, que se ve en la puerta de Ishtar.","mushjúshshum"]],
+"f":[
+["𒅘𒁀","naqba","todo/la totalidad","","","nákba"],
+["𒄿𒈬𒊒","īmuru","vio","","","íimuru"],
+["𒋃𒁷𒋙","šittīnšu","dos tercios de él","","","shittíinshu"],
+["𒀭𒈠","ilum-ma","son dios","","","ilúmma"],
+["𒃻","ša","de (con otros signos)","","La misma palabra, escrita de otra manera.","sha"]],
+"p":[
+["𒃻 𒅘𒁀 𒄿𒈬𒊒","ša naqba īmuru","El que lo vio todo",[],"sha nákba íimuru"],
+["𒋃𒁷𒋙 𒀭𒈠","šittīnšu ilum-ma","Dos tercios de él son dios",[],"shittíinshu ilúmma"]],
+"g":["Gilgamesh","La primera frase abre el poema de Gilgamesh, y la segunda lo describe a él, rey de Uruk, que buscó la vida eterna y no la encontró. Son versos de épocas tardías: por eso naqba ha perdido la m final.",[0,1]]}]}

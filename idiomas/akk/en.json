@@ -1,0 +1,722 @@
+{"niveles":[
+["First steps","Say hello as in Babylonian letters, talk about your family, your home and the weather, and recognise the most common signs."],
+["The city of Marduk","Weapons, gods, laws, verbs and journeys, and reading sentences from Hammurabi and Gilgamesh."]],
+
+"lecciones":[
+{"n":"Greetings",
+"w":[
+["health/well-being/peace","SHOOL-moom","It is the Babylonian greeting. From the same family as Hebrew shalom and Arabic salaam.","shoo ool moo oom"],
+["yes","AH-nah","","ahn nah"],
+["no/not","ool","In orders and with “if”, 𒆷 (lā).","oo ool"],
+["well","DAHM-keesh","","dah ahm kee eesh"],
+["please","geem-LAH-nee","Word for word, “do me a favour”.","gee eem lah ahn nee"],
+["look!","AH-moor","","ah moor"]],
+"f":[
+["to/for","AH-nah"],
+["you","KAH-sheem"],
+["let there be","loo"],
+["live","BOO-loot"],
+["me","YAH-sheem"],
+["well (other signs)","DAHM-keesh","The same word, written another way."]],
+"p":[
+["Let there be health to you!","AH-nah KAH-sheem loo SHOOL-moom"],
+["Live well","BOO-loot DAHM-keesh"],
+["To me, health","AH-nah YAH-sheem SHOOL-moom"]],
+"g":["How the lessons are set out","The text is in cuneiform. Underneath you have the transcription used by scholars and then how it sounds, with the stressed syllable in capitals. Each sign nearly always stands for a syllable: 𒋗𒌌𒈬𒌝 (šu-ul-mu-um) is four signs. The Babylonians didn't separate words; here we do, to help you. The sentences come from letters, laws and poems between three and four thousand years old."]},
+
+{"n":"Questions",
+"w":[
+["what","MEE-noom","","mee noo oom"],
+["who","MAH-noom","","mah ahn noo oom"],
+["where","eye-yee-KEE-ahm","","ah ah ee kee ah ahm"],
+["how","kee","","kee ee"],
+["which","EYE-yoom","","ah yoo oom"],
+["and","oo","","oo"]],
+"f":[
+["I","ah-NAH-koo"],
+["what (direct object)","MEE-nahm"],
+["I say/I will say","ah-KAHB-bee"],
+["upon me","eh-LEE-yah"],
+["you have","TEE-shoo"],
+["what (other signs)","MEE-nahm","The same word, written another way."]],
+"p":[
+["What do I say?","ah-NAH-koo MEE-nahm ah-KAHB-bee"],
+["What do you have upon me? (What do I owe you?)","MEE-nahm eh-LEE-yah TEE-shoo"]],
+"g":["No question marks","Cuneiform has no commas, full stops or question marks: you know something is a question from the word or the tone. The verb nearly always goes at the end, as in the first sentence: “I what can say”. In the guide, sh is as in show; ts, a t and an s together; kh, the ch in loch; z buzzes, and a double vowel is long."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I (on its own)","ah-NAH-koo","","ah nah koo"],
+["you (to a man)/you","AHT-tah","","aht tah"],
+["you (to a woman)/you","AHT-tee","","aht tee"],
+["he","shoo","Also “that”.","shoo oo"],
+["she","shee","Also “that”.","shee ee"],
+["we","NEE-noo","","nee ee noo"]],
+"f":[
+["brothers","AHKH-khoo"],
+["here","ah-nee-KEE-ahm"],
+["one (as one)","eesh-TAYN"],
+["we (other signs)","NEE-noo","The same word, written another way."]],
+"p":[
+["You and I","ah-NAH-koo oo AHT-tah"],
+["We, brothers","AHKH-khoo NEE-noo"],
+["We, here","ah-nee-KEE-ahm NEE-noo"],
+["Let us be one","NEE-noo loo eesh-TAYN"]],
+"g":["No need for “to be”","Akkadian doesn't use the verb to be to say what something is: “brothers we” is we are brothers. You changes depending on whether you speak to a man, 𒀜𒋫 (atta), or to a woman, 𒀜𒋾 (atti)."]},
+
+{"n":"How you feel",
+"w":[
+["healthy/whole","SHAHL-moom","From the same root as 𒋗𒌌𒈬𒌝 (šulmum).","shah ahl moo oom"],
+["ill/sick","MAHR-tsoom","","mahr tsoo oom"],
+["strong","DAH-noom","Also hard or difficult.","dah ahn noo oom"],
+["furious","EZ-zoom","","ez zoo oom"],
+["important/heavy","KAHB-toom","Also heavy.","kah ahb toom"],
+["rejoice/to rejoice","khah-DOOM","","khah doo oom"]],
+"f":[
+["I am well","shahl-MAH-koo"],
+["I am tired","ahn-KHAH-koo-mah"],
+["said to him","eek-BEE-shoo"],
+["is furious","EZ-zet"],
+["daughter of","MAH-raht"],
+["Anu, the sky god","AH-neem"]],
+"p":[
+["I am well","ah-NAH-koo shahl-MAH-koo"],
+["“I am tired”, he said to him","ahn-KHAH-koo-mah eek-BEE-shoo"],
+["The daughter of Anu is furious","EZ-zet MAH-raht AH-neem"]],
+"g":["I am, in one word","The ending -āku means “I am”: 𒊭𒀠𒈠𒆪 (šalmāku), I am well; 𒀭𒄩𒆪 (anḫāku), I am tired. With -āta it is “you are”. The daughter of Anu, the sky god, is a goddess."]},
+
+{"n":"Name and language",
+"w":[
+["name","SHOO-moom","Also fame.","shoo moo oom"],
+["language/tongue","lee-SHAH-noom","","lee shah noo oom"],
+["word/matter","ah-WAH-toom","","ah wah toom"],
+["say/to say","kah-BOOM","","kah boo oo oom"],
+["friend/companion","EE-broom","","eeb room"],
+["Akkadian","ahk-kah-DOOM","From the city of Akkad, which has not been found yet.","ahk kah doo oo oom"]],
+"f":[
+["Gilgamesh","geel-GAH-mesh"],
+["my name","SHOO-mee"],
+["nothing/something","MEE-mah"],
+["not (another form)","OO-lah"],
+["as/like","KEE-mah"],
+["I told you","ahk-BOO-koom"]],
+"p":[
+["Gilgamesh is my name","geel-GAH-mesh SHOO-mee ah-NAH-koo"],
+["I will say nothing","MEE-mah OO-lah ah-KAHB-bee"],
+["As I told you","KEE-mah ahk-BOO-koom"]],
+"g":["My, your, his","Possessives are stuck on the end: 𒋗𒈪 (šumī), my name; 𒇷𒅁𒁀𒅗 (libbaka), your heart; 𒅆𒅔𒈾𒋗 (šinnašu), his tooth. There are no articles: 𒋗𒈬𒌝 (šumum) is name, a name and the name."]},
+
+{"n":"The family",
+"w":[
+["father","AH-boom","","ah boo oom"],
+["mother","OO-moom","","oom moo oom"],
+["brother","AH-khoom","With a single sign, 𒋀 (aḫum). Also “one” and “the other”.","ah khoo oom"],
+["sister","ah-KHAH-toom","","ah khah toom"],
+["son","MAH-room","With a single sign, 𒌉 (mārum).","mah room"],
+["daughter","MAHR-toom","","mah ahr toom"]],
+"f":[
+["my father","AH-bee"],
+["our mother","oo-MEE-nee"],
+["the brother/the other (direct object)","AH-khahm"],
+["sees","EE-mahr"]],
+"p":[
+["You are my father","AH-bee AHT-tah"],
+["You are our mother","oo-MEE-nee AHT-tee"],
+["One brother sees the other","AH-khoom AH-khahm EE-mahr"]],
+"g":["Three endings","The ending tells you the word's part: 𒀀𒄷𒌝 (aḫum), the one who acts; 𒀀𒄩𒄠 (aḫam), the one who receives; 𒀀𒄭𒅎 (aḫim), of someone, or after a preposition. It is the same system as in classical Arabic."]},
+
+{"n":"People",
+"w":[
+["man/lord/person","ah-WEE-loom","In the laws, a free man.","ah wee loom"],
+["woman/lady","ah-WEEL-toom","","ah wee eel toom"],
+["boy/child","tsoo-KHAH-room","","tsoo khah roo oom"],
+["king","SHAH-rroom","It is nearly always written with a single sign, 𒈗 (šarrum).","shahr roo oom"],
+["slave/servant","WAHR-doom","","wah ahr doo oom"],
+["judge","dy-YAH-noom","","dah ah ah noo oom"]],
+"f":[
+["perfect","geet-MAH-loom"],
+["of/that","shah"],
+["the city (after “of”)","AH-leem"],
+["tablet (direct object)","TOOP-pahm"],
+["left","EE-zeeb"],
+["king (other signs)","SHAH-rroom","The same word, written another way."]],
+"p":[
+["I am the perfect king","SHAH-rroom geet-MAH-loom ah-NAH-koo"],
+["The king of the city","SHAH-rroom shah AH-leem"],
+["The judge left a tablet","dy-YAH-noom TOOP-pahm EE-zeeb"]],
+"g":["One sign, one word","Many signs also stand for a whole word, a legacy of the Sumerians, who invented writing. 𒈗 (šarrum) is said šarrum, though in Sumerian it was lugal, “big man”. In time you will recognise the most common ones."]},
+
+{"n":"Eating",
+"w":[
+["bread/food","AH-kah-loom","","ah kah loom"],
+["fish","NOO-noom","","noo noo oom"],
+["honey","DEESH-poom","Also date syrup.","dee eesh poo oom"],
+["oil/fat","SHAHM-noom","With Sumerian signs, 𒉌𒄑 (šamnum).","shah ahm noo oom"],
+["almond","SHEEK-doom","","shee eek doom"],
+["salt","TAHB-toom","","tah ahb toom"]],
+"f":[
+["almonds (direct object)","SHEEK-dahm"],
+["send me","SHOO-bee-lahm"],
+["barley","oom"],
+["wool","shee-PAH-toom"],
+["oil of","SHAH-mahn"],
+["olive","SER-dee"]],
+"p":[
+["And send me almonds","oo SHEEK-dahm SHOO-bee-lahm"],
+["Barley, oil and wool","oom SHAHM-noom oo shee-PAH-toom"],
+["Olive oil","SHAH-mahn SER-dee"]],
+"g":["Barley, oil and wool","These were the three things with which palaces and temples paid their people. Barley, 𒊺 (ûm), was also used as money and as a measure: one grain was the smallest weight."]},
+
+{"n":"Drinking",
+"w":[
+["water","moo","With a single sign, 𒀀 (mû). It is always plural.","moo oo"],
+["beer","SHEE-kah-room","The everyday drink, with more food than alcohol in it.","shee kah roo oom"],
+["wine/grape","kah-RAH-noom","","kah rah noo oom"],
+["milk","SHEEZ-boom","","shee eez boo oom"],
+["cup","KAH-soom","","kah soo oom"],
+["well (for water)","BOOR-toom","","boo oor toom"]],
+"f":[
+["of the river","NAH-reem"],
+["lower","shah-PLEE-teem"],
+["bread (direct object)","AH-kah-lahm"],
+["water (direct object)","may"],
+["I taste","eh-LEH-mee"]],
+"p":[
+["The water of the lower river","moo NAH-reem shah-PLEE-teem"],
+["I taste neither bread nor water","AH-kah-lahm oo may ool eh-LEH-mee"]],
+"g":["Palace beer","To say “of”, the first word gets shorter and the second ends in -im: 𒅆𒅗𒊒𒌝 (šikarum), beer; 𒅆𒅗𒅈 𒂊𒅗𒀠𒇷𒅎 (šikar ēkallim), palace beer. You can also join them with 𒊭 (ša): the king of the city, šarrum ša ālim."]},
+
+{"n":"The house",
+"w":[
+["house/temple","BEE-toom","With a single sign, 𒂍 (bītum). A god's house is his temple.","bee ee toom"],
+["door","DAHL-toom","","dah ahl toom"],
+["window","AHP-toom","","ah ahp toom"],
+["bed","ER-shoom","","eh er shoo oom"],
+["table","pahsh-SHOO-room","","pah ahsh shoo roo oom"],
+["fire","ee-SHAH-toom","","ee shah ah toom"]],
+"f":[
+["if","SHOO-mah"],
+["house (direct object)","BEE-tahm"],
+["makes a hole in","EE-ploosh"],
+["owner of/lord of","bayl"],
+["the house (after “of”)","BEE-teem"]],
+"p":[
+["If a man makes a hole in a house","SHOO-mah ah-WEE-loom BEE-tahm EE-ploosh"],
+["The owner of the house","bayl BEE-teem"]],
+"g":["Houses of mud","Houses were made of mud brick, so thieves got in by making a hole in the wall. The first sentence is the start of law 21 of Hammurabi, which punished whoever did it with death."]},
+
+{"n":"Animals",
+"w":[
+["dog","KAHL-boom","Also an insult, and also “your humble servant”.","kah ahl boo oom"],
+["cat","shoo-RAH-noom","","shoo rah noo oom"],
+["ox/bull","AHL-poom","","ahl poo oom"],
+["sheep/ram","EE-meh-room","","eem meh roo oom"],
+["lion","NAY-shoom","On the processional way of Babylon there were lions of glazed brick.","neh shoo oom"],
+["bird","eets-TSOO-room","","eets tsoo roo oom"]],
+"f":[
+["of the ox","AHL-peem"],
+["former/first","mah-KHROOM"],
+["ram (direct object)","EE-meh-rahm"],
+["I will buy","loo-SHAHM"],
+["dog (other signs)","KAHL-boom","The same word, written another way."]],
+"p":[
+["I am only a dog","ah-NAH-koo KAHL-boom eesh-TAYN"],
+["The former owner of the ox","bayl AHL-peem mah-KHROOM"],
+["I will buy a ram","EE-meh-rahm loo-SHAHM"]],
+"g":["Signs you don't read","Some signs only warn you what kind of thing is coming or has just gone by. 𒆠 (ki), land, goes after the names of cities, and a star, 𒀭 (dingir), which means god, before the names of gods. There they aren't pronounced."]},
+
+{"n":"What things are like",
+"w":[
+["big/great","rah-BOOM","","rah boo oo oom"],
+["small/young","TSEH-khroom","","tseh ekh roo oom"],
+["new","ESH-shoom","","esh shoom"],
+["old","LAH-bee-room","","lah bee roo oom"],
+["good/beautiful","DAHM-koom","","dahm koo oom"],
+["sweet","MAHT-koom","","mah aht koom"]],
+"f":[
+["year","SHAHT-toom"],
+["is good","DAHM-kaht"],
+["these things","ah-NYAH-toom"],
+["the gods (after “to” or “of”)","EE-lee"],
+["are good","DAHM-kah"]],
+"p":[
+["The year is good","SHAHT-toom DAHM-kaht"],
+["Are these things good to the gods?","ah-NYAH-toom AH-nah EE-lee DAHM-kah"]],
+"g":["Feminine with t","The feminine is made with a t: 𒊬𒊒𒌝 (šarrum), king, and 𒊬𒊏𒌈 (šarratum), queen; 𒁮𒆪𒌝 (damqum), good, and damiqtum, good, of a woman. It is the same in Arabic and Hebrew, its relatives."]},
+
+{"n":"Colours, day and night",
+"w":[
+["white","peh-TSOOM","","peh tsoo oo oom"],
+["black","TSAHL-moom","","tsah ahl moo oom"],
+["red/brown","SAH-moom","Also brown.","sah moo oom"],
+["green/yellow","WAHR-koom","The colour of plants, from green to yellow.","wah ahr koo oom"],
+["light","NOO-room","","noo roo oom"],
+["night","MOO-shoom","","moo shoo oom"]],
+"f":[
+["by night","MOO-shahm"],
+["by day","OO-rrahm"],
+["hair of","PEE-reet"],
+["his head","kahk-kah-DEE-shoo"],
+["is red","SAH-maht"]],
+"p":[
+["A brown dog","KAHL-boom SAH-moom"],
+["By night and by day","MOO-shahm oo OO-rrahm"],
+["The hair of his head is red","PEE-reet kahk-kah-DEE-shoo SAH-maht"]],
+"g":["The sun sees everything","𒀭𒌓 (Šamaš) was the sun god and also the god of justice, because from up there nothing escaped him. On the stele of the laws, Hammurabi is shown standing before him."]},
+
+{"n":"Numbers 1 to 5",
+"w":[
+["one","eesh-TAYN","In figures, one wedge: 𒁹 (1).","eesh teh en"],
+["two","SHEE-nah","","shee nah"],
+["three","shah-LAH-shaht","","shah lah shah aht"],
+["four","ER-bet","","er beh et"],
+["five","KHAHM-shaht","","khah ahm shah aht"],
+["first","mah-KHROOM","","mah ahkh roo oo oom"]],
+"f":[
+["twice","shee-NEE-shoo"],
+["rain","shah-MOOM"],
+["it rained","EEZ-noon"],
+["in/out of each","EE-nah"],
+["hundred","MAY-toom"],
+["five (other signs)","KHAHM-shaht","The same word, written another way."]],
+"p":[
+["It rained twice","shee-NEE-shoo shah-MOOM EEZ-noon"],
+["Five in every hundred","EE-nah MAY-toom KHAHM-shaht"]],
+"g":["Counting by sixties","The Babylonians counted in base sixty. From them we get the sixty minutes of the hour and the three hundred and sixty degrees of the circle. The figures are easy: an upright wedge, 𒁹 (1), and a corner, 𒌋 (10)."]},
+
+{"n":"Numbers 6 to 10",
+"w":[
+["six","SHESH-shet","","shee eesh sheh et"],
+["seven","SEH-bet","","seh bee eet"],
+["eight","sah-MAH-naht","","sah mah nah aht"],
+["nine","tee-SHEET","","tee shee eet"],
+["ten","EH-sheh-ret","","eh sheh reh et"],
+["thousand","leem","","lee eem"]],
+"f":[
+["twenty","EH-shrah"],
+["days","OO-moo"],
+["not (with “since” or to forbid)","lah"],
+["passed/went","eel-lee-KOO"],
+["ten days","EH-sheh-ret OO-mee"],
+["I will be with you","kahsh-DAH-kee"]],
+"p":[
+["Twenty days have not passed","EH-shrah OO-moo lah eel-lee-KOO"],
+["In ten days I will be with you","AH-nah EH-sheh-ret OO-mee kahsh-DAH-kee"]],
+"g":["Numbers like the Arabic ones","Akkadian is a Semitic language, a cousin of Arabic and Hebrew. You can see it in the numbers: ḫamšat is ḫamsa in Arabic, and samānat, ṯamāniya. And also in words such as 𒇷𒊭𒉡𒌝 (lišānum), tongue, which in Arabic is lisān."]},
+
+{"n":"The city",
+"w":[
+["city/town","AH-loom","With a single sign, 𒌷 (ālum).","ah loom"],
+["palace","ay-KAHL-loom","From Sumerian, “big house”: 𒂍𒃲 (ēkallum).","eh kah ahl loom"],
+["street","SOO-koom","From its family is Arabic sūq, souk.","soo oo koom"],
+["city gate","ah-BOOL-loom","","ah boo ool loom"],
+["city wall","DOO-room","","doo roo oom"],
+["gate/entrance","BAH-boom","","bah boo oom"]],
+"f":[
+["the village (with “in”)","KAH-preem"],
+["diviner","bah-ROOM"],
+["there is","ee-BAHSH-shee"]],
+"p":[
+["There is no diviner in the village","EE-nah KAH-preem bah-ROOM ool ee-BAHSH-shee"],
+["The king of the city","SHAH-rroom shah AH-leem"]],
+"g":["The gate of the gods","The Babylonians understood the name of their city as “gate of god”, 𒆍𒀭𒊏𒆠 (Bābilim), from 𒁀𒁍𒌝 (bābum) and 𒄿𒈝 (ilum). The name was probably older and that meaning was found for it later."]},
+
+{"n":"Nature",
+"w":[
+["river/canal","NAH-room","Also canal.","nah ah room"],
+["sea","TYAHM-toom","Tiamat comes from here, the sea at the beginning of the world.","tee ahm toom"],
+["mountain","shah-DOOM","","shah doo oom"],
+["tree/wood","EE-tsoom","","ee tsoo oom"],
+["stone","AHB-noom","","ahb noo oom"],
+["earth/land","ER-tseh-toom","Also the world of the dead.","er tseh toom"]],
+"f":[
+["road of","OO-rookh"],
+["the mountain (after “of”)","shah-DEEM"],
+["Enlil","EN-leel"],
+["heaven (after “of”)","shah-MAY"],
+["earth (after “of”)","ER-tseh-teem"]],
+"p":[
+["The mountain road","OO-rookh shah-DEEM"],
+["Enlil, lord of heaven and earth","EN-leel bayl shah-MAY oo ER-tseh-teem"]],
+"g":["Between two rivers","Mesopotamia is “between rivers” in Greek: the Tigris and the Euphrates. The Babylonians lived off the canals, and neglecting the irrigation could ruin your neighbours. This is how Hammurabi's code begins, calling on Enlil, lord of heaven and earth."]},
+
+{"n":"The weather",
+"w":[
+["sun","SHAHM-shoom","","shah ahm shoo oom"],
+["rainfall/rain","shah-MOOM","","shah moo oom"],
+["sky/heaven","shah-MOO","","shah moo oo"],
+["wind","SHAH-room","","shah room"],
+["moon/month","WAHR-khoom","The moon and the month are the same word.","wah ahr khoo oom"],
+["snow","SHAHL-goom","","shah ahl goo oom"]],
+"f":[
+["it will rain","ee-ZAH-noon"],
+["the day","OO-moom"],
+["will cloud over, and","ee-RROOP-mah"],
+["rain (other signs)","shah-MOOM","The same word, written another way."],
+["it will rain (other signs)","ee-ZAH-noon","The same word, written another way."]],
+"p":[
+["Rain will fall","shah-MOOM ee-ZAH-noon"],
+["The day will cloud over, and it will not rain","OO-moom ee-RROOP-mah shah-MOOM ool ee-ZAH-noon"]],
+"g":["Present and past","The verb has the person in front, and what changes inside is the time: 𒄿𒍝𒀭𒉡𒌦 (izannun), it rains or it will rain, with a double n; 𒄑𒉡𒌦 (iznun), it rained. Present and future are the same form."]},
+
+{"n":"When",
+"w":[
+["day","OO-moom","","oo moo oom"],
+["today","OO-mahm","","oo mah ahm"],
+["tomorrow","OO-rrahm","","oor rah ahm"],
+["yesterday","ahm-SHAH-leem","","ahm shah leem"],
+["now","ee-NAH-nah","","ee nah ahn nah"],
+["year (a)","SHAHT-toom","","shah aht toom"]],
+"f":[
+["with you/before you","mah-KHREE-kah"],
+["since/from","EESH-too"],
+["eternity","dahr"],
+["I (other signs)","ah-NAH-koo","The same word, written another way."]],
+"p":[
+["Tomorrow, I with you","OO-rrahm mah-KHREE-kah ah-NAH-koo"],
+["Since eternity","EESH-too dahr"]],
+"g":["The sign of the sun","𒌓 (ūmum) is both the sun and the day, and it is read one way or the other depending on the sentence. The original drawing was a sun rising between mountains. Spring is “the face of the year”, pān šattim."]},
+
+{"n":"Knowing and writing",
+"w":[
+["know/to know","eh-DOOM","","eh doo oo oom"],
+["hear/listen/to hear","sheh-MOOM","","sheh moo oo oom"],
+["see/read/to see","ah-MAH-room","To see a tablet is to read it.","ah mah ah room"],
+["tablet/letter","TOOP-poom","Of damp clay, the size of your hand.","toop poo oom"],
+["write/to write","shah-TAH-room","","shah tah room"],
+["scribe","toop-SHAH-rroom","From Sumerian, “one who writes tablets”.","toop shahr room"]],
+"f":[
+["you know","TEE-deh"],
+["is written","SHAH-troo"],
+["copy (order)","MOOSH-sheel"],
+["scribe (other signs)","toop-SHAH-rroom","The same word, written another way."]],
+"p":[
+["Are you a scribe? I am a scribe","toop-SHAH-rroom AHT-tah toop-SHAH-rroom ah-NAH-koo"],
+["Do you not know it?","AHT-tah OO-lah TEE-deh"],
+["Copy as it is written","KEE-mah SHAH-troo MOOSH-sheel"]],
+"g":["The house of tablets","School was 𒁉𒀉 𒁾𒉿𒅎 (bīt ṭuppim), the house of the tablet. People learnt there by copying lists of signs and proverbs. Verbs are named by the infinitive, which ends in -um or -ûm."]},
+
+{"n":"Buying and selling",
+"w":[
+["silver/money","KAHS-poom","There were no coins: silver was weighed.","kah ahs poo oom"],
+["gold","khoo-RAH-tsoom","","khoo rah tsoo oom"],
+["copper","weh-ROOM","","weh roo oom"],
+["merchant","tahm-KAH-room","","tahm kah roo oom"],
+["gift","KEESH-toom","","kee eesh toom"],
+["give/to give","nah-DAH-noom","","nah dah noo oom"]],
+"f":[
+["silver (direct object)","KAHS-pahm"],
+["upon you","eh-LEE-kah"],
+["I have","EE-shoo"],
+["copper (with “for”)","weh-REEM"],
+["that","SHAH-tee"]],
+"p":[
+["I have silver upon you (you owe it to me)","KAHS-pahm eh-LEE-kah EE-shoo"],
+["For that copper","AH-nah weh-REEM SHAH-tee"]],
+"g":["Ea-nasir's copper","The second sentence is from a letter of around 1750 BC, the oldest complaint known. A man called Nanni writes to Ea-nasir, a merchant of Ur, because he has sent him bad copper and treated his messengers badly. The tablet is in the British Museum."]},
+
+{"n":"Health and help",
+"w":[
+["life/live/to live","bah-LAH-toom","","bah lah too oom"],
+["herb/medicine","SHAH-moom","","shah ahm moo oom"],
+["exorcist","WAH-shee-poom","He cured with spells, and the doctor used herbs.","wah shee poo oom"],
+["be frightened/to be frightened","pah-RAH-doom","","pah rah doom"],
+["calm down/to calm down","pah-SHAH-khoom","","pah shah khoo oom"],
+["be ill/hurt/to be ill","mah-RAH-tsoom","Also to hurt.","mah rah tsoo oom"]],
+"f":[
+["your heart","LEEB-bah-kah"],
+["hurts it","ee-MAH-rrahts"],
+["my foot","SHAY-pee"],
+["hurt me, and","eem-RAHTS-mah"],
+["it calmed down, and","eep-tah-SHAHKH-mah"],
+["let … not (other signs)","lah","The same word, written another way."]],
+"p":[
+["Let nothing hurt your heart","LEEB-bah-kah MEE-mah lah ee-MAH-rrahts"],
+["My foot hurt me, and it calmed down, and I am well","SHAY-pee eem-RAHTS-mah eep-tah-SHAHKH-mah shahl-MAH-koo"]],
+"g":["Three consonants","Nearly all words come from a root of three consonants. With m-r-ṣ you make 𒈥𒍪𒌝 (marṣum), ill; 𒈠𒊏𒍮𒌝 (marāṣum), to be ill; 𒅎𒊏𒊍 (imraṣ), it hurt. The final -ma joins one sentence to the next: and, but, then."]},
+
+{"n":"Weapons",
+"w":[
+["weapon","KAHK-koom","","kah ahk koom"],
+["bow","KAHSH-toom","","kah ahsh toom"],
+["arrow","OO-tsoom","","oo tsoom"],
+["sword/dagger","PAH-troom","","pah aht roo oom"],
+["war chariot","nahr-KAHB-toom","With two wheels, drawn by horses.","nahr kahb toom"],
+["troops/soldiers","TSAH-boom","","tsah boo oom"]],
+"f":[
+["ground","KAHK-kah-room"],
+["with","EET-tee"],
+["horses","see-SAY"],
+["number","MEE-nahm"]],
+"p":[
+["Hard ground","KAHK-kah-room DAH-noom"],
+["With horses, there is no number","EET-tee see-SAY lah MEE-nahm"]],
+"g":["The donkey of the mountain","The horse was written 𒀲𒆳𒊏 (sīsûm): donkey of the mountain, because it came late and from outside. The sign 𒄑 (iṣum), wood, goes before wooden things, such as weapons, and isn't read. To wish something you use li-: 𒇷𒅖𒁉𒅕 (lišbir), may it break."]},
+
+{"n":"War and peace",
+"w":[
+["battle","tahm-KHAH-room","","tahm khah roo oom"],
+["enemy/stranger","NAH-kroom","","nah ahk roo oom"],
+["alliance/reconciliation","sah-LEE-moom","","sah lee moo oom"],
+["seize/take hold/to seize","tsah-BAH-toom","","tsah bah toom"],
+["break/to break","sheh-BAY-room","","sheh beh roo oom"],
+["death","MOO-toom","","moo toom"]],
+"f":[
+["territory of","KAHK-kahr"],
+["the enemy (after “of”)","NAH-kreem"],
+["I am the fierce one","ez-ZAH-koo"],
+["this very year","shaht-TAH-mah"],
+["will die","ee-MAHT"],
+["the gods (other signs)","EE-lee","The same word, written another way."]],
+"p":[
+["Enemy territory","KAHK-kahr NAH-kreem"],
+["Among the gods, I am the fierce one","EE-nah EE-lee ez-ZAH-koo"],
+["He will die this very year","shaht-TAH-mah ee-MAHT"]],
+"g":["One sign with two readings","𒆠 (qaqqarum) can be earth or ground, read qaqqarum, and also the syllable ki. 𒈬 (šattum) is year, but also name. The reader decides from what is around it; the last sentence is from an omen."]},
+
+{"n":"The gods",
+"w":[
+["god","EE-loom","With a single sign, a star: 𒀭 (ilum).","ee loom"],
+["goddess","EEL-toom","","eel toom"],
+["temple","beet EE-leem","The house of the god."],
+["fate/destiny","SHEEM-toom","What the gods have fixed.","shee eem toom"],
+["protective spirit","lah-MAH-ssoom","The winged bulls with a human head in Assyrian palaces are called this.","lah mah ahs soo oom"],
+["ghost/spirit","eh-TEH-moom","","eh teh em moo oom"]],
+"f":[
+["your health (direct object)","shah-LAHM-kah"],
+["for ever","dah-RYAH-teem"],
+["Marduk","MAHR-dook"],
+["may he order","LEEK-bee"],
+["all of","KEESH-shaht"]],
+"p":[
+["May Marduk order your health for ever","shah-LAHM-kah AH-nah dah-RYAH-teem MAHR-dook LEEK-bee"],
+["The house of all the gods","beet KEESH-shaht EE-lee"]],
+"g":["Marduk, the god of Babylon","𒀭𒀫𒌓 (Marduk) started out as the god of a modest city and ended up as king of the gods when Babylon ruled the country. Letters began by wishing that he and the sun god might give the reader life."]},
+
+{"n":"The laws of Hammurabi",
+"w":[
+["judgement/verdict","DEE-noom","","dee noo oom"],
+["justice","MEE-shah-room","","mee shah roo oom"],
+["guilt/crime","AHR-noom","","ahr noo oom"],
+["thief","shah-RRAH-koom","","shahr rah koom"],
+["if (in laws)","SHOO-mah","This is how nearly all the laws begin.","shoom mah"],
+["seal","koo-NOOK-koom","A stone cylinder that was rolled over the clay.","koo noo ook koo oom"]],
+"f":[
+["is a thief","shah-RRAHK"],
+["shall be put to death","eed-DAHK"],
+["justice (direct object)","MEE-shah-rahm"],
+["the land (with “in”)","MAH-teem"],
+["set/established","EESH-koon"]],
+"p":[
+["That man is a thief: he shall be put to death","ah-WEE-loom shoo shah-RRAHK eed-DAHK"],
+["The king established justice in the land","SHAH-rroom MEE-shah-rahm AH-nah MAH-teem EESH-koon"]],
+"g":["An eye for an eye","Law 196 says that whoever blinds another gentleman's eye shall have the same done to him. But it didn't hold for everyone: if the victim was a slave, it was enough to pay. The stele, from around 1750 BC, is in the Louvre and has 282 laws by the modern count."]},
+
+{"n":"The body",
+"w":[
+["head","KAHK-kah-doom","","kah ahk kah doom"],
+["eye/spring of water","EE-noom","Also a spring of water.","ee noo oom"],
+["ear/attention/wisdom","OOZ-noom","Also wisdom: a wise person is one who listens.","ooz noo oom"],
+["tooth","SHEE-noom","","shee een noo oom"],
+["hand","KAH-toom","","kah ah toom"],
+["foot","SHAY-poom","","sheh eh poo oom"]],
+"f":[
+["his tooth","SHEE-nah-shoo"],
+["they shall knock out","ee-nahd-DOO"],
+["his ear","oo-ZOOSH-shoo"],
+["they shall cut off","ee-NAHK-kee-soo"]],
+"p":[
+["They shall knock out his tooth","SHEE-nah-shoo ee-nahd-DOO"],
+["They shall cut off his ear","oo-ZOOSH-shoo ee-NAHK-kee-soo"]],
+"g":["A tooth for a tooth","The first sentence is the end of law 200. Verbs with i- in front and -ū behind are “they”, and here they work like “his tooth shall be knocked out”, without saying by whom: 𒄿𒈾𒀝𒆠𒋢 (inakkisū), they shall cut off."]},
+
+{"n":"Every day",
+"w":[
+["sleep/to sleep","tsah-LAH-loom","","tsah lah ah loom"],
+["do/make/to do","eh-PAY-shoom","","eh peh shoo oom"],
+["bathe/to bathe","rah-MAH-koom","","rah mah ah koo oom"],
+["rest/to rest","NAH-khoom","","nah khoo oom"],
+["weep/to weep","bah-KOOM","","bah koo oo oom"],
+["sing/to sing","zah-MAH-room","","zah mah roo oom"]],
+"f":[
+["my heart","LEEB-bee"],
+["calmed down (short)","EEP-shahkh"],
+["my heart (after “according to”)","leeb-BEE-yah"],
+["I do/I will do","EP-poosh"]],
+"p":[
+["My heart calmed down","LEEB-bee EEP-shahkh"],
+["I do according to my heart","ah-NAH-koo kee leeb-BEE-yah EP-poosh"]],
+"g":["I, you, he","The person goes in front of the verb: 𒂊𒅁𒁍𒍑 (eppuš), I do; teppuš, you do; ippuš, he does; nippuš, we do. “My heart calmed down” is the Babylonian way of saying I calmed down."]},
+
+{"n":"Wanting and having",
+"w":[
+["heart/inside","LEEB-boom","That was where wishes were, and ideas too. With a single sign, 𒊮 (libbum).","lee eeb boo oom"],
+["love/to love","RAH-moom","","rah ah moo oom"],
+["have/to have","ee-SHOOM","","ee shoo oo oom"],
+["can/be able","lay-OOM","","leh eh oo oom"],
+["take/to take","leh-KOOM","","leh koo oo oom"],
+["joy","KHOO-doom","","khoo oo doo oom"]],
+"f":[
+["as much as","MAH-lah"],
+["his heart","leeb-BEE-shoo"],
+["reaches/can","ee-MAHTS-tsee"],
+["I am thirsty","tsoo-MAH-koo"],
+["for your love","RAHM-kah"],
+["your heart (other signs)","LEEB-bah-kah","The same word, written another way."]],
+"p":[
+["If it is your heart (if you want)","SHOO-mah LEEB-bah-kah"],
+["He can do as much as his heart","MAH-lah leeb-BEE-shoo ee-MAHTS-tsee"],
+["I am thirsty for your love","tsoo-MAH-koo RAHM-kah"]],
+"g":["With the heart","For wanting you use the heart: “if your heart”, if you want; “with the joy of his heart”, because they wanted to. It is a formula from contracts, to make it clear that nobody forced anyone."]},
+
+{"n":"Coming and going",
+"w":[
+["go/to go","ah-LAH-koom","","ah lah koo oom"],
+["road/journey/caravan","khah-RRAH-noom","With a single sign, a crossroads: 𒆜 (ḫarrānum).","khah ahr rah noo oom"],
+["arrive/conquer/to arrive","kah-SHAH-doom","","kah shah doo oom"],
+["go out/to go out","wah-TSOOM","","wah tsoo oo oom"],
+["leave/abandon/to leave","eh-ZAY-boom","","eh zeh eh boo oom"],
+["ship/boat","eh-LEP-poom","","eh leh ep poo oom"]],
+"f":[
+["come on","ool-lah"],
+["go (order)","AH-leek"],
+["son (calling him)","MAH-roo"],
+["is hard","DAH-naht"],
+["road (other signs)","khah-RRAH-noom","The same word, written another way."]],
+"p":[
+["Come on, go, son!","ool-lah AH-leek MAH-roo"],
+["The road is hard","khah-RRAH-noom DAH-naht"]],
+"g":["To come is to go this way","There is no separate verb for to come: you add -am to the one for going. 𒋫𒀠𒆷𒀝 (tallak), you go; 𒋫𒀠𒆷𒅗𒄠 (tallakam), you come. It is the same with sending: 𒋗𒌒𒊏𒄠 (šupram), write to me."]},
+
+{"n":"Clay letters",
+"w":[
+["send/write a letter/to send","shah-PAH-room","","shah pah room"],
+["message/work","SHEE-proom","Also work.","shee eep room"],
+["messenger","mahr SHEE-pree","The son of the message."],
+["clay/mud","TEE-doom","","tee doo oom"],
+["wedge/stroke","mee-KHEETS-toom","Each mark of the reed in the clay.","mee khee eets toom"],
+["stele","nah-ROOM","","nah roo oo oom"]],
+"f":[
+["how you are/your health","shoo-LOOM-kah"],
+["write to me","SHOO-prahm"],
+["my tablet","TOOP-pee"],
+["this","AH-nyahm"],
+["you see","TAH-mah-roo"]],
+"p":[
+["I am well, write to me how you are","shahl-MAH-koo shoo-LOOM-kah SHOO-prahm"],
+["As soon as you see this tablet of mine","KEE-mah TOOP-pee AH-nyahm TAH-mah-roo"]],
+"g":["Wedges","People wrote by pressing a cut reed into the soft clay, and each touch left a wedge: that is why it is called cuneiform, “wedge-shaped”. Letters went in an envelope that was also of clay. A fire doesn't destroy them: it bakes them and preserves them."]},
+
+{"n":"The tower and the flood",
+"w":[
+["temple tower/ziggurat","zeek-KOO-rrah-toom","Ziggurat comes from here. That of Babylon may have inspired the Tower of Babel.","zeek koor rah toom"],
+["brick","lee-BEET-toom","","lee bee eet toom"],
+["flood","ah-BOO-boom","The Babylonians told of it centuries before the Bible.","ah boo boo oom"],
+["sage/wise man","ahp-KAHL-loom","","ahp kahl loom"],
+["dream","SHOOT-toom","The one you dream while asleep.","shoo oot toom"],
+["dragon/furious snake","moosh-KHOOSH-shoom","Marduk's animal, seen on the Ishtar Gate.","moo oosh khoo oosh shoo oom"]],
+"f":[
+["everything/the whole","NAHK-bah"],
+["saw","EE-moo-roo"],
+["two thirds of him","sheet-TEEN-shoo"],
+["is god","ee-LOO-mah"],
+["who (other signs)/who/of","shah","The same word, written another way."]],
+"p":[
+["He who saw everything","shah NAHK-bah EE-moo-roo"],
+["Two thirds of him are god","sheet-TEEN-shoo ee-LOO-mah"]],
+"g":["Gilgamesh","The first sentence opens the poem of Gilgamesh, and the second describes him, king of Uruk, who sought eternal life and didn't find it. They are lines from late periods: that is why naqba has lost its final m."]}],
+
+"alfabeto":{"texto":"Cuneiform isn't an alphabet. Each sign stands for a syllable, ma, um or šar, and many also stand for a whole word. There were about six hundred, and a scribe used between one and two hundred daily: here are 48 of the most useful, nearly all syllables. The Sumerians invented it around 3200 BC, and the Babylonians took it for their own language, which was very different. The names in capitals are the ones scholars use. The shape is that of today's printed signs; on the tablets it changes with the period and the hand. Tap a sign to see an example.",
+"letras":[
+["","a","The most used of all. On its own it is also “water”, mû."],
+["","e","It only stands for this syllable in the course."],
+["","i","It only stands for this syllable in the course."],
+["","u","The mark isn't an accent: it tells this sign apart from the others that sound u."],
+["","an","It was the drawing of a star. On its own it is “god”, ilum, or “sky”, šamû."],
+["","um","The end of a great many words: the form of whoever does the action."],
+["","na","It only stands for this syllable in the course."],
+["","ni","On its own it is “oil”, šamnum."],
+["","nu","On its own it is “not”."],
+["","ma","At the end of a verb, it joins it to the next sentence."],
+["","mi","On its own it is “night”, mūšum."],
+["","mu","On its own it is “year”, šattum, or “name”, šumum."],
+["","sha","On its own it is “of” or “that”."],
+["","shi","It was the drawing of an eye. On its own it is “eye”, īnum."],
+["","shu","On its own it is “hand”, qātum. After a word, “his”."],
+["","ka","It was a head with the mouth marked. On its own it is “mouth”, pûm. After a word, “your”."],
+["","ki","On its own it is “earth”. After a city, it isn't read."],
+["","ku","It only stands for this syllable in the course."],
+["","ba","It only stands for this syllable in the course."],
+["","bi","It was a jar. On its own it is “beer”, šikarum."],
+["","bu","It also stands for pu."],
+["","da","It only stands for this syllable in the course."],
+["","di","On its own it is “judgement”, dīnum."],
+["","du","It was the drawing of a foot. On its own it is “to go”, alākum."],
+["","ta","It only stands for this syllable in the course."],
+["","ti","On its own it is “life”, balāṭum."],
+["","tu","It only stands for this syllable in the course."],
+["","la","It only stands for this syllable in the course."],
+["","li","It also stands for le."],
+["","lum","The end of words such as “man”, awīlum, or “city”, ālum."],
+["","ra","It only stands for this syllable in the course."],
+["","ri","It also stands for re."],
+["","ru","It only stands for this syllable in the course."],
+["","kha","It was the drawing of a fish. On its own it is “fish”, nūnum."],
+["","khu","It was a bird. On its own it is “bird”, iṣṣūrum."],
+["","wa","It also stands for wi, we and pi."],
+["","am","The ending of what receives the action."],
+["","im","The ending of “of someone”. On its own it is “clay” or “wind”."],
+["","ar","It only stands for this syllable in the course."],
+["","at","It also stands for ad. On its own it is “father”, abum."],
+["","ul","With ú in front it makes ul, “not”."],
+["","ak","It also stands for ag and aq."],
+["","SHAR-room","King. In Sumerian, “big man”."],
+["","MAH-room","Son."],
+["","BEE-toom","House. With “big” after it, palace: 𒂍𒃲."],
+["","AH-loom","City. It also goes before the names of cities, without being read."],
+["","OO-moom","Day. It was the sun rising. In the middle of a word it sounds ud or tam."],
+["","TOOP-poom","Tablet."]],
+"grupos":[
+"The four vowels, the star of the gods and the ending -um.",
+"With n and with m. Look at 𒉡, two crossed wedges.",
+"With sh and with k. You will see 𒆠 and 𒋗 everywhere.",
+"With b and with d.",
+"With t and with l.",
+"With r, with kh, and wa.",
+"These are the other way round: vowel and then consonant. šar-ru-um joins the two syllables in šarrum.",
+"One sign, one word. They are read in Akkadian, though the drawing comes from Sumerian."],
+"ejemplos":["look!","bed","god","no","yes","mother","river","we","fish","daughter","what","water","wind","she","he","important","how","seal","entrance","seven","well","door","judgement","city wall","you (to a man)","nine","trust","old","thousand","man","big","voice","light","to rejoice","gold","slave","yesterday","sheep","guilt","you (to a woman)","health","Akkadian","king","son","house","city","day","tablet"],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Afroasiatic",
+"Semitic",
+"East Semitic"
+],
+"hablantes": "Nobody for some two thousand years",
+"detalle": "Aramaic gradually replaced it from the 8th century BC. It went on being written in the temples until the 1st century AD. It left no daughter languages, but it does have living relatives, such as Arabic and Hebrew. Hundreds of thousands of tablets survive.",
+"historia": [
+"It is the oldest Semitic language we know: there are texts from the middle of the third millennium BC. It is named after Akkad, the capital of Sargon, which nobody has found yet. The Akkadians learnt to write from the Sumerians.",
+"It had two great branches, Babylonian in the south and Assyrian in the north. In Babylonian the laws of Hammurabi were carved and the poem of Gilgamesh was copied, and for centuries it was the language of diplomacy: even the pharaohs wrote in Akkadian to other kings.",
+"For two millennia nobody could read it. It was deciphered around 1857, when four scholars translated the same inscription separately and the four versions agreed."
+],
+"fuentes": [
+[
+"Wikipedia: Akkadian language",
+"https://en.wikipedia.org/wiki/Akkadian_language"
+],
+[
+"Wikipedia: Cuneiform",
+"https://en.wikipedia.org/wiki/Cuneiform"
+],
+[
+"Wikipedia: Etemenanki",
+"https://en.wikipedia.org/wiki/Etemenanki"
+]
+]
+},
+
+"arte":"The Ishtar Gate, blue and gold, with two lions of glazed brick, and behind it the Tower of Babel. Underneath, shulmum, health, in cuneiform",
+
+"creditos":"# Sources of the Akkadian course\n\nVariety: Old Babylonian (around 2000-1600 BC), the time of Hammurabi, with the final -m. A few sentences are later, and it shows: they have lost that -m.\n\nSentences: we have made up none of them. All are sentences, or a piece of them, given in cuneiform, transliteration and translation by the Akkadian entries of [Wiktionary](https://en.wiktionary.org/wiki/Category:Akkadian_lemmas) (CC BY-SA 4.0). Some give the passage quoted (laws, letters, poems). The others are listed below as “Wiktionary example”: they are of the kind that academic dictionaries collect from letters and contracts, but Wiktionary doesn't always say which tablet they come from.\n\nCuneiform: written sign by sign from the transliteration, with the sign that Wiktionary as a whole confirms for each value. This has avoided a few stray misprints in its examples. The Babylonians didn't separate words; here we do.\n\nWords: checked one by one in Wiktionary. In some twenty, the exact spelling with the final -m, such as še-mu-u₂-um, is the regular Old Babylonian one put together by us, because Wiktionary only gives the late form, without -m.\n\nTranscription: the scholars' one. In some sentences Wiktionary's has been touched up (long vowels and single words).\n\nThe translations were written for the course, checked against the English one in Wiktionary.\n\nPronunciation guide: approximate, from the reconstructed pronunciation. ṣ, ṭ and q were emphatic consonants that English doesn't have, and the place of the stress follows the rule in the grammars, which is a deduction.\n\nFlag: made up for the course, a white Tower of Babel on beige. Cover, border and star: drawn for the app, after the Ishtar Gate.\n\nNot all of these sentences still appear whole in the lessons: since the revision of December 2026 only a part is used, sometimes a continuous piece, so that none contains words that have not been taught before. The list below is that of the original quotations, in full.\n\n## Greetings\n- ana kâšim lū šulmum (Wiktionary example): a-na ka-ši-im lu šu-ul-mu-um\n- buluṭ damqiš (Wiktionary example): bu-lu-uṭ dam-qi₂-iš\n- ana yâšim šulmum (Wiktionary example): a-na ia-ši-im šu-ul-mu-um\n- šalim, ul mimma (Wiktionary example): ša-lim u₂-ul mi-im-ma\n\n## Questions\n- anāku mīnam aqabbi (Wiktionary example): a-na-ku mi₃-nam a-qa₂-ab-bi\n- mīnam elīya tīšu (Wiktionary example): mi-nam e-li-ia ti-šu\n- mīnum šunūma, kalbū (Wiktionary example): mi-nu-um šu-nu-ma ka-al-bu\n- mannum ša kīma yâti irammuka (Wiktionary example): ma-an-nu-um ša ki-ma ia-a-ti i-ra-mu-ka\n\n## I, you, he, she\n- anāku u atta (Wiktionary example): a-na-ku u₃ at-ta\n- aḫḫū nīnu (Wiktionary example): ŠEŠ.MEŠ ni-i-nu\n- annikīam nīnu (Wiktionary example): an-ni-ki-a-am ni-nu\n- nīnu lū ištēn (Wiktionary example): ni-i-nu lu iš-te-en\n\n## How you feel\n- anāku šalmāku (Wiktionary example): a-na-ku ša-al-ma-ku\n- anḫāku-ma iqbīšu (Wiktionary example): an-ḫa-ku-ma iq-bi-šu\n- ezzet mārat Ānim (Wiktionary example): ez-ze-et DUMU.MUNUS d-a-nim\n- šalmāku, mimma libbaka lā iparrid (Wiktionary example): ša-al-ma-ku mi-im-ma li-ib-ba-ka la i-pa₂-ri-id\n\n## Name and language\n- Gilgāmeš šumī anāku (Wiktionary example): d-GIŠ šu-mi a-na-ku\n- mimma ula aqabbi (Wiktionary example): mi-im-ma u₂-la a-qa₂-ab-bi\n- kīma aqbûkum (Wiktionary example): ki-ma aq-bu-kum\n- allānukka aḫam u ebram ula īšu (Wiktionary example): al-la-nu-uk-ka a-ḫa-am u₃ eb-ra-am u₂-la i-šu\n\n## The family\n- abī atta (Wiktionary example): a-bi at-ta\n- ummīni atti (Wiktionary example): um-mi₃-ni at-ti\n- aḫum aḫam immar (Wiktionary example): a-ḫu-um a-ḫa-am im-ma-ar\n- tablī ṣuḫāram, lū mārūki (Wiktionary example): ta-ab-li ṣu₂-ḫa-ra-am lu-u₂ DUMU-ki\n- ana aḫīni ṣeḫrim niqīš (Wiktionary example): a-na a-ḫi-ni ṣe-eḫ-ri-im ni-qi₂-iš\n\n## People\n- šarrum ša ālim (Wiktionary example): LUGAL ša a-lim\n- šarrum gitmālum anāku (Wiktionary example): LUGAL gi-it-ma-lum a-na-ku\n- dayyānum ṭuppam īzib (Wiktionary example): da-a-a-nu-um ṭu₂-pa-am i-zi-ib\n- awīltum ul ṣeḫret, rabiat (Wiktionary example): a-wi-il-tum u₂-ul ṣe-eḫ-re-et ra-bi-at\n\n## Eating\n- akal ālim ul nīḫuz (Wiktionary example): a-ka-al a-li-im u₂-ul ni-ḫu-uz\n- u šiqdam šūbilam (Wiktionary example): u₃ ši-iq-da-am šu-bi-lam\n- ûm, šamnum u šīpātum (Wiktionary example): ŠE I₃.GIŠ u₃ ši-pa-tum\n- šaman serdī (Wiktionary example): I₃.GIŠ ser₂-di\n\n## Drinking\n- šikar ēkallim ul ništi (Wiktionary example): ši-ka-ar e-ka-al-li-im u₂-ul ni-iš-ti\n- akalam u mê ul elemmi (Wiktionary example): a-ka-la-am u₃ me-e u₂-ul e-le-em-mi\n- mû nārim šaplītim (Wiktionary example): mu-u₂ na-ri-im ša-ap-li-tim\n- mû eli kišād nārim illikū (Wiktionary example): mu-u₂ e-li ki-ša-ad na-ri-im il-li-ku\n\n## The house\n- apātum ša bītim eššim patâ (Wiktionary example): a-pa₂-tum ša E₂ e-ši-im pa-at-a\n- šumma awīlum bītam ipluš (Code of Hammurabi, law 21): šum-ma a-wi-lum bi-tam ip-lu-uš\n- ḫuluq bēl bītim ḫaliq (Wiktionary example): ḫu-lu-uq be-el E₂ ḫa-li-iq\n\n## Animals\n- anāku kalbum ištēn (Wiktionary example): a-na-ku UR.GI₇ iš-te-en\n- bēl alpim maḫrûm (Wiktionary example): be-el al-pi₂-im maḫ-ru-u₂-um\n- alpū simat ēkallim ul ibašši (Wiktionary example): GUD.ḪI.A si-ma-at E₂.GAL u₂-ul i-ba-aš-ši\n- ina ribīt ālīya Nippur immeram lušām (Wiktionary example): i-na ri-bit URU-ia EN.LIL₂.KI UDU.NITA₂ lu-ša₂-am\n\n## What things are like\n- šattum damqat (Wiktionary example): ša-at-tum dam-qa₂-at\n- anniātum ana ilī damqā (Wiktionary example): a-ni-a-tum a-na i₃-li₂ da-am-qa₂\n- ina ṣeḫērīya (Wiktionary example): i-na ṣe-ḫe-ri-ia\n\n## Colours, day and night\n- kalbum sāmum (Wiktionary example): UR.GI₇ sa-mu-um\n- pirit qaqqadīšu sāmat (Wiktionary example): pi-rit SAG.DU-šu₂ sa-mat\n- mūšam u urram (Wiktionary example): mu-ša-am u₃ u₄-ra-am\n- Šamaš bar kal mimma šumšu (Wiktionary example): d-UTU ba-ar₂ ka-al mi-im-ma šu-um-šu\n\n## Numbers 1 to 5\n- šinīšu šamûm iznun (Wiktionary example): ši-ni-šu ša-mu-um iz-nu-un\n- ina mêtum ḫamšat (Wiktionary example): i-na me-tum IA₂\n- ištu rēš šattim adi ḫamšim warḫim (Wiktionary example): iš-tu re-eš ša-at-tim a-di ḫa-am-ši₂-im wa-ar-ḫi-im\n\n## Numbers 6 to 10\n- ana ešeret ūmī kašdāki (Wiktionary example): a-na UD.10.KAM ka-aš-da-ki\n- ešeret ṣābum ša abullātim inaṣṣarū (Wiktionary example): 10 ERIN₂ ṣa-bu-um ša a-bu-ul-la-tim i-na-ṣa-ru\n- kīma ana ālim tattaṣanni ešrā ūmū lā illikū (Wiktionary example): ki-ma a-na URU ta-at-ta-ṣa-an-ni 20 UD.MEŠ la i-il-li-ku\n\n## The city\n- dayyānū ana puḫur ālim illikū (Wiktionary example): da-a-a-nu a-na pu-ḫu-ur a-li-im il-li-ku\n- ina kaprim bārûm ul ibašši (Wiktionary example): i-na ka-ap-ri-im ba-ru-um u₂-ul i-ba-aš-ši\n- Ḫammurapi, šar māt Šumerîm u Akkadîm (Wiktionary example): ḫa-am-mu-ra-pi₂ LUGAL KALAM šu-me-ri-im u₃ ak-ka-di-im\n\n## Nature\n- uruḫ šadîm (Wiktionary example): u₂-ru-uḫ ša-di-im\n- Enlil, bēl šamê u erṣetim (Code of Hammurabi, prologue): d-EN.LIL₂ be-el ša-me-e u₃ er-ṣe-tim\n- abnum rabītum izannun (Wiktionary example): ab-nu-um ra-bi-tum i-za-an-nu-un\n- awīltum ul ina eqlim u ul ina kirîm šaknat (Wiktionary example): a-wi-il-tum u₂-ul i-na A.ŠA₃ u₃ u₂-ul i-na ki-ri-im ša-ak-na-at\n\n## The weather\n- šamûm izannun (Wiktionary example): ša-mu-um i-za-an-nu-un\n- ūmum irrup-ma šamûm ul izannun (Wiktionary example): UD-mu-um ŠU₂-ma ša-mu-u₂-um u₂-ul i-za-nu-un\n- Adad, bēl birqī (Wiktionary example): d-IM be-el bir-qi₂\n\n## When\n- urram maḫrīka anāku (Wiktionary example): ur-ra-am ma-aḫ-ri-ka a-na-a-ku\n- ištu dār (Wiktionary example): iš-tu da-ar\n- ina pāni šattim ana Larsa ittīya tallikā (Wiktionary example): i-na pa-ni ša-at-tim a-na UD.UNUG.KI it-ti-ia ta-al-li-ka\n- ina ūmim šuāti īnāni šamšam ul iṭṭulā (Wiktionary example): i-na UD-mi-im šu-a-ti i-na-ni UD u₃-ul i-ṭu-la\n\n## Knowing and writing\n- atta ula tīde (Wiktionary example): at-ta u₂-la ti-de\n- ṭupšarrum atta, ṭupšarrum anāku (Wiktionary example): tu-up-ša-ru-um at-ta tu-up-ša-ru-um a-na-ku\n- kīma šaṭru muššil (Wiktionary example): ki-ma ša-aṭ-ru mu-uš-ši-il\n- Ea, bēl nēmeqi (Wiktionary example): d-e₂-a EN ne₂-me-qi₂\n\n## Buying and selling\n- kaspam elīka īšu (Wiktionary example): KU₃.BABBAR e-li-ka i-šu\n- eqlam kīma eqlim inaddin (Wiktionary example): A.ŠA₃ ki-ma A.ŠA₃ i-na-di-in\n- ana werîm šâti kī tēpušanni (letter from Nanni to Ea-nāṣir, UET V 81): a-na we-ri-im ša-a-ti ki-i te-pu-ša-an-ni\n- ḫurāṣum kalûšu (Wiktionary example): KUG.SIG₁₇ ka-lu-šu\n\n## Health and help\n- annānum šulmum (Wiktionary example): an-na-nu-um šu-ul-mu-um\n- ublam pānīya (Wiktionary example): ub-lam pa-ni-ia\n- libbaka mimma lā imarraṣ (Wiktionary example): ŠA₃-ka mi-im-ma la-a i-ma-ar-ra-aṣ\n- šēpī imraṣ-ma iptašaḫ-ma šalmāku (Wiktionary example): še-pi₂ im-ra-aṣ-ma ip-ta-ša-aḫ-ma ša-al-ma-ku\n\n## Weapons\n- pānī ṣābim ṣeḫrim aṣbat (Wiktionary example): pa-ni ṣa-bi-im ṣe-eḫ-ri-im aṣ-bat\n- itti sīsê lā mīnam (Wiktionary example): it-ti ANŠE.KUR.RA.MEŠ la mi-nam\n- qaqqarum dannum (Wiktionary example): KI da-an-nu-um\n- Zabāba ašar tamḫārim kakkašu lišbir (Wiktionary example): d-za-ba₄-ba₄ a-šar tam₂-ḫa-ri-im GIŠ.TUKUL-šu li-iš-bi-ir\n\n## War and peace\n- qaqqar nakrim (Wiktionary example): KI na-ak-ri-im\n- mimmâ salīmam nippêš (Wiktionary example): mi-im-ma-a sa-li-ma-am ni-ip-pe₂-e-eš\n- ina ilī ezzāku (Wiktionary example): i-na DINGIR.MEŠ ez-za-ku\n- šattam-ma imât (Wiktionary example): MU-ma i-ma-at\n\n## The gods\n- Šamaš u Marduk aššumīya liballiṭūka (Wiktionary example): d-UTU u₃ d-AMAR.UTU aš-šu-mi-ia li-ba-al-li-ṭu₂-ka\n- šalāmka ana dāriātim Marduk liqbi (Wiktionary example): ša-la-am-ka a-na da-ri-a-tim d-AMAR.UTU li-iq-bi\n- bīt kiššat ilī (Wiktionary example): E₂ kiš-šat DINGIR.MEŠ\n- ilū bānûʾa (Wiktionary example): i-lu ba-nu-u₂-a\n\n## The laws of Hammurabi\n- šarrum mīšaram ana mātim iškun (Wiktionary example): LUGAL mi-ša-ra-am a-na ma-tim iš-ku-un\n- awīlum šū šarrāq iddâk (Code of Hammurabi, law 7): a-wi-lum šu-u₂ šar-ra-aq id-da-ak\n- šumma mārum abāšu imtaḫaṣ, rittašu inakkisū (Code of Hammurabi, law 195): šum-ma DUMU A.BA-šu im-ta-ḫa-aṣ KIŠIB₃.LA₂-šu i-na-ak-ki-su\n- īššu uḫappadū (Code of Hammurabi, law 196): i-in-šu u₂-ḫa-ap-pa-du\n\n## The body\n- šumma awīlum šinni awīlim meḫrīšu ittadi (Code of Hammurabi, law 200): šum-ma a-wi-lum ši-in-ni a-wi-lim me-eḫ-ri-šu it-ta-di\n- šinnašu inaddû (Code of Hammurabi, law 200): ši-in-na-šu i-na-ad-du-u₂\n- uzuššu inakkisū (Code of Hammurabi, law 205): u₂-zu-un-šu i-na-ak-ki-su\n- petâ-ma ul išemmâ uznāya (Wiktionary example): pe-ta-a-ma u₂-ul i-šem-ma-a uz-na-a-a\n\n## Every day\n- anāku kī libbīya eppuš (Wiktionary example): a-na-ku ki-i ŠA₃-bi-ia e-ep-pu-uš\n- libbī ipšaḫ (Wiktionary example): li-ib-bi ip-ša-aḫ\n- kīma lalîm ina mayyālīša išassi (Wiktionary example): ki-ma la-li-i-im i-na ma-a-a-li-ša i-ša-as-si₂\n- ana eqlim makārum lā teggi (Wiktionary example): a-na A.ŠA₃ ma-ka-rum la te-eg-gi\n\n## Wanting and having\n- ṣummâku râmka (Wiktionary example): ṣu-um-ma-a-ku ra-am-ka\n- šumma libbaka (Wiktionary example): šum-ma li-ib-ba-ka\n- mala libbīšu imaṣṣi (Wiktionary example): ma-la ŠA₃-bi-šu i-ma-aṣ-ṣi\n- ina ḫūd libbīšunu (Wiktionary example): i-na ḫu-ud ŠA₃-šu-nu\n\n## Coming and going\n- ulla alik, māru (Wiktionary example): ul-la a-li-ik DUMU\n- lū tattallakī (Wiktionary example): lu ta-at-ta-al-la-ki\n- ḫarrānum dannat (Wiktionary example): KASKAL da-na-at\n- ašar libbīšu illak (Wiktionary example): a-šar li-ib-bi-šu i-il-la-ak\n- kī ana ṣērīya lā tallakam (Wiktionary example): ki-i a-na ṣe₂-ri-ia la ta-al-la-ka-am\n\n## Clay letters\n- šalmāku, šulumka šupram (Wiktionary example): ša-al-ma-ku šu-lu-um-ka šu-up-ra-am\n- kīma ṭuppī anniam tammaru (Wiktionary example): ki-ma DUB-pi₂ an-ni-am ta-am-ma-ru\n- ana šulmīya tašpuram, šalmāku (Wiktionary example): a-na šu-ul-mi-ia ta-aš-pur-ra-am ša-al-ma-ku\n- mīnum šapārum annûm ša tašpurīm (Wiktionary example): mi-nu-um ša-pa-ru-um an-nu-um ša ta-aš-pu-ri-im\n\n## The tower and the flood\n- ša naqba īmuru (Epic of Gilgamesh): ša₂ nag-ba i-mu-ru\n- šittīnšu ilum-ma šullultašu amēlūtu (Epic of Gilgamesh): šit-tin-šu₂ DINGIR-ma šul-lul-ta-šu₂ a-me-lu-tu\n- kī šamê qaqqara lā ibbannûni (Assyrian commentary quoting the Enūma eliš): ki-i AN-e KI.TIM la ib-ba-nu-ni\n- šumam dāriam ša šarrūtīya lū aškun (Wiktionary example): šu-ma-am da-ri-a-am ša LUGAL-ti-ia lu aš-ku-un\n"}

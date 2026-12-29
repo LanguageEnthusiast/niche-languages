@@ -1,0 +1,504 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself, talk about your family and home, and say what you have and what the weather is like."],
+["Everyday life","Talk about days and clothes, say what you can or want to do and tell what you have done."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello","OH-lah","Also written hola."],
+["thank you/thanks","GRAH-kyahs"],
+["please","per fah-BOR","You can also say por favor."],
+["yes","see"],
+["no","noh"],
+["well/fine","byen"]],
+"p":[
+["Attention, please","ah-ten-KYON per fah-BOR"],
+["Yes, a little","see oon POH-koh"],
+["Yes, a little bit","see OO-nah MEE-kah"],
+["Enjoy your meal","keh ah-proh-FAY-teh"]],
+"g":["How to read it","Aragonese is a sister of Spanish and Catalan. X and ix are the sh in show: caixa, KY-shah. Ny is the ny in canyon, and ch is the ch in church. H is silent, and b and v sound the same. At the end of a word, the t of -nt and -rt is not heard: chent, chen. Capitals mark the stressed syllable."]},
+
+{"n":"Hello and goodbye",
+"w":[
+["good morning","bwen DEE-ah","In the singular."],
+["good night","BWEH-nah nwayt"],
+["goodbye","ah-DYOS"],
+["see you later","DEE-kah LWEH-goh","Dica is until."],
+["how","KOH-moh"],
+["and","ee"]],
+"p":[
+["Good morning to everyone","bwen DEE-ah ah toth"],
+["How are you?","keh tahl PLAHN-tahs"],
+["Have a good day","keh TYEN-gahs oon bwen DEE-ah"],
+["Have a good trip","bwen BYAH-cheh"]],
+"g":["Ch where Spanish has j","Viache is journey, voyage; chent, people; chugar, to play; chóvens, young people. If you know some Spanish: where you expect its throaty j, Aragonese usually has a ch."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","yoh"],
+["you","too","With no accent."],
+["he","el"],
+["she","EH-lyah"],
+["we","noo-SAH-tros"],
+["you (plural)/you all","boo-SAH-tros"]],
+"p":[
+["I have done it","leh FAY-toh yoh"],
+["Will you dance with me?","kyers by-LAHR kon yoh"],
+["If it does not rain, I may go with you","see noh PLEH-beh ee-GWAHL boy kon too"]],
+"g":["With I, with you","After with you use the plain pronoun: con yo, con tu. There is a single verb to be: soi, yes, ye; in the plural, somos, soz and son."]},
+
+{"n":"How you feel",
+"w":[
+["happy","feh-LEETH"],
+["glad/pleased","kon-TEN-toh"],
+["sad","TREES-teh"],
+["ill/sick","mah-LOW-toh","In some valleys, malato or maloto."],
+["married","kah-SOW","For a woman: casada."]],
+"p":[
+["Chorchi seems to be happy","CHOR-chee pah-RAYSH es-TAHR feh-LEETH"],
+["I do not feel at all well","noh meh TROH-boh BREN-kah byen"],
+["Get well soon","keh tah-mee-LYOH-res"],
+["I cannot go on, I am so tired","non PWEH-doh mahs deh kahn-SAH-dah"]],
+"g":["Brenca, garra, mica, gota","To say nothing or none, Aragonese uses tiny things: brenca, a blade of grass; mica, a crumb; gota, a drop. It is like English “not one bit”."]},
+
+{"n":"Name and language",
+"w":[
+["name","NOM-breh"],
+["language/tongue","LWEN-gah"],
+["Aragonese","ah-rah-goh-NES"],
+["friend","ah-MEE-goh"],
+["who","kee","In questions, quí."],
+["speak/to speak/talk","chah-RRAHR","In the west people say fablar."]],
+"p":[
+["What is your name?","KOH-moh teh KLAH-mahs"],
+["My name is Tom","meh KLAH-moh tom"],
+["Do you speak Aragonese?","CHAH-rrahs ah-rah-goh-NES"],
+["The Aragonese language is a good example","ah LWEN-gah ah-rah-goh-NEH-sah yeh oon bwen ay-SHEM-ploh"],
+["Who has done it?","kee lah FAY-toh"]],
+"g":["Clamar, plever, flama","Where Spanish starts with ll-, Aragonese keeps the Latin sound, and so do English borrowings: clamar, to call, claim; flama, flame; plorar, to cry, deplore; clau, key, as in clavicle."]},
+
+{"n":"The family",
+"w":[
+["father","py","You can also say padre."],
+["mother","my","You can also say madre."],
+["brother","cheer-MAHN","Also chermano."],
+["sister","cheer-MAH-nah","Also chermana."],
+["son","FEE-lyoh"],
+["daughter","FEE-lyah"]],
+"p":[
+["I have two daughters, a son and a dog","eh dos FEE-lyahs oon FEE-lyoh ee oon kahn"],
+["So your sister is getting married?","too cher-MAH-nah seh KAH-sah pwes"],
+["Do not worry, your mother will arrive very soon","noh ten FAH-yahs too my ah-rree-bah-RAH byen LWEH-goh"]],
+"g":["The f that survived","Spanish lost many an f at the start of words; Aragonese keeps them: fillo, son, as in filial; fer, to do; fambre, hunger, as in famine; formiga, ant, as in formic acid. Ll is the lli in million: muller, wife; uello, eye."]},
+
+{"n":"People",
+"w":[
+["man","OM-breh"],
+["woman/wife","moo-LYER"],
+["child/boy","NEE-noh"],
+["girl","meh-SAH-chah","A boy is a mesache."],
+["people","chen"],
+["grandfather","YAH-yoh","You can also say lolo."]],
+"p":[
+["The girls of Zaragoza","ahs meh-SAH-chahs deh thah-rah-GOH-thah"],
+["There are still some women in the square","en-KAH-rah KEH-dah KWAHL-kes moo-LYERS en ah PLAH-thah"],
+["Some men, some women","KWAHL-kes OM-bres KWAHL-kes moo-LYERS"],
+["There are a lot of people","ee eye MWEE-tah chen"]],
+"g":["O, lo, el: three articles","The article changes from valley to valley, and all the forms are correct: o and a; lo and la; el and la. In the plural, os and as; los and las; es. You will see all three in these lessons, because the sentences come from different places: a plaza, la nueit, el caixón."]},
+
+{"n":"Eating",
+"w":[
+["bread","pahn"],
+["cheese","KEH-soh","You can also say formache."],
+["meat","KAHR-neh"],
+["fish","paysh"],
+["egg","WEH-boh","Also güevo."],
+["soup","SOH-pah"]],
+"p":[
+["To cut bread","tah-LYAHR pahn"],
+["Eat something before you leave","KOH-meh-teh KWAHL-keh KOH-sah AHN-tes deh mahr-CHAHR"],
+["There are hundreds of varieties of cheese","bee ah ken-teh-NAHRS deh bah-ryeh-DAHTH deh KEH-soh"],
+["Animals that eat only meat are called carnivores","os ah-nee-MAHLS keh noh-MAHS MEEN-chahn KAHR-neh seh DEE-ken kahr-nee-BOH-ros"]],
+"g":["Plurals in s and in z","The plural is made with -s: animal, animals; muller, mullers. Words ending in -t change that letter to -z: variedat, variedaz; nueit, nueiz; tot, toz."]},
+
+{"n":"Drinking",
+"w":[
+["water","OW-gwah"],
+["milk","layt"],
+["coffee","kah-FEH"],
+["wine","BEE-noh","You can also say vin."],
+["beer","ker-BEH-thah","Also biera."]],
+"p":[
+["A lot of water has fallen","ah pleh-BYOO MWEE-tah OW-gwah"],
+["There is not a drop of wine left in the porrón","noh KEH-dah GOH-tah BEE-noh en loh poh-RRON"],
+["Water? There was loads, everywhere","DOW-gwah nee EH-bah ah-RRYEN-dah per-TOT"]],
+"g":["The Latin ct","Leit is milk, as in lactose; nueit, night, as in nocturnal; feito, done, as in fact; ueito, eight, as in octopus. Where Latin had ct, Aragonese has it."]},
+
+{"n":"The house",
+"w":[
+["house/home","KAH-sah"],
+["door","PWER-tah"],
+["window","fee-NES-trah"],
+["bed","LAY-toh","You can also say cama."],
+["table","MEH-sah"],
+["chair","SYEH-lyah","Also cadiera."]],
+"p":[
+["Darling, I am home","kah-REE-nyoh yah soy en KAH-sah"],
+["Our house is near here","KAH-sah NWES-trah yeh ah-KEE KER-kah"],
+["The house you are asking about is that one","lah KAH-sah por keh preh-GOON-tahn yeh EE-shah"],
+["The keys must be in the drawer","lahs klows ahn des-TAHR ahl ky-SHON"]],
+"g":["This, that, that over there","Aragonese points in three steps: este or iste, this; ixe, that; aquel, that one over there. Ixe and ixa sound “EE-sheh” and “EE-shah”. The possessive usually comes after casa: casa nuestra, our house."]},
+
+{"n":"Animals",
+"w":[
+["dog","kahn"],
+["cat","GAH-toh"],
+["horse","kah-BAH-lyoh"],
+["cow","BAH-kah"],
+["bird","py-SHAH-roh","In the east, muixón."],
+["donkey","BOO-rroh"]],
+"p":[
+["I have two cats","TYEN-goh dos GAH-tos"],
+["The black cat","oh GAH-toh NEH-groh"],
+["That dog was his","ah-KEL kahn YEH-rah oh SOO-yoh"]],
+"g":["Ye and yera","Ye is is, and yera is was. O suyo is his; a suya, hers or his, of a feminine thing. The article also goes with a noun: o suyo can, “the his dog”, his dog."]},
+
+{"n":"What things are like",
+"w":[
+["big","grahn"],
+["small/little","chee-KOT"],
+["new","NWEH-boh"],
+["old","BYEH-lyoh"],
+["pretty/lovely","poh-LEE-toh","For a feminine noun: polida."],
+["good","bwen","Buena, for a feminine noun."]],
+"p":[
+["I know a good Italian restaurant","koh-NOYSH-koh oon bwen res-tow-RAHN ee-tah-LYAHN"],
+["He is very silly","yeh MWEE-toh FAH-toh"],
+["A lovely little breeze has got up","sah chee-ROW oon eye-RET mes BWEH-noh"],
+["Some are good, many are not","BEH-lyah yeh BWEH-nah MWEE-tahs noh en son"]],
+"g":["Un airet","To make something small or affectionate you add -et and -eta, like English -ette: aire, airet; un rato, a while, un ratet. It works with people too: mocet, lad; moceta, lass."]},
+
+{"n":"Colours",
+"w":[
+["white","BLAHN-koh"],
+["black","NEH-groh"],
+["red","ROH-yoh"],
+["blue","ah-THOOL"],
+["green","BER-deh"],
+["yellow","ah-mah-RYEH-lyoh"]],
+"p":[
+["Black and white, blue and red","BLAHN-koh ee NEH-groh ah-THOOL eh ROH-yoh"],
+["Its complementary colour is red","oh SOO-yoh kom-pleh-men-TAH-ryoh yeh oh ROH-yoh"],
+["Its complementary colour is blue","ah SOO-yah koh-LOR kom-pleh-men-TAH-ryah yeh lah-THOOL"],
+["The Sun is clearly yellowish","oh sol yeh klah-rah-MEN ah-mah-ree-LYEN-koh"]],
+"g":["A feminine colour","Color can be feminine here: a suya color. And the word for “and” is written y or e: blanco y negro, azul e royo."]},
+
+{"n":"Numbers 1 to 5",
+"w":[
+["one","OO-noh","Before a noun, un and una."],
+["two","dos"],
+["three","tres"],
+["four","KWAH-troh","Also cuatre."],
+["five","KEEN-koh"]],
+"p":[
+["He did it twice","el fah-YOH dos beh-GAH-dahs"],
+["He came two days ago","bah beh-NEER fah dos DEE-ahs"],
+["This afternoon I will give you three","ES-tah TAHR-deh ten dah-REH tres"],
+["Every month contains at least four weeks","KAH-dah mes ah-GROO-pah oon mee-NEE-moh deh KWAH-treh seh-MAH-nahs"]],
+"g":["A past made with “go”","Va venir means came. In much of Aragonese, voi, vas, va plus the infinitive, with nothing in between, talk about the past. For the future you add a: va a plever, it is going to rain. If you know Spanish, watch out for this one."]},
+
+{"n":"Numbers 6 to 10",
+"w":[
+["six","says"],
+["seven","syet","Also siete."],
+["eight","WAY-toh"],
+["nine","nwehw"],
+["ten","dyeth","In the east, deu."],
+["hour","OH-rah"]],
+"p":[
+["A clock has two or three hands","oon reh-LOCH tyen dos oo tres sah-YEH-tahs"],
+["Boy, do you know if it is time to finish yet?","NEE-noh SAH-bes see yah yeh lah OH-rah deh pleh-GAHR"],
+["Seven of them have come out this year","SYEH-teh en ah sah-LYOO es-TYAH-nyoh"]],
+"g":["The little word en","En, ne or 'n means “of it, of them”: siete en ha saliu, “seven of them have come out”. French has it too, and Spanish does not."]},
+
+{"n":"Places",
+"w":[
+["city","kyoo-DAHT"],
+["street","kah-RREH-rah","It is also road."],
+["school","es-KWEH-lah"],
+["shop","boh-TEE-gah"],
+["here","ah-KEE"],
+["where","ahn","In questions also aón, where to."]],
+"p":[
+["I do not want to go to school","noh KYEH-roh eer ah les-KWEH-lah"],
+["Where do you live?","ahn BEE-bes"],
+["Where are you from?","dahn yes"],
+["To the right is Francho's shop","EN-tah lah DREH-tah yeh lah boh-TEE-gah deh FRAHN-choh"]],
+"g":["Ta and enta","Ta and enta say which way you are heading: ta casa, homewards; enta la dreta, to the right. They join up with the article: t'o monte, to the mountain; t'a escuela, to school."]},
+
+{"n":"Nature",
+"w":[
+["mountain","mon-TAH-nyah"],
+["mountain lake","ee-BON","The ones in the Pyrenees: ibón d'Estanés, ibón de Plan."],
+["sea","mahr"],
+["river","REE-oh"],
+["tree","AHR-bol"],
+["flower","flor"]],
+"p":[
+["The river Ebro","oh REE-oh EH-broh"],
+["Trees are plants with wood","os AHR-bols son PLAHN-tahs kon FOOS-tah"],
+["Chaca, the Pearl of the Pyrenees, is a tourist capital","CHAH-kah lah PER-lah doh pee-ree-NEHW yeh OO-nah kah-pee-TAHL too-rees-TEE-kah"],
+["We were in Parzán","es-TYEH-mos en pahr-THAHN"]],
+"g":["D'o, d'a, n'o","Of and the article are joined with an apostrophe: d'o Pirineu, of the Pyrenees; d'a casa, of the house; d'os, d'as. With en, in, they are usually written apart: en a plaza."]},
+
+{"n":"What the weather is like",
+"w":[
+["sun","sol"],
+["rain","PLEH-byah"],
+["snow","nyehw"],
+["wind/air","EYE-reh"],
+["cold","FREE-oh","Also fredo."],
+["heat","kah-LOR"]],
+"p":[
+["It is very cold","fah MWEE-toh FREE-oh"],
+["They say it is going to rain, but it will not be cold","deeth keh bah ah pleh-BER PEH-roh keh noh fah-RAH FREE-oh"],
+["The night is cold","lah nwayt yeh FREH-dah"],
+["It was raining as hard as it could","pleh-BEH-bah mahs keh noh poh-DEH-bah"]],
+"g":["The b of the past","For “used to” or “was doing”, Aragonese keeps the b of Latin in every verb: pleveba, it was raining; podeba, could; teneba, had."]},
+
+{"n":"I am hungry",
+"w":[
+["hunger","FAHM-breh"],
+["thirst","set"],
+["fear","MYEH-doh"],
+["money","dee-NERS","In the plural."],
+["book","LEE-broh"]],
+"p":[
+["I have no book","noh TYEN-goh GAH-rrah LEE-broh"],
+["I do not have any","noh en TYEN-goh GAH-rrah"],
+["I have a lot of things to do","TYEN-goh MWEE-tahs KOH-sahs pah fer"],
+["I have no money at all","noh TYEN-goh BREN-kah PEH-rrahs"]],
+"g":["Garra","Garra is no or none, and it does not change: garra libro, no book; garra casa, no house. It is also leg: two words that happen to be spelt the same."]},
+
+{"n":"Yesterday, today, tomorrow",
+"w":[
+["today","weh"],
+["yesterday","ah-YER"],
+["tomorrow","mah-NYAH-nah"],
+["morning","my-TEEN"],
+["now","ah-GOH-rah"],
+["always","SYEM-preh"]],
+"p":[
+["I will have time to do the washing-up tomorrow","mah-NYAH-nah yah meh bah-gah-RAH deh freh-GAHR"],
+["One of these days I am leaving home","KWAHL-keh DEE-ah DES-tes men boy deh KAH-sah"],
+["I will think about it, and maybe tomorrow I will tell you","meh loh pen-sah-RAY ee tahl-MEN mah-NYAH-nah teh DEE-gah"]],
+"g":["Me'n voi","To leave is ir-se-ne, with the little word ne: me'n voi, I am off; te'n vas, you are off; se'n va, he is off. It is like French je m'en vais."]},
+
+{"n":"Sorry, I do not understand",
+"w":[
+["sorry/pardon","per-DON"],
+["understand/to understand","en-ten-DER"],
+["know/to know","sah-BER"],
+["little (not much)/not much","POH-koh"],
+["Spanish","kahs-teh-LYAH-noh"],
+["why","per keh","Also por qué."]],
+"p":[
+["I do not understand","noh en-TYEN-doh"],
+["Nobody knows","den-GOON noh loh SAH-beh"],
+["I do not know either","tahm-POH-koh noh loh seh"],
+["Please speak more slowly","por fah-BOR CHAH-rrah mahs LEN-toh"],
+["Why are you looking at me like that?","por keh teh meh MEE-rahs ah-SEE-nahs"]],
+"g":["Nobody doesn't know","With negative words, Aragonese repeats the no even when they come first: dengún no lo sabe, “nobody doesn't know it”; nunca no la he vista, “I haven't never seen her”. Here it is perfectly good grammar."]},
+
+{"n":"Shopping and asking for help",
+"w":[
+["how much","KWAHN-toh"],
+["buy/to buy","krom-PAHR"],
+["expensive/dear","KAH-roh"],
+["help","ah-DOO-yah","To shout for help: aduya!"],
+["doctor","meh-DEE-koh"],
+["hospital","es-pee-TAHL"]],
+"p":[
+["How much is it?","KWAHN-toh yeh"],
+["Can I use the telephone?","PWEH-doh fer ser-BEER el teh-LEH-fon"],
+["I am not a doctor","noh soy dok-TOR"],
+["Call the police","GREE-tah ah lah poh-lee-KEE-ah"],
+["Where is the toilet?","ahn yeh oh es-koo-SOW"]],
+"g":["Fer servir","To use is fer servir, “to make serve”. Fer is to do, to make: foi, I do; fas, you do; fa, he does. Medico is stressed on the second syllable, meh-DEE-koh: Aragonese likes the last but one."]},
+
+{"n":"Monday to Friday",
+"w":[
+["week","seh-MAH-nah"],
+["Monday","LOO-nes"],
+["Tuesday","MAHR-tes"],
+["Wednesday","MYER-kols","Also miercres."],
+["Thursday","CHWEH-bes"],
+["Friday","BYER-nes"]],
+"p":[
+["The days of the week","os DEE-ahs dah seh-MAH-nah"],
+["It is placed between Tuesday and Thursday","yeh see-TWAH-toh EN-treh oh MAHR-tes ee oh CHWEH-bes"],
+["If a month starts on a Thursday there will be a Tuesday the thirteenth","see oon mes pren-KEE-pyah en CHWEH-bes ah-BRAH MAHR-tes TREH-keh"]],
+"g":["Situau and situato","The participle changes from valley to valley: situau, cantau, in most places; situato, cantato, in Tella, Bielsa or Ansó. Both are correct: casau and casato mean married. Tuesday the 13th is the unlucky day in Spain."]},
+
+{"n":"Holidays and months",
+"w":[
+["Saturday","sah-BAH-doh"],
+["Sunday","doh-MEEN-goh","Also dominche."],
+["birthday","koom-pleh-AH-nyos"],
+["party/festival","FYES-tah"],
+["month","mes"],
+["year","AH-nyoh"]],
+"p":[
+["In April every drop is worth a thousand","en ah-BREEL KAH-dah GOH-tah BAH-leh meel"],
+["Happy Easter","BWEH-nahs PAHS-kwahs"],
+["The last day of the holidays","el thah-GER DEE-ah deh bah-kah-KYONS"],
+["Did you go to the fair?","bahs eer ah lah FEH-ryah"]],
+"g":["Vas ir","Here is the past with go again: vas ir is “you went”, not “you are going to go”. Zaguer is last."]},
+
+{"n":"Clothes",
+"w":[
+["clothes","ROH-pah"],
+["shirt","kah-MEE-sah"],
+["trousers","pahn-tah-LONS"],
+["jacket","chah-KEH-tah"],
+["shoes","thah-PAH-tos"]],
+"p":[
+["Put the things inside that box","FEE-kah lahs KOH-sahs DEEN-troh DEE-shah KY-shah"],
+["You have to put on your sunglasses","kahl meh-TER-seh lahs loo-NEH-tahs deh sol"],
+["When the sleeves are short you can call it a T-shirt","kwahn ahs MAHN-gahs son KOOR-tahs seh pwet dee-KEER kah-mee-SEH-tah"]],
+"g":["Cal","Cal is “you have to” or “it is necessary”: cal meter-se, you have to put on; no cal, no need. Pronouns that follow the verb are joined with a hyphen: meter-se, fer-lo."]},
+
+{"n":"Everyday verbs",
+"w":[
+["eat/to eat","meen-CHAHR"],
+["drink/to drink","beh-BER"],
+["sleep/to sleep","dor-MEER"],
+["work/to work","treh-bah-LYAHR"],
+["read/to read","leh-YER"],
+["write/to write","es-kree-BEER"]],
+"p":[
+["To sleep little and work a lot","dor-MEER POH-koh ee treh-bah-LYAHR MWEE-toh"],
+["I am leaving because I have to work","men boy PER-keh eh deh treh-bah-LYAHR"],
+["I have to write this","eh des-kree-BEER EES-toh"],
+["We would make him read the book","noo-SAH-tros lee fah-REE-ah-nos leh-YER oh LEE-broh"]],
+"g":["I have to","Duty is said with haber de, “to have of”: he de treballar, I have to work; has de, you have to; ha de, he has to. Before a vowel the e drops: he d'escribir."]},
+
+{"n":"Can, want, go",
+"w":[
+["can/be able","poh-DER"],
+["want/to want","keh-RER"],
+["have to/must","ah-BER deh"],
+["go/to go","eer"],
+["come/to come","beh-NEER"],
+["say/to say","dee-KEER"]],
+"p":[
+["I want what is mine","KYEH-roh loh MEE-oh"],
+["You can start now","yah poh-DETH koh-men-THAHR"],
+["Where are you going?","ah-ON bahs"],
+["He comes from his house, bit by bit, every day","byen DEN-deh KAH-sah SOO-yah CHEE-nah-CHAH-nah KAH-dah DEE-ah"],
+["I have to do this","eh deh fer EES-toh"]],
+"g":["Podez, minchaz, trobarez","With vusatros, you all, the verb ends in -z: podez, you can; minchaz, you eat; trobarez, you will find. China-chana is one of those rhyming pairs people love in Aragon: nice and slow, no hurry."]},
+
+{"n":"What has happened",
+"w":[
+["done/made","FAY-toh","Also feto."],
+["seen","BEES-toh"],
+["said","DEE-toh"],
+["eaten","meen-CHOW"],
+["gone","yoo"],
+["bought","krom-POW"]],
+"p":[
+["What have you done?","keh ahs FAY-toh"],
+["I have never seen her","NOON-kah noh lah eh BEES-tah"],
+["You have eaten it up","teh lahs meen-CHOW"],
+["We thank him for the favour he has done us","lee ah-grah-day-SHEM el fah-BOR keh nos ah FAY-toh"]],
+"g":["La he vista","The participle can agree with the thing you are talking about: la he vista, seen, feminine, because it is a she. Verbs in -ar make -au, minchau; the rest, -iu: entendiu, saliu, iu."]},
+
+{"n":"Finding the way",
+"w":[
+["right (side)/right","mahn DRAY-tah"],
+["left (side)/left","mahn KOO-chah","Also man zurda."],
+["far","LAY-shos","Also luent."],
+["near","KER-kah"],
+["station","es-tah-KYON"],
+["church","ee-LEH-syah"]],
+"p":[
+["As it was far away they brought it up to us there","KOH-moh YEH-rah LAY-shos nos el poo-YAH-bahn ah-LYEE"],
+["That village did not have many houses","EE-sheh loo-GAHR noh teh-NEH-bah MWEE-tahs KAH-sahs"],
+["He is not going anywhere","noh bah tah GAH-rrah KAH-boh"],
+["He saw him come out of the house","loh bee-YOH sah-LEER dah KAH-sah"]],
+"g":["Puyar and baixar","Puyar is to go up, and baixar, to go down. Lugar, place, is also village: in Aragon a lugar is a small village, as in the first line of Don Quixote."]},
+
+{"n":"At the table",
+"w":[
+["salt","sahl"],
+["sugar","THOO-kreh"],
+["oil","ah-KAY-teh"],
+["apple","mah-THAH-nah"],
+["potato","TROON-fah"],
+["knife","kwee-TYEH-lyoh"]],
+"p":[
+["There is no salt left at all","noh KEH-dah BREN-kah deh sahl"],
+["Do not use any oil","noh GAHS-tes BREN-kah dah-KAY-teh"],
+["He has no more apples than you","noh TYEH-neh mahs mah-THAH-nahs keh too"]],
+"g":["-iello, an old ending","Cuitiello is knife, a cousin of cutlery; amariello, yellow; siella, chair; martiello, hammer. Medieval Spanish had -iello too, and later shortened it; Aragonese kept it."]},
+
+{"n":"The body",
+"w":[
+["head","kah-BEH-thah","Also tozuelo."],
+["eye","WEH-lyoh"],
+["mouth","BOH-kah"],
+["hand","mahn"],
+["leg","GAH-rrah"],
+["foot","pyet","In the plural, piez."]],
+"p":[
+["My leg hurts","meh fah mahl lah GAH-rrah"],
+["It hurts so much","en fah TAHN-toh deh mahl"],
+["The girl is brushing her hair","lah moh-KEH-tah seh rahs-PAH-lyah es pels"]],
+"g":["Me fa mal","To hurt is fer mal, “to do harm”: me fa mal la garra, my leg hurts; me fa mal la cabeza, my head hurts."]},
+
+{"n":"The seasons and the sky",
+"w":[
+["spring","pree-mah-BEH-rah"],
+["summer","beh-RAH-noh"],
+["autumn","ah-GWEH-rroh"],
+["winter","ee-BYER-noh"],
+["moon","LOO-nah"],
+["star","es-TREH-lah"]],
+"p":[
+["The four seasons are spring, summer, autumn and winter","ahs KWAH-treh es-tah-KYONS son pree-mah-BEH-rah beh-RAH-noh ah-GWEH-rroh ee ee-BYER-noh"],
+["The sky is full of stars","el KYEH-loh yeh es-treh-LYOW"],
+["I study every night without rest","es-TOO-dyoh KAH-dah nwayt seen des-kahn-SAHR"]]}],
+
+"info":{
+"familia": [
+"Indo-European",
+"Italic",
+"Romance"
+],
+"hablantes": "About 25,000",
+"detalle": "A study by the University of Zaragoza and the Government of Aragon, published in 2025, speaks of 25,556 people. Those who have a real command of it may be between 12,000 and 24,000.",
+"historia": [
+"It grew out of the Latin spoken in the central Pyrenees, and in the Middle Ages it spread south with the kingdom of Aragon. Some of the Glosas Emilianenses, from the 11th century, are often counted among its earliest records.",
+"It was a language of government and culture: in the 14th century Juan Fernández de Heredia had great works of history translated and written in Aragonese. When the Trastámaras, a Castilian dynasty, came to the throne, Castilian Spanish gradually took its place.",
+"Today it holds out in the valleys of northern Huesca. A law of 2009 recognised it as one of Aragon's own languages, and its official spelling was approved in 2023."
+],
+"fuentes": [
+[
+"elDiario.es: el estudio de 2025",
+"https://www.eldiario.es/aragon/cultura/estudio-revela-aragones-sigue-vivo-zona-afea-limitado-apoyo-institucional_1_12361155.amp.html"
+],
+[
+"Academia Aragonesa de la Lengua",
+"https://www.academiaaragonesadelalengua.org"
+],
+[
+"Wikipedia: Aragonese language",
+"https://en.wikipedia.org/wiki/Aragonese_language"
+]
+]
+},
+
+"arte":"A page from a medieval Aragonese codex: a large illuminated O with a Mudéjar tower and the royal arms, and the greeting ola, hello",
+
+"creditos":"# Sources of the Aragonese course\n\nVariety: general Aragonese, in the official spelling of the Academia Aragonesa de la Lengua (2023). The sentences come from speakers and texts of different valleys, so forms such as o, lo and el, or -au and -ato, live side by side. The spelling has been adapted to the official one only where needed, or a long sentence shortened: in those cases the original is given.\n\nSentences, with the origin of each one:\n\n- [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/).\n- Usage examples from [Wiktionary](https://en.wiktionary.org/wiki/Category:Aragonese_lemmas) and the [Aragonese Wikipedia](https://an.wikipedia.org), under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Many of the grammar ones quote studies of the speech of each valley.\n- Examples from the *Ortografía de l’aragonés* of the [Academia Aragonesa de la Lengua](https://www.academiaaragonesadelalengua.org), the official standard, published in the Official Gazette of Aragon.\n\nThe translations were written for the course. Each sentence keeps the licence of its source.\n\nWords: checked in Wiktionary, the Aragonese Wiktionary, the official *Ortografía* and usage in the Aragonese Wikipedia. The grammar, notes and approximate pronunciation were written for the course, following the rules of the *Ortografía*.\n\nThe Wikivoyage phrasebook has not been used: it mixes Spanish and Catalan and contains unreviewed generated text.\n\nFlag, cover and border: drawn for the app. The cover imitates a 13th-century illuminated codex; the border, the chequered moulding of Jaca cathedral.\n\n## Hello and thank you\n- Atención, per favor ([Wiktionary, *atención*](https://en.wiktionary.org/wiki/atención#Aragonese))\n- Sí, un poco ([Tatoeba 7830644](https://tatoeba.org/en/sentences/show/7830644), anonymous)\n- Sí, una mica ([Tatoeba 7830643](https://tatoeba.org/en/sentences/show/7830643), anonymous)\n- Qué aprofeite ([Tatoeba 7830624](https://tatoeba.org/en/sentences/show/7830624), anonymous)\n\n## Hello and goodbye\n- Buen día a toz ([Tatoeba 4648451](https://tatoeba.org/en/sentences/show/4648451), anonymous. Original: «Güen diya a totz.»)\n- Qué tal plantas? ([Tatoeba 7830590](https://tatoeba.org/en/sentences/show/7830590), anonymous)\n- Que tiengas un buen día ([Tatoeba 7830621](https://tatoeba.org/en/sentences/show/7830621), anonymous. Original: «Qué tiengas un buen diya.»)\n- Buen viache ([Tatoeba 7830627](https://tatoeba.org/en/sentences/show/7830627), anonymous)\n\n## I, you, he, she\n- L'he feito yo ([Wiktionary, *haber*](https://en.wiktionary.org/wiki/haber#Aragonese). Original: «L'he feto yo.»)\n- Quiers bailar con yo? ([Tatoeba 7830662](https://tatoeba.org/en/sentences/show/7830662), Eduzitos)\n- Si no pleve, igual voi con tu ([Aragonese Wikipedia, «Adverbios de dubda en aragonés»](https://an.wikipedia.org/wiki/Adverbios_de_dubda_en_aragonés))\n\n## How you feel\n- Chorchi pareix estar feliz ([Wiktionary, *pareixer*](https://en.wiktionary.org/wiki/pareixer#Aragonese))\n- No me trobo brenca bien (Academia Aragonesa de la Lengua, *Ortografía de l’aragonés*)\n- Que t'amillores ([Tatoeba 7830667](https://tatoeba.org/en/sentences/show/7830667), anonymous)\n- No'n puedo mas, de cansada ([Aragonese Wikipedia, «Verbos con particla en aragonés»](https://an.wikipedia.org/wiki/Verbos_con_particla_en_aragonés))\n\n## Name and language\n- Cómo te clamas? ([Tatoeba 4649744](https://tatoeba.org/en/sentences/show/4649744), anonymous)\n- Me clamo Tom ([Tatoeba 4648456](https://tatoeba.org/en/sentences/show/4648456), anonymous)\n- Charras aragonés? ([Tatoeba 7830638](https://tatoeba.org/en/sentences/show/7830638), anonymous)\n- A luenga aragonesa ye un buen eixemplo ([Wiktionary, *eixemplo*](https://en.wiktionary.org/wiki/eixemplo#Aragonese))\n- Quí l'ha feito? (Academia Aragonesa de la Lengua, *Ortografía de l’aragonés*)\n\n## The family\n- He dos fillas, un fillo y un can ([Wiktionary, *haber*](https://en.wiktionary.org/wiki/haber#Aragonese))\n- Tu chermana se casa pues? ([Aragonese Wikipedia, «Adchectivos posesivos atonos en aragonés»](https://an.wikipedia.org/wiki/Adchectivos_posesivos_atonos_en_aragonés))\n- No te'n fayas, tu mai arribará bien luego ([Wiktionary, *luego*](https://en.wiktionary.org/wiki/luego#Aragonese))\n\n## People\n- As mesachas de Zaragoza ([Wiktionary, *as*](https://en.wiktionary.org/wiki/as#Aragonese))\n- Encara queda cualques mullers en a plaza ([Aragonese Wikipedia, «Adchectivos indefinius en aragonés»](https://an.wikipedia.org/wiki/Adchectivos_indefinius_en_aragonés))\n- Cualques hombres, cualques mullers ([Aragonese Wikipedia, «Adchectivos indefinius en aragonés»](https://an.wikipedia.org/wiki/Adchectivos_indefinius_en_aragonés))\n- I hai muita chent ([Wiktionary, *muito*](https://en.wiktionary.org/wiki/muito#Aragonese). Original: «No m'agrada estar aquí. i hai muita chent.»)\n\n## Eating\n- Tallar pan ([Wiktionary, *tallar*](https://en.wiktionary.org/wiki/tallar#Aragonese))\n- Come-te cualque cosa antes de marchar ([Aragonese Wikipedia, «Adchectivos indefinius en aragonés»](https://an.wikipedia.org/wiki/Adchectivos_indefinius_en_aragonés))\n- Bi ha centenars de variedaz de queso ([Aragonese Wikipedia, «Queso»](https://an.wikipedia.org/wiki/Queso))\n- Os animals que nomás minchan carne se dicen carnivoros ([Aragonese Wikipedia, «Carne»](https://an.wikipedia.org/wiki/Carne))\n\n## Drinking\n- Ha pleviu muita augua ([Wiktionary, *muito*](https://en.wiktionary.org/wiki/muito#Aragonese))\n- No queda gota vino en lo porrón ([Aragonese Wikipedia, «Adchectivos indefinius en aragonés»](https://an.wikipedia.org/wiki/Adchectivos_indefinius_en_aragonés))\n- D'augua? N'i heba arrienda, pertot ([Wiktionary, *arrienda*](https://en.wiktionary.org/wiki/arrienda#Aragonese))\n\n## The house\n- Carinyo, ya soi en casa ([Wiktionary, *carinyo*](https://en.wiktionary.org/wiki/carinyo#Aragonese))\n- Casa nuestra ye aquí cerca ([Aragonese Wikipedia, «Adchectivos posesivos atonos en aragonés»](https://an.wikipedia.org/wiki/Adchectivos_posesivos_atonos_en_aragonés))\n- La casa por que preguntan ye ixa (Academia Aragonesa de la Lengua, *Ortografía de l’aragonés*)\n- Las claus han d'estar al caixón ([Wiktionary, *haber de*](https://en.wiktionary.org/wiki/haber_de#Aragonese))\n\n## Animals\n- Tiengo dos gatos ([Tatoeba 4648540](https://tatoeba.org/en/sentences/show/4648540), anonymous)\n- O gato negro ([Aragonese Wikipedia, «Concordancia gramatical en aragonés»](https://an.wikipedia.org/wiki/Concordancia_gramatical_en_aragonés))\n- Aquel can yera o suyo ([Aragonese Wikipedia, «Adchectivos posesivos tonicos en aragonés»](https://an.wikipedia.org/wiki/Adchectivos_posesivos_tonicos_en_aragonés))\n\n## What things are like\n- Conoixco un buen restaurant italián ([Wiktionary, *conoixer*](https://en.wiktionary.org/wiki/conoixer#Aragonese))\n- Ye muito fato ([Aragonese Wikipedia, «Adverbios de cantidat en aragonés»](https://an.wikipedia.org/wiki/Adverbios_de_cantidat_en_aragonés))\n- S'ha chirau un airet mes bueno (Academia Aragonesa de la Lengua, *Ortografía de l’aragonés*)\n- Bella ye buena, muitas no en son ([Wiktionary, *muito*](https://en.wiktionary.org/wiki/muito#Aragonese))\n\n## Colours\n- Blanco y negro, azul e royo (Academia Aragonesa de la Lengua, *Ortografía de l’aragonés*)\n- O suyo complementario ye o royo ([Aragonese Wikipedia, «Verde»](https://an.wikipedia.org/wiki/Verde))\n- A suya color complementaria ye l'azul ([Aragonese Wikipedia, «Amariello»](https://an.wikipedia.org/wiki/Amariello))\n- O Sol ye clarament amarillenco ([Aragonese Wikipedia, «Estrela»](https://an.wikipedia.org/wiki/Estrela))\n\n## Numbers 1 to 5\n- El fayó dos vegadas ([Wiktionary, *vegada*](https://en.wiktionary.org/wiki/vegada#Aragonese))\n- Va venir fa dos días ([Wiktionary, *venir*](https://en.wiktionary.org/wiki/venir#Aragonese))\n- Esta tarde te'n daré tres (Academia Aragonesa de la Lengua, *Ortografía de l’aragonés*)\n- Cada mes agrupa un minimo de cuatre semanas ([Aragonese Wikipedia, «Mes»](https://an.wikipedia.org/wiki/Mes))\n\n## Numbers 6 to 10\n- Un reloch tien dos u tres sayetas ([Aragonese Wikipedia, «Hora»](https://an.wikipedia.org/wiki/Hora). Original: «Un reloch tien 2 u 3 sayetas:»)\n- Nino, sabes si ya ye la hora de plegar? (Academia Aragonesa de la Lengua, *Ortografía de l’aragonés*)\n- Siete en ha saliu estianyo ([Aragonese Wikipedia, «Oracions impersonals en aragonés»](https://an.wikipedia.org/wiki/Oracions_impersonals_en_aragonés))\n\n## Places\n- No quiero ir a l'escuela ([Tatoeba 4649908](https://tatoeba.org/en/sentences/show/4649908), anonymous)\n- Án vives? ([Tatoeba 4649827](https://tatoeba.org/en/sentences/show/4649827), anonymous. Original: «Án bibes?»)\n- D'an yes? ([Tatoeba 7830599](https://tatoeba.org/en/sentences/show/7830599), anonymous)\n- Enta la dreta ye la botiga de Francho ([Wiktionary, *enta*](https://en.wiktionary.org/wiki/enta#Aragonese))\n\n## Nature\n- O río Ebro ([Wiktionary, *o*](https://en.wiktionary.org/wiki/o#Aragonese))\n- Os árbols son plantas con fusta ([Aragonese Wikipedia, «Árbol»](https://an.wikipedia.org/wiki/Árbol). Original: «En o sentito botanico, os árbols son plantas con fusta.»)\n- Chaca, la Perla d'o Pirineu, ye una capital turistica (Academia Aragonesa de la Lengua, *Ortografía de l’aragonés*)\n- Estiemos en Parzán ([Aragonese Wikipedia, «Verbo estar-ser»](https://an.wikipedia.org/wiki/Verbo_estar-ser))\n\n## What the weather is like\n- Fa muito frío (Academia Aragonesa de la Lengua, *Ortografía de l’aragonés*. Original: «No saldré a fer la gambadeta de hue: fa muito frío.»)\n- Diz que va a plever, pero que no fará frío (Academia Aragonesa de la Lengua, *Ortografía de l’aragonés*)\n- La nueit ye freda ([Wiktionary, *nueit*](https://en.wiktionary.org/wiki/nueit#Aragonese))\n- Pleveba mas que no podeba ([Aragonese Wikipedia, «Conchuncions comparativas en aragonés»](https://an.wikipedia.org/wiki/Conchuncions_comparativas_en_aragonés))\n\n## I am hungry\n- No tiengo garra libro ([Aragonese Wikipedia, «Adchectivos indefinius en aragonés»](https://an.wikipedia.org/wiki/Adchectivos_indefinius_en_aragonés))\n- No en tiengo garra ([Wiktionary, *garra*](https://en.wiktionary.org/wiki/garra#Aragonese))\n- Tiengo muitas cosas pa fer ([Wiktionary, *muito*](https://en.wiktionary.org/wiki/muito#Aragonese))\n- No tiengo brenca perras ([Aragonese Wikipedia, «Adchectivos indefinius en aragonés»](https://an.wikipedia.org/wiki/Adchectivos_indefinius_en_aragonés))\n\n## Yesterday, today, tomorrow\n- Manyana ya me vagará de fregar ([Aragonese Wikipedia, «Sintaxi d'oracions con infinitivo en aragonés»](https://an.wikipedia.org/wiki/Sintaxi_d'oracions_con_infinitivo_en_aragonés))\n- Cualque día d'estes me'n voi de casa ([Aragonese Wikipedia, «Adchectivos indefinius en aragonés»](https://an.wikipedia.org/wiki/Adchectivos_indefinius_en_aragonés). Original: «Cualque día d'éstes me'n voi de casa.»)\n- Me lo pensarei, y talment manyana te diga ([Aragonese Wikipedia, «Adverbios de dubda en aragonés»](https://an.wikipedia.org/wiki/Adverbios_de_dubda_en_aragonés))\n\n## Sorry, I do not understand\n- No entiendo ([Tatoeba 7830630](https://tatoeba.org/en/sentences/show/7830630), anonymous)\n- Dengún no lo sabe ([Aragonese Wikipedia, «Adverbios de negación en aragonés»](https://an.wikipedia.org/wiki/Adverbios_de_negación_en_aragonés))\n- Tampoco no lo sé ([Aragonese Wikipedia, «Adverbios de negación en aragonés»](https://an.wikipedia.org/wiki/Adverbios_de_negación_en_aragonés))\n- Por favor, charra mas lento ([Tatoeba 7830632](https://tatoeba.org/en/sentences/show/7830632), anonymous)\n- Por qué te me miras asinas? (Academia Aragonesa de la Lengua, *Ortografía de l’aragonés*)\n\n## Shopping and asking for help\n- Cuánto ye? ([Tatoeba 7830650](https://tatoeba.org/en/sentences/show/7830650), anonymous. Original: «Quanto ye?»)\n- Puedo fer servir el telefon? ([Wiktionary, *fer servir*](https://en.wiktionary.org/wiki/fer_servir#Aragonese))\n- No soi doctor ([Tatoeba 4649920](https://tatoeba.org/en/sentences/show/4649920), anonymous)\n- Grita a la policía ([Tatoeba 7830673](https://tatoeba.org/en/sentences/show/7830673), anonymous)\n- An ye o escusau? ([Tatoeba 7830659](https://tatoeba.org/en/sentences/show/7830659), anonymous)\n\n## Monday to Friday\n- Os días d'a semana ([Aragonese Wikipedia, «Numero gramatical en aragonés»](https://an.wikipedia.org/wiki/Numero_gramatical_en_aragonés). Original: «Os días d'a semana: o miércols, os miércols.»)\n- Ye situato entre o martes y o chueves ([Aragonese Wikipedia, «Miercres»](https://an.wikipedia.org/wiki/Miercres))\n- Si un mes prencipia en chueves habrá martes trece ([Aragonese Wikipedia, «Chueves»](https://an.wikipedia.org/wiki/Chueves). Original: «Si un mes prencipia en chueves habrá martes 13.»)\n\n## Holidays and months\n- En abril cada gota vale mil ([Aragonese Wikipedia, «Articlo definiu en aragonés»](https://an.wikipedia.org/wiki/Articlo_definiu_en_aragonés))\n- Buenas pascuas ([Tatoeba 7830679](https://tatoeba.org/en/sentences/show/7830679), anonymous. Original: «Buenas pasquas!»)\n- El zaguer día de vacacions ([Wiktionary, *zaguer*](https://en.wiktionary.org/wiki/zaguer#Aragonese))\n- Vas ir a la feria? ([Wiktionary, *ó*](https://en.wiktionary.org/wiki/ó#Aragonese))\n\n## Clothes\n- Fica las cosas dintro d'ixa caixa ([Wiktionary, *ficar*](https://en.wiktionary.org/wiki/ficar#Aragonese))\n- Cal meter-se las lunetas de sol ([Wiktionary, *meter*](https://en.wiktionary.org/wiki/meter#Aragonese). Original: «Cal meter-se las lunetas de sol ta protecher-se es uellos.»)\n- Cuan as mangas son curtas se puet dicir camiseta ([Aragonese Wikipedia, «Camisa»](https://an.wikipedia.org/wiki/Camisa))\n\n## Everyday verbs\n- Dormir poco y treballar muito (Academia Aragonesa de la Lengua, *Ortografía de l’aragonés*. Original: «Dormir poco y treballar muito: ixa ye la mía vida.»)\n- Me'n voi perque he de treballar (Academia Aragonesa de la Lengua, *Ortografía de l’aragonés*)\n- He d'escribir isto ([Tatoeba 13363050](https://tatoeba.org/en/sentences/show/13363050), ninefi)\n- Nusatros li faríanos leyer o libro ([Aragonese Wikipedia, «Sintaxi d'oracions con infinitivo en aragonés»](https://an.wikipedia.org/wiki/Sintaxi_d'oracions_con_infinitivo_en_aragonés))\n\n## Can, want, go\n- Quiero lo mío ([Aragonese Wikipedia, «Adchectivos posesivos tonicos en aragonés»](https://an.wikipedia.org/wiki/Adchectivos_posesivos_tonicos_en_aragonés))\n- Ya podez comenzar ([Wiktionary, *comenzar*](https://en.wiktionary.org/wiki/comenzar#Aragonese))\n- Aón vas? ([Tatoeba 4649812](https://tatoeba.org/en/sentences/show/4649812), anonymous)\n- Vien dende casa suya china-chana cada día ([Wiktionary, *dende*](https://en.wiktionary.org/wiki/dende#Aragonese))\n- He de fer isto ([Tatoeba 13362950](https://tatoeba.org/en/sentences/show/13362950), ninefi)\n\n## What has happened\n- Qué has feito? (Academia Aragonesa de la Lengua, *Ortografía de l’aragonés*. Original: «Qué has feito?!»)\n- Nunca no la he vista ([Aragonese Wikipedia, «Adverbios de negación en aragonés»](https://an.wikipedia.org/wiki/Adverbios_de_negación_en_aragonés))\n- Te l'has minchau (Academia Aragonesa de la Lengua, *Ortografía de l’aragonés*)\n- Li agradeixem el favor que nos ha feito ([Wiktionary, *agradeixer*](https://en.wiktionary.org/wiki/agradeixer#Aragonese). Original: «Li agradeixem el favor que nos ha feto»)\n\n## Finding the way\n- Como yera leixos nos el puyaban allí ([Aragonese Wikipedia, «Oracions causals en aragonés»](https://an.wikipedia.org/wiki/Oracions_causals_en_aragonés))\n- Ixe lugar no teneba muitas casas ([Aragonese Wikipedia, «Adchectivos indefinius en aragonés»](https://an.wikipedia.org/wiki/Adchectivos_indefinius_en_aragonés))\n- No va ta garra cabo ([Aragonese Wikipedia, «Adchectivos indefinius en aragonés»](https://an.wikipedia.org/wiki/Adchectivos_indefinius_en_aragonés))\n- Lo viyó salir d'a casa ([Aragonese Wikipedia, «Sintaxi d'oracions con infinitivo en aragonés»](https://an.wikipedia.org/wiki/Sintaxi_d'oracions_con_infinitivo_en_aragonés))\n\n## At the table\n- No queda brenca de sal ([Wiktionary, *brenca*](https://en.wiktionary.org/wiki/brenca#Aragonese))\n- No gastes brenca d'aceite ([Wiktionary, *brenca*](https://en.wiktionary.org/wiki/brenca#Aragonese))\n- No tiene mas mazanas que tu ([Aragonese Wikipedia, «Oracions comparativas en aragonés»](https://an.wikipedia.org/wiki/Oracions_comparativas_en_aragonés))\n\n## The body\n- Me fa mal la garra ([Wiktionary, *garra*](https://en.wiktionary.org/wiki/garra#Aragonese))\n- En fa tanto de mal ([Tatoeba 7809618](https://tatoeba.org/en/sentences/show/7809618), anonymous)\n- La moceta se raspalla es pels ([Wiktionary, *raspallar*](https://en.wiktionary.org/wiki/raspallar#Aragonese))\n\n## The seasons and the sky\n- As cuatre estacions son primavera, verano, agüerro y hibierno ([Aragonese Wikipedia, «Anyo»](https://an.wikipedia.org/wiki/Anyo))\n- El cielo ye estrellau ([Aragonese Wikipedia, «Verbo estar-ser»](https://an.wikipedia.org/wiki/Verbo_estar-ser))\n- Estudio cada nueit sin descansar ([Wiktionary, *pa*](https://en.wiktionary.org/wiki/pa#Aragonese). Original: «Estudio cada nueit sin descansar pa conseguir un treballo decent.»)\n"}

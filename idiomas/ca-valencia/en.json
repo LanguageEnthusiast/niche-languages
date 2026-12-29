@@ -1,0 +1,542 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself, talk about your family and home, and say what you have and what the weather is like."],
+["Everyday life","Arrange a day, buy clothes, say what you can or want to do and tell what you have done."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello","OH-lah"],
+["thank you/thanks","GRAH-syes"],
+["please","per fah-VOR"],
+["yes","see"],
+["no/not","noh"],
+["well/fine","beh"]],
+"p":[
+["Thank you very much","MOL-tes GRAH-syes"],
+["No, thank you","noh GRAH-syes"],
+["Thank you for everything","GRAH-syes per tot"],
+["Yes, I can","see pook"]],
+"g":["How to read the guide","Under each word you can see how it sounds, with the stressed syllable in capitals. È and ò are open vowels, as in bet and lot. J and tj are the j in John; x and ix, the sh in show; s between vowels buzzes like z. V is said as in English in much of the Valencian lands. Vowels are never swallowed: say each one clearly."]},
+
+{"n":"Hello and goodbye",
+"w":[
+["good morning","bawn DEE-ah","In the singular."],
+["good afternoon","BAW-nah ves-PRAH-dah","The vesprada is the afternoon."],
+["good night","BAW-nah neet"],
+["goodbye","ah-DEHW"],
+["how/like","kom"],
+["and","ee"]],
+"p":[
+["Good morning, what would you like?","bawn DEE-ah keh vawl"],
+["How are you?","kom es-TAHS"],
+["Good night to everyone","BAW-nah neet ah toh-TAWM"],
+["See you tomorrow","feens deh-MAH"]],
+"g":["A little i","“And” is just the letter i. Ny is the ny in canyon, and ç sounds like s, as in façade: plaça, PLAH-sah."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","yoh"],
+["you","too","With no accent."],
+["he","ely"],
+["she","EH-lyah"],
+["we","noh-ZAHL-tres"],
+["you (plural)/you all","voh-ZAHL-tres"]],
+"p":[
+["Who are you?","kee ets too"],
+["You speak","too PAHR-les"],
+["She speaks a lot","EH-lyah PAHR-lah molt"],
+["We eat rice","noh-ZAHL-tres men-JEM ah-RRAWS"]],
+"g":["Soc, eres, és","To be, for what you are, is: soc, I am; ets or eres, you are; és, is; som, we are; sou, you all are; són, they are. In the street you will hear eres more; ets is the other correct form. For how you are there is another verb, estar: estic, estàs, està."]},
+
+{"n":"How you feel",
+"w":[
+["happy/pleased","kon-TENT","For a woman: contenta."],
+["sad","treest"],
+["tired","kahn-SAHT","For a woman: cansada."],
+["ill/sick","mah-LAHLT","For a woman: malalta."],
+["married","kah-ZAHT","For a woman: casada."]],
+"p":[
+["Is he happy?","es-TAH kon-TENT"],
+["I am very tired today","wee es-TEEK ben kahn-SAH-dah"],
+["Are you tired?","es-TAHS kahn-SAHT"],
+["She looks sad","SEM-blah TREES-tah"],
+["He was ill last week","ely es-TAH-vah mah-LAHLT lah seh-MAH-nah pah-SAH-dah"]],
+"g":["-at and -ada","English -ed is often -at here: cansat, tired; casat, married; parlat, talked. In the feminine a d comes back: cansada, casada. A final d is always said t: verd, green, sounds like vert."]},
+
+{"n":"Name and language",
+"w":[
+["name","nawm"],
+["language/tongue","LYEN-gwah"],
+["Valencian","vah-len-SYAH","For a woman: valenciana."],
+["friend","ah-MEEK","A female friend is amiga."],
+["who/whom","kee"],
+["speak/to speak","pahr-LAHR"]],
+"p":[
+["My name is Sally","em deek SAH-lyee"],
+["In Valencia people speak Valencian and Spanish","en vah-LEHN-syah es PAHR-lah vah-len-SYAH ee es-pah-NYAWL"],
+["Who are you talking to?","ahm kee PAHR-les"],
+["Which language are you learning?","KEE-nah LYEN-gwah es-TAHS ah-preh-NENT"],
+["We are good friends","som bawns ah-MEEKS"]],
+"g":["Em dic","“My name is” is em dic, “I call myself”. With other people: et dius, your name is; es diu, his name is. I speak is parle: in Valencian the I form of these verbs ends in -e."]},
+
+{"n":"The family",
+"w":[
+["father","PAH-reh"],
+["mother","MAH-reh"],
+["brother","jer-MAH"],
+["sister","jer-MAH-nah"],
+["son","feely"],
+["daughter","FEE-lyah"]],
+"p":[
+["Does your mother know?","oo sahp lah TEH-wah MAH-reh"],
+["My brother lives in Boston","el mehw jer-MAH vyoo ah BOS-ton"],
+["Your father is tall","ton PAH-reh es ahlt"],
+["How many children do you have?","kwahns feelys tens"],
+["We have two daughters","teh-NEEM DOO-es FEE-lyes"]],
+"g":["La meua, la teua, la seua","My, your and his come with “the”: el meu germà, “the my brother”; la teua mare, “the your mother”. The forms meua, teua and seua are the Valencian ones. With the family there is a shorter kind: ton pare, your father; ma mare, my mother."]},
+
+{"n":"People",
+"w":[
+["man","AW-meh"],
+["woman","DAW-nah"],
+["boy/child","chee-KET"],
+["girl","chee-KEH-tah"],
+["people","jent"],
+["grandfather","YAH-yoh","Grandmother is iaia. Also avi and àvia."]],
+"p":[
+["That boy cannot see without glasses","AY-sheh chee-KET noh see vehw SEN-seh oo-LYEH-res"],
+["I know this girl","koh-NEK ES-tah chee-KEH-tah"],
+["The people are talking","lah jent es-TAH pahr-LAHNT"],
+["The young man is a doctor","LAW-meh JOH-veh es MEH-jeh"]],
+"g":["This, that, that over there","There are three distances: este, this, near me; eixe, that, near you; aquell, that one over there. For feminine words: esta, eixa, aquella. And for “this” and “that” on their own, açò and això."]},
+
+{"n":"Eating",
+"w":[
+["bread","pah"],
+["cheese","for-MAH-jeh"],
+["meat","kahrn"],
+["fish","paysh"],
+["egg","oh","Eggs: ous."],
+["rice","ah-RRAWS"]],
+"p":[
+["A little bread and butter","oon pawk deh pah ee mahn-TEH-gah"],
+["My grandmother's paella is delicious","lah pah-EH-lyah deh lah MEH-wah AH-vyah es-TAH boh-NEE-see-mah"],
+["I ate the cheese","em vahch men-JAHR el for-MAH-jeh"],
+["Hens lay eggs","les gah-LYEE-nes fahn ohs"],
+["Cats prefer fish to meat","els gahts preh-feh-RAY-shen el paysh ah lah kahrn"]],
+"g":["A past made with “go”","Vaig, I go, plus an infinitive talks about the past, not the future: em vaig menjar el formatge, I ate the cheese. It works with everyone: vaig, vas, va, vam, vau, van. It is the most usual way of telling what happened."]},
+
+{"n":"Drinking",
+"w":[
+["water","EYE-gwah"],
+["milk","lyet"],
+["coffee","kah-FEH"],
+["wine","vee"],
+["beer","ser-VEH-zah"],
+["tiger nut milk","or-CHAH-tah","A cold sweet drink made from tiger nuts, xufes. You have it with fartons."]],
+"p":[
+["I drink water because I am thirsty","bek EYE-gwah per-KEH teenk seht"],
+["Do you want a beer?","vawls OO-nah ser-VEH-zah"],
+["We do not drink milk","noh beh-VEM lyet"],
+["The truth is in the wine","lah veh-ree-TAHT es-TAH en el vee"],
+["I have never liked dipping fartons in tiger nut milk","noh mah ah-grah-DAHT my soo-KAHR fahr-TONS en lor-CHAH-tah"]],
+"g":["The x of xiquet and orxata","At the start of a word, and after a consonant, x is the ch in church: xiquet, chee-KET; orxata, or-CHAH-tah. After an i, though, it is sh: peix, eixe, caixa. Fartons are long, soft glazed buns."]},
+
+{"n":"The house",
+"w":[
+["house/home","KAH-zah"],
+["door","PAWR-tah"],
+["window","fee-NES-trah"],
+["bed","lyeet"],
+["table","TOW-lah"],
+["chair","kah-DEE-rah"]],
+"p":[
+["I am at home","es-TEEK ah KAH-zah"],
+["Can I open the door?","pook oh-BREER lah PAWR-tah"],
+["The cat sleeps under the table","el gaht dawrm SOH-tah lah TOW-lah"],
+["We need three more chairs","neh-seh-see-TEM tres kah-DEE-res mes"],
+["There is a flower on the table","ee ah OO-nah flawr SOH-breh lah TOW-lah"]],
+"g":["Hi ha","There is and there are are both hi ha, and the h's are silent: ee ah. It does for one and for many: hi ha una flor, hi ha tres cadires."]},
+
+{"n":"Animals",
+"w":[
+["dog","gos"],
+["cat","gaht"],
+["horse","kah-VAHLY"],
+["cow","VAH-kah"],
+["bird","oh-SELY","In the street people mostly say pardal."],
+["donkey","BOO-rroh"]],
+"p":[
+["He has a dog and six cats","teh oon gos ee sees gahts"],
+["This is a horse","ES-teh es oon kah-VAHLY"],
+["The birds sing","els oh-SELYS KAHN-ten"],
+["The dog frightened the children","el gos vah es-pahn-TAHR els chee-KETS"],
+["My dog always comes with me","el mehw gos veh SEM-preh ahm mee"]],
+"g":["The s that buzzes","Between two vowels, s buzzes, as in English rose: casa, KAH-zah. For a plain s people write ss: passar, to pass."]},
+
+{"n":"What things are like",
+"w":[
+["big/older","grahn"],
+["small/little","meh-NOOT","Also petit."],
+["young","JOH-veh"],
+["old","vely"],
+["pretty","boh-NEEK"],
+["bad","roh-EEN"]],
+"p":[
+["What a big dog!","keen gos mes grahn"],
+["He is an old man","es oon AW-meh vely"],
+["She likes the prettiest flower","lee ah-GRAH-dah lah flawr mes boh-NEE-kah"],
+["Do you have an older brother?","tens oon jer-MAH grahn"],
+["Yesterday I started a new book","ah-EER vahch koh-men-SAHR oon LYEE-breh noh"]],
+"g":["Quin, quina","What or which, before a noun, is quin or quina: quin gos més gran!, what a big dog!; quina hora és?, what time is it? An older brother or sister is gran, big, and a younger one, menut or menuda, small."]},
+
+{"n":"Colours",
+"w":[
+["white","blahnk","For feminine words, blanca."],
+["black","NEH-greh"],
+["red","rawch","For feminine words, roja."],
+["blue","blow","For feminine words, blava."],
+["green","vehrt"],
+["yellow","grawk","For feminine words, groga."]],
+"p":[
+["The sun is yellow","el sawl es grawk"],
+["His book is red","el sehw LYEE-breh es rawch"],
+["I also have a black dog","tahm-BEH teenk oon gos NEH-greh"],
+["Hope is green","les-peh-RAHN-sah es VEHR-dah"],
+["Do you have a white dress?","tens oon ves-TEET blahnk"]],
+"g":["The ig of roig","At the end of a word, -ig is the ch in much: roig, rotch; maig, May, match. It is one of the oddest spellings in the language."]},
+
+{"n":"Numbers 1 to 5",
+"w":[
+["one/a","oon","When counting with no noun, u."],
+["two","dos","With feminine words, dues or dos."],
+["three","tres"],
+["four","KWAH-treh"],
+["five","seenk"]],
+"p":[
+["You have two flowers","tens DOO-es flawrs"],
+["He has three daughters","ely teh tres FEE-lyes"],
+["He speaks five languages","ely PAHR-lah seenk LYEN-ges"],
+["In Japan there are four seasons every year","ahl jah-POH ee ah KWAH-treh es-tah-SYONS KAH-dah ahn"]],
+"g":["Qu","Qua is kwah: quatre, four; quant, how much. But que and qui are keh and kee. To make the u heard before e or i, it wears two dots: qüestió, question."]},
+
+{"n":"Numbers 6 to 10",
+"w":[
+["six","sees"],
+["seven","seht","It is also thirst: tinc set, I am thirsty."],
+["eight","weet","In other areas, vuit."],
+["nine","noh","It also means new."],
+["ten","dehw"],
+["hour","AW-rah"]],
+"p":[
+["What time is it?","KEE-nah AW-rah es"],
+["It will soon be six","ah-VYAHT seh-RAHN les sees"],
+["Call me tomorrow at nine","TROO-kahm deh-MAH ah les noh"],
+["There were ten eggs in all","ee ah-VEE-ah dehw ohs en toh-TAHL"],
+["Eight and eight make sixteen, and sixteen, thirty-two","weet ee weet fahn SEH-dzeh ee SEH-dzeh TREN-tah-dos"]],
+"g":["The time","You ask quina hora és? and answer with són les, “they are the”: són les nou, it is nine. With one o'clock, és la una. The h is never heard: huit, weet; hora, O-rah."]},
+
+{"n":"Places",
+"w":[
+["city","syoo-TAHT"],
+["street","kah-RRER","It is masculine: el carrer."],
+["school","es-KAW-lah"],
+["shop","TEN-dah"],
+["here","ah-SEE"],
+["where","on"]],
+"p":[
+["Where is the toilet?","on es el ser-VEE-see"],
+["Here is your bag","ah-SEE tens lah TEH-wah BOH-sah"],
+["I am glad you are here","mah-LEH-grah keh es-TEE-ges ah-SEE"],
+["I hate that school","oh-DEE-eh AY-shah es-KAW-lah"],
+["A river divides the city","oon ryoo dee-vee-DAYSH lah syoo-TAHT"]],
+"g":["Ací, ahí, allí","Three distances again: ací, here; ahí, there, near you; allí or allà, over there. And look at odie, I hate: the I form in -e is very Valencian. Parle, I speak; cante, I sing."]},
+
+{"n":"Nature",
+"w":[
+["mountain","moon-TAH-nyah"],
+["sea","mahr","In Valencian it is usually feminine: la mar."],
+["river","ryoo"],
+["tree","AHR-breh"],
+["flower","flawr"],
+["field/countryside","kahmp"]],
+"p":[
+["I live near the sea","veesk ah prawp deh lah mahr"],
+["We live in the mountains","vee-VEEM ah les moon-TAH-nyes"],
+["She was sitting under a tree","EH-lyah SEH-yah SOH-tah oon AHR-breh"],
+["Why is swimming in this river forbidden?","per keh es-TAH proy-BEET nah-DAHR en ES-teh ryoo"]],
+"g":["Ny and ll","Ny is the ny in canyon: muntanya, any, Espanya. Ll is close to the lli in million, with the tongue flat against the palate, and it can come at the end too: vall, fill, cavall."]},
+
+{"n":"What the weather is like",
+"w":[
+["sun","sawl"],
+["rain","PLOO-jah"],
+["snow","nehw"],
+["wind","vent"],
+["cold","fret"],
+["heat","kah-LOR","It is feminine: la calor."]],
+"p":[
+["It is cold","fah fret"],
+["How hot it is!","KEE-nah kah-LOR keh fah"],
+["It is raining cats and dogs","ploh ah bots ee bah-RRAHLS"],
+["Why is snow white?","per keh es BLAHN-kah lah nehw"],
+["The weather is not as good today as yesterday","wee noh fah tahn bawn oh-RAH-jeh kom ah-EER"]],
+"g":["Oratge","The weather is l'oratge, a very Valencian word: fa bon oratge, the weather is fine. Raining cats and dogs is ploure a bots i barrals: raining wineskins and barrels."]},
+
+{"n":"I am hungry",
+"w":[
+["hunger","fahm"],
+["fear","pawr"],
+["money","dee-NERS","In the plural."],
+["book","LYEE-breh"],
+["key","klow"]],
+"p":[
+["I am always hungry","SEM-preh teenk fahm"],
+["I am still thirsty","en-KAH-rah teenk seht"],
+["I am afraid of going alone","teenk pawr dah-NAHR tot sawl"],
+["How much money do you have?","kwahns dee-NERS tens"],
+["Give me the car keys","DAW-nahm les klows del KOH-cheh"]],
+"g":["Tinc, tens, té","To have is: tinc, I have; tens, you have; té, he has; tenim, we have; teniu, you all have; tenen, they have. Hunger, thirst and fear are things you have, not things you are."]},
+
+{"n":"Yesterday, today, tomorrow",
+"w":[
+["today","wee","In other areas, avui."],
+["yesterday","ah-EER"],
+["tomorrow","deh-MAH"],
+["morning","mah-TEE"],
+["now","AH-rah"],
+["always","SEM-preh"]],
+"p":[
+["What did you do yesterday?","keh vahs fer ah-EER"],
+["Tomorrow is Sunday","deh-MAH es dyoo-MEN-jeh"],
+["I will start this afternoon","koh-men-sah-REH ES-tah ves-PRAH-dah"],
+["Are you hungry now?","AH-rah tens fahm"],
+["I saw him yesterday","el vahch VOH-reh ah-EER"]],
+"g":["Vore","To see is vore, the Valencian form; you will also see veure. The future is one word: començaré, I will start; vindré, I will come."]},
+
+{"n":"Sorry, I do not understand",
+"w":[
+["sorry/pardon","per-DOH"],
+["understand/to understand","en-TEN-dreh"],
+["know/to know","sah-BER"],
+["little (not much)/a little","pawk"],
+["Spanish/Castilian","kahs-teh-LYAH"],
+["why","per keh","Because is perquè, in one word."]],
+"p":[
+["I do not know","noh oo seh"],
+["I do not understand what you mean","noh en-TENK el keh vawls deer"],
+["Speak louder!","PAHR-lah mes ahlt"],
+["That boy is a little shy","ah-KELY chee-KET es oon pawk TEE-meet"],
+["Why so many words?","per keh TAHN-tes pah-ROW-les"]],
+"g":["Ho","Ho is “it” when we mean an idea rather than an object: no ho sé, I don't know it; ho entenc, I understand it. It sounds oo or o, depending on the place."]},
+
+{"n":"Shopping and asking for help",
+"w":[
+["how much","kwahnt"],
+["buy/to buy","kom-PRAHR"],
+["expensive/dear","kahr"],
+["help","ah-JOO-dah"],
+["doctor","MEH-jeh","A woman doctor is metgessa."],
+["hospital","os-pee-TAHL"]],
+"p":[
+["How much are the apples?","kwahnt KAWS-ten les POH-mes"],
+["Fish is expensive","el paysh es kahr"],
+["Can you help me, please?","pawts ah-joo-DAHR-meh per fah-VOR"],
+["Can I use the telephone?","pook em-PRAHR el teh-LEH-fon"],
+["We need help","ens kahl ah-JOO-dah"]],
+"g":["Cal","Cal is “it is needed”: ens cal ajuda, we need help; no cal, there is no need. A short word that solves a lot."]},
+
+{"n":"Monday to Friday",
+"w":[
+["week","seh-MAH-nah"],
+["Monday","dee-LYOONS"],
+["Tuesday","dee-MAHTS"],
+["Wednesday","dee-MEH-kres"],
+["Thursday","dee-JOHS"],
+["Friday","dee-VEHN-dres"]],
+"p":[
+["It is Wednesday","som ah dee-MEH-kres"],
+["Call me on Monday","TROO-kahm dee-LYOONS"],
+["Monday is a hard day","el dee-LYOONS es oon DEE-ah door"],
+["It snowed from Monday to Friday","vah neh-VAHR deh dee-LYOONS ah dee-VEHN-dres"]],
+"g":["Di-, the day","Every day starts with di-, day: dilluns is the Moon's day, like Monday; dimarts, Mars's; dimecres, Mercury's. Saturday is dissabte, and Sunday, diumenge."]},
+
+{"n":"Holidays and birthdays",
+"w":[
+["Saturday","dee-SAHP-teh"],
+["Sunday","dyoo-MEN-jeh"],
+["birthday","ah-nee-ver-SAH-ree"],
+["party","FES-tah"],
+["falla monument","FAH-lyah","The monument burnt on Saint Joseph's Day, 19 March. The festival is les Falles."],
+["year","ahn"]],
+"p":[
+["Happy birthday, dear friend","feh-LEES ah-nee-ver-SAH-ree es-tee-MAHT ah-MEEK"],
+["We have a party tomorrow night","teh-NEEM OO-nah FES-tah deh-MAH ah lah neet"],
+["Every Sunday he plays golf","KAH-dah dyoo-MEN-jeh JOO-gah ah golf"],
+["She is getting married next year","es kah-zah-RAH lahn keh veh"]],
+"g":["The one that comes","L'any que ve, “the year that comes”, is next year, and la setmana que ve, next week. Ve is comes, and vénen or venen, they come."]},
+
+{"n":"Clothes",
+"w":[
+["shirt","kah-MEE-zah"],
+["trousers","pahn-tah-LONS"],
+["dress","ves-TEET"],
+["coat","ah-BREEK"],
+["hat","bah-RRET"],
+["shoe","sah-BAH-tah","Shoes: sabates."]],
+"p":[
+["He washes the trousers","ely REN-tah els pahn-tah-LONS"],
+["I took off my shoes","em vahch TROW-reh les sah-BAH-tes"],
+["I saw the boy with the red shoes","vahch VOH-reh ahl chee-KET deh sah-BAH-tes RAW-jes"],
+["Before you go out put on your coat or you will catch a cold","ah-BAHNS day-SHEER POH-zaht lah-BREEK oh et kons-tee-pah-RAHS"]],
+"g":["Eixir, traure, vore","Three very Valencian verbs: eixir, to go out, a cousin of exit; traure, to take out or off; vore, to see. In other areas people say sortir, treure and veure."]},
+
+{"n":"Everyday verbs",
+"w":[
+["eat/to eat","men-JAHR"],
+["drink/to drink","BEHW-reh"],
+["sleep/to sleep","dor-MEER"],
+["work/to work","treh-bah-LYAHR"],
+["read/to read","lyeh-JEER"],
+["write/to write","es-KRYOO-reh"]],
+"p":[
+["We have to drink more water","em deh BEHW-reh mes EYE-gwah"],
+["I have to go to sleep","eh dah-NAHR ah dor-MEER"],
+["I want to write a book","yoh vooly es-KRYOO-reh oon LYEE-breh"],
+["Read this at night","lyeech ah-SAW ah lah neet"],
+["He works in the laboratory","ely treh-BAH-lyah ahl lah-boh-rah-TAW-ree"]],
+"g":["I have to","Duty is said with haver de: he de, I have to; has de, you have to; hem de, we have to. You will often hear tindre que, but it is copied from Spanish."]},
+
+{"n":"Can, want, go",
+"w":[
+["can/be able","poh-DER"],
+["want/to want","voh-LER"],
+["have to/must","ah-VER deh"],
+["go/to go","ah-NAHR"],
+["come/to come","VEEN-dreh","Also venir."],
+["go out/to go out","ay-SHEER"]],
+"p":[
+["I want to go to Japan","vooly ah-NAHR ahl jah-POH"],
+["I have to do this","eh deh fer ah-SAW"],
+["Can I help you?","pook ah-joo-DAHR-teh"],
+["You do not have to come tomorrow","noh ahs deh veh-NEER deh-MAH"],
+["When you go out close the door, please","kwahn EES-kes TAHN-kah lah PAWR-tah per fah-VOR"]],
+"g":["Vull, puc, vaig","They are irregular: vull, vols, vol, I want, you want, he wants; puc, pots, pot, I can, you can, he can; vaig, vas, va, I go, you go, he goes. Vaig a casa is I am going home: with no infinitive after it, vaig is present."]},
+
+{"n":"What has happened",
+"w":[
+["done/made","fet"],
+["seen","veest"],
+["eaten","men-JAHT"],
+["gone","ah-NAHT"],
+["come (already)","veen-GOOT"],
+["bought","kom-PRAHT"]],
+"p":[
+["I have eaten enough","jah eh men-JAHT proh"],
+["I have seen it a million times","leh veest oon mee-LYOH deh veh-GAH-des"],
+["He has gone very far","ah ah-NAHT molt lyoon"],
+["Have you had breakfast today?","ahs des-deh-joo-NAHT wee"]],
+"g":["He menjat and vaig menjar","For today, use haver, to have: he menjat, I have eaten. For yesterday, vaig menjar, I ate. It is much the same split as in British English."]},
+
+{"n":"Finding the way",
+"w":[
+["left","es-KEH-rrah"],
+["right","DREH-tah"],
+["far","lyoon"],
+["near","prawp"],
+["station","es-tah-SYOH"],
+["church","es-GLEH-zyah"]],
+"p":[
+["Turn left at the traffic lights","jee-REHW ah les-KEH-rrah ahl seh-MAH-for"],
+["I only want to be near you","noh-MES vooly es-TAHR prawp deh too"],
+["South Africa is far away","soo-DAH-free-kah es lyoon"]],
+"g":["L' and d'","Before a vowel, the article and “of” lose theirs: l'esquerra, the left; l'home, the man; d'aigua, of water. Not in the plural: els homes, les esquerres."]},
+
+{"n":"At the table",
+"w":[
+["salt","sahl"],
+["sugar","SOO-kreh"],
+["oil","AW-lee"],
+["apple","POH-mah"],
+["potato","kreh-EE-lyah","In other areas, patata."],
+["knife","gah-nee-VET"]],
+"p":[
+["Do you want sugar?","vawls SOO-kreh"],
+["I drink tea without sugar","bek el teh SEN-seh SOO-kreh"],
+["On the table there is an apple","ah lah TOW-lah ee ah OO-nah POH-mah"],
+["When you go to the market remember to buy potatoes","kwahn VAH-jes ahl mer-KAHT en-reh-KAWR-daht deh kom-PRAHR kreh-EE-lyes"]],
+"g":["The two dots","The two dots warn you that the vowels belong to different syllables, as in naïve: creïlla, kreh-EE-lyah."]},
+
+{"n":"The body",
+"w":[
+["head","kahp","It is also boss, and not any."],
+["eye","ooly"],
+["mouth","BOH-kah"],
+["hand","mah","Hands: mans."],
+["leg","KAH-mah"],
+["foot","pehw"]],
+"p":[
+["Close your eyes and go to sleep","TAHN-kah els oolys ee dawrm-teh"],
+["He shook his friend's hand","lee es-treh-NYEH lah mah ahl sehw ah-MEEK"],
+["Milk gives me belly ache","lah lyet em proh-VAW-kah mahl deh PAHN-chah"]],
+"g":["Where it hurts","An ache is mal de, “ill of”: mal de panxa, belly ache; mal de cap, headache; mal de queixal, toothache. If you know Spanish, careful: la cama is the leg here, and a bed is el llit."]},
+
+{"n":"The seasons and the sky",
+"w":[
+["spring","pree-mah-VEH-rah"],
+["summer","es-TYOO"],
+["autumn","tahr-DOR"],
+["winter","ee-VEHRN"],
+["moon","LYOO-nah"],
+["star","es-TREH-lah","Also estrella."]],
+"p":[
+["It is cold there, even in summer","ah-LYAH fah fret feens ee tot ah les-TYOO"],
+["He sleeps like a bear in winter","dawrm kom oon os ah lee-VEHRN"],
+["The summer holidays will be here soon","les vah-KAHN-ses des-TYOO ah-rree-bah-RAHN ah-VYAHT"],
+["We are stardust","som pols des-TREH-lyes"]]}],
+
+"info":{
+"familia": [
+"Indo-European",
+"Italic",
+"Romance",
+"Occitano-Romance"
+],
+"hablantes": "2.5 million speak it well",
+"detalle": "According to the Spanish statistics office (2021), 2,550,884 people in the Valencian Community speak it well, a little over half the population. Another million speak it with difficulty, and nearly 3.5 million understand it well.",
+"historia": [
+"It came with the settlers after James I conquered Valencia, in 1238. For linguists and for the Acadèmia Valenciana de la Llengua, Valencian and Catalan are names of the same language, with features and standards of their own in each territory.",
+"The 15th century was its Golden Age, with the poet Ausiàs March and with Joanot Martorell, author of Tirant lo Blanc, a novel that Cervantes praised in Don Quixote.",
+"In 1707 the Nueva Planta decrees abolished the old Valencian laws, and Valencian stopped being used in the administration. Since the Statute of 1982 it has been an official language alongside Spanish, and the Acadèmia, created in 1998, sets its standard."
+],
+"fuentes": [
+[
+"INE: conocimiento de lenguas, 2021",
+"https://www.ine.es/jaxi/Tabla.htm?tpx=55497"
+],
+[
+"Ayuntamiento de Valencia: la época feudal",
+"https://www.valencia.es/cas/la-ciudad/epoca-feudal"
+],
+[
+"Ley de creación de la Acadèmia, de 1998",
+"https://axl.cefan.ulaval.ca/EtatsNsouverains/valence-loi-7-1998Academie.htm"
+],
+[
+"INE: knowledge of languages, 2021",
+"https://www.ine.es/jaxi/Tabla.htm?tpx=55497"
+],
+[
+"Valencia City Council: the feudal period",
+"https://www.valencia.es/cas/la-ciudad/epoca-feudal"
+],
+[
+"Law creating the Acadèmia, 1998",
+"https://axl.cefan.ulaval.ca/EtatsNsouverains/valence-loi-7-1998Academie.htm"
+]
+]
+},
+
+"arte":"A panel of Valencian tiles with a barraca cottage, an orange tree, a lateen-sailed boat on the Albufera lagoon and the greeting hola, hello",
+
+"creditos":"# Sources of the Valencian course\n\nVariety: Valencian, with the forms of its own accepted by the standard of the Acadèmia Valenciana de la Llengua: hui, ací, este, meua, xiquet, huit, vesprada, eixir, vore, parle.\n\nSentences: from - [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). We cannot tell whether all its authors are native speakers.. There they are labelled as Catalan; those written in Valencian, or equally good in Valencian, have been chosen. Only punctuation and a few capital letters have been changed. The translations were written for the course.\n\nWords: checked one by one in [Wiktionary](https://en.wiktionary.org/wiki/Category:Valencian) (CC BY-SA 4.0), which marks the Valencian ones. Only `bona vesprada` has no entry of its own there; `vesprada` does. The pronunciation starts from its Valencian phonetics, with open and closed vowels, adapted for English speakers. The grammar and the notes were written for the course.\n\nThe vocabulary has not been checked against the dictionary of the Acadèmia Valenciana de la Llengua: its website does not allow automatic queries by AI assistants. To check a word by hand: https://www.avl.gva.es/lexicval/\n\nFlag, cover and border: drawn for the app. The panel imitates the tiles of Manises.\n=etiquetas\n\n## Hello and thank you\n- Moltes gràcies ([2491578](https://tatoeba.org/en/sentences/show/2491578), jpgine)\n- No, gràcies ([465491](https://tatoeba.org/en/sentences/show/465491), Espi)\n- Gràcies per tot ([1519379](https://tatoeba.org/en/sentences/show/1519379), calogero)\n- Sí, puc ([876192](https://tatoeba.org/en/sentences/show/876192), ziggsmith)\n\n## Hello and goodbye\n- Bon dia, què vol? ([12497801](https://tatoeba.org/en/sentences/show/12497801), Both6546)\n- Com estàs? ([465529](https://tatoeba.org/en/sentences/show/465529), Espi)\n- Bona nit a tothom ([5161936](https://tatoeba.org/en/sentences/show/5161936), kballol)\n- Fins demà ([465536](https://tatoeba.org/en/sentences/show/465536), Espi)\n\n## I, you, he, she\n- Qui ets tu? ([4103161](https://tatoeba.org/en/sentences/show/4103161), gonsalet)\n- Tu parles ([1310105](https://tatoeba.org/en/sentences/show/1310105), Kiraness)\n- Ella parla molt ([1772288](https://tatoeba.org/en/sentences/show/1772288), guillembelmar)\n- Nosaltres mengem arròs ([11900094](https://tatoeba.org/en/sentences/show/11900094), Nilusmc)\n\n## How you feel\n- Està content? ([2062151](https://tatoeba.org/en/sentences/show/2062151), Kiraness)\n- Hui estic ben cansada ([9727443](https://tatoeba.org/en/sentences/show/9727443), mialiesperantistas)\n- Estàs cansat? ([5166059](https://tatoeba.org/en/sentences/show/5166059), kballol)\n- Sembla trista ([12495801](https://tatoeba.org/en/sentences/show/12495801), Both6546)\n- Ell estava malalt la setmana passada ([1539088](https://tatoeba.org/en/sentences/show/1539088), calogero)\n\n## Name and language\n- Em dic Sally ([1957270](https://tatoeba.org/en/sentences/show/1957270), calogero)\n- En València es parla valencià i espanyol ([854418](https://tatoeba.org/en/sentences/show/854418), jabujavi)\n- Amb qui parles? ([1901926](https://tatoeba.org/en/sentences/show/1901926), verver)\n- Quina llengua estàs aprenent? ([14145607](https://tatoeba.org/en/sentences/show/14145607), ninefi)\n- Som bons amics ([2507921](https://tatoeba.org/en/sentences/show/2507921), cris)\n\n## The family\n- Ho sap la teua mare? ([4466594](https://tatoeba.org/en/sentences/show/4466594), BatmanD)\n- El meu germà viu a Boston ([5213488](https://tatoeba.org/en/sentences/show/5213488), kballol)\n- Ton pare és alt ([3148933](https://tatoeba.org/en/sentences/show/3148933), isnamar)\n- Quants fills tens? ([1524287](https://tatoeba.org/en/sentences/show/1524287), calogero)\n- Tenim dues filles ([875498](https://tatoeba.org/en/sentences/show/875498), ziggsmith)\n\n## People\n- Eixe xiquet no s'hi veu sense ulleres ([1901830](https://tatoeba.org/en/sentences/show/1901830), verver)\n- Conec esta xiqueta ([4940199](https://tatoeba.org/en/sentences/show/4940199), isnamar)\n- La gent està parlant ([11900090](https://tatoeba.org/en/sentences/show/11900090), Nilusmc)\n- L'home jove és metge ([859375](https://tatoeba.org/en/sentences/show/859375), cdani)\n\n## Eating\n- Un poc de pa i mantega ([5095570](https://tatoeba.org/en/sentences/show/5095570), isnamar)\n- La paella de la meua àvia està boníssima ([1906347](https://tatoeba.org/en/sentences/show/1906347), verver)\n- Em vaig menjar el formatge ([1527544](https://tatoeba.org/en/sentences/show/1527544), calogero)\n- Les gallines fan ous ([2599551](https://tatoeba.org/en/sentences/show/2599551), carlosalberto)\n- Els gats prefereixen el peix a la carn ([1524285](https://tatoeba.org/en/sentences/show/1524285), calogero)\n\n## Drinking\n- Bec aigua perquè tinc set ([876268](https://tatoeba.org/en/sentences/show/876268), ziggsmith)\n- Vols una cervesa? ([2797572](https://tatoeba.org/en/sentences/show/2797572), carlosalberto)\n- No bevem llet ([12078867](https://tatoeba.org/en/sentences/show/12078867), HAGNi)\n- La veritat està en el vi ([13078845](https://tatoeba.org/en/sentences/show/13078845), carlosalberto)\n- No m'ha agradat mai sucar fartons en l'orxata ([1902077](https://tatoeba.org/en/sentences/show/1902077), verver)\n\n## The house\n- Estic a casa ([3227553](https://tatoeba.org/en/sentences/show/3227553), isnamar)\n- Puc obrir la porta? ([1792881](https://tatoeba.org/en/sentences/show/1792881), ester6)\n- El gat dorm sota la taula ([13317053](https://tatoeba.org/en/sentences/show/13317053), anonymous)\n- Necessitem tres cadires més ([12495505](https://tatoeba.org/en/sentences/show/12495505), Both6546)\n- Hi ha una flor sobre la taula ([855012](https://tatoeba.org/en/sentences/show/855012), prometeu)\n\n## Animals\n- Té un gos i sis gats ([879452](https://tatoeba.org/en/sentences/show/879452), ziggsmith)\n- Este és un cavall ([983707](https://tatoeba.org/en/sentences/show/983707), Arraroak)\n- Els ocells canten ([12501388](https://tatoeba.org/en/sentences/show/12501388), Both6546)\n- El gos va espantar els xiquets ([4466621](https://tatoeba.org/en/sentences/show/4466621), BatmanD)\n- El meu gos ve sempre amb mi ([1519392](https://tatoeba.org/en/sentences/show/1519392), calogero)\n\n## What things are like\n- Quin gos més gran! ([2061485](https://tatoeba.org/en/sentences/show/2061485), Kiraness)\n- És un home vell ([10471364](https://tatoeba.org/en/sentences/show/10471364), koala)\n- Li agrada la flor més bonica ([1720802](https://tatoeba.org/en/sentences/show/1720802), EnricBaltasar)\n- Tens un germà gran? ([13006053](https://tatoeba.org/en/sentences/show/13006053), carlosalberto)\n- Ahir vaig començar un llibre nou ([9726606](https://tatoeba.org/en/sentences/show/9726606), mialiesperantistas)\n\n## Colours\n- El sol és groc ([6827425](https://tatoeba.org/en/sentences/show/6827425), diegohn)\n- El seu llibre és roig ([3148896](https://tatoeba.org/en/sentences/show/3148896), isnamar)\n- També tinc un gos negre ([13710324](https://tatoeba.org/en/sentences/show/13710324), carlosalberto)\n- L'esperança és verda ([12987584](https://tatoeba.org/en/sentences/show/12987584), carlosalberto)\n- Tens un vestit blanc? ([3445997](https://tatoeba.org/en/sentences/show/3445997), calogero)\n\n## Numbers 1 to 5\n- Tens dues flors ([1646219](https://tatoeba.org/en/sentences/show/1646219), siglepri)\n- Ell té tres filles ([876070](https://tatoeba.org/en/sentences/show/876070), ziggsmith)\n- Ell parla cinc llengües ([875433](https://tatoeba.org/en/sentences/show/875433), ziggsmith)\n- Al Japó hi ha quatre estacions cada any ([1529352](https://tatoeba.org/en/sentences/show/1529352), calogero)\n\n## Numbers 6 to 10\n- Quina hora és? ([465509](https://tatoeba.org/en/sentences/show/465509), Espi)\n- Aviat seran les sis ([11899954](https://tatoeba.org/en/sentences/show/11899954), Nilusmc)\n- Truca'm demà a les nou ([12494123](https://tatoeba.org/en/sentences/show/12494123), Both6546)\n- Hi havia deu ous en total ([878145](https://tatoeba.org/en/sentences/show/878145), ziggsmith)\n- Huit i huit fan setze, i setze trenta-dos ([1902106](https://tatoeba.org/en/sentences/show/1902106), verver)\n\n## Places\n- On és el servici? ([877324](https://tatoeba.org/en/sentences/show/877324), ziggsmith)\n- Ací tens la teua bossa ([5173166](https://tatoeba.org/en/sentences/show/5173166), gonsalet)\n- M'alegra que estigues ací ([5161254](https://tatoeba.org/en/sentences/show/5161254), gonsalet)\n- Odie eixa escola ([5095652](https://tatoeba.org/en/sentences/show/5095652), isnamar)\n- Un riu divideix la ciutat ([11900040](https://tatoeba.org/en/sentences/show/11900040), Nilusmc)\n\n## Nature\n- Visc a prop de la mar ([1912564](https://tatoeba.org/en/sentences/show/1912564), verver)\n- Vivim a les muntanyes ([13904510](https://tatoeba.org/en/sentences/show/13904510), rul)\n- Ella seia sota un arbre ([1523496](https://tatoeba.org/en/sentences/show/1523496), calogero)\n- Per què està prohibit nadar en este riu? ([5091751](https://tatoeba.org/en/sentences/show/5091751), isnamar)\n\n## What the weather is like\n- Fa fred ([639332](https://tatoeba.org/en/sentences/show/639332), stwel)\n- Quina calor que fa! ([12503811](https://tatoeba.org/en/sentences/show/12503811), Both6546)\n- Plou a bots i barrals ([11653823](https://tatoeba.org/en/sentences/show/11653823), evamestre)\n- Per què és blanca la neu? ([5161297](https://tatoeba.org/en/sentences/show/5161297), gonsalet)\n- Hui no fa tan bon oratge com ahir ([1902095](https://tatoeba.org/en/sentences/show/1902095), verver)\n\n## I am hungry\n- Sempre tinc fam ([4934394](https://tatoeba.org/en/sentences/show/4934394), jaumeortola)\n- Encara tinc set ([1518909](https://tatoeba.org/en/sentences/show/1518909), calogero)\n- Tinc por d'anar tot sol ([876302](https://tatoeba.org/en/sentences/show/876302), ziggsmith)\n- Quants diners tens? ([13363312](https://tatoeba.org/en/sentences/show/13363312), anonymous)\n- Dona'm les claus del cotxe ([11900106](https://tatoeba.org/en/sentences/show/11900106), Nilusmc)\n\n## Yesterday, today, tomorrow\n- Què vas fer ahir? ([3714134](https://tatoeba.org/en/sentences/show/3714134), Ogi)\n- Demà és diumenge ([5211258](https://tatoeba.org/en/sentences/show/5211258), kballol)\n- Començaré esta vesprada ([5173120](https://tatoeba.org/en/sentences/show/5173120), gonsalet)\n- Ara tens fam? ([5175055](https://tatoeba.org/en/sentences/show/5175055), gonsalet)\n- El vaig vore ahir ([4940370](https://tatoeba.org/en/sentences/show/4940370), isnamar)\n\n## Sorry, I do not understand\n- No ho sé ([1772274](https://tatoeba.org/en/sentences/show/1772274), guillembelmar)\n- No entenc el que vols dir ([1524227](https://tatoeba.org/en/sentences/show/1524227), calogero)\n- Parla més alt! ([1758640](https://tatoeba.org/en/sentences/show/1758640), guillembelmar)\n- Aquell xiquet és un poc tímid ([4949107](https://tatoeba.org/en/sentences/show/4949107), isnamar)\n- Per què tantes paraules? ([13704394](https://tatoeba.org/en/sentences/show/13704394), carlosalberto)\n\n## Shopping and asking for help\n- Quant costen les pomes? ([13322713](https://tatoeba.org/en/sentences/show/13322713), carlosalberto)\n- El peix és car ([12579910](https://tatoeba.org/en/sentences/show/12579910), Sabir)\n- Pots ajudar-me, per favor? ([1412058](https://tatoeba.org/en/sentences/show/1412058), jabujavi)\n- Puc emprar el telèfon? ([882587](https://tatoeba.org/en/sentences/show/882587), ziggsmith)\n- Ens cal ajuda ([9851714](https://tatoeba.org/en/sentences/show/9851714), mialiesperantistas)\n\n## Monday to Friday\n- Som a dimecres ([13285409](https://tatoeba.org/en/sentences/show/13285409), IvanAvzF)\n- Truca'm dilluns ([12494108](https://tatoeba.org/en/sentences/show/12494108), Both6546)\n- El dilluns és un dia dur ([11899837](https://tatoeba.org/en/sentences/show/11899837), Nilusmc)\n- Va nevar de dilluns a divendres ([4934361](https://tatoeba.org/en/sentences/show/4934361), jaumeortola)\n\n## Holidays and birthdays\n- Feliç aniversari, estimat amic ([2786693](https://tatoeba.org/en/sentences/show/2786693), gonsalet)\n- Tenim una festa demà a la nit ([1758648](https://tatoeba.org/en/sentences/show/1758648), guillembelmar)\n- Cada diumenge juga a golf ([1524269](https://tatoeba.org/en/sentences/show/1524269), calogero)\n- Es casarà l'any que ve ([13648194](https://tatoeba.org/en/sentences/show/13648194), carlosalberto)\n\n## Clothes\n- Ell renta els pantalons ([878079](https://tatoeba.org/en/sentences/show/878079), ziggsmith)\n- Em vaig traure les sabates ([1523391](https://tatoeba.org/en/sentences/show/1523391), calogero)\n- Vaig vore al xiquet de sabates roges ([4958563](https://tatoeba.org/en/sentences/show/4958563), isnamar)\n- Abans d'eixir posa't l'abric o et constiparàs ([1902115](https://tatoeba.org/en/sentences/show/1902115), verver)\n\n## Everyday verbs\n- Hem de beure més aigua ([13730352](https://tatoeba.org/en/sentences/show/13730352), carlosalberto)\n- He d'anar a dormir ([4828802](https://tatoeba.org/en/sentences/show/4828802), malevolent)\n- Jo vull escriure un llibre ([1626907](https://tatoeba.org/en/sentences/show/1626907), viorayli)\n- Llig açò a la nit ([4969386](https://tatoeba.org/en/sentences/show/4969386), isnamar)\n- Ell treballa al laboratori ([875305](https://tatoeba.org/en/sentences/show/875305), Rita)\n\n## Can, want, go\n- Vull anar al Japó ([11171297](https://tatoeba.org/en/sentences/show/11171297), gorpol)\n- He de fer açò ([13362926](https://tatoeba.org/en/sentences/show/13362926), ninefi)\n- Puc ajudar-te? ([8580544](https://tatoeba.org/en/sentences/show/8580544), Eltabor)\n- No has de venir demà ([877597](https://tatoeba.org/en/sentences/show/877597), ziggsmith)\n- Quan isques tanca la porta, per favor ([1901845](https://tatoeba.org/en/sentences/show/1901845), verver)\n\n## What has happened\n- Ja he menjat prou ([10056764](https://tatoeba.org/en/sentences/show/10056764), glossboss)\n- L'he vist un milió de vegades ([6885249](https://tatoeba.org/en/sentences/show/6885249), GB3)\n- Ha anat molt lluny ([859255](https://tatoeba.org/en/sentences/show/859255), cdani)\n- Has desdejunat hui? ([4969137](https://tatoeba.org/en/sentences/show/4969137), isnamar)\n\n## Finding the way\n- Gireu a l'esquerra al semàfor ([13965026](https://tatoeba.org/en/sentences/show/13965026), carlosalberto)\n- Només vull estar prop de tu ([5163941](https://tatoeba.org/en/sentences/show/5163941), gonsalet)\n- Sudàfrica és lluny ([2401453](https://tatoeba.org/en/sentences/show/2401453), JepPower)\n\n## At the table\n- Vols sucre? ([1121953](https://tatoeba.org/en/sentences/show/1121953), ffuentes)\n- Bec el te sense sucre ([6739348](https://tatoeba.org/en/sentences/show/6739348), GB3)\n- A la taula hi ha una poma ([1518919](https://tatoeba.org/en/sentences/show/1518919), calogero)\n- Quan vages al mercat enrecorda't de comprar creïlles ([1901862](https://tatoeba.org/en/sentences/show/1901862), verver)\n\n## The body\n- Tanca els ulls i dorm-te ([11899933](https://tatoeba.org/en/sentences/show/11899933), Nilusmc)\n- Li estrenyé la mà al seu amic ([5457310](https://tatoeba.org/en/sentences/show/5457310), arudj)\n- La llet em provoca mal de panxa ([9733982](https://tatoeba.org/en/sentences/show/9733982), mialiesperantistas)\n\n## The seasons and the sky\n- Allà fa fred, fins i tot a l'estiu ([3445986](https://tatoeba.org/en/sentences/show/3445986), calogero)\n- Dorm com un ós a l'hivern ([1538995](https://tatoeba.org/en/sentences/show/1538995), calogero)\n- Les vacances d'estiu arribaran aviat ([1448161](https://tatoeba.org/en/sentences/show/1448161), el_vecino)\n- Som pols d'estrelles ([13719933](https://tatoeba.org/en/sentences/show/13719933), carlosalberto)\n"}

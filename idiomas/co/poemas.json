@@ -1,0 +1,72 @@
+{"titulo":"Poemas",
+"texto":"Un canto de cuna y tres poetas de la isla, explicados palabra por palabra. Toca cada verso para ver qué dice.",
+
+"poemas":[
+{"a":"Santu Casanova",
+"n":"Corsica",
+"d":"1930",
+"c":"El principio de un poema sobre la historia de la isla. Casanova fundó en 1896 A Tramuntana, el primer periódico en corso. En los poemas, el artículo es a veces lu y la, como en la lengua antigua.",
+"v":[
+["Curunata di boschi,","kurunáta di bóski","Coronada de bosques,",[["curunata","kurunáta","coronada"],["boschi","bóski","bosques"]]],
+["bagnata da lu mare,","bañáta da lu máre","bañada por el mar,",[["bagnata","bañáta","bañada"],["mare","máre","mar"]]],
+["à i pedi d'un altare","a i pédi dun altáre","a los pies de un altar",[["pedi","pédi","pies"],["altare","altáre","altar"]]],
+["inghjinuchjata.","indyinutyáta","arrodillada.",[["inghjinuchjata","indyinutyáta","arrodillada"]]],
+["Sempre martirizata","sémpre martiritsáta","Siempre martirizada",[["sempre","sémpre","siempre"]]],
+["da Turchi è da Cristiani","da túrki e da kristiáni","por turcos y por cristianos",[["Turchi","túrki","turcos"],["Cristiani","kristiáni","cristianos"]]],
+["in li monti, in li piani","in li mónti in li piáni","en los montes, en los llanos",[["monti","mónti","montes"],["piani","piáni","llanos"]]],
+["è pà le valle.","e pa le bálle","y por los valles.",[["valle","bálle","valles"]]]],
+"q":[
+["¿Quién está «coronada de bosques»?","Córcega","Una reina","La Virgen"],
+["¿Cómo está la isla?","Arrodillada","Dormida","De fiesta"],
+["¿Quiénes la han hecho sufrir?","Turcos y cristianos","Griegos y fenicios","Los lobos"]]},
+
+{"a":"Ghjuvan' Petru Lucciardi",
+"n":"A Lingua Corsa",
+"d":"Canti Corsi, 1921",
+"c":"Los ocho primeros versos de un soneto. El poeta, que era maestro, explica por qué quiere tanto a su lengua.",
+"v":[
+["Di u Corsu mi ne restu sempre in brama,","di u kórsu mi ne réstu sémpre in bráma","Del corso me quedo siempre con ganas,",[["mi ne restu","mi ne réstu","me quedo"],["brama","bráma","deseo"]]],
+["è u parlariu pertuttu, ancu in Parigi;","e u parlaríu pertúttu ánku in parídji","y lo hablaría en todas partes, hasta en París;",[["parlariu","parlaríu","hablaría"],["pertuttu","pertúttu","en todas partes"],["Parigi","parídji","París"]]],
+["perch'è 'ssa lingua a m'hà imparata mamma,","perké ssa língua a ma imparáta mámma","porque esa lengua me la ha enseñado mamá,",[["imparata","imparáta","enseñada"],["mamma","mámma","mamá"]]],
+["senza tante fatighe nè artifici.","séntsa tánte fatíge ne artifíchi","sin tantas fatigas ni artificios.",[["senza","séntsa","sin"],["fatighe","fatíge","fatigas"]]],
+["Mi rammenta i parenti, eppo l'amici;","mi ramménta i parénti éppo lamíchi","Me recuerda a los parientes, y luego a los amigos;",[["rammenta","ramménta","recuerda"],["eppo","éppo","y luego"]]],
+["i ghjochi di i cumpagni, è cosa s'ama","i dyóki di i kumpáñi e kósa sáma","los juegos de los compañeros, y lo que se ama",[["ghjochi","dyóki","juegos"],["s'ama","sáma","se ama"]]],
+["quandu s'hè ancu zitelli - chì ùn si trama","kuándu se ánku tsitélli - ki un si tráma","cuando aún se es niño, que no se trama",[["zitelli","tsitélli","niños"],["ancu","ánku","aún"]]],
+["di fà male à nisunu - è s'hè felici.","di fa mále a nisúnu - e se felíchi","hacer mal a nadie, y se es feliz.",[["nisunu","nisúnu","nadie"],["felici","felíchi","felices"]]]],
+"q":[
+["¿Quién le enseñó corso?","Su madre","La escuela","Un cura"],
+["¿Dónde lo hablaría?","Hasta en París","Solo en su pueblo","En ningún sitio"],
+["¿A quién le recuerda?","A parientes y amigos","A los reyes","A los turistas"]]},
+
+{"a":"Petru Lucciana",
+"n":"U lebecciu",
+"d":"Publicado en 1923",
+"c":"Un montañés baja a Bastia, lo coge el lebecciu, el viento del suroeste, y se vuelve a su monte. Lucciana firmaba Vattelapesca, que quiere decir «vete a saber».",
+"v":[
+["Chì sprufondu Bastia! Ùn trovu un cantu","ki sprufóndu bastía un tróbu un kántu","¡Qué abismo, Bastia! No encuentro un rincón",[["sprufondu","sprufóndu","abismo"],["trovu","tróbu","encuentro"],["cantu","kántu","rincón"]]],
+["da pudè mi salvà da stu ventacciu:","da pudé mi salbá da stu bentátchu","donde poder salvarme de este ventarrón:",[["salvà","salbá","salvar"],["ventacciu","bentátchu","ventarrón"]]],
+["a poppa è a prua ellu soffia, è à l'ochji nantu","a póppa e a prua éllu sóffia e a lótyi nántu","sopla a popa y a proa, y a los ojos encima",[["soffia","sóffia","sopla"],["nantu","nántu","encima"],["ochji","ótyi","ojos"]]],
+["manda è polvara, è petre è calcinacciu.","mánda e polbára e pétre e kalchinátchu","manda polvo, y piedras y cascotes.",[["polvara","polbára","polvo"],["petre","pétre","piedras"]]]],
+"q":[
+["¿Qué ventarrón es?","El del suroeste","El del norte","Una brisa"],
+["¿Qué le echa en los ojos?","Polvo y piedras","Agua del mar","Nieve"]]},
+
+{"a":"Tradicional",
+"n":"Nanna di u Cuscionu",
+"d":"Recogida por Niccolò Tommaseo en 1842",
+"c":"Una nana de los pastores de la alta montaña del sur. Está en el corso del sur: zitedda, no zitella.",
+"v":[
+["In li monti di Cuscionu","in li mónti di kushónu","En los montes de Cuscionu",[["monti","mónti","montes"]]],
+["v'era natu una zitedda","béra nátu úna tsitédda","había nacido una niña",[["natu","nátu","nacido"],["zitedda","tsitédda","niña"]]],
+["è la so cara mammona","e la so kára mammóna","y su querida abuela",[["cara","kára","querida"],["mammona","mammóna","abuela"]]],
+["li facia la nannaredda","li fácha la nannarédda","le cantaba la nana",[["facia","fácha","hacía"],["nannaredda","nannarédda","nana"]]],
+["è quand'edda l'annannava","e kuandédda lannannába","y cuando la acunaba",[["edda","édda","ella"],["annannava","annannába","acunaba"]]],
+["stu talentu li prigava.","stu taléntu li prigába","esta suerte le pedía.",[["talentu","taléntu","don, suerte"],["prigava","prigába","rogaba"]]],
+["Addurmenta ti parpena","addurménta ti parpéna","Duérmete un poquito",[["addurmenta","addurménta","duerme"],["parpena","parpéna","un poquito"]]],
+["aligrezza di mammona","aligrétsa di mammóna","alegría de la abuela",[["aligrezza","aligrétsa","alegría"]]],
+["ch'aghju da allestì la cena","kádyu da allestí la chéna","que tengo que preparar la cena",[["allestì","allestí","preparar"],["cena","chéna","cena"]]],
+["è da cusgia li pilona","e da kúzha li pilóna","y que coser los capotes",[["cusgia","kúzha","coser"],["pilona","pilóna","capotes de pelo de cabra"]]]],
+"q":[
+["¿Quién canta?","La abuela","La madre","El padre"],
+["¿Qué tiene que hacer?","La cena","El pan","La cama"],
+["¿Dónde nació la niña?","En la montaña","En el puerto","En Bastia"]]}]}

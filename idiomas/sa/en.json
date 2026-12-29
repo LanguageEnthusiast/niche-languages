@@ -1,0 +1,700 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself, talk about your family, your home and the weather, and understand short sentences from fables and hymns."],
+["From Kurukshetra to yoga","Battles, gods, clothes, verbs and the sea, and reading famous verses from the Bhagavad Gita and the Upanishads."]],
+
+"lecciones":[
+{"n":"Greetings",
+"w":[
+["hello/goodbye","nah-MAHS-tay","Word for word, “reverence to you”. It is said with your palms together.","nah mah s tay"],
+["welcome","SVAH-gah-tahm","From su, well, and āgatam, come: the same as in English.","s vah gah tah m"],
+["yes","ahm","","ah m"],
+["no/not","nah","It goes before what is denied.","nah"],
+["well/very good","SAH-dʰoo","The audience said it when they liked something.","sah dʰoo"],
+["forgive me/sorry","kshah-MAHS-vah","","k shah mah s vah"]],
+"f":[
+["so","AY-vahm"],
+["be it/let it be","BʰAH-vah-too"],
+["well-being","SVAHS-tee"],
+["may there be","AHS-too"]],
+"p":[
+["So be it","AY-vahm BʰAH-vah-too"],
+["May there be well-being","SVAHS-tee AHS-too"]],
+"g":["How the lessons are set out","The text is in Devanagari, the alphabet that hangs from a line. Underneath you have the scholars' transliteration and then how it sounds, with the stressed syllable in capitals: a small ʰ is a puff of breath after the letter, and a double vowel is long. If you don't know the letters, start with the alphabet. The motto of India, “truth alone triumphs”, is Sanskrit too."]},
+
+{"n":"Questions",
+"w":[
+["what","keem","","kee m"],
+["who","kah","Feminine, का (kā).","kah"],
+["where/where to","KOO-trah","","koo t rah"],
+["where from","KOO-tah","Also why.","koo tah"],
+["how","KAH-tʰahm","","kah tʰah m"],
+["when","KAH-dah","","kah dah"]],
+"f":[
+["he","sah"],
+["you (before a consonant)","tvahm"],
+["you go","YAH-see"],
+["what (before a consonant)","keem"],
+["you say","VAH-dah-see"]],
+"p":[
+["Who is he?","sah kah"],
+["Where are you going?","tvahm KOO-trah YAH-see"],
+["What do you say?","tvahm keem VAH-dah-see"]],
+"g":["Asking","Nearly all questions start with k-, just as English ones start with wh-. Ancient texts have no question marks: only an upright line, ।, for a full stop, and two, ॥, at the end of a verse. The verb to be can be left out: “he who”, who is he."]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","AH-hahm","","ah hah m"],
+["you","tvahm","","t vah m"],
+["he/that one","sah","Also “that”.","sah"],
+["she","sah","Also “that”.","sah"],
+["we","VAH-yahm","","vah yah m"],
+["you (plural)/you all","YOO-yahm","","yoo yah m"]],
+"f":[
+["that","taht"],
+["are","AH-see"],
+["I (before a consonant)","AH-hahm"],
+["and","chah"],
+["boy","BAH-lah"],
+["am","AHS-mee"]],
+"p":[
+["You are that","taht tvahm AH-see"],
+["You and I","tvahm AH-hahm chah"],
+["I am not a boy","nah BAH-lah AHS-mee"]],
+"g":["I am, you are, he is","The verb to be: अस्मि (asmi), I am; असि (asi), you are; अस्ति (asti), he or she is; स्मः (smaḥ), we are; स्थ (stha), you all are; सन्ति (santi), they are. If am and is ring a bell, it is no accident: Sanskrit and English come from the same ancient language. “You are that” is one of the most famous sentences of the Upanishads: each of us is the same as the whole."]},
+
+{"n":"How you feel",
+"w":[
+["happy","SOO-kʰee","","soo kʰee"],
+["sad/unhappy","DOOH-kʰee","","dooh kʰee"],
+["healthy","SVAHS-tʰah","Word for word, “being in oneself”.","s vah s tʰah"],
+["hungry","KSHOO-dʰee-tah","","k shoo dʰee tah"],
+["tired","SHRAHN-tah","","sh rah n tah"],
+["strong","BAH-lah-vahn","From बलम् (balam), strength.","bah lah vah n"]],
+"f":[
+["whose","YAH-syah"],
+["intelligence","BOOD-dʰeeh"],
+["that one","sah"],
+["happy (plural)","SOO-kʰee-noh"],
+["we were","BʰOO-tah"]],
+"p":[
+["Whose is the intelligence, that one is strong","YAH-syah BOOD-dʰeeh sah BAH-lah-vahn"],
+["We were happy","SOO-kʰee-noh BʰOO-tah VAH-yahm"]],
+"g":["Having is said the other way round","There is no verb to have. You say “of me there is”: मे वेदना वर्तते (me vedanā vartate), of me there is pain, it hurts. यस्य (yasya), “whose”, is used for the same thing."]},
+
+{"n":"Name and language",
+"w":[
+["name","NAH-mah","It is the same word as English name.","nah mah"],
+["language/speech","BʰAH-shah","","bʰah shah"],
+["Sanskrit","SAHMS-kree-tahm","It means “well made”, polished.","sahm s kree tah m"],
+["sentence/words","VAH-kyahm","","vah k yah m"],
+["friend","MEE-trahm","","mee t rah m"],
+["says/speaks","VAH-dah-tee","I say, वदामि (vadāmi).","vah dah tee"]],
+"f":[
+["my","MAH-mah"],
+["Rama","RAH-mah"],
+["your","tay"]],
+"p":[
+["My name is Rama","MAH-mah NAH-mah RAH-mah"],
+["What is your name?","keem tay NAH-mah"]],
+"g":["One, two and many","Besides singular and plural there is a number for two things, the dual: बालः (bālaḥ), one boy; बालौ (bālau), two boys; बालाः (bālāḥ), several boys. There are no articles: मित्रम् (mitram) is friend, a friend and the friend."]},
+
+{"n":"The family",
+"w":[
+["mother","MAH-tah","","mah tah"],
+["father","PEE-tah","","pee tah"],
+["brother","BʰRAH-tah","It is the same word as English brother.","bʰ rah tah"],
+["sister","SVAH-sah","","s vah sah"],
+["son","POO-trah","","poo t rah"],
+["daughter","DOO-hee-tah","It is the same word as English daughter.","doo hee tah"]],
+"f":[
+["one whose god is their mother","mah-tree-DAY-voh"],
+["be","BʰAH-vah"],
+["one whose god is their father","pee-tree-DAY-voh"],
+["honey/sweet","MAH-dʰoo"],
+["the sky","dyowr"],
+["our/for us","nah"]],
+"p":[
+["Be one whose god is their mother, be one whose god is their father","mah-tree-DAY-voh BʰAH-vah pee-tree-DAY-voh BʰAH-vah"],
+["May the sky, our father, be honey for us","MAH-dʰoo dyowr AHS-too nah PEE-tah"]],
+"g":["Distant cousins","माता (mātā), पिता (pitā), भ्राता (bhrātā): mother, father, brother. At the end of the 18th century, likenesses like these led Europeans to discover that nearly all the languages of Europe and many of those of India and Iran come from a single one: the Indo-European family."]},
+
+{"n":"People",
+"w":[
+["person/human being","mah-NOO-shyah","From Manu, the first man. English man may be related.","mah noo sh yah"],
+["man","POO-roo-shah","Also the spirit.","poo roo shah"],
+["woman","stree","","s t ree"],
+["child/boy","BAH-lah","Girl, बाला (bālā).","bah lah"],
+["king","RAH-jah","Hence rajah. In Latin, rex.","rah jah"],
+["teacher","GOO-rooh","Also “heavy”, because of their importance.","goo rooh"]],
+"f":[
+["your (plural)","TAH-vah"],
+["teachers","GOO-rah-vah"],
+["who (plural)","kay"],
+["hero (before a voiced consonant)","VEE-roh"],
+["became","BʰAH-vaht"]],
+"p":[
+["Who are your teachers?","TAH-vah GOO-rah-vah kay"],
+["He became a hero","sah VEE-roh BʰAH-vaht"]],
+"g":["The breath at the end","Final ḥ is a breath, a soft h that in recitation repeats the vowel a little: रामः (rāmaḥ) sounds almost “RAH-mah-ha”. Before other words it changes: aḥ becomes o before many letters, and that is why वीरः (vīraḥ) appears as वीरो (vīro)."]},
+
+{"n":"Eating",
+"w":[
+["food/cooked rice","AH-nahm","","ah n nah m"],
+["fruit","PʰAH-lahm","Also the fruit of your actions.","pʰah lah m"],
+["clarified butter","GʰREE-tahm","Ghee. It was also thrown on the sacred fire.","gʰree tah m"],
+["honey","MAH-dʰoo","From the same family as English mead.","mah dʰoo"],
+["salt","LAH-vah-nahm","","lah vah nah m"],
+["meat","MAHM-sahm","","mahm sah m"]],
+"f":[
+["this","EE-dahm"],
+["fruit (before a consonant)","PʰAH-lahm"],
+["mine","mah-DEE-yahm"],
+["giving food","ah-nah-DAH-nahm"],
+["the best","PAH-rahm"],
+["gift","DAH-nahm"]],
+"p":[
+["This fruit is mine","EE-dahm PʰAH-lahm mah-DEE-yahm"],
+["Giving food is the best gift","ah-nah-DAH-nahm PAH-rahm DAH-nahm"]],
+"g":["Three genders","There is masculine, feminine and neuter. Neuter words usually end in -am, like फलम् (phalam), and their plurals in -āni: फलानि (phalāni), fruits; रत्नानि (ratnāni), jewels."]},
+
+{"n":"Drinking",
+"w":[
+["water","JAH-lahm","","jah lah m"],
+["milk","KSHEE-rahm","","k shee rah m"],
+["soma","SOH-mah","The sacred drink of the Vedas. Nobody knows for sure which plant it was made from.","soh mah"],
+["vessel/cup","PAH-trahm","","pah t rah m"],
+["thirst/craving","TREESH-nah","Also the craving that makes us suffer, in Buddhism. A cousin of thirst.","tree sh nah"],
+["drinks","PEE-bah-tee","A cousin of imbibe.","pee bah tee"]],
+"f":[
+["strained through a cloth","vahs-trah-POO-tahm"],
+["water (before a consonant)","JAH-lahm"],
+["let him drink","PEE-bayt"],
+["we have drunk","ah-PAH-mah"],
+["soma (direct object)","SOH-mahm"]],
+"p":[
+["Let him drink water strained through a cloth","vahs-trah-POO-tahm JAH-lahm PEE-bayt"],
+["We have drunk the soma","ah-PAH-mah SOH-mahm"]],
+"g":["The swan that separates the milk","Indian poets tell that the swan can drink just the milk when it is mixed with water. It is the image of the wise person, who keeps what is worthwhile. The second sentence is from the Rigveda, over three thousand years old."]},
+
+{"n":"The house",
+"w":[
+["house/home","GREE-hahm","","gree hah m"],
+["door","DVAH-rahm","From the same family as English door.","d vah rah m"],
+["fire","AHG-neeh","And the god of fire. In Latin, ignis, as in ignite.","ah g neeh"],
+["bed","SHY-yah","","shah y yah"],
+["seat/posture","AH-sah-nahm","The asanas of yoga come from here.","ah sah nah m"],
+["lamp","DEE-pah","Diwali, the festival of lights, comes from here.","dee pah"]],
+"f":[
+["then","tahd"],
+["come","ah-GAHCH-chah"],
+["my (short)","may"],
+["grass (plural)","tree-NAH-nee"]],
+"p":[
+["Come, then, to my house","tahd ah-GAHCH-chah may GREE-hahm"],
+["The grass is the bed","tree-NAH-nee SHY-yah"]],
+"g":["The first words","The word “fire” opens the Rigveda, the oldest book of India: over a thousand hymns that were handed down by heart, syllable by syllable, for centuries before they were written. Its first hymn is addressed to अग्निः (agniḥ), the fire that carries the offerings to the gods."]},
+
+{"n":"Animals",
+"w":[
+["lion","SEEM-hah","It is in Singapore, the lion city.","seem hah"],
+["elephant","GAH-jah","","gah jah"],
+["horse","AHSH-vah","In Latin, equus.","ah sh vah"],
+["cow/ox","gowh","From the same family as English cow.","gowh"],
+["dog","KOOK-koo-rah","","koo k koo rah"],
+["snake","SAHR-pah","A cousin of serpent.","sah r pah"]],
+"f":[
+["elephant (“the one with a hand”)","HAHS-tee"],
+["slowly","SHAH-nigh"],
+["walks","CHAH-lah-tee"],
+["sweet (plural)","MAHDʰ-veer"],
+["cows","GAH-voh"],
+["may they be","bʰah-VAHN-too"]],
+"p":[
+["The elephant walks slowly","HAHS-tee SHAH-nigh SHAH-nigh CHAH-lah-tee"],
+["May our cows be sweet","MAHDʰ-veer GAH-voh bʰah-VAHN-too nah"]],
+"g":["The fables of the Panchatantra","The Panchatantra teaches politics with animal tales. It passed into Persian and Arabic, and from there all over Europe, as the fables of Bidpai. “The one with a hand”, हस्ती (hastī), is another name for the elephant, because of its trunk."]},
+
+{"n":"What things are like",
+"w":[
+["big/great","MAH-hahn","It is in Mahatma, “great soul”, and in maharajah, “great king”.","mah hah n"],
+["small/light","LAH-gʰooh","","lah gʰooh"],
+["new","NAH-vah","It is the same word as new.","nah vah"],
+["old/ancient","poo-RAH-nah","","poo rah nah"],
+["beautiful/handsome","SOON-dah-rah","","soo n dah rah"],
+["much/a lot","BAH-hooh","","bah hooh"]],
+"f":[
+["this (one)","AY-shah"],
+["cup","CHAH-shah-kah"],
+["little","AHL-pahsh"],
+["time","KAH-loh"]],
+"p":[
+["This cup is small","AY-shah CHAH-shah-kah LAH-gʰooh"],
+["And time is little","AHL-pahsh chah KAH-loh"]],
+"g":["Words melt together","When two words meet, their edges change so that they can be said in one go. It is called सन्धिः (sandhiḥ), joining: अल्पः च (alpaḥ ca) becomes अल्पश् च (alpaś ca). English does it too when speaking, but Sanskrit also writes it down."]},
+
+{"n":"Colours and light",
+"w":[
+["white","SHVAY-tah","","sh vay tah"],
+["black","KREESH-nah","It is the name of the god Krishna, the dark one.","kree sh nah"],
+["red","RAHK-tah","Also blood, रक्तम् (raktam).","rah k tah"],
+["blue/dark blue","NEE-lah","Aniline and anil, indigo, come from here, through Persian and Arabic.","nee lah"],
+["yellow","PEE-tah","","pee tah"],
+["light","JYOH-teeh","","j yoh teeh"]],
+"f":[
+["crow","KAH-kah"],
+["cuckoo","PEE-kah"],
+["with light","JYOH-tee-shah"],
+["drives away","BAH-dʰah-tay"],
+["darkness","TAH-mah"]],
+"p":[
+["The crow is black, the cuckoo is black","KAH-kah KREESH-nah PEE-kah KREESH-nah"],
+["With light he drives away the darkness","JYOH-tee-shah BAH-dʰah-tay TAH-mah"]],
+"g":["The crow and the cuckoo","The first sentence is the start of a very well-known poem: how do the crow and the cuckoo differ, if both are black? When spring comes, the crow is a crow and the cuckoo, a cuckoo. That is, you know them by their voice."]},
+
+{"n":"Numbers 1 to 5",
+"w":[
+["one","AY-kah","","ay kah"],
+["two","dvow","Feminine and neuter, द्वे (dve).","d vow"],
+["three","TRAH-yah","Neuter, त्रीणि (trīṇi).","t rah yah"],
+["four","chaht-VAH-rah","Neuter, चत्वारि (catvāri).","chah t vah rah"],
+["five","PAHN-chah","Punch comes from here, the drink of five ingredients.","pah ny chah"],
+["first","PRAH-tʰah-mah","","p rah tʰah mah"]],
+"f":[
+["of us","ahs-MAH-kahm"],
+["one (before c)","AY-kahsh"],
+["the fourth","chah-TOOR-tʰoh"],
+["foolish","MOO-dʰah"],
+["four (neuter)","chaht-VAH-ree"],
+["signs","cheeh-NAH-nee"]],
+"p":[
+["One of us, the fourth, is foolish","ahs-MAH-kahm AY-kahsh chah-TOOR-tʰoh MOO-dʰah"],
+["Four signs","chaht-VAH-ree cheeh-NAH-nee"]],
+"g":["The world's figures","Our numbers come from India: १ २ ३ ४ ५ are 1, 2, 3, 4 and 5. Zero, ०, and the idea that each figure counts according to its place are Indian too. The Arabs took them to Europe, and that is why we call them Arabic."]},
+
+{"n":"Numbers 6 to 10",
+"w":[
+["six","shaht","","shah t"],
+["seven","SAHP-tah","","sah p tah"],
+["eight","AHSH-tow","","ah sh tow"],
+["nine","NAH-vah","It looks like नवः (navaḥ), new.","nah vah"],
+["ten","DAH-shah","","dah shah"],
+["hundred","SHAH-tahm","In Latin, centum. English hundred is a cousin too.","shah tah m"]],
+"f":[
+["windows","vah-tah-yah-NAH-nee"],
+["there are/are","SAHN-tee"],
+["with nine gates","nah-vahd-VAH-ray"],
+["in the city","POO-ray"],
+["the soul","DAY-hee"]],
+"p":[
+["There are six windows","shaht vah-tah-yah-NAH-nee SAHN-tee"],
+["The soul, in the city with nine gates","nah-vahd-VAH-ray POO-ray DAY-hee"]],
+"g":["The city of nine gates","The city of nine gates is the body: two eyes, two ears, two nostrils, the mouth and the two below. The one who lives inside, देही (dehī), “the one with a body”, is the soul. Indian poets liked these riddles: a Vedic hymn calls the sun a chariot with a single wheel."]},
+
+{"n":"The city",
+"w":[
+["city","NAH-gah-rahm","It is in Chandernagore and in many Indian cities.","nah gah rah m"],
+["village","GRAH-mah","","g rah mah"],
+["road/way/street","MAHR-gah","","mah r gah"],
+["shop/market","AH-pah-nah","","ah pah nah"],
+["temple","day-VAH-lah-yah","The dwelling of the god.","day vah lah yah"],
+["country/place","DAY-shah","It is in Bangladesh, the Bengali country.","day shah"]],
+"f":[
+["the shop (where you go)","AH-pah-nahm"],
+["I go","gahch-CHAH-mee"],
+["by which","KAY-nah"],
+["by the road","mahr-GAY-nah"],
+["we go","gahch-CHAH-mah"]],
+"p":[
+["I am going to the shop","AH-hahm AH-pah-nahm gahch-CHAH-mee"],
+["By which road are we going?","KAY-nah mahr-GAY-nah gahch-CHAH-mah"]],
+"g":["Eight cases","What prepositions do in English is done here by the end of the word: मार्गः (mārgaḥ), the road; मार्गम् (mārgam), to the road; मार्गेण (mārgeṇa), by the road; मार्गात् (mārgāt), from the road; मार्गस्य (mārgasya), of the road; मार्गे (mārge), on the road. There are eight cases in all."]},
+
+{"n":"Nature",
+"w":[
+["forest/wood","VAH-nahm","","vah nah m"],
+["mountain","PAHR-vah-tah","","pah r vah tah"],
+["river","NAH-dee","","nah dee"],
+["sea/ocean","sah-MOO-drah","","sah moo d rah"],
+["tree","VREEKS-hah","","vree k shah"],
+["earth","PREE-tʰee-vee","It means “the broad one”.","pree tʰee vee"]],
+"f":[
+["of what does not move","stʰah-vah-RAH-nahm"],
+["the Himalaya","hee-MAH-lah-yah"],
+["flow with","kshah-RAHN-tee"],
+["rivers","SEEN-dʰah-vah"]],
+"p":[
+["Of what does not move, the Himalaya","stʰah-vah-RAH-nahm hee-MAH-lah-yah"],
+["The rivers flow with honey","MAH-dʰoo kshah-RAHN-tee SEEN-dʰah-vah"]],
+"g":["The abode of snow","हिमालयः (himālayaḥ) joins हिमम् (himam), snow, and आलयः (ālayaḥ), abode. In the first sentence Krishna is speaking, comparing himself with the best of each kind of thing. सिन्धुः (sindhuḥ), river, is also the Indus: from that name, by way of Persian, come India and Hindu."]},
+
+{"n":"The weather",
+"w":[
+["sun","SOO-ryah","","soo r yah"],
+["moon","CHAHN-drah","","chah n d rah"],
+["wind/air","VAH-yooh","","vah yooh"],
+["rain/year","VAHR-shahm","Also year: they counted in rains.","vah r shah m"],
+["sky/space","ah-KAH-shah","","ah kah shah"],
+["snow/ice","HEE-mahm","","hee mah m"]],
+"f":[
+["useless","VREE-tʰah"],
+["rain (that falls)","VREESH-teeh"],
+["on the seas","sah-moo-DRAY-shoo"],
+["shining brightly","jahj-vah-lyah-MAH-nah"]],
+"p":[
+["Useless is rain on the seas","VREE-tʰah VREESH-teeh sah-moo-DRAY-shoo"],
+["The sun shining brightly","jahj-vah-lyah-MAH-nah SOO-ryah"]],
+"g":["Twelve months and six seasons","The Indian year has six seasons: spring, summer, rains, autumn, winter and dewy season. The rainy one, the monsoon, was so important that वर्षम् (varṣam) came to mean year."]},
+
+{"n":"When",
+"w":[
+["today","AH-dyah","","ah d yah"],
+["tomorrow","shvah","","sh vah"],
+["yesterday","hyah","","h yah"],
+["now","ee-DAH-neem","","ee dah nee m"],
+["day","DEE-nahm","","dee nah m"],
+["night","RAH-treeh","","rah t reeh"]],
+"f":[
+["now (before a consonant)","ee-DAH-neem"],
+["I will do","kah-ree-SHYAH-mee"],
+["what must be done","KAH-ryahm"],
+["let it be done","koor-VEE-tah"]],
+"p":[
+["What shall I do now?","AH-hahm ee-DAH-neem keem kah-ree-SHYAH-mee"],
+["What must be done tomorrow, let it be done today","shvah KAH-ryahm AH-dyah koor-VEE-tah"]],
+"g":["I will do and let it be done","The future has -iṣya- or -sya-: करोमि (karomi), I do; करिष्यामि (kariṣyāmi), I will do. There is also a form for what ought to be done: कुर्वीत (kurvīta), let it be done. The second sentence is our “never put off till tomorrow what you can do today”."]},
+
+{"n":"Knowing",
+"w":[
+["knowledge/learning","VEE-dyah","From the root of Veda, and a cousin of wit and vision.","vee d yah"],
+["truth","SAH-tyahm","","sah t yah m"],
+["scholar/wise person","PAHN-dee-tah","English pundit comes from here.","pah n dee tah"],
+["knows","jah-NAH-tee","","jah nah tee"],
+["hears/listens","shree-NOH-tee","","shree noh tee"],
+["asks","PREECH-chah-tee","","pree ch chah tee"]],
+"f":[
+["gives","dah-DAH-tee"],
+["humility","VEE-nah-yahm"],
+["one who has faith","shrahd-DʰAH-vahn"],
+["obtains","LAH-bʰah-tay"],
+["knowledge (deep)","JNYAH-nahm"]],
+"p":[
+["Learning gives humility","VEE-dyah dah-DAH-tee VEE-nah-yahm"],
+["One who has faith obtains knowledge","shrahd-DʰAH-vahn LAH-bʰah-tay JNYAH-nahm"]],
+"g":["Veda is seeing","वेदः (vedaḥ), knowledge, comes from the root vid-, the same as Latin videre, to see: to know is to have seen. For Hindus, nobody wrote the Vedas: the ancient seers, the ऋषयः (ṛṣayaḥ), heard them. That is why they are also called श्रुतिः (śrutiḥ), what was heard."]},
+
+{"n":"Buying and giving",
+"w":[
+["money/wealth","DʰAH-nahm","","dʰah nah m"],
+["price","MOO-lyahm","","moo l yah m"],
+["gold","soo-VAHR-nahm","It means “of good colour”.","soo vah r nah m"],
+["jewel","RAHT-nahm","","rah t nah m"],
+["gift/donation","DAH-nahm","A cousin of donation.","dah nah m"],
+["gives (he)/gives","dah-DAH-tee","In Latin, dat.","dah dah tee"]],
+"f":[
+["how much","KEE-yahd"],
+["is/there is","AHS-tee"],
+["greed","LOH-bʰah"],
+["of evil","pah-PAH-syah"],
+["cause","KAH-rah-nahm"]],
+"p":[
+["How much is that?","KEE-yahd AHS-tee taht"],
+["Greed is the cause of evil","LOH-bʰah pah-PAH-syah KAH-rah-nahm"]],
+"g":["The tiger's bracelet","The last sentence is the moral of a tale from the Hitopadesha. An old tiger offers a gold bracelet to passers-by and swears he has become pious. A traveller goes to take it, sinks into the mud and the tiger eats him."]},
+
+{"n":"Health and help",
+"w":[
+["doctor","VY-dyah","“The one who knows”. Ayurveda is the knowledge of long life.","vy d yah"],
+["medicine","OW-shah-dʰahm","Made from herbs, ओषधिः (oṣadhiḥ).","ow shah dʰah m"],
+["illness","ROH-gah","","roh gah"],
+["fear","BʰAH-yahm","","bʰah yah m"],
+["death","MREE-tyooh","A cousin of mortal and murder.","mree t yooh"],
+["protects","RAHKS-hah-tee","","rah k shah tee"]],
+"f":[
+["duty (before a voiced consonant)","DʰAHR-moh"],
+["protected","RAHKS-hee-tah"],
+["there is not","NAHS-tee"],
+["for one who is awake","JAH-gah-ree-toh"]],
+"p":[
+["Duty protected protects","DʰAHR-moh RAHKS-hah-tee RAHKS-hee-tah"],
+["For one who is awake there is no fear","NAHS-tee JAH-gah-ree-toh BʰAH-yahm"]],
+"g":["There isn't","नास्ति (nāsti) is न (na) plus अस्ति (asti): isn't, there isn't. Sentences that start like this are typical of the books of advice, those of नीतिः (nītiḥ), the art of behaving well and getting on."]},
+
+{"n":"Bow, chariot and arrow",
+"w":[
+["bow","DʰAH-nooh","","dʰah nooh"],
+["arrow","BAH-nah","","bah nah"],
+["sword","KʰAHD-gah","","kʰah d gah"],
+["weapon","SHAHS-trahm","","shah s t rah m"],
+["chariot","RAH-tʰah","A cousin of rotate.","rah tʰah"],
+["armour/breastplate","KAH-vah-chahm","","kah vah chah m"]],
+"f":[
+["of those who bear weapons","SHAHS-trahbʰ-ree-tahm"],
+["chariot (direct object)","RAH-tʰahm"],
+["stop","STʰAH-pah-yah"],
+["Achyuta, “the unshakeable”","CHYOO-tah"]],
+"p":[
+["Of those who bear weapons, I am Rama","RAH-mah SHAHS-trahbʰ-ree-tahm AH-hahm"],
+["Stop my chariot, Achyuta","RAH-tʰahm STʰAH-pah-yah may CHYOO-tah"]],
+"g":["Arjuna drops his bow","The second sentence is from the beginning of the Bhagavad Gita. Arjuna, the best archer, asks his charioteer to stop the chariot between the two armies. He sees his cousins and teachers on the other side, and doesn't want to fight: his bow falls from his hand. The charioteer is Krishna, whom he calls Achyuta, “the unshakeable”."]},
+
+{"n":"War and peace",
+"w":[
+["war/battle","YOOD-dʰahm","","yoo d dʰah m"],
+["enemy","SHAH-trooh","","shah t rooh"],
+["hero/brave man","VEE-rah","In Latin, vir, man, as in virile.","vee rah"],
+["victory","JAH-yah","","jah yah"],
+["peace","SHAHN-teeh","It is said three times at the end of a prayer.","shah n teeh"],
+["non-violence","ah-HEEM-sah","The principle that Gandhi took into politics.","ah heem sah"]],
+"f":[
+["of one without peace","ah-shahn-TAH-syah"],
+["happiness","SOO-kʰahm"],
+["therefore","TAHS-mahd"],
+["stand up","oot-TEESH-tʰah"],
+["son of Kunti","kown-TAY-yah"]],
+"p":[
+["Where from, the happiness of one without peace?","ah-shahn-TAH-syah KOO-tah SOO-kʰahm"],
+["Therefore, stand up, son of Kunti","TAHS-mahd oot-TEESH-tʰah kown-TAY-yah"]],
+"g":["The Mahabharata","The second sentence is from the Bhagavad Gita, which is a small part of the Mahabharata, the longest poem of the ancient world: some hundred thousand verses about the war between two branches of a family. The a- in front denies, as in Greek and in English atypical: शान्त (śānta), at peace; अशान्त (aśānta), without peace."]},
+
+{"n":"The gods",
+"w":[
+["god","DAY-vah","A cousin of divine and of Latin deus.","day vah"],
+["goddess","DAY-vee","","day vee"],
+["sacrifice/offering","YAHJ-nyah","","yah j nyah"],
+["mantra/sacred formula","MAHN-trah","","mah n t rah"],
+["nectar of immortality","AHM-ree-tahm","Word for word, “without death”.","ah mree tah m"],
+["swastika/sign of good luck","SVAHS-tee-kah","From स्वस्ति (svasti), well-being: su, well, and asti, is.","s vah s tee kah"]],
+"f":[
+["god (before a voiced consonant)","DAY-voh"],
+["with the gods","day-VAY-bʰeer"],
+["hither","ah"],
+["may he come","GAH-maht"],
+["one whose god is their guest","ah-tee-tʰee-DAY-voh"]],
+"p":[
+["May the god come hither with the gods","DAY-voh day-VAY-bʰeer ah GAH-maht"],
+["Be one whose god is their guest","ah-tee-tʰee-DAY-voh BʰAH-vah"]],
+"g":["A sign of good luck","The swastika has been a sign of well-being for Hindus, Buddhists and Jains for thousands of years, and it is drawn on doors, temples and at weddings. The one that turns left, 卍, is sometimes called सौवस्तिकः (sauvastikaḥ). Nazism copied the figure in the 20th century and turned it in Europe into a symbol of hatred: here it is only the Indian sign."]},
+
+{"n":"Clothes and ornaments",
+"w":[
+["clothes/cloth","VAHS-trahm","A cousin of vest.","vah s t rah m"],
+["garland","MAH-lah","Also the prayer beads.","mah lah"],
+["flower","POOSH-pahm","","poo sh pah m"],
+["necklace","HAH-rah","","hah rah"],
+["crown","MOO-koo-tahm","","moo koo tah m"],
+["sandal","PAH-doo-kah","From पादः (pādaḥ), foot.","pah doo kah"]],
+"f":[
+["on a thread","SOO-tray"],
+["pearls","MAH-nee-gah-nah"],
+["like","EE-vah"],
+["made with one's own hands","svah-hahs-TAH-grah-tʰee-tah"]],
+"p":[
+["Like pearls on a thread","SOO-tray MAH-nee-gah-nah EE-vah"],
+["A garland made with one's own hands","svah-hahs-TAH-grah-tʰee-tah MAH-lah"]],
+"g":["Changing bodies","The Bhagavad Gita says that the soul changes bodies like someone who takes off worn clothes and puts on new ones. It is the best-known explanation of reincarnation. इव (iva), like, goes after what it compares: “pearls on a thread like”."]},
+
+{"n":"Every day",
+"w":[
+["eats","KʰAH-dah-tee","","kʰah dah tee"],
+["sleeps","SVAH-pee-tee","","s vah pee tee"],
+["does/makes","kah-ROH-tee","From the same root as karma.","kah roh tee"],
+["reads/studies","PAH-tʰah-tee","","pah tʰah tee"],
+["writes","LEE-kʰah-tee","","lee kʰah tee"],
+["sees/looks at","PAH-shyah-tee","","pah sh yah tee"]],
+"f":[
+["he who","yah"],
+["that which","yaht"],
+["you do","kah-ROH-shee"],
+["that which (before a vowel)","yahd"],
+["you eat","ahsh-NAH-see"]],
+"p":[
+["He who sees this is the one who sees","yah PAH-shyah-tee sah PAH-shyah-tee"],
+["That which you do, that which you eat","yaht kah-ROH-shee yahd ahsh-NAH-see"]],
+"g":["I, you, he","A verb in the present: पठामि (paṭhāmi), I read; पठसि (paṭhasi), you read; पठति (paṭhati), he or she reads; पठामः (paṭhāmaḥ), we read; पठथ (paṭhatha), you all read; पठन्ति (paṭhanti), they read. Verbs are named by “he reads”."]},
+
+{"n":"Want and can",
+"w":[
+["wants/wishes","EECH-chah-tee","","ee ch chah tee"],
+["can (he)","shahk-NOH-tee","","shah k noh tee"],
+["desire/love","KAH-mah","That of the Kama Sutra, the aphorisms of desire.","kah mah"],
+["affection/love","PRAY-mah","","p ray mah"],
+["becomes/is","BʰAH-vah-tee","","bʰah vah tee"],
+["gets/obtains","LAH-bʰah-tay","","lah bʰah tay"]],
+"f":[
+["as you wish","yah-TʰAYCH-chah-see"],
+["in that way","TAH-tʰah"],
+["do (order)","KOO-roo"],
+["I can","SHAHK-nohmy"],
+["stand upright","ah-vahs-TʰAH-toom"]],
+"p":[
+["As you wish, in that way do","yah-TʰAYCH-chah-see TAH-tʰah KOO-roo"],
+["And I cannot stand upright","nah chah SHAHK-nohmy ah-vahs-TʰAH-toom"]],
+"g":["Do as you wish","After seven hundred verses of advice, Krishna ends like this: think it over well and do what you want. An order to one person is usually just the root: वद (vada), speak; गच्छ (gaccha), go; कुरु (kuru), do."]},
+
+{"n":"Coming and going",
+"w":[
+["goes","GAHCH-chah-tee","","gah ch chah tee"],
+["comes","ah-GAHCH-chah-tee","With ā-, “hither”, going turns into coming.","ah gah ch chah tee"],
+["stands/stays","TEESH-tʰah-tee","","tee sh tʰah tee"],
+["runs","DʰAH-vah-tee","","dʰah vah tee"],
+["path/way","PAHN-tʰah","A cousin of path.","pah n tʰah"],
+["journey/pilgrimage","YAH-trah","","yah t rah"]],
+"f":[
+["at once","SAHT-vah-rahm"],
+["there","TAH-trah"],
+["you (direct object)","tvahm"],
+["without","VEE-nah"],
+["I will go","gah-mee-SHYAH-mee"]],
+"p":[
+["Come at once","taht SAHT-vah-rahm ah-GAHCH-chah"],
+["How do I go there?","KAH-tʰahm AH-hahm TAH-trah gahch-CHAH-mee"],
+["Without you I will not go","tvahm VEE-nah nah gah-mee-SHYAH-mee"]],
+"g":["Prefixes","Putting a syllable in front changes the meaning of the verb: गच्छति (gacchati), goes; आगच्छति (āgacchati), comes; निर्गच्छति (nirgacchati), goes out; अवगच्छति (avagacchati), understands, “goes down to the bottom”. English does the same with stand and understand, or come and overcome."]},
+
+{"n":"The sea",
+"w":[
+["ship/boat","nowh","A cousin of navy and nautical.","nowh"],
+["ocean","SAH-gah-rah","","sah gah rah"],
+["wave","tah-RAHN-gah","","tah rah n gah"],
+["island","DVEE-pah","It is in Maldives.","d vee pah"],
+["fish","MAH-tsyah","","mah t s yah"],
+["pearl","MOOK-tah","","moo k tah"]],
+"f":[
+["wind (before a voiced consonant)","VAH-yoor"],
+["boat (direct object)","NAH-vahm"],
+["like on the water","ee-VAHM-bʰah-see"],
+["similar to the sea","sah-gah-ROH-pah-mah"]],
+"p":[
+["Like the wind the boat on the water","VAH-yoor NAH-vahm ee-VAHM-bʰah-see"],
+["The ocean is similar to the sea","SAH-gah-rah sah-gah-ROH-pah-mah"]],
+"g":["Long words","Sanskrit glues words together into a single one: सागरोपमः (sāgaropamaḥ) is सागरः (sāgaraḥ) plus उपमा (upamā), similar to the sea. In learned texts there are compounds of ten or fifteen pieces. A trick: the main meaning is usually in the last one, as in English teapot."]},
+
+{"n":"The body",
+"w":[
+["head","SHEE-rah","","shee rah"],
+["eye","NAY-trahm","Verbs of guiding have the same root: the eye guides.","nay t rah m"],
+["ear","KAHR-nah","","kah r nah"],
+["mouth/face","MOO-kʰahm","","moo kʰah m"],
+["hand","HAHS-tah","","hah s tah"],
+["heart","HREE-dah-yahm","A cousin of heart.","hree dah yah m"]],
+"f":[
+["equal (plural)","sah-MAH-nah"],
+["hearts","hree-dah-YAH-nee"],
+["your (plural owner)","vah"],
+["the main thing","prah-DʰAH-nahm"]],
+"p":[
+["Equal, your hearts","sah-MAH-nah hree-dah-YAH-nee vah"],
+["The head is the main thing","SHEE-rah prah-DʰAH-nahm"]],
+"g":["The end of the Rigveda","The first sentence is from the last verse of the Rigveda, which asks for agreement: may your intention be one, your hearts one, your mind one. Short pronouns, such as वः (vaḥ), your, never go first."]},
+
+{"n":"Words that went round the world",
+"w":[
+["duty/right order","DʰAHR-mah","What holds up the world, and what falls to each of us.","dʰah r mah"],
+["deed/action","KAHR-mah","","kah r mah"],
+["union/yoga","YOH-gah","A cousin of yoke and join.","yoh gah"],
+["soul/self","AHT-mah","","ah t mah"],
+["liberation","MOHKS-hah","Getting out of the wheel of births.","moh k shah"],
+["life","JEE-vah-nahm","A cousin of quick, in its old sense of alive.","jee vah nah m"]],
+"f":[
+["from the unreal","AH-sah-toh"],
+["me","mah"],
+["the real","sahd"],
+["lead","GAH-mah-yah"],
+["yoga (the)","YOH-gahsh"],
+["stilling the movements of the mind","cheet-tah-vreet-tee-nee-ROH-dʰah"]],
+"p":[
+["From the unreal lead me to the real","AH-sah-toh mah sahd GAH-mah-yah"],
+["Yoga is stilling the movements of the mind","YOH-gahsh cheet-tah-vreet-tee-nee-ROH-dʰah"]],
+"g":["The world is one family","A Sanskrit proverb says: “this one is mine, that one is a stranger”, so reckon the small-minded, and for the generous the whole world is one family. It is written at the entrance to the Parliament of India. The second sentence is the oldest and most famous definition of yoga: it speaks not of postures but of calming the mind."]}],
+
+"alfabeto":{"texto":"Devanagari is the alphabet in which Sanskrit is written today, and Hindi and Marathi too. For centuries Sanskrit was written in the letters of each region. It goes from left to right and the letters hang from a line. Each consonant has an a inside. To change it, you attach a sign: का kā, कि ki, की kī, कु ku, कू kū, कृ kṛ, के ke, कै kai, को ko, कौ kau. A little tail below, क्, takes the vowel away. When two consonants come together they melt into a single figure: क्ष kṣa, त्र tra, ज्ञ jña. A dot above, ं, is a nasal, and two dots after, ः, a breath. The order is no accident: Indian grammarians arranged the sounds by the place in the mouth where they are made. Tap a letter to see an example.",
+"letras":[
+["","a","Short a goes inside every consonant, unwritten: क is ka."],
+["","aa","A long a, as in father. Attached to a consonant, का."],
+["","i","Attached to a consonant it is written before it, though it sounds after: कि, ki."],
+["","ee","A long i, as in see: की."],
+["","u","It goes below: कु."],
+["","oo","A long u, as in moon: कू."],
+["","ri","An r that acts as a vowel. Today it is read ri: कृ. It is in Krishna."],
+["","ay","Always long: के."],
+["","ai","The two sounds in a row, as in my: कै."],
+["","oh","Always long: को."],
+["","au","The two sounds in a row, as in cow: कौ."],
+["","ka","As in skin, with no puff of breath."],
+["","kʰa","A k with a puff of breath after it, as in kin."],
+["","ga","As in get, always."],
+["","gʰa","A g with a puff of breath after it."],
+["","nga","The ng in sing. It nearly always goes before k or g."],
+["","cha","As in church."],
+["","chʰa","A ch with a puff of breath after it."],
+["","ja","The j in John."],
+["","jʰa","The one before with a puff of breath. It is very rare."],
+["","nya","The ny in canyon. It nearly always goes before c or j."],
+["","ta","With the tip of the tongue curled back."],
+["","tʰa","The tongue back and a puff of breath."],
+["","da","With the tip of the tongue curled back."],
+["","dʰa","The tongue back and a puff of breath."],
+["","na","An n with the tongue curled back."],
+["","ta","A t against the teeth."],
+["","tʰa","A t with a puff of breath. It isn't the th in think."],
+["","da","A d against the teeth."],
+["","dʰa","A d with a puff of breath. It is in dharma and in Buddha."],
+["","na","As in net."],
+["","pa","As in spin, with no puff of breath."],
+["","pʰa","A p with a puff of breath, as in pin. It isn't an f."],
+["","ba","As in bed."],
+["","bʰa","A b with a puff of breath."],
+["","ma","As in man."],
+["","ya","The y in yes."],
+["","ra","A light tap. Next to another consonant it becomes a little hook above or a little stroke below: र्क, क्र."],
+["","la","As in leaf."],
+["","va","Between v and w."],
+["","sha","The sh in show, with the tongue further forward."],
+["","sha","An sh with the tongue curled back."],
+["","sa","As in sun, it never buzzes."],
+["","ha","A breathy h."]],
+"grupos":[
+"Short and long vowels, two by two. This is how they are written at the start of a word.",
+"More vowels. ṛ counts as a vowel too: it is the one in Krishna, which is written kṛṣṇa.",
+"First row of consonants: they are made in the throat. Look at the order: plain, with breath, soft, soft with breath and nasal.",
+"Second row: on the palate, in the same order.",
+"Third row: with the tongue curled back. It is the most typical sound of India.",
+"Fourth row: against the teeth.",
+"Fifth row: with the lips.",
+"The four that are between vowel and consonant.",
+"The three s sounds and the h."],
+"ejemplos":["horse","sky","now","lord, god","water","up","sage, seer","one","Indra's elephant","boiled rice","medicine","crow","mouth","elephant","cloud","limb of the body","moon","shade","water","waterfall","five","crown","lesson","sword","firm","ear","thirst","chariot","god","honey","river","father","fruit","child","brother","mother","union","king","salt","wind","peace","flower","sun","hand"],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Indo-European",
+"Indo-Iranian",
+"Indo-Aryan"
+],
+"hablantes": "Hardly anyone as a mother tongue",
+"detalle": "In each census of India a few thousand people declare it as their language, but many are thought to do so because of its prestige. It isn't quite dead: people pray, sing, study and write in it, and it is one of the official languages recognised by the Indian Constitution.",
+"historia": [
+"The oldest text is the Rigveda, some thousand hymns composed between 1500 and 1200 BC by peoples who called themselves arya. They were handed down by heart for centuries.",
+"Around the 5th or 4th century BC, Panini described the language in some four thousand very short rules, one of the most admired grammars in history. From then on it was the language of religion, science and literature all over South Asia, like Latin in Europe.",
+"It is a distant relative of English, Greek and Latin. By comparing them, Europeans discovered the Indo-European family. In the 19th century some twisted the word arya to talk about races, something with no basis: Indo-Aryan is just the name of a branch of languages, that of Hindi, Bengali or Romani."
+],
+"fuentes": [
+[
+"Wikipedia: Sanskrit",
+"https://en.wikipedia.org/wiki/Sanskrit"
+],
+[
+"Wikipedia: Aṣṭādhyāyī",
+"https://en.wikipedia.org/wiki/A%E1%B9%A3%E1%B9%AD%C4%81dhy%C4%81y%C4%AB"
+],
+[
+"Wikipedia: Aryan",
+"https://en.wikipedia.org/wiki/Aryan"
+]
+]
+},
+
+"arte":"A temple of northern India with the sacred fire in front and two adorned elephants, above a lotus border that says namaste",
+
+"creditos":"# Sources of the Sanskrit course\n\nVariety: Classical Sanskrit, with some Vedic verses, which are older.\n\nSentences: 102 are quotations, or a continuous piece of one, from texts in the public domain checked on the [Sanskrit Wikisource](https://sa.wikisource.org). The other 27, the most everyday ones, are present-day examples from [Wiktionary](https://en.wiktionary.org/wiki/Category:Sanskrit_terms_with_usage_examples) (CC BY-SA 4.0) and are marked as such. In these the odd final -m has been joined with a dot, ṃ, as is customary.\n\nWords that are stuck together in the original have been separated where the spelling allows, so that they can be studied, and the change caused by the following word has been removed when that word isn't quoted. No words have been added.\n\nThe translations were written for the course.\n\nWords: checked in Wiktionary, nearly always under their stem (deva, not devaḥ). Five have no page of their own there: kṣamasva, a form of the verb kṣam-, and kṣudhita, śrānta, pādukā and taraṅga, which are common words in the classical dictionaries but could not be checked.\n\nTransliteration: IAST, the international one. Pronunciation guide: approximate, following traditional recitation. The stressed syllable follows the usual rule in European grammars; Vedic had a pitch accent.\n\nFlag: our own invented drawing. It is the Hindu swastika that faces left, 卍, sometimes called sauvastika, straight and with four dots, in vermilion on turmeric. It is a religious symbol, unrelated to the Nazi one: [Swastika](https://en.wikipedia.org/wiki/Swastika). Cover, border and lotuses: drawn for the app.\n\nNot all of these sentences still appear whole in the lessons: since the revision of December 2026 only a part is used, sometimes a continuous piece, so that none contains words that have not been taught before. The list below is that of the original quotations, in full.\n\n## Greetings\n- evaṃ bhavatu (present-day Wiktionary example)\n- svasti astu (present-day Wiktionary example)\n- namo namaste 'stu sahasrakṛtvaḥ (Bhagavad Gita)\n- satyam eva jayate nānṛtam (Mundaka Upanishad 3.1.6)\n\n## Questions\n- saḥ kaḥ (present-day Wiktionary example)\n- tvaṃ kutra yāsi (present-day Wiktionary example)\n- tvaṃ kathaṃ jānāsi (present-day Wiktionary example)\n- tvaṃ kiṃ vadasi (present-day Wiktionary example)\n\n## I, you, he, she\n- tat tvam asi (Chandogya Upanishad 6.8.7)\n- tvam ahaṃ ca (present-day Wiktionary example)\n- na bālaḥ asmi (present-day Wiktionary example)\n- bhakto 'si me sakhā ca (Bhagavad Gita)\n\n## How you feel\n- yasya buddhiḥ sa balavān (present-day Wiktionary example)\n- mahatī me vedanā vartate (Panchatantra)\n- tataḥ sukhino bhūtā vayam (Hitopadesha)\n- bubhukṣitaḥ kiṃ na karoti pāpam (Panchatantra)\n\n## Name and language\n- mama nāma rāmaḥ (present-day Wiktionary example)\n- kiṃ te nāma (Panchatantra)\n- saṃskṛte trīṇi vacanāni bhavanti (present-day Wiktionary example)\n- tadāpy enaṃ mitraṃ karomi (Panchatantra)\n- mā maivaṃ vada (Panchatantra)\n\n## The family\n- mātṛdevo bhava pitṛdevo bhava (Taittiriya Upanishad 1.11)\n- madhu dyaur astu naḥ pitā (Rigveda)\n- yataḥ sa pratipanno 'smākaṃ bhrātā (Panchatantra)\n- yathā dhenusahasreṣu vatso gacchati mātaram (Subhashita, a collection of maxims)\n\n## People\n- tava guravaḥ ke (present-day Wiktionary example)\n- sa vīro 'bhavat (present-day Wiktionary example)\n- śraddhāmayo 'yaṃ puruṣaḥ (Bhagavad Gita)\n- sakṛj jalpanti rājānaḥ sakṛj jalpanti paṇḍitāḥ (Chanakya Niti)\n\n## Eating\n- idaṃ phalaṃ madīyam (present-day Wiktionary example)\n- api tvaṃ matsyaṃ khāditum icchasi (present-day Wiktionary example)\n- annadānaṃ paraṃ dānam (Subhashita, a collection of maxims)\n- pṛthivyāṃ trīṇi ratnāni annam āpaḥ subhāṣitam (Chanakya Niti)\n\n## Drinking\n- tad udakaṃ kvāpy anveṣaya (Panchatantra)\n- vastrapūtaṃ jalaṃ pibet (Subhashita, a collection of maxims)\n- apāma somam amṛtā abhūma (Rigveda)\n- haṃso yathā kṣīram ivāmbumiśram (Subhashita, a collection of maxims)\n\n## The house\n- tad āgaccha me gṛham (Panchatantra)\n- evam uktvā gṛhaṃ pradhāvitaḥ (Panchatantra)\n- agnim īḍe purohitaṃ yajñasya devam ṛtvijam (Rigveda)\n- tṛṇāni śayyā vasanaṃ ca valkalam (Hitopadesha)\n\n## Animals\n- hastī śanaiḥ śanaiḥ calati (present-day Wiktionary example)\n- mādhvīr gāvo bhavantu naḥ (Rigveda)\n- na hi suptasya siṃhasya praviśanti mukhe mṛgāḥ (Hitopadesha)\n- citragrīvo nāma kapotarājo 'haṃ te suhṛt (Panchatantra)\n\n## What things are like\n- eṣaḥ caṣakaḥ laghuḥ (present-day Wiktionary example)\n- alpaś ca kālo bahavaś ca vighnāḥ (Subhashita, a collection of maxims)\n- ajo nityaḥ śāśvato 'yaṃ purāṇo (Bhagavad Gita)\n- mahājano yena gataḥ sa panthāḥ (Subhashita, a collection of maxims)\n\n## Colours and light\n- jyotiṣā bādhate tamaḥ (Rigveda)\n- tamaso mā jyotir gamaya (Brihadaranyaka Upanishad 1.3.28)\n- kākaḥ kṛṣṇaḥ pikaḥ kṛṣṇaḥ (Mandaramaranda Champu)\n- ud vayaṃ tamasas pari (Rigveda)\n\n## Numbers 1 to 5\n- ekaṃ sad viprā bahudhā vadanti (Rigveda)\n- te trayo 'pi agre prasthitāḥ (Panchatantra)\n- catvāri cihnāni vasanti dehe (Chanakya Niti)\n- asmākam ekaś caturtho mūḍhaḥ (Panchatantra)\n\n## Numbers 6 to 10\n- ṣaṭ vātāyanāni santi (present-day Wiktionary example)\n- sapta yuñjanti ratham ekacakram (Rigveda)\n- lālayet pañca varṣāṇi daśa varṣāṇi tāḍayet (Chanakya Niti)\n- navadvāre pure dehī (Bhagavad Gita)\n\n## The city\n- aham āpaṇaṃ gacchāmi (present-day Wiktionary example)\n- kena mārgeṇa gacchāmaḥ (Panchatantra)\n- asti draviḍeṣu kāñcī nāma nagarī (present-day Wiktionary example)\n- drutaṃ gamyatām asmāt sthānāt (Panchatantra)\n\n## Nature\n- sthāvarāṇāṃ himālayaḥ (Bhagavad Gita)\n- madhu kṣaranti sindhavaḥ (Rigveda)\n- nadīnāṃ bahavo 'mbuvegāḥ samudram evābhimukhā dravanti (Bhagavad Gita)\n- varaṃ vanaṃ vyāghragajādisevitam (Panchatantra)\n\n## The weather\n- jājvalyamānaḥ sūryaḥ (present-day Wiktionary example)\n- vṛthā vṛṣṭiḥ samudreṣu (Chanakya Niti)\n- kvedānīṃ sūryaḥ kaś ciketa (Rigveda)\n- uṣṇo dahati cāṅgāraḥ śītaḥ kṛṣṇāyate karam (Hitopadesha)\n\n## When\n- aham idānīṃ kiṃ kariṣyāmi (present-day Wiktionary example)\n- śvaḥ kāryam adya kurvīta (Subhashita, a collection of maxims)\n- vayaṃ tāvad rātrau na paśyāmaḥ (Panchatantra)\n- yā niśā sarvabhūtānāṃ tasyāṃ jāgarti saṃyamī (Bhagavad Gita)\n\n## Knowing\n- vidyā dadāti vinayam (Subhashita, a collection of maxims)\n- śraddhāvān labhate jñānam (Bhagavad Gita)\n- na hi jñānena sadṛśaṃ pavitram iha vidyate (Bhagavad Gita)\n- sarvanāśe samutpanne ardhaṃ tyajati paṇḍitaḥ (Panchatantra)\n\n## Buying and giving\n- kiyad asti tat (present-day Wiktionary example)\n- dhanena kiṃ yo na dadāti (present-day Wiktionary example)\n- bālikā vānarebhyaḥ phalāni yacchati (present-day Wiktionary example)\n- lobhaḥ pāpasya kāraṇam (Hitopadesha)\n\n## Health and help\n- nāsti jāgarito bhayam (Chanakya Niti)\n- dharmo rakṣati rakṣitaḥ (Mahabharata 3.30)\n- ahaṃ tvāṃ buddhiprabhāveṇa rakṣayiṣyāmi (Panchatantra)\n- nāsti kāmasamo vyādhir nāsti mohasamo ripuḥ (Chanakya Niti)\n\n## Bow, chariot and arrow\n- rāmaḥ śastrabhṛtām aham (Bhagavad Gita)\n- rathaṃ sthāpaya me 'cyuta (Bhagavad Gita)\n- gāṇḍīvaṃ sraṃsate hastāt (Bhagavad Gita)\n- pravṛtte śastrasaṃpāte dhanur udyamya pāṇḍavaḥ (Bhagavad Gita)\n\n## War and peace\n- dharmakṣetre kurukṣetre samavetā yuyutsavaḥ (Bhagavad Gita)\n- tasmād uttiṣṭha kaunteya yuddhāya kṛtaniścayaḥ (Bhagavad Gita)\n- aśāntasya kutaḥ sukham (Bhagavad Gita)\n- saṃdigdho vijayo yuddhe janānām iha yuddhyatām (Panchatantra)\n\n## The gods\n- devo devebhir ā gamat (Rigveda)\n- yānti devavratā devān (Bhagavad Gita)\n- yajñānāṃ japayajño 'smi (Bhagavad Gita)\n- atithidevo bhava (Taittiriya Upanishad 1.11)\n\n## Clothes and ornaments\n- saucikaḥ vastraṃ sīvyati (present-day Wiktionary example)\n- sūtre maṇigaṇā iva (Bhagavad Gita)\n- svahastagrathitā mālā (Chanakya Niti)\n- vāsāṃsi jīrṇāni yathā vihāya navāni gṛhṇāti naro 'parāṇi (Bhagavad Gita)\n\n## Every day\n- paṭhanti caturo vedān (Chanakya Niti)\n- yat karoṣi yad aśnāsi (Bhagavad Gita)\n- yaḥ paśyati sa paśyati (Bhagavad Gita)\n- kaṣṭena likhitaṃ granthaṃ yatnena paripālayet (Subhashita, a collection of maxims)\n\n## Want and can\n- yathecchasi tathā kuru (Bhagavad Gita)\n- na ca śaknomy avasthātum (Bhagavad Gita)\n- udyamena hi sidhyanti kāryāṇi na manorathaiḥ (Hitopadesha)\n- anekayuddhavijayī saṃdhānaṃ yasya gacchati (Panchatantra)\n\n## Coming and going\n- tvāṃ vinā na gamiṣyāmi (present-day Wiktionary example)\n- tat satvaram āgaccha (Panchatantra)\n- katham ahaṃ tatra gacchāmi (Panchatantra)\n- gacchat pipīlikā yāti yojanānāṃ śatāny api (Subhashita, a collection of maxims)\n\n## The sea\n- vāyur nāvam ivāmbhasi (Bhagavad Gita)\n- nodake śakaṭaṃ yāti na ca naur gacchati sthale (Hitopadesha)\n- gaganaṃ gaganākāraṃ sāgaraḥ sāgaropamaḥ (Subhashita, a collection of maxims)\n- senānīnām ahaṃ skandaḥ sarasām asmi sāgaraḥ (Bhagavad Gita)\n\n## The body\n- sarveṣu gātreṣu śiraḥ pradhānam (Chanakya Niti)\n- sarvendriyāṇāṃ nayanaṃ pradhānam (Chanakya Niti)\n- samānā hṛdayāni vaḥ (Rigveda)\n- kṣudraṃ hṛdayadaurbalyaṃ tyaktvottiṣṭha paraṃtapa (Bhagavad Gita)\n\n## Words that went round the world\n- yogaś cittavṛttinirodhaḥ (Yogasutra of Patanjali 1.2)\n- karmaṇy evādhikāras te mā phaleṣu kadācana (Bhagavad Gita)\n- udāracaritānāṃ tu vasudhaiva kuṭumbakam (Hitopadesha)\n- asato mā sad gamaya (Brihadaranyaka Upanishad 1.3.28)\n"}

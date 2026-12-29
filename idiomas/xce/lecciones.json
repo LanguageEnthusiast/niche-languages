@@ -1,0 +1,233 @@
+{"niveles":[
+["A0","El bronce de Botorrita","Leer trozos de la ley más larga en celtíbero y la dedicatoria al dios Lug: lo permitido, los edificios, los caminos y los campos.",[0,1,2,3,4,5,6,7]],
+["A1","Nombres, ciudades y pactos","Leer cómo se llamaba un celtíbero, los números, el dinero, las ciudades de las monedas y las tablillas de hospitalidad.",[8,9,10,11,12,13]]],
+
+"lecciones":[
+{"n":"Esto es válido",
+"w":[
+["soz","","esto","","",""],
+["augu","","válido/firme","","",""],
+["arestalo","","de la autoridad","","",""],
+["damai","","por orden","","",""],
+["silabur","","plata/dinero","","",""],
+["uta","","y","","",""]],
+"f":[
+["sazom","","bastante","","",""]],
+"p":[
+["soz augu arestalo damai","   ","Esto es válido por orden de la autoridad",[],""],
+["silabur sazom"," ","Dinero bastante",[],""]],
+"g":["Lo que queda de una lengua","El celtíbero lo hablaron hasta el siglo I o II los pueblos del Ebro medio y el alto Duero y Tajo: los de Numancia, Segeda o Bílbilis. Es una lengua celta, prima del galo y del irlandés. Quedan unas doscientas inscripciones, casi todas muy cortas. Los especialistas discuten muchas palabras: aquí va una de las traducciones propuestas, y pone «dudoso» donde menos seguridad hay. No se conoce ningún saludo. Debajo de cada palabra van sus signos.",[]]},
+
+{"n":"En este territorio",
+"w":[
+["eni","","en/dentro de","","",""],
+["touzei","","en el territorio","","",""],
+["somei","","en este","","",""],
+["saum","","de estos","","",""],
+["datuz","","debe dar","","",""],
+["dekameta","","diezmo","","",""]],
+"f":[
+["dekametinas","","los diezmos","","",""]],
+"p":[
+["somei eni touzei","  ","Dentro de este territorio",[],""],
+["saum dekametinas datuz","  ","De estos, debe dar los diezmos",[],""]],
+"g":["El final dice qué hace cada palabra","El celtíbero declina, como el latín. El -ei del final es «en»: touzei, en el territorio. Y -tuz es una orden: datuz, debe dar, que él dé. Es el pariente celta del latín dato.",[0,1]]},
+
+{"n":"Permitido y prohibido",
+"w":[
+["litom","","permitido","","",""],
+["nelitom","","no permitido","","",""],
+["nekue","","ni","","",""],
+["kombalkez","","se acordó","","Dudoso.",""],
+["trikantam","","asamblea/distrito","","Dudoso: unos lo entienden como una reunión y otros como un territorio.",""],
+["-kue","","y (pegado detrás)","","Como el latín -que.","kue"]],
+"f":[
+["daunei","","quemar (dudoso)","","",""]],
+"p":[
+["kombalkez nelitom"," ","Se acordó: no está permitido",[],""],
+["nekue daunei litom","  ","Ni está permitido quemar",[],""]],
+"g":["El bronce de Botorrita","Son palabras del gran bronce que apareció en 1970 en Botorrita, cerca de Zaragoza, la antigua Contrebia Belaisca. Parece una ley: dice qué no se puede hacer en un lugar, que quizá era sagrado, y qué paga el que lo haga. Unos leen daunei como quemar y otros como dar.",[0,1]]},
+
+{"n":"Cercado y sin cercar",
+"w":[
+["ankios","","cercado","","",""],
+["esankios","","sin cercar","","",""],
+["iste","","tanto/como","","",""],
+["es","","fuera de","","",""],
+["boustom","","establo","","",""],
+["ailam","","edificio de piedra","","",""]],
+"f":[
+["boustom-ve","","o un establo","","","boustomue"],
+["korvinom-ve","","o un corral (dudoso)","","","koruinomue"],
+["makasiam-ve","","o una tapia (dudoso)","","","makasiamue"],
+["ailam-ve","","o un edificio de piedra","","","ailamue"]],
+"p":[
+["iste ankios iste esankios","   ","Tanto cercado como sin cercar",[],""],
+["boustom-ve korvinom-ve"," ","O un establo, o un corral",[],"boustomue koruinomue"],
+["makasiam-ve ailam-ve"," ","O una tapia, o un edificio de piedra",[],"makasiamue ailamue"]],
+"g":["Ve, o; es, fuera","Ve quiere decir «o» y va pegado detrás, como -kue. Y es-, delante, quita: ankios, cercado; es-ankios, sin cercar. Es el mismo ex- del latín. En boustom está la palabra celta para la vaca, bou.",[0,1,2]]},
+
+{"n":"Obras",
+"w":[
+["kamanom","","camino","","De una palabra celta como esta viene «camino», a través del latín.",""],
+["ambidiseti","","que cerque","","",""],
+["usabituz","","debe excavar","","",""],
+["dinbituz","","debe construir","","",""],
+["ozas","","pies (medida)","","",""],
+["sues","","seis","","",""]],
+"f":[
+],
+"p":[
+["kamanom usabituz"," ","Debe excavar un camino",[],""],
+["ozas sues"," ","Seis pies",[],""],
+["ailam-ve ambidiseti"," ","O que cerque un edificio de piedra",[],"ailamue ambidiseti"]],
+"g":["La palabra camino","En España, Francia o Italia se dice camino, chemin o cammino gracias a los celtas: los romanos tomaron su palabra, camminus. Aquí está en celtíbero, kamanom. El que cercara algo tenía que dejar un paso de seis pies.",[0,1]]},
+
+{"n":"El agua y la tierra",
+"w":[
+["togoitei","","en Togotis","","Un lugar, o un dios.",""],
+["ios","","el que","","",""],
+["auzeti","","que conceda/que saque","","Dudoso.",""],
+["aratim","","tierra de labor","","",""],
+["dekametam","","el diezmo","","",""],
+["matus","","días propicios","","Dudoso.",""]],
+"f":[
+["vramtiom-ve","","para lo verde (dudoso)","","","uramtiomue"],
+["aratim-ve","","o para la tierra de labor","","","aratimue"]],
+"p":[
+["togoitei ios vramtiom-ve auzeti","   ","El que en Togotis saque (agua) para lo verde",[],"togoitei ios uramtiomue auzeti"],
+["aratim-ve dekametam datuz","  ","O para la tierra de labor, debe dar el diezmo",[],"aratimue dekametam datuz"]],
+"g":["Una ley de riegos","Las dos frases van seguidas en el bronce: el que saque agua para lo verde o para la tierra de labor debe pagar la décima parte. Es la lectura de Patrizia de Bernardo. Otros piensan que no se habla de agua, sino de lo que sobra.",[0,1]]},
+
+{"n":"El dios Lug",
+"w":[
+["Luguei","","a Lug","","El dios celta de las artes y los oficios.",""],
+["okris","","montes","","",""],
+["olokas","","huertos","","",""],
+["togias","","casas/tejados","","","toguias"],
+["erekaias","","campos/surcos","","",""],
+["komeimu","","dedicamos","","",""]],
+"f":[
+["sistat","","están","","",""],
+["to","","para","","",""],
+["araianom","","de labranza (dudoso)","","",""]],
+"p":[
+["okris olokas togias sistat Luguei","    ","Los montes, los huertos y las casas están (dedicados) a Lug",[],"okris olokas toguias sistat luguei"],
+["erekaias to Luguei araianom komeimu","    ","Dedicamos a Lug los campos de labranza",[],""]],
+"g":["Peñalba de Villastar","Cerca de Teruel, en un farallón de roca blanca de un kilómetro y medio, los celtíberos grabaron cientos de letreros. El mayor es esta dedicatoria a Lug, el dios que en Irlanda se llama Lugh y que dio nombre a Lyon, Lugdunum. Está escrito con letras latinas: los signos de debajo los pone este curso.",[0,1]]},
+
+{"n":"En Orosis",
+"w":[
+["Orosei","","en Orosis","","Un lugar.",""],
+["Ekueisui","","en Equeiso","","Otro lugar.",""],
+["Tigino","","del Tigino","","Quizá un río.","tiguino"],
+["tiatunei","","en los alrededores","","Dudoso.",""],
+["monima","","memoria","","",""],
+["bezom","","mina","","",""]],
+"f":[
+["Ekueisui-kue","","y en Equeiso","","","ekueisuikue"]],
+"p":[
+["eni Orosei uta Tigino tiatunei","    ","En Orosis y en los alrededores del Tigino",[],"eni orosei uta tiguino tiatunei"],
+["eni Orosei Ekueisui-kue","  ","En Orosis y en Equeiso",[],"eni orosei ekueisuikue"]],
+"g":["Dos maneras de decir y","Uta va entre las dos cosas, como nuestra y. Kue va pegado a la segunda: Orosei Ekueisui-kue. En latín pasaba igual con et y -que.",[0,1]]},
+
+{"n":"La familia",
+"w":[
+["bintis","","hijo (o magistrado)","","Dudoso: hay quien lee kentis, hijo.",""],
+["gentis","","descendiente","","","guentis"],
+["duater","","hija","","",""],
+["duateros","","nieto","","El hijo de la hija.",""],
+["viros","","hombre","","","uiros"],
+["kouneso","","vecino","","",""]],
+"f":[
+["letondu","","Letondo","","",""],
+["litokum","","de los Lítocos","","",""],
+["abulos","","de Ábulo","","",""],
+["ubokum","","de los Ubocos","","",""],
+["turo","","de Turo","","",""]],
+"p":[
+["letondu litokum abulos bintis","   ","Letondo, de los Lítocos, hijo de Ábulo",[],""],
+["letondu ubokum turo bintis","   ","Letondo, de los Ubocos, hijo de Turo",[],""]],
+"g":["Cómo se llamaba un celtíbero","El nombre completo tenía tres partes: el nombre propio, letondu; el grupo familiar, que acaba en -kum, litokum, «de los Lítocos»; y el nombre del padre, abulos, «de Ábulo». Duater, hija, es prima del inglés daughter.",[0,1]]},
+
+{"n":"Los nombres",
+"w":[
+["abulu","","Ábulo","","",""],
+["lubos","","Lubo","","",""],
+["melmu","","Melmo","","",""],
+["tirtu","","Tirto","","",""],
+["useizu","","Useizo","","",""],
+["retugenos","","Retógenes","","Quiere decir «nacido conforme a la ley».","retuguenos"]],
+"f":[
+["aiankum","","de los Ayancos","","",""],
+["tauro","","de Tauro","","",""],
+["kounesikum","","de los Cunésicos","","",""],
+["melmunos","","de Melmo","","",""]],
+"p":[
+["tirtu aiankum abulos bintis","   ","Tirto, de los Ayancos, hijo de Ábulo",[],""],
+["abulu aiankum tauro bintis","   ","Ábulo, de los Ayancos, hijo de Tauro",[],""],
+["lubos kounesikum melmunos bintis","   ","Lubo, de los Cunésicos, hijo de Melmo",[],""]],
+"g":["Retógenes de Numancia","El bronce termina con una lista de hombres, quizá los que aprobaron la ley. Retugenos se llamaba también el numantino que, según Apiano, cruzó de noche el cerco romano para pedir ayuda, en el año 133 antes de Cristo. No la consiguió, y Numancia cayó.",[0,1,2]]},
+
+{"n":"Contar",
+"w":[
+["tiris","","tres","","Dudoso.",""],
+["kantom","","cien","","",""],
+["novan","","nueve","","Sale dentro de un nombre: novantutas, «los nueve pueblos».","nouan"],
+["dekam","","diez","","Reconstruido a partir de dekameta.",""],
+["arzna","","parte","","",""],
+["olzo","","último","","",""]],
+"f":[
+["sanklistara","","sanclistara (¿una moneda?)","","",""]],
+"p":[
+["tiris matus"," ","Tres días propicios",[],""],
+["kantom sanklistara"," ","Cien sanclistara",[],""]],
+"g":["Números de familia","Tiris, sues, novan, dekam, kantom: tres, seis, nueve, diez, cien. Se parecen al latín tres, sex, novem, decem, centum porque las dos lenguas vienen del mismo tronco, el indoeuropeo. Nadie sabe qué era una sanclistara: lo que tenía que pagar el que incumplía.",[0,1]]},
+
+{"n":"Dinero y deudas",
+"w":[
+["arganto","","plata (metal)","","",""],
+["loutu","","carga","","",""],
+["esatui","","para saldar la deuda","","",""],
+["ibos","","con ellos/para ellos","","",""],
+["adizai","","en la obligación","","",""],
+["ekue","","y también","","",""]],
+"f":[
+["eisubos","","para los que están","","",""],
+["Lutorikum","","de los Lutóricos","","",""]],
+"p":[
+["silabur sazom ibos esatui","   ","Dinero bastante para saldar con ellos la deuda",[],""],
+["Lutorikum eisubos adizai","  ","Para los de los Lutóricos que están en la obligación",[],""]],
+"g":["El bronce de Torrijo","Apareció en 1996 en Torrijo del Campo, Teruel. Silabur es la misma palabra que el inglés silver y el alemán Silber: viajó por toda Europa, y nadie sabe de dónde salió. Esta traducción es de Blanca Prósper.",[0,1]]},
+
+{"n":"Las ciudades",
+"w":[
+["sekaiza","","Segeda","","Cerca de Calatayud. Por su muralla empezó la guerra con Roma en el 154 antes de Cristo.",""],
+["bilbiliz","","Bílbilis","","Junto a Calatayud.",""],
+["turiazu","","Turiaso","","Tarazona.",""],
+["sekobirikez","","Segóbriga","","Briga es «ciudad en alto».",""],
+["arekorata","","Arekorata","","Se ha buscado en Soria.",""],
+["usama","","Uxama","","Osma, en Soria.",""]],
+"f":[
+["bundalos","","Búndalos","","",""],
+["kortonei","","en Cortono","","",""]],
+"p":[
+["bundalos kortonei"," ","Búndalos, en Cortono",[],""],
+["eni Orosei"," ","En Orosis",[],""],
+["togoitei eni"," ","En Togotis",[],""]],
+"g":["Monedas con un jinete","Muchas ciudades celtíberas acuñaron moneda: delante, una cabeza de hombre; detrás, un jinete con lanza y el nombre de la ciudad con estos signos. Briga, la ciudad en alto, está en Segóbriga, y en Portugal, en Conímbriga.",[0]]},
+
+{"n":"El pacto",
+"w":[
+["kar","","pacto de hospitalidad","","",""],
+["gortika","","obligatorio","","Dudoso.",""],
+["veizos","","testigo","","Dudoso.","ueizos"],
+["vamos","","el más alto","","","uamos"],
+["rouzu","","rojo","","",""],
+["louzu","","libre","","",""]],
+"f":[
+["turiasika","","de Turiaso","","",""]],
+"p":[
+["turiasika kar"," ","Pacto de hospitalidad de Turiaso",[],""],
+["soz augu arestalo","  ","Esto es válido: (orden) de la autoridad",[],""]],
+"g":["Has llegado al final","Cuando dos familias o dos ciudades pactaban ayudarse, partían en dos una tablilla de bronce, la tésera, con forma de manos que se dan, de jabalí o de caballo. Cada parte guardaba su mitad, y al juntarlas se reconocían. Con esto has visto buena parte de lo que se entiende de la lengua celtíbera.",[0]]}]}

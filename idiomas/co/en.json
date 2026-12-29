@@ -1,0 +1,683 @@
+{"niveles":[
+["First steps","Say hello, introduce yourself, the family, eating and drinking, animals, counting and the days."],
+["The island","Sea and mountain, shopping and travelling, asking for help, and lots of proverbs."]],
+
+"lecciones":[
+{"w":[
+["good morning","bon-DYOR-noo"],
+["good evening","BOH-nah SEH-rah"],
+["good night","ah BOH-nah NOT-teh","Said when going to bed."],
+["hello","sah-LOO-teh"],
+["goodbye","ahb-beh-DEH-chee"],
+["thank you/thanks","GRAH-tsyeh"]],
+"f":[],
+"p":[
+["Good morning!","bon-DYOR-noo"],
+["Hello!","sah-LOO-teh"],
+["Good night!","ah BOH-nah NOT-teh"],
+["Thank you!","GRAH-tsyeh"]],
+"g":["A language between two shores","Corsican is Corsica's own language. It is a sister of Tuscan, so it looks a lot like Italian, and any Italian or Spanish you know will help. Notice the final -u: where Italian and Spanish have -o, Corsican usually has -u. The guide under each word puts the stressed syllable in capitals."]},
+
+{"w":[
+["yes","yeh"],
+["no","ee-NOH"],
+["and","eh"],
+["well/fine","beh"],
+["please","per pyah-CHEH"],
+["thank you (polite)/I thank you","bee reeng-rah-TSYOO"]],
+"f":[
+["goes/is (going)","bah"]],
+"p":[
+["It is fine.","bah beh"],
+["I thank you.","bee reeng-rah-TSYOO"],
+["Fine, I thank you.","beh bee reeng-rah-TSYOO"]],
+"g":["Three letters for one sound","Chj and ghj are the most Corsican thing there is, and Italian doesn't have them. Chj sounds like a t and a y at once, as in tune said the British way; ghj, like dy, as in dune. Bonghjornu is bon-DYOR-noo."]},
+
+{"w":[
+["how","KOO-moo"],
+["I","eh-YOO"],
+["I am/they are","soh"],
+["you are","see","It isn't “yes”: yes is iè."],
+["you are (polite)","SEE-teh"],
+["is","eh"]],
+"f":[
+["from/of","dee"],
+["Russia","ROO-ssyah"],
+["Tom","tom"]],
+"p":[
+["How are you?","KOO-moo see"],
+["How are you, sir or madam?","KOO-moo SEE-teh"],
+["I am Tom.","eh-YOO soh tom"],
+["I am from Russia.","eh-YOO soh dee ROO-ssyah"]],
+"g":["One verb to be","Sò, sì, hè do for everything, as in English: cumu sì, how are you; sò di Russia, I am from Russia. To be polite to one person you speak as if to several: site."]},
+
+{"w":[
+["my name is","mee TYAH-moo"],
+["your name is","tee TYAH-mee"],
+["your name is (polite)","bee tyah-MAH-teh"],
+["language/tongue","LEEN-gwah"],
+["people (a nation)","POH-poo-loo"],
+["Corsican","KOR-soo"]],
+"f":[
+["the (masculine)","oo"],
+["the (feminine)","ah"],
+["lost","PER-soo"],
+["lost (feminine)","PER-sah"]],
+"p":[
+["What is your name?","KOO-moo tee TYAH-mee"],
+["What is your name, sir or madam?","KOO-moo bee tyah-MAH-teh"],
+["Once the language is lost, the people are lost.","PER-sah ah LEEN-gwah PER-soo oo POH-poo-loo"]],
+"g":["The article is one letter","“The” is u for masculine words and a for feminine ones: u populu, a lingua. Before a vowel, both are l': l'omu, the man. This is one of the proverbs most repeated in Corsica, where the language is in danger."]},
+
+{"w":[
+["not (with a verb)","oon"],
+["at all/(strengthens the no)","MEEK-kah"],
+["I speak","PAHR-loo"],
+["do you speak/you speak (polite)","pahr-LAH-teh"],
+["I understand","kah-PEES-koo"],
+["English","eeng-LEH-seh"]],
+"f":[],
+"p":[
+["I don't speak English.","oon PAHR-loo MEEK-kah eeng-LEH-seh"],
+["Do you speak English?","pahr-LAH-teh eeng-LEH-seh"],
+["I don't understand.","oon kah-PEES-koo MEEK-kah"]],
+"g":["Not, in two pieces","To say not, put ùn before the verb and, very often, micca after it: ùn capiscu micca. Micca was “crumb”: I don't understand a crumb. Innò is the no you answer with."]},
+
+{"w":[
+["father/dad","BAHB-boo"],
+["mother/mum","MAH-mah"],
+["son","fee-LYOH-loo"],
+["daughter","FEE-lyah"],
+["family","fah-MEE-lyah"],
+["beautiful (feminine)","BEH-lah"]],
+"f":[
+["such/like","tahl"],
+["a (feminine)","OO-nah"],
+["begins","koo-MEN-chah"],
+["always","SEM-preh"],
+["through/for","per"],
+["dear (feminine)","KAH-rah"]],
+"p":[
+["Like father, like son.","tahl BAHB-boo tahl fee-LYOH-loo"],
+["Dear mother!","MAH-mah KAH-rah"],
+["A beautiful family always begins with a beautiful daughter.","OO-nah BEH-lah fah-MEE-lyah koo-MEN-chah SEM-preh per OO-nah BEH-lah FEE-lyah"]],
+"g":["Gli","Gli is the lli in million: figliolu, fee-LYOH-loo; famiglia, fah-MEE-lyah. The proverbs in this course are traditional: they were collected from people's own mouths."]},
+
+{"w":[
+["house/home","KAH-sah"],
+["wife","MOH-lyeh"],
+["sisters","soo-REH-leh"],
+["has","ah"],
+["master/owner","pah-TROH-neh"],
+["without","SEN-tsah"]],
+"f":[
+["my","moh"],
+["two (feminine)","DOO-yeh"],
+["ship","NAH-beh"],
+["helm/rudder","tee-MOH-neh"],
+["first","PREE-mah"]],
+"p":[
+["My wife has two sisters.","ah moh MOH-lyeh ah DOO-yeh soo-REH-leh"],
+["A house without a master is a ship without a helm.","KAH-sah SEN-tsah pah-TROH-neh eh NAH-beh SEN-tsah tee-MOH-neh"],
+["First comes me.","PREE-mah soh eh-YOO"]],
+"g":["The my wife","With my, your and his you add “the”: a mo moglie, literally “the my wife”. Hà is has, and hè, is: only one letter changes."]},
+
+{"w":[
+["man","OH-moo"],
+["woman","DOH-nah"],
+["child/boy","tsee-TEH-loo"],
+["old","BEH-tyoo"],
+["makes/does","FAH-cheh"],
+["more","pyoo"]],
+"f":[
+["unmakes/undoes","SFAH-cheh"],
+["friends","ah-MEE-chee"],
+["deals/agreements","PAHT-tee"],
+["clear (plural)","TYAH-ree"],
+["dear (plural)","KAH-ree"]],
+"p":[
+["Woman makes the man.","ah DOH-nah FAH-cheh LOH-moo"],
+["A woman makes and unmakes a house.","OO-nah DOH-nah FAH-cheh eh SFAH-cheh OO-nah KAH-sah"],
+["Clear deals, dear friends.","PAHT-tee TYAH-ree ah-MEE-chee KAH-ree"]],
+"g":["The plural ends in i","In the masculine, -u turns into -i: amicu, amici; caru, cari. In the feminine, -a turns into -e: donna, donne. An s in front is like English un-: face, sface, makes and unmakes."]},
+
+{"w":[
+["bread","PAH-neh"],
+["water","AHK-kwah"],
+["wine","BEE-noo"],
+["cheese","KAH-zhoo"],
+["egg","OH-boo"],
+["where","DOO-bah"]],
+"f":[
+["you like","tee PYAH-cheh"],
+["makes (also this way)","fah"],
+["mud","FAHN-gah"],
+["good (before a noun)","bon"],
+["blood","SAHN-geh"]],
+"p":[
+["Where is the bread?","DOO-bah eh oo PAH-neh"],
+["You like bread.","tee PYAH-cheh oo PAH-neh"],
+["Water makes mud, wine makes good blood.","LAHK-kwah fah FAHN-gah oo BEE-noo fah bon SAHN-geh"]],
+"g":["Brocciu","The most famous cheese on the island is brocciu, fresh and made with the whey of sheep's or goat's milk. Sg before i sounds like the s in pleasure: casgiu, KAH-zhoo."]},
+
+{"w":[
+["beer","BYEH-rah"],
+["glass","bee-TYEH-roo"],
+["bottle","boot-TEE-lyah"],
+["big/large","GRAHN-deh"],
+["red","ROH-ssoo"],
+["white","BYAHN-koo"]],
+"f":[
+["a/an","oon"],
+["beers","BYEH-reh"]],
+"p":[
+["A large beer, please.","OO-nah GRAHN-deh BYEH-rah per pyah-CHEH"],
+["Two beers, please.","DOO-yeh BYEH-reh per pyah-CHEH"],
+["A glass of red wine, please.","oon bee-TYEH-roo dee BEE-noo ROH-ssoo per pyah-CHEH"],
+["A glass of white wine, please.","oon bee-TYEH-roo dee BEE-noo BYAHN-koo per pyah-CHEH"],
+["A bottle, please.","OO-nah boot-TEE-lyah per pyah-CHEH"]],
+"g":["Di, of","Di joins two things like English of: un bichjeru di vinu. Before a vowel it becomes d': d'acqua. Wine has been made in Corsica since the Greeks, and there is chestnut beer too."]},
+
+{"w":[
+["dog","KAH-neh"],
+["horse","kah-BAH-loo"],
+["pig","POR-koo"],
+["donkey","SOO-meh-reh"],
+["hen","dyah-LEE-nah"],
+["who/that/what","kee"]],
+"f":[
+["barks","ahb-BAH-dyah"],
+["eats","MAH-nyah"],
+["catches/takes","PEE-lyah"],
+["game (animals)/hunt","KAH-chah"],
+["is born","NAH-sheh"],
+["becomes","dee-BEN-tah"]],
+"p":[
+["The dog barks and the pig eats.","KAH-neh ahb-BAH-dyah eh POR-koo MAH-nyah"],
+["A dog that barks catches no game.","KAH-neh kee ahb-BAH-dyah oon PEE-lyah KAH-chah"],
+["Whoever is born a donkey does not become a horse.","kee NAH-sheh SOO-meh-reh oon dee-BEN-tah kah-BAH-loo"]],
+"g":["Free-range pigs","Inland, pigs roam free on the hills and eat chestnuts and acorns. From them come lonzu, coppa and prisuttu. Sc before e or i sounds like sh: nasce, NAH-sheh."]},
+
+{"w":[
+["one","OO-noo"],
+["two","dooy"],
+["three","treh"],
+["four","KWAHT-troo"],
+["five","CHEEN-kweh"],
+["six","say"]],
+"f":[
+["months","MEH-see"],
+["I have","AH-dyoo"],
+["seen (her)","BEES-tah"]],
+"p":[
+["One, two, three.","OO-noo dooy treh"],
+["Four, five, six.","KWAHT-troo CHEEN-kweh say"],
+["It is three months since I have seen her.","soh treh MEH-see kee oon LAH-dyoo MEEK-kah BEES-tah"]],
+"g":["Two, depending","Two changes: dui for masculine words and duie for feminine ones, as in duie surelle. Aghju is I have, for owning and for the past, as in English: aghju vistu, I have seen."]},
+
+{"w":[
+["seven","SET-teh"],
+["eight","OT-too"],
+["nine","NOH-beh"],
+["ten","DEH-cheh"],
+["hundred","CHEN-too"],
+["thousand","MEE-leh"]],
+"f":[
+["hours/o'clock","OH-reh"],
+["morning","MAH-neh"],
+["half","MEH-tsoo"]],
+"p":[
+["Seven, eight, nine, ten.","SET-teh OT-too NOH-beh DEH-cheh"],
+["Nine o'clock in the morning.","NOH-beh OH-reh dee MAH-neh"],
+["Seven o'clock in the evening.","SET-teh OH-reh dee SEH-rah"],
+["Half past seven.","SET-teh OH-reh eh MEH-tsoo"]],
+"g":["Seven hours","You tell the time with the word hours and no article: sette ore, seven o'clock. With è mezu you add the half."]},
+
+{"w":[
+["hour/time","OH-rah"],
+["now","ah-BAH"],
+["today","OH-dyeh"],
+["tomorrow","doo-MAH-neh"],
+["yesterday","EH-ree"],
+["excuse me","skoo-sah-TEH-mee"]],
+"f":[
+["we have","EH-moo"],
+["sung","kahn-TAH-too"],
+["we are","SEE-moo"],
+["Monday","LOO-nee"]],
+"p":[
+["Excuse me, what time is it?","skoo-sah-TEH-mee kee OH-rah eh"],
+["What time is it now?","kee OH-rah eh ah-BAH"],
+["Tomorrow is Monday.","doo-MAH-neh SEE-moo LOO-nee"],
+["Yesterday we sang.","EH-ree EH-moo kahn-TAH-too"],
+["Today is today and tomorrow is tomorrow.","OH-dyeh eh OH-dyeh eh doo-MAH-neh eh doo-MAH-neh"]],
+"g":["Singing in three voices","The paghjella is the island's best-known song: three men, three voices, no instruments. Since 2009 Unesco has had it on the list of heritage that must be saved."]},
+
+{"w":[
+["day","DYOR-noo"],
+["Tuesday","MAHR-tee"],
+["Wednesday","MER-koo-ree"],
+["Thursday","DYOH-bee"],
+["Friday","BEH-neh-ree"],
+["Saturday","SAHB-bah-too"]],
+"f":[
+["days","DYOR-nee"],
+["all/every","TOOT-tee"],
+["the (masculine plural)","ee"],
+["holiday/party","FES-tah"],
+["you","too"],
+["we will come back","bool-teh-REH-moo"]],
+"p":[
+["Not every day is a holiday.","oon eh MEEK-kah TOOT-tee ee DYOR-nee FES-tah"],
+["Today me, tomorrow you.","OH-dyeh eh-YOO doo-MAH-neh too"],
+["We will come back tomorrow.","bool-teh-REH-moo doo-MAH-neh"]],
+"g":["The days","They are named after the Roman gods, and English did the same with its own: marti is Mars's day, Tuesday is Tiw's. Sunday is dumenica, the Lord's day. Inside bonghjornu there is ghjornu, day."]},
+
+{"w":[
+["eye","OH-tyoo"],
+["heart","KOH-reh"],
+["hand","MAH-noo"],
+["mouth","BOK-kah"],
+["head","KAH-poo"],
+["tooth","DEN-teh"]],
+"f":[
+["if","s"],
+["sees","BEH-deh"],
+["wants","BOH-leh"],
+["eyes","OH-tyee"],
+["out","FOH-rah"],
+["sorrow/pain","PEH-nah"]],
+"p":[
+["If the eye does not see, the heart does not want.","SOH-tyoo oon BEH-deh KOH-reh oon BOH-leh"],
+["Eyes are made of water.","LOH-tyee soh DAHK-kwah"],
+["Out with the tooth, out with the pain.","FOH-rah oo DEN-teh FOH-rah ah PEH-nah"]],
+"g":["The evil eye","In Corsica, l'ochju is also the evil eye. It is lifted by a woman, the signadora, with a plate of water, a few drops of oil and a prayer that is only taught on Christmas Eve."]},
+
+{"w":[
+["sea","MAH-reh"],
+["sky/heaven","CHEH-loo"],
+["black","NEH-roo"],
+["green","BER-deh"],
+["blue","toor-KEE-noo"],
+["yellow","DYAH-loo"]],
+"f":[
+["bathed (feminine)","bah-NYAH-tah"],
+["by/from","dah"],
+["the (in poetry)","loo"]],
+"p":[
+["Water goes to the sea.","LAHK-kwah bah ah oo MAH-reh"],
+["Water from the sky.","AHK-kwah dee oo CHEH-loo"],
+["Bathed by the sea.","bah-NYAH-tah dah loo MAH-reh"]],
+"g":["Isle of Beauty","The Greeks called it Kallisté, the most beautiful, and in France they call it the Isle of Beauty. The last line is by Santu Casanova: he is speaking of Corsica. In poems you will see lu and la instead of u and a."]},
+
+{"w":[
+["weather/time","TEM-poo"],
+["sun","SOH-leh"],
+["moon","LOO-nah"],
+["wind","BEN-too"],
+["snow","NEH-beh"],
+["it rains","PYOH-beh"]],
+"f":[
+["rainbow","AHR-koo"],
+["fine/lovely","bel"],
+["is hoped for","see SPEH-rah"],
+["stays awake","BEH-dyah"],
+["sleeps","DOR-meh"],
+["rises/comes out","SOR-teh"]],
+"p":[
+["Rainbow at evening, fine weather is hoped for.","AHR-koo dee SEH-rah bel TEM-poo see SPEH-rah"],
+["Whoever stays awake by moonlight sleeps in the sun.","kee BEH-dyah ah ah LOO-nah DOR-meh ah oo SOH-leh"],
+["The sun rises for everyone.","oo SOH-leh SOR-teh per TOOT-tee"]],
+"g":["Snow and beach","The island is a mountain in the sea: Monte Cintu is over 2,700 metres high and has snow until summer. The south-west wind, u libecciu, is the most feared."]},
+
+{"w":[
+["January","dyeh-NAH-dyoo"],
+["February","feh-RRAH-dyoo"],
+["May","MAH-dyoo"],
+["August","ah-OS-too"],
+["short","KOR-too"],
+["oil","OH-lyoo"]],
+"f":[
+["little February","feh-rrah-DYET-too"],
+["cursed","mah-lah-DET-too"],
+["nights","seh-RAH-teh"],
+["days (long)","dyoor-NAH-teh"],
+["grape must","MOS-too"]],
+"p":[
+["February, little February, short and cursed.","feh-RRAH-dyoo feh-rrah-DYET-too KOR-too eh mah-lah-DET-too"],
+["January nights and May days.","seh-RAH-teh dee dyeh-NAH-dyoo eh dyoor-NAH-teh dee MAH-dyoo"],
+["August rain, oil and must.","AHK-kwah dah-OS-too OH-lyoo eh MOS-too"]],
+"g":["Short and cursed","In Spain February is mad, and in Corsica it is short and cursed. Country proverbs are alike from one end of the Mediterranean to the other."]},
+
+{"w":[
+["scrubland/bush","MAH-tyah"],
+["stone","PEH-trah"],
+["fire","FOH-koo"],
+["word","pah-ROH-lah"],
+["alone","SOH-loo"],
+["false","FAHL-soo"]],
+"f":[
+["given","DAH-tah"],
+["thrown","lahm-PAH-tah"],
+["they take back","ree-PEE-lyah-noo"],
+["live/to live","kahm-PAH"],
+["let him take","PEE-lyee"],
+["alder","AHL-tsoo"]],
+"p":[
+["A word given and a stone thrown can never be taken back.","pah-ROH-lah DAH-tah eh PEH-trah lahm-PAH-tah oon see ree-PEE-lyah-noo pyoo"],
+["Whoever wants to live alone, let him take to the scrubland.","kee BOH-leh kahm-PAH SOH-loo PEE-lyee ah MAH-tyah"],
+["Alder fire, false fire.","FOH-koo DAHL-tsoo FOH-koo FAHL-soo"]],
+"g":["Taking to the maquis","The machja is the thick scrub of rockrose, heather and strawberry trees. Bandits hid in it and, during the war, so did the resistance: that is where the word maquis comes from. Alder gives a lot of flame and little heat."]},
+
+{"w":[
+["train","TREH-noo"],
+["ticket","bee-LYET-too"],
+["turn","TOOR-nah"],
+["left","MAHN-kah"],
+["right","DREET-tah"],
+["street/road","STRAH-dah"]],
+"f":[
+["this","stoo"],
+["Bastia","bahs-TEE-ah"]],
+"p":[
+["Where does this train go?","DOO-bah bah stoo TREH-noo"],
+["A ticket to Bastia, please.","oon bee-LYET-too per bahs-TEE-ah per pyah-CHEH"],
+["Turn left.","TOOR-nah ah MAHN-kah"],
+["Turn right.","TOOR-nah ah DREET-tah"]],
+"g":["The train that trembles","A small train crosses the mountains between Bastia, Corte and Ajaccio. People call it u trinighellu, the little train that trembles. Duva means where, and where to."]},
+
+{"w":[
+["how much","KWAHN-too"],
+["costs","KOS-tah"],
+["expensive/dear","KAH-roo"],
+["too/too much","TROP-poo"],
+["bag","SAHK-koo"],
+["I want","BOH-lyoo"]],
+"f":[
+["of it/some","neh"],
+["spoils","STROP-pyah"]],
+"p":[
+["How much does it cost?","KWAHN-too KOS-tah"],
+["It is too expensive.","eh TROP-poo KAH-roo"],
+["I don't want any.","oon neh BOH-lyoo MEEK-kah"],
+["Too much spoils.","oo TROP-poo STROP-pyah"]],
+"g":["Ne, of it","Ne points to something already mentioned: ùn ne vogliu micca, I don't want any of it. French and Italian have it too."]},
+
+{"w":[
+["help","ah-ee-OO-tah"],
+["doctor","doot-TOH-reh"],
+["injured/hurt","feh-REE-too"],
+["ill/sick","mah-LAH-too"],
+["need","bee-SOH-nyoo"],
+["emergency","oor-DJEN-tsah"]],
+"f":[],
+"p":[
+["Help!","ah-ee-OO-tah"],
+["I am injured.","soh feh-REE-too"],
+["It is an emergency.","eh OO-nah oor-DJEN-tsah"],
+["I have need of a doctor.","AH-dyoo bee-SOH-nyoo dee oon doot-TOH-reh"],
+["I have lost my bag.","AH-dyoo PER-soo oo moh SAHK-koo"]],
+"g":["I have need","To need is avè bisognu di, to have need of. And with aghju and a participle you tell what has happened: aghju persu, I have lost."]},
+
+{"w":[
+["love","ah-MOH-reh"],
+["blind","CHEH-koo"],
+["evil/harm/bad","MAH-leh"],
+["fear","pah-OO-rah"],
+["can (he)","poh"],
+["cure/to cure","gwah-REE"]],
+"f":[
+["neither/nor","neh"],
+["apothecary","spee-TSYAH-leh"],
+["sickness/ill (before a word)","mahl"]],
+"p":[
+["Love is blind.","lah-MOH-reh eh CHEH-koo"],
+["Neither apothecary nor doctor can cure love sickness.","neh spee-TSYAH-leh neh doot-TOH-reh poh gwah-REE oo mahl dah-MOH-reh"],
+["Whoever does no harm has no fear.","kee oon FAH-cheh MAH-leh oon ah pah-OO-rah"]],
+"g":["Infinitives with an accent","Verbs have lost the -re of Latin and end in a stressed vowel: guarì, to cure; parlà, to speak; pudè, to be able. Hà paura is “he has fear”, he is afraid."]},
+
+{"w":[
+["life","BEE-tah"],
+["hope","speh-RAHN-tsah"],
+["lives","KAHM-pah"],
+["alive","BEE-boo"],
+["dead","MOR-too"],
+["there is/there are","chee eh"]],
+"f":[
+["as long/so much","TAHN-too"],
+["he/it","EH-loo"],
+["is learnt","see neem-PAH-rah"],
+["is worth","BAH-leh"],
+["than","keh"]],
+"p":[
+["As long as there is life, there is hope.","TAHN-too KEH-loo chee eh BEE-tah chee eh speh-RAHN-tsah"],
+["The more one lives, the more one learns.","pyoo see KAHM-pah eh pyoo see neem-PAH-rah"],
+["A live donkey is worth more than a dead doctor.","BAH-leh pyoo oon SOO-meh-reh BEE-boo keh oon doot-TOH-reh MOR-too"],
+["Now alive, now dead.","OH-rah BEE-boo OH-rah MOR-too"]],
+"g":["More than","To compare, use più… chè: vale più… chè. Ci hè is there is, both for one thing and for many."]},
+
+{"w":[
+["village","pah-EH-seh"],
+["church","DYEH-zhah"],
+["bell","kahm-PAH-nah"],
+["school","SKOH-lah"],
+["place","LOH-koo"],
+["in","een"]],
+"f":[
+["so many","TAHN-tee"],
+["villages","pah-EH-zee"],
+["so many (feminine)","TAHN-teh"],
+["customs","oo-SAHN-tseh"],
+["mine/my","myoh"],
+["some","kwahl-KEE"]],
+"p":[
+["So many villages, so many customs.","TAHN-tee pah-EH-zee TAHN-teh oo-SAHN-tseh"],
+["My village.","oo myoh pah-EH-seh"],
+["It is raining in some place.","een kwahl-KEE LOH-koo PYOH-beh"]],
+"g":["Villages up high","The old villages are on the slopes, far from the coast, for fear of the Barbary pirates. By the sea there are still dozens of round towers that Genoa built to keep watch."]},
+
+{"w":[
+["book","LEE-broo"],
+["read (order)","LEH-dyee"],
+["is said","see DEE-cheh"],
+["speak/to speak/talk","pahr-LAH"],
+["sing/to sing","kahn-TAH"],
+["work/to work","trah-bahg-LYAH"]],
+"f":[
+["that","EE-ssoo"]],
+"p":[
+["Read that book!","LEH-dyee EE-ssoo LEE-broo"],
+["How do you say it in Corsican?","KOO-moo see DEE-cheh een KOR-soo"],
+["Wine makes you talk.","oo BEE-noo FAH-cheh pahr-LAH"]],
+"g":["This, that","Stu is this, issu is that, near you, and quellu, that one over there: three distances. Corsican is taught in schools and has a university in Corte, but the only official language is French."]},
+
+{"w":[
+["I can","POH-ssoo"],
+["I must","DEH-boo"],
+["telephone/to telephone","teh-leh-foo-NAH"],
+["lawyer","ah-boo-KAH-too"],
+["mistake","SBAH-lyoo"],
+["police","poo-LEE-tsah"]],
+"f":[
+["I would like","boo-deh-RYOO"]],
+"p":[
+["Can I telephone?","POH-ssoo teh-leh-foo-NAH"],
+["It is a mistake.","eh oon SBAH-lyoo"],
+["I would like to speak to a lawyer.","boo-deh-RYOO pahr-LAH ah oon ah-boo-KAH-too"]],
+"g":["Speaking to","You speak to someone, as in English: parlà à un avucatu. Possu, I can; vogliu, I want; devu, I must: the verb comes straight after."]},
+
+{"w":[
+["better","MEH-lyoo"],
+["little (not much)","POH-koo"],
+["people","DYEN-teh"],
+["silver","ahr-DYEN-too"],
+["money","SOL-dee"],
+["thing","KOH-sah"]],
+"f":[
+["the (feminine plural)","eh"],
+["things","KOH-seh"],
+["crooked","TOR-teh"],
+["break","STRAHP-pah-noo"]],
+"p":[
+["Better little than nothing.","eh MEH-lyoo POH-koo keh MEEK-kah"],
+["People are better than silver.","eh MEH-lyoo DYEN-teh keh ahr-DYEN-too"],
+["Better the egg today than the hen tomorrow.","MEH-lyoo OH-dyeh LOH-boo keh doo-MAH-neh ah dyah-LEE-nah"],
+["Crooked things break.","eh KOH-seh TOR-teh STRAHP-pah-noo"]],
+"g":["Micca is nothing too","Here you can see that micca is “nothing”: megliu pocu chè micca. The plural of a is e, with no accent: e cose, the things. With an accent, è means and."]},
+
+{"w":[
+["bed","LET-too"],
+["beauty","beh-LEH-tsah"],
+["hurry/rush","FOO-ryah"],
+["rest","AH-zhoo"],
+["star","STEH-lah"],
+["dream/sleep","soh-NYOO"]],
+"f":[
+["each/every","OH-nyee"],
+["fleas","POOL-djee"],
+["we are (also this way)","SEH-moo"],
+["starving","fah-MEE-tee"]],
+"p":[
+["In every bed there are fleas.","een OH-nyee LET-too chee eh POOL-djee"],
+["You can't eat beauty.","beh-LEH-tsah oon see neh MAH-nyah"],
+["Rush in the morning, rest in the evening.","FOO-ryah dee MAH-neh AH-zhoo dee SEH-rah"],
+["We are starving.","SEH-moo fah-MEE-tee"]],
+"g":["North and south","Corsican changes from one side of the mountains to the other. In the north, cavallu, ghjallina and mare; in the south, cavaddu, ghjaddina and mari. This course follows the north."]},
+
+{"w":[
+["God","dyoo"],
+["saint","SAHN-too"],
+["priest","PREH-teh"],
+["Christmas","nah-TAH-leh"],
+["Easter","PAHS-kwah"],
+["disposes/decides","dees-POH-neh"]],
+"f":[
+["proposes","proo-POH-neh"],
+["joke","SKER-tsah"],
+["with","koo"],
+["lads/servants","FAHN-tee"],
+["saints","SAHN-tee"],
+["game (play)","DYOH-koo"]],
+"p":[
+["Man proposes and God disposes.","LOH-moo proo-POH-neh eh dyoo dees-POH-neh"],
+["Joke with the lads and not with the saints.","SKER-tsah koo ee FAHN-tee eh MEEK-kah koo ee SAHN-tee"],
+["Christmas at play, Easter by the fire.","nah-TAH-leh ah oo DYOH-koo PAHS-kwah ah oo FOH-koo"]],
+"g":["The anthem","Corsica has had an anthem since it was an independent country, between 1755 and 1769, led by Pasquale Paoli: Dio vi salvi Regina, a hymn to the Virgin. It is sung even at football matches."]},
+
+{"w":[
+["Corsica","KOR-see-kah"],
+["island","EE-soo-lah"],
+["world","MON-doo"],
+["land/earth","TEH-rrah"],
+["flower","FYOH-reh"],
+["spring","pree-mah-BEH-rah"]],
+"f":[
+["comes back","TOR-nah"],
+["the (feminine, in poetry)","lah"],
+["falls silent","KEH-tah"],
+["dies","MOH-reh"],
+["very","ah-SSY"],
+["precious","preh-TSYOH-soo"]],
+"p":[
+["Spring comes back.","TOR-nah lah pree-mah-BEH-rah"],
+["A very precious flower.","oon FYOH-reh ah-SSY preh-TSYOH-soo"],
+["A language falls silent, a people dies.","OO-nah LEEN-gwah see KEH-tah oon POH-poo-loo see MOH-reh"]],
+"g":["You have reached the end","The Moor's head on the flag wears its band on the forehead, not over the eyes: they say Paoli had it raised so that he could see, free. Now you can read the poems. Avvedeci!"]}],
+
+"poemas":{"titulo":"Poems","texto":"A lullaby and three poets of the island, explained word by word. Tap a line to see what it says.",
+"poemas":[
+{"d":"1930",
+"c":"The beginning of a poem about the island's history. In 1896 Casanova founded A Tramuntana, the first newspaper in Corsican. In poems the article is sometimes lu and la, as in the old language.",
+"v":[
+["Crowned with forests,","koo-roo-NAH-tah dee BOS-kee",[["crowned","koo-roo-NAH-tah"],["forests","BOS-kee"]]],
+["bathed by the sea,","bah-NYAH-tah dah loo MAH-reh",[["bathed","bah-NYAH-tah"],["sea","MAH-reh"]]],
+["at the feet of an altar","ah ee PEH-dee doon ahl-TAH-reh",[["feet","PEH-dee"],["altar","ahl-TAH-reh"]]],
+["on her knees.","een-dyee-noo-TYAH-tah",[["kneeling","een-dyee-noo-TYAH-tah"]]],
+["Always martyred","SEM-preh mahr-tee-ree-TSAH-tah",[["always","SEM-preh"]]],
+["by Turks and by Christians","dah TOOR-kee eh dah krees-TYAH-nee",[["Turks","TOOR-kee"],["Christians","krees-TYAH-nee"]]],
+["on the mountains, on the plains","een lee MON-tee een lee PYAH-nee",[["mountains","MON-tee"],["plains","PYAH-nee"]]],
+["and through the valleys.","eh pah leh BAH-leh",[["valleys","BAH-leh"]]]],
+"q":[
+["Who is “crowned with forests”?","Corsica","A queen","The Virgin"],
+["How is the island?","On her knees","Asleep","Celebrating"],
+["Who has made her suffer?","Turks and Christians","Greeks and Phoenicians","The wolves"]]},
+
+{"d":"Canti Corsi, 1921",
+"c":"The first eight lines of a sonnet. The poet, who was a teacher, explains why he loves his language so much.",
+"v":[
+["Of Corsican I am always left craving more,","dee oo KOR-soo mee neh RES-too SEM-preh een BRAH-mah",[["I am left","mee neh RES-too"],["craving","BRAH-mah"]]],
+["and I would speak it everywhere, even in Paris;","eh oo pahr-lah-RYOO per-TOOT-too AHN-koo een pah-REE-djee",[["I would speak","pahr-lah-RYOO"],["everywhere","per-TOOT-too"],["Paris","pah-REE-djee"]]],
+["because that language was taught to me by mum,","per-KEH ssah LEEN-gwah ah mah eem-pah-RAH-tah MAH-mah",[["taught","eem-pah-RAH-tah"],["mum","MAH-mah"]]],
+["with no great effort or artifice.","SEN-tsah TAHN-teh fah-TEE-geh neh ahr-tee-FEE-chee",[["without","SEN-tsah"],["efforts","fah-TEE-geh"]]],
+["It reminds me of my relatives, and then of my friends;","mee rah-MEN-tah ee pah-REN-tee EP-poh lah-MEE-chee",[["reminds","rah-MEN-tah"],["and then","EP-poh"]]],
+["my companions' games, and what one loves","ee DYOH-kee dee ee koom-PAH-nyee eh KOH-sah SAH-mah",[["games","DYOH-kee"],["is loved","SAH-mah"]]],
+["when one is still a child - for no one plots","KWAHN-doo seh AHN-koo tsee-TEH-lee - kee oon see TRAH-mah",[["children","tsee-TEH-lee"],["still","AHN-koo"]]],
+["to do harm to anyone - and one is happy.","dee fah MAH-leh ah nee-SOO-noo - eh seh feh-LEE-chee",[["no one","nee-SOO-noo"],["happy","feh-LEE-chee"]]]],
+"q":[
+["Who taught him Corsican?","His mother","The school","A priest"],
+["Where would he speak it?","Even in Paris","Only in his village","Nowhere"],
+["Who does it remind him of?","Relatives and friends","Kings","Tourists"]]},
+
+{"d":"Published in 1923",
+"c":"A man from the mountains goes down to Bastia, is caught by the lebecciu, the south-west wind, and goes back to his hills. Lucciana signed as Vattelapesca, which means “goodness knows”.",
+"v":[
+["What an abyss, Bastia! I can't find a corner","kee sproo-FON-doo bahs-TEE-ah oon TROH-boo oon KAHN-too",[["abyss","sproo-FON-doo"],["I find","TROH-boo"],["corner","KAHN-too"]]],
+["where I can save myself from this gale:","dah poo-DEH mee sahl-BAH dah stoo ben-TAH-choo",[["save","sahl-BAH"],["gale","ben-TAH-choo"]]],
+["it blows from stern and bow, and right in my eyes","ah POP-pah eh ah prwah EH-loo SOF-fyah eh ah LOH-tyee NAHN-too",[["blows","SOF-fyah"],["on top","NAHN-too"],["eyes","OH-tyee"]]],
+["it hurls dust, and stones and rubble.","MAHN-dah eh pol-BAH-rah eh PEH-treh eh kahl-chee-NAH-choo",[["dust","pol-BAH-rah"],["stones","PEH-treh"]]]],
+"q":[
+["What gale is it?","The south-west wind","The north wind","A breeze"],
+["What does it throw in his eyes?","Dust and stones","Sea water","Snow"]]},
+
+{"a":"Traditional",
+"d":"Collected by Niccolò Tommaseo in 1842",
+"c":"A lullaby of the shepherds of the southern high mountains. It is in southern Corsican: zitedda, not zitella.",
+"v":[
+["In the mountains of Cuscionu","een lee MON-tee dee koo-SHOH-noo",[["mountains","MON-tee"]]],
+["a little girl had been born","BEH-rah NAH-too OO-nah tsee-TED-dah",[["born","NAH-too"],["little girl","tsee-TED-dah"]]],
+["and her dear grandmother","eh lah soh KAH-rah mah-MOH-nah",[["dear","KAH-rah"],["grandmother","mah-MOH-nah"]]],
+["sang her the lullaby","lee FAH-chah lah nah-nah-RED-dah",[["made, sang","FAH-chah"],["lullaby","nah-nah-RED-dah"]]],
+["and when she rocked her","eh kwahn-DED-dah lah-nah-NAH-bah",[["she","ED-dah"],["rocked to sleep","ah-nah-NAH-bah"]]],
+["this gift she prayed for.","stoo tah-LEN-too lee pree-GAH-bah",[["gift, luck","tah-LEN-too"],["prayed","pree-GAH-bah"]]],
+["Go to sleep for a little while","ahd-door-MEN-tah tee pahr-PEH-nah",[["fall asleep","ahd-door-MEN-tah"],["a little while","pahr-PEH-nah"]]],
+["grandmother's joy","ah-lee-GREH-tsah dee mah-MOH-nah",[["joy","ah-lee-GREH-tsah"]]],
+["for I have to get supper ready","KAH-dyoo dah ah-les-TEE lah CHEH-nah",[["get ready","ah-les-TEE"],["supper","CHEH-nah"]]],
+["and to sew the cloaks","eh dah KOO-zhah lee pee-LOH-nah",[["sew","KOO-zhah"],["goat-hair cloaks","pee-LOH-nah"]]]],
+"q":[
+["Who is singing?","The grandmother","The mother","The father"],
+["What does she have to make?","Supper","Bread","The bed"],
+["Where was the girl born?","In the mountains","In the harbour","In Bastia"]]}]},
+
+"info":{
+"familia": [
+"Indo-European",
+"Italic",
+"Romance",
+"Italo-Romance"
+],
+"hablantes": "Between 100,000 and 200,000",
+"detalle": "The figures vary a lot. Nearly everyone who speaks it also knows French, the only official language, and fewer and fewer families pass it on to their children. Unesco considers it definitely endangered.",
+"historia": [
+"It comes from Latin, and became Tuscan in the Middle Ages, when Pisa and then Genoa ruled the island. For centuries people spoke Corsican and wrote Italian.",
+"Between 1755 and 1769 Corsica was independent, with Pasquale Paoli and a university in Corte. In 1768 Genoa ceded the island to France, and a year later Napoleon was born in Ajaccio, and spoke Corsican before French.",
+"In 1896 Santu Casanova founded the first newspaper in Corsican, A Tramuntana. Since the 1970s there has been a movement for the language, the Riacquistu; it is taught in schools and at the University of Corte, reopened in 1981."
+],
+"fuentes": [
+[
+"Wikipedia: Corsican language",
+"https://en.wikipedia.org/wiki/Corsican_language"
+],
+[
+"Wikipedia: Santu Casanova",
+"https://fr.wikipedia.org/wiki/Santu_Casanova"
+],
+[
+"Wikipedia: Santu Casanova (in French)",
+"https://fr.wikipedia.org/wiki/Santu_Casanova"
+]
+]
+},
+
+"arte":"A round Genoese tower on a red cliff, with the sea, the snowy mountains of Corsica and a mouflon. In front, branches of strawberry tree",
+
+"creditos":"# Sources of the Corsican course\n\nVariety: northern Corsican (cismuntincu), in the spelling usual today.\n\nSentences: none of them is made up, except that in two travel sentences the phrasebook leaves a gap and here it says “Bastia” or nothing.\n\n- [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/).\n- Wikivoyage phrasebooks, [in English](https://en.wikivoyage.org/wiki/Corsican_phrasebook) and [in French](https://fr.wikivoyage.org/wiki/Guide_linguistique_corse), CC BY-SA. The phrasebooks don't say who wrote them or whether that person is a speaker.\n- Traditional proverbs: [Italian Wikiquote](https://it.wikiquote.org/wiki/Proverbi_corsi) and [Corsican Wikipedia](https://co.wikipedia.org/wiki/Pruverbii_corsi), CC BY-SA. Some were collected in the south (Frassetu, Azilonu) and here take the northern endings: amore for amori. The original is given.\n- Lines from the poems of the course.\n\nAccents have been written as is usual today: hè, sò, ùn. The originals don't always have them.\n\nWords: chosen from memory. They have not been checked one by one against a dictionary; many also appear in the sentences.\n\nPoems, in the public domain, read on the Corsican Wikipedia: Santu Casanova (1850-1936), Ghjuvan' Petru Lucciardi (1862-1928), Petru Lucciana (1832-1909) and the Nanna di u Cuscionu, collected by Tommaseo in 1842.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them. The pronunciation was adapted from the Spanish version of the course.\n\nFlag: our own drawing of the Moor's head, the emblem of the island. Cover and border: drawn for the app.\n=etiquetas\n\n## Saluti\n- Bonghjornu! — Good morning! ([Tatoeba 13044950](https://tatoeba.org/en/sentences/show/13044950), Obaul)\n- Salute! — Hello! ([Tatoeba 9802970](https://tatoeba.org/en/sentences/show/9802970), escudo119)\n- À bona notte! — Good night! ([Tatoeba 8396467](https://tatoeba.org/en/sentences/show/8396467), zarisi)\n- Grazie! — Thank you! ([Tatoeba 9802980](https://tatoeba.org/en/sentences/show/9802980), escudo119)\n\n## Iè è innò\n- Và bè. — It is fine. ([Tatoeba 9802975](https://tatoeba.org/en/sentences/show/9802975), escudo119)\n- Vi ringraziu. — I thank you. ([Tatoeba 8396465](https://tatoeba.org/en/sentences/show/8396465), zarisi)\n- Bè, vi ringraziu. — Fine, I thank you. (Wikivoyage)\n\n## Cumu sì?\n- Cumu sì? — How are you? ([Tatoeba 13741170](https://tatoeba.org/en/sentences/show/13741170), Spill8744)\n- Cumu site? — How are you, sir or madam? (Wikivoyage)\n- Eiu sò Tom. — I am Tom. ([Tatoeba 9802983](https://tatoeba.org/en/sentences/show/9802983), escudo119)\n- Eiu sò di Russia. — I am from Russia. ([Tatoeba 9803008](https://tatoeba.org/en/sentences/show/9803008), escudo119)\n\n## Cumu ti chjami?\n- Cumu ti chjami? — What is your name? ([Tatoeba 8396327](https://tatoeba.org/en/sentences/show/8396327), zarisi. Original: «Comu ti chjami?»)\n- Cumu vi chjamate? — What is your name, sir or madam? (Wikivoyage)\n- Persa a lingua, persu u populu. — Once the language is lost, the people are lost. (proverb)\n\n## Ùn capiscu micca\n- Ùn parlu micca inglese. — I don't speak English. ([Tatoeba 13207819](https://tatoeba.org/en/sentences/show/13207819), boracasli2)\n- Parlate inglese? — Do you speak English? (Wikivoyage)\n- Ùn capiscu micca. — I don't understand. (Wikivoyage)\n\n## A famiglia\n- Tal babbu, tal figliolu. — Like father, like son. (proverb. Original: «Tal calzu, tal magliolu, tal babbu, tal figliolu.»)\n- Mamma cara! — Dear mother! (verso: Corsica (Santu Casanova). Original: «O mamma cara !»)\n- Una bella famiglia cumencia sempre per una bella figlia. — A beautiful family always begins with a beautiful daughter. (proverb)\n\n## In casa\n- A mo moglie hà duie surelle. — My wife has two sisters. ([Tatoeba 13741242](https://tatoeba.org/en/sentences/show/13741242), Spill8744)\n- Casa senza patrone hè nave senza timone. — A house without a master is a ship without a helm. (proverb)\n- Prima sò eiu. — First comes me. (proverb. Original: «Prima sò eiu, eppo dopu u me figliolu.»)\n\n## Omi è donne\n- A donna face l'omu. — Woman makes the man. (proverb. Original: «A donna faci l'omu.»)\n- Una donna face è sface una casa. — A woman makes and unmakes a house. (proverb. Original: «Una donna faci e sfaci una casa.»)\n- Patti chjari, amici cari. — Clear deals, dear friends. (proverb)\n\n## U pane è u vinu\n- Duva hè u pane? — Where is the bread? ([Tatoeba 4919833](https://tatoeba.org/en/sentences/show/4919833), Balamax)\n- Ti piace u pane. — You like bread. ([Tatoeba 13741254](https://tatoeba.org/en/sentences/show/13741254), Spill8744)\n- L'acqua fà fanga, u vinu fà bon sangue. — Water makes mud, wine makes good blood. (proverb)\n\n## À u caffè\n- Una grande biera, per piacè. — A large beer, please. (Wikivoyage)\n- Duie biere, per piacè. — Two beers, please. (Wikivoyage. Original: «Una biera/duie biere, per piacè.»)\n- Un bichjeru di vinu rossu, per piacè. — A glass of red wine, please. (Wikivoyage. Original: «Un bichjeru di vinu rossu/biancu, per piacè.»)\n- Un bichjeru di vinu biancu, per piacè. — A glass of white wine, please. (Wikivoyage. Original: «Un bichjeru di vinu rossu/biancu, per piacè.»)\n- Una buttiglia, per piacè. — A bottle, please. (Wikivoyage)\n\n## L'animali\n- Cane abbaghja è porcu magna. — The dog barks and the pig eats. (proverb)\n- Cane chì abbaghja ùn piglia caccia. — A dog that barks catches no game. (proverb)\n- Chì nasce sumere ùn diventa cavallu. — Whoever is born a donkey does not become a horse. (proverb. Original: «À chì nasce sumere un diventa cavallu.»)\n\n## Unu, dui, trè\n- Unu, dui, trè. — One, two, three. ([Tatoeba 7918594](https://tatoeba.org/en/sentences/show/7918594), anonymous. Original: «Unu, dui, trè, quattru, cinque, séi, sétte, óttu, nóve, déce.»)\n- Quattru, cinque, sei. — Four, five, six. ([Tatoeba 7918594](https://tatoeba.org/en/sentences/show/7918594), anonymous. Original: «Unu, dui, trè, quattru, cinque, séi, sétte, óttu, nóve, déce.»)\n- Sò trè mesi chì ùn l'aghju micca vista. — It is three months since I have seen her. ([Tatoeba 8396471](https://tatoeba.org/en/sentences/show/8396471), zarisi)\n\n## Finu à mille\n- Sette, ottu, nove, dece. — Seven, eight, nine, ten. ([Tatoeba 7918594](https://tatoeba.org/en/sentences/show/7918594), anonymous. Original: «Unu, dui, trè, quattru, cinque, séi, sétte, óttu, nóve, déce.»)\n- Nove ore di mane. — Nine o'clock in the morning. (Wikivoyage)\n- Sette ore di sera. — Seven o'clock in the evening. (Wikivoyage)\n- Sette ore è mezu. — Half past seven. (Wikivoyage. Original: «30</nowiki> : sette ore è mezu»)\n\n## Chì ora hè?\n- Scusatemi, chì ora hè? — Excuse me, what time is it? ([Tatoeba 13741212](https://tatoeba.org/en/sentences/show/13741212), Spill8744)\n- Chì ora hè avà? — What time is it now? ([Tatoeba 13741219](https://tatoeba.org/en/sentences/show/13741219), Spill8744)\n- Dumane simu luni. — Tomorrow is Monday. ([Tatoeba 13741328](https://tatoeba.org/en/sentences/show/13741328), Spill8744)\n- Eri, emu cantatu. — Yesterday we sang. ([Tatoeba 13741269](https://tatoeba.org/en/sentences/show/13741269), Spill8744)\n- Oghje hè oghje è dumane hè dumane. — Today is today and tomorrow is tomorrow. (proverb. Original: «Oghji hè oghji è dumani hè dumani.»)\n\n## I ghjorni\n- Ùn hè micca tutti i ghjorni festa. — Not every day is a holiday. (proverb)\n- Oghje eiu, dumane tù. — Today me, tomorrow you. (proverb. Original: «Oghji eiu, dumani tù.»)\n- Vulteremu dumane. — We will come back tomorrow. ([Tatoeba 13741276](https://tatoeba.org/en/sentences/show/13741276), Spill8744)\n\n## L'ochju è u core\n- S'ochju ùn vede, core ùn vole. — If the eye does not see, the heart does not want. (proverb)\n- L'ochji sò d'acqua. — Eyes are made of water. (proverb. Original: «L'ochji sò d'aqua.»)\n- Fora u dente, fora a pena. — Out with the tooth, out with the pain. (proverb. Original: «Fora u denti, fora a pena.»)\n\n## U mare\n- L'acqua và à u mare. — Water goes to the sea. (proverb. Original: «L'aqua va à u mare.»)\n- Acqua di u celu. — Water from the sky. (verso: Lamentu di Togliaccia. Original: «S'è ùn era acqua di u celu,»)\n- Bagnata da lu mare. — Bathed by the sea. (verso: Corsica (Santu Casanova))\n\n## U tempu\n- Arcu di sera, bel tempu si spera. — Rainbow at evening, fine weather is hoped for. (proverb. Original: «Arcu di sera, bel' tempu si spera.»)\n- Chì veghja à a luna dorme à u sole. — Whoever stays awake by moonlight sleeps in the sun. (proverb)\n- U sole sorte per tutti. — The sun rises for everyone. (proverb. Original: «U soli sorti par tutti.»)\n\n## I mesi\n- Ferraghju, ferraghjettu, cortu è maladettu. — February, little February, short and cursed. (proverb. Original: «Ferraghju, Ferraghjettu, cortu e maladetu.»)\n- Serate di ghjennaghju è ghjurnate di maghju. — January nights and May days. (proverb)\n- Acqua d'aostu, oliu è mostu. — August rain, oil and must. (proverb. Original: «Aqua d'aostu, oliu e mostu.»)\n\n## A machja\n- Parola data è petra lampata ùn si ripiglianu più. — A word given and a stone thrown can never be taken back. (proverb)\n- Chì vole campà solu piglii a machja. — Whoever wants to live alone, let him take to the scrubland. (proverb)\n- Focu d'alzu, focu falsu. — Alder fire, false fire. (proverb)\n\n## In viaghju\n- Duva và stu trenu? — Where does this train go? (Wikivoyage. Original: «Induva và stu trenu/carru?»)\n- Un bigliettu per Bastia, per piacè. — A ticket to Bastia, please. (Wikivoyage. Original: «Un bigliettu per ____, per piacè.»)\n- Turna à manca. — Turn left. (Wikivoyage)\n- Turna à dritta. — Turn right. (Wikivoyage)\n\n## À cumprà\n- Quantu costa? — How much does it cost? (Wikivoyage)\n- Hè troppu caru. — It is too expensive. (Wikivoyage)\n- Ùn ne vogliu micca. — I don't want any. (Wikivoyage)\n- U troppu stroppia. — Too much spoils. (proverb)\n\n## Aiuta!\n- Aiuta! — Help! (Wikivoyage)\n- Sò feritu. — I am injured. (Wikivoyage)\n- Hè una urgenza. — It is an emergency. (Wikivoyage)\n- Aghju bisognu di un duttore. — I have need of a doctor. (Wikivoyage)\n- Aghju persu u mo saccu. — I have lost my bag. (Wikivoyage)\n\n## L'amore\n- L'amore hè cecu. — Love is blind. (proverb. Original: «L'amori hè cecu.»)\n- Nè spiziale nè duttore pò guarì u mal d'amore. — Neither apothecary nor doctor can cure love sickness. (proverb. Original: «Né spiziale né duttore pò guarì u mal' d'amore.»)\n- Chì ùn face male, ùn hà paura. — Whoever does no harm has no fear. (proverb)\n\n## A vita\n- Tantu ch'ellu ci hè vita, ci hè speranza. — As long as there is life, there is hope. (proverb. Original: «Tantu ch'eddu ci hè vita, ci hè speranza.»)\n- Più si campa è più si n'impara. — The more one lives, the more one learns. (proverb)\n- Vale più un sumere vivu chè un duttore mortu. — A live donkey is worth more than a dead doctor. (proverb)\n- Ora vivu, ora mortu. — Now alive, now dead. (proverb)\n\n## U paese\n- Tanti paesi, tante usanze. — So many villages, so many customs. (proverb)\n- U mio paese. — My village. (verso: U Mio Paese (Ghjuvan' Petru Lucciardi). Original: «L’amu più ch'è à me stessu, u mio paese !»)\n- In qualchì locu piove. — It is raining in some place. (proverb. Original: «Quandu si sente tunà in qualchì locu piove.»)\n\n## U corsu\n- Leghji issu libru! — Read that book! ([Tatoeba 13741292](https://tatoeba.org/en/sentences/show/13741292), Spill8744)\n- Cumu si dice in corsu? — How do you say it in Corsican? (Wikivoyage. Original: «Cumu si dice _____ in corsu ?»)\n- U vinu face parlà. — Wine makes you talk. (proverb)\n\n## Pudè è vulè\n- Possu telefunà? — Can I telephone? (Wikivoyage)\n- Hè un sbagliu. — It is a mistake. (Wikivoyage)\n- Vuderiu parlà à un avucatu. — I would like to speak to a lawyer. (Wikivoyage)\n\n## Megliu pocu\n- Hè megliu pocu chè micca. — Better little than nothing. (proverb)\n- Hè megliu ghjente chè arghjentu. — People are better than silver. (proverb. Original: «Hè megliu ghjenti, ca arghjentu.»)\n- Megliu oghje l'ovu chè dumane a ghjallina. — Better the egg today than the hen tomorrow. (proverb. Original: «Megliu oghje l'ovu chì dumane a ghjallina.»)\n- E cose torte strappanu. — Crooked things break. (proverb)\n\n## A sera\n- In ogni lettu ci hè pulgi. — In every bed there are fleas. (proverb)\n- Bellezza ùn si ne magna. — You can't eat beauty. (proverb)\n- Furia di mane, asgiu di sera. — Rush in the morning, rest in the evening. (proverb)\n- Semu famiti. — We are starving. ([Tatoeba 8396316](https://tatoeba.org/en/sentences/show/8396316), zarisi)\n\n## Feste è santi\n- L'omu prupone è Diu dispone. — Man proposes and God disposes. (proverb. Original: «L'omu pruponi, e Diu disponi.»)\n- Scherza cù i fanti è micca cù i santi. — Joke with the lads and not with the saints. (proverb)\n- Natale à u ghjocu, Pasqua à u focu. — Christmas at play, Easter by the fire. (proverb. Original: «Natali à u ghjocu, Pasqua à u focu.»)\n\n## Corsica\n- Torna la primavera. — Spring comes back. (verso: Corsica (Santu Casanova))\n- Un fiore assai preziosu. — A very precious flower. (verso: Bastia (Petru Lucciana))\n- Una lingua si cheta, un populu si more. — A language falls silent, a people dies. (proverb)\n"}
