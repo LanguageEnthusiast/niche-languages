@@ -12,7 +12,8 @@ export async function enLengua(indice){if(!EN)return indice;const N=await pide('
 export const enCurso=async c=>EN?pide(`idiomas/${c}/en.json`):null;
 // la pronunciación es la última casilla si la fila la tiene; si no, va en la segunda. Sin ella se queda la segunda línea del original
 const fila=(x,[es,lee,nota,letras],s,l,n)=>{const y=[...x];y[s]=es;if(lee)y[x[l]?l:1]=lee;if(n)y[n]=nota||'';if(letras)y[3]=letras;return y};
-const palabra=(x,e)=>fila(x,e,2,5,4),frase=(x,e)=>fila(x,e,2,4),verso=(x,[es,lee,g])=>{const y=fila(x,[es,lee],2,4);if(x[3])y[3]=x[3].map((z,i)=>[z[0],g[i][1]||z[1],g[i][0]]);return y};
+// la séptima casilla guarda la lectura española, que dice si la palabra es difícil de leer
+const palabra=(x,e)=>{const y=fila(x,e,2,5,4);y[6]=x[1];return y},frase=(x,e)=>fila(x,e,2,4),verso=(x,[es,lee,g])=>{const y=fila(x,[es,lee],2,4);if(x[3])y[3]=x[3].map((z,i)=>[z[0],g[i][1]||z[1],g[i][0]]);return y};
 const texto=(u,e)=>u.x&&{x:u.x.map((y,i)=>verso(y,e.x[i])),q:e.q};
 export const enLecciones=({niveles:n,lecciones:l},E)=>!E?{niveles:n,lecciones:l}:{niveles:n.map((x,i)=>[x[0],...E.niveles[i],x[3]]),lecciones:l.map((u,k)=>{const e=E.lecciones[k];
  return{...u,n:e.n||u.n,...Object.fromEntries(['w','f'].filter(c=>u[c]).map(c=>[c,u[c].map((x,i)=>palabra(x,e[c][i]))])),...(u.p&&{p:u.p.map((x,i)=>frase(x,e.p[i]))}),...(u.g&&{g:[...e.g,u.g[2]]}),...texto(u,e)}})};

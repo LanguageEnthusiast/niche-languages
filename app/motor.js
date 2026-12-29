@@ -31,7 +31,7 @@ const C0=[];{let n=0;RC.forEach((t,k)=>{C0[k]=n;n+=t.x.length})}
 // audio de textos (t0, t1...) y versos (v0, v1...), numerados en el orden de U y de RD
 const T0=[],V0=[];{let n=0;U.forEach((u,k)=>{T0[k]=n;n+=(u.x||[]).length});n=0;RD.forEach((p,k)=>{V0[k]=n;n+=p.v.length})}
 // f (opcional): formas que salen en las frases de la lección. Van detrás de todas las palabras, para no mover su número
-const fila=x=>U.flatMap((u,k)=>(u[x]||[]).map(([pal,tr,es,l,no,pr])=>({pal,tr,es,l:l?l.split(' '):[],no,pr,u:k}))),NW=fila('w').length,W=[...fila('w'),...fila('f')],P=U.flatMap((u,k)=>(u.p||[]).map(([f,tr,es,o,pr])=>[f,tr,es,o||[],k,pr])),N=U.length,R=-1,all=W.slice(0,NW).map((_,i)=>i);
+const fila=x=>U.flatMap((u,k)=>(u[x]||[]).map(([pal,tr,es,l,no,pr,ori])=>({pal,tr,es,l:l?l.split(' '):[],no,pr,ori,u:k}))),NW=fila('w').length,W=[...fila('w'),...fila('f')],P=U.flatMap((u,k)=>(u.p||[]).map(([f,tr,es,o,pr])=>[f,tr,es,o||[],k,pr])),N=U.length,R=-1,all=W.slice(0,NW).map((_,i)=>i);
 const main=w=>w.es.split('/')[0],shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const limpia=s=>s.replace(PUN,''),bare=s=>IGN?limpia(s).replace(IGN,''):limpia(s),toks=p=>limpia(P[p][0]).trim().split(/\s+/),chars=s=>s.match(LET)||[],F=(s,c='',tag='span')=>`<${tag} ${LA} class="${c}">${s}</${tag}>`;
 const D=Object.assign({best:{},miss:{},tl:true,snd:true,abc:{},lm:{},rd:{},rc:{}},leer(I.codigo));
@@ -63,26 +63,34 @@ const line=(l,k,open)=>`<div class="tx"><button class="ln" dir="${I.dir}" data-l
 const src=s=>s.rc!=null?{l:RC[s.rc].x,q:RC[s.rc].q,k:'c',n:C0[s.rc]}:s.rd!=null?{l:RD[s.rd].v,q:RD[s.rd].q,k:'v',n:V0[s.rd]}:{l:U[s.tu].x,q:U[s.tu].q,k:'t',n:T0[s.tu]};
 const lines=(s,open)=>{const x=src(s);return x.l.map((l,i)=>line(l,x.k+(x.n+i),open)).join('')};
 const near=(i,n=3)=>{const k=W[i].u,same=shuf(all.filter(j=>W[j].pal!==W[i].pal&&W[j].u===k)),rest=shuf(all.filter(j=>W[j].pal!==W[i].pal&&RK[W[j].u]<RK[k]));return shuf([i,...[...same.slice(0,RK[k]?2:3),...rest,...same.slice(2)].filter((x,a,b)=>b.findIndex(y=>W[y].pal===W[x].pal)===a).slice(0,n)])};
-const ch=(t,w)=>({t,w,o:near(w)}),rd=w=>ch(TR?'rd':'es',w),si=(f,...ws)=>ws.filter(w=>w!=null).map(f),monta=w=>chars(W[w].pal).length>2&&!/\s/.test(W[w].pal);
+// «¿Cómo se lee?» solo sale si leyendo como en español no se acierta: otra escritura, letras que no tenemos o letras normales que suenan distinto.
+// tal: la palabra se lee tal cual. Se comparan la palabra y su lectura escritas como suenan en español; ori es la lectura española, también con la app en inglés
+const pelada=s=>s.toLowerCase().normalize('NFD').replace(/n\u0303/g,'ñ').replace(/[^\p{L}]/gu,''),RARA=EN?/[jñ]|ll|(?![a-záéíóúàèìòùü])[\p{L}\p{M}]/u:/(?![a-záéíóúàèìòùüñ])[\p{L}\p{M}]/u;
+const suena=s=>[[/ll/g,'ʎ'],[/qu(?=[ei])/g,'k'],[/c(?=[ei])/g,'z'],[/ch/g,'ʧ'],[/c/g,'k'],[/g(?=[ei])/g,'j'],[/gu(?=[ei])/g,'g'],[/v/g,'b'],[/w/g,'u'],[/y/g,'i'],[/x/g,'ks'],[/(.)\1+/gu,'$1']].reduce((a,[r,x])=>a.replace(r,x),pelada(s));
+const tal=w=>{const {pal,tr,ori}=W[w],l=ori||tr;return!EQ&&(pelada(pal)===pelada(l)&&!(EN&&RARA.test(pal))||!RARA.test(pal.normalize('NFC').toLowerCase())&&suena(pal.toLowerCase().replace(/(?<!c)h/g,''))===suena(l))},rara=w=>!tal(w);
+// palabras iguales en las dos lenguas (pan, luna): tienen tarjeta, pero no se pregunta por ellas, porque la respuesta está a la vista. La ñ sí cuenta (ano, año)
+const clara=(a,b)=>norm(a)===norm(b)&&/ñ/i.test(a)===/ñ/i.test(b),obvia=w=>clara(W[w].pal,main(W[w]));
+const ch=(t,w)=>({t,w,o:near(w)}),rd=w=>ch(TR&&rara(w)?'rd':'pal',w),si=(f,...ws)=>ws.filter(w=>w!=null).map(f),monta=w=>chars(W[w].pal).length>2&&!/\s/.test(W[w].pal);
 const letr=w=>{const c=chars(W[w].pal).map(bare).filter(Boolean),x=shuf(LT.filter(l=>!c.includes(l))).slice(0,2);return{t:'let',w,k:shuf([...c,...x])}};
 const pch=p=>{const k=P[p][4],de=f=>shuf(P.map((_,x)=>x).filter(x=>x!==p&&P[x][2]!==P[p][2]&&f(P[x][4])));return{t:'pc',p,o:shuf([p,...[...de(u=>u===k),...de(u=>RK[u]<RK[k])].slice(0,2)])}};
 // sobran dos palabras, siempre de las ya dadas y nunca con el mismo significado que otra de la frase; solo si no hay bastantes se usan las sobrantes del idioma
 const igual=s=>limpia(s).normalize('NFD').replaceAll('\u0300','\u0301').toLowerCase(),raiz=w=>main(w).split(' (')[0],enF=(i,p)=>toks(p).some(t=>igual(t)===igual(W[i].pal));
 const phr=p=>{const c=toks(p),k=P[p][4],nc=c.map(igual),dadas=W.filter((w,i)=>!/\s/.test(w.pal)&&(RK[w.u]<RK[k]||w.u===k&&(i<NW||P.some((y,x)=>x<=p&&y[4]===k&&enF(i,x))))),ya=new Set(dadas.filter(w=>nc.includes(igual(w.pal))).map(raiz)),no=[...nc,...(SB.evitar||[]).map(igual),...dadas.filter(w=>ya.has(raiz(w))).map(w=>igual(w.pal))],pick=(a,n)=>shuf([...new Set(a)].filter(l=>!no.includes(igual(l)))).slice(0,n),x=pick(dadas.filter(w=>w.u===k).map(w=>w.pal),1);
  for(const a of [dadas.map(w=>w.pal),RE])x.push(...pick(a.filter(l=>!x.includes(l)),2-x.length));return{t:'ph',p,k:shuf([...c,...x])}};
-const long=ws=>shuf(ws.filter(monta));
 function build(u){
  // con formas, la gramática que cita frases va al final, cuando ya se han visto
  const ws=all.filter(i=>W[i].u===u),fs=W.map((_,i)=>i).filter(i=>i>=NW&&W[i].u===u),fin=U[u].f&&U[u].g?.[2].length,q=U[u].g&&!fin?[{t:'gr',u}]:[];
- for(let i=0;i<ws.length;i+=2){const g=ws.slice(i,i+2);g.forEach(w=>q.push({t:'new',w}));g.reverse().forEach(w=>q.push(ch('es',w)));if(i)q.push(ch('pal',ws[i-1]))}
- const m=shuf(ws).slice(0,7);q.push({t:'mt',l:m,r:shuf(m)});const l=long(ws),s=shuf(ws);
- q.push(...si(letr,l[0]),rd(s[0]),...si(letr,l[1]),...si(w=>ch('pal',w),s[1]),...si(rd,s[2]),...si(w=>({t:'wr',w}),s[3],s[4]));
- P.forEach((p,x)=>{if(p[4]===u){const v=fs.filter(i=>enF(i,x));v.forEach(i=>fs.splice(fs.indexOf(i),1));for(let i=0;i<v.length;i+=2){const g=v.slice(i,i+2);g.forEach(w=>q.push({t:'new',w}));g.reverse().forEach(w=>q.push(ch('es',w)))}if(x%2)q.push(pch(x));q.push(phr(x))}});
+ for(let i=0;i<ws.length;i+=2){const g=ws.slice(i,i+2);g.forEach(w=>q.push({t:'new',w}));g.reverse().filter(w=>!obvia(w)).forEach(w=>q.push(ch('es',w)));if(i&&!obvia(ws[i-1]))q.push(ch('pal',ws[i-1]))}
+ // si por quitar las obvias quedan menos de cinco, se completa repasando palabras de lecciones anteriores
+ const v=ws.filter(w=>!obvia(w)),mas=shuf(all.filter(w=>RK[W[w].u]<RK[u]&&!obvia(w)&&!v.some(x=>W[x].pal===W[w].pal||main(W[x])===main(W[w])))).slice(0,Math.max(0,5-v.length));
+ const m=shuf([...v,...mas]).slice(0,7);if(m.length>2)q.push({t:'mt',l:m,r:shuf(m)});const l=[...shuf(v),...mas].filter(monta),s=[...shuf(v).sort((a,b)=>rara(b)-rara(a)),...mas];
+ q.push(...si(letr,l[0]),...si(rd,s[0]),...si(letr,l[1]),...si(w=>ch('pal',w),s[1]),...si(rd,s[2]),...si(w=>({t:'wr',w}),s[3],s[4]));
+ P.forEach((p,x)=>{if(p[4]===u){const v=fs.filter(i=>enF(i,x));v.forEach(i=>fs.splice(fs.indexOf(i),1));for(let i=0;i<v.length;i+=2){const g=v.slice(i,i+2);g.forEach(w=>q.push({t:'new',w}));g.reverse().filter(w=>!obvia(w)).forEach(w=>q.push(ch('es',w)))}if(x%2)q.push(pch(x));q.push(phr(x))}});
  if(fin)q.push({t:'gr',u});
  if(U[u].x){q.push({t:'tx',tu:u});U[u].q.forEach((_,n)=>q.push({t:'tq',tu:u,n,ans:0,o:shuf([0,1,2])}))}
  return q}
 function review(){
- const ws=shuf(all.filter(i=>D.best[W[i].u]!=null)).sort((a,b)=>(D.miss[b]||0)-(D.miss[a]||0)).filter((w,i,a)=>a.findIndex(x=>W[x].pal===W[w].pal)===i).slice(0,12),q=[];
+ const vis=all.filter(i=>D.best[W[i].u]!=null),util=vis.filter(i=>!obvia(i)),ws=shuf(util.length>5?util:vis).sort((a,b)=>(D.miss[b]||0)-(D.miss[a]||0)).filter((w,i,a)=>a.findIndex(x=>W[x].pal===W[w].pal)===i).slice(0,12),q=[];
  ws.forEach((w,i)=>q.push(i%4===0?ch('es',w):i%4===1?ch('pal',w):i%4===2?(monta(w)?letr(w):rd(w)):{t:'wr',w}));
  const m=ws.slice(0,6);q.push({t:'mt',l:shuf(m),r:shuf(m)});
  shuf(P.map((_,x)=>x).filter(x=>D.best[P[x][4]]!=null)).slice(0,4).forEach((x,i)=>q.push(i%2?pch(x):phr(x)));return q}
@@ -151,7 +159,7 @@ function step(){
  if(s.t==='rd')g.innerHTML=`<h2>${EQ?EQ.pregunta:T`¿Cómo se lee?`}</h2>${F(w.pal,'big','p')}${ops(x=>W[x].tr)}`;
  if(s.t==='pal')g.innerHTML=`<h2>${T`¿Cuál es «${main(w)}»?`}</h2>${ops(x=>W[x].pal,1)}`;
  if(s.t==='wr')g.innerHTML=`<h2>${T`Escribe qué significa`}</h2>${F(w.pal,'big','p')}${TRL}${sayB('w'+s.w)}<input class="txt" id="txt" aria-label="${T`Significado en español`}" placeholder="${T`En español`}" autocomplete="off" autocapitalize="off" spellcheck="false">`;
- if(s.t==='let')g.innerHTML=`<h2>${T`Monta «${main(w)}» ${RO.m}`}</h2><p class="tr">${seg(w.tr)}</p>${lec(w.pr)}${sayB('w'+s.w)}<div class="ans" id="ans" ${LA}></div>${tray}<p class="note">${T`${RO.s}. Toca la palabra para borrar la última.`}</p>`;
+ if(s.t==='let')g.innerHTML=`<h2>${T`Monta «${main(w)}» ${RO.m}`}</h2>${tal(s.w)?'':`<p class="tr">${seg(w.tr)}</p>`}${lec(w.pr)}${sayB('w'+s.w)}<div class="ans" id="ans" ${LA}></div>${tray}<p class="note">${T`${RO.s}. Toca la palabra para borrar la última.`}</p>`;
  if(s.t==='ph')g.innerHTML=`<h2>${P[s.p][2]}</h2>${sayB('p'+s.p,T`Pista: escuchar la frase`)}<div class="ans" id="ans" ${LA} style="font-size:34px"></div>${tray}<p class="note">${I.dir==='rtl'?T`Ordena la frase de derecha a izquierda. Sobran dos palabras.`:T`Ordena la frase. Sobran dos palabras.`}</p>`;
  if(s.t==='pc')g.innerHTML=`<h2>${T`¿Qué dice esta frase?`}</h2>${F(P[s.p][0],'mid','p')}<p class="tr" id="tr">${D.tl?seg(P[s.p][1]):''}</p>${lec(P[s.p][5])}${sayB('p'+s.p)}${ops(x=>P[x][2],0,1)}`;
  if(s.t==='mt')g.innerHTML=`<h2>${T`Une las parejas`}</h2><div class="opts">${s.l.map((x,i)=>`<button class="o" data-m="${x}">${main(W[x])}</button><button class="o" ${LA} data-m="${s.r[i]}" data-f="1">${W[s.r[i]].pal}</button>`).join('')}</div>`;
