@@ -5,7 +5,7 @@
 "lecciones":[
 {"n":"Hello and thank you",
 "w":[
-["hello","ky-soh"],
+["hello","ky-shoh"],
 ["goodbye","ah-goor"],
 ["thank you/thanks","es-keh-rreek ahs-koh","Word for word, a lot of thanks."],
 ["yes","by"],
@@ -16,7 +16,7 @@
 ["world","moon-dwah"],
 ["clear/of course","ahr-gee"]],
 "p":[
-["Hello, world!","ky-soh moon-dwah"],
+["Hello, world!","ky-shoh moon-dwah"],
 ["I am well (well I am)","on-doh nah-goh"],
 ["Yes, of course","by ahr-gee"]],
 "g":["A language with no family","Basque was spoken here before Latin and the languages of nearly all of Europe arrived, and it has no known living relative. Tx is the ch in church; x, the sh in show; z and s sound like s; tz and ts, like ts in cats; g is always hard, as in get; and h is silent. There is no v or c. The verb usually goes at the end: ondo nago, “well I am”. The guide under each word puts the stressed syllable in capitals, but Basque stress is light."]},
@@ -33,7 +33,7 @@
 ["how are things","ser moh-doos"],
 ["once more","bes-teh bayn"]],
 "p":[
-["Hello! Good morning!","ky-soh eh-goon on"],
+["Hello! Good morning!","ky-shoh eh-goon on"],
 ["Good night, how are things?","gah-bon ser moh-doos"],
 ["Once more, please","bes-teh bayn meh-seh-des"]],
 "g":["The adjective goes after","Egun is day and on, good: egun on, “day good”. In Basque the adjective always goes after the noun. Gabon is also Christmas Eve, and Gabonak, Christmas."]},
@@ -85,7 +85,7 @@
 ["happy/pleased","poh-seek"],
 ["tired","neh-kah-too-tah"],
 ["sad","trees-teh"],
-["ill/sick","gy-soh-reek"],
+["ill/sick","gy-shoh-reek"],
 ["alone","bah-kah-rreek"],
 ["hungry/hunger","goh-seh"]],
 "f":[
@@ -93,7 +93,7 @@
 "p":[
 ["I am very tired","oh-soh neh-kah-too-tah nah-goh"],
 ["I am sad","trees-teh nah-goh"],
-["Are you ill?","gy-soh-reek sow-deh"],
+["Are you ill?","gy-shoh-reek sow-deh"],
 ["I am not hungry","es nighs goh-seh"]],
 "g":["Two ways of being","There are two verbs for to be. Izan, for what you are: naiz, I am. Egon, for how or where you are: nago, I am; zaude, you are; dago, he or she is. Hunger, though, goes with the first: gose naiz, “I am hunger”."]},
 
@@ -156,7 +156,7 @@
 ["The man is old","gee-soh-nah SAH-rrah dah"],
 ["The boy is alone","moo-tee-lah bah-kah-rreek dah-goh"],
 ["You are a very pretty girl","nes-kah oh-soh poh-lee-tah sah-rah"],
-["Hello, beautiful girl!","ky-soh nes-kah eh-deh-rrah"]],
+["Hello, beautiful girl!","ky-shoh nes-kah eh-deh-rrah"]],
 "g":["Back to front","Neska oso polita zara: “girl very pretty you are”. First what you are saying, and the verb at the end. With a little practice, your ear gets used to it."]},
 
 {"n":"The house",
@@ -428,13 +428,13 @@
 ["outside","kahn-poh-ahn"]],
 "f":[
 ["I will be","eh-gon-goh"],
-["taxi","tah-syah"],
+["taxi","tah-shah"],
 ["waiting","sighn"]],
 "p":[
 ["The bread is here","oh-gyah eh-men dah-goh"],
 ["Yes, over there","by ahn"],
 ["I will be there","or eh-gon-goh nighs"],
-["The taxi is outside waiting","tah-syah kahn-poh-ahn dah-goh sighn"]],
+["The taxi is outside waiting","tah-shah kahn-poh-ahn dah-goh sighn"]],
 "g":["You have reached the end of A0","Hemen, here, near me; hor, there, near you; han, over there, far from both of us. Old English had this third one too: yonder."]},
 
 {"n":"The week",

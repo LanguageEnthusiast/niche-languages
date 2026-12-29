@@ -5,7 +5,7 @@
 "lecciones":[
 {"n":"Hola y gracias",
 "w":[
-["kaixo","kaiso","hola","",""],
+["kaixo","kaisho","hola","",""],
 ["agur","agur","adiós","",""],
 ["eskerrik asko","eskerrik asko","gracias","","Muchas gracias, palabra por palabra."],
 ["bai","bai","sí","",""],
@@ -16,7 +16,7 @@
 ["mundua","mundua","mundo","",""],
 ["argi","argui","claro","",""]],
 "p":[
-["Kaixo mundua!","kaiso mundua","¡Hola, mundo!",[]],
+["Kaixo mundua!","kaisho mundua","¡Hola, mundo!",[]],
 ["Ondo nago","ondo nago","Estoy bien (bien estoy)",[]],
 ["Bai, argi","bai argui","Sí, claro",[]]],
 "g":["Una lengua sin familia","El euskera se hablaba aquí antes de que llegaran el latín y las lenguas de casi toda Europa, y no se le conoce ningún pariente vivo. Suena fácil para un hispanohablante: tx es nuestra ch; x, la sh de «show»; z, una s; tz y ts, «ts»; la g suena siempre como en «gato», y la h no se oye. No hay v ni c. El verbo suele ir al final: ondo nago, «bien estoy».",[1]]},
@@ -33,7 +33,7 @@
 ["zer moduz","ser modus","qué tal","",""],
 ["beste behin","beste bein","otra vez","",""]],
 "p":[
-["Kaixo! Egun on!","kaiso egun on","¡Hola! ¡Buenos días!",[]],
+["Kaixo! Egun on!","kaisho egun on","¡Hola! ¡Buenos días!",[]],
 ["Gabon, zer moduz?","gabon ser modus","Buenas noches, ¿qué tal?",[]],
 ["Beste behin, mesedez","beste bein mesedes","Otra vez, por favor",[]]],
 "g":["El adjetivo va detrás","Egun es día y on, bueno: egun on, «día bueno». En euskera el adjetivo va siempre detrás del nombre. Gabon también es la Nochebuena, y Gabonak, las Navidades.",[0]]},
@@ -85,7 +85,7 @@
 ["pozik","posik","contento","",""],
 ["nekatuta","nekatuta","cansado","",""],
 ["triste","triste","triste","",""],
-["gaixorik","gaisorik","enfermo","",""],
+["gaixorik","gaishorik","enfermo","",""],
 ["bakarrik","bakarrik","solo","",""],
 ["gose","gose","hambre","",""]],
 "f":[
@@ -93,7 +93,7 @@
 "p":[
 ["Oso nekatuta nago","oso nekatuta nago","Estoy muy cansado",[]],
 ["Triste nago","triste nago","Estoy triste",[]],
-["Gaixorik zaude?","gaisorik saude","¿Estás enfermo?",[]],
+["Gaixorik zaude?","gaishorik saude","¿Estás enfermo?",[]],
 ["Ez naiz gose","es nais gose","No tengo hambre (no soy hambre)",[]]],
 "g":["Ser y estar","Hay dos verbos, como en castellano. Izan, ser: naiz, soy. Egon, estar: nago, estoy; zaude, estás; dago, está. El hambre, en cambio, «se es»: gose naiz, «soy hambre».",[0,3]]},
 
@@ -156,7 +156,7 @@
 ["Gizona zaharra da","guisona saarra da","El hombre es viejo",[]],
 ["Mutila bakarrik dago","mutila bakarrik dago","El chico está solo",[]],
 ["Neska oso polita zara","neska oso polita sara","Eres una chica muy guapa",[]],
-["Kaixo neska ederra!","kaiso neska ederra","¡Hola, chica hermosa!",[]]],
+["Kaixo neska ederra!","kaisho neska ederra","¡Hola, chica hermosa!",[]]],
 "g":["Orden al revés","Neska oso polita zara: «chica muy guapa eres». Primero lo que se dice, y el verbo al final. Con un poco de práctica, el oído se acostumbra.",[2]]},
 
 {"n":"La casa",
@@ -428,13 +428,13 @@
 ["kanpoan","kanpoan","fuera","",""]],
 "f":[
 ["egongo","egongo","estaré","",""],
-["taxia","tasia","taxi","",""],
+["taxia","tashia","taxi","",""],
 ["zain","sain","esperando","",""]],
 "p":[
 ["Ogia hemen dago","oguia emen dago","El pan está aquí",[]],
 ["Bai, han","bai an","Sí, allí",[]],
 ["Hor egongo naiz","or egongo nais","Ahí estaré",[]],
-["Taxia kanpoan dago zain","tasia kanpoan dago sain","El taxi está fuera esperando",[]]],
+["Taxia kanpoan dago zain","tashia kanpoan dago sain","El taxi está fuera esperando",[]]],
 "g":["Has llegado al final del A0","Hemen, aquí, cerca de mí; hor, ahí, cerca de ti; han, allí, lejos de los dos. Igual que en castellano.",[0,1,2]]},
 
 {"n":"La semana",
