@@ -44,4 +44,7 @@
 "cop":{"nombre":"Coptic","donde":"Egypt, along the Nile"},
 "phn":{"nombre":"Phoenician and Punic","donde":"the coast of Lebanon and, from there, Cyprus, Malta, Carthage, Sardinia, Ibiza and Cádiz"},
 "dlm":{"nombre":"Dalmatian","donde":"the coast and islands of Dalmatia, in Croatia and Montenegro; at the end, only on the island of Krk"},
-"rsk":{"nombre":"Rusyn","donde":"Vojvodina, in northern Serbia, and a few villages in eastern Croatia"}}
+"rsk":{"nombre":"Rusyn","donde":"Vojvodina, in northern Serbia, and a few villages in eastern Croatia"},
+"gnc":{"nombre":"Guanche","donde":"the Canary Islands"},
+"fax":{"nombre":"Fala","donde":"three villages in the Sierra de Gata, in the northwest of Cáceres: San Martín de Trevejo, Eljas and Valverde del Fresno"},
+"ext":{"nombre":"Extremaduran","donde":"Extremadura, above all in the north, and the south of the province of Salamanca, in Spain"}}

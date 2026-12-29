@@ -1,0 +1,600 @@
+{"niveles":[
+["The tales of the mill","Greet people, the family, food, animals, counting, the months, the body, colours and the countryside."],
+["Os tres lugaris","The village, festivals, talking, coming and going, and the proverbs and tales of the three villages."]],
+
+"lecciones":[
+{"n":"Good day",
+"w":[
+["hello","OH-lah"],
+["goodbye","ah-YOS","In Eljas and Valverde, adiós."],
+["good day","bos DEE-ahs"],
+["good afternoon","BOH-ahs TAHR-dees"],
+["good night","BOH-ahs NOY-tees"],
+["yes","see"]],
+"f":[
+["us","nos"],
+["may he give/give","deh"],
+["God","dyos"]],
+"p":[
+["God give us a good day!","bos DEE-ahs nos deh dyos!"]],
+"g":["Three villages and three ways","A fala is spoken in three villages of the Sierra de Gata, in Cáceres, right by Portugal: San Martín de Trevejo, Eljas and Valverde del Fresno. Each has its own name for it: mañegu, lagarteiru and valverdeñu. This course follows the one of San Martín, mañegu. It is a relative of Galician and Portuguese, and nobody is quite sure how it got there."]},
+
+{"n":"Who are you?",
+"w":[
+["I","ay"],
+["you","too"],
+["he","el"],
+["she","EH-lah"],
+["I am","soh"],
+["you are","EH-rees"]],
+"f":[
+["where from/where","DON-dee"],
+["boy/lad","dah-GAHL"],
+["from the/of the","dah"],
+["Mizarela","mee-zah-REH-lah","A nearby Portuguese village. In the tale its people sell cherries."]],
+"p":[
+["Where are you from, boy?","DON-dee EH-rees, dah-GAHL?"],
+["I am from Mizarela.","soh dah mee-zah-REH-lah."]],
+"g":["The final u","Where Spanish ends in -o, a fala ends in -u: fillu, gatu, cuatru. And where Spanish ends in -e, it often has -i: leiti, noiti. The plural follows suit: fillus, noitis."]},
+
+{"n":"The family",
+"w":[
+["the (masculine)/the","oo"],
+["the (feminine)/the/to","ah"],
+["father","PY-ree","In Valverde, padri."],
+["mother","MY-ree"],
+["son","FEE-lyoo"],
+["daughter","FEE-lyah"]],
+"f":[
+["her/his","SOO-ah"],
+["weeps","CHOH-rah"],
+["for","poor"],
+["go to sleep","DOOL-mee-tee"],
+["little boy","mee-NEE-noo"]],
+"p":[
+["Her mother weeps for her.","SOO-ah MY-ree CHOH-rah poor EH-lah."],
+["Go to sleep, little boy.","DOOL-mee-tee, mee-NEE-noo."]],
+"g":["The, the, the, the","The articles are very short: u and a in the singular, us and as in the plural. They stick to the words in front: du is “of the”, da “of the” for feminine words, and pa u “for the”."]},
+
+{"n":"The three princesses",
+"w":[
+["king","ray"],
+["three","tres"],
+["pretty","LEEN-dah"],
+["ugly","FEH-ah"],
+["other","OH-trah"],
+["very","mwee"]],
+"f":[
+["was/there was","EH-rah"],
+["once","OON-hah beh"],
+["a/one","oon"],
+["and","ee"],
+["had","TEE-nyah"],
+["daughters","FEE-lyahs"]],
+"p":[
+["There was once a king, and he had three daughters.","EH-rah OON-hah beh oon ray, ee TEE-nyah tres FEE-lyahs."],
+["One was very pretty.","OON-hah EH-rah mwee LEEN-dah."],
+["The other was very ugly.","ah OH-trah EH-rah mwee FEH-ah."]],
+"g":["This is how tales begin","This sentence opens a tale that Justa Gaspar, aged 19, told the Portuguese scholar José Leite de Vasconcelos in 1931. Nearly all the sentences in the course come from what he wrote down in San Martín, Eljas and Valverde."]},
+
+{"n":"Eating",
+"w":[
+["bread","pahn"],
+["honey","mel"],
+["cheese","KAY-zhoo","The xh sounds like the s in pleasure."],
+["milk","LAY-tee"],
+["water","AH-gwah"],
+["meat","KAHR-nee"]],
+"f":[
+["to me/me","meh"],
+["gives","dah"],
+["now","ah-GOH-rah"],
+["to you","teh"],
+["later/afterwards","dees-POYS"],
+["gall","fel"]],
+"p":[
+["She gives me bread and honey.","meh dah pahn ee mel."],
+["Now she gives you bread and honey, and later she gives you bread and gall.","ah-GOH-rah teh dah pahn ee mel, ee dees-POYS teh dah pahn ee fel."]],
+"g":["The stepmother","A widower says it in a tale. His daughter wants him to marry the neighbour, who gives her bread and honey. The father warns her that later it will be bread and gall. And so it was."]},
+
+{"n":"Animals",
+"w":[
+["dog","PEH-rroo"],
+["cat","GAH-too"],
+["cow","BAH-kah"],
+["donkey","BOO-rroo"],
+["wolf","LOH-boo"],
+["fox","DOH-rrah","In Valverde, zorra."]],
+"f":[
+["they went","FOH-rahn"],
+["wedding","BOH-ah","It is also “good”. In Valverde, boda."],
+["arrived","cheh-GOH"]],
+"p":[
+["The fox and the wolf went to a wedding.","ah DOH-rrah ee oo LOH-boo FOH-rahn ah OON-hah BOH-ah."],
+["The fox arrived.","cheh-GOH ah DOH-rrah."],
+["Later the wolf arrived.","dees-POYS cheh-GOH oo LOH-boo."]]},
+
+{"n":"A knock at the door",
+"w":[
+["door","POR-tah"],
+["house","KAH-zah","The sh sounds like the z in zoo. In Valverde, casa."],
+["window","ben-TAHN"],
+["bed","KAH-mah"],
+["fire","FOH-goo"],
+["chair","SEE-lyah"]],
+"f":[
+["open for me","ah-BREE-mee"],
+["because/that","keh"],
+["I want","KEH-roo"],
+["to warm up","ken-TAHL"],
+["not","noon"],
+["I open","AH-broo"]],
+"p":[
+["Open the door for me, because I want to warm up.","ah-BREE-mee ah POR-tah, keh meh KEH-roo ken-TAHL."],
+["I do not open the door for you.","noon teh AH-broo ah POR-tah."]],
+"g":["Uncle Jerónimo's mill","In the tale, the fox, the wolf and the badger turn up at the mill one by one to get warm. The miller makes them pay to come in: a hen, a lamb and a handful of pears. When he has them all inside, he drives them out with a hammer."]},
+
+{"n":"The hen",
+"w":[
+["hen","gah-LEE-nyah"],
+["cock","GAH-loo"],
+["egg","OH-boo"],
+["rabbit","KWEH-lyoo"],
+["dove","pah-LOH-mah"],
+["ant","foor-NEE-gah","In Eljas, fulmiga, and in Valverde, furmiga."]],
+"f":[
+["already/now","yah"],
+["I have","TEH-nyoo"],
+["here","ah-KEE"],
+["go/goes","by"],
+["to look for","boos-KAHL"]],
+"p":[
+["I already have the hen here.","yah TEH-nyoo ah-KEE ah gah-LEE-nyah."],
+["Go to look for a hen for me.","meh by ah boos-KAHL OON-hah gah-LEE-nyah."]],
+"g":["A missing letter","In some words the l has fallen out, as in Galician and Portuguese: mau is bad, sel, to go out, quel, to fall. On the other hand, all infinitives end in -l: buscal, comel, dulmil."]},
+
+{"n":"Counting",
+"w":[
+["two","doys"],
+["four","KWAH-troo"],
+["five","THEEN-koo"],
+["six","says"],
+["seven","SEH-tee"],
+["eight","OY-too"]],
+"f":[
+["wolves","LOH-boos"],
+["gave birth to","pah-RYOO"],
+["my","MEE-nyah"],
+["she-wolf","LOH-bah"]],
+"p":[
+["My she-wolf gave birth to five wolves.","THEEN-koo LOH-boos pah-RYOO ah MEE-nyah LOH-bah."]],
+"g":["More numbers","One is un and unha, nine novi, ten dé, twenty vinti, a hundred cen and a thousand mil."]},
+
+{"n":"The months",
+"w":[
+["January","eh-NEH-roo"],
+["February","feh-BRAY-roo"],
+["March","MAHR-thoo"],
+["April","ah-BREEL"],
+["May","MAH-yoo"],
+["August","ah-GOS-too"]],
+"f":[
+["more","mighs"],
+["than/of","deh"],
+["a thousand","meel"],
+["the rains/the waters","ahs AH-gwahs"],
+["fill","EN-cheen"],
+["barrel","bah-RREEL"]],
+"p":[
+["March, more than four.","MAHR-thoo, mighs deh KWAH-troo."],
+["April, more than a thousand.","ah-BREEL, mighs deh meel."],
+["The rains of April fill the barrel.","ahs AH-gwahs deh ah-BREEL EN-cheen oo bah-RREEL."]],
+"g":["Counting nests","The first two proverbs are about nests: in March there are already more than four, and in April, more than a thousand. There is one for every month. They are all in “Texts”."]},
+
+{"n":"Sleeping",
+"w":[
+["to sleep","dool-MEEL"],
+["sleep/dream","SOH-nyoo"],
+["morning","mah-NYAHN"],
+["night","NOY-tee"],
+["day","DEE-ah"],
+["afternoon","TAHR-dee"]],
+"f":[
+["the mornings","ahs mah-NYAHS"],
+["are","son"],
+["sweet","DOOL-thees"],
+["cold","fryoo"],
+["on/in","en"],
+["face","ROS-troo"]],
+"p":[
+["The mornings of April are very sweet to sleep.","ahs mah-NYAHS deh ah-BREEL son mwee DOOL-thees deh dool-MEEL."],
+["August, cold on the face.","ah-GOS-too, fryoo en ROS-troo."]]},
+
+{"n":"The sky",
+"w":[
+["sun","sol"],
+["moon","LOO-nah"],
+["sky/heaven","thehw"],
+["snow","NEH-bee"],
+["wind","BEN-too"],
+["heat","kah-LOL"]],
+"f":[
+["round","reh-ON-dah"],
+["like/as","KOH-moo"],
+["cup","TAH-thah"],
+["with me","koon-MEE-goo"],
+["square","PRAH-thah"]],
+"p":[
+["Round like the cup, and it goes with me to the square.","reh-ON-dah KOH-moo ah TAH-thah, ee by koon-MEE-goo ah PRAH-thah."]],
+"g":["Guess","It is a riddle. What is round like a cup and goes with you to the square at night? The answer is one of the six words in this lesson."]},
+
+{"n":"The body",
+"w":[
+["head","kah-BEH-thah"],
+["mouth","BOH-kah"],
+["eye","OH-lyoo"],
+["hand","mahn"],
+["foot","peh"],
+["ear","oh-REH-lyah"]],
+"f":[
+["Uncle Jerónimo","tee zheh-ROH-nee-moo"],
+["hit","peh-GOH"],
+["or","oh"],
+["hammer blows","mahr-teh-LAH-dahs"]],
+"p":[
+["Uncle Jerónimo hit me with three or four hammer blows on the head.","tee zheh-ROH-nee-moo meh peh-GOH tres oh KWAH-troo mahr-teh-LAH-dahs en ah kah-BEH-thah."]],
+"g":["Uncles without nephews","Tiu and tía, or ti in front of a name, are used for the older people of the village, even if they aren't family. Older people are also addressed as vos."]},
+
+{"n":"Colours",
+"w":[
+["white","BLAHN-koo"],
+["black","NEH-groo"],
+["red","koh-loh-ROW"],
+["green","BER-dee"],
+["yellow","ah-mah-REH-loo"],
+["wax","THEH-rah"]],
+"f":[
+["the grasses/the grass","ahs EL-bahs"],
+["sad","TREES-tee"]],
+"p":[
+["Yellow like the wax.","ah-mah-REH-loo KOH-moo ah THEH-rah."],
+["Green like the grasses.","BER-dee KOH-moo ahs EL-bahs."],
+["Sad like the night.","TREES-tee KOH-moo ah NOY-tee."]]},
+
+{"n":"Fruit",
+"w":[
+["cherry","theh-RAY-zhah"],
+["orange (fruit)/orange","nah-RAHN-jah","The dx sounds like the j in jam."],
+["chestnut","kahs-TAH-nyah"],
+["fig","FEE-goo"],
+["pear","PEH-rah"],
+["olive","ah-day-TOO-nah"]],
+"f":[
+["what","keh"],
+["are you carrying/you carry","LEH-bahs"],
+["cherries","theh-RAY-zhahs"],
+["was (long ago)/was","foy"],
+["my (masculine)/my","may"],
+["birth","nah-thee-MEN-too"]],
+"p":[
+["What are you carrying, boy?","keh LEH-bahs, dah-GAHL?"],
+["Cherries.","theh-RAY-zhahs."],
+["Green was my birth.","BER-dee foy oo may nah-thee-MEN-too."]],
+"g":["Green, red and black","The last sentence is the start of the riddle of the blackberry: it is born green, lives red and turns black when it wants to die."]},
+
+{"n":"The countryside",
+"w":[
+["land/earth","TEH-rrah"],
+["tree","AHR-bool"],
+["river","ryoo"],
+["path","kah-MEE-nyoo"],
+["stone","PAY-rah","In Eljas and Valverde, pedra."],
+["castle","kahs-TEH-loo"]],
+"f":[
+["a hundred","then"],
+["ladies","DAH-mahs"],
+["all","TOH-dahs"],
+["dress","BEES-teen"]],
+"p":[
+["A hundred ladies in a castle, and all dress in yellow.","then DAH-mahs en oon kahs-TEH-loo, ee TOH-dahs BEES-teen deh ah-mah-REH-loo."]],
+"g":["Another riddle","The castle is an orange tree, and the hundred ladies are the oranges."]},
+
+{"n":"The village",
+"w":[
+["village","loo-GAHL"],
+["street","KAH-lyee","A channel of water runs down the middle of those in San Martín."],
+["church","ee-GLAY-zhah"],
+["fountain/spring","FON-tee"],
+["bridge","PON-tee"],
+["mill","MOO-nyoo"]],
+"f":[
+["San Martín","sahn mahr-TEEN"],
+["is","es-TAH"],
+["surrounded","roh-deh-OW"],
+["chestnut trees","kahs-TAH-nyoos"],
+["olive trees","oo-lee-BAY-rahs"]],
+"p":[
+["San Martín is surrounded by chestnut trees and olive trees.","sahn mahr-TEEN es-TAH roh-deh-OW deh kahs-TAH-nyoos ee oo-lee-BAY-rahs."]]},
+
+{"n":"The festival",
+"w":[
+["festival","FES-tah"],
+["to sing","kahn-TAHL"],
+["to dance","by-LAHL"],
+["to marry","kah-ZAHL"],
+["bridegroom/boyfriend","NOH-byoo"],
+["drum","tahm-BOL"]],
+"f":[
+["also","tah-MEN"],
+["inside","DEN-troo"],
+["it has","ten"],
+["good","BOH-ahs"],
+["girls","moh-THEE-tahs"],
+["unmarried","sol-TAY-rahs"]],
+"p":[
+["Also inside it has good unmarried girls.","tah-MEN en DEN-troo ten BOH-ahs moh-THEE-tahs sol-TAY-rahs."]],
+"g":["The whole song","San Martín está rodeau de castañus i uliveiras; tamén en dentru ten boas mocitas solteiras. They sang it in the village a hundred years ago."]},
+
+{"n":"The flea's wedding",
+"w":[
+["flea","POOL-gah"],
+["godfather/best man","py-REE-nyoo"],
+["godmother","my-REE-nyah"],
+["priest","KOO-rah"],
+["mouse","rah-TON"],
+["lizard","lah-GAHR-too","The people of Eljas are nicknamed lagarteiros."]],
+"f":[
+["make/hold","fy"],
+["came out","say"],
+["lizard's hole","lah-gahr-TOO-rah"]],
+"p":[
+["Hold the wedding, for I am the priest.","fy ah BOH-ah, keh ay soh oo KOO-rah."],
+["The lizard came out of its hole.","say oo lah-GAHR-too dah SOO-ah lah-gahr-TOO-rah."],
+["Hold the wedding, for I am the godmother.","fy ah BOH-ah, keh ay soh ah my-REE-nyah."]],
+"g":["A wedding that ends badly","The flea and the bug want to marry and have nothing. Each animal brings something: the ant, the bread, the wolf, the lamb, while the lizard acts as priest and the cat as godmother. Halfway through the wedding, the godmother eats the godfather."]},
+
+{"n":"Talking and knowing",
+"w":[
+["to talk/to speak","fah-LAHL"],
+["to eat","koh-MEL"],
+["to drink","beh-BEL"],
+["to know","sah-BEL"],
+["to say","ee-DEL","In Eljas, idil, and in Valverde, dicel."],
+["to see","bel"]],
+"f":[
+["you know (polite)/you know how","sah-BAYS"],
+["well","ben"],
+["do you want","keh-RAYS"],
+["desire/appetite","GAH-nah"]],
+"p":[
+["You know how to talk well!","sah-BAYS fah-LAHL ben!"],
+["Do you want to eat?","keh-RAYS koh-MEL?"],
+["Now I have a desire to eat.","ah-GOH-rah TEH-nyoo GAH-nah deh koh-MEL."]],
+"g":["Who says what","Leite heard the first two in the street, said to older people: that is why they go with vos. The third is said in a tale by a snake to the man who has just saved it."]},
+
+{"n":"Coming and going",
+"w":[
+["to go","deel"],
+["to come","beel"],
+["to go in","en-TRAHL"],
+["to arrive","cheh-GAHL"],
+["to take out","sah-KAHL"],
+["to fall","kel"]],
+"f":[
+["I'm going","boh"],
+["come in","en-TRY"],
+["you are (now)","es-TAHS"],
+["to (see, laugh…)/for","pah"],
+["to laugh","reel"]],
+"p":[
+["I'm going to see.","boh ah bel."],
+["Come in through my house.","en-TRY poor MEE-nyah KAH-zah."],
+["You are already laughing!","yah es-TAHS pah reel!"]],
+"g":["The skull","The last one is from a tale from Eljas. An old woman wants to marry, and her sons put a donkey's skull in her bed. She sees the teeth and thinks the bridegroom is laughing."]},
+
+{"n":"The ant's tears",
+"w":[
+["to weep","choh-RAHL"],
+["to die","moh-RREL"],
+["to kill","mah-TAHL"],
+["to carry","leh-BAHL"],
+["onion","theh-BOH-lah"],
+["pot","OH-lah"]],
+"f":[
+["is wrong with you/you have","tes"],
+["so much","TAHN-too"],
+["you weep","CHOH-rahs"]],
+"p":[
+["What is wrong with you, that you weep so much?","keh tes, keh TAHN-too CHOH-rahs?"],
+["For eating the onion.","poor koh-MEL ah theh-BOH-lah."]],
+"g":["Pérez the mouse","The little ant marries the mouse, and he falls into the pot for wanting to eat the onion. She weeps, and with her a bird, a dove, a dovecote and a fountain. The tale is very well known in Spain and Portugal."]},
+
+{"n":"The fox and the wolf",
+"w":[
+["friend","ah-MEE-goo"],
+["bad/ill","mow"],
+["healthy","SAH-noo"],
+["old","BEH-lyoo"],
+["new/young","NOH-boo"],
+["big","GRAHN-dee"]],
+"f":[
+["healthy one","sahn"],
+["carries","LEH-bah"],
+["I have to","ay"],
+["to deceive","en-gah-NAHL"],
+["you (after a preposition)/you","tee"]],
+"p":[
+["The ill one carries the healthy one.","oo mow LEH-bah oo sahn."],
+["I have to deceive you.","ay teh ay deh en-gah-NAHL ah tee."]],
+"g":["The clever one and the fool","The fox pretends to be ill and gets the wolf, who has just been beaten up, to carry her on his back. On the way she sings: u mau leva u san. The second sentence is said by a stork to the fox, before inviting her to eat out of an oil jar."]},
+
+{"n":"A nosa fala",
+"w":[
+["language/speech","FAH-lah"],
+["tale","KON-too"],
+["word","pah-LAH-brah"],
+["truth","ver-DY"],
+["to write","es-kree-BEEL"],
+["book","LEE-broo"]],
+"f":[
+["the proverbs","os reh-FRAHS"],
+["ancient","ahn-TEE-goos"],
+["true","ber-dah-DAY-roos"],
+["finished","ah-kah-BOW"],
+["yours/your","tay"],
+["begun","em-peh-THOW"]],
+"p":[
+["The ancient proverbs are very true.","os reh-FRAHS ahn-TEE-goos son mwee ber-dah-DAY-roos."],
+["My tale finished, and yours begun.","oo may KON-too ah-kah-BOW, ee oo tay em-peh-THOW."]],
+"g":["Now it's your turn","Tales in San Martín end with the last sentence: mine is over, and now you tell yours. A fala was never taught at school, and even so a few thousand people speak it. Since 2000 it has been protected as part of the region's heritage. Every year one of the three villages celebrates the day of a nosa fala."]}],
+
+"poemas":{"titulo":"Texts","texto":"Songs, riddles, proverbs and tales from the three villages, just as José Leite de Vasconcelos was told them between 1924 and 1931. Tap each line to see what it says.",
+"poemas":[
+{"a":"Folk song",
+"d":"San Martín de Trevejo, 1924",
+"c":"The chestnut and olive trees still surround the village.",
+"v":[
+["San Martín is surrounded","sahn mahr-TEEN es-TAH roh-deh-OW",[["surrounded","roh-deh-OW"]]],
+["by chestnut trees and olive trees,","deh kahs-TAH-nyoos ee oo-lee-BAY-rahs;",[["chestnut trees","kahs-TAH-nyoos"],["olive trees","oo-lee-BAY-rahs"]]],
+["also inside it has","tah-MEN en DEN-troo ten",[["also","tah-MEN"],["inside","DEN-troo"],["it has","ten"]]],
+["good unmarried girls.","BOH-ahs moh-THEE-tahs sol-TAY-rahs.",[["good","BOH-ahs"],["girls","moh-THEE-tahs"],["unmarried","sol-TAY-rahs"]]]],
+"q":[
+["What is the village surrounded by?","Chestnut and olive trees","Pine trees","Walls"],
+["What is inside?","Unmarried girls","A castle","A mill"]]},
+
+{"a":"Folk song",
+"d":"San Martín de Trevejo, 1924",
+"c":"A song about growing old.",
+"v":[
+["When I was twenty,","KWAHN-doo TEE-nyah BEEN-tee AH-noos,",[["when","KWAHN-doo"],["had","TEE-nyah"],["twenty","BEEN-tee"],["years","AH-noos"]]],
+["my face was rosy,","TEE-nyah ah KAH-rah koh-loh-RAH;",[["face","KAH-rah"],["red","koh-loh-RAH"]]],
+["now I am sixty,","ah-GOH-rah TEH-nyoo seh-SEN-tah,",[["now","ah-GOH-rah"],["I have","TEH-nyoo"],["sixty","seh-SEN-tah"]]],
+["now my beard is white.","yah TEH-nyoo ah BAHR-bah BRAHN-kah.",[["beard","BAHR-bah"],["white","BRAHN-kah"]]]],
+"q":[
+["What colour is the beard now?","White","Black","Red"],
+["How old is the singer?","Sixty","Twenty","A hundred"]]},
+
+{"a":"Folk song",
+"d":"San Martín de Trevejo, 1924 and 1931",
+"c":"They sang it both in Spanish and in mañegu.",
+"v":[
+["I have brought you a dove,","OON-hah pah-LOH-mah teh ay trah-YOO,",[["dove","pah-LOH-mah"],["I have brought","ay trah-YOO"]]],
+["and it is from a nest, I caught it,","ee eh oon nyoo oo ah-gah-RREE;",[["nest","nyoo"],["I caught","ah-gah-RREE"]]],
+["and she weeps for six daughters,","ee EH-lah CHOH-rah poor says FEE-lyahs,",[["weeps","CHOH-rah"],["six","says"],["daughters","FEE-lyahs"]]],
+["as I weep for you.","KOH-moo ay CHOH-roo poor tee.",[["as","KOH-moo"],["I weep","CHOH-roo"],["you","tee"]]]],
+"q":[
+["What is the gift?","A dove","A flower","A scarf"],
+["Who does the dove weep for?","Her daughters","Her house","The winter"]]},
+
+{"a":"Riddles",
+"n":"Guess, guess",
+"d":"San Martín de Trevejo, 1924",
+"c":"Four riddles. The answers are in the questions below.",
+"v":[
+["Round like the cup, and it goes with me to the square.","reh-ON-dah KOH-moo ah TAH-thah, ee by koon-MEE-goo ah PRAH-thah.",[["round","reh-ON-dah"],["cup","TAH-thah"],["with me","koon-MEE-goo"],["square","PRAH-thah"]]],
+["A hundred ladies in a castle, and all dress in yellow.","then DAH-mahs en oon kahs-TEH-loo, ee TOH-dahs BEES-teen deh ah-mah-REH-loo.",[["a hundred","then"],["ladies","DAH-mahs"],["castle","kahs-TEH-loo"],["yellow","ah-mah-REH-loo"]]],
+["Between two white walls, yellow is the heart.","EN-treh DOO-ahs PAH-rays BRAHN-kahs, ah-mah-REH-loo oo koh-rah-THON.",[["two","DOO-ahs"],["walls","PAH-rays"],["heart","koh-rah-THON"]]],
+["I went to the mountains, I cut a pole. Cut it I could, but split it I could not.","foy ah SEH-rrah, kor-TEE oon tee-MON; kor-TEE-loo pwee, PEH-roo rah-CHAHL-loo non.",[["mountains","SEH-rrah"],["I cut","kor-TEE"],["I could","pwee"],["to split","rah-CHAHL"],["not","non"]]]],
+"q":[
+["What is round and goes with me to the square?","The moon","A plate","A dog"],
+["What are the hundred ladies in yellow?","The oranges","The stars","The bees"],
+["What has a yellow heart between white walls?","An egg","A house","A daisy"],
+["What can be cut but not split?","Hair","Firewood","Water"]]},
+
+{"a":"Proverbs",
+"d":"San Martín de Trevejo, 1931",
+"c":"The proverbs of the months. Birds, water and sleep marked the year.",
+"v":[
+["In February the dog looks for the shade.","feh-BRAY-roo, BOOS-kah ah SOM-brah oo PEH-rroo.",[["shade","SOM-brah"],["dog","PEH-rroo"]]],
+["March, more than four nests, April, more than a thousand.","MAHR-thoo, mighs deh KWAH-troo; ah-BREEL, mighs deh meel.",[["more","mighs"],["four","KWAH-troo"]]],
+["The rains of April fill the barrel.","ahs AH-gwahs deh ah-BREEL EN-cheen oo bah-RREEL.",[["rains","AH-gwahs"],["fill","EN-cheen"]]],
+["In May I drop with sleep.","MAH-yoo, deh SOH-nyoo meh KAH-yoo.",[["sleep","SOH-nyoo"],["I fall","KAH-yoo"]]],
+["In June, out of sheer sleepiness, I do not sleep.","KHOO-nyoo, deh POO-roo SOH-nyoo noon DOOL-moo.",[["sheer","POO-roo"],["I sleep","DOOL-moo"]]],
+["August, cold on the face.","ah-GOS-too, fryoo en ROS-troo.",[["cold","fryoo"],["face","ROS-troo"]]],
+["September dries up the fountains and carries off the bridges.","sep-TYEM-bree SEH-kah ahs FON-tees ee LEH-bah ahs PON-tees.",[["dries","SEH-kah"],["fountains","FON-tees"],["carries","LEH-bah"],["bridges","PON-tees"]]],
+["In October, sow and cover.","ok-TOO-bree, SEM-brah ee KOO-bree.",[["sow","SEM-brah"],["cover","KOO-bree"]]],
+["In November, let the whole world tremble.","noh-BEM-bree, toh oo MOON-doo TEM-bree.",[["all","toh"],["world","MOON-doo"],["tremble","TEM-bree"]]]],
+"q":[
+["What are April's “more than a thousand”?","Nests","Flowers","Wolves"],
+["What happens in May?","You drop with sleep","It rains a lot","It is cold"],
+["What is done in October?","Sowing","Reaping","Pruning"]]},
+
+{"a":"Tía Tomasa Domínguez, aged 52",
+"d":"San Martín de Trevejo, 1929",
+"c":"The wedding of the flea and the bug. It is a ballad that was also sung in Spanish, and she put it into mañegu.",
+"v":[
+["The flea and the bug want to marry,","ah POOL-gah ee oo KOH-koo seh KEH-reen kah-ZAHL;",[["flea","POOL-gah"],["bug, an insect","KOH-koo"],["they want","KEH-reen"],["to marry","kah-ZAHL"]]],
+["to hold the wedding they have no bread.","pah fel ah BOH-ah noon TEH-neen pahn.",[["to make","fel"],["wedding","BOH-ah"],["they have","TEH-neen"]]],
+["The ant comes out of her anthill:","sel ah foor-NEE-gah doo say foor-nee-GAHL:",[["comes out","sel"],["ant","foor-NEE-gah"],["anthill","foor-nee-GAHL"]]],
+["“Hold the wedding, for I'll bring the bread.”","— fy ah BOH-ah, keh ay POH-nyoo oo pahn.",[["make","fy"],["I put","POH-nyoo"]]],
+["The wolf came out through those hills:","say oo LOH-boo poor ah-KEH-lees THEH-rroos:",[["came out","say"],["hills","THEH-rroos"]]],
+["“Hold the wedding, for I'll bring the lamb.”","— fy ah BOH-ah, keh ay POH-nyoo oo kor-DEH-roo.",[["lamb","kor-DEH-roo"]]],
+["The lizard came out of its hole:","say oo lah-GAHR-too dah SOO-ah lah-gahr-TOO-rah:",[["lizard","lah-GAHR-too"],["lizard's hole","lah-gahr-TOO-rah"]]],
+["“Hold the wedding, for I am the priest.”","— fy ah BOH-ah, keh ay soh oo KOO-rah.",[["priest","KOO-rah"]]],
+["The mouse came out of the heap of wheat:","say oo rah-TON doo mon-TON deh TREE-goo:",[["mouse","rah-TON"],["heap","mon-TON"],["wheat","TREE-goo"]]],
+["“Hold the wedding, for I am the godfather.”","— fy ah BOH-ah, keh ay soh oo py-REE-nyoo.",[["godfather","py-REE-nyoo"]]],
+["The cat came out of her kitchen:","say ah GAH-tah dah SOO-ah koo-DEE-nyah:",[["cat","GAH-tah"],["kitchen","koo-DEE-nyah"]]],
+["“Hold the wedding, for I am the godmother.”","— fy ah BOH-ah, keh ay soh ah my-REE-nyah.",[["godmother","my-REE-nyah"]]],
+["And in the middle of the wedding there was a mishap:","ee en oo meh-yoo dah BOH-ah OO-boo oon deh-sah-TEE-noo:",[["middle","meh-yoo"],["there was","OO-boo"],["mishap","deh-sah-TEE-noo"]]],
+["the godmother jumped and ate the godfather.","keh breen-KOH ah my-REE-nyah ee koh-MAY oo py-REE-nyoo.",[["jumped","breen-KOH"],["ate","koh-MAY"]]]],
+"q":[
+["Who brings the bread?","The ant","The wolf","The flea"],
+["Who acts as priest?","The lizard","The mouse","The bug"],
+["How does the wedding end?","The cat eats the mouse","They live happily ever after","The bride leaves"]]},
+
+{"a":"A woman from San Martín",
+"d":"San Martín de Trevejo, 1924",
+"c":"The stork and the fox: the old fable, told in the village.",
+"v":[
+["The fox invited the stork to eat,","ah DOH-rrah koon-bee-DOH ah thee-GWAH-nyah ah koh-MEL;",[["fox","DOH-rrah"],["invited","koon-bee-DOH"],["stork","thee-GWAH-nyah"]]],
+["she made custard and poured it on a rock.","FEE-doo nah-TEE-lyahs ee ahs ay-TOH en oon kahn-CHAHL.",[["made","FEE-doo"],["custard","nah-TEE-lyahs"],["poured","ay-TOH"],["rock","kahn-CHAHL"]]],
+["The fox went, put out her tongue and licked up all the custard.","foy ah DOH-rrah, sah-KOH ah LEN-gwah ee ah-rreh-bah-NYOH TOH-ahs ahs nah-TEE-lyahs.",[["took out","sah-KOH"],["tongue","LEN-gwah"],["scraped up","ah-rreh-bah-NYOH"],["all","TOH-ahs"]]],
+["Then the stork said:","dees-POYS DEE-shoo ah thee-GWAH-nyah:",[["said","DEE-shoo"]]],
+["“You have deceived me, but I have to deceive you.”","— too meh ahs en-gah-NOW ah meen, PEH-roo ay teh ay deh en-gah-NAHL ah tee.",[["deceived","en-gah-NOW"],["me","meen"],["I have to","ay"]]],
+["The stork made custard too, and poured it into an oil jar.","FEE-doo nah-TEE-lyahs tah-MEN ah thee-GWAH-nyah, ee ahs ay-TOH en OON-hah ah-day-TAY-rah.",[["oil jar","ah-day-TAY-rah"]]],
+["And the stork put her beak into the oil jar and ate it all.","ee ah thee-GWAH-nyah kon oo PEE-koo meh-TEHW en ah ah-day-TAY-rah ee seh koh-MAY toh.",[["beak","PEE-koo"],["put in","meh-TEHW"],["all","toh"]]]],
+"q":[
+["Where did the fox serve the custard?","On a rock","On a plate","In an oil jar"],
+["Who ate what was in the oil jar?","The stork","The fox","Nobody"]]},
+
+{"a":"A woman from Valverde, aged 62",
+"d":"Valverde del Fresno, 1929",
+"c":"A piece of a tale in valverdeñu. A man finds a bag of gold coins. His wife, who is clever, hangs fritters on the fig tree at night, so that he will tell the story and nobody will believe him.",
+"v":[
+["The man went down to feed the donkey,","oo OH-mee by-SHOH ah ay-TAHL deh koh-MEL oo BOO-rroo,",[["man","OH-mee"],["went down","by-SHOH"],["to throw, to give","ay-TAHL"]]],
+["and he went to the yard and saw the fig tree full of fritters,","ee foy ow koo-RRAHL ee byoo ah fee-GAY-rah CHEH-ah deh boo-NYWEH-loos,",[["yard","koo-RRAHL"],["saw","byoo"],["fig tree","fee-GAY-rah"],["full","CHEH-ah"]]],
+["and he went up and told his wife","ee foy pah ah-RREE-bah ee leh DEE-shoo ah moo-LYEL",[["wife","moo-LYEL"]]],
+["that this night it had rained fritters.","keh ES-tah NOY-tee ah choh-BYOO boo-NYWEH-loos.",[["night","NOY-tee"],["rained","choh-BYOO"]]]],
+"q":[
+["What does the man see on the fig tree?","Fritters","Figs","Birds"],
+["What does he think has happened?","That it rained them","That his wife made them","That the donkey brought them"]]}]},
+
+"info":{
+"familia": [
+"Indo-European",
+"Romance",
+"Galician-Portuguese",
+"Fala"
+],
+"hablantes": "Some 5,500 in the valley",
+"detalle": "That is the figure for those who live in the three villages. With those who have moved away there would be some 10,500, according to data from 1994. Nearly all of them speak Spanish as well. Each village has its own name for the language and its own way of speaking it. It is disputed whether it is closer to Galician or to Portuguese.",
+"historia": [
+"In the 12th and 13th centuries the kings of León resettled the frontier with the Muslims. The most common explanation is that people who spoke old Galician or Portuguese came to this valley, and the mountains kept it apart.",
+"For centuries nobody wrote it. Fritz Krüger studied it before 1914, and José Leite de Vasconcelos spent time in the villages between 1924 and 1931 noting down tales, songs and proverbs from the mouths of the people.",
+"In 2000 Extremadura declared it part of its cultural heritage. It is used every day and at home, but it isn't official or regularly taught. In 2021 Miroslav Valeš published a dictionary with more than 13,000 entries from the three villages."
+],
+"fuentes": [
+[
+"Wikipedia: Fala language",
+"https://en.wikipedia.org/wiki/Fala_language"
+],
+[
+"Diccionariu de A Fala, de Miroslav Valeš",
+"https://archive.org/details/diccionariu-a-fala-2022"
+]
+]
+},
+
+"arte":"A street in San Martín de Trevejo, with stone and timber-framed houses and a channel of water down the middle, Mount Jálama and chestnut trees behind, and a lizard on a wall",
+
+"creditos":"# Sources of the Fala course\n\nVariety: mañegu, that of San Martín de Trevejo. The notes say how it is in Eljas and in Valverde del Fresno when it changes a lot.\n\nSentences and texts: none is made up. They are tales, songs, proverbs, riddles and sentences heard in the street, noted down by José Leite de Vasconcelos (1858-1941) in two studies, now in the public domain.\n\n- “Linguagem de San Martín de Trevejo”, *Revista Lusitana* XXVI, 1927, pages 247-259, read on [archive.org](https://archive.org/details/RevistaLusitana26).\n- “Português dialectal da região de Xalma”, *Revista Lusitana* XXXI, 1933, pages 164-275, read on [archive.org](https://archive.org/details/RevistaLusitana31).\n- They were read in their automatic scans, which have faults. Leite wrote with linguists' symbols, and the course has put them into today's spelling. Some sentences are an unbroken piece of a longer one.\n\nWords and spelling: checked against the mañegu of the [Diccionariu de A Fala](https://archive.org/details/diccionariu-a-fala-2022), by Miroslav Valeš (CIDLeS, 2021 and 2022). The dictionary is under copyright: it was only consulted, and none of its examples was copied. The greetings come from putting its words together.\n\nA century ago: the texts are nearly a hundred years old. Some words may sound old-fashioned today.\n\nPronunciation: worked out by a program of the course, and approximate. The sh in casha is the z in zoo.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Grammar and culture notes: our own. No speaker has reviewed them.\n\nFlag (`banderas/xalima.svg`): invented for the app, because no flag shared by the three villages was found. The green is for the chestnut trees, the wave for the river Eljas, the lizard for the nickname of the people of Eljas, lagarteiros, and the three stars for the three villages. Cover and border: our own drawings.\n\n## Good day\n- Bos días nos dé Dios! — God give us a good day! (greeting heard in the street, [Leite 1933](https://archive.org/details/RevistaLusitana31), § 202)\n\n## Who are you?\n- Dóndi eris, dagal? — Where are you from, boy? («Us da Misharela», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n- Só da Misharela. — I am from Mizarela. («Us da Misharela», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n\n## The family\n- Súa mairi chora pur ela. — Her mother weeps for her. (song, [Leite 1933](https://archive.org/details/RevistaLusitana31), § 222)\n- Dulmi-ti, mininu. — Go to sleep, little boy. (lullaby from «A furniga i u ratonitu», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n\n## The three princesses\n- Era unha ve un rei, i tiña tres fillas. — There was once a king, and he had three daughters. («A princesa fea», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n- Unha era mui linda. — One was very pretty. («A princesa fea», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n- A otra era mui fea. — The other was very ugly. («A princesa fea», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n\n## Eating\n- Me dá pan i mel. — She gives me bread and honey. («U viyúu i a viyúa», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n- Agora te dá pan i mel, i dispois te dá pan i fel. — Now she gives you bread and honey, and later she gives you bread and gall. («U viyúu i a viyúa», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n\n## Animals\n- A dorra i u lobu foran a unha boa. — The fox and the wolf went to a wedding. («A dorra i u lobu», [Leite 1927](https://archive.org/details/RevistaLusitana26))\n- Chegó a dorra. — The fox arrived. («Contu de Ti Xherónimu», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n- Dispois chegó u lobu. — Later the wolf arrived. («Contu de Ti Xherónimu», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n\n## A knock at the door\n- Abri-mi a porta, que me queru quental. — Open the door for me, because I want to warm up. («Contu de Ti Xherónimu», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n- Nun te abru a porta. — I do not open the door for you. («Contu de Ti Xherónimu», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n\n## The hen\n- Yá teñu aquí a galiña. — I already have the hen here. («Contu de Ti Xherónimu», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n- Me vai a buscal unha galiña. — Go to look for a hen for me. («Contu de Ti Xherónimu», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n\n## Counting\n- Cincu lobus pariu a miña loba. — My she-wolf gave birth to five wolves. (rhyme, [Leite 1933](https://archive.org/details/RevistaLusitana31), § 224*)\n\n## The months\n- Marzu, máis de cuatru. — March, more than four. (proverb, [Leite 1933](https://archive.org/details/RevistaLusitana31), § 225)\n- Abril, máis de mil. — April, more than a thousand. (proverb, [Leite 1933](https://archive.org/details/RevistaLusitana31), § 225)\n- As aguas de abril enchin u barril. — The rains of April fill the barrel. (proverb, [Leite 1933](https://archive.org/details/RevistaLusitana31), § 225)\n\n## Sleeping\n- As mañás de abril son mui dulcis de dulmil. — The mornings of April are very sweet to sleep. (proverb, [Leite 1933](https://archive.org/details/RevistaLusitana31), § 225)\n- Agostu, fríu en rostru. — August, cold on the face. (proverb, [Leite 1933](https://archive.org/details/RevistaLusitana31), § 225)\n\n## The sky\n- Reonda comu a taza, i vai cunmigu a praza. — Round like the cup, and it goes with me to the square. (riddle, [Leite 1933](https://archive.org/details/RevistaLusitana31), § 226)\n\n## The body\n- Ti Xherónimu me pegó tres ou cuatru marteladas en a cabeza. — Uncle Jerónimo hit me with three or four hammer blows on the head. («Contu de Ti Xherónimu», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n\n## Colours\n- Amarelu comu a cera. — Yellow like the wax. (comparison, [Leite 1933](https://archive.org/details/RevistaLusitana31), § 205)\n- Verdi comu as helbas. — Green like the grasses. (comparison, [Leite 1933](https://archive.org/details/RevistaLusitana31), § 205)\n- Tristi comu a noiti. — Sad like the night. (comparison, [Leite 1933](https://archive.org/details/RevistaLusitana31), § 205)\n\n## Fruit\n- Qué levas, dagal? — What are you carrying, boy? («Us da Misharela», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n- Cereixhas. — Cherries. («Us da Misharela», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n- Verdi foi u mei nacimentu. — Green was my birth. (riddle, [Leite 1933](https://archive.org/details/RevistaLusitana31), § 226)\n\n## The countryside\n- Cen damas en un castelu, i todas vistin de amarelu. — A hundred ladies in a castle, and all dress in yellow. (riddle, [Leite 1933](https://archive.org/details/RevistaLusitana31), § 226)\n\n## The village\n- San Martín está rodeau de castañus i uliveiras. — San Martín is surrounded by chestnut trees and olive trees. (song, [Leite 1927](https://archive.org/details/RevistaLusitana26))\n\n## The festival\n- Tamén en dentru ten boas mocitas solteiras. — Also inside it has good unmarried girls. (song, [Leite 1927](https://archive.org/details/RevistaLusitana26))\n\n## The flea's wedding\n- Fai a boa, que ei só u cura. — Hold the wedding, for I am the priest. («A boa da pulga i u cocu», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n- Séi u lagartu da súa lagartura. — The lizard came out of its hole. («A boa da pulga i u cocu», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n- Fai a boa, que ei só a mairiña. — Hold the wedding, for I am the godmother. («A boa da pulga i u cocu», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n\n## Talking and knowing\n- Sabeis falal ben! — You know how to talk well! (heard in the street, [Leite 1927](https://archive.org/details/RevistaLusitana26), § 51)\n- Quereis comel? — Do you want to eat? (heard in the street, [Leite 1927](https://archive.org/details/RevistaLusitana26), § 51)\n- Agora teñu gana de comel. — Now I have a desire to eat. («U omi i u bastardu», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n\n## Coming and going\n- Vo a vel. — I'm going to see. (tale from Eljas, [Leite 1933](https://archive.org/details/RevistaLusitana31), § 265)\n- Entrai pur miña casha. — Come in through my house. (heard in the street, [Leite 1927](https://archive.org/details/RevistaLusitana26), § 51)\n- Yá estás pa ril! — You are already laughing! (tale from Eljas, [Leite 1933](https://archive.org/details/RevistaLusitana31), § 264)\n\n## The ant's tears\n- Qué tes, que tantu choras? — What is wrong with you, that you weep so much? («A furniga i u ratonitu», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n- Pur comel a cebola. — For eating the onion. («A furniga i u ratonitu», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n\n## The fox and the wolf\n- U mau leva u san. — The ill one carries the healthy one. («A dorra i u lobu», [Leite 1927](https://archive.org/details/RevistaLusitana26))\n- Ei te hei de enganal a ti. — I have to deceive you. («A ciguaña i a dorra», [Leite 1933](https://archive.org/details/RevistaLusitana31))\n\n## A nosa fala\n- Os refrás antigus son mui verdadeirus. — The ancient proverbs are very true. (heard from a woman in San Martín, [Leite 1933](https://archive.org/details/RevistaLusitana31), § 225)\n- U mei contu acabau, i u tei empezau. — My tale finished, and yours begun. (end of a tale, [Leite 1933](https://archive.org/details/RevistaLusitana31))\n"}

@@ -1,0 +1,99 @@
+{"titulo":"Textos",
+"texto":"Los dos cantos que copió Torriani hacia 1590, una canción para contar, un trozo de teatro, tres frases de un poema y dos oraciones recogidas hace pocos años. Es casi todo lo que hay. El significado de cada palabra es muchas veces una conjetura. Toca cada línea para ver qué dice.",
+
+"poemas":[
+{"a":"Canto de Gran Canaria",
+"n":"Aicá maragá",
+"d":"Copiado por Leonardo Torriani hacia 1590",
+"c":"Una endecha, un canto triste para los muertos. Torriani cuenta que hacían llorar a quien los oía. La traducción es la suya. Los estudiosos no se ponen de acuerdo en qué dice cada palabra, y por eso aquí va línea por línea.",
+"v":[
+["Aicá maragá, aititú aguahae","aiká maragá, aititú aguaháe","Sed bienvenidos: mataron a nuestra madre",[["aicá maragá","aiká maragá","sed bienvenidos (dudoso)"]]],
+["Maicá guere, demacihani","maiká guére, demasiháni","esta gente forastera. Pero ya que estamos juntos,",[]],
+["Neigá haruuiti alemalai.","neigá haruuíti alemálai.","hermano, me quiero casar, porque estamos perdidos.",[]]],
+"q":[
+["¿Quién mató a la madre?","Gente forastera","El mar","Un rey"],
+["¿Qué quiere quien canta?","Casarse","Volver a África","Hacerse rey"]]},
+
+{"a":"Canto de El Hierro",
+"n":"Mimerahaná",
+"d":"Copiado por Leonardo Torriani hacia 1590",
+"c":"Un canto de amor. De este sí apuntó Torriani qué significaba cada palabra. No se sabe si Agarfa era un hombre o una mujer.",
+"v":[
+["Mimerahaná, zinu zinuhá,","mimerahaná, sínu sinuhá,","Que lleven aquí, que traigan aquí,",[["mimerahaná","mimerahaná","que lleven aquí"],["zinu zinuhá","sínu sinuhá","que traigan aquí"]]],
+["ahemen, aten, haran hua,","ahémen, áten, háran hua,","qué importa, leche, agua y pan,",[["ahemen","ahémen","qué importa"],["aten","áten","leche"],["haran","háran","agua"],["hua","hua","y pan"]]],
+["zu Agarfa fenere nuzá.","su agárfa fenére nusá.","si Agarfa no quiere mirarme.",[["zu","su","si"],["Agarfa","agárfa","Agarfa, un nombre"],["fenere","fenére","no quiere"],["nuzá","nusá","mirarme"]]]],
+"q":[
+["¿Qué le traen?","Leche, agua y pan","Flores y miel","Un cordero"],
+["¿Por qué no le importa?","Porque Agarfa no quiere mirarle","Porque no tiene hambre","Porque está de viaje"]]},
+
+{"a":"Bartolomé Cairasco",
+"n":"Canción para contar",
+"d":"Las Palmas, 1582",
+"c":"Sale en una comedia que se hizo para recibir a un obispo. Quien la copió no la entendió y juntó mal las palabras. Separadas de nuevo, son los números del uno al diez de la cuenta antigua. Parece que se perdió el seis.",
+"v":[
+["Be, smi, amat, aco, somus,","be, smi, amát, áko, sómus,","Uno, dos, tres, cuatro, cinco,",[["be","be","uno"],["smi","smi","dos"],["amat","amát","tres"],["aco","áko","cuatro"],["somus","sómus","cinco"]]],
+["set, tamo, benir marago.","set, támo, benír marágo.","siete, ocho, once.",[["set","set","siete"],["tamo","támo","ocho"],["benir marago","benír marágo","once"]]]],
+"q":[
+["¿Qué número falta entre el cinco y el siete?","El seis","El cuatro","El diez"]]},
+
+{"a":"Bartolomé Cairasco",
+"n":"Habla Doramas",
+"d":"Las Palmas, 1582",
+"c":"En la misma comedia, el guerrero Doramas habla en canario y otro personaje lo traduce. Cairasco era de madre canaria. La traducción es la que da la comedia, que explica más de lo que dice la frase.",
+"v":[
+["Aguay marana, en maraguas,","aguáy marána, en maráguas,","Pregunta si está aquí",[]],
+["ay ha acha aytimadas ayta,","ai ha ácha aitimádas áyta,","alguno de tres canarios valentísimos, porque quiere luchar con ellos:",[]],
+["ast Autindana, ast Chanbeneguer, ast Bentagayre.","ast autindána, ast chanbeneguér, ast bentagáyre.","o Autindana, o Chanbeneguer, o Bentagayre.",[["ast","ast","o"],["Autindana","autindána","Autindana, un guerrero"],["Chanbeneguer","chanbeneguér","Chanbeneguer, un guerrero"],["Bentagayre","bentagáyre","Bentagayre, un guerrero"]]]],
+"q":[
+["¿Para qué busca Doramas a los tres?","Para luchar con ellos","Para comer","Para contarles un secreto"]]},
+
+{"a":"Antonio de Viana",
+"n":"El juramento de los menceyes",
+"d":"Poema de 1604",
+"c":"Lo jura el rey de Tenerife al coronarse. Viana le puso una traducción muy adornada. Hay quien cree que las palabras son auténticas y quien piensa que las juntó él sin saber la lengua.",
+"v":[
+["Agoñec, Acorón, inat zahaña guañoc reste mencey.","agoñék, akorón, inát saháña guañók réste menséi.","Juro por el día célebre de tu coronación proteger nuestro reino y a tu descendiente.",[["agoñec","agoñék","juro"],["Acorón","akorón","Dios"],["zahaña","saháña","vasallos"],["guañoc","guañók","estado, reino"],["reste","réste","protector"],["mencey","menséi","rey"]]]],
+"q":[
+["¿Qué se jura proteger?","El reino","Un rebaño","Un barco"]]},
+
+{"a":"Antonio de Viana",
+"n":"El llanto por Tinguaro",
+"d":"Poema de 1604",
+"c":"Tinguaro, hermano de Bencomo, murió en la batalla de La Laguna. Así lo lloran los suyos en el poema. El significado de cada palabra es dudoso.",
+"v":[
+["Tanaga guayoch archimencey,","tanága guayóch archimenséi,","Ha muerto el noble",[["tanaga","tanága","ha entregado (dudoso)"],["guayoch","guayóch","la vida, el alma (dudoso)"],["archimencey","archimenséi","noble"]]],
+["nahaya dir hanido sahet chunga pelut.","naháya dir hanído sahét chúnga pelút.","y valeroso padre de la patria, y dejó huérfanos a los suyos.",[]]],
+"q":[
+["¿Cómo quedan los suyos?","Huérfanos","Ricos","Libres"]]},
+
+{"a":"Antonio de Viana",
+"n":"No mates al noble",
+"d":"Poema de 1604",
+"c":"Tinguaro, herido y rendido, le pide a un soldado que no lo mate. En el poema, el soldado no le entiende.",
+"v":[
+["Chucar guayoc archimencey,","chukár guayók archimenséi,","No mates al noble,",[["chucar","chukár","no quites (dudoso)"],["guayoc","guayók","la vida (dudoso)"],["archimencey","archimenséi","noble"]]],
+["reste Bencom sanec","réste benkóm sanék","hermano del protector Bencomo,",[["reste","réste","protector"],["Bencom","benkóm","Bencomo"],["sanec","sanék","hermano"]]],
+["vander relac nazet zahañe.","vandér relák nasét saháñe.","que se te entrega cautivo.",[["zahañe","saháñe","vasallo, cautivo"]]]],
+"q":[
+["¿De quién es hermano Tinguaro?","De Bencomo","De Doramas","De un soldado"]]},
+
+{"a":"Pedro Viterio, cabrero de Tenerife",
+"n":"Oración a Magec",
+"d":"Recogida en 1996",
+"c":"Un cabrero de más de ochenta años dijo que la había aprendido de los suyos y que daba las gracias al sol. La publicó el periodista Fernando Hernández. Que una frase guanche haya llegado viva hasta hoy sorprende mucho, y no hay forma de probarlo. La primera palabra sí existe en bereber: tanemmirt es «gracias».",
+"v":[
+["Tanemir uhana gec Magec","tanemír uhána guek máguek","Gracias, poderoso sol,",[["tanemir","tanemír","gracias"],["Magec","máguek","sol"]]],
+["enehana benijime harba","enehána benijíme hárba","por salir un día más",[]],
+["enaguapa acha abezan.","enaguápa ácha abésan.","a alumbrar la noche.",[["abezan","abésan","noche (dudoso)"]]]],
+"q":[
+["¿A quién da las gracias?","Al sol","Al mar","Al rey"]]},
+
+{"a":"María Armas",
+"n":"Para la siembra",
+"d":"Recogida en 1998",
+"c":"La cantaba al sembrar una mujer de 95 años. Vale la misma duda que para la anterior: la palabra afaro, «grano», está en las listas antiguas, y el resto no se puede comprobar.",
+"v":[
+["Guacsate hequei adei","guaksáte hékei ádei","Señor, cuida bajo la tierra",[["adei","ádei","debajo (dudoso)"]]],
+["acharan afaro yafana hacsaran.","acháran afáro yafána haksáran.","el grano para que crezca.",[["afaro","afáro","grano"]]]],
+"q":[
+["¿Cuándo se cantaba?","Al sembrar","En las bodas","Al ordeñar"]]}]}

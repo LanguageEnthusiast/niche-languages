@@ -1,0 +1,530 @@
+{"niveles":[
+["A0","La palra de la sierra","Saludar, presentarte, la familia, comer, el cuerpo, los animales, el campo, el trabajo y contar.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]],
+["A1","Extremeñas","Los días y el tiempo, el querer, la casa, la fiesta, la pena y los poemas de Gabriel y Galán.",[16,17,18,19,20,21,22,23,24,25,26,27]]],
+"lecciones":[
+{"n":"Buenus días",
+"w":[
+["ola","óla","hola","",""],
+["buenus días","buénus días","buenos días","",""],
+["buenas tardis","buénas tárdis","buenas tardes","",""],
+["buenas nochis","buénas nóchis","buenas noches","",""],
+["bienveníu","bienbeníu","bienvenido","",""],
+["disculpi","diskúlpi","disculpe","",""]],
+"f":[
+["cómu","kómu","cómo","",""],
+["andas","ándas","andas/estás","",""],
+["Tom","tom","Tom","",""]],
+"p":[
+["Buenus días!","buénus días!","¡Buenos días!",[]],
+["Cómu andas, Tom?","kómu ándas, tom?","¿Cómo andas, Tom?",[]],
+["Buenas nochis!","buénas nóchis!","¡Buenas noches!",[]]],
+"g":["Una lengua que se oye y no se ve","El extremeño, estremeñu, se habla sobre todo en el norte de Cáceres y en el sur de Salamanca. Es pariente del leonés y del asturiano, con mucho castellano encima. No es oficial, y casi todo el mundo lo llama «hablar mal». No hay una ortografía aceptada por todos.",[]]},
+
+{"n":"¿Cómu te llamas?",
+"w":[
+["llamu","llámu","llamo","",""],
+["llamas","llámas","llamas","",""],
+["so","so","soy","",""],
+["eris","éris","eres","",""],
+["quién","kién","quién","",""],
+["usté","usté","usted","",""]],
+"f":[
+["me","me","me","",""],
+["te","te","te","",""],
+["se","se","se","",""],
+["llama","lláma","llama","",""],
+["Luis","luis","Luis","",""],
+["Andrea","andréa","Andrea","",""]],
+"p":[
+["Cómu te llamas?","kómu te llámas?","¿Cómo te llamas?",[]],
+["Me llamu Luis.","me llámu luis.","Me llamo Luis.",[]],
+["So Andrea.","so andréa.","Soy Andrea.",[]],
+["Cómu se llama usté?","kómu se lláma usté?","¿Cómo se llama usted?",[]],
+["Quién eris?","kién éris?","¿Quién eres?",[]]],
+"g":["Las vocales del final","Donde el castellano acaba en -o, el extremeño alto suele poner -u, y donde acaba en -e, -i: llamu, eris, nochi. No todos los pueblos lo hacen igual. Gabriel y Galán, de quien sale la mayoría de las frases, a veces escribe -u y a veces -o.",[]]},
+
+{"n":"La familia",
+"w":[
+["padri","pádri","padre","",""],
+["madri","mádri","madre","",""],
+["agüela","agüéla","abuela","",""],
+["hombri","ómbri","hombre","",""],
+["mujel","mujél","mujer/esposa","",""],
+["chiquín","chikín","niño/pequeño","",""]],
+"f":[
+["ya","ya","ya","",""],
+["no","no","no","",""],
+["dici","dízi","dice","",""],
+["ni","ni","ni","",""]],
+"p":[
+["Ya no dici padri, ni madri, ni agüela.","ya no dízi pádri, ni mádri, ni agüéla.","Ya no dice padre, ni madre, ni abuela.",[]]],
+"g":["El hijo que volvió fino","Es de «Varón», un poema de 1902. Un padre se enfada porque el hijo ha ido a estudiar a la ciudad y vuelve hablando de «mi papá» y «mi mamá».",[]]},
+
+{"n":"El niño",
+"w":[
+["neni","néni","nene/bebé","",""],
+["angelino","anjelíno","angelito","",""],
+["guapo","guápo","guapo","",""],
+["carina","karína","carita","",""],
+["boca","bóka","boca","",""],
+["ojos","ójos","ojos","",""]],
+"f":[
+["qué","ké","qué","",""],
+["es","es","es","",""],
+["mi","mi","mi","",""],
+["paeci","paézi","parece","",""],
+["un","un","un","",""]],
+"p":[
+["Qué guapo es mi neni!","ké guápo es mi néni!","¡Qué guapo es mi nene!",[]],
+["Paeci un angelino!","paézi un anjelíno!","¡Parece un angelito!",[]]],
+"g":["Todo en -ino","El diminutivo extremeño es -ino, -ina: angelino, carina, poquino. Es lo que más se oye todavía hoy, también en castellano. Mi neni es el hijo del que habla «El Cristu benditu».",[]]},
+
+{"n":"La noche",
+"w":[
+["nochi","nóchi","noche","",""],
+["luna","lúna","luna","",""],
+["cielo","ziélo","cielo","",""],
+["estrellas","estréllas","estrellas","",""],
+["airi","áiri","aire","",""],
+["sol","sol","sol","",""]],
+"f":[
+["tan","tan","tan","",""],
+["rica","ríka","rica/buena","",""],
+["guapa","guápa","guapa/bonita","",""],
+["mirando","mirándo","mirando","",""],
+["p'al","p'al","para el/al","",""]],
+"p":[
+["Qué nochi tan rica!","ké nóchi tan ríka!","¡Qué noche tan rica!",[]],
+["Qué luna tan guapa!","ké lúna tan guápa!","¡Qué luna tan guapa!",[]],
+["Mirando p'al cielo.","mirándo p'al ziélo.","Mirando al cielo.",[]]]},
+
+{"n":"Comer",
+"w":[
+["pan","pan","pan","",""],
+["lechi","léchi","leche","",""],
+["aceiti","azéiti","aceite","",""],
+["agua","água","agua","",""],
+["jigos","jígos","higos","",""],
+["sopas","sópas","sopas","",""]],
+"f":[
+["ven","ben","ven","",""],
+["a","a","a","",""],
+["comel","komél","comer","",""],
+["de","de","de","",""],
+["la","la","la","",""],
+["jiguera","jiguéra","higuera","",""]],
+"p":[
+["Ven a comel jigos de la mi jiguera!","ben a komél jígos de la mi jiguéra!","¡Ven a comer higos de la mi higuera!",[]]],
+"g":["La mi, el mi","Delante de «mi» se puede poner el artículo: la mi jiguera, el mi mozu. También lo hacen el leonés y el asturiano. Los infinitivos acaban en -l: comel, jacel, dormil.",[]]},
+
+{"n":"El cuerpo",
+"w":[
+["cabeza","kabéza","cabeza","",""],
+["lengua","léngua","lengua","",""],
+["cuerpo","kuérpo","cuerpo","",""],
+["pecho","pécho","pecho","",""],
+["pelo","pélo","pelo","",""],
+["dolol","dolól","dolor","",""]],
+"f":[
+["cá","ká","cada","",""],
+["ves","bes","vez","",""],
+["que","ke","que","",""],
+["güelvo","güélbo","vuelvo","",""],
+["poni","póni","pone","",""],
+["enrea","enréa","enreda","",""]],
+"p":[
+["Cá ves que güelvo se me poni dolol de cabeza.","ká bes ke güélbo se me póni dolól de kabéza.","Cada vez que vuelvo se me pone dolor de cabeza.",[]],
+["Se me enrea la lengua.","se me enréa la léngua.","Se me enreda la lengua.",[]]],
+"g":["Letras que se caen","La d entre vocales desaparece: enrea, enreda; quea, queda; jechao, echado. Y la erre del final se vuelve ele: dolol, mujel, señol.",[]]},
+
+{"n":"Los animales",
+"w":[
+["perro","pérro","perro","",""],
+["cabra","kábra","cabra","",""],
+["burra","búrra","burra","",""],
+["ranas","ránas","ranas","",""],
+["jormigas","jormígas","hormigas","",""],
+["borrega","borréga","oveja/borrega","",""]],
+"f":[
+["lo","lo","lo","",""],
+["mesmo","mésmo","mismo","",""],
+["una","úna","una","",""],
+["como","kómo","como","",""],
+["las","las","las","",""]],
+"p":[
+["Lo mesmo que una cabra.","lo mésmo ke úna kábra.","Lo mismo que una cabra.",[]],
+["Lo mesmo que un perro.","lo mésmo ke un pérro.","Lo mismo que un perro.",[]],
+["Como las jormigas.","kómo las jormígas.","Como las hormigas.",[]],
+["Lo mesmo que las ranas.","lo mésmo ke las ránas.","Lo mismo que las ranas.",[]]]},
+
+{"n":"La jota que sopla",
+"w":[
+["jacel","jazél","hacer","",""],
+["jechal","jechál","echar","",""],
+["jambri","jámbri","hambre","",""],
+["juerza","juérza","fuerza","",""],
+["jilo","jílo","hilo","",""],
+["jiel","jiel","hiel","",""]],
+"f":[
+["muertas","muértas","muertas","",""],
+["sin","sin","sin","",""],
+["chispa","chíspa","pizca/chispa","",""],
+["sé","sé","sé","",""],
+["cuentas","kuéntas","cuentas","",""]],
+"p":[
+["Muertas de jambri.","muértas de jámbri.","Muertas de hambre.",[]],
+["Sin chispa de juerza.","sin chíspa de juérza.","Sin pizca de fuerza.",[]],
+["No sé jechal cuentas.","no sé jechál kuéntas.","No sé echar cuentas.",[]]],
+"g":["Una hache que se oye","El latín facere dio «hacer» con una hache que ya no suena. En extremeño sí suena, con un soplo como el de la h inglesa: jacel, jambri, jilo. Aquí va con j, como la escribía Gabriel y Galán; otros la escriben con h.",[]]},
+
+{"n":"El campo",
+"w":[
+["tierra","tiérra","tierra","",""],
+["trigo","trígo","trigo","",""],
+["güerto","güérto","huerto","",""],
+["árbol","árbol","árbol","",""],
+["aceitunas","azeitúnas","aceitunas","",""],
+["jacienda","jaziénda","ganado/hacienda","",""]],
+"f":[
+["esos","ésos","esos","",""],
+["sabin","sábin","saben","",""],
+["jiel de la tierra","jiel de la tiérra","hiel de la tierra","","Una hierba amarguísima, la centaura."],
+["está","está","está","",""],
+["en","en","en","",""],
+["el","el","el","",""]],
+"p":[
+["Esos jigos sabin a jiel de la tierra.","ésos jígos sábin a jiel de la tiérra.","Esos higos saben a hiel de la tierra.",[]],
+["Está en el árbol.","está en el árbol.","Está en el árbol.",[]]],
+"g":["El lobato y la borrega","Son de un poema en el que un mozo invita a una moza a comer higos de su higuera. Su madre la avisa de que amargan. Ella va, y tenía razón la madre.",[]]},
+
+{"n":"El pueblo",
+"w":[
+["calli","kálli","calle","",""],
+["casa","kása","casa","",""],
+["iglesia","iglésia","iglesia","",""],
+["escuela","eskuéla","escuela","",""],
+["plaza","pláza","plaza","",""],
+["ermita","ermíta","ermita","",""]],
+"f":[
+["güeno","güéno","bueno","",""],
+["Cristu","krístu","Cristo","",""],
+["aquella","akélla","aquella","",""],
+["dil","dil","ir","",""],
+["tiesa","tiésa","tiesa/estirada","",""]],
+"p":[
+["Qué güeno es el Cristu de la ermita aquella!","ké güéno es el krístu de la ermíta akélla!","¡Qué bueno es el Cristo de la ermita aquella!",[]],
+["Dil a una escuela.","dil a úna eskuéla.","Ir a una escuela.",[]],
+["En la calli, tan tiesa.","en la kálli, tan tiésa.","En la calle, tan tiesa.",[]]]},
+
+{"n":"El trabajo",
+"w":[
+["trabajal","trabajál","trabajar","",""],
+["amo","ámo","amo","",""],
+["jornal","jornál","jornal/sueldo del día","",""],
+["dinero","dinéro","dinero","",""],
+["ganal","ganál","ganar","",""],
+["durus","dúrus","duros","",""]],
+"f":[
+["aquí","akí","aquí","",""],
+["hay","ai","hay","",""],
+["y","i","y","",""],
+["entavía","entabía","todavía","",""],
+["gruñi","grúñi","gruñe","",""]],
+"p":[
+["Aquí no hay dinero.","akí no ai dinéro.","Aquí no hay dinero.",[]],
+["Y entavía gruñi el amo!","i entabía grúñi el ámo!","¡Y todavía gruñe el amo!",[]]],
+"g":["Una peseta","«Los postres de la merienda» cuenta la vida de un jornalero en un olivar. Gana cuatro reales, una peseta, por todo el día, y el amo lo despide por sentarse a comer a la sombra.",[]]},
+
+{"n":"Comprar y vender",
+"w":[
+["mercal","merkál","comprar","",""],
+["vendel","bendél","vender","",""],
+["pagal","pagál","pagar","",""],
+["debel","debél","deber","",""],
+["feria","féria","feria","",""],
+["botica","botíka","medicina/farmacia","",""]],
+"f":[
+["duru","dúru","duro","",""],
+["cuesta","kuésta","cuesta","",""],
+["vendi","béndi","vende","",""],
+["cachuju","kachúju","trozo","",""],
+["pa","pa","para","",""],
+["compral","komprál","comprar (igual que mercal)/comprar","",""]],
+"p":[
+["Un duru te cuesta.","un dúru te kuésta.","Un duro te cuesta.",[]],
+["Pa compral un cachuju de tierra.","pa komprál un kachúju de tiérra.","Para comprar un trozo de tierra.",[]]]},
+
+{"n":"El médico",
+"w":[
+["médico","médiko","médico","",""],
+["maleto","maléto","enfermo/malucho","",""],
+["mal","mal","mal","",""],
+["remedios","remédios","remedios","",""],
+["sangri","sángri","sangre","",""],
+["muerto","muérto","muerto","",""]],
+"f":[
+["miusté","miusté","mire usted","",""],
+["vel","bel","ver","",""],
+["pol","pol","por","",""],
+["favol","faból","favor","",""],
+["señol","señól","señor","",""]],
+"p":[
+["Miusté a vel, pol favol, señol médico.","miusté a bel, pol faból, señól médiko.","Mire usted a ver, por favor, señor médico.",[]],
+["Maleto, maleto...","maléto, maléto...","Enfermo, enfermo...",[]]],
+"g":["La flojera","«El desahuciado» es un hombre que lleva ocho meses enfermo y ya no se fía de los polvos ni de las botellas. Le pide al médico una untura bien fuerte, a ver si de golpe se pone bueno o se muere.",[]]},
+
+{"n":"Del uno al seis",
+"w":[
+["unu","únu","uno","",""],
+["dos","dos","dos","",""],
+["tres","tres","tres","",""],
+["cuatru","kuátru","cuatro","",""],
+["cincu","zínku","cinco","",""],
+["seis","seis","seis","",""]],
+"f":[
+["guarrapos","guarrápos","cerditos","",""],
+["cinco","zínko","cinco (en Galán)/cinco","",""],
+["son","son","son","",""],
+["quinci","kínzi","quince","",""]],
+"p":[
+["Tres guarrapos a cinco, son quinci.","tres guarrápos a zínko, son kínzi.","Tres cerditos a cinco, son quince.",[]]],
+"g":["Echar cuentas","En «Bálsamo casero», una mujer va contando lo que pueden vender para pagar las deudas: la potranca, tres cerditos, unas telas. Se debían sesenta duros.",[]]},
+
+{"n":"Del siete al veinte",
+"w":[
+["sieti","siéti","siete","",""],
+["ochu","óchu","ocho","",""],
+["nuevi","nuébi","nueve","",""],
+["dieci","diézi","diez","",""],
+["doci","dózi","doce","",""],
+["venti","bénti","veinte","",""]],
+"f":[
+["levanta","lebánta","levanta","",""],
+["menos","ménos","menos","",""],
+["acuesta","akuésta","acuesta","",""]],
+"p":[
+["Se levanta a las nuevi.","se lebánta a las nuébi.","Se levanta a las nueve.",[]],
+["A las doci lo menos se acuesta.","a las dózi lo ménos se akuésta.","A las doce lo menos se acuesta.",[]]]},
+
+{"n":"Los días",
+"w":[
+["lunis","lúnis","lunes","",""],
+["martis","mártis","martes","",""],
+["viernis","biérnis","viernes","",""],
+["domingo","domíngo","domingo","",""],
+["día","día","día","",""],
+["añu","áñu","año","",""]],
+"f":[
+["jici","jízi","hice","",""],
+["valienti","baliénti","valiente","",""],
+["al","al","al","",""],
+["año","áño","año (en Galán)/año","",""],
+["lavo","lábo","lavo","",""],
+["cuero","kuéro","cuero/piel","",""]],
+"p":[
+["El domingo me jici el valienti.","el domíngo me jízi el baliénti.","El domingo me hice el valiente.",[]],
+["Una ves al año me lavo el cuero.","úna bes al áño me lábo el kuéro.","Una vez al año me lavo la piel.",[]]]},
+
+{"n":"El tiempo",
+"w":[
+["frío","frío","frío","",""],
+["ivierno","ibiérno","invierno","",""],
+["Agosto","agósto","agosto","",""],
+["mañana","mañána","mañana","",""],
+["tiempo","tiémpo","tiempo","",""],
+["brevas","brébas","brevas","",""]],
+"f":[
+["yo","yo","yo","",""],
+["aguanto","aguánto","aguanto","",""],
+["del","del","del","",""],
+["mes","mes","mes","",""],
+["vieni","biéni","viene","",""],
+["güen","güen","buen","",""]],
+"p":[
+["Yo no aguanto el frío.","yo no aguánto el frío.","Yo no aguanto el frío.",[]],
+["Del mes de las brevas.","del mes de las brébas.","Del mes de las brevas.",[]],
+["Vieni el güen tiempo.","biéni el güen tiémpo.","Viene el buen tiempo.",[]]]},
+
+{"n":"Ir y venir",
+"w":[
+["venil","beníl","venir","",""],
+["salil","salíl","salir","",""],
+["entral","entrál","entrar","",""],
+["pasal","pasál","pasar","",""],
+["llegal","llegál","llegar","",""],
+["golvel","golbél","volver","",""]],
+"f":[
+["venga","bénga","venga","",""],
+["güelvi","güélbi","vuelve","",""],
+["güerta","güérta","huerta","",""]],
+"p":[
+["Que venga, que venga!","ke bénga, ke bénga!","¡Que venga, que venga!",[]],
+["Güelvi a la mi güerta.","güélbi a la mi güérta.","Vuelve a la mi huerta.",[]]]},
+
+{"n":"El querer",
+"w":[
+["querel","kerél","querer","",""],
+["mozo","mózo","mozo","",""],
+["moza","móza","moza","",""],
+["beso","béso","beso","",""],
+["prenda","prénda","prenda/cariño","",""],
+["vía","bía","vida","",""]],
+"f":[
+["quiera","kiéra","quiera","",""],
+["dali","dáli","dale","",""],
+["quieris","kiéris","quieres","",""],
+["tú","tú","tú","",""]],
+"p":[
+["Ven que yo te quiera!","ben ke yo te kiéra!","¡Ven que yo te quiera!",[]],
+["Dali un beso.","dáli un béso.","Dale un beso.",[]],
+["No quieris tú jigos?","no kiéris tú jígos?","¿No quieres tú higos?",[]]]},
+
+{"n":"Hablar",
+"w":[
+["jablal","jablál","hablar","",""],
+["palral","palrál","charlar","",""],
+["galral","galrál","parlotear/hablar bien","",""],
+["palabras","palábras","palabras","",""],
+["verdá","berdá","verdad","",""],
+["mentira","mentíra","mentira","",""]],
+"f":[
+["asín","asín","así","",""],
+["siempri","siémpri","siempre","",""],
+["cómo","kómo","cómo (en Galán)/cómo","",""],
+["galraba","galrába","hablaba","",""]],
+"p":[
+["Mentira paeci!","mentíra paézi!","¡Mentira parece!",[]],
+["Me dici asín siempri.","me dízi asín siémpri.","Me dice así siempre.",[]],
+["Cómo galraba!","kómo galrába!","¡Cómo hablaba!",[]]],
+"g":["Tres maneras de hablar","Jablal es hablar sin más. Palral es charlar, y galral, hablar mucho o muy fino. En la sierra, a la lengua la llaman también la palra.",[]]},
+
+{"n":"En la casa",
+"w":[
+["puerta","puérta","puerta","",""],
+["cama","káma","cama","",""],
+["mesa","mésa","mesa","",""],
+["techo","técho","techo","",""],
+["mantas","mántas","mantas","",""],
+["ventana","bentána","ventana","",""]],
+"f":[
+["sos","sos","os","",""],
+["tumbo","túmbo","tumbo","",""],
+["tocali","tokáli","tocarle/tocar","",""],
+["esa","ésa","esa","",""],
+["todu","tódu","todo","",""],
+["eso","éso","eso","",""]],
+"p":[
+["Sos tumbo a la puerta.","sos túmbo a la puérta.","Os tumbo a la puerta.",[]],
+["Tocali a esa cama.","tokáli a ésa káma.","Tocar esa cama.",[]],
+["Todu, menos eso.","tódu, ménos éso.","Todo, menos eso.",[]]],
+"g":["El embargo","Un hombre que acaba de perder a su mujer ve llegar al juez a llevarse sus cosas. Les deja que carguen con todo, menos con la cama donde ella murió. Es el poema extremeño más conocido, y está entero en «Textos».",[]]},
+
+{"n":"La fiesta",
+"w":[
+["fiesta","fiésta","fiesta","",""],
+["cantal","kantál","cantar","",""],
+["bailal","bailál","bailar","",""],
+["vigüela","bigüéla","guitarra","",""],
+["cantaris","kantáris","cantares","",""],
+["tonás","tonás","tonadas","",""]],
+"f":[
+["cantalos","kantálos","cantarlos","",""],
+["los","los","los","",""],
+["días","días","días","",""],
+["daba","dába","daba","",""],
+["gusto","gústo","gusto","",""],
+["oílo","oílo","oírlo","",""]],
+"p":[
+["Pa cantalos en una vigüela.","pa kantálos en úna bigüéla.","Para cantarlos en una guitarra.",[]],
+["Los días de fiesta.","los días de fiésta.","Los días de fiesta.",[]],
+["Daba gusto oílo.","dába gústo oílo.","Daba gusto oírlo.",[]]]},
+
+{"n":"La pena",
+"w":[
+["pena","péna","pena","",""],
+["alma","álma","alma","",""],
+["tristi","trísti","triste","",""],
+["alegri","alégri","alegre","",""],
+["ajogos","ajógos","ahogos/apuros","",""],
+["lloral","llorál","llorar","",""]],
+"f":[
+["santo","sánto","santo","",""],
+["tengo","téngo","tengo","",""],
+["vivo","bíbo","vivo","",""],
+["quítame","kítame","quítame","",""],
+["esta","ésta","esta","",""]],
+"p":[
+["Santo Cristu, que yo tengo pena!","sánto krístu, ke yo téngo péna!","¡Santo Cristo, que yo tengo pena!",[]],
+["Yo vivo tristi.","yo bíbo trísti.","Yo vivo triste.",[]],
+["Quítame esta pena.","kítame ésta péna.","Quítame esta pena.",[]]]},
+
+{"n":"El monte",
+"w":[
+["ríu","ríu","río","",""],
+["frol","frol","flor","",""],
+["regato","regáto","arroyo","",""],
+["abeja","abéja","abeja","",""],
+["encina","enzína","encina","",""],
+["canchos","kánchos","peñas/peñascos","",""]],
+"f":[
+["zumbios","zúmbios","zumbidos","",""],
+["ruios","ruios","ruidos","",""]],
+"p":[
+["Zumbios de abeja.","zúmbios de abéja.","Zumbidos de abeja.",[]],
+["Ruios de regato.","ruios de regáto.","Ruidos de arroyo.",[]]],
+"g":["Canchos","Los canchos son las peñas grandes y redondas de granito que hay por todo el norte de Extremadura. Hay pueblos y parques que llevan ese nombre.",[]]},
+
+{"n":"Saber",
+"w":[
+["sabel","sabél","saber","",""],
+["leel","leél","leer","",""],
+["escrebil","eskrebíl","escribir","",""],
+["aprendel","aprendél","aprender","",""],
+["libru","líbru","libro","",""],
+["papel","papél","papel","",""]],
+"f":[
+["jizu","jízu","hizo","",""],
+["mundo","múndo","mundo","",""],
+["pus","pus","pues","",""],
+["Dios","dios","Dios","",""],
+["tengu","téngu","tengo (con u)/tengo","",""],
+["estu","éstu","esto","",""]],
+"p":[
+["Quién jizu el mundo?","kién jízu el múndo?","¿Quién hizo el mundo?",[]],
+["Pus Dios!","pus dios!","¡Pues Dios!",[]],
+["Tengu que escrebil estu.","téngu ke eskrebíl éstu.","Tengo que escribir esto.",[]]],
+"g":["Dos compadres y las estrellas","En «Cara al cielo», dos amigos duermen al raso y miran arriba. Uno se admira de que las estrellas no se caigan: si se cayeran, dice, bien mos estripaban.",[]]},
+
+{"n":"Palabras pequeñas",
+"w":[
+["ahora","aóra","ahora","",""],
+["altoncis","altónzis","entonces","",""],
+["tamién","tamién","también","",""],
+["jasta","jásta","hasta","",""],
+["dendi","déndi","desde","",""],
+["ondi","óndi","donde","",""]],
+"f":[
+["acuerdo","akuérdo","acuerdo","",""],
+["genti","jénti","gente","",""],
+["pueblo","puéblo","pueblo","",""]],
+"p":[
+["Tamién yo me acuerdo.","tamién yo me akuérdo.","También yo me acuerdo.",[]],
+["Dendi casa la genti del pueblo.","déndi kása la jénti del puéblo.","Desde casa, la gente del pueblo.",[]]]},
+
+{"n":"Estremaúra",
+"w":[
+["Estremaúra","estremaúra","Extremadura","",""],
+["estremeñu","estreméñu","extremeño","",""],
+["luenga","luénga","lengua (idioma)/lengua","",""],
+["jesa","jésa","dehesa","",""],
+["pueblu","puéblu","pueblo (con u)/pueblo","",""],
+["ciudá","ziudá","ciudad","",""]],
+"f":[
+["más","más","más","",""],
+["güena","güéna","buena","",""],
+["quería","kería","querida","",""],
+["su","su","su","",""]],
+"p":[
+["Qué genti más güena!","ké jénti más güéna!","¡Qué gente más buena!",[]],
+["La quería ciudá de su tierra.","la kería ziudá de su tiérra.","La querida ciudad de su tierra.",[]]],
+"g":["Lo que viene ahora","Quedan sobre todo personas mayores que la hablan de siempre, y jóvenes que la aprenden y la escriben por internet. Hay una Wikipedia en extremeño, la Güiquipeya, con varios miles de artículos.",[]]}]}

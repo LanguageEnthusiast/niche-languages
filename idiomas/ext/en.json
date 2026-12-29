@@ -1,0 +1,664 @@
+{"niveles":[
+["The speech of the hills","Greet people, introduce yourself, the family, food, the body, animals, the countryside, work and counting."],
+["Extremeñas","Days and weather, love, the house, festivals, sorrow and the poems of Gabriel y Galán."]],
+
+"lecciones":[
+{"n":"Good day",
+"w":[
+["hello","OH-lah"],
+["good day","BWEH-noos DEE-ahs"],
+["good afternoon","BWEH-nahs TAHR-dees"],
+["good night","BWEH-nahs NOH-chees"],
+["welcome","byen-beh-NYOO"],
+["excuse me","dees-KOOL-pee"]],
+"f":[
+["how","KOH-moo"],
+["are you doing/you walk","AHN-dahs"],
+["Tom","tom"]],
+"p":[
+["Good day!","BWEH-noos DEE-ahs!"],
+["How are you doing, Tom?","KOH-moo AHN-dahs, tom?"],
+["Good night!","BWEH-nahs NOH-chees!"]],
+"g":["A language that is heard but not seen","Extremaduran, estremeñu, is spoken above all in the north of Cáceres and the south of Salamanca. It is a relative of Leonese and Asturian, with a lot of Spanish on top. It isn't official, and nearly everyone calls it “speaking badly”. There is no spelling that everybody accepts."]},
+
+{"n":"What is your name?",
+"w":[
+["I call","LYAH-moo"],
+["you call","LYAH-mahs"],
+["I am","soh"],
+["you are","EH-rees"],
+["who","kyen"],
+["you (polite)/you","oos-TEH"]],
+"f":[
+["myself/me","meh"],
+["yourself/you","teh"],
+["oneself/himself/herself","seh"],
+["calls","LYAH-mah"],
+["Luis","lwees"],
+["Andrea","ahn-DREH-ah"]],
+"p":[
+["How do you call yourself?","KOH-moo teh LYAH-mahs?"],
+["I call myself Luis.","meh LYAH-moo lwees."],
+["I am Andrea.","soh ahn-DREH-ah."],
+["How do you call yourself? (politely)","KOH-moo seh LYAH-mah oos-TEH?"],
+["Who are you?","kyen EH-rees?"]],
+"g":["The final vowels","Where Spanish ends in -o, northern Extremaduran usually has -u, and where it ends in -e, -i: llamu, eris, nochi. Not every village does the same. Gabriel y Galán, the source of most of the sentences, sometimes writes -u and sometimes -o."]},
+
+{"n":"The family",
+"w":[
+["father","PAH-dree"],
+["mother","MAH-dree"],
+["grandmother","ah-GWEH-lah"],
+["man","OM-bree"],
+["woman/wife","moo-HEL"],
+["little one/child","chee-KEEN"]],
+"f":[
+["any more/now","yah"],
+["no/not","noh"],
+["says","DEE-thee"],
+["nor","nee"]],
+"p":[
+["He no longer says father, nor mother, nor grandmother.","yah noh DEE-thee PAH-dree, nee MAH-dree, nee ah-GWEH-lah."]],
+"g":["The son who came back refined","It is from “Varón”, a poem of 1902. A father is angry because his son has gone to study in the city and comes back saying “mi papá” and “mi mamá”."]},
+
+{"n":"The baby",
+"w":[
+["baby","NEH-nee"],
+["little angel","ahn-heh-LEE-noh"],
+["good-looking/handsome","GWAH-poh"],
+["little face","kah-REE-nah"],
+["mouth","BOH-kah"],
+["eyes","OH-hos"]],
+"f":[
+["how (what)/what","keh"],
+["is","es"],
+["my","mee"],
+["looks like/it seems","pah-EH-thee"],
+["a/an","oon"]],
+"p":[
+["How good-looking my baby is!","keh GWAH-poh es mee NEH-nee!"],
+["He looks like a little angel!","pah-EH-thee oon ahn-heh-LEE-noh!"]],
+"g":["Everything in -ino","The Extremaduran way of making things small is -ino, -ina: angelino, carina, poquino. It is what you hear most even today, in Spanish too. Mi neni is the son that “El Cristu benditu” talks about."]},
+
+{"n":"The night",
+"w":[
+["night","NOH-chee"],
+["moon","LOO-nah"],
+["sky","THYEH-loh"],
+["stars","es-TREH-lyahs"],
+["air","EYE-ree"],
+["sun","sol"]],
+"f":[
+["such/so","tahn"],
+["lovely/tasty","REE-kah"],
+["beautiful","GWAH-pah"],
+["looking","mee-RAHN-doh"],
+["at the/for the","pahl"]],
+"p":[
+["What a lovely night!","keh NOH-chee tahn REE-kah!"],
+["What a beautiful moon!","keh LOO-nah tahn GWAH-pah!"],
+["Looking at the sky.","mee-RAHN-doh pahl THYEH-loh."]]},
+
+{"n":"Eating",
+"w":[
+["bread","pahn"],
+["milk","LEH-chee"],
+["oil","ah-THAY-tee"],
+["water","AH-gwah"],
+["figs","HEE-gos"],
+["soups","SOH-pahs"]],
+"f":[
+["come","ben"],
+["to","ah"],
+["to eat","koh-MEL"],
+["of","deh"],
+["the","lah"],
+["fig tree","hee-GEH-rah"]],
+"p":[
+["Come to eat figs from my fig tree!","ben ah koh-MEL HEE-gos deh lah mee hee-GEH-rah!"]],
+"g":["The my, the my","The article can go in front of “my”: la mi jiguera, el mi mozu, “the my fig tree”, “the my boy”. Leonese and Asturian do it too. Infinitives end in -l: comel, jacel, dormil."]},
+
+{"n":"The body",
+"w":[
+["head","kah-BEH-thah"],
+["tongue","LEN-gwah"],
+["body","KWER-poh"],
+["chest","PEH-choh"],
+["hair","PEH-loh"],
+["pain","doh-LOL"]],
+"f":[
+["every","kah"],
+["time","bes"],
+["that","keh"],
+["I go back","GWEL-boh"],
+["comes on/puts","POH-nee"],
+["gets tangled","en-REH-ah"]],
+"p":[
+["Every time that I go back, I get a head pain.","kah bes keh GWEL-boh seh meh POH-nee doh-LOL deh kah-BEH-thah."],
+["My tongue gets tangled.","seh meh en-REH-ah lah LEN-gwah."]],
+"g":["Letters that fall out","The d between vowels disappears: enrea, tangles, quea, stays, jechao, thrown. And a final r turns into l: dolol, mujel, señol."]},
+
+{"n":"Animals",
+"w":[
+["dog","PEH-rroh"],
+["goat","KAH-brah"],
+["donkey","BOO-rrah"],
+["frogs","RAH-nahs"],
+["ants","hor-MEE-gahs"],
+["ewe/young sheep","boh-RREH-gah"]],
+"f":[
+["the (thing)/the/it","loh"],
+["same","MES-moh"],
+["one","OO-nah"],
+["like","KOH-moh"],
+["the (plural)","lahs"]],
+"p":[
+["The same as a goat.","loh MES-moh keh OO-nah KAH-brah."],
+["The same as a dog.","loh MES-moh keh oon PEH-rroh."],
+["Like the ants.","KOH-moh lahs hor-MEE-gahs."],
+["The same as the frogs.","loh MES-moh keh lahs RAH-nahs."]]},
+
+{"n":"The j you breathe",
+"w":[
+["to do/to make","hah-THEL"],
+["to throw/to add","heh-CHAHL"],
+["hunger","HAHM-bree"],
+["strength","HWER-thah"],
+["thread","HEE-loh"],
+["gall","hyel"]],
+"f":[
+["dead","MWER-tahs"],
+["without","seen"],
+["a bit/spark","CHEES-pah"],
+["I know","seh"],
+["sums","KWEN-tahs"]],
+"p":[
+["Dead of hunger.","MWER-tahs deh HAHM-bree."],
+["Without a bit of strength.","seen CHEES-pah deh HWER-thah."],
+["I don't know how to add up sums.","noh seh heh-CHAHL KWEN-tahs."]],
+"g":["An h you can hear","Latin facere gave Spanish hacer, with an h that is no longer sounded. In Extremaduran it is, with a breath like the h in house: jacel, jambri, jilo. Here it is written with j, as Gabriel y Galán did. Others write it with h."]},
+
+{"n":"The countryside",
+"w":[
+["land/earth","TYEH-rrah"],
+["wheat","TREE-goh"],
+["vegetable garden","GWER-toh"],
+["tree","AHR-bol"],
+["olives","ah-thay-TOO-nahs"],
+["livestock/estate","hah-THYEN-dah"]],
+"f":[
+["those","EH-sos"],
+["taste","SAH-been"],
+["gall of the earth","hyel deh lah TYEH-rrah","A very bitter herb, centaury."],
+["is (somewhere)/is","es-TAH"],
+["in/on","en"],
+["the (masculine)/the","el"]],
+"p":[
+["Those figs taste of gall of the earth.","EH-sos HEE-gos SAH-been ah hyel deh lah TYEH-rrah."],
+["It is in the tree.","es-TAH en el AHR-bol."]],
+"g":["The boy and the ewe lamb","They are from a poem in which a lad invites a girl to eat figs from his fig tree. Her mother warns her that they are bitter. She goes, and the mother was right."]},
+
+{"n":"The village",
+"w":[
+["street","KAH-lyee"],
+["house","KAH-sah"],
+["church","ee-GLEH-syah"],
+["school","es-KWEH-lah"],
+["square","PLAH-thah"],
+["chapel/hermitage","er-MEE-tah"]],
+"f":[
+["good","GWEH-noh"],
+["Christ","KREES-too"],
+["that (over there)/that","ah-KEH-lyah"],
+["to go","deel"],
+["stiff","TYEH-sah"]],
+"p":[
+["How good the Christ of that chapel is!","keh GWEH-noh es el KREES-too deh lah er-MEE-tah ah-KEH-lyah!"],
+["To go to a school.","deel ah OO-nah es-KWEH-lah."],
+["In the street, so stiff.","en lah KAH-lyee, tahn TYEH-sah."]]},
+
+{"n":"Work",
+"w":[
+["to work","trah-bah-HAHL"],
+["master/owner","AH-moh"],
+["day's wage","hor-NAHL"],
+["money","dee-NEH-roh"],
+["to earn","gah-NAHL"],
+["five-peseta coins/duros","DOO-roos"]],
+"f":[
+["here","ah-KEE"],
+["there is","eye"],
+["and","ee"],
+["still/yet","en-tah-BEE-ah"],
+["grumbles","GROO-nyee"]],
+"p":[
+["Here there is no money.","ah-KEE noh eye dee-NEH-roh."],
+["And the master still grumbles!","ee en-tah-BEE-ah GROO-nyee el AH-moh!"]],
+"g":["One peseta","“Los postres de la merienda” tells of the life of a labourer in an olive grove. He earns four reales, one peseta, for the whole day, and the master sacks him for sitting down to eat in the shade."]},
+
+{"n":"Buying and selling",
+"w":[
+["to buy","mer-KAHL"],
+["to sell","ben-DEL"],
+["to pay","pah-GAHL"],
+["to owe","deh-BEL"],
+["fair/market","FEH-ryah"],
+["medicine/pharmacy","boh-TEE-kah"]],
+"f":[
+["duro (coin)/duro","DOO-roo"],
+["costs","KWES-tah"],
+["is for sale/sells","BEN-dee"],
+["piece","kah-CHOO-hoo"],
+["in order to/for","pah"],
+["to buy (same as mercal)","kom-PRAHL"]],
+"p":[
+["It costs you a duro.","oon DOO-roo teh KWES-tah."],
+["In order to buy a piece of land.","pah kom-PRAHL oon kah-CHOO-hoo deh TYEH-rrah."]]},
+
+{"n":"The doctor",
+"w":[
+["doctor","MEH-dee-koh"],
+["poorly/ill","mah-LEH-toh"],
+["illness/badly","mahl"],
+["remedies","reh-MEH-dyos"],
+["blood","SAHNG-ree"],
+["dead (masculine)/dead","MWER-toh"]],
+"f":[
+["look here (politely)","myoos-TEH"],
+["to see","bel"],
+["for","pol"],
+["favour","fah-BOL"],
+["sir","seh-NYOL"]],
+"p":[
+["Look here and see, please, sir, doctor.","myoos-TEH ah bel, pol fah-BOL, seh-NYOL MEH-dee-koh."],
+["Poorly, poorly...","mah-LEH-toh, mah-LEH-toh..."]],
+"g":["Feeling weak","“El desahuciado” is a man who has been ill for eight months and no longer trusts powders or bottles. He asks the doctor for a good strong ointment, to see whether he gets well at once or dies."]},
+
+{"n":"From one to six",
+"w":[
+["one (number)","OO-noo"],
+["two","dos"],
+["three","tres"],
+["four","KWAH-troo"],
+["five","THEEN-koo"],
+["six","says"]],
+"f":[
+["piglets","gwah-RRAH-pos"],
+["five (in Galán)","THEEN-koh"],
+["are/make","son"],
+["fifteen","KEEN-thee"]],
+"p":[
+["Three piglets at five make fifteen.","tres gwah-RRAH-pos ah THEEN-koh, son KEEN-thee."]],
+"g":["Doing the sums","In “Bálsamo casero” a woman counts up what they can sell to pay their debts: the filly, three piglets, some cloth. They owed sixty duros."]},
+
+{"n":"From seven to twenty",
+"w":[
+["seven","SYEH-tee"],
+["eight","OH-choo"],
+["nine","NWEH-bee"],
+["ten","DYEH-thee"],
+["twelve","DOH-thee"],
+["twenty","BEN-tee"]],
+"f":[
+["gets up","leh-BAHN-tah"],
+["least/less","MEH-nos"],
+["goes to bed","ah-KWES-tah"]],
+"p":[
+["He gets up at nine.","seh leh-BAHN-tah ah lahs NWEH-bee."],
+["At twelve at least he goes to bed.","ah lahs DOH-thee loh MEH-nos seh ah-KWES-tah."]]},
+
+{"n":"The days",
+"w":[
+["Monday","LOO-nees"],
+["Tuesday","MAHR-tees"],
+["Friday","BYER-nees"],
+["Sunday","doh-MEEN-goh"],
+["day","DEE-ah"],
+["year","AH-nyoo"]],
+"f":[
+["I made/I did","HEE-thee"],
+["brave one/brave","bah-LYEN-tee"],
+["in the/a","ahl"],
+["year (in Galán)","AH-nyoh"],
+["I wash","LAH-boh"],
+["skin/leather","KWEH-roh"]],
+"p":[
+["On Sunday I made myself the brave one.","el doh-MEEN-goh meh HEE-thee el bah-LYEN-tee."],
+["One time a year I wash my skin.","OO-nah bes ahl AH-nyoh meh LAH-boh el KWEH-roh."]]},
+
+{"n":"The weather",
+"w":[
+["cold","FREE-oh"],
+["winter","ee-BYER-noh"],
+["August","ah-GOS-toh"],
+["morning/tomorrow","mah-NYAH-nah"],
+["weather/time","TYEM-poh"],
+["early figs","BREH-bahs"]],
+"f":[
+["I","yoh"],
+["stand/put up with","ah-GWAHN-toh"],
+["of the","del"],
+["month","mes"],
+["comes","BYEH-nee"],
+["good (before a noun)","gwen"]],
+"p":[
+["I can't stand the cold.","yoh noh ah-GWAHN-toh el FREE-oh."],
+["Of the month of the early figs.","del mes deh lahs BREH-bahs."],
+["The good weather comes.","BYEH-nee el gwen TYEM-poh."]]},
+
+{"n":"Coming and going",
+"w":[
+["to come","beh-NEEL"],
+["to go out","sah-LEEL"],
+["to go in","en-TRAHL"],
+["to pass","pah-SAHL"],
+["to arrive","lyeh-GAHL"],
+["to go back","gol-BEL"]],
+"f":[
+["let him come","BEN-gah"],
+["come back/goes back","GWEL-bee"],
+["garden plot","GWER-tah"]],
+"p":[
+["Let him come, let him come!","keh BEN-gah, keh BEN-gah!"],
+["Come back to my garden plot.","GWEL-bee ah lah mee GWER-tah."]]},
+
+{"n":"Love",
+"w":[
+["to love/to want","keh-REL"],
+["lad","MOH-thoh"],
+["lass","MOH-thah"],
+["kiss","BEH-soh"],
+["darling","PREN-dah"],
+["life","BEE-ah"]],
+"f":[
+["may love/love","KYEH-rah"],
+["give him","DAH-lee"],
+["do you want","KYEH-rees"],
+["you (familiar)/you","too"]],
+"p":[
+["Come, that I may love you!","ben keh yoh teh KYEH-rah!"],
+["Give him a kiss.","DAH-lee oon BEH-soh."],
+["Don't you want figs?","noh KYEH-rees too HEE-gos?"]]},
+
+{"n":"Talking",
+"w":[
+["to speak","hah-BLAHL"],
+["to chat","pahl-RAHL"],
+["to talk on and on","gahl-RAHL"],
+["words","pah-LAH-brahs"],
+["truth","ber-DAH"],
+["lie","men-TEE-rah"]],
+"f":[
+["like this/so","ah-SEEN"],
+["always","SYEM-pree"],
+["how (in Galán)","KOH-moh"],
+["talked","gahl-RAH-bah"]],
+"p":[
+["It seems a lie!","men-TEE-rah pah-EH-thee!"],
+["He always talks to me like this.","meh DEE-thee ah-SEEN SYEM-pree."],
+["How he talked!","KOH-moh gahl-RAH-bah!"]],
+"g":["Three ways of talking","Jablal is simply to speak. Palral is to chat, and galral, to talk a lot or very finely. In the hills people also call the language la palra."]},
+
+{"n":"In the house",
+"w":[
+["door","PWER-tah"],
+["bed","KAH-mah"],
+["table","MEH-sah"],
+["ceiling/roof","TEH-choh"],
+["blankets","MAHN-tahs"],
+["window","ben-TAH-nah"]],
+"f":[
+["you (several)/you all","sos"],
+["I knock down","TOOM-boh"],
+["to touch","toh-KAH-lee"],
+["that (feminine)/that","EH-sah"],
+["everything","TOH-doo"],
+["that (thing)/that","EH-soh"]],
+"p":[
+["I'll knock you down at the door.","sos TOOM-boh ah lah PWER-tah."],
+["To touch that bed.","toh-KAH-lee ah EH-sah KAH-mah."],
+["Everything, except that.","TOH-doo, MEH-nos EH-soh."]],
+"g":["The seizure","A man who has just lost his wife sees the judge arrive to take his things away. He lets them load everything, except the bed where she died. It is the best-known poem in Extremaduran, and it is whole in “Texts”."]},
+
+{"n":"The festival",
+"w":[
+["festival","FYES-tah"],
+["to sing","kahn-TAHL"],
+["to dance","by-LAHL"],
+["guitar","bee-GWEH-lah"],
+["songs","kahn-TAH-rees"],
+["tunes","toh-NAHS"]],
+"f":[
+["to sing them","kahn-TAH-los"],
+["the (several)","los"],
+["days","DEE-ahs"],
+["gave","DAH-bah"],
+["pleasure","GOOS-toh"],
+["to hear him","oh-EE-loh"]],
+"p":[
+["To sing them on a guitar.","pah kahn-TAH-los en OO-nah bee-GWEH-lah."],
+["The festival days.","los DEE-ahs deh FYES-tah."],
+["It gave pleasure to hear him.","DAH-bah GOOS-toh oh-EE-loh."]]},
+
+{"n":"Sorrow",
+"w":[
+["sorrow","PEH-nah"],
+["soul","AHL-mah"],
+["sad","TREES-tee"],
+["cheerful","ah-LEH-gree"],
+["troubles","ah-HOH-gos"],
+["to weep","lyoh-RAHL"]],
+"f":[
+["holy","SAHN-toh"],
+["I have","TEN-goh"],
+["I live","BEE-boh"],
+["take away from me","KEE-tah-meh"],
+["this","ES-tah"]],
+"p":[
+["Holy Christ, I have such sorrow!","SAHN-toh KREES-too, keh yoh TEN-goh PEH-nah!"],
+["I live sad.","yoh BEE-boh TREES-tee."],
+["Take away this sorrow from me.","KEE-tah-meh ES-tah PEH-nah."]]},
+
+{"n":"The hills",
+"w":[
+["river","ryoo"],
+["flower","frol"],
+["stream","reh-GAH-toh"],
+["bee","ah-BEH-hah"],
+["holm oak","en-THEE-nah"],
+["boulders","KAHN-chos"]],
+"f":[
+["buzzing","THOOM-byos"],
+["murmur/noises","rwyos"]],
+"p":[
+["Buzzing of a bee.","THOOM-byos deh ah-BEH-hah."],
+["Murmur of a stream.","rwyos deh reh-GAH-toh."]],
+"g":["Canchos","Canchos are the big round granite boulders found all over the north of Extremadura. There are villages and parks with that name."]},
+
+{"n":"Knowing",
+"w":[
+["to know","sah-BEL"],
+["to read","layl"],
+["to write","es-kreh-BEEL"],
+["to learn","ah-pren-DEL"],
+["book","LEE-broo"],
+["paper","pah-PEL"]],
+"f":[
+["made","HEE-thoo"],
+["world","MOON-doh"],
+["well","poos"],
+["God (alone)/God","dyos"],
+["I have to","TEN-goo"],
+["this (thing)/this","ES-too"]],
+"p":[
+["Who made the world?","kyen HEE-thoo el MOON-doh?"],
+["Well, God!","poos dyos!"],
+["I have to write this.","TEN-goo keh es-kreh-BEEL ES-too."]],
+"g":["Two friends and the stars","In “Cara al cielo” two friends sleep in the open and look up. One is amazed that the stars don't fall: if they did, he says, bien mos estripaban, “they'd squash us flat”."]},
+
+{"n":"Little words",
+"w":[
+["now","ah-OH-rah"],
+["then","ahl-TON-thees"],
+["also","tah-MYEN"],
+["until","HAHS-tah"],
+["from/since","DEN-dee"],
+["where","ON-dee"]],
+"f":[
+["remember","ah-KWER-doh"],
+["people","HEN-tee"],
+["village","PWEH-bloh"]],
+"p":[
+["I also remember.","tah-MYEN yoh meh ah-KWER-doh."],
+["From the house, the people of the village.","DEN-dee KAH-sah lah HEN-tee del PWEH-bloh."]]},
+
+{"n":"Estremaúra",
+"w":[
+["Extremadura","es-treh-mah-OO-rah"],
+["Extremaduran","es-treh-MEH-nyoo"],
+["language","LWEN-gah"],
+["pasture with oaks","HEH-sah"],
+["village (with u)","PWEH-bloo"],
+["city","thyoo-DAH"]],
+"f":[
+["more","mahs"],
+["good (feminine)","GWEH-nah"],
+["dear/beloved","keh-REE-ah"],
+["his/their","soo"]],
+"p":[
+["What good people! (what people more good)","keh HEN-tee mahs GWEH-nah!"],
+["The beloved city of his land.","lah keh-REE-ah thyoo-DAH deh soo TYEH-rrah."]],
+"g":["What comes now","Those left are above all older people who have always spoken it, and young people who learn it and write it on the internet. There is a Wikipedia in Extremaduran, the Güiquipeya, with several thousand articles."]}],
+
+"poemas":{"titulo":"Texts","texto":"Three poems from “Extremeñas”, by José María Gabriel y Galán, and an article from the declaration of human rights in the Extremaduran of today. Tap each line to see what it says.",
+"poemas":[
+{"n":"The seizure",
+"d":"Extremeñas, 1902",
+"c":"A countryman's wife has just died, and the judge comes to take away what he owes. It is the most recited poem in Extremadura.",
+"v":[
+["Judge, sir, step further in","seh-NYOL hwes, PAH-see oos-TEH mahs ah-LAHN-tee",[["sir","seh-NYOL"],["judge","hwes"],["come in","PAH-see"],["further on","ah-LAHN-tee"]]],
+["and let all of those come in.","ee keh EN-treen tos EH-sos.",[["come in","EN-treen"],["all","tos"]]],
+["Don't feel uneasy,","noh leh deh ah oos-TEH AHN-syah,",[["uneasiness","AHN-syah"]]],
+["don't feel afraid...","noh leh deh ah oos-TEH MYEH-oh...",[["fear","MYEH-oh"]]],
+["If you had come the day before yesterday to distress her,","see beh-NEES ahn-tee-YEL ah ah-flee-GEE-lah,",[["the day before yesterday","ahn-tee-YEL"],["to distress her","ah-flee-GEE-lah"]]],
+["I'd have knocked you down at the door. But now she is dead!","sos TOOM-boh ah lah PWER-tah. PEH-roh yah sah MWER-toh!",[["you","sos"],["I knock down","TOOM-boh"],["dead","MWER-toh"]]],
+["Seize, seize the tools,","em-bahr-GAHL, em-bahr-GAHL los ah-BEE-os,",[["seize","em-bahr-GAHL"],["tools, things","ah-BEE-os"]]],
+["for here there is no money:","keh ah-KEE noh eye dee-NEH-roh:",[["money","dee-NEH-roh"]]],
+["I have spent it on food for her","loh eh gahs-TAH-oh en koh-MEE-ahs pah EH-lyah",[["spent","gahs-TAH-oh"],["food","koh-MEE-ahs"],["for","pah"]]],
+["and on medicines that were no use to her,","ee en boh-TEE-kahs keh noh leh seer-BYEH-ron;",[["medicines","boh-TEE-kahs"]]],
+["and that which I have left,","ee EH-soh keh meh KEH-ah,",[["is left","KEH-ah"]]],
+["because it gave me no time to sell it,","POR-keh noh meh dyoh TYEM-poh ah ben-DEH-lyoh,",[["to sell it","ben-DEH-lyoh"]]],
+["I have no use for it now,","yah meh es-TAH soh-BRAHN-doh,",[["is left over","soh-BRAHN-doh"]]],
+["it stinks to me now!","yah meh es-TAH heh-DYEN-doh!",[["stinking","heh-DYEN-doh"]]],
+["Seize that pick-headed hoe","em-bahr-GAHL EH-see SAH-choh deh PEE-koh",[["that","EH-see"],["hoe","SAH-choh"]]],
+["and those sickles stuck in the ceiling,","ee EH-sahs HOH-thees klah-BAHS en el TEH-choh,",[["sickles","HOH-thees"],["stuck","klah-BAHS"],["ceiling","TEH-choh"]]],
+["and that hatchet","ee EH-sah seh-goo-REH-hah",[["hatchet","seh-goo-REH-hah"]]],
+["and that piece of winnowing fork...","ee EH-see KAH-choh eh LYEN-droh...",[["piece","KAH-choh"],["winnowing fork","LYEN-droh"]]],
+["Tools, let not one be left!","heh-rrah-MYEN-tahs keh noh KEH-dee OO-nah!",[["tools","heh-rrah-MYEN-tahs"],["be left","KEH-dee"]]],
+["What do I want them for?","¿yoh pah keh lahs KYEH-roh?",[["I want","KYEH-roh"]]],
+["If I had to earn for her,","see too-BYAH keh gah-NAH-leh pah EH-lyah,",[["had","too-BYAH"],["to earn for her","gah-NAH-leh"]]],
+["nobody would take that away from me!","kwah-lees-KYAH meh kee-TAH-bah ah mee EH-soh!",[["anyone","kwah-lees-KYAH"]]],
+["But I don't want to see that hoe any more,","PEH-roh yah noh kyoh bel EH-see SAH-choh,",[["I want","kyoh"]]],
+["nor those sickles stuck in the ceiling,","nee EH-sahs HOH-thees klah-BAHS en el TEH-choh,",[["sickles","HOH-thees"]]],
+["nor that hatchet","nee EH-sah seh-goo-REH-hah",[["hatchet","seh-goo-REH-hah"]]],
+["nor that piece of winnowing fork...","nee EH-see KAH-choh eh LYEN-droh...",[["winnowing fork","LYEN-droh"]]],
+["But let's see, judge, sir: take care","PEH-roh ah bel, seh-NYOL hwes: kwee-dyah-EE-toh",[["to see","bel"],["careful","kwee-dyah-EE-toh"]]],
+["if any of those","see ahl-GOO-noh deh EH-sos",[["any","ahl-GOO-noh"]]],
+["dares to touch that bed","es oh-SAH-oh deh toh-KAH-lee ah EH-sah KAH-mah",[["daring","oh-SAH-oh"],["to touch","toh-KAH-lee"],["bed","KAH-mah"]]],
+["where she has died:","ON-dee EH-lyah sah MWER-toh:",[["where","ON-dee"]]],
+["the little bed where I have loved her","lah kah-MEE-tah ON-dee yoh lah eh keh-REE-oh",[["loved","keh-REE-oh"]]],
+["when we were both well,","KWAHN-doh DAHM-bos es-TAH-bah-mos GWEH-nos,",[["both","DAHM-bos"],["well, good","GWEH-nos"]]],
+["the little bed where I have nursed her,","lah kah-MEE-tah ON-dee yoh lah eh kwee-DYAH-oh,",[["nursed","kwee-DYAH-oh"]]],
+["the little bed where her body was","lah kah-MEE-tah ON-dee es-TOO-boh soo KWER-poh",[["body","KWER-poh"]]],
+["for four months alive","KWAH-troh MEH-sees BEE-boh",[["months","MEH-sees"]]],
+["and one night dead!","ee OO-nah NOH-chee MWER-toh!",[["night","NOH-chee"]]],
+["Judge, sir: let nobody dare","seh-NYOL hwes: keh nen-GOO-noh SEH-ah oh-SAH-oh",[["nobody","nen-GOO-noh"],["daring","oh-SAH-oh"]]],
+["to touch even a hair of that bed,","deh toh-KAH-lee ah EH-sah KAH-mah nee oon PEH-loh,",[["to touch","toh-KAH-lee"],["hair","PEH-loh"]]],
+["because I'll stick him down right here","POR-keh ah-KEE loh HEEN-koh",[["I stick, I pin","HEEN-koh"]]],
+["in front of you yourself!","deh-LAHN-tee oos-TEH MES-moh!",[["in front of","deh-LAHN-tee"],["same","MES-moh"]]],
+["Take it all away,","lyeh-BY-soh-sloh TOH-doo,",[["everything","TOH-doo"]]],
+["everything, except that,","TOH-doo, MEH-nos EH-soh,",[["except","MEH-nos"]]],
+["for those blankets have","keh EH-sahs MAHN-tahs TYEH-neen",[["blankets","MAHN-tahs"],["have","TYEH-neen"]]],
+["the sweat of her body...","swol deh soo KWER-poh...",[["sweat","swol"]]],
+["and they smell, they smell to me of her","ee meh GWEH-leen, meh GWEH-leen ah EH-lyah",[["smell","GWEH-leen"]]],
+["every time I smell them!","kah bes keh lahs GWEH-loh!",[["every","kah"],["time","bes"],["I smell","GWEH-loh"]]]],
+"q":[
+["Who has died?","His wife","The judge","A daughter"],
+["What did he spend the money on?","Food and medicine","Land","A party"],
+["What won't he let them take?","The bed","The hoe","The table"]]},
+
+{"d":"Extremeñas, 1902",
+"c":"The end of the poem. A man who lived in sadness asked the Christ of a chapel for help. Now he watches his son sleep.",
+"v":[
+["Wife, look how pretty","moo-HEL, myah keh LEEN-doo",[["wife","moo-HEL"],["look","myah"],["pretty","LEEN-doo"]]],
+["he is when he has fallen asleep!","KWAHN-doh yah es-TAH dor-MEE-oh seh KEH-ah!",[["asleep","dor-MEE-oh"],["stays","KEH-ah"]]],
+["Don't you know why he is smiling?","¿too noh SAH-bees por keh seh son-REE-eh?",[["you know","SAH-bees"]]],
+["It is because he dreams","es POR-kee seh SWEH-nyah",[["because","POR-kee"]]],
+["that he is romping with the little angels","keh AHN-dah deh reh-TOH-thoos kon los ahn-heh-LEE-nos",[["romps, games","reh-TOH-thoos"],["little angels","ahn-heh-LEE-nos"]]],
+["in glory itself...","en lah GLOH-ryah MES-mah...",[["itself","MES-mah"]]],
+["How good-looking my baby is!","keh GWAH-poh es mee NEH-nee!",[["baby","NEH-nee"]]],
+["I no longer have any sorrow!","yah noh TEN-goh PEH-nah!",[["sorrow","PEH-nah"]]],
+["How good the Christ is","keh GWEH-noh es el KREES-too",[["good","GWEH-noh"],["Christ","KREES-too"]]],
+["of that chapel!","deh lah er-MEE-tah ah-KEH-lyah!",[["chapel","er-MEE-tah"]]]],
+"q":[
+["Who does the child dream of playing with?","The little angels","His dog","His brothers"],
+["Why does the father no longer feel sorrow?","Because he has a son","Because he is rich","Because he is going on a journey"]]},
+
+{"n":"Facing the sky",
+"d":"Extremeñas, 1902",
+"c":"Two friends talk lying in the fields one hot night.",
+"v":[
+["Look what a night it is,","myah keh es-TAH OO-nah NOH-chee",[["look","myah"],["night","NOH-chee"]]],
+["as clear as can be!","HAHS-tah ah-LYEE deh KLAH-rah!",[["until","HAHS-tah"],["clear","KLAH-rah"]]],
+["Who can have made that up there?","¿kyen ah-BRAH HEH-choh ah-KEH-lyoh deh ah-RREE-bah?",[["made","HEH-choh"],["up","ah-RREE-bah"]]],
+["Look, what a beautiful thing!","myah keh es KOH-sah GWAH-pah!",[["beautiful","GWAH-pah"]]],
+["It seems a lie","men-TEE-rah pah-EH-thee",[["seems","pah-EH-thee"]]],
+["that it doesn't fall on us,","keh noh seh mos KY-gah,",[["us","mos"],["fall","KY-gah"]]],
+["because look, the stars are","POR-keh MEE-rah keh es-TAHN lahs es-TREH-lyahs",[["stars","es-TREH-lyahs"]]],
+["in the air and nothing more!","en el EYE-ree NAH-mahs!",[["air","EYE-ree"],["nothing more","NAH-mahs"]]],
+["And mind you, there are quite a few!","ee kwee-DYAH-oh keh son OO-nahs POH-kahs!",[["mind, care","kwee-DYAH-oh"]]],
+["And mind you, they are all high up,","ee kwee-DYAH-oh keh es-TAHN TOH-dahs AHL-tahs,",[["high","AHL-tahs"]]],
+["for if they fell","keh see seh kah-YEH-rahn",[["fell","kah-YEH-rahn"]]],
+["they'd squash us flat!","byen mos es-tree-PAH-bahn!",[["squashed","es-tree-PAH-bahn"]]]],
+"q":[
+["What amazes them?","That the stars don't fall","That there is a moon","That it rains in summer"],
+["Where are the stars, according to him?","In the air and nothing more","Hanging from threads","Behind the hills"]]},
+
+{"a":"United Nations",
+"n":"Human rights",
+"d":"A translation of today, on Tatoeba",
+"c":"The first article of the Universal Declaration of Human Rights, in the spelling of one of the groups that write Extremaduran today.",
+"v":[
+["All men are born free and equal","TOH-los OM-brees NAH-theen LEE-brees ee eh-GWAH-lees",[["all the","TOH-los"],["men","OM-brees"],["are born","NAH-theen"],["free","LEE-brees"],["equal","eh-GWAH-lees"]]],
+["in dignity and rights","en deeg-NYAH ee deh-REH-choos",[["dignity","deeg-NYAH"],["rights","deh-REH-choos"]]],
+["and, as they have reason and conscience,","ee, KOH-moo GAHS-tahn rah-THON ee kon-THEN-thyah,",[["use, have","GAHS-tahn"],["reason","rah-THON"],["conscience","kon-THEN-thyah"]]],
+["they should behave like brothers towards one another.","EH-been kom-por-TAHL-seh KOH-moo er-MAH-noos los OO-noos KOH-nos OH-troos.",[["should","EH-been"],["behave","kom-por-TAHL-seh"],["brothers","er-MAH-noos"],["with the","KOH-nos"],["others","OH-troos"]]]],
+"q":[
+["How should people behave?","Like brothers","Like kings","Like strangers"],
+["How are they born?","Free and equal","Poor","Tired"]]}]},
+
+"info":{
+"familia": [
+"Indo-European",
+"Romance",
+"Astur-Leonese",
+"Extremaduran"
+],
+"hablantes": "A few thousand, with no firm figure",
+"detalle": "The statistics are old and not very reliable. Those who keep it are above all older people in the northwest of Cáceres and the south of Salamanca, and many people mix its features with Spanish. The map marks the whole of Extremadura, but in the south people speak differently, closer to Andalusian. There are also young people learning it on the internet. UNESCO lists it among the languages in danger, within Astur-Leonese.",
+"historia": [
+"In the 12th and 13th centuries the kingdom of León conquered and resettled the west of what is now Extremadura with people who brought Leonese. There it mixed with the Castilian that came from the east.",
+"At the end of the 19th century José María Gabriel y Galán, a schoolmaster from Salamanca married in Guijo de Granadilla, wrote poems in the way his neighbours spoke. “Extremeñas” came out in 1902. In 1921 Luis Chamizo published “El miajón de los castúos” in the speech of the south.",
+"It isn't official or taught at school. Since the 1990s several groups have proposed spellings and have published books, translations and a Wikipedia. The name “castúo” is sometimes used for all the speech of Extremadura."
+],
+"fuentes": [
+[
+"Wikipedia: Extremaduran language",
+"https://en.wikipedia.org/wiki/Extremaduran_language"
+]
+]
+},
+
+"arte":"The Aqueduct of the Miracles in Mérida at sunset, with its granite and brick pillars and storks' nests, and in front of it pasture with holm oaks, Iberian pigs and poppies",
+
+"creditos":"# Sources of the Extremaduran course\n\nVariety: the Extremaduran of the north of Cáceres, as José María Gabriel y Galán wrote it at the beginning of the 20th century. It is not the speech of the south, which many call castúo.\n\nSentences: none is made up.\n\n- José María Gabriel y Galán (1870-1905), “Extremeñas”, in his *Obras completas*, 1909, in the public domain, read on [archive.org](https://archive.org/details/obrascompletasga01gabr). The sentences are unbroken pieces of his poems, and it says which. It was read in the automatic scan, which has faults, corrected by eye.\n- [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/): the greetings, the introductions and the article on human rights. We cannot tell whether its authors are native speakers.\n\nWords: nearly all appear in the poems. The others, such as the numbers and the days, are from the English [Wiktionary](https://en.wiktionary.org/wiki/Category:Extremaduran_lemmas) (CC BY-SA 4.0), and a few were put in from memory: bailal, encina, frol, golvel, jablal, lloral, mesa and venil.\n\nSpelling: the poet's, with j for the breathed h and without the old accents on “á” and “ó”. That is why -o and -u are mixed, depending on the source. There is no standard that everybody accepts.\n\nPronunciation: worked out by a program of the course, and approximate. The j is a breath, softer than in Spanish.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Grammar and culture notes: our own. No speaker has reviewed them.\n\nFlag (`banderas/extremadura.svg`): that of Extremadura, drawn for the app. Cover and border: our own drawings, with the Aqueduct of the Miracles in Mérida and the embroidery of traditional skirts. Mérida is a long way from where Extremaduran is most spoken, but it is the capital.\n\n## Good day\n- Buenus días! — Good day! ([Tatoeba 13363029](https://tatoeba.org/en/sentences/show/13363029), anonymous)\n- Cómu andas, Tom? — How are you doing, Tom? ([Tatoeba 5419257](https://tatoeba.org/en/sentences/show/5419257), TORRES)\n- Buenas nochis! — Good night! ([Tatoeba 13363035](https://tatoeba.org/en/sentences/show/13363035), anonymous)\n\n## What is your name?\n- Cómu te llamas? — How do you call yourself? ([Tatoeba 5419300](https://tatoeba.org/en/sentences/show/5419300), TORRES)\n- Me llamu Luis. — I call myself Luis. ([Tatoeba 5420932](https://tatoeba.org/en/sentences/show/5420932), TORRES)\n- So Andrea. — I am Andrea. ([Tatoeba 5420962](https://tatoeba.org/en/sentences/show/5420962), TORRES)\n- Cómu se llama usté? — How do you call yourself? (politely) ([Tatoeba 5419301](https://tatoeba.org/en/sentences/show/5419301), TORRES)\n- Quién eris? — Who are you? ([Tatoeba 13362988](https://tatoeba.org/en/sentences/show/13362988), anonymous)\n\n## The family\n- Ya no dici padri, ni madri, ni agüela. — He no longer says father, nor mother, nor grandmother. («Varón», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## The baby\n- Qué guapo es mi neni! — How good-looking my baby is! («El Cristu benditu», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Paeci un angelino! — He looks like a little angel! («El Cristu benditu», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## The night\n- Qué nochi tan rica! — What a lovely night! («Cara al cielo», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Qué luna tan guapa! — What a beautiful moon! («Cara al cielo», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Mirando p'al cielo. — Looking at the sky. («Cara al cielo», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## Eating\n- Ven a comel jigos de la mi jiguera! — Come to eat figs from my fig tree! («El lobato y la borrega», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## The body\n- Cá ves que güelvo se me poni dolol de cabeza. — Every time that I go back, I get a head pain. («Bálsamo casero», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Se me enrea la lengua. — My tongue gets tangled. («Cara al cielo», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## Animals\n- Lo mesmo que una cabra. — The same as a goat. («El baño», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Lo mesmo que un perro. — The same as a dog. («El desahuciado», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Como las jormigas. — Like the ants. («El desahuciado», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Lo mesmo que las ranas. — The same as the frogs. («El baño», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## The j you breathe\n- Muertas de jambri. — Dead of hunger. («El baño», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Sin chispa de juerza. — Without a bit of strength. («Varón», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- No sé jechal cuentas. — I don't know how to add up sums. («Bálsamo casero», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## The countryside\n- Esos jigos sabin a jiel de la tierra. — Those figs taste of gall of the earth. («El lobato y la borrega», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Está en el árbol. — It is in the tree. («El lobato y la borrega», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## The village\n- Qué güeno es el Cristu de la ermita aquella! — How good the Christ of that chapel is! («El Cristu benditu», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Dil a una escuela. — To go to a school. («Varón», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- En la calli, tan tiesa. — In the street, so stiff. («Varón», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## Work\n- Aquí no hay dinero. — Here there is no money. («El embargo», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Y entavía gruñi el amo! — And the master still grumbles! («Los postres de la merienda», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## Buying and selling\n- Un duru te cuesta. — It costs you a duro. («Bálsamo casero», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Pa compral un cachuju de tierra. — In order to buy a piece of land. («Varón», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## The doctor\n- Miusté a vel, pol favol, señol médico. — Look here and see, please, sir, doctor. («El desahuciado», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Maleto, maleto... — Poorly, poorly... («El desahuciado», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## From one to six\n- Tres guarrapos a cinco, son quinci. — Three piglets at five make fifteen. («Bálsamo casero», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## From seven to twenty\n- Se levanta a las nuevi. — He gets up at nine. («Varón», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- A las doci lo menos se acuesta. — At twelve at least he goes to bed. («Varón», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## The days\n- El domingo me jici el valienti. — On Sunday I made myself the brave one. («El desahuciado», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Una ves al año me lavo el cuero. — One time a year I wash my skin. («El baño», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## The weather\n- Yo no aguanto el frío. — I can't stand the cold. («El baño», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Del mes de las brevas. — Of the month of the early figs. («El lobato y la borrega», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Vieni el güen tiempo. — The good weather comes. («Cara al cielo», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## Coming and going\n- Que venga, que venga! — Let him come, let him come! («Varón», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Güelvi a la mi güerta. — Come back to my garden plot. («El lobato y la borrega», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## Love\n- Ven que yo te quiera! — Come, that I may love you! («El Cristu benditu», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Dali un beso. — Give him a kiss. («La embajadora», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- No quieris tú jigos? — Don't you want figs? («El lobato y la borrega», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## Talking\n- Mentira paeci! — It seems a lie! («El desahuciado», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Me dici asín siempri. — He always talks to me like this. («El lobato y la borrega», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Cómo galraba! — How he talked! («Cara al cielo», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## In the house\n- Sos tumbo a la puerta. — I'll knock you down at the door. («El embargo», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Tocali a esa cama. — To touch that bed. («El embargo», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Todu, menos eso. — Everything, except that. («El embargo», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## The festival\n- Pa cantalos en una vigüela. — To sing them on a guitar. («El Cristu benditu», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Los días de fiesta. — The festival days. («El Cristu benditu», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Daba gusto oílo. — It gave pleasure to hear him. («Cara al cielo», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## Sorrow\n- Santo Cristu, que yo tengo pena! — Holy Christ, I have such sorrow! («El Cristu benditu», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Yo vivo tristi. — I live sad. («El Cristu benditu», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Quítame esta pena. — Take away this sorrow from me. («El Cristu benditu», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## The hills\n- Zumbios de abeja. — Buzzing of a bee. («El Cristu benditu», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Ruios de regato. — Murmur of a stream. («El Cristu benditu», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## Knowing\n- Quién jizu el mundo? — Who made the world? («Cara al cielo», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Pus Dios! — Well, God! («Cara al cielo», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Tengu que escrebil estu. — I have to write this. ([Tatoeba 13362995](https://tatoeba.org/en/sentences/show/13362995), ninefi)\n\n## Little words\n- Tamién yo me acuerdo. — I also remember. («Cara al cielo», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- Dendi casa la genti del pueblo. — From the house, the people of the village. («El desahuciado», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n\n## Estremaúra\n- Qué genti más güena! — What good people! (what people more good) («La Cenéfica», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n- La quería ciudá de su tierra. — The beloved city of his land. («La Cenéfica», [Gabriel y Galán](https://archive.org/details/obrascompletasga01gabr))\n"}

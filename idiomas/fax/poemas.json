@@ -1,0 +1,129 @@
+{"titulo":"Textos",
+"texto":"Coplas, adivinanzas, refranes y cuentos de los tres pueblos, tal como se los contaron a José Leite de Vasconcelos entre 1924 y 1931. Toca cada línea para ver qué dice.",
+
+"poemas":[
+{"a":"Copla popular",
+"n":"San Martín está rodeau",
+"d":"San Martín de Trevejo, 1924",
+"c":"Los castaños y los olivos siguen rodeando el pueblo.",
+"v":[
+["San Martín está rodeau","san martín está rodeáu","San Martín está rodeado",[["rodeau","rodeáu","rodeado"]]],
+["de castañus i uliveiras;","de kastáñus i ulibéiras;","de castaños y olivos;",[["castañus","kastáñus","castaños"],["uliveiras","ulibéiras","olivos"]]],
+["tamén en dentru ten","tamén en déntru ten","también dentro tiene",[["tamén","tamén","también"],["dentru","déntru","dentro"],["ten","ten","tiene"]]],
+["boas mocitas solteiras.","bóas mozítas soltéiras.","buenas mocitas solteras.",[["boas","bóas","buenas"],["mocitas","mozítas","mocitas"],["solteiras","soltéiras","solteras"]]]],
+"q":[
+["¿De qué está rodeado el pueblo?","De castaños y olivos","De pinos","De murallas"],
+["¿Qué hay dentro?","Mocitas solteras","Un castillo","Un molino"]]},
+
+{"a":"Copla popular",
+"n":"Cuandu tiña vinti anus",
+"d":"San Martín de Trevejo, 1924",
+"c":"Una copla sobre hacerse mayor.",
+"v":[
+["Cuandu tiña vinti anus,","kuándu tíña bínti ánus,","Cuando tenía veinte años,",[["cuandu","kuándu","cuando"],["tiña","tíña","tenía"],["vinti","bínti","veinte"],["anus","ánus","años"]]],
+["tiña a cara colorá;","tíña a kára kolorá;","tenía la cara colorada;",[["cara","kára","cara"],["colorá","kolorá","colorada"]]],
+["agora teñu sesenta,","agóra téñu sesénta,","ahora tengo sesenta,",[["agora","agóra","ahora"],["teñu","téñu","tengo"],["sesenta","sesénta","sesenta"]]],
+["yá teñu a barba branca.","yá téñu a bárba bránka.","ya tengo la barba blanca.",[["barba","bárba","barba"],["branca","bránka","blanca"]]]],
+"q":[
+["¿De qué color es ahora la barba?","Blanca","Negra","Roja"],
+["¿Cuántos años tiene?","Sesenta","Veinte","Cien"]]},
+
+{"a":"Copla popular",
+"n":"Unha paloma te hei traíu",
+"d":"San Martín de Trevejo, 1924 y 1931",
+"c":"La cantaban igual en castellano y en mañego.",
+"v":[
+["Unha paloma te hei traíu,","únha palóma te ei traíu,","Una paloma te he traído,",[["paloma","palóma","paloma"],["hei traíu","ei traíu","he traído"]]],
+["i é un níu u agarrí;","i é un níu u agarrí;","y es de un nido, la cogí;",[["níu","níu","nido"],["agarrí","agarrí","cogí"]]],
+["i ela chora pur seis fillas,","i éla chóra pur seis fíllas,","y ella llora por seis hijas,",[["chora","chóra","llora"],["seis","seis","seis"],["fillas","fíllas","hijas"]]],
+["comu ei choru pur ti.","kómu ei chóru pur ti.","como yo lloro por ti.",[["comu","kómu","como"],["choru","chóru","lloro"],["ti","ti","ti"]]]],
+"q":[
+["¿Qué regalo lleva?","Una paloma","Una flor","Un pañuelo"],
+["¿Por quién llora la paloma?","Por sus hijas","Por su casa","Por el invierno"]]},
+
+{"a":"Adivinanzas",
+"n":"Adivina, adivina",
+"d":"San Martín de Trevejo, 1924",
+"c":"Cuatro adivinanzas. Las respuestas están en las preguntas de abajo.",
+"v":[
+["Reonda comu a taza, i vai cunmigu a praza.","reónda kómu a táza, i bai kunmígu a práza.","Redonda como la taza, y va conmigo a la plaza.",[["reonda","reónda","redonda"],["taza","táza","taza"],["cunmigu","kunmígu","conmigo"],["praza","práza","plaza"]]],
+["Cen damas en un castelu, i todas vistin de amarelu.","zen dámas en un kastélu, i tódas bístin de amarélu.","Cien damas en un castillo, y todas visten de amarillo.",[["cen","zen","cien"],["damas","dámas","damas"],["castelu","kastélu","castillo"],["amarelu","amarélu","amarillo"]]],
+["Entre dúas pareis brancas, amarelu u corazón.","éntre dúas páreis bránkas, amarélu u korazón.","Entre dos paredes blancas, amarillo el corazón.",[["dúas","dúas","dos"],["pareis","páreis","paredes"],["corazón","korazón","corazón"]]],
+["Foi á serra, cortí un timón; cortí-lu puí, peru rachal-lu non.","foi á sérra, kortí un timón; kortí-lu puí, péru rachál-lu non.","Fui a la sierra, corté un timón; cortarlo pude, pero rajarlo no.",[["serra","sérra","sierra"],["cortí","kortí","corté"],["puí","puí","pude"],["rachal","rachál","rajar"],["non","non","no"]]]],
+"q":[
+["¿Qué es redondo y va conmigo a la plaza?","La luna","Un plato","Un perro"],
+["¿Qué son las cien damas de amarillo?","Las naranjas","Las estrellas","Las abejas"],
+["¿Qué tiene el corazón amarillo entre paredes blancas?","El huevo","La casa","La margarita"],
+["¿Qué se puede cortar pero no rajar?","El pelo","La leña","El agua"]]},
+
+{"a":"Refranes",
+"n":"Os refrás dos mesis",
+"d":"San Martín de Trevejo, 1931",
+"c":"Los refranes de los meses. Los pájaros, el agua y el sueño marcaban el año.",
+"v":[
+["Febreiru, busca a sombra u perru.","febréiru, búska a sómbra u pérru.","En febrero busca la sombra el perro.",[["sombra","sómbra","sombra"],["perru","pérru","perro"]]],
+["Marzu, máis de cuatru; abril, máis de mil.","márzu, máis de kuátru; abríl, máis de mil.","Marzo, más de cuatro nidos; abril, más de mil.",[["máis","máis","más"],["cuatru","kuátru","cuatro"]]],
+["As aguas de abril enchin u barril.","as águas de abríl énchin u barríl.","Las lluvias de abril llenan el barril.",[["aguas","águas","lluvias"],["enchin","énchin","llenan"]]],
+["Mayu, de soñu me cayu.","máyu, de sóñu me káyu.","En mayo me caigo de sueño.",[["soñu","sóñu","sueño"],["cayu","káyu","caigo"]]],
+["Juniu, de puru soñu nun dulmu.","júniu, de púru sóñu nun dúlmu.","En junio, de puro sueño no duermo.",[["puru","púru","puro"],["dulmu","dúlmu","duermo"]]],
+["Agostu, fríu en rostru.","agóstu, fríu en róstru.","Agosto, frío en el rostro.",[["fríu","fríu","frío"],["rostru","róstru","rostro"]]],
+["Septiembri seca as fontis i leva as pontis.","septiémbri séka as fóntis i léba as póntis.","Septiembre seca las fuentes y se lleva los puentes.",[["seca","séka","seca"],["fontis","fóntis","fuentes"],["leva","léba","lleva"],["pontis","póntis","puentes"]]],
+["Octubri, sembra i cubri.","oktúbri, sémbra i kúbri.","En octubre, siembra y cubre.",[["sembra","sémbra","siembra"],["cubri","kúbri","cubre"]]],
+["Novembri, tó u mundu tembri.","nobémbri, tó u múndu témbri.","En noviembre, que tiemble todo el mundo.",[["tó","tó","todo"],["mundu","múndu","mundo"],["tembri","témbri","tiemble"]]]],
+"q":[
+["¿De qué son los «más de mil» de abril?","De nidos","De flores","De lobos"],
+["¿Qué pasa en mayo?","Que se cae uno de sueño","Que llueve mucho","Que hace frío"],
+["¿Qué se hace en octubre?","Sembrar","Segar","Podar"]]},
+
+{"a":"Tía Tomasa Domínguez, 52 años",
+"n":"A boa da pulga i u cocu",
+"d":"San Martín de Trevejo, 1929",
+"c":"La boda de la pulga y el coco. Es un romance que también se cantaba en castellano; ella lo pasó al mañego.",
+"v":[
+["A pulga i u cocu se querin cashal;","a púlga i u kóku se kérin kasál;","La pulga y el coco se quieren casar;",[["pulga","púlga","pulga"],["cocu","kóku","coco, un bicho"],["querin","kérin","quieren"],["cashal","kasál","casar"]]],
+["pa fel a boa nun tenin pan.","pa fel a bóa nun ténin pan.","para hacer la boda no tienen pan.",[["fel","fel","hacer"],["boa","bóa","boda"],["tenin","ténin","tienen"]]],
+["Sel a furniga du sei furnigal:","sel a furníga du sei furnigál:","Sale la hormiga de su hormiguero:",[["sel","sel","sale"],["furniga","furníga","hormiga"],["furnigal","furnigál","hormiguero"]]],
+["— Fai a boa, que ei poñu u pan.","— fai a bóa, ke ei póñu u pan.","—Haz la boda, que yo pongo el pan.",[["fai","fai","haz"],["poñu","póñu","pongo"]]],
+["Séi u lobu pur aquelis cerrus:","séi u lóbu pur akélis zérrus:","Salió el lobo por aquellos cerros:",[["séi","séi","salió"],["cerrus","zérrus","cerros"]]],
+["— Fai a boa, que ei poñu u corderu.","— fai a bóa, ke ei póñu u kordéru.","—Haz la boda, que yo pongo el cordero.",[["corderu","kordéru","cordero"]]],
+["Séi u lagartu da súa lagartura:","séi u lagártu da súa lagartúra:","Salió el lagarto de su lagartera:",[["lagartu","lagártu","lagarto"],["lagartura","lagartúra","lagartera"]]],
+["— Fai a boa, que ei só u cura.","— fai a bóa, ke ei só u kúra.","—Haz la boda, que yo soy el cura.",[["cura","kúra","cura"]]],
+["Séi u ratón du montón de trigu:","séi u ratón du montón de trígu:","Salió el ratón del montón de trigo:",[["ratón","ratón","ratón"],["montón","montón","montón"],["trigu","trígu","trigo"]]],
+["— Fai a boa, que ei só u pairiñu.","— fai a bóa, ke ei só u pairíñu.","—Haz la boda, que yo soy el padrino.",[["pairiñu","pairíñu","padrino"]]],
+["Séi a gata da súa cudiña:","séi a gáta da súa kudíña:","Salió la gata de su cocina:",[["gata","gáta","gata"],["cudiña","kudíña","cocina"]]],
+["— Fai a boa, que ei só a mairiña.","— fai a bóa, ke ei só a mairíña.","—Haz la boda, que yo soy la madrina.",[["mairiña","mairíña","madrina"]]],
+["I en u meiu da boa hubu un desatinu:","i en u meiu da bóa úbu un desatínu:","Y en medio de la boda hubo un desatino:",[["meiu","meiu","medio"],["hubu","úbu","hubo"],["desatinu","desatínu","desatino"]]],
+["que brincó a mairiña i comei u pairiñu.","ke brinkó a mairíña i koméi u pairíñu.","que saltó la madrina y se comió al padrino.",[["brincó","brinkó","saltó"],["comei","koméi","comió"]]]],
+"q":[
+["¿Quién pone el pan?","La hormiga","El lobo","La pulga"],
+["¿Quién hace de cura?","El lagarto","El ratón","El coco"],
+["¿Cómo acaba la boda?","La gata se come al ratón","Se casan y son felices","Se va la novia"]]},
+
+{"a":"Una mujer de San Martín",
+"n":"A ciguaña i a dorra",
+"d":"San Martín de Trevejo, 1924",
+"c":"La cigüeña y la zorra: la fábula de siempre, contada en el pueblo.",
+"v":[
+["A dorra cunvidó a ciguaña a comel;","a dórra kunbidó a ziguáña a komél;","La zorra convidó a la cigüeña a comer;",[["dorra","dórra","zorra"],["cunvidó","kunbidó","convidó"],["ciguaña","ziguáña","cigüeña"]]],
+["fidu natillas i as eitó en un canchal.","fídu natíllas i as eitó en un kanchál.","hizo natillas y las echó en una peña.",[["fidu","fídu","hizo"],["natillas","natíllas","natillas"],["eitó","eitó","echó"],["canchal","kanchál","peña"]]],
+["Foi a dorra, sacó a lengua i arrebañó toas as natillas.","foi a dórra, sakó a léngua i arrebañó tóas as natíllas.","Fue la zorra, sacó la lengua y rebañó todas las natillas.",[["sacó","sakó","sacó"],["lengua","léngua","lengua"],["arrebañó","arrebañó","rebañó"],["toas","tóas","todas"]]],
+["Dispois dixu a ciguaña:","dispóis díshu a ziguáña:","Después dijo la cigüeña:",[["dixu","díshu","dijo"]]],
+["— Tú me has enganau a min, peru ei te hei de enganal a ti.","— tú me as enganáu a min, péru ei te ei de enganál a ti.","—Tú me has engañado a mí, pero yo te he de engañar a ti.",[["enganau","enganáu","engañado"],["min","min","mí"],["hei","ei","he"]]],
+["Fidu natillas tamén a ciguaña, i as eitó en unha adeiteira.","fídu natíllas tamén a ziguáña, i as eitó en únha adeitéira.","Hizo natillas también la cigüeña, y las echó en una aceitera.",[["adeiteira","adeitéira","aceitera"]]],
+["I a ciguaña con u picu meteu en a adeiteira i se comei tó.","i a ziguáña kon u píku metéu en a adeitéira i se koméi tó.","Y la cigüeña con el pico metió en la aceitera y se lo comió todo.",[["picu","píku","pico"],["meteu","metéu","metió"],["tó","tó","todo"]]]],
+"q":[
+["¿Dónde sirvió la zorra las natillas?","En una peña","En un plato","En una aceitera"],
+["¿Quién se comió las de la aceitera?","La cigüeña","La zorra","Nadie"]]},
+
+{"a":"Una mujer de Valverde, 62 años",
+"n":"Han chovíu buñuelus",
+"d":"Valverde del Fresno, 1929",
+"c":"Un trozo de cuento en valverdeño. Un hombre encuentra un saco de monedas de oro. Su mujer, que es lista, cuelga buñuelos en la higuera por la noche, para que él lo cuente y nadie lo crea.",
+"v":[
+["U omi baixó a eital de comel u burru,","u ómi baishó a eitál de komél u búrru,","El hombre bajó a echar de comer al burro,",[["omi","ómi","hombre"],["baixó","baishó","bajó"],["eital","eitál","echar"]]],
+["i foi au curral i viu a figueira chea de buñuelus,","i foi au kurrál i biu a figuéira chéa de buñuélus,","y fue al corral y vio la higuera llena de buñuelos,",[["curral","kurrál","corral"],["viu","biu","vio"],["figueira","figuéira","higuera"],["chea","chéa","llena"]]],
+["i foi pa arriba i le dixu a mullel","i foi pa arríba i le díshu a mullél","y fue arriba y le dijo a la mujer",[["mullel","mullél","mujer"]]],
+["que esta noiti ha chovíu buñuelus.","ke ésta nóiti a chobíu buñuélus.","que esta noche ha llovido buñuelos.",[["noiti","nóiti","noche"],["chovíu","chobíu","llovido"]]]],
+"q":[
+["¿Qué ve el hombre en la higuera?","Buñuelos","Higos","Pájaros"],
+["¿Qué cree que ha pasado?","Que han llovido","Que los hizo su mujer","Que los trajo el burro"]]}]}

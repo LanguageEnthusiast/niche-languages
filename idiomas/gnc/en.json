@@ -1,0 +1,439 @@
+{"niveles":[
+["The voices of the islands","Count to a hundred, the family, the sky and the gods, the kings, food and livestock."],
+["What was left","Water and mountain, the names of the islands, the home, weapons and the words that are still alive."]],
+
+"lecciones":[
+{"n":"A guest arrives",
+"w":[
+["here comes a guest","tah-mah-RAH-gwah","Gran Canaria."],
+["be welcome","sahn-soh-FEH","Gran Canaria."],
+["man","KOH-rahn","Tenerife."],
+["woman","chah-MAH-toh","Tenerife. In Berber, tameṭṭut."],
+["people/crowd","HAH-ree","Tenerife."],
+["enough","GAH-mah","Gran Canaria. The judges shouted it to stop a fight."]],
+"p":[
+["Here comes a guest, be welcome!","tah-mah-RAH-gwah, sahn-soh-FEH!"],
+["Enough, enough!","GAH-mah, GAH-mah!"]],
+"g":["What is left of a language","A Guanche was someone from Tenerife, but today the name is used for the language of all the Canaries. No book was ever written in it. What is left are lists of words, some twenty sentences and two songs, noted down by friars, soldiers and an Italian engineer, nearly always without understanding it and copying from one another. Here is what survives with a translation, and in the note, the island."]},
+
+{"n":"From one to six",
+"w":[
+["one","ben"],
+["two","LEE-nee"],
+["three","ah-MYAHT"],
+["four","AHR-bah","It is Arabic."],
+["five","KAHN-sah","It is Arabic too: khamsa."],
+["six","SOO-moos","In Berber, sumus is five."]],
+"g":["Two ways of counting","These are the numbers of Gran Canaria according to the 17th-century chroniclers. In 1341 the Genoese sailor Nicoloso da Recco had noted others: vait, smetti, amelotti, acodetti, simusetti, sesetti, satti, tamatti, aldamorana and marava. His fit Berber better: in the other list the Arabic four and five slipped in and pushed the rest along."]},
+
+{"n":"From seven to a hundred",
+"w":[
+["seven","saht"],
+["eight","set"],
+["nine","ah-KOT","In the list of 1341, acodetti is four."],
+["ten","mah-RAH-goh","In Berber, meraw."],
+["twenty","lee-NAH-goh"],
+["a hundred","bay-mah-rah-goh-IN","“One” and “tens”: the plural in -n is Berber."]],
+"f":[
+["one (in eleven)/one","BEH-nee"]],
+"p":[
+["Eleven: one, ten.","BEH-nee mah-RAH-goh."],
+["Twelve: two, ten.","LEE-nee mah-RAH-goh."]],
+"g":["One-ten, two-ten","From eleven to nineteen the unit is said first and then the ten: beni marago, lini marago. The tens are made with the second half of marago: linago, twenty, amiago, thirty, arbiago, forty, cansago, fifty."]},
+
+{"n":"The family",
+"w":[
+["son/person","gwahn","From the same root as “the one of”: guanchinet, the one of Chinet, which is Tenerife."],
+["mother","ahch-mah-YESH","Tenerife."],
+["daughter","soo-KAH-hah","Tenerife."],
+["disowned son/son","ah-chee-KOO-kah","Tenerife. The son of a wife who had been sent away."],
+["brother","sah-NEK","Tenerife. Doubtful: it comes from a sentence by Viana."],
+["son of a cripple","ben-REE-moh","Tenerife. It was a nickname."]]},
+
+{"n":"The sun and the sky",
+"w":[
+["sun","MAH-gek","Tenerife and Gran Canaria."],
+["month","SEH-lah","La Palma."],
+["moon","sel","Only one very late author gives it."],
+["sky","sheh-RAHSH","Tenerife."],
+["year/rains","ah-CHAH-noh","Tenerife."],
+["August/harvest","beh-nyes-MEN","Tenerife. It was the great harvest festival."]],
+"f":[
+["place of gathering (doubtful)/place of gathering","ahl-sahn-SHEE-kyahn"],
+["of the son of the great one (doubtful)/of the son of the great one","ahb-kah-nah-HAHK"]],
+"p":[
+["Place of gathering of the son of the great one, sky.","ahl-sahn-SHEE-kyahn ahb-kah-nah-HAHK sheh-RAHSH."]],
+"g":["The first village","Friar Alonso de Espinosa tells in 1594 that the old Guanches said sixty people came to Tenerife, nobody knew from where, and gathered near Icod. That place was called Alzanxiquian abcanahac xerax, “place of the gathering of the son of the great one”. How the meaning is shared out among the words is a guess."]},
+
+{"n":"The names of God",
+"w":[
+["God","ah-koh-RAHN","Gran Canaria. In Berber, amqran is “great”."],
+["God of the sky","ah-chah-MAHN","Tenerife."],
+["God (La Palma)","ah-BOH-rah","La Palma."],
+["god of the men","eh-rah-oh-RAHN-sahn","El Hierro."],
+["goddess of the women","moh-NAY-bah","El Hierro."],
+["the most high (doubtful)/the most high","ah-tir-TIS-mah","Gran Canaria. They called on him by this name."]],
+"f":[
+["save me","ahl-MEH-neh"],
+["he who sustains","ahch-gwah-yah-sheh-RAHSH"],
+["God (Tenerife)","ah-CHOH-ron"]],
+"p":[
+["Save me, God!","ahl-MEH-neh, ah-koh-RAHN!"],
+["He who sustains, God, God of the sky.","ahch-gwah-yah-sheh-RAHSH, ah-CHOH-ron, ah-chah-MAHN."]],
+"g":["The one who holds everything up","Espinosa translated Achguayaxerax, achoron, Achamán as “the sustainer of heaven and earth”. When the image of the Virgin of Candelaria appeared, the Guanches called her Achmayex guayaxerax achoron Achamán, “the mother of the sustainer of heaven and earth”."]},
+
+{"n":"Demons and ghosts",
+"w":[
+["the devil","gwah-YOH-tah","Tenerife. He lived inside Mount Teide."],
+["demon of the earth","gah-BYOT","Gran Canaria. He lived in its bowels."],
+["ghost dogs","tee-bee-SEH-nahs","Gran Canaria."],
+["ghost in the shape of a dog","ee-RWEH-neh","La Palma."],
+["spirits of the dead","MAH-gos","Lanzarote and Fuerteventura."],
+["go-between","ah-rahn-FY-boh","El Hierro. It appeared in the shape of a pig and asked the gods for rain."]]},
+
+{"n":"The temple",
+"w":[
+["temple","ahl-moh-GAH-ren","Gran Canaria."],
+["house of prayer","eh-feh-KEN","Lanzarote and Fuerteventura."],
+["priest","fy-KAHN","Gran Canaria. He came second after the king."],
+["sacred maiden","hah-ree-mah-GWAH-dah","Gran Canaria. She lived with others in houses and caves and came out for the rites."],
+["meeting place","tah-goh-ROR","Tenerife."],
+["mummy","SHAH-shoh","Tenerife."]],
+"f":[
+["house","tah-moh-GAHN-teh"],
+["of","en"]],
+"p":[
+["House of God.","tah-moh-GAHN-teh en ah-koh-RAHN."]],
+"g":["A Berber sentence","In tamogante en Acorán, “house of God”, you can see the grammar: the t- at the start marks the feminine, and en is “of”, just like the n of Berber today."]},
+
+{"n":"The king and his people",
+"w":[
+["king","men-SAY","Tenerife. There were nine."],
+["king (Gran Canaria)","gwah-nahr-TEH-meh","Gran Canaria. There were two: the one of Gáldar and the one of Telde."],
+["noble","ah-chee-men-SAY","Tenerife."],
+["knight/squire","see-chee-see-KEE-tsoh","Tenerife."],
+["commoner/servant","ah-chee-KAHSH-nah","Tenerife."],
+["councillor","GWY-reh","Gran Canaria. There were six with each king."]],
+"f":[
+["your vassal","sah-hah-NYAHT"],
+["I am/I live","gwah-yoh-HEK"],
+["long live","ah-CHIT"],
+["shelter/protection","gwah-NOTH"],
+["protector","RES-teh"],
+["Bencomo","ben-KOM","The king of Taoro, who stood up to the conquest."]],
+"p":[
+["I am your vassal.","sah-hah-NYAHT gwah-yoh-HEK."],
+["Long live the king, our shelter, the protector Bencomo!","ah-CHIT gwah-NOTH men-SAY, RES-teh ben-KOM!"]],
+"g":["A poet's sentences","These two are by Antonio de Viana, who put them in his poem of 1604. Some scholars think he strung Guanche words together without knowing the language, while others take them as genuine. It is best to read them with that doubt in mind."]},
+
+{"n":"The oath",
+"w":[
+["the king's spear","ah-NYEH-pah","Tenerife. It was carried in front of him, with a flag."],
+["highness","keh-veh-HEE","Tenerife."],
+["war council/council","sah-BOR","Gran Canaria."],
+["captain","see-GOH-nyeh","Tenerife."],
+["state/republic","gwah-NYAHK","Tenerife."],
+["firstborn","poo-nah-PAHL","Gran Canaria. The eldest son of a noble."]],
+"f":[
+["I swear","ah-GOH-nyeh"],
+["oh God","yah-KOH-ron"],
+["to the vassals (doubtful)/to the vassals","ynyah-tsah-HAH-nyah"],
+["on the bone (doubtful)/on the bone","chah-koh-NYAH-met"]],
+"p":[
+["I swear, oh God, to the vassals, on the bone.","ah-GOH-nyeh, yah-KOH-ron, ynyah-tsah-HAH-nyah chah-koh-NYAH-met."]],
+"g":["By the ancestor's bone","To crown a king they brought out a bone of the oldest king of the line, wrapped in skins. He kissed it, held it over his head, the others put it on his shoulder, and these words were said. Espinosa translated them as “I swear by the bone of that day on which you made yourself great”."]},
+
+{"n":"Grain",
+"w":[
+["toasted flour/gofio","GOH-fyoh","All the islands. It is still eaten every day."],
+["barley","ah-sah-MOH-tahn","Gran Canaria."],
+["wheat","ee-REE-chen","Tenerife. In Berber, irden."],
+["grain","ah-FAH-roh","Tenerife."],
+["beans/vetches","hah-SEE-chay","Tenerife."],
+["mocán honey","chah-ser-KEN","Tenerife. A syrup from the fruit of the mocán tree."]],
+"f":[
+["milk (in the song)/milk","AH-ten"],
+["water (in the song)/water","HAH-rahn"],
+["and bread","hwah"]],
+"p":[
+["Milk, water and bread.","AH-ten, HAH-rahn hwah."]],
+"g":["Fern bread","The sentence is a piece of a song from El Hierro that Torriani copied around 1590. It is whole under “Texts”. On that island there was no wheat or barley: bread was made with fern roots."]},
+
+{"n":"Milk, meat and figs",
+"w":[
+["milk","ah-HOF","Tenerife. In Gran Canaria and Lanzarote, aho. In Berber, aɣo."],
+["butter","OH-cheh","Tenerife. In Berber, udi."],
+["goat's milk","ah-DAH-goh","La Palma."],
+["meat fried in butter","tah-mah-sah-NOH-nah","Gran Canaria."],
+["green figs","ahr-chor-MAH-seh","Gran Canaria."],
+["dried figs","teh-how-NEH-nen","Gran Canaria."]]},
+
+{"n":"Livestock",
+"w":[
+["goat","AH-rah","Tenerife."],
+["sheep","AH-nah","Tenerife."],
+["goats","ah-ree-DAH-mahn","Gran Canaria."],
+["sheep (several)","tah-HAH-tahn","Gran Canaria."],
+["pigs","tah-GWAH-sen","Gran Canaria."],
+["pig","IL-feh","Lanzarote and Fuerteventura. In Berber, ilf is “wild boar”."]],
+"g":["The plural in -n","Many plurals end in -n, as in Berber: aridaman, goats, tahatan, sheep, taguacen, pigs. The Spaniards added their own -s on top: the chroniclers write carianas, baskets, or banodes, spears."]},
+
+{"n":"Other animals",
+"w":[
+["dog","KAHN-chah","Tenerife."],
+["dog (La Palma)","ah-goo-YAHN","La Palma. In Berber, aqjun."],
+["fat sheep","khoo-BAH-keh","El Hierro."],
+["wild livestock/goat with no owner","gwah-NIL","Lanzarote and Fuerteventura. Today it is a goat with no mark."],
+["vulture/crow","GEE-rreh","Today it is the Canarian Egyptian vulture. One chronicler uses it for the crow."],
+["red owl/owl","koh-RAH-khah","Tenerife."]]},
+
+{"n":"Water",
+"w":[
+["water","ah-HEH-mon","El Hierro. In Berber, aman."],
+["river","ah-KOF","El Hierro. In Berber, asif."],
+["lake","ah-GEH-reh","Tenerife. It was the name of La Laguna."],
+["good water","teh-ber-koh-RAH-deh","La Palma."],
+["hot water","tah-grah-GEE-toh","La Palma. A healing spring."],
+["under the water","ah-deh-yah-HAH-men","La Palma. It was the name of a place."]]},
+
+{"n":"The mountain",
+"w":[
+["hell","eh-CHAY-deh","Tenerife. Teide comes from here."],
+["mountain","teh-NER","La Palma."],
+["white","EE-feh","La Palma."],
+["dark/brown","ah-soo-KWAH-heh","La Palma. In Berber, azeggaɣ is “red”."],
+["hill","teh-DOH-teh","La Palma."],
+["burnt stone","tah-KAHN-deh","La Palma. It is lava, and also the name of a mountain."]],
+"g":["White mountain?","The chroniclers explain Tenerife with words from La Palma: from there you can see Teide covered in snow, and they called it tener ife, “white mountain”. It sounds lovely, but some prefer other explanations."]},
+
+{"n":"The islands",
+"w":[
+["La Palma","beh-nah-hoh-AH-reh","Its people said it meant “my land”."],
+["Tenerife","ah-chee-NEH-cheh"],
+["Gran Canaria","tah-mah-RAHN","It is the name tradition gives it."],
+["Lanzarote","tee-teh-rroy-GAH-trah","The French noted it down around 1402."],
+["Fuerteventura","mah-shoh-RAH-tah","That is why its people are called majoreros."],
+["El Hierro","eh-SEH-roh","They said it meant “strong”."]],
+"f":[
+["look/behold","ahr"],
+["ships","GEE-hon"]],
+"p":[
+["Look, ships!","ahr GEE-hon!"]],
+"g":["Ships on the horizon","According to Abreu Galindo, arguihon, “look, ships”, was the old name of Santa Cruz de Tenerife. The Guanches had no ships, so the word may be borrowed."]},
+
+{"n":"The body",
+"w":[
+["heart","ah-tah-ky-KAH-teh","Gran Canaria. It was also a man's nickname: “great heart”."],
+["nostrils/wide nose","doh-RAH-mahs","Gran Canaria. It was the name of a famous warrior."],
+["shoulders of rock","ah-dahr-GOH-mah","Gran Canaria. Another warrior, with a very broad back."],
+["fist","gah-RWIGHK"],
+["navel","SON-fah","Tenerife."],
+["bone","nah-MET","Tenerife. It appears in the oath of the kings."]]},
+
+{"n":"Clothes",
+"w":[
+["cloak of skins","tah-MAHR-koh","All the islands."],
+["leather shirt","ah-HEE-koh","Tenerife."],
+["cap","gwah-PIL","Lanzarote. Of skin, with three feathers."],
+["shoe","SHER-koh","Tenerife. In the Berber of the Rif, aharkus."],
+["skirt","tah-HOO-yahn","La Gomera."],
+["stockings/sleeves","GWY-kahs","Tenerife."]]},
+
+{"n":"In the cave",
+"w":[
+["clay pot","GAH-nee-goh","Gran Canaria and La Gomera. The word is still used."],
+["obsidian knife","tah-BOH-nah","Tenerife."],
+["flint knife","tah-FYAH-keh","Lanzarote and Fuerteventura."],
+["baskets","kah-RYAH-nahs","Gran Canaria. Of rushes or palm."],
+["milking pot","TOH-fyoh","Lanzarote and Fuerteventura."],
+["small leather bag","teh-HWEH-teh","Lanzarote and Fuerteventura."]]},
+
+{"n":"Weapons",
+"w":[
+["spear","bah-NOT","Tenerife. Of wood hardened in the fire."],
+["club","mah-GAH-doh","Gran Canaria."],
+["sticks","teh-SEH-ses","Lanzarote and Fuerteventura."],
+["shield","TAHR-hah","Lanzarote."],
+["pointed pole","MOH-kah","La Palma."],
+["brave","ahl-TAH-hah","Lanzarote and Fuerteventura."]],
+"f":[
+["men (doubtful)/men","hy"],
+["act (doubtful)/act","too"],
+["like good ones","kah-tah-NAH-khah"],
+["ah","FOH-reh"],
+["vile traitor","tron-keh-NY"]],
+"p":[
+["Men, act like good ones!","hy too kah-tah-NAH-khah!"],
+["Ah, vile traitor!","FOH-reh tron-keh-NY!"]],
+"g":["War cries","The first is from Gran Canaria, and they are said to have cheered each other on with it in battle. The second is from Lanzarote, from the French chronicles of 1402. The split into words is approximate."]},
+
+{"n":"Plants",
+"w":[
+["spurge/tabaiba","tah-BY-bah","The bush with white sap that grows along the coasts."],
+["viper's bugloss/tajinaste","tah-khee-NAHS-teh","The red one on Teide is over two metres tall."],
+["tree lucerne/tagasaste","tah-gah-SAHS-teh","It is fodder for livestock."],
+["fern root","AH-rahn","El Hierro. Bread was made with it."],
+["mallow root","KHWES-koh","La Palma."],
+["Canary bellflower/bicácaro","bee-KAH-kah-roh","It has a sweet fruit that is eaten."]],
+"g":["The t- of the feminine","Tabaiba, tajinaste, tagasaste, tabona, tamarco: nearly a third of Guanche words begin with t-. In Berber it is the mark of the feminine, and many names of plants and villages have it: Teror, Telde, Taganana, Tegueste."]},
+
+{"n":"The rock of Idafe",
+"w":[
+["a piece of heaven","mah-yahn-TEE-goh","La Palma. It was the name of a very gentle king."],
+["severed arm","ah-gah-NEH-yeh","La Palma. The nickname of a man who had lost his."],
+["feast","gwah-tah-tee-BOH-ah","El Hierro. They gathered to eat one or two fat sheep."],
+["goat pen","gahm-BWEH-sah","Lanzarote and Fuerteventura. To round up the loose goats. The word is still used."],
+["savage","ah-rah-BEE-sen","Gran Canaria. It was a man's nickname."],
+["stronghold","ah-SEH-roh","La Palma. It was their name for the Caldera de Taburiente."]],
+"f":[
+["then (doubtful)/then","ee"],
+["will fall","ee-GEE-dah"],
+["says","EE-gwahn"],
+["Idafe","ee-DAH-feh","A towering rock in the Caldera, which they worshipped."],
+["give it","geh-GER-teh"],
+["will not fall","gwahn-TAH-roh"]],
+"p":[
+["Then it will fall, then it says, Idafe.","ee ee-GEE-dah, ee EE-gwahn, ee-DAH-feh."],
+["Give it, then it will not fall.","geh-GER-teh ee gwahn-TAH-roh."]],
+"g":["So that it doesn't fall","The people of La Palma feared that the rock of Idafe would come down on them. When they killed a goat, two people took it a roasted piece. One sang “Idafe says it will fall”. The other answered “Give it what you bring and it will not fall”, and they left it there for the crows."]},
+
+{"n":"Words that are still alive",
+"w":[
+["kid (young goat)","BY-foh"],
+["house goat/tame goat","KHY-rah"],
+["gecko","peh-ren-KEN"],
+["hearth stone","teh-NEE-keh","Each of the three that hold up the pot."],
+["first milk","beh-leh-TEN","The first milk of a goat that has just given birth."],
+["tambourine dance","tah-khah-RAHS-teh","From Tenerife and La Gomera."]],
+"f":[
+["I want to die","vah-kah-GWAH-reh"],
+["flee","ah-kheh-LEE-les"],
+["for/that","khoo-SHAH-kes"],
+["they are coming after you","ah-ven-tah-MAH-res"]],
+"p":[
+["I want to die.","vah-kah-GWAH-reh."],
+["Flee, for they are coming after you!","ah-kheh-LEE-les, khoo-SHAH-kes ah-ven-tah-MAH-res!"]],
+"g":["The last words","On La Palma, a sick person who no longer wanted to live said vacaguare, and their family left them in a cave with a bowl of milk. The other cry is from La Gomera, during the rebellion of 1488. The language died out around the 17th century, but in the Canaries people still eat gofio, look after baifos and whistle from ravine to ravine."]}],
+
+"poemas":{"titulo":"Texts","texto":"The two songs Torriani copied around 1590, a counting song, a piece of theatre, three passages from a poem and two prayers collected in recent years. It is nearly everything there is. The meaning of each word is very often a guess. Tap each line to see what it says.",
+"poemas":[
+{"a":"A song from Gran Canaria",
+"d":"Copied by Leonardo Torriani around 1590",
+"c":"A lament, a sad song for the dead. Torriani says it made people cry when they heard it. The translation is his. Scholars don't agree on what each word says, and so here it goes line by line.",
+"v":[
+["Be welcome: they killed our mother,","eye-KAH mah-rah-GAH, eye-tee-TOO ah-gwah-HAH-eh",[["be welcome (doubtful)","eye-KAH mah-rah-GAH"]]],
+["these foreign people. But since we are together,","my-KAH GEH-reh, deh-mah-see-HAH-nee"],
+["brother, I want to marry, for we are lost.","nay-GAH hah-roo-EE-tee ah-leh-MAH-ly."]],
+"q":[
+["Who killed the mother?","Foreign people","The sea","A king"],
+["What does the singer want?","To marry","To go back to Africa","To become king"]]},
+
+{"a":"A song from El Hierro",
+"d":"Copied by Leonardo Torriani around 1590",
+"c":"A love song. For this one Torriani did note what each word meant. It isn't known whether Agarfa was a man or a woman.",
+"v":[
+["Let them bring here, let them carry here,","mee-meh-rah-hah-NAH, SEE-noo see-noo-HAH,",[["let them carry here","mee-meh-rah-hah-NAH"],["let them bring here","SEE-noo see-noo-HAH"]]],
+["what does it matter, milk, water and bread,","ah-HEH-men, AH-ten, HAH-rahn hwah,",[["what does it matter","ah-HEH-men"],["milk","AH-ten"],["water","HAH-rahn"],["and bread","hwah"]]],
+["if Agarfa does not want to look at me.","soo ah-GAHR-fah feh-NEH-reh noo-SAH.",[["if","soo"],["Agarfa, a name","ah-GAHR-fah"],["does not want","feh-NEH-reh"],["look at me","noo-SAH"]]]],
+"q":[
+["What are they bringing?","Milk, water and bread","Flowers and honey","A lamb"],
+["Why doesn't it matter?","Because Agarfa won't look at the singer","Because the singer isn't hungry","Because the singer is on a journey"]]},
+
+{"n":"Counting song",
+"d":"Las Palmas, 1582",
+"c":"It is in a play put on to welcome a bishop. Whoever copied it didn't understand it and joined the words up wrongly. Split again, they are the numbers from one to ten in the old way of counting. The six seems to have got lost.",
+"v":[
+["One, two, three, four, five,","beh, smee, ah-MAHT, AH-koh, SOH-moos,",[["one","beh"],["two","smee"],["three","ah-MAHT"],["four","AH-koh"],["five","SOH-moos"]]],
+["seven, eight, eleven.","set, TAH-moh, beh-NIR mah-RAH-goh.",[["seven","set"],["eight","TAH-moh"],["eleven","beh-NIR mah-RAH-goh"]]]],
+"q":[
+["Which number is missing between five and seven?","Six","Four","Ten"]]},
+
+{"n":"Doramas speaks",
+"d":"Las Palmas, 1582",
+"c":"In the same play the warrior Doramas speaks in Canarian and another character translates. Cairasco's mother was Canarian. The translation is the one in the play, which explains more than the sentence says.",
+"v":[
+["He is asking whether there is here","ah-GWY mah-RAH-nah, en mah-RAH-gwahs,"],
+["any of three very brave Canarians, because he wants to fight them:","eye hah AH-chah eye-tee-MAH-dahs EYE-tah,"],
+["either Autindana, or Chanbeneguer, or Bentagayre.","ahst ow-tin-DAH-nah, ahst chahn-beh-neh-GER, ahst ben-tah-GY-reh.",[["or","ahst"],["Autindana, a warrior","ow-tin-DAH-nah"],["Chanbeneguer, a warrior","chahn-beh-neh-GER"],["Bentagayre, a warrior","ben-tah-GY-reh"]]]],
+"q":[
+["What does Doramas want the three for?","To fight them","To eat","To tell them a secret"]]},
+
+{"n":"The oath of the kings",
+"d":"Poem of 1604",
+"c":"The king of Tenerife swears it at his crowning. Viana gave it a very ornate translation. Some believe the words are genuine and some think he put them together without knowing the language.",
+"v":[
+["I swear by the famous day of your crowning to protect our kingdom and your descendant.","ah-goh-NYEK, ah-koh-RON, ee-NAHT sah-HAH-nyah gwah-NYOK RES-teh men-SAY.",[["I swear","ah-goh-NYEK"],["God","ah-koh-RON"],["vassals","sah-HAH-nyah"],["state, kingdom","gwah-NYOK"],["protector","RES-teh"],["king","men-SAY"]]]],
+"q":[
+["What does he swear to protect?","The kingdom","A flock","A ship"]]},
+
+{"n":"The lament for Tinguaro",
+"d":"Poem of 1604",
+"c":"Tinguaro, brother of Bencomo, died at the battle of La Laguna. This is how his people weep for him in the poem. The meaning of each word is doubtful.",
+"v":[
+["The noble has died,","tah-NAH-gah gwah-YOCH ahr-chee-men-SAY,",[["has given up (doubtful)","tah-NAH-gah"],["life, the soul (doubtful)","gwah-YOCH"],["noble","ahr-chee-men-SAY"]]],
+["the brave father of the homeland, and left his people orphans.","nah-HAH-yah dir hah-NEE-doh sah-HET CHOON-gah peh-LOOT."]],
+"q":[
+["What does he leave his people?","Orphans","Rich","Free"]]},
+
+{"n":"Do not kill the noble",
+"d":"Poem of 1604",
+"c":"Tinguaro, wounded and beaten, asks a soldier not to kill him. In the poem the soldier doesn't understand.",
+"v":[
+["Do not kill the noble,","choo-KAHR gwah-YOK ahr-chee-men-SAY,",[["do not take away (doubtful)","choo-KAHR"],["life (doubtful)","gwah-YOK"],["noble","ahr-chee-men-SAY"]]],
+["brother of the protector Bencomo,","RES-teh ben-KOM sah-NEK",[["protector","RES-teh"],["Bencomo","ben-KOM"],["brother","sah-NEK"]]],
+["who gives himself up to you as a captive.","vahn-DER reh-LAHK nah-SET sah-HAH-nyeh.",[["vassal, captive","sah-HAH-nyeh"]]]],
+"q":[
+["Whose brother is Tinguaro?","Bencomo's","Doramas's","A soldier's"]]},
+
+{"a":"Pedro Viterio, goatherd from Tenerife",
+"n":"Prayer to Magec",
+"d":"Collected in 1996",
+"c":"A goatherd over eighty years old said he had learnt it from his family and that it gave thanks to the sun. The journalist Fernando Hernández published it. That a Guanche sentence should have come down alive to our day is very surprising, and there is no way to prove it. The first word does exist in Berber: tanemmirt is “thank you”.",
+"v":[
+["Thank you, mighty sun,","tah-neh-MIR oo-HAH-nah gek MAH-gek",[["thank you","tah-neh-MIR"],["sun","MAH-gek"]]],
+["for coming out one more day","eh-neh-HAH-nah beh-nee-KHEE-meh HAHR-bah"],
+["to light up the night.","eh-nah-GWAH-pah AH-chah ah-BEH-sahn.",[["night (doubtful)","ah-BEH-sahn"]]]],
+"q":[
+["Who is being thanked?","The sun","The sea","The king"]]},
+
+{"n":"For the sowing",
+"d":"Collected in 1998",
+"c":"A woman of 95 used to sing it when sowing. The same doubt holds as for the one before: the word afaro, “grain”, is in the old lists, and the rest can't be checked.",
+"v":[
+["Lord, look after under the earth","gwah-KSAH-teh HEH-kay AH-day",[["under (doubtful)","AH-day"]]],
+["the grain, so that it grows.","ah-CHAH-rahn ah-FAH-roh yah-FAH-nah hah-KSAH-rahn.",[["grain","ah-FAH-roh"]]]],
+"q":[
+["When was it sung?","When sowing","At weddings","When milking"]]}]},
+
+"info":{
+"familia": [
+"Afroasiatic",
+"Berber (probably)",
+"Guanche"
+],
+"hablantes": "Nobody since the 17th century",
+"detalle": "Each island had its own speech, and it isn't known how well they understood each other. Nearly all specialists see its kinship with Berber, although many words are unexplained and some dispute it. Hundreds of words are left today in the Spanish of the Canaries, and thousands of place names.",
+"historia": [
+"The ancestors of the Canarians came from North Africa some two thousand years ago. They carved Libyco-Berber inscriptions on the rocks, relatives of Tifinagh, above all on El Hierro.",
+"The Castilian conquest began on Lanzarote in 1402 and ended on Tenerife in 1496. Between war, slavery, epidemics and intermarriage, the language was gradually lost. Abreu Galindo wrote that in his day everyone already spoke Spanish.",
+"Friars and travellers noted down what they could. In 1341 Nicoloso da Recco copied the numbers, Espinosa published several sentences in 1594 and Torriani saved two songs. The whistled language of La Gomera, born of that language, now whistles in Spanish and is taught at school."
+],
+"fuentes": [
+[
+"Wikipedia: Guanche language",
+"https://en.wikipedia.org/wiki/Guanche_language"
+],
+[
+"J. Abercromby: A Study of the Ancient Speech of the Canary Islands (1917)",
+"https://archive.org/details/harvardafricans01deptgoog"
+],
+[
+"Wikipedia: Guanches",
+"https://en.wikipedia.org/wiki/Guanches"
+]
+]
+},
+
+"arte":"Snowy Teide above a sea of clouds, a dragon tree, a cave with painted triangles and carved spirals, a clay pot and a goat on a rock",
+
+"creditos":"# Sources of the Guanche course\n\nVariety: there isn't just one. The course gathers what was left of the speech of the seven islands, and each word says in its note where it is from.\n\nEverything comes from old books or from those who compiled them. No word or sentence has been made up or reconstructed.\n\n- John Abercromby, “A Study of the Ancient Speech of the Canary Islands”, *Harvard African Studies* I, 1917, in the public domain, read on [archive.org](https://archive.org/details/harvardafricans01deptgoog). It gathers the words by island and compares them with Berber. Nearly all of them come from there.\n- Juan de Abreu Galindo, in George Glas's English translation, 1764, read on [archive.org](https://archive.org/details/bub_gb_DvPmAAAAMAAJ).\n- Alonso de Espinosa, 1594, in Clements Markham's English edition, 1907, read on [archive.org](https://archive.org/details/guanchestenerif00espigoog).\n- [Lenguas guanches](https://es.wikipedia.org/wiki/Lenguas_guanches) and [Guanche language](https://en.wikipedia.org/wiki/Guanche_language), from Wikipedia (CC BY-SA 4.0): the numbers of 1341, the songs, the piece by Cairasco and the two prayers of the 20th century. The word-by-word reading of the song from El Hierro is Torriani's, read on [Proyecto Tarha](https://proyectotarha.org).\n\nThe books were read in their automatic scans, which have faults: some words were completed from the other sources or from memory, such as tamaragua, faycán, gánigo or the cry from La Gomera. The six living words of the last lesson and the names of plants have the meaning they have today in the Canaries, given from memory.\n\nHow reliable it is: not very. The chroniclers didn't know the language, copied from each other, and printers mixed up letters. How the meaning is shared out among the words of a sentence is often a guess, marked “doubtful”. Viana's texts and the two modern prayers are disputed.\n\nPronunciation: approximate. It follows the Spanish spelling of the time, in which x sounded sh and z, s. The stress isn't known: the one the word has in Canarian Spanish was used, or the one it would have in Spanish.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Grammar and culture notes: our own. No specialist has reviewed them.\n\nFlag (`banderas/canarias.svg`): that of the Canary Islands, drawn for the app. It dates from 1982 and has nothing to do with the ancient Canarians. Cover and border: our own drawings, inspired by the Painted Cave of Gáldar, rock carvings and clay stamps.\n\n## A guest arrives\n- Tamaragua, sansofé! — Here comes a guest, be welcome! (Marín de Cubas, in [Abercromby 1917](https://archive.org/details/harvardafricans01deptgoog))\n- Gama, gama! — Enough, enough! ([Abreu Galindo, in Glas's translation, 1764](https://archive.org/details/bub_gb_DvPmAAAAMAAJ))\n\n## From seven to a hundred\n- Beni marago. — Eleven: one, ten. (Cedeño's list, in [Abercromby 1917](https://archive.org/details/harvardafricans01deptgoog))\n- Lini marago. — Twelve: two, ten. (Cedeño's list, in [Abercromby 1917](https://archive.org/details/harvardafricans01deptgoog))\n\n## The sun and the sky\n- Alzanxiquian abcanahac xerax. — Place of gathering of the son of the great one, sky. ([Espinosa 1594, in Markham's edition](https://archive.org/details/guanchestenerif00espigoog))\n\n## The names of God\n- Almene, Acorán! — Save me, God! (Escudero, in [Abercromby 1917](https://archive.org/details/harvardafricans01deptgoog))\n- Achguayaxerax, achoron, Achamán. — He who sustains, God, God of the sky. ([Espinosa 1594, in Markham's edition](https://archive.org/details/guanchestenerif00espigoog))\n\n## The temple\n- Tamogante en Acorán. — House of God. ([Abreu Galindo, in Glas's translation, 1764](https://archive.org/details/bub_gb_DvPmAAAAMAAJ))\n\n## The king and his people\n- Zahañat guayohec. — I am your vassal. (Viana 1604, in [Abercromby 1917](https://archive.org/details/harvardafricans01deptgoog))\n- Achit guanoth mencey, reste Bencom! — Long live the king, our shelter, the protector Bencomo! (Viana 1604, in [Abercromby 1917](https://archive.org/details/harvardafricans01deptgoog))\n\n## The oath\n- Agoñe, yacoron, yñatzahaña chacoñamet. — I swear, oh God, to the vassals, on the bone. ([Espinosa 1594, in Markham's edition](https://archive.org/details/guanchestenerif00espigoog))\n\n## Grain\n- Aten, haran hua. — Milk, water and bread. (Torriani, around 1590, in [Wikipedia: Lenguas guanches](https://es.wikipedia.org/wiki/Lenguas_guanches); piece of the song)\n\n## The islands\n- Ar guihon! — Look, ships! ([Abreu Galindo, in Glas's translation, 1764](https://archive.org/details/bub_gb_DvPmAAAAMAAJ))\n\n## Weapons\n- Hai tu catanaja! — Men, act like good ones! (Sosa, in [Abercromby 1917](https://archive.org/details/harvardafricans01deptgoog))\n- Fore troncquenay! — Ah, vile traitor! («Le Canarien», in [Abercromby 1917](https://archive.org/details/harvardafricans01deptgoog))\n\n## The rock of Idafe\n- Y iguida, y iguan, Idafe. — Then it will fall, then it says, Idafe. ([Abreu Galindo, in Glas's translation, 1764](https://archive.org/details/bub_gb_DvPmAAAAMAAJ))\n- Guegerte y guantaro. — Give it, then it will not fall. ([Abreu Galindo, in Glas's translation, 1764](https://archive.org/details/bub_gb_DvPmAAAAMAAJ))\n\n## Words that are still alive\n- Vacaguare. — I want to die. ([Abreu Galindo, in Glas's translation, 1764](https://archive.org/details/bub_gb_DvPmAAAAMAAJ))\n- Ajeliles, juxaques aventamares! — Flee, for they are coming after you! (Marín de Cubas, in [Abercromby 1917](https://archive.org/details/harvardafricans01deptgoog))\n"}

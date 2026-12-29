@@ -1,0 +1,448 @@
+{"niveles":[
+["A0","Los cuentos del molino","Saludar, la familia, comer, los animales, contar, los meses, el cuerpo, los colores y el campo.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]],
+["A1","Os tres lugaris","El pueblo, las fiestas, hablar, ir y venir, y los refranes y cuentos de los tres pueblos.",[16,17,18,19,20,21,22,23]]],
+"lecciones":[
+{"n":"Buenos días",
+"w":[
+["hola","óla","hola","",""],
+["ayós","ayós","adiós","","En Eljas y Valverde, adiós."],
+["bos días","bos días","buenos días","",""],
+["boas tardis","bóas tárdis","buenas tardes","",""],
+["boas noitis","bóas nóitis","buenas noches","",""],
+["sí","sí","sí","",""]],
+"f":[
+["nos","nos","nos","",""],
+["dé","dé","dé","",""],
+["Dios","dios","Dios","",""]],
+"p":[
+["Bos días nos dé Dios!","bos días nos dé dios!","¡Buenos días nos dé Dios!",[]]],
+"g":["Tres pueblos y tres maneras","A fala se habla en tres pueblos de la sierra de Gata, en Cáceres, pegados a Portugal: San Martín de Trevejo, Eljas y Valverde del Fresno. En cada uno le dan un nombre: mañegu, lagarteiru y valverdeñu. Este curso sigue el de San Martín, el mañego. Es pariente del gallego y del portugués, y no se sabe del todo cómo llegó hasta allí.",[]]},
+
+{"n":"Quién eres",
+"w":[
+["ei","ei","yo","",""],
+["tú","tú","tú","",""],
+["el","el","él","",""],
+["ela","éla","ella","",""],
+["só","só","soy","",""],
+["eris","éris","eres","",""]],
+"f":[
+["dóndi","dóndi","de dónde/dónde","",""],
+["dagal","dagál","muchacho/chico","",""],
+["da","da","de la","",""],
+["Misharela","misaréla","Mizarela","","Un pueblo portugués cercano. En el cuento, los de allí venden cerezas."]],
+"p":[
+["Dóndi eris, dagal?","dóndi éris, dagál?","¿De dónde eres, muchacho?",[]],
+["Só da Misharela.","só da misaréla.","Soy de la Mizarela.",[]]],
+"g":["La u del final","Donde el castellano acaba en -o, a fala acaba en -u: fillu, gatu, cuatru. Y donde acaba en -e, a menudo pone -i: leiti, noiti. El plural sigue igual: fillus, noitis.",[]]},
+
+{"n":"La familia",
+"w":[
+["u","u","el","",""],
+["a","a","la/a","",""],
+["pairi","páiri","padre","","En Valverde, padri."],
+["mairi","máiri","madre","",""],
+["fillu","fíllu","hijo","",""],
+["filla","fílla","hija","",""]],
+"f":[
+["súa","súa","su","",""],
+["chora","chóra","llora","",""],
+["pur","pur","por","",""],
+["dulmi-ti","dúlmi-ti","duérmete","",""],
+["mininu","minínu","niño","",""]],
+"p":[
+["Súa mairi chora pur ela.","súa máiri chóra pur éla.","Su madre llora por ella.",[]],
+["Dulmi-ti, mininu.","dúlmi-ti, minínu.","Duérmete, niño.",[]]],
+"g":["El, la, los, las","Los artículos son cortísimos: u, el; a, la; us, los; as, las. Se pegan a las palabras de delante: du es «del»; da, «de la»; pa u, «para el».",[]]},
+
+{"n":"Las tres princesas",
+"w":[
+["rei","rei","rey","",""],
+["tres","tres","tres","",""],
+["linda","línda","bonita","",""],
+["fea","féa","fea","",""],
+["otra","ótra","otra","",""],
+["mui","mui","muy","",""]],
+"f":[
+["era","éra","era/érase","",""],
+["unha ve","únha be","una vez","",""],
+["un","un","un","",""],
+["i","i","y","",""],
+["tiña","tíña","tenía","",""],
+["fillas","fíllas","hijas","",""]],
+"p":[
+["Era unha ve un rei, i tiña tres fillas.","éra únha be un rei, i tíña tres fíllas.","Érase una vez un rey, y tenía tres hijas.",[]],
+["Unha era mui linda.","únha éra mui línda.","Una era muy bonita.",[]],
+["A otra era mui fea.","a ótra éra mui féa.","La otra era muy fea.",[]]],
+"g":["Así empiezan los cuentos","Esta frase abre un cuento que Justa Gaspar, de 19 años, le contó en 1931 al filólogo portugués José Leite de Vasconcelos. Casi todas las frases del curso salen de lo que él apuntó en San Martín, Eljas y Valverde.",[]]},
+
+{"n":"Comer",
+"w":[
+["pan","pan","pan","",""],
+["mel","mel","miel","",""],
+["queixhu","kéizhu","queso","","La xh suena como la j francesa."],
+["leiti","léiti","leche","",""],
+["agua","água","agua","",""],
+["carni","kárni","carne","",""]],
+"f":[
+["me","me","me","",""],
+["dá","dá","da","",""],
+["agora","agóra","ahora","",""],
+["te","te","te","",""],
+["dispois","dispóis","después","",""],
+["fel","fel","hiel","",""]],
+"p":[
+["Me dá pan i mel.","me dá pan i mel.","Me da pan y miel.",[]],
+["Agora te dá pan i mel, i dispois te dá pan i fel.","agóra te dá pan i mel, i dispóis te dá pan i fel.","Ahora te da pan y miel, y después te da pan y hiel.",[]]],
+"g":["La madrastra","Lo dice un viudo en un cuento. Su hija quiere que se case con la vecina, que le da pan y miel. El padre la avisa de que después será pan y hiel. Y así fue.",[]]},
+
+{"n":"Los animales",
+"w":[
+["perru","pérru","perro","",""],
+["gatu","gátu","gato","",""],
+["vaca","báka","vaca","",""],
+["burru","búrru","burro","",""],
+["lobu","lóbu","lobo","",""],
+["dorra","dórra","zorra","","En Valverde, zorra."]],
+"f":[
+["foran","fóran","fueron","",""],
+["boa","bóa","boda","","Es también «buena». En Valverde, boda."],
+["chegó","chegó","llegó","",""]],
+"p":[
+["A dorra i u lobu foran a unha boa.","a dórra i u lóbu fóran a únha bóa.","La zorra y el lobo fueron a una boda.",[]],
+["Chegó a dorra.","chegó a dórra.","Llegó la zorra.",[]],
+["Dispois chegó u lobu.","dispóis chegó u lóbu.","Después llegó el lobo.",[]]]},
+
+{"n":"Llaman a la puerta",
+"w":[
+["porta","pórta","puerta","",""],
+["casha","kása","casa","","La sh suena como una s que zumba. En Valverde, casa."],
+["ventán","bentán","ventana","",""],
+["cama","káma","cama","",""],
+["fogu","fógu","fuego","",""],
+["silla","sílla","silla","",""]],
+"f":[
+["abri-mi","abrí-mi","ábreme","",""],
+["que","ke","que","",""],
+["queru","kéru","quiero","",""],
+["quental","kentál","calentar","",""],
+["nun","nun","no (delante de verbo)/no","",""],
+["abru","ábru","abro","",""]],
+"p":[
+["Abri-mi a porta, que me queru quental.","abrí-mi a pórta, ke me kéru kentál.","Ábreme la puerta, que me quiero calentar.",[]],
+["Nun te abru a porta.","nun te ábru a pórta.","No te abro la puerta.",[]]],
+"g":["El molino del tío Jerónimo","En el cuento, la zorra, el lobo y el tejón van llegando al molino para calentarse. El molinero les cobra la entrada: una gallina, un borrego y un puñado de peras. Cuando los tiene a todos dentro, los echa a martillazos.",[]]},
+
+{"n":"La gallina",
+"w":[
+["galiña","galíña","gallina","",""],
+["galu","gálu","gallo","",""],
+["ovu","óbu","huevo","",""],
+["cuellu","kuéllu","conejo","",""],
+["paloma","palóma","paloma","",""],
+["furniga","furníga","hormiga","","En Eljas, fulmiga; en Valverde, furmiga."]],
+"f":[
+["yá","yá","ya","",""],
+["teñu","téñu","tengo","",""],
+["aquí","akí","aquí","",""],
+["vai","bai","ve/va","",""],
+["buscal","buskál","buscar","",""]],
+"p":[
+["Yá teñu aquí a galiña.","yá téñu akí a galíña.","Ya tengo aquí la gallina.",[]],
+["Me vai a buscal unha galiña.","me bai a buskál únha galíña.","Me ve a buscar una gallina.",[]]],
+"g":["Una letra que falta","En algunas palabras ha caído la l, como en gallego y portugués: mau es malo; sel, salir; quel, caer. En cambio, todos los infinitivos acaban en -l: buscal, comel, dulmil.",[]]},
+
+{"n":"Contar",
+"w":[
+["dois","dois","dos","",""],
+["cuatru","kuátru","cuatro","",""],
+["cincu","zínku","cinco","",""],
+["seis","seis","seis","",""],
+["seti","séti","siete","",""],
+["oitu","óitu","ocho","",""]],
+"f":[
+["lobus","lóbus","lobos","",""],
+["pariu","pariú","parió","",""],
+["miña","míña","mi","",""],
+["loba","lóba","loba","",""]],
+"p":[
+["Cincu lobus pariu a miña loba.","zínku lóbus pariú a míña lóba.","Cinco lobos parió mi loba.",[]]],
+"g":["Más números","Uno es un y unha; nueve, novi; diez, dé; veinte, vinti; cien, cen, y mil, mil.",[]]},
+
+{"n":"Los meses",
+"w":[
+["eneru","enéru","enero","",""],
+["febreiru","febréiru","febrero","",""],
+["marzu","márzu","marzo","",""],
+["abril","abríl","abril","",""],
+["mayu","máyu","mayo","",""],
+["agostu","agóstu","agosto","",""]],
+"f":[
+["máis","máis","más","",""],
+["de","de","de","",""],
+["mil","mil","mil","",""],
+["as aguas","as águas","las lluvias/las aguas","",""],
+["enchin","énchin","llenan","",""],
+["barril","barríl","barril","",""]],
+"p":[
+["Marzu, máis de cuatru.","márzu, máis de kuátru.","Marzo, más de cuatro.",[]],
+["Abril, máis de mil.","abríl, máis de mil.","Abril, más de mil.",[]],
+["As aguas de abril enchin u barril.","as águas de abríl énchin u barríl.","Las lluvias de abril llenan el barril.",[]]],
+"g":["Contar nidos","Los dos primeros refranes hablan de nidos: en marzo ya hay más de cuatro, y en abril, más de mil. Hay uno para cada mes. Están todos en «Textos».",[]]},
+
+{"n":"Dormir",
+"w":[
+["dulmil","dulmíl","dormir","",""],
+["soñu","sóñu","sueño","",""],
+["mañán","mañán","mañana","",""],
+["noiti","nóiti","noche","",""],
+["día","día","día","",""],
+["tardi","tárdi","tarde","",""]],
+"f":[
+["as mañás","as mañás","las mañanas","",""],
+["son","son","son","",""],
+["dulcis","dúlzis","dulces","",""],
+["fríu","fríu","frío","",""],
+["en","en","en","",""],
+["rostru","róstru","rostro/cara","",""]],
+"p":[
+["As mañás de abril son mui dulcis de dulmil.","as mañás de abríl son mui dúlzis de dulmíl.","Las mañanas de abril son muy dulces de dormir.",[]],
+["Agostu, fríu en rostru.","agóstu, fríu en róstru.","Agosto, frío en el rostro.",[]]]},
+
+{"n":"El cielo",
+"w":[
+["sol","sol","sol","",""],
+["luna","lúna","luna","",""],
+["ceu","zeu","cielo","",""],
+["nevi","nébi","nieve","",""],
+["ventu","béntu","viento","",""],
+["calol","kalól","calor","",""]],
+"f":[
+["reonda","reónda","redonda","",""],
+["comu","kómu","como","",""],
+["taza","táza","taza","",""],
+["cunmigu","kunmígu","conmigo","",""],
+["praza","práza","plaza","",""]],
+"p":[
+["Reonda comu a taza, i vai cunmigu a praza.","reónda kómu a táza, i bai kunmígu a práza.","Redonda como la taza, y va conmigo a la plaza.",[]]],
+"g":["Adivina","Es una adivinanza. ¿Qué es redondo como una taza y va contigo a la plaza por la noche? La respuesta es una de las seis palabras de esta lección.",[]]},
+
+{"n":"El cuerpo",
+"w":[
+["cabeza","kabéza","cabeza","",""],
+["boca","bóka","boca","",""],
+["ollu","óllu","ojo","",""],
+["man","man","mano","",""],
+["pe","pe","pie","",""],
+["orella","orélla","oreja","",""]],
+"f":[
+["Ti Xherónimu","ti zherónimu","el tío Jerónimo","",""],
+["pegó","pegó","pegó","",""],
+["ou","ou","o","",""],
+["marteladas","marteládas","martillazos","",""]],
+"p":[
+["Ti Xherónimu me pegó tres ou cuatru marteladas en a cabeza.","ti zherónimu me pegó tres ou kuátru marteládas en a kabéza.","El tío Jerónimo me pegó tres o cuatro martillazos en la cabeza.",[]]],
+"g":["Tíos sin sobrinos","Tiu y tía, o ti delante de un nombre, se dicen a la gente mayor del pueblo, aunque no sea de la familia. A los mayores se les trata además de vos.",[]]},
+
+{"n":"Los colores",
+"w":[
+["blancu","blánku","blanco","",""],
+["negru","négru","negro","",""],
+["colorau","koloráu","rojo/colorado","",""],
+["verdi","bérdi","verde","",""],
+["amarelu","amarélu","amarillo","",""],
+["cera","zéra","cera","",""]],
+"f":[
+["as helbas","as élbas","las hierbas/la hierba","",""],
+["tristi","trísti","triste","",""]],
+"p":[
+["Amarelu comu a cera.","amarélu kómu a zéra.","Amarillo como la cera.",[]],
+["Verdi comu as helbas.","bérdi kómu as élbas.","Verde como las hierbas.",[]],
+["Tristi comu a noiti.","trísti kómu a nóiti.","Triste como la noche.",[]]]},
+
+{"n":"La fruta",
+"w":[
+["cereixha","zeréizha","cereza","",""],
+["narandxa","narándzha","naranja","","La dx suena como la j inglesa de jam."],
+["castaña","kastáña","castaña","",""],
+["figu","fígu","higo","",""],
+["pera","péra","pera","",""],
+["adeituna","adeitúna","aceituna","",""]],
+"f":[
+["qué","ké","qué","",""],
+["levas","lébas","llevas","",""],
+["cereixhas","zeréizhas","cerezas","",""],
+["foi","foi","fue","",""],
+["mei","mei","mi (masculino)/mi","",""],
+["nacimentu","naziméntu","nacimiento","",""]],
+"p":[
+["Qué levas, dagal?","ké lébas, dagál?","¿Qué llevas, muchacho?",[]],
+["Cereixhas.","zeréizhas.","Cerezas.",[]],
+["Verdi foi u mei nacimentu.","bérdi foi u mei naziméntu.","Verde fue mi nacimiento.",[]]],
+"g":["Verde, roja y negra","La última frase es el principio de la adivinanza de la mora: nace verde, vive colorada y se vuelve negra cuando se quiere morir.",[]]},
+
+{"n":"El campo",
+"w":[
+["terra","térra","tierra","",""],
+["árbul","árbul","árbol","",""],
+["ríu","ríu","río","",""],
+["camiñu","kamíñu","camino","",""],
+["peira","péira","piedra","","En Eljas y Valverde, pedra."],
+["castelu","kastélu","castillo","",""]],
+"f":[
+["cen","zen","cien","",""],
+["damas","dámas","damas","",""],
+["todas","tódas","todas","",""],
+["vistin","bístin","visten","",""]],
+"p":[
+["Cen damas en un castelu, i todas vistin de amarelu.","zen dámas en un kastélu, i tódas bístin de amarélu.","Cien damas en un castillo, y todas visten de amarillo.",[]]],
+"g":["Otra adivinanza","El castillo es un naranjo, y las cien damas, las naranjas.",[]]},
+
+{"n":"El pueblo",
+"w":[
+["lugal","lugál","pueblo","",""],
+["calli","kálli","calle","","Por el medio de las de San Martín corre un reguero de agua."],
+["igleixha","igléizha","iglesia","",""],
+["fonti","fónti","fuente","",""],
+["ponti","pónti","puente","",""],
+["muñu","múñu","molino","",""]],
+"f":[
+["San Martín","san martín","San Martín","",""],
+["está","está","está","",""],
+["rodeau","rodeáu","rodeado","",""],
+["castañus","kastáñus","castaños","",""],
+["uliveiras","ulibéiras","olivos","",""]],
+"p":[
+["San Martín está rodeau de castañus i uliveiras.","san martín está rodeáu de kastáñus i ulibéiras.","San Martín está rodeado de castaños y olivos.",[]]]},
+
+{"n":"La fiesta",
+"w":[
+["festa","fésta","fiesta","",""],
+["cantal","kantál","cantar","",""],
+["bailal","bailál","bailar","",""],
+["cashal","kasál","casar/casarse","",""],
+["noviu","nóbiu","novio","",""],
+["tambol","tamból","tambor","",""]],
+"f":[
+["tamén","tamén","también","",""],
+["dentru","déntru","dentro","",""],
+["ten","ten","tiene","",""],
+["boas","bóas","buenas","",""],
+["mocitas","mozítas","mocitas/muchachas","",""],
+["solteiras","soltéiras","solteras","",""]],
+"p":[
+["Tamén en dentru ten boas mocitas solteiras.","tamén en déntru ten bóas mozítas soltéiras.","También dentro tiene buenas mocitas solteras.",[]]],
+"g":["La copla entera","San Martín está rodeau de castañus i uliveiras; tamén en dentru ten boas mocitas solteiras. La cantaban en el pueblo hace cien años.",[]]},
+
+{"n":"La boda de la pulga",
+"w":[
+["pulga","púlga","pulga","",""],
+["pairiñu","pairíñu","padrino","",""],
+["mairiña","mairíña","madrina","",""],
+["cura","kúra","cura","",""],
+["ratón","ratón","ratón","",""],
+["lagartu","lagártu","lagarto","","A los de Eljas los llaman lagarteiros."]],
+"f":[
+["fai","fai","haz/haced","",""],
+["séi","séi","salió","",""],
+["lagartura","lagartúra","lagartera","",""]],
+"p":[
+["Fai a boa, que ei só u cura.","fai a bóa, ke ei só u kúra.","Haz la boda, que yo soy el cura.",[]],
+["Séi u lagartu da súa lagartura.","séi u lagártu da súa lagartúra.","Salió el lagarto de su lagartera.",[]],
+["Fai a boa, que ei só a mairiña.","fai a bóa, ke ei só a mairíña.","Haz la boda, que yo soy la madrina.",[]]],
+"g":["Una boda con mal final","La pulga y el coco se quieren casar y no tienen nada. Cada animal pone una cosa: la hormiga, el pan; el lobo, el cordero; el lagarto hace de cura, y la gata, de madrina. A mitad de la boda, la madrina se come al padrino.",[]]},
+
+{"n":"Hablar y saber",
+"w":[
+["falal","falál","hablar","",""],
+["comel","komél","comer","",""],
+["bebel","bebél","beber","",""],
+["sabel","sabél","saber","",""],
+["idel","idél","decir","","En Eljas, idil; en Valverde, dicel."],
+["vel","bel","ver","",""]],
+"f":[
+["sabeis","sabéis","sabéis","",""],
+["ben","ben","bien","",""],
+["quereis","keréis","queréis","",""],
+["gana","gána","ganas/gana","",""]],
+"p":[
+["Sabeis falal ben!","sabéis falál ben!","¡Sabéis hablar bien!",[]],
+["Quereis comel?","keréis komél?","¿Queréis comer?",[]],
+["Agora teñu gana de comel.","agóra téñu gána de komél.","Ahora tengo ganas de comer.",[]]],
+"g":["Quién dice cada cosa","Las dos primeras las oyó Leite por la calle, dichas a gente mayor: por eso van con vos. La tercera se la dice en un cuento una culebra al hombre que la acaba de salvar.",[]]},
+
+{"n":"Ir y venir",
+"w":[
+["dil","dil","ir","",""],
+["vil","bil","venir","",""],
+["entral","entrál","entrar","",""],
+["chegal","chegál","llegar","",""],
+["sacal","sakál","sacar","",""],
+["quel","kel","caer","",""]],
+"f":[
+["vo","bo","voy","",""],
+["entrai","entrái","entrad","",""],
+["estás","estás","estás","",""],
+["pa","pa","a (con ver, reír…)/para","",""],
+["ril","ril","reír","",""]],
+"p":[
+["Vo a vel.","bo a bel.","Voy a ver.",[]],
+["Entrai pur miña casha.","entrái pur míña kása.","Entrad por mi casa.",[]],
+["Yá estás pa ril!","yá estás pa ril!","¡Ya estás a reír!",[]]],
+"g":["La calavera","La última es de un cuento de Eljas. Una vieja se quiere casar, y sus hijos le meten en la cama una calavera de burro. Ella le ve los dientes y cree que el novio se está riendo.",[]]},
+
+{"n":"El llanto de la hormiga",
+"w":[
+["choral","chorál","llorar","",""],
+["morrel","morrél","morir","",""],
+["matal","matál","matar","",""],
+["leval","lebál","llevar","",""],
+["cebola","zebóla","cebolla","",""],
+["ola","óla","olla","",""]],
+"f":[
+["tes","tes","tienes","",""],
+["tantu","tántu","tanto","",""],
+["choras","chóras","lloras","",""]],
+"p":[
+["Qué tes, que tantu choras?","ké tes, ke tántu chóras?","¿Qué tienes, que tanto lloras?",[]],
+["Pur comel a cebola.","pur komél a zebóla.","Por comer la cebolla.",[]]],
+"g":["El ratoncito Pérez","La hormiguita se casa con el ratón, y él se cae a la olla por comerse la cebolla. Ella llora, y con ella un pájaro, una paloma, un palomar y una fuente. El cuento es muy conocido en España y Portugal.",[]]},
+
+{"n":"La zorra y el lobo",
+"w":[
+["amigu","amígu","amigo","",""],
+["mau","mau","malo/enfermo","",""],
+["sanu","sánu","sano","",""],
+["vellu","béllu","viejo","",""],
+["novu","nóbu","nuevo/joven","",""],
+["grandi","grándi","grande","",""]],
+"f":[
+["san","san","sano (en el cuento)/sano","",""],
+["leva","léba","lleva","",""],
+["hei","ei","he","",""],
+["enganal","enganál","engañar","",""],
+["ti","ti","ti","",""]],
+"p":[
+["U mau leva u san.","u mau léba u san.","El malo lleva al sano.",[]],
+["Ei te hei de enganal a ti.","ei te ei de enganál a ti.","Yo te he de engañar a ti.",[]]],
+"g":["La lista y el tonto","La zorra se hace la enferma y consigue que el lobo, al que acaban de dar una paliza, la lleve a cuestas. Por el camino canta: u mau leva u san. La segunda frase se la dice una cigüeña a la zorra, antes de invitarla a comer de una aceitera.",[]]},
+
+{"n":"A nosa fala",
+"w":[
+["fala","fála","habla/lengua","",""],
+["contu","kóntu","cuento","",""],
+["palabra","palábra","palabra","",""],
+["verdai","verdái","verdad","",""],
+["escribil","eskribíl","escribir","",""],
+["libru","líbru","libro","",""]],
+"f":[
+["os refrás","os refrás","los refranes","",""],
+["antigus","antígus","antiguos","",""],
+["verdadeirus","berdadéirus","verdaderos","",""],
+["acabau","akabáu","acabado","",""],
+["tei","tei","tu","",""],
+["empezau","empezáu","empezado","",""]],
+"p":[
+["Os refrás antigus son mui verdadeirus.","os refrás antígus son mui berdadéirus.","Los refranes antiguos son muy verdaderos.",[]],
+["U mei contu acabau, i u tei empezau.","u mei kóntu akabáu, i u tei empezáu.","Mi cuento acabado, y el tuyo empezado.",[]]],
+"g":["Ahora te toca a ti","Con la última frase terminan los cuentos en San Martín: el mío se ha acabado, y ahora cuenta tú el tuyo. A fala no se enseñó nunca en la escuela, y aun así la hablan unos pocos miles de personas. Desde el año 2000 está protegida como bien de interés cultural. Cada año, uno de los tres pueblos celebra el día de a nosa fala.",[]]}]}

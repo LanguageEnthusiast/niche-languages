@@ -1,0 +1,315 @@
+{"niveles":[
+["A0","Las voces de las islas","Contar hasta cien, la familia, el cielo y los dioses, los reyes, la comida y el ganado.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13]],
+["A1","Lo que quedó","El agua y la montaña, los nombres de las islas, la casa, las armas y las palabras que siguen vivas.",[14,15,16,17,18,19,20,21,22,23]]],
+"lecciones":[
+{"n":"Llega un huésped",
+"w":[
+["tamaragua","tamarágua","aquí llega un huésped","","Gran Canaria."],
+["sansofé","sansofé","sé bienvenido","","Gran Canaria."],
+["coran","kóran","hombre","","Tenerife."],
+["chamato","chamáto","mujer","","Tenerife. En bereber, tameṭṭut."],
+["hari","hári","gente/multitud","","Tenerife."],
+["gama","gáma","basta/ya basta","","Gran Canaria. Lo gritaban los jueces para parar una pelea."]],
+"p":[
+["Tamaragua, sansofé!","tamarágua, sansofé!","¡Aquí llega un huésped, sé bienvenido!",[]],
+["Gama, gama!","gáma, gáma!","¡Basta, basta!",[]]],
+"g":["Lo que queda de una lengua","Guanche era el habitante de Tenerife, pero hoy se llama así a la lengua de todas las Canarias. No se escribió ningún libro en ella. Quedan listas de palabras, unas veinte frases y dos cantos que apuntaron frailes, soldados y un ingeniero italiano, casi siempre sin entenderla y copiándose unos a otros. Aquí está lo que se conserva con traducción, y en la nota, la isla.",[]]},
+
+{"n":"Del uno al seis",
+"w":[
+["ben","ben","uno","",""],
+["lini","líni","dos","",""],
+["amiat","amiát","tres","",""],
+["arba","árba","cuatro","","Es árabe."],
+["cansa","kánsa","cinco","","También es árabe: khamsa."],
+["sumus","súmus","seis","","En bereber, sumus es cinco."]],
+"g":["Dos maneras de contar","Estos son los números de Gran Canaria según los cronistas del siglo XVII. En 1341, el marino genovés Nicoloso da Recco había apuntado otros: vait, smetti, amelotti, acodetti, simusetti, sesetti, satti, tamatti, aldamorana y marava. Los suyos encajan mejor con el bereber: en la otra lista se colaron el cuatro y el cinco árabes y empujaron a los demás.",[]]},
+
+{"n":"Del siete al cien",
+"w":[
+["sat","sat","siete","",""],
+["set","set","ocho","",""],
+["acot","akót","nueve","","En la lista de 1341, acodetti es cuatro."],
+["marago","marágo","diez","","En bereber, meraw."],
+["linago","linágo","veinte","",""],
+["beemaragoin","beemaragoín","cien","","«Uno» y «dieces»: el plural en -n es bereber."]],
+"f":[
+["beni","béni","uno (en once)/uno","",""]],
+"p":[
+["Beni marago.","béni marágo.","Once: uno, diez.",[]],
+["Lini marago.","líni marágo.","Doce: dos, diez.",[]]],
+"g":["Uno-diez, dos-diez","Del once al diecinueve se dicen las unidades y luego el diez: beni marago, lini marago. Las decenas se forman con la segunda mitad de marago: linago, veinte; amiago, treinta; arbiago, cuarenta; cansago, cincuenta.",[]]},
+
+{"n":"La familia",
+"w":[
+["guan","guan","hijo/persona","","De la misma raíz que «el de»: guanchinet, el de Chinet, que es Tenerife."],
+["achmayex","achmayésh","madre","","Tenerife."],
+["zucaha","sukáha","hija","","Tenerife."],
+["achicuca","achikúka","hijo repudiado/hijo","","Tenerife. El de la mujer repudiada."],
+["sanec","sanék","hermano","","Tenerife. Dudoso: sale de una frase de Viana."],
+["benrimo","benrímo","hijo de un tullido","","Tenerife. Era un apodo."]]},
+
+{"n":"El sol y el cielo",
+"w":[
+["magec","máguek","sol","","Tenerife y Gran Canaria."],
+["cela","séla","mes","","La Palma."],
+["cel","sel","luna","","Lo da un solo autor, muy tardío."],
+["xerax","sherásh","cielo","","Tenerife."],
+["achano","acháno","año/lluvias","","Tenerife."],
+["beñesmén","beñesmén","agosto/cosecha","","Tenerife. Era la gran fiesta de la cosecha."]],
+"f":[
+["alzanxiquian","alsanshíkian","lugar de reunión (dudoso)/lugar de reunión","",""],
+["abcanahac","abkanahák","del hijo del grande (dudoso)/del hijo del grande","",""]],
+"p":[
+["Alzanxiquian abcanahac xerax.","alsanshíkian abkanahák sherásh.","Lugar de reunión del hijo del grande, cielo.",[]]],
+"g":["El primer pueblo","Fray Alonso de Espinosa cuenta en 1594 que los guanches viejos decían que sesenta personas llegaron a Tenerife, no se sabía de dónde, y se juntaron cerca de Icod. Aquel sitio se llamaba Alzanxiquian abcanahac xerax, «lugar del ayuntamiento del hijo del grande». El reparto del significado entre las palabras es una conjetura.",[]]},
+
+{"n":"Los nombres de Dios",
+"w":[
+["Acorán","akorán","Dios","","Gran Canaria. En bereber, amqran es «grande»."],
+["Achamán","achamán","Dios del cielo","","Tenerife."],
+["Abora","abóra","Dios (La Palma)","","La Palma."],
+["Eraoranzan","eraoránsan","dios de los hombres","","El Hierro."],
+["Moneiba","monéiba","diosa de las mujeres","","El Hierro."],
+["Atirtisma","atirtísma","el altísimo (dudoso)/el altísimo","","Gran Canaria. Con este nombre lo invocaban."]],
+"f":[
+["almene","alméne","válgame","",""],
+["achguayaxerax","achguayasherásh","el que sustenta","",""],
+["achoron","achóron","Dios (Tenerife)","",""]],
+"p":[
+["Almene, Acorán!","alméne, akorán!","¡Válgame, Dios!",[]],
+["Achguayaxerax, achoron, Achamán.","achguayasherásh, achóron, achamán.","El que sustenta, Dios, Dios del cielo.",[]]],
+"g":["El que todo lo sostiene","Achguayaxerax, achoron, Achamán lo tradujo Espinosa como «el sustentador de cielo y tierra». Cuando apareció la imagen de la Candelaria, los guanches la llamaron Achmayex guayaxerax achoron Achamán, «la madre del sustentador de cielo y tierra».",[]]},
+
+{"n":"Demonios y fantasmas",
+"w":[
+["Guayota","guayóta","el demonio","","Tenerife. Vivía dentro del Teide."],
+["gabiot","gabiót","demonio de la tierra","","Gran Canaria. Vivía en sus entrañas."],
+["tibicenas","tibisénas","perros fantasma","","Gran Canaria."],
+["iruene","iruéne","aparición con forma de perro","","La Palma."],
+["magos","mágos","espíritus de los muertos","","Lanzarote y Fuerteventura."],
+["aranfaibo","aranfáibo","intercesor","","El Hierro. Se aparecía con forma de cerdo y pedía a los dioses que lloviera."]]},
+
+{"n":"El templo",
+"w":[
+["almogaren","almogáren","templo","","Gran Canaria."],
+["efequén","efekén","casa de oración","","Lanzarote y Fuerteventura."],
+["faycán","faikán","sacerdote","","Gran Canaria. Era el segundo después del rey."],
+["harimaguada","harimaguáda","doncella sagrada","","Gran Canaria. Vivía con otras en casas y cuevas y salía para los ritos."],
+["tagoror","tagorór","lugar de asamblea","","Tenerife."],
+["xaxo","shásho","momia","","Tenerife."]],
+"f":[
+["tamogante","tamogánte","casa","",""],
+["en","en","de","",""]],
+"p":[
+["Tamogante en Acorán.","tamogánte en akorán.","Casa de Dios.",[]]],
+"g":["Una frase bereber","En tamogante en Acorán, «casa de Dios», se ve la gramática: la t- del principio marca el femenino, y en es «de», igual que la n del bereber de hoy.",[]]},
+
+{"n":"El rey y su gente",
+"w":[
+["mencey","menséi","rey","","Tenerife. Había nueve."],
+["guanarteme","guanartéme","rey (Gran Canaria)","","Gran Canaria. Había dos: el de Gáldar y el de Telde."],
+["achimencey","achimenséi","noble","","Tenerife."],
+["cichiciquitzo","sichisikítso","caballero/escudero","","Tenerife."],
+["achicaxna","achikáshna","plebeyo/vasallo","","Tenerife."],
+["guaire","guáire","consejero","","Gran Canaria. Eran seis con cada rey."]],
+"f":[
+["zahañat","sahañát","tu vasallo","",""],
+["guayohec","guayohék","soy/vivo","",""],
+["achit","achít","viva","",""],
+["guanoth","guanóth","amparo","",""],
+["reste","réste","protector","",""],
+["Bencom","benkóm","Bencomo","","El mencey de Taoro, que se enfrentó a la conquista."]],
+"p":[
+["Zahañat guayohec.","sahañát guayohék.","Soy tu vasallo.",[]],
+["Achit guanoth mencey, reste Bencom!","achít guanóth menséi, réste benkóm!","¡Viva el rey amparo, el protector Bencomo!",[]]],
+"g":["Las frases de un poeta","Estas dos son de Antonio de Viana, que las puso en su poema de 1604. Algunos estudiosos piensan que juntó palabras guanches sin saber la lengua; otros las dan por buenas. Conviene leerlas con esa duda.",[]]},
+
+{"n":"El juramento",
+"w":[
+["añepa","añépa","lanza del rey","","Tenerife. La llevaban delante de él, con una bandera."],
+["quevehi","kevehí","alteza","","Tenerife."],
+["sabor","sabór","consejo de guerra/consejo","","Gran Canaria."],
+["sigoñe","sigóñe","capitán","","Tenerife."],
+["guañac","guañák","estado/república","","Tenerife."],
+["punapal","punapál","primogénito","","Gran Canaria. El hijo mayor de un noble."]],
+"f":[
+["agoñe","agóñe","juro","",""],
+["yacoron","yakóron","oh Dios","",""],
+["yñatzahaña","yñatsaháña","a los vasallos (dudoso)/a los vasallos","",""],
+["chacoñamet","chakoñámet","sobre el hueso (dudoso)/sobre el hueso","",""]],
+"p":[
+["Agoñe, yacoron, yñatzahaña chacoñamet.","agóñe, yakóron, yñatsaháña chakoñámet.","Juro, oh Dios, a los vasallos, sobre el hueso.",[]]],
+"g":["Por el hueso del abuelo","Al coronar a un mencey sacaban un hueso del rey más antiguo del linaje, envuelto en pieles. Lo besaba, se lo ponía sobre la cabeza y los demás sobre el hombro, y decían estas palabras. Espinosa las tradujo así: «Juro por el hueso de aquel día en que te hiciste grande».",[]]},
+
+{"n":"El grano",
+"w":[
+["gofio","gófio","harina tostada/gofio","","Todas las islas. Se sigue comiendo a diario."],
+["azamotan","asamótan","cebada","","Gran Canaria."],
+["irichen","iríchen","trigo","","Tenerife. En bereber, irden."],
+["afaro","afáro","grano","","Tenerife."],
+["hacichei","hasíchei","habas/arvejas","","Tenerife."],
+["chacerquén","chaserkén","miel de mocán","","Tenerife. Un jarabe del fruto del mocán."]],
+"f":[
+["aten","áten","leche (en la endecha)/leche","",""],
+["haran","háran","agua (en la endecha)/agua","",""],
+["hua","hua","y pan","",""]],
+"p":[
+["Aten, haran hua.","áten, háran hua.","Leche, agua y pan.",[]]],
+"g":["Pan de helecho","La frase es un trozo de una endecha de El Hierro que copió Torriani hacia 1590. Está entera en «Textos». En esa isla no había trigo ni cebada: el pan se hacía con raíces de helecho.",[]]},
+
+{"n":"Leche, carne e higos",
+"w":[
+["ahof","ahóf","leche","","Tenerife. En Gran Canaria y Lanzarote, aho. En bereber, aɣo."],
+["oche","óche","manteca","","Tenerife. En bereber, udi."],
+["adago","adágo","leche de cabra","","La Palma."],
+["tamazanona","tamasanóna","carne frita en manteca","","Gran Canaria."],
+["archormase","archormáse","higos verdes","","Gran Canaria."],
+["tehaunenen","tehaunénen","higos secos","","Gran Canaria."]]},
+
+{"n":"El ganado",
+"w":[
+["ara","ára","cabra","","Tenerife."],
+["ana","ána","oveja","","Tenerife."],
+["aridaman","aridáman","cabras","","Gran Canaria."],
+["tahatan","tahátan","ovejas","","Gran Canaria."],
+["taguacen","taguásen","cerdos","","Gran Canaria."],
+["ilfe","ílfe","cerdo","","Lanzarote y Fuerteventura. En bereber, ilf es «jabalí»."]],
+"g":["El plural en -n","Muchos plurales acaban en -n, como en bereber: aridaman, cabras; tahatan, ovejas; taguacen, cerdos. Los españoles les ponían encima su -s: los cronistas escriben carianas, cestas, o banodes, lanzas.",[]]},
+
+{"n":"Otros animales",
+"w":[
+["cancha","káncha","perro","","Tenerife."],
+["aguyán","aguyán","perro (La Palma)","","La Palma. En bereber, aqjun."],
+["jubaque","jubáke","oveja gorda","","El Hierro."],
+["guanil","guaníl","ganado salvaje/cabra sin dueño","","Lanzarote y Fuerteventura. Hoy es la cabra sin marca."],
+["guirre","guírre","buitre/cuervo","","Hoy es el alimoche canario. Un cronista lo usa para el cuervo."],
+["coraja","korája","lechuza roja/lechuza","","Tenerife."]]},
+
+{"n":"El agua",
+"w":[
+["ahemon","ahémon","agua","","El Hierro. En bereber, aman."],
+["acof","akóf","río","","El Hierro. En bereber, asif."],
+["aguere","aguére","lago","","Tenerife. Así se llamaba La Laguna."],
+["tebercorade","teberkoráde","agua buena","","La Palma."],
+["tagragito","tagragíto","agua caliente","","La Palma. Una fuente medicinal."],
+["adeyahamen","adeyahámen","debajo del agua","","La Palma. Era el nombre de un lugar."]]},
+
+{"n":"La montaña",
+"w":[
+["echeyde","echéide","infierno","","Tenerife. De ahí viene Teide."],
+["tener","tenér","montaña","","La Palma."],
+["ife","ífe","blanco","","La Palma."],
+["azuquahe","asuquáhe","moreno/oscuro","","La Palma. En bereber, azeggaɣ es «rojo»."],
+["tedote","tedóte","cerro","","La Palma."],
+["tacande","takánde","piedra quemada","","La Palma. Es la lava, y también el nombre de una montaña."]],
+"g":["¿Monte blanco?","Los cronistas explican Tenerife con palabras de La Palma: desde allí se ve el Teide nevado, y lo llamaban tener ife, «monte blanco». Suena muy bien, pero hay quien prefiere otras explicaciones.",[]]},
+
+{"n":"Las islas",
+"w":[
+["Benahoare","benahoáre","La Palma","","Los suyos decían que significaba «mi tierra»."],
+["Achineche","achinéche","Tenerife","",""],
+["Tamarán","tamarán","Gran Canaria","","Es el nombre que le da la tradición."],
+["Titerroygatra","titerroigátra","Lanzarote","","Lo apuntaron los franceses hacia 1402."],
+["Maxorata","mashoráta","Fuerteventura","","De ahí viene «majorero»."],
+["Esero","eséro","El Hierro","","Decían que significaba «fuerte»."]],
+"f":[
+["ar","ar","mira/he ahí","",""],
+["guihon","guíhon","barcos","",""]],
+"p":[
+["Ar guihon!","ar guíhon!","¡Mira, barcos!",[]]],
+"g":["Barcos en el horizonte","Según Abreu Galindo, arguihon, «mira, barcos», era el nombre antiguo de Santa Cruz de Tenerife. Los guanches no tenían barcos, así que la palabra puede ser prestada.",[]]},
+
+{"n":"El cuerpo",
+"w":[
+["atacaicate","atakaikáte","corazón","","Gran Canaria. Era también el apodo de un hombre: «gran corazón»."],
+["doramas","dorámas","narices/nariz ancha","","Gran Canaria. Así llamaban a un guerrero famoso."],
+["adargoma","adargóma","hombros de risco","","Gran Canaria. Otro guerrero, muy ancho de espaldas."],
+["garuaic","garuáik","puño","",""],
+["zonfa","sónfa","ombligo","","Tenerife."],
+["namet","namét","hueso","","Tenerife. Sale en el juramento de los menceyes."]]},
+
+{"n":"La ropa",
+"w":[
+["tamarco","tamárko","capa de pieles","","Todas las islas."],
+["ahico","ahíko","camisa de cuero","","Tenerife."],
+["guapil","guapíl","gorro","","Lanzarote. De piel, con tres plumas."],
+["xerco","shérko","zapato","","Tenerife. En bereber del Rif, aharkus."],
+["tahuyan","tahúyan","falda","","La Gomera."],
+["guaycas","guáikas","medias/mangas","","Tenerife."]]},
+
+{"n":"En la cueva",
+"w":[
+["gánigo","gánigo","vasija de barro","","Gran Canaria y La Gomera. Se sigue diciendo."],
+["tabona","tabóna","cuchillo de obsidiana","","Tenerife."],
+["tafiaque","tafiáke","cuchillo de pedernal","","Lanzarote y Fuerteventura."],
+["carianas","kariánas","cestas","","Gran Canaria. De junco o de palma."],
+["tofio","tófio","vasija de ordeñar","","Lanzarote y Fuerteventura."],
+["tehuete","tehuéte","bolsita de cuero","","Lanzarote y Fuerteventura."]]},
+
+{"n":"Las armas",
+"w":[
+["banot","banót","lanza","","Tenerife. De madera endurecida al fuego."],
+["magado","magádo","garrote","","Gran Canaria."],
+["tezezes","teséses","palos","","Lanzarote y Fuerteventura."],
+["tarha","tárha","escudo","","Lanzarote."],
+["moca","móka","vara con punta","","La Palma."],
+["altaha","altáha","valiente","","Lanzarote y Fuerteventura."]],
+"f":[
+["hai","hai","hombres (dudoso)/hombres","",""],
+["tu","tu","haced (dudoso)/haced","",""],
+["catanaja","katanája","como buenos","",""],
+["fore","fóre","ah","",""],
+["troncquenay","tronkenái","traidor infame","",""]],
+"p":[
+["Hai tu catanaja!","hai tu katanája!","¡Hombres, haced como buenos!",[]],
+["Fore troncquenay!","fóre tronkenái!","¡Ah, traidor infame!",[]]],
+"g":["Gritos de guerra","El primero es de Gran Canaria, y se cuenta que con él se animaban en la batalla. El segundo es de Lanzarote, de las crónicas francesas de 1402. La división en palabras es aproximada.",[]]},
+
+{"n":"Las plantas",
+"w":[
+["tabaiba","tabáiba","euforbia/tabaiba","","El arbusto de savia blanca de las costas."],
+["tajinaste","tajináste","viborera/tajinaste","","El rojo del Teide mide más de dos metros."],
+["tagasaste","tagasáste","escobón/tagasaste","","Sirve de comida al ganado."],
+["aran","áran","raíz de helecho","","El Hierro. Con ella hacían pan."],
+["juesco","juésko","raíz de malva","","La Palma."],
+["bicácaro","bikákaro","campanilla canaria/bicácaro","","Da un fruto dulce que se come."]],
+"g":["La t- del femenino","Tabaiba, tajinaste, tagasaste, tabona, tamarco: casi un tercio de las palabras guanches empieza por t-. En bereber es la marca del femenino, y muchos nombres de plantas y de pueblos la llevan: Teror, Telde, Taganana, Tegueste.",[]]},
+
+{"n":"El roque de Idafe",
+"w":[
+["mayantigo","mayantígo","pedazo de cielo","","La Palma. Era el nombre de un rey muy amable."],
+["aganeye","aganéye","brazo cortado","","La Palma. El apodo de uno que lo había perdido."],
+["guatatiboa","guatatibóa","banquete","","El Hierro. Se juntaban a comer una o dos ovejas gordas."],
+["gambuesa","gambuésa","corral","","Lanzarote y Fuerteventura. Para juntar las cabras sueltas. Se sigue diciendo."],
+["arabisen","arabísen","salvaje","","Gran Canaria. Era el apodo de un hombre."],
+["acero","aséro","lugar fuerte","","La Palma. Así llamaban a la Caldera de Taburiente."]],
+"f":[
+["y","i","pues (dudoso)/pues","",""],
+["iguida","iguída","caerá","",""],
+["iguan","íguan","dice","",""],
+["Idafe","idáfe","Idafe","","Un roque altísimo en la Caldera, que adoraban."],
+["guegerte","guegérte","dale","",""],
+["guantaro","guantáro","no caerá","",""]],
+"p":[
+["Y iguida, y iguan, Idafe.","i iguída, i íguan, idáfe.","Pues caerá, pues dice, Idafe.",[]],
+["Guegerte y guantaro.","guegérte i guantáro.","Dale, pues no caerá.",[]]],
+"g":["Para que no se caiga","Los de La Palma temían que el roque de Idafe se les viniera encima. Cuando mataban una cabra, dos personas le llevaban un trozo asado. Una cantaba: «Dice Idafe que caerá». La otra respondía: «Dale lo que llevas y no caerá», y las dejaban allí para los cuervos.",[]]},
+
+{"n":"Palabras que siguen vivas",
+"w":[
+["baifo","báifo","cabrito","",""],
+["jaira","jáira","cabra mansa/cabra de casa","",""],
+["perenquén","perenkén","salamanquesa/salamandra","",""],
+["tenique","teníke","piedra del fogón","","Cada una de las tres que sujetan la olla."],
+["beletén","beletén","calostro","","La primera leche de la cabra recién parida."],
+["tajaraste","tajaráste","baile con pandero","","De Tenerife y La Gomera."]],
+"f":[
+["vacaguare","vakaguáre","quiero morir","",""],
+["ajeliles","ajelíles","huid","",""],
+["juxaques","jushákes","que","",""],
+["aventamares","aventamáres","van tras vosotros","",""]],
+"p":[
+["Vacaguare.","vakaguáre.","Quiero morir.",[]],
+["Ajeliles, juxaques aventamares!","ajelíles, jushákes aventamáres!","¡Huid, que van tras vosotros!",[]]],
+"g":["Las últimas palabras","En La Palma, el enfermo que ya no quería vivir decía vacaguare, y los suyos lo dejaban en una cueva con un cuenco de leche. El otro grito es de La Gomera, durante la rebelión de 1488. La lengua se apagó hacia el siglo XVII, pero en Canarias se sigue comiendo gofio, se cuidan baifos y se silba de barranco a barranco.",[]]}]}

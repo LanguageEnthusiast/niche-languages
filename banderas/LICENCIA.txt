@@ -1,3 +1,6 @@
+extremadura.svg está dibujada para la app a partir de la bandera de Extremadura.
+xalima.svg es un dibujo inventado para la app: el valle de Jálama no tiene bandera propia conocida.
+canarias.svg está dibujada para la app a partir de la bandera de Canarias.
 rusina.svg está dibujada para la app a partir de la bandera de los rusinos, aprobada por su congreso mundial en 2007.
 sorabia.svg está dibujada para la app a partir de la bandera de los sorabos.
 copta.svg es un dibujo propio con una cruz copta. No es la bandera de ninguna organización.
