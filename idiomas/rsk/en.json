@@ -1,0 +1,730 @@
+{"niveles":[
+["First steps","Greet people, introduce yourself, the family, eating and drinking, counting, the time, the weather, the body and the house."],
+["On the plain","The village, travel, work, shopping, the countryside, festivals and books."]],
+
+"lecciones":[
+{"n":"Greetings",
+"w":[
+["hello","ZDRAH-voh"],
+["good morning","DOH-breh RAH-noh","It is said early in the morning. Рано is “morning” and “early”."],
+["good day","DOH-bree dzen","Дзень is “day”."],
+["good evening","DOH-bree VEH-chahr","On arriving, when the sun is already going down."],
+["good night","DOH-broo nots","On leaving or going to bed."],
+["see you later/goodbye","doh-vee-DZEH-nyah","It has the verb “to see” inside, like “see you”."]],
+"f":[
+["give","dy"],
+["God","BOH-zheh","It is the form for calling him. God on its own is Бог."]],
+"p":[
+["Hello!","ZDRAH-voh!"],
+["God give a good day!","dy BOH-zheh DOH-bree dzen!"],
+["God give a good evening!","dy BOH-zheh DOH-bree VEH-chahr!"],
+["God give a good night!","dy BOH-zheh DOH-broo nots!"],
+["See you later!","doh-vee-DZEH-nyah!"]],
+"g":["A language on the plain","This is the Rusyn of Vojvodina, in Serbia, and of a few villages in Croatia. Its speakers call it руски язик (ruski jazik) and came down from the Carpathians in the 18th century. It is quite different from the Rusyn spoken up there, and many linguists see it as closer to eastern Slovak. It is written in Cyrillic: the 32 letters are in “The alphabet”."]},
+
+{"n":"What's your name?",
+"w":[
+["how","yahk"],
+["oneself (reflexive)/myself/yourself","sheh","Good for every person: волам ше, I call myself, and волаш ше, you call yourself."],
+["you call","VOH-lahsh"],
+["I call","VOH-lahm"],
+["name","MEH-noh"],
+["welcome","vee-TY-tseh","It is also used as a greeting."]],
+"f":[
+["Ana","AH-nah"],
+["to you","tsee"],
+["you are","shee"]],
+"p":[
+["How do you call yourself?","yahk sheh VOH-lahsh?"],
+["I call myself Ana.","VOH-lahm sheh AH-nah."],
+["How is your name?","yahk tsee MEH-noh?"],
+["How are you?","yahk shee?"],
+["Welcome!","vee-TY-tseh!"]],
+"g":["The travelling ше","Ше is “myself”, “yourself” and “himself” all in one: it never changes with the person. Nor does it stay still: it likes the second place in the sentence. That is why people say як ше волаш? but волам ше Ана."]},
+
+{"n":"Is it a dog?",
+"w":[
+["yes","hay"],
+["no/not","nyeh"],
+["this/that/it","toh"],
+["dog","pes"],
+["cat","MAHCH-kah","The male is кандур."],
+["horse","kon"]],
+"p":[
+["Is this a dog?","toh pes?"],
+["Yes, this is a dog.","hay, toh pes."],
+["Is this a cat?","toh MAHCH-kah?"],
+["No, this is not a cat.","nyeh, toh nyeh MAHCH-kah."],
+["Is this a horse?","toh kon?"]],
+"g":["No “is” and no “a”","Rusyn has no articles, and with то the verb to be isn't needed: то пес is “this dog”. To ask a question, your tone of voice is enough."]},
+
+{"n":"What is this?",
+"w":[
+["what","tsoh"],
+["book","KNYEESH-kah"],
+["table","stol"],
+["chair","KAHRS-tsely"],
+["apple","yah-BLOO-koh"],
+["pencil","KLY-bahs","It comes from German Bleiweiß, “white lead”, and has relatives all over eastern Europe."]],
+"p":[
+["What is this?","tsoh toh?"],
+["This is a book.","toh KNYEESH-kah."],
+["This is an apple.","toh yah-BLOO-koh."],
+["This is a chair.","toh KAHRS-tsely."],
+["This is a pencil.","toh KLY-bahs."]]},
+
+{"n":"Where is it?",
+"w":[
+["where","dzeh"],
+["on/at","nah"],
+["in","oo"],
+["house/room","KHEE-zhah","It is the house and also a room."],
+["yard","dvor"],
+["there","tahm"]],
+"f":[
+["table (after на)/table","STOH-lyeh"],
+["house (after у)/house/room","KHEE-zhee"],
+["yard (after на)/yard","DVOH-reh"],
+["my","moy"],
+["home/house","dom"]],
+"p":[
+["Where is the book?","dzeh KNYEESH-kah?"],
+["The book is on the table.","KNYEESH-kah nah STOH-lyeh."],
+["The table is in the house.","stol oo KHEE-zhee."],
+["The dog is in the yard.","pes nah DVOH-reh."],
+["There is my home.","tahm moy dom."]],
+"g":["The word changes its ending","After на and у, when they say where something is, the noun changes its ending: стол, на столє, then хижа, у хижи, then двор, на дворе. It is one of the cases, and you will meet them bit by bit as separate forms."]},
+
+{"n":"Colours",
+"w":[
+["white","BEE-lee"],
+["black","CHAHR-nee"],
+["red","cher-VEH-nee"],
+["yellow","ZHOH-tee"],
+["green","zheh-LYEH-nee"],
+["blue","beh-LAH-vee"]],
+"f":[
+["white (feminine)/white","BEE-lah"],
+["black (feminine)/black","CHAHR-nah"],
+["blue (feminine)/blue","beh-LAH-vah"],
+["red (neuter)/red","cher-VEH-neh"],
+["yellow (neuter)/yellow","ZHOH-teh"],
+["and","ee"]],
+"p":[
+["The horse is white.","kon BEE-lee."],
+["The cat is white.","MAHCH-kah BEE-lah."],
+["The book is black.","KNYEESH-kah CHAHR-nah."],
+["The book is blue.","KNYEESH-kah beh-LAH-vah."],
+["The book is white.","KNYEESH-kah BEE-lah."],
+["The apple is red and yellow.","yah-BLOO-koh cher-VEH-neh ee ZHOH-teh."]],
+"g":["Three genders","There are masculine, feminine and neuter: били, била, биле. You can nearly always tell from the end of the noun: those ending in a consonant are masculine, in -а, feminine, and in -о or -е, neuter. So a book is feminine and an apple is neuter."]},
+
+{"n":"The family",
+"w":[
+["mother","mahts"],
+["father","OH-tsets"],
+["brother","braht"],
+["sister","SHES-trah"],
+["child","DZETS-koh","It is neuter. In the plural, дзеци."],
+["at home","DOH-mah"]],
+"f":[
+["dear","LYOO-bee"],
+["dad","TAH-toh"],
+["oh","oh"],
+["my (neuter)/my","MOH-yoh"],
+["your","tvoy"]],
+"p":[
+["My father is not at home.","OH-tsets nyeh DOH-mah."],
+["My dear dad.","moy LYOO-bee TAH-toh."],
+["Oh, my child!","oh, DZETS-koh MOH-yoh!"],
+["Is this your home?","toh tvoy dom?"]]},
+
+{"n":"I, you, he, she",
+"w":[
+["I","yah"],
+["you","tee"],
+["he","von"],
+["she","VOH-nah"],
+["we","mee"],
+["they","VOH-nee"]],
+"f":[
+["ready","hoh-TOH-vee"],
+["already","oosh"],
+["big/grown up","VEL-kee"],
+["so","TAH-kee"],
+["good","DOH-bree"],
+["pupil","SHKOH-lyahr"]],
+"p":[
+["I am ready.","yah hoh-TOH-vee."],
+["You are already big.","tee oosh VEL-kee."],
+["He is already so big.","von oosh TAH-kee VEL-kee."],
+["He is a good pupil.","von DOH-bree SHKOH-lyahr."]],
+"g":["I am, you are, he is","The verb to be: сом, I am, ши, you are, є, he is, зме, we are, сце, you all are, су, they are. With the pronoun in front it can be left out: я готови, “I ready”. Without the pronoun you need it: готови сом. “You all” and the polite “you” are ви."]},
+
+{"n":"Eating and drinking",
+"w":[
+["water","VOH-dah"],
+["bread","khlyep"],
+["milk","MLYEH-koh"],
+["wine","VEE-noh"],
+["to eat","yests"],
+["to drink","peets"]],
+"f":[
+["white (neuter)/white","BEE-leh"],
+["to me/me","mee","It is the same word as “we”. The sentence tells them apart."],
+["something","DAH-tsoh"],
+["would","bee","It turns the past into a conditional: пил, drank, and би пил, would drink."],
+["drank/drunk","peel"],
+["some water/of water","VOH-dee"]],
+"p":[
+["White wine.","BEE-leh VEE-noh."],
+["Give me something to eat.","dy mee DAH-tsoh yests."],
+["I would drink some water.","yah bee peel VOH-dee."]],
+"g":["Being thirsty politely","Я би пил води, “I would drink some water”, is the everyday way of saying “I'm thirsty”. It is the same with being sleepy: я би спал, “I would sleep”. If a woman is speaking, the verb ends in -а: я би пила води."]},
+
+{"n":"Coffee or tea?",
+"w":[
+["coffee","KAH-fah"],
+["tea","chy"],
+["juice","sok"],
+["sugar","TSOO-ker"],
+["I want","stsem"],
+["glass","POH-hahr"]],
+"f":[
+["coffee (object)/coffee","KAH-foo"],
+["preferred","VOH-lyel"],
+["I would","beem","It is би with the mark for “I”: волєл бим, I would prefer."],
+["I will have/I will be","BOO-dzem","It is “I will be”. With a food or drink it means that you want it."],
+["some tea/of tea","CHAH-yoo"],
+["of wine","VEE-nah"]],
+"p":[
+["I don't want coffee.","nyeh stsem KAH-foo."],
+["I would prefer juice.","VOH-lyel beem sok."],
+["I will have some tea.","yah BOO-dzem CHAH-yoo."],
+["Black coffee.","CHAHR-nah KAH-fah."],
+["A glass of wine.","POH-hahr VEE-nah."]]},
+
+{"n":"From one to six",
+"w":[
+["one","YEH-den"],
+["two","dvah"],
+["three","tree"],
+["four","SHTEE-ree"],
+["five","payts"],
+["six","shaysts"]],
+"f":[
+["times","rahs"],
+["sixteen","SHES-nahts"],
+["five (people)/five","PAYDZ-meh","To count men or people, -ме is added: пейцме, шейсцме."],
+["boys","KHLAHP-tsee"],
+["you have (polite)/do you have","MAH-tseh"],
+["free/spare","heh-VER-nee"]],
+"p":[
+["Four times four is sixteen.","SHTEE-ree rahs SHTEE-ree SHES-nahts."],
+["Five boys.","PAYDZ-meh KHLAHP-tsee."],
+["Do you have one free chair?","MAH-tseh YEH-den heh-VER-nee KAHRS-tsely?"]]},
+
+{"n":"What time is it?",
+"w":[
+["seven","SEH-dem"],
+["eight","OH-sem"],
+["nine","DZEH-vets"],
+["ten","DZEH-shets"],
+["hour/clock","hoh-DZEE-nah","Good for the hour and for the clock."],
+["noon","poh-LAHD-nyeh"]],
+"f":[
+["how many/how much/what","KEH-lyoh"],
+["hours/o'clock","HOH-dzeen"],
+["from","ot"],
+["he will come/she will come","PREE-dzeh"]],
+"p":[
+["How many hours is it?","KEH-lyoh HOH-dzeen?"],
+["From ten o'clock.","ot DZEH-shets HOH-dzeen."],
+["At noon.","nah poh-LAHD-nyeh."],
+["At what hour will he come?","nah KEH-lyoh HOH-dzeen PREE-dzeh?"]],
+"g":["Asking for the hours","Кельо годзин?, “how many hours?”, is the everyday question for the time. The tens are made from the small numbers: дзешец, ten, двацец, twenty, трицец, thirty, пейдзешат, fifty."]},
+
+{"n":"Today and tomorrow",
+"w":[
+["today","NYESH-kah"],
+["yesterday","FCHEH-rah"],
+["tomorrow","nah-YOO-treh"],
+["now","TEH-rahs"],
+["day","dzen"],
+["week","TEE-dzen"]],
+"f":[
+["clear","YAHS-noh"],
+["just/exactly","PRAH-veh"],
+["for/throughout","poh"],
+["whole","TSAH-lee"]],
+"p":[
+["Today it is clear.","NYESH-kah YAHS-noh."],
+["Just now.","PRAH-veh TEH-rahs."],
+["Yesterday evening.","FCHEH-rah VEH-chahr."],
+["In a week.","oh TEE-dzen."],
+["For the whole day.","poh TSAH-lee dzen."]]},
+
+{"n":"The week",
+"w":[
+["Monday","pon-DZEH-lok"],
+["Tuesday","voh-TOH-rok"],
+["Wednesday","STREH-dah","It means “the middle one”, like German Mittwoch."],
+["Thursday","SHTVAHR-tok","From “fourth”."],
+["Friday","pee-YAH-tok","From “fifth”."],
+["Saturday","soh-BOH-tah"]],
+"f":[
+["Kerestur (after у)/Kerestur","keh-res-TOO-reh","Руски Керестур, the most important village of the Rusyns of Vojvodina."],
+["on Saturday","fsoh-BOH-too"],
+["market","PEE-yahts"],
+["market (as adjective)","pee-YAH-tsoh"],
+["festive/holiday","shveh-TOCH-nee"]],
+"p":[
+["In Kerestur on Saturday there is a market.","oo keh-res-TOO-reh fsoh-BOH-too PEE-yahts."],
+["Market day.","pee-YAH-tsoh dzen."],
+["A festive day.","shveh-TOCH-nee dzen."]],
+"g":["The day for doing nothing","Sunday is нєдзеля, which comes from “not working”. The count starts there: пондзелок is the one after Sunday, вовторок the second, штварток the fourth and пияток the fifth."]},
+
+{"n":"The weather",
+"w":[
+["sun","SLOON-koh"],
+["rain","deeshch"],
+["snow","shnyeekh"],
+["wind","VEE-tor"],
+["cold","ZHEEM-noh"],
+["hot","hoh-ROO-tsoh"]],
+"f":[
+["very","bahrs"],
+["falls","PAH-dah"],
+["shines","SHVEE-tsee"],
+["it will be","BOO-dzeh"],
+["sunny","sloo-NECH-noh"]],
+"p":[
+["The sun shines.","SLOON-koh SHVEE-tsee."],
+["Rain falls.","PAH-dah deeshch."],
+["Today it is very cold.","NYESH-kah bahrs ZHEEM-noh."],
+["Today it is very hot.","NYESH-kah bahrs hoh-ROO-tsoh."],
+["The snow is white.","shnyeekh BEE-lee."],
+["Tomorrow it will be sunny.","nah-YOO-treh BOO-dzeh sloo-NECH-noh."]]},
+
+{"n":"The seasons",
+"w":[
+["spring","yahr","In Rusyn it is feminine."],
+["summer","LYEH-toh"],
+["autumn","YEH-shen"],
+["winter","ZHEE-mah"],
+["year","rok"],
+["month/moon","MEH-shahts","The same word for both things, and moon and month are cousins in English too."]],
+"f":[
+["has come/came","PREE-shlah"],
+["dry","SOO-kheh"],
+["hard","TVAHR-dah"],
+["full","POL-nee"]],
+"p":[
+["Spring has come.","PREE-shlah yahr."],
+["A dry summer.","SOO-kheh LYEH-toh."],
+["A hard winter.","TVAHR-dah ZHEE-mah."],
+["A full moon.","POL-nee MEH-shahts."]]},
+
+{"n":"The body",
+"w":[
+["head","HLAH-vah"],
+["hand/arm","ROO-kah"],
+["foot/leg","NOH-hah"],
+["eyes","OH-chee","Just one is око."],
+["ear","OO-khoh"],
+["heart","SHER-tsoh"]],
+"f":[
+["hurts","BOH-lyee"],
+["him","hoh"],
+["left","LYEE-vah"],
+["truth","PROW-dah"],
+["stings/pricks","KOH-lyeh"]],
+"p":[
+["The head hurts him.","BOH-lyee hoh HLAH-vah."],
+["The left hand.","LYEE-vah ROO-kah."],
+["The truth stings the eyes.","PROW-dah OH-chee KOH-lyeh."]],
+"g":["The truth hurts","Правда очи колє is a proverb shared by many Slavic peoples: the truth annoys those who don't want to hear it."]},
+
+{"n":"Health",
+"w":[
+["healthy","ZDRAH-vee"],
+["ill/sick","KHOH-ree"],
+["doctor","DOKH-tor"],
+["medicine","lyeek"],
+["hospital","SHPEE-tahly","From old German spital, a relative of “hospital”."],
+["badly/unwell","nyeh-DOH-breh"]],
+"f":[
+["is lying down/lies","LYEH-zhee"],
+["medicines","LYEE-kee"],
+["pains","BOH-lyokh"],
+["important","VAHZH-neh"],
+["that (joining word)/that","zheh"]],
+"p":[
+["He is lying down, ill.","LYEH-zhee KHOH-ree."],
+["I feel unwell.","nyeh-DOH-breh mee."],
+["Medicines for pains.","LYEE-kee ot BOH-lyokh."],
+["It is important that you are healthy.","VAHZH-neh zheh tee ZDRAH-vee."]]},
+
+{"n":"At home",
+"w":[
+["window","OH-blahk","Careful: in other Slavic languages облак is “cloud”. Here a cloud is хмара."],
+["door","DZVEH-ree"],
+["bed","POS-tsely"],
+["kitchen","KOOKH-nyah"],
+["garden","zah-RAHT-kah"],
+["oven/stove","pets"]],
+"f":[
+["to open","ot-VOH-reets"],
+["to prepare/to set","poh-REEKH-tahts"],
+["next to","POH-pree"],
+["was taking out","vee-beh-RAH-lah"],
+["out of/with","z"],
+["oven (after з)/oven","PEH-tsah"]],
+"p":[
+["To open the window.","ot-VOH-reets OH-blahk."],
+["To set the table.","poh-REEKH-tahts stol."],
+["Next to the house there is a garden.","POH-pree KHEE-zhee zah-RAHT-kah."],
+["My mother was taking the bread out of the oven.","mahts vee-beh-RAH-lah khlyep s PEH-tsah."]]},
+
+{"n":"Food",
+"w":[
+["lunch","poh-loo-DZEH-nok"],
+["meat","MEH-soh"],
+["egg","VY-tsoh"],
+["soup","YOOSH-kah"],
+["cheese","seer"],
+["potato","KROMP-lyah"]],
+"f":[
+["potato (as adjective)","kromp-LYOH-vah"],
+["smoked","koo-REH-neh"],
+["fatty","MAHS-nee"],
+["goat's","KOH-zheh"]],
+"p":[
+["Lunch is ready.","poh-loo-DZEH-nok hoh-TOH-vee."],
+["Potato soup.","kromp-LYOH-vah YOOSH-kah."],
+["Smoked meat.","koo-REH-neh MEH-soh."],
+["Fatty cheese.","MAHS-nee seer."],
+["Goat's milk.","KOH-zheh MLYEH-koh."]]},
+
+{"n":"The village and the city",
+"w":[
+["village","VAH-lahl","It came from Hungarian centuries ago. The eastern Slovaks have it too."],
+["city/town","VAH-rosh","From Hungarian város."],
+["church","TSERK-vah"],
+["school","SHKOH-lah"],
+["road/path","DRAH-hah"],
+["bridge","most"]],
+"f":[
+["this (feminine)/this","TOH-tah"],
+["leads","VEH-dzeh"],
+["to/as far as","doh"],
+["Novi Sad (after до)/Novi Sad","noh-VOH-hoh SAH-doo","The capital of Vojvodina. In Rusyn, Нови Сад."],
+["straight","PROS-tah"],
+["neighbouring","soo-SHED-nee"]],
+"p":[
+["This road leads to Novi Sad.","TOH-tah DRAH-hah VEH-dzeh doh noh-VOH-hoh SAH-doo."],
+["A straight road.","PROS-tah DRAH-hah."],
+["The neighbouring village.","soo-SHED-nee VAH-lahl."]]},
+
+{"n":"Travelling",
+"w":[
+["car","OW-toh"],
+["bus","ow-TOH-boos"],
+["train","hy-ZEE-bahn","From German Eisenbahn, “railway”."],
+["bicycle","bee-TSEE-glah"],
+["street","oo-LYEE-tsah"],
+["station/stop","stah-NYEE-tsah"]],
+"f":[
+["street (after на)/street","oo-LYEE-tsee"],
+["to wait for","CHEH-kahts"],
+["stops","STAH-vah"],
+["every","KAHZH-day"],
+["station (after на)/station","stah-NYEE-tsee"]],
+"p":[
+["Where is the train?","dzeh hy-ZEE-bahn?"],
+["The bicycle is in the street.","bee-TSEE-glah nah oo-LYEE-tsee."],
+["The car is in the street.","OW-toh nah oo-LYEE-tsee."],
+["To wait for the train.","CHEH-kahts hy-ZEE-bahn."],
+["The train stops at every station.","hy-ZEE-bahn STAH-vah nah KAHZH-day stah-NYEE-tsee."]]},
+
+{"n":"Coming and going",
+"w":[
+["to go","eests"],
+["to leave/to set off","poysts"],
+["to come","preests"],
+["goes/is going","EE-dzeh"],
+["outside","VON-kah"],
+["homewards/home","DOH-moo","Compare it with дома, “at home”."]],
+"f":[
+["I must/I have to","MOO-sheem"],
+["you will go","POY-dzesh"],
+["brother (after до)/brother","BRAH-tah"],
+["go (order)/go","eets"],
+["they went/went","POH-shlee"]],
+"p":[
+["I must leave.","MOO-sheem poysts."],
+["Where will you go?","dzeh POY-dzesh?"],
+["He is going to his brother's.","EE-dzeh doh BRAH-tah."],
+["Don't go outside.","nyeh eets VON-kah."],
+["They went homewards.","POH-shlee DOH-moo."]]},
+
+{"n":"Talking",
+"w":[
+["to speak/to talk","beh-sheh-DOH-vahts"],
+["language/tongue","YAH-zeek"],
+["Rusyn","ROOS-kee","Depending on the sentence it can also be “Russian”."],
+["to understand","roh-ZOO-meets"],
+["word","SLOH-voh"],
+["letter/script","PEES-moh"]],
+"f":[
+["speak (order)/speak","beh-SHEH-dwee"],
+["louder","hlahs-NYAY-sheh"],
+["I can","MOH-zhem"],
+["speaks","beh-sheh-DOO-yeh"],
+["English","ahng-LEES-kee"]],
+"p":[
+["Speak louder!","beh-SHEH-dwee hlahs-NYAY-sheh!"],
+["I can't understand.","nyeh MOH-zhem roh-ZOO-meets."],
+["In Rusyn.","poh ROOS-kee."],
+["He speaks English well.","von DOH-breh beh-sheh-DOO-yeh poh ahng-LEES-kee."]],
+"g":["Speaking in the manner of","To say in which language, по goes in front: по руски, in Rusyn, по сербски, in Serbian, по мадярски, in Hungarian. In the Rusyn villages it is normal to know at least two."]},
+
+{"n":"Work",
+"w":[
+["work/job","roh-BOH-tah"],
+["to work/to do","ROH-beets"],
+["factory","fah-BREE-kah"],
+["teacher","oo-CHEE-tely"],
+["money","peh-NYEH-zhee","It goes in the plural."],
+["master/owner/farmer","GAHZ-dah","The owner of a house with land. Hungarians, Serbs and Slovaks share the word."]],
+"f":[
+["works/does","ROH-bee"],
+["factory (after у)/factory","fah-BREE-kee"],
+["knows","znah"],
+["his/one's own","SVOH-yoo"],
+["work (object)/work","roh-BOH-too"],
+["is looking for","HLYEH-dah"]],
+"p":[
+["He works in a factory.","von ROH-bee oo fah-BREE-kee."],
+["He knows his work.","von znah SVOH-yoo roh-BOH-too."],
+["He is looking for work.","HLYEH-dah roh-BOH-too."]]},
+
+{"n":"Shopping",
+"w":[
+["shop","DOO-tyahn","From Turkish dükkân, through Serbian."],
+["to buy","KOO-peets"],
+["price","TSEH-nah"],
+["dinar","DEE-nahr","The currency of Serbia."],
+["a lot/much/many","VEH-lyoh"],
+["little/few","MAH-loh"]],
+"f":[
+["costs","KOSH-tah"],
+["expensive","DRAH-heh"],
+["prices","TSEH-nee"],
+["up","HOH-reh"],
+["I have","mahm"],
+["enough","dosts"]],
+"p":[
+["How much does this cost?","KEH-lyoh toh KOSH-tah?"],
+["This is very expensive.","toh bahrs DRAH-heh."],
+["Prices went up.","TSEH-nee POH-shlee HOH-reh."],
+["I don't have enough money.","nyeh mahm dosts peh-NYEH-zhee."]]},
+
+{"n":"The countryside",
+"w":[
+["wheat","ZHEE-toh"],
+["land/earth","zhem"],
+["field","POH-lyoh"],
+["cow","KRAH-vah"],
+["pig","SHVEE-nyah"],
+["maize/corn","koo-koo-REE-tsah"]],
+"f":[
+["also/too","teesh"],
+["farm","FAHR-mee"],
+["Bačka","BAHCH-kah","The plain between the Danube and the Tisza, where Ruski Krstur lies."],
+["rich","boh-HAH-tee"],
+["with/in","zos"],
+["wheat (after зоз)/wheat","ZHEE-tom"]],
+"p":[
+["To work the land.","ROH-beets zhem."],
+["The cow is also on the farm.","KRAH-vah teesh nah FAHR-mee."],
+["The cat is also in the yard.","MAHCH-kah teesh nah DVOH-reh."],
+["Don't go to the field.","nyeh eets nah POH-lyoh."],
+["Bačka is rich in wheat.","BAHCH-kah boh-HAH-tee zos ZHEE-tom."]]},
+
+{"n":"Nature",
+"w":[
+["river","REE-kah"],
+["forest","lyes"],
+["tree/wood","DREH-voh"],
+["flower","KVEE-tok"],
+["sky/heaven","NYEH-boh"],
+["star","HVEEZ-dah"]],
+"f":[
+["over/across","prayk"],
+["river (after прейґ)/river","REE-kee"],
+["rich (feminine)/rich","boh-HAH-tah"],
+["fish","REE-boo"],
+["bears fruit","ROH-dzee"],
+["each","KAHZH-dee"]],
+"p":[
+["Like the sky and the land.","yahk NYEH-boh ee zhem."],
+["A bridge over the river.","most prayk REE-kee."],
+["The river is rich in fish.","REE-kah boh-HAH-tah z REE-boo."],
+["The tree bears fruit each year.","DREH-voh ROH-dzee KAHZH-dee rok."]]},
+
+{"n":"People",
+"w":[
+["love","LYOO-boh"],
+["friend","pree-YAH-tely"],
+["woman/wife","ZHEH-nah"],
+["person/man","CHLOH-vek"],
+["beautiful","KRAHS-nee"],
+["life","ZHEE-vot"]],
+"f":[
+["two (a pair)/two","DVOH-yoh"],
+["understand","roh-ZOO-myah"],
+["beautifully/lovely","KRAHSH-nyeh"],
+["looks","vee-PAH-trah"],
+["honest","CHES-nee"],
+["their/of theirs","eekh"]],
+"p":[
+["The two of them understand each other well.","VOH-nee DVOH-yoh sheh DOH-breh roh-ZOO-myah."],
+["She looks lovely.","VOH-nah KRAHSH-nyeh vee-PAH-trah."],
+["An honest person.","CHES-nee CHLOH-vek."],
+["A friend of theirs.","YEH-den eekh pree-YAH-tely."]]},
+
+{"n":"Festivals",
+"w":[
+["Christmas","KRAH-choon"],
+["Easter","VEL-kah nots","“The great night”."],
+["holiday/feast","SHVEH-toh"],
+["wedding","SVAHDZ-bah"],
+["to sing","SHPEE-vahts"],
+["dance","TAH-nyets"]],
+"f":[
+["happy","shchesh-LYEE-vee"],
+["new","NOH-vee"],
+["Christ","khrees-TOS"],
+["is born","rahzh-DAH-yeh-tsyah","It is in Church Slavonic, the language of the mass."],
+["is risen","vos-KRES"],
+["folk","nah-ROD-nee"]],
+"p":[
+["Tomorrow is Christmas.","nah-YOO-treh KRAH-choon."],
+["Christ is born!","khrees-TOS rahzh-DAH-yeh-tsyah!"],
+["Happy New Year!","shchesh-LYEE-vee NOH-vee rok!"],
+["Christ is risen!","khrees-TOS vos-KRES!"],
+["A folk dance.","nah-ROD-nee TAH-nyets."]],
+"g":["Between Rome and Byzantium","Nearly all the Rusyns of Vojvodina are Greek Catholics: they obey the pope, but worship in the Byzantine rite. That is why at Christmas they greet each other with Христос раждаєтся! and at Easter with Христос воскрес!, in Church Slavonic."]},
+
+{"n":"Books",
+"w":[
+["to read","CHEE-tahts"],
+["to write","PEE-sahts"],
+["to learn","nah-OO-cheets"],
+["newspaper/news","noh-VEE-nee","It goes in the plural, like “news”."],
+["poet","poh-EH-tah"],
+["library","beeb-lyoh-TEH-kah"]],
+"f":[
+["I prefer","VOH-lyeem"],
+["books","KNYEESH-kee"],
+["has come out/came out","VEE-shlah"],
+["new (feminine)/new","NOH-vah"],
+["little song/song","pees-NYOCH-koo"],
+["by heart","nah-PAH-myaht"]],
+"p":[
+["I prefer to read books.","VOH-lyeem CHEE-tahts KNYEESH-kee."],
+["A new book has come out.","VEE-shlah NOH-vah KNYEESH-kah."],
+["To learn a little song by heart.","nah-OO-cheets pees-NYOCH-koo nah-PAH-myaht."]],
+"g":["The first book","At the beginning of the 20th century came “З мойого валала” (Z mojoho valala), “From my village”, poems by Havriil Kostelnyk, a young man from Ruski Krstur. Literature in this language began with it. Years later he also wrote its first grammar, from 1923."]},
+
+{"n":"Long live the Rusyns!",
+"w":[
+["people (nation)/people","NAH-rot"],
+["Rusyns","roos-NAH-tsee","It is what they call themselves. Just one is Руснак."],
+["world","shvet"],
+["freedom","shlyeh-BOH-dah"],
+["peace","meer"],
+["culture","kool-TOO-rah"]],
+"f":[
+["may/let","ny"],
+["live","ZHEE-yoo"],
+["without","bes"],
+["its own (after без)/its own","SVOH-yay"],
+["culture (after без)/culture","kool-TOO-ree"],
+["dies/perishes","HEE-nyeh"]],
+"p":[
+["May the Rusyns live!","ny ZHEE-yoo roos-NAH-tsee!"],
+["A people without its own culture dies.","NAH-rot bes SVOH-yay kool-TOO-ree HEE-nyeh."]],
+"g":["A small language with everything","With a few thousand speakers, it has a secondary school in Ruski Krstur, studies at the University of Novi Sad, newspapers, radio and television. It is one of the six official languages of the administration of Vojvodina. Its publishing house is called Руске слово, “The Rusyn word”."]}],
+
+"alfabeto":{"texto":"There are 32 letters: those of Ukrainian without і. Capitals and small letters nearly always have the same shape. It is written as it is spoken, and you don't have to guess the stress: it always falls on the last syllable but one. At the end of a word, voiced consonants lose their voice: хлєб sounds khlyep. Tap a letter to see its name and an example.",
+"letras":[
+["","","The a in father."],
+["","","The b in bed. At the end of a word it sounds p."],
+["","","It looks like a B, but it is the v in very. At the end of a word it sounds like w."],
+["heh","","The h in house. In other Slavic languages this letter is a g."],
+["geh","","The g in go, always. The little horn tells it apart from г."],
+["","","The d in dog. With з after it, it makes dz, and with ж, the j in jam."],
+["","","The e in bed, never ye."],
+["yeh","ye","The ye in yes. After н, л, д or т it only softens them: нє sounds nyeh."],
+["","","The s in pleasure."],
+["","","The z in zoo."],
+["","ee","It looks like a backwards N, but it is the ee in see."],
+["yee","ee","After н or л it softens them: нї sounds nyee. On its own, yee."],
+["","y","The y in boy. With о after it, it sounds yo."],
+["","","The k in kite."],
+["","","The l in leaf."],
+["","","The m in man."],
+["","","It looks like an H, but it is the n in net."],
+["","","The o in more, short."],
+["","","It is the Greek pi: a p."],
+["","","It looks like a P, but it is a tapped r."],
+["","","It looks like a C, but it is the s in sun."],
+["","","The t in ten."],
+["","oo","It looks like a Y, but it is the oo in moon."],
+["","","It is the Greek phi: an f. It is found mostly in borrowed words."],
+["khah","kh","It looks like an X, but it is the ch in loch."],
+["","","The ts in cats."],
+["","","The ch in church."],
+["","","The sh in show."],
+["","","Sh and ch in a row, as in fresh cheese."],
+["","","It says you. After л or н it only softens them: лю sounds lyoo."],
+["","","It says ya. It looks like a backwards R. It is also the word for “I”."],
+["soft sign","silent","It makes no sound: it softens the letter before. нь is the ny in canyon."]],
+"grupos":[
+"Careful with в, which is v. Г is a breathy h, and its twin with a little horn, ґ, is g.",
+"И is ee, ї softens the letter before, and й is the y in boy.",
+"The ones that mislead: н is n, р is r, с is s and у is oo.",
+"Х is the ch in loch. Щ is ш plus ч. Ю and я count as two sounds, and ь is silent."],
+"ejemplos":["happy"],
+"aclaraciones":{"z":"z (as in zoo)","zh":"zh (as in pleasure)","kh":"kh (as in loch)"}},
+
+"info":{
+"familia": [
+"Indo-European",
+"Slavic",
+"Rusyn"
+],
+"hablantes": "Between 5,000 and 10,000",
+"detalle": "It counts those who have it as their mother tongue in Serbia and Croatia, from the latest censuses. In the one of 2022, 11,483 people in Serbia declared themselves Rusyns. It leaves out the Rusyns of the Carpathians, who speak other varieties. Linguists disagree on whether it is an East Slavic language, like the Rusyn spoken there, or a West Slavic one, very close to eastern Slovak.",
+"historia": [
+"From 1745, Rusyn families from the slopes of the Carpathians came down to resettle the plain the Habsburgs had taken from the Ottomans. In 1751 it was agreed that two hundred would come to Krstur, today Ruski Krstur, which is still their centre.",
+"At the beginning of the 20th century, Havriil Kostelnyk published poems in the language of the village, “З мойого валала”, “From my village”, and in 1923 its first grammar. Mikola Kočiš fixed today's spelling in 1971.",
+"In Yugoslavia it had a publishing house and a secondary school from 1945 and studies at the University of Novi Sad. Today it is one of the six official languages of the administration of Vojvodina, and in 2022 it was given an international code of its own."
+],
+"fuentes": [
+[
+"Wikipedia: Pannonian Rusyn",
+"https://en.wikipedia.org/wiki/Pannonian_Rusyn"
+],
+[
+"Wikipedia: Pannonian Rusyns",
+"https://en.wikipedia.org/wiki/Pannonian_Rusyns"
+]
+]
+},
+
+"arte":"The white church of Ruski Krstur, on the plain, beside a blue house with a stork's nest, a sweep well, wheat fields and sunflowers",
+
+"creditos":"# Sources of the Rusyn course\n\nVariety: Pannonian Rusyn, руски язик, spoken in Vojvodina (Serbia) and a few villages in Croatia, in the spelling of Ruski Krstur. It is not the Rusyn of the Carpathians, which is quite different.\n\nSentences: none is made up. They have been given a capital letter and a full stop. Some are an unbroken piece of a longer one, which is then quoted.\n\n- English [Wiktionary](https://en.wiktionary.org/wiki/Category:Pannonian_Rusyn_lemmas), under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): 97 sentences, taken from the examples in each entry.\n- [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/): 38 sentences, nearly all by one author, solejar. We cannot tell whether they are a native speaker.\n\nWords: checked one by one against the Pannonian Rusyn entries in Wiktionary, except двор and наютре, which appear in sentences from the same sources. The origins given in the notes come from there too.\n\n“Sounds like”: worked out by a program of the course from Wiktionary's pronunciation rules. It is approximate. Transliteration: our own, in the way Slavic scholars do it.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them.\n\nFlag: that of the Rusyns, approved by their world congress in 2007, drawn for the app with a larger shield so that the bear can be seen. Cover and border: our own drawings.\n\n## Greetings\n- Здраво! — Hello! ([Tatoeba 5226371](https://tatoeba.org/en/sentences/show/5226371), solejar)\n- Дай Боже добри дзень! — God give a good day! ([Tatoeba 5226399](https://tatoeba.org/en/sentences/show/5226399), solejar)\n- Дай Боже добри вечар! — God give a good evening! ([Tatoeba 5226400](https://tatoeba.org/en/sentences/show/5226400), solejar)\n- Дай Боже добру ноц! — God give a good night! ([Tatoeba 5226401](https://tatoeba.org/en/sentences/show/5226401), solejar)\n- Довидзеня! — See you later! ([Tatoeba 5226369](https://tatoeba.org/en/sentences/show/5226369), solejar)\n\n## What's your name?\n- Як ше волаш? — How do you call yourself? ([Tatoeba 5256937](https://tatoeba.org/en/sentences/show/5256937), solejar)\n- Волам ше Ана. — I call myself Ana. ([Wiktionary, волац](https://en.wiktionary.org/wiki/%D0%B2%D0%BE%D0%BB%D0%B0%D1%86#Pannonian_Rusyn), piece of “як ше волаш? волам ше Ана”)\n- Як ци мено? — How is your name? ([Tatoeba 5256932](https://tatoeba.org/en/sentences/show/5256932), solejar)\n- Як ши? — How are you? ([Wiktionary, як](https://en.wiktionary.org/wiki/%D1%8F%D0%BA#Pannonian_Rusyn))\n- Витайце! — Welcome! ([Tatoeba 5226389](https://tatoeba.org/en/sentences/show/5226389), solejar)\n\n## Is it a dog?\n- То пес? — Is this a dog? ([Tatoeba 5226446](https://tatoeba.org/en/sentences/show/5226446), solejar)\n- Гей, то пес. — Yes, this is a dog. ([Tatoeba 5226447](https://tatoeba.org/en/sentences/show/5226447), solejar)\n- То мачка? — Is this a cat? ([Tatoeba 5226448](https://tatoeba.org/en/sentences/show/5226448), solejar)\n- Нє, то нє мачка. — No, this is not a cat. ([Tatoeba 5226450](https://tatoeba.org/en/sentences/show/5226450), solejar)\n- То конь? — Is this a horse? ([Tatoeba 5226451](https://tatoeba.org/en/sentences/show/5226451), solejar)\n\n## What is this?\n- Цо то? — What is this? ([Tatoeba 5256939](https://tatoeba.org/en/sentences/show/5256939), solejar)\n- То кнїжка. — This is a book. ([Tatoeba 5226437](https://tatoeba.org/en/sentences/show/5226437), solejar)\n- То яблуко. — This is an apple. ([Tatoeba 5226441](https://tatoeba.org/en/sentences/show/5226441), solejar)\n- То карсцель. — This is a chair. ([Tatoeba 5226440](https://tatoeba.org/en/sentences/show/5226440), solejar)\n- То клайбас. — This is a pencil. ([Tatoeba 5226436](https://tatoeba.org/en/sentences/show/5226436), solejar)\n\n## Where is it?\n- Дзе кнїжка? — Where is the book? ([Tatoeba 5226456](https://tatoeba.org/en/sentences/show/5226456), solejar)\n- Кнїжка на столє. — The book is on the table. ([Tatoeba 5226469](https://tatoeba.org/en/sentences/show/5226469), solejar)\n- Стол у хижи. — The table is in the house. ([Tatoeba 5226460](https://tatoeba.org/en/sentences/show/5226460), solejar)\n- Пес на дворе. — The dog is in the yard. ([Tatoeba 5226478](https://tatoeba.org/en/sentences/show/5226478), solejar)\n- Там мой дом. — There is my home. ([Wiktionary, там](https://en.wiktionary.org/wiki/%D1%82%D0%B0%D0%BC#Pannonian_Rusyn))\n\n## Colours\n- Конь били. — The horse is white. ([Tatoeba 5257034](https://tatoeba.org/en/sentences/show/5257034), solejar)\n- Мачка била. — The cat is white. ([Tatoeba 5257039](https://tatoeba.org/en/sentences/show/5257039), solejar)\n- Кнїжка чарна. — The book is black. ([Tatoeba 5256954](https://tatoeba.org/en/sentences/show/5256954), solejar)\n- Кнїжка белава. — The book is blue. ([Tatoeba 5256974](https://tatoeba.org/en/sentences/show/5256974), solejar)\n- Кнїжка била. — The book is white. ([Tatoeba 5256949](https://tatoeba.org/en/sentences/show/5256949), solejar)\n- Яблуко червене и жовте. — The apple is red and yellow. ([Tatoeba 5257021](https://tatoeba.org/en/sentences/show/5257021), solejar)\n\n## The family\n- Оцец нє дома. — My father is not at home. ([Wiktionary, дома](https://en.wiktionary.org/wiki/%D0%B4%D0%BE%D0%BC%D0%B0#Pannonian_Rusyn))\n- Мой люби тато. — My dear dad. ([Wiktionary, люби](https://en.wiktionary.org/wiki/%D0%BB%D1%8E%D0%B1%D0%B8#Pannonian_Rusyn))\n- О, дзецко мойо! — Oh, my child! ([Wiktionary, о](https://en.wiktionary.org/wiki/%D0%BE#Pannonian_Rusyn))\n- То твой дом? — Is this your home? ([Wiktionary, то](https://en.wiktionary.org/wiki/%D1%82%D0%BE#Pannonian_Rusyn))\n\n## I, you, he, she\n- Я готови. — I am ready. ([Wiktionary, готови](https://en.wiktionary.org/wiki/%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%B8#Pannonian_Rusyn))\n- Ти уж вельки. — You are already big. ([Wiktionary, вельки](https://en.wiktionary.org/wiki/%D0%B2%D0%B5%D0%BB%D1%8C%D0%BA%D0%B8#Pannonian_Rusyn))\n- Вон уж таки вельки. — He is already so big. ([Wiktionary, таки](https://en.wiktionary.org/wiki/%D1%82%D0%B0%D0%BA%D0%B8#Pannonian_Rusyn))\n- Вон добри школяр. — He is a good pupil. ([Wiktionary, школяр](https://en.wiktionary.org/wiki/%D1%88%D0%BA%D0%BE%D0%BB%D1%8F%D1%80#Pannonian_Rusyn))\n\n## Eating and drinking\n- Биле вино. — White wine. ([Wiktionary, вино](https://en.wiktionary.org/wiki/%D0%B2%D0%B8%D0%BD%D0%BE#Pannonian_Rusyn))\n- Дай ми дацо єсц. — Give me something to eat. ([Wiktionary, дай](https://en.wiktionary.org/wiki/%D0%B4%D0%B0%D0%B9#Pannonian_Rusyn))\n- Я би пил води. — I would drink some water. ([Wiktionary, би](https://en.wiktionary.org/wiki/%D0%B1%D0%B8#Pannonian_Rusyn))\n\n## Coffee or tea?\n- Нє сцем кафу. — I don't want coffee. ([Wiktionary, волїц](https://en.wiktionary.org/wiki/%D0%B2%D0%BE%D0%BB%D1%97%D1%86#Pannonian_Rusyn), piece of “нє сцем кафу, волєл бим сок”)\n- Волєл бим сок. — I would prefer juice. ([Wiktionary, волїц](https://en.wiktionary.org/wiki/%D0%B2%D0%BE%D0%BB%D1%97%D1%86#Pannonian_Rusyn), piece of “нє сцем кафу, волєл бим сок”)\n- Я будзем чаю. — I will have some tea. ([Wiktionary, буц](https://en.wiktionary.org/wiki/%D0%B1%D1%83%D1%86#Pannonian_Rusyn))\n- Чарна кафа. — Black coffee. ([Wiktionary, чарни](https://en.wiktionary.org/wiki/%D1%87%D0%B0%D1%80%D0%BD%D0%B8#Pannonian_Rusyn))\n- Погар вина. — A glass of wine. ([Wiktionary, погар](https://en.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B3%D0%B0%D1%80#Pannonian_Rusyn))\n\n## From one to six\n- Штири раз штири шеснац. — Four times four is sixteen. ([Wiktionary, раз](https://en.wiktionary.org/wiki/%D1%80%D0%B0%D0%B7#Pannonian_Rusyn))\n- Пейцме хлапци. — Five boys. ([Wiktionary, пейцме](https://en.wiktionary.org/wiki/%D0%BF%D0%B5%D0%B9%D1%86%D0%BC%D0%B5#Pannonian_Rusyn))\n- Маце єден геверни карсцель? — Do you have one free chair? ([Wiktionary, геверни](https://en.wiktionary.org/wiki/%D0%B3%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B8#Pannonian_Rusyn))\n\n## What time is it?\n- Кельо годзин? — How many hours is it? ([Wiktionary, годзина](https://en.wiktionary.org/wiki/%D0%B3%D0%BE%D0%B4%D0%B7%D0%B8%D0%BD%D0%B0#Pannonian_Rusyn))\n- Од дзешец годзин. — From ten o'clock. ([Wiktionary, од](https://en.wiktionary.org/wiki/%D0%BE%D0%B4#Pannonian_Rusyn))\n- На поладнє. — At noon. ([Wiktionary, поладнє](https://en.wiktionary.org/wiki/%D0%BF%D0%BE%D0%BB%D0%B0%D0%B4%D0%BD%D1%94#Pannonian_Rusyn))\n- На кельо годзин придзе? — At what hour will he come? ([Wiktionary, кельо годзин](https://en.wiktionary.org/wiki/%D0%BA%D0%B5%D0%BB%D1%8C%D0%BE_%D0%B3%D0%BE%D0%B4%D0%B7%D0%B8%D0%BD#Pannonian_Rusyn))\n\n## Today and tomorrow\n- Нєшка ясно. — Today it is clear. ([Wiktionary, ясно](https://en.wiktionary.org/wiki/%D1%8F%D1%81%D0%BD%D0%BE#Pannonian_Rusyn))\n- Праве тераз. — Just now. ([Wiktionary, праве](https://en.wiktionary.org/wiki/%D0%BF%D1%80%D0%B0%D0%B2%D0%B5#Pannonian_Rusyn))\n- Вчера вечар. — Yesterday evening. ([Wiktionary, вечар](https://en.wiktionary.org/wiki/%D0%B2%D0%B5%D1%87%D0%B0%D1%80#Pannonian_Rusyn))\n- О тидзень. — In a week. ([Wiktionary, о](https://en.wiktionary.org/wiki/%D0%BE#Pannonian_Rusyn))\n- По цали дзень. — For the whole day. ([Wiktionary, по](https://en.wiktionary.org/wiki/%D0%BF%D0%BE#Pannonian_Rusyn))\n\n## The week\n- У Керестуре всоботу пияц. — In Kerestur on Saturday there is a market. ([Wiktionary, пияц](https://en.wiktionary.org/wiki/%D0%BF%D0%B8%D1%8F%D1%86#Pannonian_Rusyn))\n- Пияцов дзень. — Market day. ([Wiktionary, пияцов](https://en.wiktionary.org/wiki/%D0%BF%D0%B8%D1%8F%D1%86%D0%BE%D0%B2#Pannonian_Rusyn))\n- Шветочни дзень. — A festive day. ([Wiktionary, шветочни](https://en.wiktionary.org/wiki/%D1%88%D0%B2%D0%B5%D1%82%D0%BE%D1%87%D0%BD%D0%B8#Pannonian_Rusyn))\n\n## The weather\n- Слунко швици. — The sun shines. ([Wiktionary, швициц](https://en.wiktionary.org/wiki/%D1%88%D0%B2%D0%B8%D1%86%D0%B8%D1%86#Pannonian_Rusyn))\n- Пада диждж. — Rain falls. ([Wiktionary, падац](https://en.wiktionary.org/wiki/%D0%BF%D0%B0%D0%B4%D0%B0%D1%86#Pannonian_Rusyn))\n- Нєшка барз жимно. — Today it is very cold. ([Wiktionary, жимно](https://en.wiktionary.org/wiki/%D0%B6%D0%B8%D0%BC%D0%BD%D0%BE#Pannonian_Rusyn))\n- Нєшка барз горуцо. — Today it is very hot. ([Wiktionary, горуцо](https://en.wiktionary.org/wiki/%D0%B3%D0%BE%D1%80%D1%83%D1%86%D0%BE#Pannonian_Rusyn))\n- Шнїг били. — The snow is white. ([Tatoeba 5257006](https://tatoeba.org/en/sentences/show/5257006), solejar)\n- Наютре будзе слунечно. — Tomorrow it will be sunny. ([Wiktionary, слунечно](https://en.wiktionary.org/wiki/%D1%81%D0%BB%D1%83%D0%BD%D0%B5%D1%87%D0%BD%D0%BE#Pannonian_Rusyn))\n\n## The seasons\n- Пришла яр. — Spring has come. ([Wiktionary, присц](https://en.wiktionary.org/wiki/%D0%BF%D1%80%D0%B8%D1%81%D1%86#Pannonian_Rusyn))\n- Сухе лєто. — A dry summer. ([Wiktionary, сухи](https://en.wiktionary.org/wiki/%D1%81%D1%83%D1%85%D0%B8#Pannonian_Rusyn))\n- Тварда жима. — A hard winter. ([Wiktionary, тварди](https://en.wiktionary.org/wiki/%D1%82%D0%B2%D0%B0%D1%80%D0%B4%D0%B8#Pannonian_Rusyn))\n- Полни мешац. — A full moon. ([Wiktionary, полни](https://en.wiktionary.org/wiki/%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8#Pannonian_Rusyn))\n\n## The body\n- Болї го глава. — The head hurts him. ([Wiktionary, болїц](https://en.wiktionary.org/wiki/%D0%B1%D0%BE%D0%BB%D1%97%D1%86#Pannonian_Rusyn))\n- Лїва рука. — The left hand. ([Wiktionary, лїви](https://en.wiktionary.org/wiki/%D0%BB%D1%97%D0%B2%D0%B8#Pannonian_Rusyn))\n- Правда очи колє. — The truth stings the eyes. ([Wiktionary, правда](https://en.wiktionary.org/wiki/%D0%BF%D1%80%D0%B0%D0%B2%D0%B4%D0%B0#Pannonian_Rusyn))\n\n## Health\n- Лєжи хори. — He is lying down, ill. ([Wiktionary, лєжац](https://en.wiktionary.org/wiki/%D0%BB%D1%94%D0%B6%D0%B0%D1%86#Pannonian_Rusyn))\n- Нєдобре ми. — I feel unwell. ([Wiktionary, нєдобре](https://en.wiktionary.org/wiki/%D0%BD%D1%94%D0%B4%D0%BE%D0%B1%D1%80%D0%B5#Pannonian_Rusyn))\n- Лїки од больох. — Medicines for pains. ([Wiktionary, лїк](https://en.wiktionary.org/wiki/%D0%BB%D1%97%D0%BA#Pannonian_Rusyn))\n- Важне же ти здрави. — It is important that you are healthy. ([Wiktionary, важне](https://en.wiktionary.org/wiki/%D0%B2%D0%B0%D0%B6%D0%BD%D0%B5#Pannonian_Rusyn))\n\n## At home\n- Отвориц облак. — To open the window. ([Wiktionary, отвориц](https://en.wiktionary.org/wiki/%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D1%86#Pannonian_Rusyn))\n- Порихтац стол. — To set the table. ([Wiktionary, стол](https://en.wiktionary.org/wiki/%D1%81%D1%82%D0%BE%D0%BB#Pannonian_Rusyn))\n- Попри хижи заградка. — Next to the house there is a garden. ([Wiktionary, попри](https://en.wiktionary.org/wiki/%D0%BF%D0%BE%D0%BF%D1%80%D0%B8#Pannonian_Rusyn))\n- Мац виберала хлєб з пеца. — My mother was taking the bread out of the oven. ([Wiktionary, виберац](https://en.wiktionary.org/wiki/%D0%B2%D0%B8%D0%B1%D0%B5%D1%80%D0%B0%D1%86#Pannonian_Rusyn))\n\n## Food\n- Полудзенок готови. — Lunch is ready. ([Wiktionary, готови](https://en.wiktionary.org/wiki/%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%B8#Pannonian_Rusyn))\n- Кромпльова юшка. — Potato soup. ([Wiktionary, кромпльови](https://en.wiktionary.org/wiki/%D0%BA%D1%80%D0%BE%D0%BC%D0%BF%D0%BB%D1%8C%D0%BE%D0%B2%D0%B8#Pannonian_Rusyn))\n- Курене месо. — Smoked meat. ([Wiktionary, курени](https://en.wiktionary.org/wiki/%D0%BA%D1%83%D1%80%D0%B5%D0%BD%D0%B8#Pannonian_Rusyn))\n- Масни сир. — Fatty cheese. ([Wiktionary, масни](https://en.wiktionary.org/wiki/%D0%BC%D0%B0%D1%81%D0%BD%D0%B8#Pannonian_Rusyn))\n- Коже млєко. — Goat's milk. ([Wiktionary, млєко](https://en.wiktionary.org/wiki/%D0%BC%D0%BB%D1%94%D0%BA%D0%BE#Pannonian_Rusyn))\n\n## The village and the city\n- Тота драга ведзе до Нового Саду. — This road leads to Novi Sad. ([Wiktionary, весц](https://en.wiktionary.org/wiki/%D0%B2%D0%B5%D1%81%D1%86#Pannonian_Rusyn))\n- Проста драга. — A straight road. ([Wiktionary, прости](https://en.wiktionary.org/wiki/%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%B8#Pannonian_Rusyn))\n- Сушедни валал. — The neighbouring village. ([Wiktionary, сушедни](https://en.wiktionary.org/wiki/%D1%81%D1%83%D1%88%D0%B5%D0%B4%D0%BD%D0%B8#Pannonian_Rusyn))\n\n## Travelling\n- Дзе гайзибан? — Where is the train? ([Tatoeba 5226503](https://tatoeba.org/en/sentences/show/5226503), solejar)\n- Бициґла на улїци. — The bicycle is in the street. ([Tatoeba 5226496](https://tatoeba.org/en/sentences/show/5226496), solejar)\n- Авто на улїци. — The car is in the street. ([Tatoeba 5226493](https://tatoeba.org/en/sentences/show/5226493), solejar)\n- Чекац гайзибан. — To wait for the train. ([Wiktionary, чекац](https://en.wiktionary.org/wiki/%D1%87%D0%B5%D0%BA%D0%B0%D1%86#Pannonian_Rusyn))\n- Гайзибан става на каждей станїци. — The train stops at every station. ([Wiktionary, ставац](https://en.wiktionary.org/wiki/%D1%81%D1%82%D0%B0%D0%B2%D0%B0%D1%86#Pannonian_Rusyn))\n\n## Coming and going\n- Мушим пойсц. — I must leave. ([Wiktionary, мушим](https://en.wiktionary.org/wiki/%D0%BC%D1%83%D1%88%D0%B8%D0%BC#Pannonian_Rusyn))\n- Дзе пойдзеш? — Where will you go? ([Wiktionary, пойсц](https://en.wiktionary.org/wiki/%D0%BF%D0%BE%D0%B9%D1%81%D1%86#Pannonian_Rusyn))\n- Идзе до брата. — He is going to his brother's. ([Wiktionary, до](https://en.wiktionary.org/wiki/%D0%B4%D0%BE#Pannonian_Rusyn))\n- Нє идз вонка. — Don't go outside. ([Wiktionary, вонка](https://en.wiktionary.org/wiki/%D0%B2%D0%BE%D0%BD%D0%BA%D0%B0#Pannonian_Rusyn))\n- Пошли дому. — They went homewards. ([Wiktionary, понеже](https://en.wiktionary.org/wiki/%D0%BF%D0%BE%D0%BD%D0%B5%D0%B6%D0%B5#Pannonian_Rusyn), piece of “понеже шицко поробели, пошли дому”)\n\n## Talking\n- Бешедуй гласнєйше! — Speak louder! ([Wiktionary, бешедовац](https://en.wiktionary.org/wiki/%D0%B1%D0%B5%D1%88%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D1%86#Pannonian_Rusyn))\n- Нє можем розумиц. — I can't understand. ([Wiktionary, розумиц](https://en.wiktionary.org/wiki/%D1%80%D0%BE%D0%B7%D1%83%D0%BC%D0%B8%D1%86#Pannonian_Rusyn))\n- По руски. — In Rusyn. ([Wiktionary, по](https://en.wiktionary.org/wiki/%D0%BF%D0%BE#Pannonian_Rusyn))\n- Вон добре бешедує по анґлийски. — He speaks English well. ([Wiktionary, анґлийски](https://en.wiktionary.org/wiki/%D0%B0%D0%BD%D2%91%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8#Pannonian_Rusyn))\n\n## Work\n- Вон роби у фабрики. — He works in a factory. ([Wiktionary, робиц](https://en.wiktionary.org/wiki/%D1%80%D0%BE%D0%B1%D0%B8%D1%86#Pannonian_Rusyn))\n- Вон зна свою роботу. — He knows his work. ([Wiktionary, знац](https://en.wiktionary.org/wiki/%D0%B7%D0%BD%D0%B0%D1%86#Pannonian_Rusyn))\n- Глєда роботу. — He is looking for work. ([Wiktionary, робота](https://en.wiktionary.org/wiki/%D1%80%D0%BE%D0%B1%D0%BE%D1%82%D0%B0#Pannonian_Rusyn))\n\n## Shopping\n- Кельо то кошта? — How much does this cost? ([Wiktionary, кельо](https://en.wiktionary.org/wiki/%D0%BA%D0%B5%D0%BB%D1%8C%D0%BE#Pannonian_Rusyn))\n- То барз драге. — This is very expensive. ([Wiktionary, то](https://en.wiktionary.org/wiki/%D1%82%D0%BE#Pannonian_Rusyn))\n- Цени пошли горе. — Prices went up. ([Wiktionary, горе](https://en.wiktionary.org/wiki/%D0%B3%D0%BE%D1%80%D0%B5#Pannonian_Rusyn))\n- Нє мам досц пенєжи. — I don't have enough money. ([Wiktionary, досц](https://en.wiktionary.org/wiki/%D0%B4%D0%BE%D1%81%D1%86#Pannonian_Rusyn))\n\n## The countryside\n- Робиц жем. — To work the land. ([Wiktionary, робиц](https://en.wiktionary.org/wiki/%D1%80%D0%BE%D0%B1%D0%B8%D1%86#Pannonian_Rusyn))\n- Крава тиж на фарми. — The cow is also on the farm. ([Tatoeba 5226488](https://tatoeba.org/en/sentences/show/5226488), solejar)\n- Мачка тиж на дворе. — The cat is also in the yard. ([Tatoeba 5226481](https://tatoeba.org/en/sentences/show/5226481), solejar)\n- Нє идз на польо. — Don't go to the field. ([Wiktionary, годзен](https://en.wiktionary.org/wiki/%D0%B3%D0%BE%D0%B4%D0%B7%D0%B5%D0%BD#Pannonian_Rusyn), piece of “нє идз на польо, годно падац”)\n- Бачка богати зоз житом. — Bačka is rich in wheat. ([Wiktionary, богати](https://en.wiktionary.org/wiki/%D0%B1%D0%BE%D0%B3%D0%B0%D1%82%D0%B8#Pannonian_Rusyn))\n\n## Nature\n- Як нєбо и жем. — Like the sky and the land. ([Wiktionary, жем](https://en.wiktionary.org/wiki/%D0%B6%D0%B5%D0%BC#Pannonian_Rusyn))\n- Мост прейґ рики. — A bridge over the river. ([Wiktionary, мост](https://en.wiktionary.org/wiki/%D0%BC%D0%BE%D1%81%D1%82#Pannonian_Rusyn))\n- Рика богата з рибу. — The river is rich in fish. ([Wiktionary, богати](https://en.wiktionary.org/wiki/%D0%B1%D0%BE%D0%B3%D0%B0%D1%82%D0%B8#Pannonian_Rusyn))\n- Древо родзи кажди рок. — The tree bears fruit each year. ([Wiktionary, родзиц](https://en.wiktionary.org/wiki/%D1%80%D0%BE%D0%B4%D0%B7%D0%B8%D1%86#Pannonian_Rusyn))\n\n## People\n- Вони двойо ше добре розумя. — The two of them understand each other well. ([Wiktionary, розумиц](https://en.wiktionary.org/wiki/%D1%80%D0%BE%D0%B7%D1%83%D0%BC%D0%B8%D1%86#Pannonian_Rusyn))\n- Вона крашнє випатра. — She looks lovely. ([Wiktionary, крашнє](https://en.wiktionary.org/wiki/%D0%BA%D1%80%D0%B0%D1%88%D0%BD%D1%94#Pannonian_Rusyn))\n- Чесни чловек. — An honest person. ([Wiktionary, чесни](https://en.wiktionary.org/wiki/%D1%87%D0%B5%D1%81%D0%BD%D0%B8#Pannonian_Rusyn))\n- Єден їх приятель. — A friend of theirs. ([Wiktionary, їх](https://en.wiktionary.org/wiki/%D1%97%D1%85#Pannonian_Rusyn))\n\n## Festivals\n- Наютре Крачун. — Tomorrow is Christmas. ([Tatoeba 5228458](https://tatoeba.org/en/sentences/show/5228458), solejar)\n- Христос раждаєтся! — Christ is born! ([Tatoeba 5226374](https://tatoeba.org/en/sentences/show/5226374), solejar)\n- Щешлїви Нови рок! — Happy New Year! ([Tatoeba 5226378](https://tatoeba.org/en/sentences/show/5226378), solejar)\n- Христос воскрес! — Christ is risen! ([Tatoeba 5226381](https://tatoeba.org/en/sentences/show/5226381), solejar)\n- Народни танєц. — A folk dance. ([Wiktionary, народни](https://en.wiktionary.org/wiki/%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B8#Pannonian_Rusyn))\n\n## Books\n- Волїм читац кнїжки. — I prefer to read books. ([Wiktionary, волїц](https://en.wiktionary.org/wiki/%D0%B2%D0%BE%D0%BB%D1%97%D1%86#Pannonian_Rusyn), piece of “волїм читац кнїжки як патриц филми”)\n- Вишла нова кнїжка. — A new book has come out. ([Wiktionary, висц](https://en.wiktionary.org/wiki/%D0%B2%D0%B8%D1%81%D1%86#Pannonian_Rusyn))\n- Научиц писньочку напамят. — To learn a little song by heart. ([Wiktionary, научиц](https://en.wiktionary.org/wiki/%D0%BD%D0%B0%D1%83%D1%87%D0%B8%D1%86#Pannonian_Rusyn))\n\n## Long live the Rusyns!\n- Най жию Руснаци! — May the Rusyns live! ([Wiktionary, най](https://en.wiktionary.org/wiki/%D0%BD%D0%B0%D0%B9#Pannonian_Rusyn))\n- Народ без своєй култури гинє. — A people without its own culture dies. ([Wiktionary, гинуц](https://en.wiktionary.org/wiki/%D0%B3%D0%B8%D0%BD%D1%83%D1%86#Pannonian_Rusyn))\n"}

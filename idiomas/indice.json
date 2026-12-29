@@ -313,5 +313,6 @@
 "punto":[45.03, 14.57],"historica":true,"donde":"la costa y las islas de Dalmacia, en Croacia y Montenegro; al final, solo en la isla de Krk",
 "fuente":{"css":"https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;700;800&family=IM+Fell+English+SC&display=swap","texto":"'Alegreya Sans'","titulos":"'IM Fell English SC'"},
 "colores":{"principal":"#f0c75a","profundo":"#0a2947","acento":"#b5361f"},
-"secciones":["pronunciacion","poemas"]}
+"secciones":["pronunciacion","poemas"]},
+{"codigo":"rsk","nombre":"Rusino","propio":"Руски язик","bandera":"rusina","dir":"ltr","lecciones":32,"punto":[45.56,19.42],"donde":"Voivodina, en el norte de Serbia, y unos pueblos del este de Croacia","fuente":{"css":"https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;700;800&family=Kurale&display=swap","texto":"'Alegreya Sans'","titulos":"Kurale"},"colores":{"principal":"#8cc8ee","profundo":"#123a62","acento":"#b3172a"},"secciones":["transliteracion","alfabeto"]}
 ]
