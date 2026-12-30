@@ -1,0 +1,824 @@
+{"niveles":[
+["A0","El valle","Saludar, la familia, la casa, la comida, los animales, los colores y el cielo.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16]],
+["A1","La cabaña de verano","El frío, los días, el cuerpo, las preguntas, los verbos, los pastos y el pueblo.",[17,18,19,20,21,22,23,24,25,26,27,28,29,30]],
+["A2","Runas y cuentos","El fuego, el bosque, la ropa, el tiempo, los viajes, las historias y los oficios.",[31,32,33,34,35,36,37,38,39,40,41,42,43,44]]],
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["häj","jey","hola","",""],
+["gudag","gudág","buenos días","",""],
+["gunatt","gunát","buenas noches","",""],
+["tokk","tok","gracias","",""],
+["fer","fer","por/para","",""],
+["kaffi","káfi","café","",""]],
+"f":[
+["tjär","cher","muchas (queridas)/muchas","",""]],
+"p":[
+["Tjär tokk fer kaffi!","cher tok fer káfi!","¡Muchas gracias por el café!",[]]],
+"g":["Una lengua en un valle","El elfdaliano, övdalsk, se habla en el valle de Älvdalen, en el centro de Suecia. Viene del nórdico antiguo, igual que el sueco, pero se quedó aislado entre bosques y un sueco de Estocolmo casi no lo entiende. «Muchas gracias» es, letra a letra, «queridas gracias por».",[0]]},
+
+{"n":"Yo y tú",
+"w":[
+["ig","ig","yo","",""],
+["du","du","tú","",""],
+["an","an","él/uno","",""],
+["ą̊","oⁿ","ella/en","","también es «en» o «sobre»"],
+["ja","ya","sí","",""],
+["naj","nay","no","",""]],
+"f":[
+["ir","ir","soy/eres/es/está/hay","",""],
+["jär","yer","aquí","",""],
+["duktin","dúktin","hábil","",""]],
+"p":[
+["Ig ir jär.","ig ir yer.","Yo estoy aquí.",[]],
+["Jär ir ig.","yer ir ig.","Aquí estoy yo.",[]],
+["Du ir duktin.","du ir dúktin.","Tú eres hábil.",[]]],
+"g":["La cola de las letras","La colita de ą, ę, į, ų, y̨ y ą̊ dice que la vocal sale también por la nariz, como en francés. Son vocales nasales que ya tenía el nórdico antiguo, y casi todos sus descendientes las han perdido.",[0,1,2]]},
+
+{"n":"Nosotros",
+"w":[
+["wįð","wiⁿd","nosotros","",""],
+["ið","id","vosotros","",""],
+["dier","díer","ellos/ellas","",""],
+["eð","ed","eso/ello","",""],
+["iema","íema","en casa","",""],
+["nų","nuⁿ","ahora","",""]],
+"f":[
+["irum","írum","estamos/somos","",""],
+["uvendes","úvendes","muy/muchísimo","",""]],
+"p":[
+["Nų irum iema.","nuⁿ írum íema.","Ahora estamos en casa.",[]],
+["Eð ir ig.","ed ir ig.","Soy yo.",[]],
+["Du ir uvendes duktin.","du ir úvendes dúktin.","Tú eres muy hábil.",[]]],
+"g":["El verbo lo dice","Con irum, «estamos», no hace falta decir wįð: la terminación -um ya significa nosotros, y -ið, vosotros. Es como en español. El sueco perdió estas terminaciones y usa la misma forma para todas las personas. Para decir «soy yo» dicen «eso es yo».",[0,1,2]]},
+
+{"n":"La familia",
+"w":[
+["faðer","fáder","padre","",""],
+["muna","múna","madre","",""],
+["bruoðer","brúoder","hermano","",""],
+["syster","sǘster","hermana","",""],
+["kulla","kúla","chica/hija","",""],
+["påyk","póik","chico/hijo","",""]],
+"f":[
+["war","war","era/estaba/fue/estar/dónde","",""],
+["skuomäkär","skúomeker","zapatero","",""],
+["mun","mun","mamá","",""],
+["lärer","lérer","maestro/maestra","",""]],
+"p":[
+["Faðer war skuomäkär.","fáder war skúomeker.","Mi padre era zapatero.",[]],
+["Mun war lärer.","mun war lérer.","Mamá era maestra.",[]]],
+"g":["Chica es hija","Para decir «mi hija» dicen «mi chica», y para «mi hijo», «mi chico». kulla se ha hecho famosa en toda Suecia: así llaman a las mujeres de Dalarna, la región de Älvdalen. Con los parientes cercanos no hace falta decir «mi».",[0,1]]},
+
+{"n":"Abuelos y amigos",
+"w":[
+["famun","fámun","abuela (de padre)/abuela","",""],
+["fafar","fáfar","abuelo (de padre)/abuelo","",""],
+["mumun","múmun","abuela materna","",""],
+["mųofar","múoⁿfar","abuelo materno","",""],
+["kripp","krip","niño","",""],
+["wenn","wen","amigo/cada","",""]],
+"f":[
+["mes","mes","cuando/mientras","",""],
+["so","so","así/entonces/que/tan","",""],
+["menn","men","mi","",""],
+["oll","ol","todo/todos","",""],
+["best","best","mejor","",""]],
+"p":[
+["Mes famun war kulla, so war fafar påyk.","mes fámun war kúla, so war fáfar póik.","Cuando la abuela era chica, el abuelo era chico.",[]],
+["An ir menn oll best wenn.","an ir men ol best wen.","Él es mi mejor amigo.",[]]],
+"g":["Cuatro abuelos, cuatro nombres","famun es «la madre de papá» y mumun, «la madre de mamá». Con los abuelos pasa igual: fafar y mųofar. Así siempre se sabe de qué lado son, como en toda Escandinavia.",[0,1]]},
+
+{"n":"Hablar elfdaliano",
+"w":[
+["språk","sprok","lengua/idioma","",""],
+["nammen","námen","nombre","",""],
+["dalska","dálska","hablar elfdaliano","",""],
+["swensk","swensk","sueco","",""],
+["uord","úord","palabra","",""],
+["glåmå","glómo","hablar/charlar","",""]],
+"f":[
+["övdalską","ö́vdalskaⁿ","el elfdaliano","",""],
+["iet","íet","una (neutro)/un/una","",""],
+["namneð","námned","el nombre","",""],
+["mett","met","mi (neutro)/mi","",""],
+["Emma","éma","Emma","",""],
+["ulum","úlum","vamos a","",""]],
+"p":[
+["Övdalską ir iet språk.","ö́vdalskaⁿ ir íet sprok.","El elfdaliano es una lengua.",[]],
+["Namneð mett ir Emma.","námned met ir éma.","Mi nombre es Emma.",[]],
+["Ulum dalska.","úlum dálska.","Vamos a hablar elfdaliano.",[]]],
+"g":["¿Lengua o dialecto?","«El elfdaliano es una lengua» es una frase de su gramática, y también una reivindicación: el Estado sueco lo considera todavía un dialecto. dalska es un verbo entero: «hablar elfdaliano» se dice con una sola palabra.",[0,1,2]]},
+
+{"n":"Grande y pequeño",
+"w":[
+["stur","stur","grande","",""],
+["litn","litn","pequeño","",""],
+["ny","nü","nuevo","",""],
+["gåmål","gómol","viejo","",""],
+["laungg","laung","largo/alto","",""],
+["stutt","stut","corto","",""]],
+"f":[
+["ur","ur","cómo/qué","",""],
+["ien","íen","un","",""],
+["noske","nóske","noruego (persona)/noruego","",""],
+["estn","estn","el caballo","",""]],
+"p":[
+["Ur gåmål ir du?","ur gómol ir du?","¿Cuántos años tienes tú?",[]],
+["An ir ien laungg noske.","an ir íen laung nóske.","Él es un noruego alto.",[]],
+["Estn ir stur.","estn ir stur.","El caballo es grande.",[]]],
+"g":["El artículo va detrás","est es caballo y estn, el caballo: «el» se pega al final de la palabra, como en todas las lenguas escandinavas. Para preguntar la edad dicen «¿cómo de viejo eres?».",[0,1,2]]},
+
+{"n":"Del uno al seis",
+"w":[
+["iett","íet","uno","",""],
+["twå","two","dos","",""],
+["tri","tri","tres","",""],
+["fyra","fǘra","cuatro","",""],
+["fem","fem","cinco","",""],
+["sjäks","syeks","seis","",""]],
+"f":[
+["påytjin","póichin","el chico","",""],
+["bar","bar","solo","",""],
+["men","men","pero","",""],
+["kann","kan","sabe/puede","",""],
+["rieð","ríed","ya","",""],
+["simma","síma","nadar","",""]],
+"p":[
+["Påytjin ir bar fem, men kann rieð simma.","póichin ir bar fem, men kan ríed síma.","El chico tiene solo cinco, pero ya sabe nadar.",[]]],
+"g":["Tres géneros","Uno es ienn para lo masculino, įe para lo femenino y iett para lo neutro. Para contar en voz alta se usa iett. También dos, tres y cuatro cambian: tau es «dos» neutro, y trjär, «tres» femenino.",[0]]},
+
+{"n":"Del siete al doce",
+"w":[
+["sju","syu","siete/lago","",""],
+["åtta","óta","ocho","",""],
+["niu","níu","nueve","",""],
+["tiu","tíu","diez","",""],
+["ellåv","élov","once","",""],
+["tolv","tolv","doce","",""]],
+"f":[
+["amm","am","tenemos/hemos","",""],
+["trettitųo","trétituoⁿ","treinta y dos","",""],
+["skaulkripp","skáulkrip","escolares","",""],
+["i","i","en (dentro de)/en","",""],
+["bymm","büm","el pueblo","",""]],
+"p":[
+["Amm trettitųo skaulkripp jär i bymm nų.","am trétituoⁿ skáulkrip yer i büm nuⁿ.","Ahora tenemos treinta y dos escolares aquí en el pueblo.",[]]],
+"g":["Siete lagos","sju es siete, y también lago: se dicen igual y solo la frase los distingue. En el valle hay de sobra para confundirse. Las consonantes dobles, como las de åtta, se alargan de verdad.",[0]]},
+
+{"n":"De veinte a mil",
+"w":[
+["tiugu","tíugu","veinte","",""],
+["tretti","tréti","treinta","",""],
+["fyrti","fǘrti","cuarenta","",""],
+["femti","fémti","cincuenta","",""],
+["undrað","úndrad","cien","",""],
+["tusn","tusn","mil","",""]],
+"f":[
+["wikų","wíkuⁿ","la semana/semana","",""],
+["kumb","kumb","viene/vengo","",""],
+["ar","ar","he/ha/has/tiene/tienes","",""],
+["fyllt","fült","cumplido","",""]],
+"p":[
+["I wikų so kumb ar ig fyllt femti.","i wíkuⁿ so kumb ar ig fült fémti.","La semana que viene habré cumplido cincuenta.",[]]],
+"g":["La h que no está","Cien es undrað, y en sueco, hundra. El elfdaliano perdió la h: casa es aus y no hus, y caballo, est y no häst. Suena un poco como los barrios populares de Londres, donde house es «ouse».",[0]]},
+
+{"n":"La casa",
+"w":[
+["aus","aus","casa","",""],
+["stugu","stúgu","cabaña","",""],
+["dörer","dö́rer","puerta","",""],
+["glas","glas","ventana/vidrio","",""],
+["buord","búord","mesa","",""],
+["stuol","stúol","silla","",""]],
+"f":[
+["duk","duk","mantel","",""],
+["buordę","búordeⁿ","la mesa","",""],
+["fanns","fans","había","",""],
+["twer","twer","dos (masculino)/dos","",""],
+["stuoler","stúoler","sillas","",""],
+["inggandier","íngandier","ninguna","",""],
+["tuog","túog","cogí/cogió","",""]],
+"p":[
+["Eð ir ien duk ą̊ buordę.","ed ir íen duk oⁿ búordeⁿ.","Hay un mantel en la mesa.",[]],
+["Eð fanns twer stuoler. Inggandier tuog ig.","ed fans twer stúoler. íngandier túog ig.","Había dos sillas. Yo no cogí ninguna.",[]]],
+"g":["La casa de madera más antigua","Junto a la iglesia de Älvdalen hay un almacén de troncos levantado con madera cortada en el invierno de 1285 a 1286. Es uno de los edificios de madera más antiguos de Suecia, y tiene runas talladas.",[0,1]]},
+
+{"n":"El desayuno",
+"w":[
+["bröð","bröd","pan","",""],
+["wattn","watn","agua","",""],
+["mjok","myok","leche","",""],
+["smyör","smǘör","mantequilla","",""],
+["uost","úost","queso","",""],
+["eppel","épel","manzana","",""]],
+"f":[
+["will","wil","quieres/quiero","",""],
+["åvå","óvo","tener","",""],
+["druttjeð","drúched","bebido","",""],
+["yr","ür","fuera de/de","",""],
+["mjotję","myócheⁿ","la leche","",""]],
+"p":[
+["Will du åvå iet eppel?","wil du óvo íet épel?","¿Quieres una manzana?",[]],
+["Ar du druttjeð yr mjotję?","ar du drúched ür myócheⁿ?","¿Te has bebido la leche?",[]]],
+"g":["La w de los vikingos","wattn, agua, empieza como la w de water. En sueco dicen vatten, con v, igual que en danés y en noruego. El elfdaliano es de las poquísimas hablas nórdicas que conservan la w del nórdico antiguo.",[0,1]]},
+
+{"n":"La cena",
+"w":[
+["tjyöt","chǘöt","carne","",""],
+["pära","péra","patata","",""],
+["gröt","gröt","gachas","",""],
+["solt","solt","sal","",""],
+["fisk","fisk","pescado","",""],
+["kuorv","kúorv","salchicha","",""]],
+"f":[
+["jät","yet","come/comas","",""],
+["it","it","no (con verbo)/no","",""],
+["tjyöteð","chǘöted","la carne","",""],
+["idag","idág","hoy","",""],
+["åtum","ótum","comimos","",""],
+["grötn","grötn","las gachas","",""]],
+"p":[
+["Jät it tjyöteð idag!","yet it chǘöted idág!","¡No comas la carne hoy!",[]],
+["Åtum grötn.","ótum grötn.","Comimos las gachas.",[]]],
+"g":["tj y dj","tj suena casi como nuestra ch: tjyöt es «chüöt». dj es su pareja con voz, parecida a la y de «cónyuge». Muchas veces salen de una k o una g delante de e o i: la k de rakke, perro, se vuelve tj en rattjin, el perro.",[0,1]]},
+
+{"n":"Animales de casa",
+"w":[
+["rakke","ráke","perro","",""],
+["katt","kat","gato","",""],
+["est","est","caballo","",""],
+["tjyr","chür","vaca","",""],
+["djiet","dyíet","cabra","",""],
+["yöna","ǘöna","gallina","",""]],
+"f":[
+["rattjin","ráchin","el perro","",""],
+["ietið","íetid","comido","",""]],
+"p":[
+["Ar rattjin it ietið tjyöteð idag?","ar ráchin it íetid chǘöted idág?","¿No ha comido hoy el perro la carne?",[]]],
+"g":["La k que se transforma","rakke es perro; rattjin, el perro. Al pegar el artículo -in, la k se ablanda y suena tj. Con la g pasa lo mismo: warg es lobo, y el lobo, wardjin.",[0]]},
+
+{"n":"Los colores",
+"w":[
+["roð","rod","rojo","",""],
+["wait","wait","blanco","",""],
+["swart","swart","negro","",""],
+["gryön","grǘön","verde","",""],
+["guol","gúol","amarillo","",""],
+["blå","blo","azul","",""]],
+"f":[
+["imiln","ímiln","el cielo","",""],
+["grą’ll","graⁿl","del todo/todo","",""]],
+"p":[
+["Imiln war grą’ll roð.","ímiln war graⁿl rod.","El cielo estaba rojo del todo.",[]]],
+"g":["El rojo de Falun","Las casas de madera rojas de toda Suecia se pintan con un pigmento de la mina de cobre de Falun, en la misma región de Dalarna. El apóstrofo de grą’ll avisa de una sílaba todavía más larga: vocal larga y consonante larga a la vez.",[0]]},
+
+{"n":"Osos y lobos",
+"w":[
+["byönn","bǘön","oso","",""],
+["warg","warg","lobo","",""],
+["röv","röv","zorro","",""],
+["eri","éri","liebre","",""],
+["brinde","brínde","alce","",""],
+["fugel","fúguel","pájaro","",""]],
+"f":[
+["bruker","brúker","suele","",""],
+["wakken","wáken","despertarse","",""],
+["aprill","apríl","abril","",""],
+["såg","sog","vi/vio","",""],
+["wardjin","wárdyin","al lobo/el lobo","",""],
+["um","um","en/si/sobre","",""],
+["wittern","wítern","el invierno","",""],
+["erin","érin","la liebre","",""],
+["ferg","ferg","color","",""]],
+"p":[
+["Byönn bruker wakken i aprill.","bǘön brúker wáken i apríl.","El oso suele despertarse en abril.",[]],
+["Ig såg wardjin.","ig sog wárdyin.","Yo vi al lobo.",[]],
+["Um wittern ir erin wait i ferg.","um wítern ir érin wait i ferg.","En el invierno la liebre es de color blanco.",[]]],
+"g":["El peludo","En los bosques del norte de Dalarna viven osos, lobos y alces. Como en media Europa, daba reparo decir el nombre del oso: aquí lo llamaban Loðn, «el Peludo».",[0,1,2]]},
+
+{"n":"El bosque y el río",
+"w":[
+["skuog","skúog","bosque","",""],
+["bjärr","byer","monte","",""],
+["öve","ö́ve","río","",""],
+["stien","stíen","piedra","",""],
+["trai","trai","árbol/madera","",""],
+["bljomma","blyóma","flor","",""]],
+"f":[
+["įe","íeⁿ","una/un (femenino)","",""],
+["bru","bru","puente","",""]],
+"p":[
+["Jär ir įe bru.","yer ir íeⁿ bru.","Aquí hay un puente.",[]]],
+"g":["El valle del río","Älvdalen se dice Övdaln: öve, río, y dal, valle. En los montes de alrededor hay pórfido, una piedra roja y negra muy dura. De pórfido de Älvdalen es el sarcófago del rey Carlos XIV Juan, en Estocolmo.",[0]]},
+
+{"n":"El cielo",
+"w":[
+["suol","súol","sol","",""],
+["tunggel","túnguel","luna","",""],
+["stienna","stíena","estrella","",""],
+["imil","ímil","cielo","",""],
+["weðer","wéder","tiempo (que hace)/tiempo","",""],
+["wind","wind","viento","",""]],
+"f":[
+["suolę","súoleⁿ","el sol","",""],
+["skain","skain","brilla","",""],
+["raingner","ráingner","llueve","",""]],
+"p":[
+["Suolę skain.","súoleⁿ skain.","El sol brilla.",[]],
+["Eð raingner.","ed ráingner.","Llueve.",[]]],
+"g":["La ð de «nada»","La ð se lee como la d de «nada», con la lengua entre los dientes. El sueco la perdió, y el islandés y el elfdaliano la conservan. Aquí nunca empieza palabra.",[0,1]]},
+
+{"n":"Frío y calor",
+"w":[
+["ais","ais","hielo","",""],
+["sniųo","sníuoⁿ","nieve","",""],
+["kold","kold","frío","",""],
+["warm","warm","caliente","",""],
+["witter","wíter","invierno","",""],
+["såmår","sómor","verano","",""]],
+"f":[
+["ųa","úⁿa","uy","",""],
+["snair","snair","nieva","",""],
+["werd","werd","se pone/hará/se vuelve","",""],
+["kolt","kolt","frío (neutro)/frío","",""],
+["ną̊t","noⁿt","noche","",""]],
+"p":[
+["Ųa, ur kold du ir!","úⁿa, ur kold du ir!","¡Uy, qué frío estás!",[]],
+["Eð snair um wittern.","ed snair um wítern.","Nieva en el invierno.",[]],
+["Eð werd kolt i ną̊t.","ed werd kolt i noⁿt.","Esta noche hará frío.",[]]],
+"g":["Treinta bajo cero","En el valle nieva muchos meses, y no es raro que en invierno se baje de los treinta bajo cero. Los adjetivos cambian con el género: él está kold, pero el tiempo, que es neutro, se pone kolt.",[0,1,2]]},
+
+{"n":"Del día a la noche",
+"w":[
+["dag","dag","día","",""],
+["morgun","mórgun","mañana (del día)/mañana","",""],
+["kweld","kweld","atardecer/final del día","",""],
+["wår","wor","primavera","",""],
+["ost","ost","otoño","",""],
+["tið","tid","tiempo (horas)/época","",""]],
+"f":[
+["fą̊r","foⁿr","puedo/puede/tengo que","",""],
+["duktern","dúktern","el médico","",""],
+["morgų","mórguⁿ","mañana (el día siguiente)/mañana","",""]],
+"p":[
+["Fą̊r ig war jär um ną̊t?","foⁿr ig war yer um noⁿt?","¿Puedo estar aquí esta noche?",[]],
+["Duktern kumb i morgų.","dúktern kumb i mórguⁿ.","El médico viene mañana.",[]]],
+"g":["Quedarse a dormir","ą̊ es una o que sale por la nariz: ną̊t, noche. war significa «era» y «dónde», y aquí es «estar», en forma corta: los verbos pierden la vocal final cuando les sigue otra palabra.",[0,1]]},
+
+{"n":"La semana",
+"w":[
+["måndag","móndag","lunes","",""],
+["tisdag","tísdag","martes","",""],
+["ųosdag","úoⁿsdag","miércoles","",""],
+["tųosdag","túoⁿsdag","jueves","",""],
+["frjådag","fryódag","viernes","",""],
+["lovdag","lóvdag","sábado","",""]],
+"f":[
+["sunndag","súndag","domingo","",""],
+["kumå","kúmo","vienen/venir","",""],
+["lovda’n","lóvdan","el sábado","",""]],
+"p":[
+["Dier kumå um lovda’n.","díer kúmo um lóvdan.","Ellos vienen el sábado.",[]]],
+"g":["Dioses y baño","El miércoles, ųosdag, es de Odín, y el jueves, tųosdag, de Thor, como en inglés Wednesday y Thursday. El sábado, lovdag, es el día del baño: así lo llamaban ya los vikingos.",[0]]},
+
+{"n":"La cara",
+"w":[
+["skolle","skóle","cabeza","",""],
+["oga","óga","ojo","",""],
+["ära","éra","oreja/oír","",""],
+["nev","nev","nariz","",""],
+["munn","mun","boca","",""],
+["nevi","névi","mano","",""]],
+"f":[
+["far","far","va/viaja","",""],
+["gainum","gáinum","a través de/por","",""],
+["är","er","oreja (corta)/oreja","",""],
+["og","og","y/también","",""],
+["aut","aut","fuera/sale","",""],
+["oðrað","ódrad","otra","",""],
+["twåið","twóid","lavaos","",""],
+["nevą̊","névoⁿ","las manos","",""]],
+"p":[
+["Eð far gainum iett är og aut gainum oðrað.","ed far gáinum íet er og aut gáinum ódrad.","Va por una oreja y sale por la otra.",[]],
+["Twåið nevą̊!","twóid névoⁿ!","¡Lavaos las manos!",[]]],
+"g":["Por una oreja entra","El refrán es el mismo que en español. Fíjate en las dos palabras parecidas: nev es la nariz y nevi, la mano. La ä se lee como una e muy abierta.",[0,1]]},
+
+{"n":"El cuerpo",
+"w":[
+["fuot","fúot","pie","",""],
+["fingger","fínguer","dedo","",""],
+["järta","yérta","corazón","",""],
+["bien","bíen","pierna/hueso","",""],
+["tungga","túnga","lengua (de la boca)/lengua","",""],
+["tann","tan","diente","",""]],
+"f":[
+["dug","dug","puedes/puedo","",""],
+["brågå","brógo","mover","",""],
+["finggrum","fíngrum","los dedos","",""]],
+"p":[
+["Dug du it brågå finggrum?","dug du it brógo fíngrum?","¿No puedes mover los dedos?",[]]],
+"g":["Un caso de verdad","finggrum es «los dedos» en dativo. El elfdaliano todavía declina, como el latín o el alemán: hay verbos, como brågå, mover, que piden dativo. En sueco los casos desaparecieron hace siglos.",[0]]},
+
+{"n":"Preguntas",
+"w":[
+["wen","wen","qué","",""],
+["ukin","úkin","quién","",""],
+["ną̊r","noⁿr","cuándo","",""],
+["wiso","wíso","por qué","",""],
+["noð","nod","algo","",""],
+["noger","nóguer","alguien","",""]],
+"f":[
+["djär","dyer","haces/hago","",""],
+["djärå","dyéro","hacer","",""],
+["witið","wítid","sabéis","",""],
+["irið","írid","estáis/sois","",""],
+["kåytið","kóitid","corréis","",""]],
+"p":[
+["Wen djär du?","wen dyer du?","¿Qué haces tú?",[]],
+["Ukin war eð?","úkin war ed?","¿Quién era?",[]],
+["Wen ulum wįð djärå?","wen úlum wiⁿd dyéro?","¿Qué vamos a hacer nosotros?",[]],
+["Witið war irið?","wítid war írid?","¿Sabéis dónde estáis?",[]],
+["Wiso kåytið?","wíso kóitid?","¿Por qué corréis?",[]]],
+"g":["Preguntas con w","Donde el inglés tiene what, where y why, el elfdaliano tiene wen, war y wiso, con el mismo sonido. En el sueco de hoy empiezan todas por v.",[0,1,2,3,4]]},
+
+{"n":"Comer y correr",
+"w":[
+["jätå","yéto","comer","",""],
+["drikka","dríka","beber","",""],
+["såvå","sóvo","dormir","",""],
+["kåyta","kóita","correr","",""],
+["go","go","andar/ir/van","",""],
+["standa","stánda","estar de pie","",""]],
+"f":[
+["krippär","kríper","los niños","",""],
+["skaulam","skáulam","la escuela","",""],
+["sovið","sóvid","dormido","",""],
+["guott","gúot","bien/bueno","",""]],
+"p":[
+["Krippär go i skaulam.","kríper go i skáulam.","Los niños van a la escuela.",[]],
+["Ar du sovið guott?","ar du sóvid gúot?","¿Has dormido bien?",[]]],
+"g":["Vocales que se contagian","Muchos verbos acaban en -å porque la vocal del final se parece a la de la raíz: såvå, kumå, glåmå. En nórdico antiguo eran sofa y koma. A este contagio los lingüistas lo llaman armonía vocálica.",[0,1]]},
+
+{"n":"Ver y saber",
+"w":[
+["sją̊","syoⁿ","ver","",""],
+["saia","sáia","decir","",""],
+["spyra","spǘra","preguntar","",""],
+["witå","wíto","saber","",""],
+["kunna","kúna","poder/saber hacer","",""],
+["wila","wíla","querer","",""]],
+"f":[
+["bigrip","bigríp","entiendo","",""],
+["ser","ser","dices/digo","",""],
+["spyr","spür","preguntar (corto)/preguntar","",""],
+["willd","wild","quería/quisiera","",""],
+["min","min","con","",""],
+["dig","dig","te/ti","",""]],
+"p":[
+["Ig bigrip it wen du ser.","ig bigríp it wen du ser.","Yo no entiendo qué dices.",[]],
+["Eð ir it guott witå.","ed ir it gúot wíto.","No es bueno de saber.",[]],
+["Ulum spyr ið.","úlum spür id.","Vamos a preguntaros.",[]],
+["Ig willd glåmå min dig.","ig wild glómo min dig.","Quisiera hablar contigo.",[]]],
+"g":["Difícil de saber","«No es bueno de saber» quiere decir «vete a saber». Cuando a un verbo le sigue otra palabra, suele perder la vocal final: spyra, preguntar, se queda en spyr.",[0,1,2,3]]},
+
+{"n":"Leer y cantar",
+"w":[
+["leså","léso","leer","",""],
+["skrieva","skríeva","escribir","",""],
+["kweðå","kwédo","cantar","",""],
+["spilå","spílo","tocar/jugar","",""],
+["dansa","dánsa","bailar","",""],
+["mą̊la","móⁿla","pintar","",""]],
+"f":[
+["spilåkalln","spílokaln","el músico","",""]],
+"p":[
+["Spilåkalln war duktin spilå.","spílokaln war dúktin spílo.","El músico era hábil tocando.",[]]],
+"g":["El violín y la viola de teclas","Dalarna es tierra de violinistas, y cada pueblo tiene sus melodías. En Mora, valle abajo, guardan una vieja viola de teclas que lleva escrito el año 1526.",[0]]},
+
+{"n":"Dar y coger",
+"w":[
+["djävå","dyévo","dar","",""],
+["tågå","tógo","coger","",""],
+["tjyöpa","chǘöpa","comprar","",""],
+["sela","séla","vender","",""],
+["jåpa","yópa","ayudar","",""],
+["finna","fína","encontrar","",""]],
+"f":[
+["jåp","yop","ayudar (corto)/ayudar","",""],
+["mig","mig","me/mí","",""],
+["tjyöpt","chǘöpt","compré","",""],
+["upi","upí","arriba en","",""]],
+"p":[
+["Wiso will du jåp mig?","wíso wil du yop mig?","¿Por qué quieres ayudarme?",[]],
+["Ig tjyöpt eð upi bymm wikų so war.","ig chǘöpt ed upí büm wíkuⁿ so war.","Lo compré arriba en el pueblo la semana pasada.",[]]],
+"g":["La semana que fue","«La semana pasada» es wikų so war, «la semana que fue», y «la que viene», wikų so kumb. so sirve para casi todo: «así», «que», «entonces» y «tan».",[0,1]]},
+
+{"n":"Recordar y olvidar",
+"w":[
+["livå","lívo","vivir","",""],
+["taintja","táincha","pensar","",""],
+["minnas","mínas","recordar","",""],
+["glemma","gléma","olvidar","",""],
+["luvå","lúvo","prometer","",""],
+["truo","trúo","creer","",""]],
+"f":[
+["summt","sumt","algo (una parte)/una parte","",""],
+["glemmt","glemt","olvidado","",""],
+["tä","te","para/a","",""],
+["sakken","sáken","echar de menos","",""]],
+"p":[
+["Eð ir guott livå.","ed ir gúot lívo.","Es bueno vivir.",[]],
+["Summt ar ig glemmt.","sumt ar ig glemt.","Una parte la he olvidado.",[]],
+["Ig kumb tä sakken dig uvendes.","ig kumb te sáken dig úvendes.","Te voy a echar muchísimo de menos.",[]]],
+"g":["Vengo a echarte de menos","El futuro se hace con kumb tä, «vengo a». Con la misma facilidad se cambia el orden: summt ar ig, «una parte he yo». El verbo va siempre en segundo lugar.",[0,1,2]]},
+
+{"n":"La cabaña de verano",
+"w":[
+["buð","bud","cabaña de pastos","",""],
+["krytyr","krǘtür","animal/ganado","",""],
+["kåv","kov","ternero","",""],
+["gęta","guéⁿta","pastorear","",""],
+["gras","gras","hierba","",""],
+["fją̊s","fyoⁿs","establo","",""]],
+"f":[
+["warum","wárum","estábamos","",""],
+["buðum","búdum","los pastos","",""],
+["för","för","antes","",""]],
+"p":[
+["Warum i buðum wenn såmår.","wárum i búdum wen sómor.","Estábamos en los pastos cada verano.",[]],
+["So war eð i buðum för.","so war ed i búdum för.","Así era antes en los pastos.",[]]],
+"g":["Las mujeres del monte","En verano las mujeres y las chicas subían con las vacas y las cabras a las cabañas del monte, y allí hacían queso y mantequilla. Llamaban a los animales con el kulning, un canto agudísimo que se oye a kilómetros.",[0,1]]},
+
+{"n":"El pueblo",
+"w":[
+["by","bü","pueblo","",""],
+["tjyörtja","chǘörcha","iglesia","",""],
+["skaule","skáule","escuela","",""],
+["gard","gard","granja/patio","",""],
+["weg","weg","camino","",""],
+["prest","prest","cura","",""]],
+"f":[
+["Övdalim","ö́vdalim","Älvdalen","",""],
+["we’n","wen","el camino","",""],
+["gor","gor","anda/va","",""],
+["dar","dar","ahí/cuando","",""],
+["gambel","gámbel","viejo (delante)/viejo","",""]],
+"p":[
+["Irum i Övdalim.","írum i ö́vdalim.","Estamos en Älvdalen.",[]],
+["Og we’n gor dar, gambel-gambel-we’n.","og wen gor dar, gámbel-gámbel-wen.","Y el camino va por ahí, el viejo, viejo camino.",[]]],
+"g":["Viejo, viejo camino","Para decir «viejísimo» repiten la palabra: gambel-gambel. Y como el adjetivo se puede pegar al nombre, salen palabras larguísimas: gambel-gambel-we’n, «el viejo-viejo-camino».",[0,1]]},
+
+{"n":"El fuego",
+"w":[
+["jäld","yeld","fuego","",""],
+["wið","wid","leña/con","",""],
+["knaiv","knaiv","cuchillo","",""],
+["tjyök","chǘök","cocina","",""],
+["ketil","kétil","caldero","",""],
+["räk","rek","humo","",""]],
+"f":[
+["yvyr","ǘvür","sobre/encima de","",""],
+["jäldem","yéldem","el fuego (dativo)/el fuego","",""],
+["aindjer","áindyer","cuelga","",""],
+["al","al","voy a/vas a","",""],
+["lat","lat","dejar","",""],
+["slukken","hlúken","apagarse","",""],
+["jäldn","yeldn","el fuego","",""]],
+"p":[
+["Yvyr jäldem aindjer eð ien ketil.","ǘvür yéldem áindyer ed íen kétil.","Sobre el fuego cuelga un caldero.",[]],
+["Ig al lat slukken jäldn.","ig al lat hlúken yeldn.","Voy a dejar apagarse el fuego.",[]]],
+"g":["El mismo fuego dos veces","jäldem y jäldn son «el fuego»: el primero es dativo, porque el caldero está quieto encima, y el segundo, acusativo. Los finales dicen quién hace qué, así que las palabras pueden cambiar de sitio.",[0,1]]},
+
+{"n":"Abetos y bayas",
+"w":[
+["grån","gron","abeto","",""],
+["toll","tol","pino","",""],
+["byörk","bǘörk","abedul","",""],
+["ber","ber","baya","",""],
+["mugg","mug","mosquito","",""],
+["onungg","ónung","miel","",""]],
+"f":[
+["nordą̊","nórdoⁿ","al norte","",""],
+["til","til","hacia/allá","",""],
+["kwer","kwer","quedan/queda","",""],
+["berę","béreⁿ","bayas","",""],
+["blås","blos","sopla","",""],
+["slipp","hlip","se libra de","",""],
+["muggum","múgum","mosquitos","",""],
+["flugum","flúgum","moscas","",""]],
+"p":[
+["Nordą̊ til ir eð kwer berę.","nórdoⁿ til ir ed kwer béreⁿ.","Allá al norte quedan bayas.",[]],
+["Dar eð blås slipp an muggum og flugum.","dar ed blos hlip an múgum og flúgum.","Cuando sopla, uno se libra de mosquitos y moscas.",[]]],
+"g":["Bayas para todos","En Suecia cualquiera puede coger bayas y setas en el bosque, aunque la tierra tenga dueño. El precio son los mosquitos. Al «uno» que se libra de ellos lo llaman an, igual que a él.",[0,1]]},
+
+{"n":"La ropa",
+"w":[
+["tråya","tróia","jersey","",""],
+["skuo","skúo","zapato","",""],
+["sukka","súka","calcetín","",""],
+["bruok","brúok","pantalón","",""],
+["tjuosle","chúohle","falda","",""],
+["uott","úot","guante","",""]],
+"f":[
+["tråyą","tróiaⁿ","el jersey","",""],
+["full","ful","lleno","",""],
+["åre","óre","pelo","",""],
+["luv","luv","permiso","",""],
+["tag","tag","quitar/coger (corto)","",""],
+["åv","ov","de","",""],
+["tråyų","tróiuⁿ","el jersey (acusativo)/el jersey","",""]],
+"p":[
+["Tråyą war full i åre.","tróiaⁿ war ful i óre.","El jersey estaba lleno de pelo.",[]],
+["Ig fą̊r luv tag åv mig tråyų.","ig foⁿr luv tag ov mig tróiuⁿ.","Tengo que quitarme el jersey.",[]]],
+"g":["Tener permiso es deber","fą̊ luv, «recibir permiso», quiere decir «tener que». Y tråyą es el jersey cuando hace algo, y tråyų cuando se lo hacen: solo cambia la vocal nasal del final.",[0,1]]},
+
+{"n":"Cómo estás",
+"w":[
+["glad","glad","contento","",""],
+["redd","red","asustado","",""],
+["trä’tt","tret","cansado","",""],
+["unggrun","úngrun","hambriento","",""],
+["jälåk","yélok","enfadado","",""],
+["frek","frek","amable","",""]],
+"f":[
+["rakkan","rákan","al perro/el perro","",""],
+["irå","íro","están/son","",""],
+["latir","látir","vagos","",""],
+["dauvur","dáuvur","las palomas","",""],
+["unggruger","úngruguer","hambrientas","",""]],
+"p":[
+["Ą̊ ir it redd rakkan.","oⁿ ir it red rákan.","Ella no le tiene miedo al perro.",[]],
+["Dier irå so latir!","díer íro so látir!","¡Ellos son tan vagos!",[]],
+["Dauvur irå jär og irå unggruger.","dáuvur íro yer og íro úngruguer.","Las palomas están aquí y están hambrientas.",[]]],
+"g":["frek engaña","frek es amable en elfdaliano, y en sueco, fräck es descarado. Con otras palabras pasa lo mismo, y los suecos se confunden. unggrun, hambriento, es pariente del inglés hungry, sin la h.",[0,1,2]]},
+
+{"n":"Ayer y hoy",
+"w":[
+["igår","igór","ayer","",""],
+["wiku","wíku","semana","",""],
+["år","or","año/pelo","",""],
+["taime","táime","hora","",""],
+["månað","mónad","mes","",""],
+["straks","straks","enseguida","",""]],
+"f":[
+["au","au","oh","",""],
+["tiðę","tídeⁿ","el tiempo","",""],
+["baðeðum","bádedum","nos bañamos","",""],
+["niði","nídi","abajo en","",""],
+["tiennam","tíenam","el estanque","",""]],
+"p":[
+["Au, ur tiðę far!","au, ur tídeⁿ far!","¡Oh, cómo se va el tiempo!",[]],
+["Baðeðum niði tiennam igår.","bádedum nídi tíenam igór.","Ayer nos bañamos abajo en el estanque.",[]]],
+"g":["El tiempo viaja","«¡Cómo viaja el tiempo!»: far es también «va» o «viaja». La u de au suena clara, y es la misma de aus, casa. El sueco dice hus: aquí las vocales largas se partieron en dos.",[0,1]]},
+
+{"n":"Siempre y nunca",
+"w":[
+["olltiett","óltiet","siempre","",""],
+["older","ólder","nunca","",""],
+["kringgt","kringt","a menudo","",""],
+["snąrt","snaⁿrt","pronto","",""],
+["iessn","íesn","una vez","",""],
+["mitjið","míchid","mucho","",""]],
+"f":[
+["int","int","no (más firme)/no","",""],
+["gart","gart","hecho","",""],
+["åtą̊","ótoⁿ","salvo","",""]],
+"p":[
+["Eð ar ig int gart åtą̊ iessn.","ed ar ig int gart ótoⁿ íesn.","Eso no lo he hecho salvo una vez.",[]],
+["Eð war mitjið djärå.","ed war míchid dyéro.","Había mucho que hacer.",[]]],
+"g":["Dos maneras de negar","it es el no normal, y int, uno más fuerte. A veces niegan dos veces en la misma frase: itjä ig itjä, «no yo no», que es «yo no, desde luego».",[0,1]]},
+
+{"n":"Dentro y fuera",
+"w":[
+["upp","up","arriba","",""],
+["niðą̊","nídoⁿ","abajo","",""],
+["inne","íne","dentro","",""],
+["aute","áute","afuera","",""],
+["yöger","ǘöguer","derecha","",""],
+["wįster","wíⁿster","izquierda","",""]],
+"f":[
+["fårå","fóro","van/ir/viajar","",""],
+["en","en","una vez (a veces)/a veces","",""],
+["að","ad","a","",""]],
+"p":[
+["Dier fårå en að yöger, en að wįster.","díer fóro en ad ǘöguer, en ad wíⁿster.","Van a veces a la derecha, a veces a la izquierda.",[]]],
+"g":["Norte arriba, sur abajo","En el valle todo se dice según el río y los puntos cardinales. Para «en casa del vecino» hay una palabra si vive al norte y otra si vive al sur, y no basta con decir «al lado».",[0]]},
+
+{"n":"De viaje",
+"w":[
+["bil","bil","coche","",""],
+["båt","bot","barco","",""],
+["sykkel","sǘkel","bicicleta","",""],
+["tug","tug","tren","",""],
+["fera","féra","ferri","",""],
+["rįesa","ríeⁿsa","viaje/viajar","",""]],
+"f":[
+["rįesun","ríeⁿsun","el viaje","",""],
+["sta’dd","stad","en marcha/puesto","",""],
+["wär","wer","estaría/sería","",""],
+["nyögd","nǘögd","satisfecho","",""],
+["edd","ed","hubiera/tuviera","",""],
+["funneð","fúned","encontrado","",""],
+["att","at","de vuelta","",""],
+["sykkeln","sǘkeln","la bicicleta","",""]],
+"p":[
+["An ir ą̊ rįesun sta’dd.","an ir oⁿ ríeⁿsun stad.","Él está de viaje.",[]],
+["Ig wär nyögd um ig edd funneð att sykkeln.","ig wer nǘögd um ig ed fúned at sǘkeln.","Yo estaría satisfecho si hubiera encontrado la bicicleta.",[]]],
+"g":["La carrera de esquí","Cada marzo miles de esquiadores bajan hasta Mora, el pueblo grande que hay al sur de Älvdalen. Son noventa kilómetros: la Vasaloppet, en recuerdo de la huida del rey Gustavo Vasa.",[0,1]]},
+
+{"n":"Canciones e historias",
+"w":[
+["saungg","saung","canción","",""],
+["wais","wais","balada","",""],
+["musik","musík","música","",""],
+["sågå","sógo","cuento","",""],
+["istorr","istór","historia","",""],
+["kumia","kumía","anécdota","",""]],
+"f":[
+["eller","éler","distinta/otra","",""],
+["junggfru","yúngfru","doncella","",""]],
+"p":[
+["Eð ir įe eller istorr.","ed ir íeⁿ éler istór.","Esa es otra historia.",[]],
+["Eð war įe wais um ien junggfru.","ed war íeⁿ wais um íen yúngfru.","Era una balada sobre una doncella.",[]]],
+"g":["De runas a libros","Los elfdalianos tallaron runas en cuencos, sillas y paredes hasta principios del siglo XX. La última conocida es de 1909 y mezcla ya runas y letras: la talló una pastora, Hulda, para decir que ese año había guardado allí el ganado.",[0,1]]},
+
+{"n":"El gato trol",
+"w":[
+["trull","trul","trol","",""],
+["bari","bári","gato trol","",""],
+["prinsessa","prinsésa","princesa","",""],
+["kunungg","kúnung","rey","",""],
+["gull","gul","oro","",""],
+["skaði","skádi","daño","",""]],
+"f":[
+["apt","apt","tenido","",""],
+["inggan","íngan","ninguno/ningún","",""],
+["bårå","bóro","gato trol (acusativo)/gato trol","",""],
+["itjä","íche","no (al final)/desde luego que no","",""]],
+"p":[
+["Amm older it apt inggan bårå, wįð itjä.","am ólder it apt íngan bóro, wiⁿd íche.","Nunca hemos tenido ningún gato trol, nosotros no.",[]]],
+"g":["Quien no lo tiene, lo niega","El bari era un ser mágico, medio gato, que una bruja mandaba a chupar la leche de las vacas de los vecinos. Tener uno era de mala gente. La frase niega cuatro veces: older, it, inggan e itjä.",[0]]},
+
+{"n":"Las fiestas",
+"w":[
+["juol","yúol","Navidad","",""],
+["påskär","pósker","Pascua","",""],
+["missåmår","mísomor","noche de San Juan","",""],
+["djäst","dyest","invitado","",""],
+["bastu","bástu","sauna","",""],
+["brendwin","bréndwin","aguardiente","",""]],
+"f":[
+["juni","yúni","junio","",""],
+["taimstyöð","táimstüöd","puntual","",""],
+["wari","wári","sé (tú)/sé","",""],
+["sę","seⁿ","pues/entonces","",""]],
+"p":[
+["Eð war i juni.","ed war i yúni.","Era en junio.",[]],
+["Wari taimstyöð sę!","wári táimstüöd seⁿ!","¡Sé puntual!",[]]],
+"g":["El palo de San Juan","En missåmår, cuando casi no se hace de noche, los pueblos de Dalarna levantan un palo cubierto de flores y bailan alrededor. Dos semanas antes empezaba la temporada en los pastos.",[0,1]]},
+
+{"n":"Los libros",
+"w":[
+["buok","búok","libro","",""],
+["papir","papír","papel","",""],
+["uordbuok","úordbuok","diccionario","",""],
+["lesubuok","lésubuok","libro de lectura","",""],
+["saiða","sáida","página","",""],
+["runa","rúna","runa","",""]],
+"f":[
+["add","ad","tenía/traje","",""],
+["roðbuotję","ródbuocheⁿ","el libro rojo","",""]],
+"p":[
+["Ig add roðbuotję min mig.","ig ad ródbuocheⁿ min mig.","Yo traía el libro rojo conmigo.",[]]],
+"g":["El principito en elfdaliano","Desde 2005 hay una ortografía común, y con ella se han traducido «El principito», «Alicia en el país de las maravillas» y el Evangelio de Mateo. El rojo se pega al libro: roðbuotję, «el rojolibro».",[0]]},
+
+{"n":"Los oficios",
+"w":[
+["dukter","dúkter","médico","",""],
+["smið","smid","herrero","",""],
+["fistjer","físcher","pescador","",""],
+["bager","báguer","panadero","",""],
+["kokk","kok","cocinero","",""],
+["spilåkall","spílokal","músico","",""]],
+"f":[
+["fistja","físcha","pescar","",""]],
+"p":[
+["Ig al aut og fistja.","ig al aut og físcha.","Voy a salir a pescar.",[]]],
+"g":["Hombre del violín","kall es hombre, y con él se hacen oficios: spilåkall, el «hombre de tocar», es el músico. «Voy a salir a pescar» es «voy fuera y pescar»: el «y» va en lugar de «a».",[0]]},
+
+{"n":"Hasta la vista",
+"w":[
+["welkumin","wélkumin","bienvenido","",""],
+["råkums","rókums","hasta la vista","",""],
+["gukweld","gukwéld","buenas tardes","",""],
+["gumårån","gumóron","buenos días (por la mañana)/muy buenos días","",""],
+["atter","áter","de nuevo/otra vez","",""],
+["tokka","tóka","dar las gracias","",""]],
+"f":[
+["liuottrivlit","líuotrivlit","muy agradable","",""],
+["sją̊ums","syóⁿums","nos vemos","",""]],
+"p":[
+["Welkumin atter!","wélkumin áter!","¡Bienvenido otra vez!",[]],
+["Eð war liuottrivlit glåmå min dig. Sją̊ums sę!","ed war líuotrivlit glómo min dig. syóⁿums seⁿ!","Fue muy agradable hablar contigo. ¡Pues nos vemos!",[]]],
+"g":["Feamente agradable","liuot es feo, pero delante de otra palabra significa «muy»: liuottrivlit es «feamente agradable», muy agradable. Y sją̊ums es «nos vemos», igual que en español. Stå ą̊ dig, «mantente en pie», también vale para despedirse.",[0,1]]}]}

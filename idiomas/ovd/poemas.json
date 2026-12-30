@@ -1,0 +1,53 @@
+{"titulo":"Relatos de Älvdalen",
+"texto":"Tres relatos que contaron vecinos de Älvdalen hace unos cien años y que otros copiaron tal como sonaban. Toca una línea para ver la traducción y las palabras. Las palabras de los textos no salen en las lecciones.",
+
+"poemas":[
+{"a":"Timber-Karina, de Ą̊sär",
+"n":"Los niños de la roca",
+"d":"recogido por Lars Levander, 1916",
+"c":"La gente creía que en el bosque y en las rocas vivían seres parecidos a nosotros.",
+"v":[
+["Iessn i westfluo’nn so ulld Timber-Ann og faðer ennes aut og tag att ien båt autwið Guonndyndjskerę.","íesn i wéstfluon so uld tímber-an og fáder énes aut og tag at íen bot áutwid gúondündyskereⁿ.","Una vez, en el remanso del oeste, Ann y su padre salieron a recoger una barca junto a la roca de Guonndyndj.",[["Iessn","íesn","una vez"],["faðer ennes","fáder énes","su padre"],["ien båt","íen bot","una barca"]]],
+["Og sę, mę dier djingg autmin övin, so fingg dier sją̊ tųo nakukripp, so add gaið ą̊ brieð.","og seⁿ, meⁿ díer dying áutmin ö́vin, so fing díer syoⁿ túoⁿ nákukrip, so ad gaid oⁿ bríed.","Y entonces, mientras iban por la orilla del río, vieron a dos niños desnudos que caminaban uno al lado del otro.",[["övin","ö́vin","el río"],["tųo","túoⁿ","dos"],["nakukripp","nákukrip","niños desnudos"],["ą̊ brieð","oⁿ bríed","uno al lado del otro"]]],
+["Og, du sir, at eð war tiðut um wårę, so indjin edd að bellt bað dar.","og, du sir, at ed war tídut um wóreⁿ, so índyin ed ad belt bad dar.","Y ya ves, era muy al principio de la primavera, así que nadie habría podido bañarse allí.",[["du sir","du sir","ya ves"],["wårę","wóreⁿ","la primavera"],["indjin","índyin","nadie"],["bað","bad","bañarse"]]],
+["Og sę yöpt Ann so að diem: ”Guonkripper, guonkripper.”","og seⁿ ǘöpt an so ad díem: \"gúonkriper, gúonkriper.\"","Y entonces Ann les gritó: «¡Niños de Guonna, niños de Guonna!».",[["yöpt","ǘöpt","gritó"],["að diem","ad díem","a ellos"]]],
+["Og kum ijug at dier-dar krippär ermdes etter Ann og yöpt boð dier og: ”Guonkripper, guonkripper.”","og kum íyug at díer-dar kríper érmdes éter an og ǘöpt bod díer og: \"gúonkriper, gúonkriper.\"","¡Y figúrate! Aquellos niños imitaron a Ann y gritaron también los dos: «¡Niños de Guonna, niños de Guonna!».",[["kum ijug","kum íyug","figúrate"],["ermdes etter","érmdes éter","imitaron a"],["boð","bod","los dos"]]],
+["Og sę fuor dier rett in i skereð.","og seⁿ fúor díer ret in i skéred.","Y después se metieron derechos en la roca.",[["fuor","fúor","fueron"],["rett in","ret in","derechos adentro"],["skereð","skéred","la roca"]]]],
+"q":[
+["¿A quién vieron Ann y su padre?","A dos niños desnudos","A un oso","A dos pastoras"],
+["¿Qué hicieron los niños cuando Ann gritó?","La imitaron","Lloraron","Se bañaron"],
+["¿Adónde se fueron?","Dentro de la roca","A la barca","Al pueblo"]]},
+
+{"a":"Vikar-Margit, de Klitten, nacida en 1852",
+"n":"La subida a los pastos",
+"d":"recogido en 1936-1937",
+"c":"Cómo se preparaba el día grande del verano: llevar el ganado a las cabañas de lejos.",
+"v":[
+["Ovelę, twå wikur firi missåmårn, brukeðum wįð far að iembuðum min krytyrę.","óveleⁿ, two wíkur fíri mísomorn, brúkedum wiⁿd far ad íembudum min krǘtüreⁿ.","A principios del verano, dos semanas antes de San Juan, solíamos ir con los animales a los pastos de cerca.",[["twå wikur","two wíkur","dos semanas"],["firi","fíri","antes de"],["missåmårn","mísomorn","San Juan"],["krytyrę","krǘtüreⁿ","los animales"]]],
+["Oller so ulld war i summu bulag fuor summu gaungg.","óler so uld war i súmu búlag fúor súmu gaung.","Todos los que iban a estar en el mismo grupo salían a la vez.",[["Oller","óler","todos"],["summu gaungg","súmu gaung","a la vez"]]],
+["I iembuðum warum wįð tast að bufyörsdaem, so war tiund juli.","i íembudum wárum wiⁿd tast ad búfüörsdaem, so war tíund yúli.","En los pastos de cerca estábamos hasta el día de la subida, que era el diez de julio.",[["tast","tast","hasta"],["tiund juli","tíund yúli","diez de julio"]]],
+["Da’n firi bufyösda’n war eð iet liv i iembuðum kanenda.","dan fíri búfüösdan war ed íet liv i íembudum kánenda.","El día antes de la subida había un jaleo tremendo en los pastos.",[["Da’n firi","dan fíri","el día antes de"],["iet liv","íet liv","un jaleo"]]],
+["Dier ulld djär upp mjotję, tjinn og yst og kuok myssmyöreð.","díer uld dyer up myócheⁿ, chin og üst og kúok mǘsmüöred.","Había que gastar la leche: batir la mantequilla, cuajar el queso y cocer el queso de suero.",[["mjotję","myócheⁿ","la leche"],["tjinn","chin","batir la mantequilla"],["yst","üst","cuajar el queso"],["kuok","kúok","cocer"]]],
+["Dier ulld disk byttur og skålär og duon til.","díer uld disk bǘtur og skóler og dúon til.","Había que fregar los cubos y los cuencos, y ordenar.",[["disk","disk","fregar"],["byttur","bǘtur","los cubos"],["skålär","skóler","los cuencos"]]],
+["Tjynär ulld dier av in an da’n og still og wattn.","chǘner uld díer av in an dan og stil og watn.","Ese día dejaban las vacas dentro, y les daban de comer y de beber.",[["Tjynär","chǘner","las vacas"],["an da’n","an dan","ese día"],["wattn","watn","dar agua"]]]],
+"q":[
+["¿Qué día era la subida?","El diez de julio","El uno de mayo","El día de San Juan"],
+["¿Qué hacían con la leche?","Mantequilla y queso","La tiraban","La vendían en Mora"],
+["¿Dónde pasaban las vacas el día antes?","Dentro","En el bosque","En el río"]]},
+
+{"a":"Per Berg, de Ą̊sär",
+"n":"El curandero",
+"d":"recogido por Lars Levander, 1916",
+"c":"Un curandero, un bulto en la garganta y una noche con ruidos muy raros.",
+"v":[
+["An-dar Digerą̊s-Ierk, eð war sakt ienn so war duktig buot fuotję.","an-dar dígueroⁿs-íerk, ed war sakt íen so war dúktig búot fúocheⁿ.","Aquel Ierk de Digerą̊s sí que era bueno curando a la gente.",[["sakt","sakt","desde luego"],["duktig","dúktig","bueno, hábil"],["buot","búot","curar"],["fuotję","fúocheⁿ","a la gente"]]],
+["Launggt attri tiðn so minnes ig at eð war ien Dysbjärskall, so ietteð Krok-Pär, so add faið ien liuotsturan knaul attrą̊ åsem.","laungt átri tidn so mínes ig at ed war íen dǘsbyerskal, so íeted krok-per, so ad faid íen líuotsturan knaul átroⁿ ósem.","Recuerdo que hace mucho hubo un hombre de Dysbjärr, llamado Krok-Pär, al que le había salido un bulto enorme en la garganta.",[["minnes ig","mínes ig","recuerdo"],["ietteð","íeted","se llamaba"],["liuotsturan","líuotsturan","enorme"],["knaul","knaul","bulto"]]],
+["Og sę stjikkeð dier etter Digerą̊s-Ierk, og ses-n add faið drikk brendwined mjäst-n willde, so luväð an at-n ulld buot Pär.","og seⁿ schíked díer éter dígueroⁿs-íerk, og ses-n ad faid drik bréndwined myest-n wílde, so lúved an at-n uld búot per.","Y entonces mandaron a buscar a Ierk, y cuando le dejaron beber todo el aguardiente que quiso, prometió que curaría a Pär.",[["drikk","drik","beber"],["brendwined","bréndwined","el aguardiente"],["luväð","lúved","prometió"]]],
+["Og sę um ną̊tę so låg dier aut i stollę, an og Pär, og kelindję låg iesum i stugun.","og seⁿ um nóⁿteⁿ so log díer aut i stóleⁿ, an og per, og kélindyeⁿ log íesum i stúgun.","Y por la noche se acostaron en el establo él y Pär, y la mujer se acostó sola en la casa.",[["um ną̊tę","um nóⁿteⁿ","por la noche"],["låg","log","se acostaron"],["kelindję","kélindyeⁿ","la mujer"],["iesum","íesum","sola"]]],
+["Og ą̊ ärd ur eð war, slais rakkär edd skellt og fuotjeð edd rivis aut i stollę.","og oⁿ erd ur ed war, hlais ráker ed skelt og fúoched ed rívis aut i stóleⁿ.","Y ella oyó como si hubiera perros ladrando y gente peleándose en el establo.",[["ärd","erd","oyó"],["rakkär","ráker","perros"],["skellt","skelt","ladrado"]]],
+["Og sę um morgųn so add knauln feð brott.","og seⁿ um mórguⁿn so ad knauln fed brot.","Y por la mañana el bulto había desaparecido.",[["um morgųn","um mórguⁿn","por la mañana"],["knauln","knauln","el bulto"],["brott","brot","fuera"]]],
+["Og Pär saggd at-n add bar kennt slais nogär edd að tjisslað an attrą̊ åsem.","og per sagd at-n ad bar kent hlais nóguer ed ad chíhlad an átroⁿ ósem.","Y Pär dijo que solo había notado como si alguien le hiciera cosquillas en la garganta.",[["saggd","sagd","dijo"],["bar kennt","bar kent","solo notado"],["nogär","nóguer","alguien"],["tjisslað","chíhlad","hecho cosquillas"]]]],
+"q":[
+["¿Qué pidió el curandero antes de prometer nada?","Aguardiente","Dinero","Una vaca"],
+["¿Qué oyó la mujer?","Perros y pelea","Música","Truenos"],
+["¿Qué notó Pär?","Cosquillas","Mucho dolor","Frío"]]}]}

@@ -1,0 +1,908 @@
+{"niveles":[
+["The valley","Greetings, family, the house, food, animals, colours and the sky."],
+["The summer cabin","The cold, the days, the body, questions, verbs, the summer pastures and the village."],
+["Runes and tales","Fire, the forest, clothes, time, travel, stories and trades."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello","khay"],
+["good day","goo-DAHG"],
+["good night","goo-NAHT"],
+["thank you","tok"],
+["for","fer"],
+["coffee","KAH-fee"]],
+"f":[
+["many (dear)/many","cher"]],
+"p":[
+["Many thanks for the coffee!","cher tok fer KAH-fee!"]],
+"g":["A language in one valley","Elfdalian, övdalsk, is spoken in the valley of Älvdalen, in central Sweden. It comes from Old Norse, like Swedish, but it was cut off among forests, and a Swede from Stockholm can hardly understand it. “Many thanks” is, word for word, “dear thanks for”."]},
+
+{"n":"I and you",
+"w":[
+["I","eeg"],
+["you","doo"],
+["he/one","ahn"],
+["she/on","ohⁿ","also “in” or “on”"],
+["yes","yah"],
+["no","ny"]],
+"f":[
+["am/are/is/there is","eer"],
+["here","yer"],
+["skilled","DOOK-teen"]],
+"p":[
+["I am here.","eeg eer yer."],
+["Here I am.","yer eer eeg."],
+["You are skilled.","doo eer DOOK-teen."]],
+"g":["The tail under the letters","The little tail of ą, ę, į, ų, y̨ and ą̊ says that the vowel also comes out through the nose, as in French. Old Norse already had these nasal vowels, and nearly all its descendants have lost them."]},
+
+{"n":"We",
+"w":[
+["we","weeⁿd"],
+["you (plural)/you","eed"],
+["they","DEE-er"],
+["it/that","ed"],
+["at home","EE-eh-mah"],
+["now","nooⁿ"]],
+"f":[
+["we are/are","EE-room"],
+["very/enormously","OO-ven-des"]],
+"p":[
+["Now we are at home.","nooⁿ EE-room EE-eh-mah."],
+["It is me.","ed eer eeg."],
+["You are very skilled.","doo eer OO-ven-des DOOK-teen."]],
+"g":["The verb says it","With irum, “we are”, there is no need to say wįð: the ending -um already means we, and -ið, you all. Swedish lost these endings and uses the same form for everybody. For “it is me” they say “it is I”."]},
+
+{"n":"The family",
+"w":[
+["father","FAH-der"],
+["mother","MOO-nah"],
+["brother","BROO-oh-der"],
+["sister","SÜS-ter"],
+["girl/daughter","KOO-lah"],
+["boy/son","poyk"]],
+"f":[
+["was/be/where","wahr"],
+["shoemaker","SKOO-oh-meh-ker"],
+["mum","moon"],
+["teacher","LEH-rer"]],
+"p":[
+["My father was a shoemaker.","FAH-der wahr SKOO-oh-meh-ker."],
+["Mum was a teacher.","moon wahr LEH-rer."]],
+"g":["A girl is a daughter","For “my daughter” they say “my girl”, and for “my son”, “my boy”. kulla has become famous all over Sweden: it is the name for the women of Dalarna, the region of Älvdalen. With close relatives there is no need to say “my”."]},
+
+{"n":"Grandparents and friends",
+"w":[
+["grandmother (father's mother)/grandmother","FAH-moon"],
+["grandfather (father's father)/grandfather","FAH-fahr"],
+["mother's mother","MOO-moon"],
+["mother's father","MOO-ohⁿ-fahr"],
+["child","kreep"],
+["friend/every","wen"]],
+"f":[
+["when/while","mes"],
+["so/then/that","soh"],
+["my","men"],
+["all","ol"],
+["best","best"]],
+"p":[
+["When grandmother was a girl, grandfather was a boy.","mes FAH-moon wahr KOO-lah, soh wahr FAH-fahr poyk."],
+["He is my best friend.","ahn eer men ol best wen."]],
+"g":["Four grandparents, four names","famun is “father's mother” and mumun, “mother's mother”. The same goes for grandfathers: fafar and mųofar. That way it is always clear which side they are on, as in all of Scandinavia."]},
+
+{"n":"Speaking Elfdalian",
+"w":[
+["language","sprok"],
+["name","NAH-men"],
+["to speak Elfdalian/speak Elfdalian","DAHLS-kah"],
+["Swedish","swensk"],
+["word","OO-ord"],
+["to talk/talk","GLOH-moh"]],
+"f":[
+["Elfdalian","ÖV-dahls-kahⁿ"],
+["a (neuter)/a","EE-et"],
+["the name","NAHM-ned"],
+["my (neuter)/my","met"],
+["Emma","EH-mah"],
+["let us/we are going to","OO-loom"]],
+"p":[
+["Elfdalian is a language.","ÖV-dahls-kahⁿ eer EE-et sprok."],
+["My name is Emma.","NAHM-ned met eer EH-mah."],
+["Let us speak Elfdalian.","OO-loom DAHLS-kah."]],
+"g":["Language or dialect?","“Elfdalian is a language” is a sentence from its grammar, and also a demand: the Swedish state still treats it as a dialect. dalska is a whole verb: “to speak Elfdalian” takes a single word."]},
+
+{"n":"Big and small",
+"w":[
+["big","stoor"],
+["small","leetn"],
+["new","nü"],
+["old","GOH-mol"],
+["long/tall","lowng"],
+["short","stoot"]],
+"f":[
+["how","oor"],
+["a (masculine)/a","EE-en"],
+["Norwegian (person)/Norwegian","NOS-keh"],
+["the horse","estn"]],
+"p":[
+["How old are you?","oor GOH-mol eer doo?"],
+["He is a tall Norwegian.","ahn eer EE-en lowng NOS-keh."],
+["The horse is big.","estn eer stoor."]],
+"g":["The article goes at the end","est is horse and estn, the horse: “the” is stuck to the end of the word, as in all the Scandinavian languages."]},
+
+{"n":"From one to six",
+"w":[
+["one","EE-et"],
+["two","twoh"],
+["three","tree"],
+["four","FÜ-rah"],
+["five","fem"],
+["six","syeks"]],
+"f":[
+["the boy","POY-cheen"],
+["only","bahr"],
+["but","men"],
+["can","kahn"],
+["already","REE-ed"],
+["swim","SEE-mah"]],
+"p":[
+["The boy is only five, but he can already swim.","POY-cheen eer bahr fem, men kahn REE-ed SEE-mah."]],
+"g":["Three genders","One is ienn for the masculine, įe for the feminine and iett for the neuter. For counting aloud iett is used. Two, three and four change as well: tau is neuter “two”, and trjär, feminine “three”."]},
+
+{"n":"From seven to twelve",
+"w":[
+["seven/lake","syoo"],
+["eight","OH-tah"],
+["nine","nyoo"],
+["ten","tyoo"],
+["eleven","EH-lov"],
+["twelve","tolv"]],
+"f":[
+["we have","ahm"],
+["thirty-two","TREH-tee-twohⁿ"],
+["schoolchildren","SKOWL-kreep"],
+["in","ee"],
+["the village","büm"]],
+"p":[
+["Now we have thirty-two schoolchildren here in the village.","ahm TREH-tee-twohⁿ SKOWL-kreep yer ee büm nooⁿ."]],
+"g":["Seven lakes","sju is seven, and also lake: they sound the same and only the sentence tells them apart. In the valley there are plenty to get confused by. Double consonants, like those in åtta, are really held longer."]},
+
+{"n":"From twenty to a thousand",
+"w":[
+["twenty","TYOO-goo"],
+["thirty","TREH-tee"],
+["forty","FÜR-tee"],
+["fifty","FEM-tee"],
+["hundred","OON-drahd"],
+["thousand","toosn"]],
+"f":[
+["the week/week","WEE-kooⁿ"],
+["comes/come","koomb"],
+["have/has","ahr"],
+["turned","fült"]],
+"p":[
+["Next week I will have turned fifty.","ee WEE-kooⁿ soh koomb ahr eeg fült FEM-tee."]],
+"g":["The missing h","Hundred is undrað, and in Swedish, hundra. Elfdalian lost its h: house is aus and not hus, and horse, est and not häst. It sounds a little like Cockney, where house is “ouse”."]},
+
+{"n":"The house",
+"w":[
+["house","ows"],
+["cabin","STOO-goo"],
+["door","DÖ-rer"],
+["window/glass","glahs"],
+["table","BOO-ord"],
+["chair","STOO-ol"]],
+"f":[
+["cloth","dook"],
+["the table","BOO-or-dehⁿ"],
+["there were","fahns"],
+["two (masculine)/two","twer"],
+["chairs","STOO-oh-ler"],
+["none","EEN-gahn-dyer"],
+["took","TOO-og"]],
+"p":[
+["There is a cloth on the table.","ed eer EE-en dook ohⁿ BOO-or-dehⁿ."],
+["There were two chairs. I took none.","ed fahns twer STOO-oh-ler. EEN-gahn-dyer TOO-og eeg."]],
+"g":["The oldest wooden house","Next to the church of Älvdalen there is a log storehouse built with timber felled in the winter of 1285 to 1286. It is one of the oldest wooden buildings in Sweden, and it has runes carved on it."]},
+
+{"n":"Breakfast",
+"w":[
+["bread","bröd"],
+["water","wahtn"],
+["milk","myok"],
+["butter","SMÜ-ör"],
+["cheese","OO-ost"],
+["apple","EH-pel"]],
+"f":[
+["want","weel"],
+["to have/have","OH-voh"],
+["drunk","DROO-ched"],
+["out of/up","ür"],
+["the milk","MYOH-chehⁿ"]],
+"p":[
+["Do you want to have an apple?","weel doo OH-voh EE-et EH-pel?"],
+["Have you drunk up the milk?","ahr doo DROO-ched ür MYOH-chehⁿ?"]],
+"g":["The w of the Vikings","wattn, water, begins with the same w as in English. In Swedish they say vatten, with a v, just as in Danish and Norwegian. Elfdalian is one of the very few Nordic varieties that keep the w of Old Norse."]},
+
+{"n":"Dinner",
+"w":[
+["meat","CHÜ-öt"],
+["potato","PEH-rah"],
+["porridge","gröt"],
+["salt","solt"],
+["fish","feesk"],
+["sausage","KOO-orv"]],
+"f":[
+["eat","yet"],
+["not","eet"],
+["the meat","CHÜ-ö-ted"],
+["today","ee-DAHG"],
+["we ate","OH-toom"],
+["the porridge","grötn"]],
+"p":[
+["Do not eat the meat today!","yet eet CHÜ-ö-ted ee-DAHG!"],
+["We ate the porridge.","OH-toom grötn."]],
+"g":["tj and dj","tj sounds nearly like English ch: tjyöt starts like “chew”. dj is its voiced partner, close to English j. They often come from a k or a g before e or i: the k of rakke, dog, becomes tj in rattjin, the dog."]},
+
+{"n":"Farm animals",
+"w":[
+["dog","RAH-keh"],
+["cat","kaht"],
+["horse","est"],
+["cow","chür"],
+["goat","JEE-et"],
+["hen","Ü-ö-nah"]],
+"f":[
+["the dog","RAH-cheen"],
+["eaten","EE-eh-teed"]],
+"p":[
+["Has the dog not eaten the meat today?","ahr RAH-cheen eet EE-eh-teed CHÜ-ö-ted ee-DAHG?"]],
+"g":["The k that changes","rakke is dog; rattjin, the dog. When the article -in is added, the k softens and sounds tj. The same happens with g: warg is wolf, and the wolf, wardjin."]},
+
+{"n":"Colours",
+"w":[
+["red","rod"],
+["white","wight"],
+["black","swahrt"],
+["green","GRÜ-ön"],
+["yellow","GOO-ol"],
+["blue","bloh"]],
+"f":[
+["the sky","EE-meeln"],
+["totally","grahⁿl"]],
+"p":[
+["The sky was totally red.","EE-meeln wahr grahⁿl rod."]],
+"g":["Falun red","Red wooden houses all over Sweden are painted with a pigment from the copper mine at Falun, in the same region, Dalarna. The apostrophe in grą’ll marks an even longer syllable: long vowel and long consonant at once."]},
+
+{"n":"Bears and wolves",
+"w":[
+["bear","BÜ-ön"],
+["wolf","wahrg"],
+["fox","röv"],
+["hare","EH-ree"],
+["elk","BREEN-deh"],
+["bird","FOO-gel"]],
+"f":[
+["usually","BROO-ker"],
+["wake up","WAH-ken"],
+["April","ah-PREEL"],
+["saw","sog"],
+["the wolf","WAHR-jeen"],
+["about/in/if","oom"],
+["the winter","WEE-tern"],
+["the hare","EH-reen"],
+["colour","ferg"]],
+"p":[
+["The bear usually wakes up in April.","BÜ-ön BROO-ker WAH-ken ee ah-PREEL."],
+["I saw the wolf.","eeg sog WAHR-jeen."],
+["In the winter the hare is white in colour.","oom WEE-tern eer EH-reen wight ee ferg."]],
+"g":["The hairy one","Bears, wolves and elk live in the forests of northern Dalarna. As in half of Europe, people were wary of saying the bear's name: here they called it Loðn, “the Hairy One”."]},
+
+{"n":"The forest and the river",
+"w":[
+["forest","SKOO-og"],
+["mountain","byer"],
+["river","Ö-veh"],
+["stone","STEE-en"],
+["tree/wood","try"],
+["flower","BLYOH-mah"]],
+"f":[
+["a (feminine)/a","EE-ehⁿ"],
+["bridge","broo"]],
+"p":[
+["Here is a bridge.","yer eer EE-ehⁿ broo."]],
+"g":["The river valley","Älvdalen is called Övdaln: öve, river, and dal, valley. In the mountains around it there is porphyry, a very hard red and black stone. The sarcophagus of King Charles XIV John, in Stockholm, is made of Älvdalen porphyry."]},
+
+{"n":"The sky",
+"w":[
+["sun","SOO-ol"],
+["moon","TOON-gel"],
+["star","STEE-eh-nah"],
+["sky","EE-meel"],
+["weather","WEH-der"],
+["wind","weend"]],
+"f":[
+["the sun","SOO-oh-lehⁿ"],
+["is shining","skighn"],
+["is raining","RIGHNG-ner"]],
+"p":[
+["The sun is shining.","SOO-oh-lehⁿ skighn."],
+["It is raining.","ed RIGHNG-ner."]],
+"g":["The ð of “this”","ð is read like the th in “this”. Swedish lost it, while Icelandic and Elfdalian keep it. Here it never begins a word."]},
+
+{"n":"Cold and heat",
+"w":[
+["ice","eyes"],
+["snow","SNEE-wohⁿ"],
+["cold","kold"],
+["warm","wahrm"],
+["winter","WEE-ter"],
+["summer","SOH-mor"]],
+"f":[
+["oh","OOⁿ-ah"],
+["snows","snighr"],
+["gets/will be","werd"],
+["cold (neuter)/cold","kolt"],
+["night","noⁿt"]],
+"p":[
+["Oh, how cold you are!","OOⁿ-ah, oor kold doo eer!"],
+["It snows in winter.","ed snighr oom WEE-tern."],
+["It will be cold tonight.","ed werd kolt ee noⁿt."]],
+"g":["Thirty below zero","It snows for many months in the valley, and in winter it is not unusual to drop below minus thirty. Adjectives change with gender: he is kold, but the weather, which is neuter, gets kolt."]},
+
+{"n":"From day to night",
+"w":[
+["day","dahg"],
+["morning","MOR-goon"],
+["evening","kweld"],
+["spring","wor"],
+["autumn","ost"],
+["time","teed"]],
+"f":[
+["may/can/have to","foⁿr"],
+["the doctor","DOOK-tern"],
+["tomorrow","MOR-gooⁿ"]],
+"p":[
+["May I be here tonight?","foⁿr eeg wahr yer oom noⁿt?"],
+["The doctor comes tomorrow.","DOOK-tern koomb ee MOR-gooⁿ."]],
+"g":["Staying the night","ą̊ is an o that comes out through the nose: ną̊t, night. war means “was” and “where”, and here it is “be” in a short form: verbs lose their final vowel when another word follows."]},
+
+{"n":"The week",
+"w":[
+["Monday","MON-dahg"],
+["Tuesday","TEES-dahg"],
+["Wednesday","OO-oⁿs-dahg"],
+["Thursday","TOO-oⁿs-dahg"],
+["Friday","FRYOH-dahg"],
+["Saturday","LOV-dahg"]],
+"f":[
+["Sunday","SOON-dahg"],
+["come/to come","KOO-moh"],
+["on Saturday","LOV-dahn"]],
+"p":[
+["They come on Saturday.","DEE-er KOO-moh oom LOV-dahn."]],
+"g":["Gods and baths","Wednesday, ųosdag, belongs to Odin, and Thursday, tųosdag, to Thor, just as in English. Saturday, lovdag, is bath day: that is what the Vikings already called it."]},
+
+{"n":"The face",
+"w":[
+["head","SKOH-leh"],
+["eye","OH-gah"],
+["ear/to hear","EH-rah"],
+["nose","nev"],
+["mouth","moon"],
+["hand","NEH-vee"]],
+"f":[
+["goes/travels","fahr"],
+["through","GY-noom"],
+["ear (short form)/ear","er"],
+["and","og"],
+["out","owt"],
+["the other","OH-drahd"],
+["wash (you all)/wash","twoyd"],
+["the hands","NEH-vohⁿ"]],
+"p":[
+["It goes through one ear and out through the other.","ed fahr GY-noom EE-et er og owt GY-noom OH-drahd."],
+["Wash the hands!","twoyd NEH-vohⁿ!"]],
+"g":["In one ear","The saying is the same as in English. Look at the two similar words: nev is the nose and nevi, the hand. ä is read like the a in “cat”."]},
+
+{"n":"The body",
+"w":[
+["foot","FOO-ot"],
+["finger","FEEN-ger"],
+["heart","YER-tah"],
+["leg/bone","BEE-en"],
+["tongue","TOON-gah"],
+["tooth","tahn"]],
+"f":[
+["are able to/can","doog"],
+["move","BROH-goh"],
+["the fingers","FEENG-room"]],
+"p":[
+["Can you not move the fingers?","doog doo eet BROH-goh FEENG-room?"]],
+"g":["A real case","finggrum is “the fingers” in the dative. Elfdalian still has cases, like Latin or German: some verbs, such as brågå, to move, ask for the dative. In Swedish the cases disappeared centuries ago."]},
+
+{"n":"Questions",
+"w":[
+["what","wen"],
+["who","OO-keen"],
+["when (asking)/when","noⁿr"],
+["why","WEE-soh"],
+["something","nod"],
+["someone","NOH-ger"]],
+"f":[
+["are doing/do","jer"],
+["do","JEH-roh"],
+["do you know (you all)/do you know","WEE-teed"],
+["are (you all)/are","EE-reed"],
+["are you running","KOY-teed"]],
+"p":[
+["What are you doing?","wen jer doo?"],
+["Who was it?","OO-keen wahr ed?"],
+["What are we going to do?","wen OO-loom weeⁿd JEH-roh?"],
+["Do you know where you are?","WEE-teed wahr EE-reed?"],
+["Why are you running?","WEE-soh KOY-teed?"]],
+"g":["Questions with w","Where English has what, where and why, Elfdalian has wen, war and wiso, with the same sound. In today's Swedish they all start with v."]},
+
+{"n":"Eating and running",
+"w":[
+["to eat","YEH-toh"],
+["to drink","DREE-kah"],
+["to sleep","SOH-voh"],
+["to run","KOY-tah"],
+["to walk/to go/go","goh"],
+["to stand","STAHN-dah"]],
+"f":[
+["the children","KREE-per"],
+["school","SKOW-lahm"],
+["slept","SOH-veed"],
+["well/good","GOO-ot"]],
+"p":[
+["The children go to school.","KREE-per goh ee SKOW-lahm."],
+["Have you slept well?","ahr doo SOH-veed GOO-ot?"]],
+"g":["Vowels that spread","Many verbs end in -å because the final vowel imitates the one in the root: såvå, kumå, glåmå. In Old Norse they were sofa and koma. Linguists call this vowel harmony."]},
+
+{"n":"Seeing and knowing",
+"w":[
+["to see","syohⁿ"],
+["to say","SAH-yah"],
+["to ask","SPÜ-rah"],
+["to know","WEE-toh"],
+["to be able to","KOO-nah"],
+["to want","WEE-lah"]],
+"f":[
+["understand","bee-GREEP"],
+["are saying/say","ser"],
+["ask","spür"],
+["would like to/wanted","weeld"],
+["with","meen"],
+["you (object)/you","deeg"]],
+"p":[
+["I do not understand what you are saying.","eeg bee-GREEP eet wen doo ser."],
+["It is not good to know.","ed eer eet GOO-ot WEE-toh."],
+["We are going to ask you.","OO-loom spür eed."],
+["I would like to talk with you.","eeg weeld GLOH-moh meen deeg."]],
+"g":["Hard to know","“It is not good to know” means “it is not easy to know”. When another word follows a verb, it usually loses its final vowel: spyra, to ask, becomes spyr."]},
+
+{"n":"Reading and singing",
+"w":[
+["to read","LEH-soh"],
+["to write","SKREE-eh-vah"],
+["to sing","KWEH-doh"],
+["to play","SPEE-loh"],
+["to dance","DAHN-sah"],
+["to paint","MOHⁿ-lah"]],
+"f":[
+["the musician","SPEE-loh-kahln"]],
+"p":[
+["The musician was skilled at playing.","SPEE-loh-kahln wahr DOOK-teen SPEE-loh."]],
+"g":["The fiddle and the keyed fiddle","Dalarna is a land of fiddlers, and every village has its own tunes. In Mora, down the valley, they keep an old keyed fiddle with the year 1526 carved on it."]},
+
+{"n":"Giving and taking",
+"w":[
+["to give","JEH-voh"],
+["to take","TOH-goh"],
+["to buy","CHÜ-ö-pah"],
+["to sell","SEH-lah"],
+["to help","YOH-pah"],
+["to find","FEE-nah"]],
+"f":[
+["help","yop"],
+["me","meeg"],
+["bought","CHÜ-öpt"],
+["up in","oo-PEE"]],
+"p":[
+["Why do you want to help me?","WEE-soh weel doo yop meeg?"],
+["I bought it up in the village last week.","eeg CHÜ-öpt ed oo-PEE büm WEE-kooⁿ soh wahr."]],
+"g":["The week that was","“Last week” is wikų so war, “the week that was”, and next week, wikų so kumb, “the week that comes”. so does nearly everything: “so”, “that”, “then” and “as”."]},
+
+{"n":"Remembering and forgetting",
+"w":[
+["to live","LEE-voh"],
+["to think","TIGHN-chah"],
+["to remember","MEE-nahs"],
+["to forget","GLEH-mah"],
+["to promise","LOO-voh"],
+["to believe","TROO-oh"]],
+"f":[
+["some of it","soomt"],
+["forgotten","glemt"],
+["to","teh"],
+["miss","SAH-ken"]],
+"p":[
+["It is good to live.","ed eer GOO-ot LEE-voh."],
+["Some of it I have forgotten.","soomt ahr eeg glemt."],
+["I will miss you enormously.","eeg koomb teh SAH-ken deeg OO-ven-des."]],
+"g":["I come to miss you","The future is made with kumb tä, “come to”. Word order changes just as easily: summt ar ig, “some have I”. The verb always comes second."]},
+
+{"n":"The summer cabin",
+"w":[
+["shieling","bood"],
+["animal/cattle","KRÜ-tür"],
+["calf","kov"],
+["to herd","GEHⁿ-tah"],
+["grass","grahs"],
+["barn","fyoⁿs"]],
+"f":[
+["we were","WAH-room"],
+["the shielings","BOO-doom"],
+["before","för"]],
+"p":[
+["We were in the shielings every summer.","WAH-room ee BOO-doom wen SOH-mor."],
+["So it was in the shielings before.","soh wahr ed ee BOO-doom för."]],
+"g":["The women of the mountain","In summer the women and girls went up with the cows and goats to the shielings, the cabins in the mountain pastures, and made cheese and butter there. They called the animals with kulning, a very high singing that carries for kilometres."]},
+
+{"n":"The village",
+"w":[
+["village","bü"],
+["church","CHÜ-ör-chah"],
+["schoolhouse/school","SKOW-leh"],
+["farm/yard","gahrd"],
+["road","weg"],
+["priest","prest"]],
+"f":[
+["Älvdalen","ÖV-dah-leem"],
+["the road","wen"],
+["leads/goes","gor"],
+["there/when","dahr"],
+["old (before a noun)/old","GAHM-bel"]],
+"p":[
+["We are in Älvdalen.","EE-room ee ÖV-dah-leem."],
+["And the road goes there, the old, old road.","og wen gor dahr, GAHM-bel-GAHM-bel-wen."]],
+"g":["Old, old road","To say “very old” they repeat the word: gambel-gambel. And since the adjective can be glued to the noun, very long words come out: gambel-gambel-we’n, “the old-old-road”."]},
+
+{"n":"The fire",
+"w":[
+["fire","yeld"],
+["firewood/with","weed"],
+["knife","knighv"],
+["kitchen","CHÜ-ök"],
+["cauldron","KEH-teel"],
+["smoke","rek"]],
+"f":[
+["over","Ü-vür"],
+["the fire (dative)/the fire","YEL-dem"],
+["hangs","EYEN-jer"],
+["am going to/will","ahl"],
+["let","laht"],
+["go out","HLOO-ken"],
+["the fire","yeldn"]],
+"p":[
+["Over the fire hangs a cauldron.","Ü-vür YEL-dem EYEN-jer ed EE-en KEH-teel."],
+["I am going to let the fire go out.","eeg ahl laht HLOO-ken yeldn."]],
+"g":["The same fire twice","jäldem and jäldn are both “the fire”: the first is dative, because the cauldron is still above it, and the second, accusative. The endings say who does what, so the words can change places."]},
+
+{"n":"Spruces and berries",
+"w":[
+["spruce","gron"],
+["pine","tol"],
+["birch","BÜ-örk"],
+["berry","ber"],
+["mosquito","moog"],
+["honey","OH-noong"]],
+"f":[
+["up north","NOR-dohⁿ"],
+["towards/to","teel"],
+["remaining/left","kwer"],
+["berries","BEH-rehⁿ"],
+["blows","blos"],
+["is spared","hleep"],
+["mosquitoes","MOO-goom"],
+["flies","FLOO-goom"]],
+"p":[
+["Up north there are berries left.","NOR-dohⁿ teel eer ed kwer BEH-rehⁿ."],
+["When it blows, one is spared mosquitoes and flies.","dahr ed blos hleep ahn MOO-goom og FLOO-goom."]],
+"g":["Berries for everyone","In Sweden anyone may pick berries and mushrooms in the forest, even if the land has an owner. The price is the mosquitoes. The “one” who is spared them is called an, the same word as he."]},
+
+{"n":"Clothes",
+"w":[
+["sweater","TROH-yah"],
+["shoe","SKOO-oh"],
+["sock","SOO-kah"],
+["trousers","BROO-ok"],
+["skirt","CHOO-oh-leh"],
+["glove","OO-ot"]],
+"f":[
+["the sweater","TROH-yahⁿ"],
+["full","fool"],
+["hair","OH-reh"],
+["permission","loov"],
+["take","tahg"],
+["off/of","ov"],
+["the sweater (accusative)/the sweater","TROH-yooⁿ"]],
+"p":[
+["The sweater was full of hair.","TROH-yahⁿ wahr fool ee OH-reh."],
+["I have to take off the sweater.","eeg foⁿr loov tahg ov meeg TROH-yooⁿ."]],
+"g":["Having permission is having to","fą̊ luv, “to get permission”, means “to have to”. And tråyą is the sweater when it does something, and tråyų when something is done to it: only the final nasal vowel changes."]},
+
+{"n":"How you are",
+"w":[
+["happy","glahd"],
+["scared","red"],
+["tired","tret"],
+["hungry","OONG-roon"],
+["angry","YEH-lok"],
+["kind","frek"]],
+"f":[
+["the dog (accusative)/the dog","RAH-kahn"],
+["are","EE-roh"],
+["lazy","LAH-teer"],
+["the doves","DOW-voor"],
+["hungry (plural)/hungry","OONG-roo-ger"]],
+"p":[
+["She is not scared of the dog.","ohⁿ eer eet red RAH-kahn."],
+["They are so lazy!","DEE-er EE-roh soh LAH-teer!"],
+["The doves are here and are hungry.","DOW-voor EE-roh yer og EE-roh OONG-roo-ger."]],
+"g":["frek is a trap","frek is kind in Elfdalian, and in Swedish fräck is cheeky. The same happens with other words, and Swedes get confused. unggrun, hungry, is a relative of the English word, without the h."]},
+
+{"n":"Yesterday and today",
+"w":[
+["yesterday","ee-GOR"],
+["week","WEE-koo"],
+["year/hair","or"],
+["hour","TY-meh"],
+["month","MOH-nahd"],
+["at once","strahks"]],
+"f":[
+["wow/oh","ow"],
+["the time/time","TEE-dehⁿ"],
+["we swam","BAH-deh-doom"],
+["down in","NEE-dee"],
+["the pond","TEE-eh-nahm"]],
+"p":[
+["Oh, how time flies!","ow, oor TEE-dehⁿ fahr!"],
+["Yesterday we swam down in the pond.","BAH-deh-doom NEE-dee TEE-eh-nahm ee-GOR."]],
+"g":["Time travels","“How time travels!”: far is also “goes” or “travels”. The au of au is the one in aus, house. Swedish says hus: here the long vowels split in two, as they did in English."]},
+
+{"n":"Always and never",
+"w":[
+["always","OL-tyet"],
+["never","OL-der"],
+["often","kreengt"],
+["soon","snahⁿrt"],
+["once","EE-esn"],
+["much","MEE-cheed"]],
+"f":[
+["not (stronger)/not","eent"],
+["done","gahrt"],
+["except","OH-tohⁿ"]],
+"p":[
+["That I have not done except once.","ed ahr eeg eent gahrt OH-tohⁿ EE-esn."],
+["There was much to do.","ed wahr MEE-cheed JEH-roh."]],
+"g":["Two ways of saying no","it is the ordinary not, and int, a stronger one. Sometimes they negate twice in one sentence: itjä ig itjä, “not I not”, which is “not me, certainly”."]},
+
+{"n":"Inside and outside",
+"w":[
+["up","oop"],
+["down","NEE-dohⁿ"],
+["inside","EE-neh"],
+["outside","OW-teh"],
+["right","Ü-ö-ger"],
+["left","WEEⁿS-ter"]],
+"f":[
+["go/to go","FOH-roh"],
+["sometimes","en"],
+["to the/to","ahd"]],
+"p":[
+["They go sometimes to the right, sometimes to the left.","DEE-er FOH-roh en ahd Ü-ö-ger, en ahd WEEⁿS-ter."]],
+"g":["North is up, south is down","In the valley everything is said by the river and the compass points. For “at the neighbour's” there is one word if they live to the north and another if they live to the south, and “next door” is not enough."]},
+
+{"n":"Travelling",
+"w":[
+["car","beel"],
+["boat","bot"],
+["bicycle","SÜ-kel"],
+["train","toog"],
+["ferry","FEH-rah"],
+["journey/to travel","REE-ehⁿ-sah"]],
+"f":[
+["the journey","REE-ehⁿ-soon"],
+["under way","stahd"],
+["would be","wer"],
+["content","NÜ-ögd"],
+["had (if)/had","ed"],
+["found","FOO-ned"],
+["back","aht"],
+["the bicycle","SÜ-keln"]],
+"p":[
+["He is on a journey.","ahn eer ohⁿ REE-ehⁿ-soon stahd."],
+["I would be content if I had found the bicycle.","eeg wer NÜ-ögd oom eeg ed FOO-ned aht SÜ-keln."]],
+"g":["The ski race","Every March thousands of skiers race down to Mora, the big village south of Älvdalen. It is ninety kilometres: the Vasaloppet, in memory of the flight of King Gustav Vasa."]},
+
+{"n":"Songs and stories",
+"w":[
+["song","sowng"],
+["ballad","wighs"],
+["music","moo-SEEK"],
+["tale","SOH-goh"],
+["story","ees-TOR"],
+["anecdote","koo-MEE-ah"]],
+"f":[
+["another/different","EH-ler"],
+["maiden","YOONG-froo"]],
+"p":[
+["That is another story.","ed eer EE-ehⁿ EH-ler ees-TOR."],
+["It was a ballad about a maiden.","ed wahr EE-ehⁿ wighs oom EE-en YOONG-froo."]],
+"g":["From runes to books","The people of Älvdalen carved runes on bowls, chairs and walls until the beginning of the 20th century. The last known inscription is from 1909 and already mixes runes and letters: a herding girl, Hulda, carved it to say that she had tended the cattle there that year."]},
+
+{"n":"The troll cat",
+"w":[
+["troll","trool"],
+["troll cat","BAH-ree"],
+["princess","preen-SEH-sah"],
+["king","KOO-noong"],
+["gold","gool"],
+["damage","SKAH-dee"]],
+"f":[
+["had (possessed)/had","ahpt"],
+["any/no","EEN-gahn"],
+["troll cat (accusative)/troll cat","BOH-roh"],
+["not (at the end)/certainly not","EE-cheh"]],
+"p":[
+["We have never had any troll cat, not we.","ahm OL-der eet ahpt EEN-gahn BOH-roh, weeⁿd EE-cheh."]],
+"g":["Those who have none deny it","The bari was a magic creature, half cat, that a witch sent to suck the milk of the neighbours' cows. Only bad people had one. The sentence negates four times: older, it, inggan and itjä."]},
+
+{"n":"Feasts",
+"w":[
+["Christmas","YOO-ol"],
+["Easter","POS-ker"],
+["Midsummer","MEE-soh-mor"],
+["guest","jest"],
+["sauna","BAHS-too"],
+["schnapps","BREN-dween"]],
+"f":[
+["June","YOO-nee"],
+["punctual","TIGHMS-tü-öd"],
+["be","WAH-ree"],
+["then/so","sehⁿ"]],
+"p":[
+["It was in June.","ed wahr ee YOO-nee."],
+["Be punctual, then!","WAH-ree TIGHMS-tü-öd sehⁿ!"]],
+"g":["The midsummer pole","At missåmår, when it hardly gets dark at all, the villages of Dalarna raise a pole covered in flowers and dance around it. Two weeks before, the season in the pastures used to begin."]},
+
+{"n":"Books",
+"w":[
+["book","BOO-ok"],
+["paper","pah-PEER"],
+["dictionary","OO-ord-bwok"],
+["reader (book)/reader","LEH-soo-bwok"],
+["page","SY-dah"],
+["rune","ROO-nah"]],
+"f":[
+["was carrying/had","ahd"],
+["the red book","ROD-bwoh-chehⁿ"]],
+"p":[
+["I had the red book with me.","eeg ahd ROD-bwoh-chehⁿ meen meeg."]],
+"g":["The Little Prince in Elfdalian","Since 2005 there has been a common spelling, and with it “The Little Prince”, “Alice in Wonderland” and the Gospel of Matthew have been translated. Red is glued to the book: roðbuotję, “the redbook”."]},
+
+{"n":"Trades",
+"w":[
+["doctor","DOOK-ter"],
+["blacksmith","smeed"],
+["fisherman","FEES-cher"],
+["baker","BAH-ger"],
+["cook","kok"],
+["musician","SPEE-loh-kahl"]],
+"f":[
+["to fish/fish","FEES-chah"]],
+"p":[
+["I am going to go out and fish.","eeg ahl owt og FEES-chah."]],
+"g":["The fiddle man","kall is man, and it is used to make trades: spilåkall, the “playing man”, is the musician. “I am going out to fish” is “I will out and fish”: “and” takes the place of “to”."]},
+
+{"n":"See you later",
+"w":[
+["welcome","WEL-koo-meen"],
+["see you later","ROH-kooms"],
+["good evening","goo-KWELD"],
+["good morning","goo-MOH-ron"],
+["again","AH-ter"],
+["to thank","TOH-kah"]],
+"f":[
+["very pleasant","LEE-woh-tree-vleet"],
+["we will see each other/see you","SYOHⁿ-ooms"]],
+"p":[
+["Welcome again!","WEL-koo-meen AH-ter!"],
+["It was very pleasant to talk with you. See you, then!","ed wahr LEE-woh-tree-vleet GLOH-moh meen deeg. SYOHⁿ-ooms sehⁿ!"]],
+"g":["Uglily pleasant","liuot is ugly, but in front of another word it means “very”: liuottrivlit is “uglily pleasant”, very pleasant. And sją̊ums is “we see each other”. Stå ą̊ dig, “stand firm”, can also be used to say goodbye."]}],
+
+"poemas":{"titulo":"Tales from Älvdalen","texto":"Three tales told by people from Älvdalen around a hundred years ago and written down just as they sounded. Tap a line to see the translation and the words. The words of the texts do not appear in the lessons.",
+"poemas":[
+{"a":"Timber-Karina, from Ą̊sär",
+"n":"The children of the rock",
+"d":"collected by Lars Levander, 1916",
+"c":"People believed that beings much like us lived in the forest and the rocks.",
+"v":[
+["Once, in the still water to the west, Ann and her father went out to fetch a boat by the Guonndyndj rock.","EE-esn ee WESTF-lwon soh oold TEEM-ber-ahn og FAH-der EH-nes owt og tahg aht EE-en bot OW-tweed GOO-on-dünjs-keh-rehⁿ.",[["once","EE-esn"],["her father","FAH-der EH-nes"],["a boat","EE-en bot"]]],
+["And then, while they were walking along the river, they saw two naked children walking side by side.","og sehⁿ, mehⁿ DEE-er jeeng OWT-meen Ö-veen, soh feeng DEE-er syohⁿ TOO-ohⁿ NAH-koo-kreep, soh ahd gighd ohⁿ BREE-ed.",[["the river","Ö-veen"],["two","TOO-ohⁿ"],["naked children","NAH-koo-kreep"],["side by side","ohⁿ BREE-ed"]]],
+["And, you see, it was very early in spring, so nobody could have been swimming there.","og, doo seer, aht ed wahr TEE-doot oom WOH-rehⁿ, soh EEN-jeen ed ahd belt bahd dahr.",[["you see","doo seer"],["spring","WOH-rehⁿ"],["nobody","EEN-jeen"],["swim","bahd"]]],
+["And then Ann shouted to them: “Guonna children, Guonna children!”","og sehⁿ Ü-öpt ahn soh ahd DEE-em: \"GOO-on-kree-per, GOO-on-kree-per.\"",[["shouted","Ü-öpt"],["to them","ahd DEE-em"]]],
+["And imagine! Those children imitated Ann, and both shouted too: “Guonna children, Guonna children!”","og koom EE-yoog aht DEE-er-dahr KREE-per ERM-des EH-ter ahn og Ü-öpt bod DEE-er og: \"GOO-on-kree-per, GOO-on-kree-per.\"",[["imagine","koom EE-yoog"],["imitated","ERM-des EH-ter"],["both","bod"]]],
+["And then they went straight into the rock.","og sehⁿ FOO-or DEE-er ret een ee SKEH-red.",[["went","FOO-or"],["straight in","ret een"],["the rock","SKEH-red"]]]],
+"q":[
+["Whom did Ann and her father see?","Two naked children","A bear","Two herding girls"],
+["What did the children do when Ann shouted?","They imitated her","They cried","They swam"],
+["Where did they go?","Into the rock","To the boat","To the village"]]},
+
+{"a":"Vikar-Margit, from Klitten, born in 1852",
+"n":"Going up to the pastures",
+"d":"collected in 1936-1937",
+"c":"How people got ready for the great day of the summer: taking the cattle to the faraway shielings.",
+"v":[
+["In early summer, two weeks before Midsummer, we used to go to the near shielings with the animals.","OH-veh-lehⁿ, twoh WEE-koor FEE-ree MEE-soh-morn, BROO-keh-doom weeⁿd fahr ahd EE-em-boo-doom meen KRÜ-tü-rehⁿ.",[["two weeks","twoh WEE-koor"],["before","FEE-ree"],["Midsummer","MEE-soh-morn"],["the animals","KRÜ-tü-rehⁿ"]]],
+["All who were to be in the same group set off at the same time.","OH-ler soh oold wahr ee SOO-moo BOO-lahg FOO-or SOO-moo gowng.",[["all","OH-ler"],["at the same time","SOO-moo gowng"]]],
+["We stayed in the near shielings until the day of the move, which was the tenth of July.","ee EE-em-boo-doom WAH-room weeⁿd tahst ahd BOO-fü-örs-dah-em, soh wahr tyoond YOO-lee.",[["until","tahst"],["tenth of July","tyoond YOO-lee"]]],
+["The day before the move there was a great bustle in the shielings.","dahn FEE-ree BOO-fü-ös-dahn wahr ed EE-et leev ee EE-em-boo-doom KAH-nen-dah.",[["the day before","dahn FEE-ree"],["a bustle","EE-et leev"]]],
+["The milk had to be used up: churning butter, making cheese and boiling whey cheese.","DEE-er oold jer oop MYOH-chehⁿ, cheen og üst og KOO-ok MÜS-mü-ö-red.",[["the milk","MYOH-chehⁿ"],["churn butter","cheen"],["make cheese","üst"],["boil","KOO-ok"]]],
+["The buckets and bowls had to be washed, and everything put in order.","DEE-er oold deesk BÜ-toor og SKOH-ler og DOO-on teel.",[["wash","deesk"],["the buckets","BÜ-toor"],["the bowls","SKOH-ler"]]],
+["That day they kept the cows indoors, and fed and watered them.","CHÜ-ner oold DEE-er ahv een ahn dahn og steel og wahtn.",[["the cows","CHÜ-ner"],["that day","ahn dahn"],["give water","wahtn"]]]],
+"q":[
+["What day was the move?","The tenth of July","The first of May","Midsummer Day"],
+["What did they do with the milk?","Butter and cheese","They threw it away","They sold it in Mora"],
+["Where did the cows spend the day before?","Indoors","In the forest","In the river"]]},
+
+{"a":"Per Berg, from Ą̊sär",
+"n":"The healer",
+"d":"collected by Lars Levander, 1916",
+"c":"A healer, a lump in the throat and a night with very odd noises.",
+"v":[
+["That Digerą̊s-Ierk was certainly good at healing people.","ahn-dahr DEE-geh-roⁿs-EE-erk, ed wahr sahkt EE-en soh wahr DOOK-teeg BOO-ot FOO-oh-chehⁿ.",[["certainly","sahkt"],["good, skilled","DOOK-teeg"],["heal","BOO-ot"],["people","FOO-oh-chehⁿ"]]],
+["I remember that long ago there was a man from Dysbjärr, called Krok-Pär, who had got a huge lump in his throat.","lowngt AH-tree teedn soh MEE-nes eeg aht ed wahr EE-en DÜS-byers-kahl, soh EE-eh-ted krok-per, soh ahd fighd EE-en LEE-wots-too-rahn knowl AH-trohⁿ OH-sem.",[["I remember","MEE-nes eeg"],["was called","EE-eh-ted"],["huge","LEE-wots-too-rahn"],["lump","knowl"]]],
+["And then they sent for Ierk, and once he had been given as much schnapps as he wanted, he promised to heal Pär.","og sehⁿ SCHEE-ked DEE-er EH-ter DEE-geh-roⁿs-EE-erk, og ses-n ahd fighd dreek BREN-dwee-ned myest-n WEEL-deh, soh LOO-ved ahn aht-n oold BOO-ot per.",[["drink","dreek"],["the schnapps","BREN-dwee-ned"],["promised","LOO-ved"]]],
+["And at night he and Pär lay down in the barn, and the woman lay alone in the house.","og sehⁿ oom NOHⁿ-tehⁿ soh log DEE-er owt ee STOH-lehⁿ, ahn og per, og KEH-leen-jehⁿ log EE-eh-soom ee STOO-goon.",[["at night","oom NOHⁿ-tehⁿ"],["lay","log"],["the woman","KEH-leen-jehⁿ"],["alone","EE-eh-soom"]]],
+["And she heard what sounded like dogs barking and people fighting in the barn.","og ohⁿ erd oor ed wahr, hlighs RAH-ker ed skelt og FOO-oh-ched ed REE-vees owt ee STOH-lehⁿ.",[["heard","erd"],["dogs","RAH-ker"],["barked","skelt"]]],
+["And in the morning the lump was gone.","og sehⁿ oom MOR-gooⁿn soh ahd knowln fed brot.",[["in the morning","oom MOR-gooⁿn"],["the lump","knowln"],["gone","brot"]]],
+["And Pär said that he had only felt as if somebody had tickled him in the throat.","og per sahgd aht-n ahd bahr kent hlighs NOH-ger ed ahd CHEEH-lahd ahn AH-trohⁿ OH-sem.",[["said","sahgd"],["only felt","bahr kent"],["somebody","NOH-ger"],["tickled","CHEEH-lahd"]]]],
+"q":[
+["What did the healer ask for before promising anything?","Schnapps","Money","A cow"],
+["What did the woman hear?","Dogs and a fight","Music","Thunder"],
+["What did Pär feel?","Tickling","A lot of pain","Cold"]]}]},
+
+"info":{
+"familia": [
+"Indo-European",
+"Germanic",
+"North Germanic",
+"Dalecarlian",
+"Elfdalian"
+],
+"hablantes": "About 3,000",
+"detalle": "Estimates range from 2,000 to 3,000 people, nearly all of them in the municipality of Älvdalen, and all of them also speak Swedish. In 2007 very few speakers aged fifteen or under were left. A Swede from elsewhere can hardly understand it, but the state treats it as a dialect and not as a minority language.",
+"historia": [
+"Elfdalian and Swedish come from Old Norse, the language of the Vikings. In the valley, surrounded by forests and far from the roads, things survived that the others lost: nasal vowels, w, ð and the cases. Others changed a great deal, which is why it resembles neither Swedish nor Icelandic.",
+"Runes went on being carved here when nearly all of Sweden had forgotten them centuries before. They are on chairs, bowls and cabins, and the last known one is from 1909. It is the last place in the world where they were used.",
+"In the 20th century schooling in Swedish and television pushed it into a corner. In the eighties the association Ulum Dalska, “Let us speak Elfdalian”, was founded, and in 2005 a common spelling was agreed. Since then dictionaries, tales and even “The Little Prince” have been published."
+],
+"fuentes": [
+[
+"Wikipedia: Elfdalian",
+"https://en.wikipedia.org/wiki/Elfdalian"
+],
+[
+"UCL Press: A Grammar of Elfdalian",
+"https://uclpress.co.uk/book/a-grammar-of-elfdalian/"
+]
+]
+},
+
+"arte":"Summer in the shielings of Dalarna: a herding girl plays a long birch-bark horn by the river; behind her, a red log cabin with grass on the roof and runes over the door, a cow, a goat and a bear peeping out among the spruces",
+
+"creditos":"# Sources of the Elfdalian course\n\nVariety: the Elfdalian of Älvdalen, in Sweden, in the common spelling of 2005. Each village in the valley has its own variants.\n\nSentences: none is invented. They come from three places:\n\n- Yair Sapir and Olof Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), London, UCL Press, 2024. It is the main source. Its licence is [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): it may be used and adapted with attribution, but **only for non-commercial purposes**. The authors and the publisher have neither reviewed nor endorsed this course.\n- [Swedish Wiktionary](https://sv.wiktionary.org/wiki/Kategori:%C3%84lvdalska/Alla_uppslag) (CC BY-SA 4.0).\n- [English Wiktionary](https://en.wiktionary.org/wiki/Category:Elfdalian_lemmas) (CC BY-SA 4.0).\n\nChanges: the translations were written for the course, from those in English and Swedish. A few words from the Wiktionaries have been put into the spelling of the grammar (ą̊ for ǫ, tj for tş), and an exclamation mark has been added here and there.\n\nTexts: all three are in chapter 14 of the grammar. Two were collected by Lars Levander (1883-1950) in 1916, and the one about going up to the pastures was told by Vikar-Margit, born in 1852, to Andersson in 1936-1937. Only part of the latter is given here.\n\nWords: from the grammar and the two Wiktionaries. A few have been taken from a form with the article or from a compound: gras (from graseð), gull (from gullę), brendwin (from brendwined), saiða (from iemsaiða), runa (from runur) and spilåkall (from spilåkalln).\n\nThe pronunciation was adapted from the Spanish version of the course. It follows the rules in chapter 2 of the grammar and is approximate. It does not tell the ordinary l from the “thick” l, which is close to a soft r, nor does it mark the tones.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them.\n\nFlag (`banderas/elfdaliano.svg`): invented for the app, because no Elfdalian flag was found. The cross is that of the Nordic countries; the green, the forest; the red, the paint from Falun; and the flower, the folk painting of Dalarna. Cover and border: drawn for the app, with a summer cabin, a herding girl with her horn, the animals, the river and a bear. The runes on the cover say “övdalsk” in Dalecarlian letters: it is a transcription made for the course, not a real inscription.\n\n## Hello and thank you\n- Tjär tokk fer kaffi! — Many thanks for the coffee! (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## I and you\n- Ig ir jär. — I am here. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Jär ir ig. — Here I am. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Du ir duktin. — You are skilled. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## We\n- Nų irum iema. — Now we are at home. ([Swedish Wiktionary](https://sv.wiktionary.org/wiki/Kategori:%C3%84lvdalska/Alla_uppslag) (CC BY-SA 4.0))\n- Eð ir ig. — It is me. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Du ir uvendes duktin. — You are very skilled. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## The family\n- Faðer war skuomäkär. — My father was a shoemaker. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Mun war lärer. — Mum was a teacher. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Grandparents and friends\n- Mes famun war kulla, so war fafar påyk. — When grandmother was a girl, grandfather was a boy. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- An ir menn oll best wenn. — He is my best friend. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Speaking Elfdalian\n- Övdalską ir iet språk. — Elfdalian is a language. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Namneð mett ir Emma. — My name is Emma. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Ulum dalska. — Let us speak Elfdalian. ([Swedish Wiktionary](https://sv.wiktionary.org/wiki/Kategori:%C3%84lvdalska/Alla_uppslag) (CC BY-SA 4.0))\n\n## Big and small\n- Ur gåmål ir du? — How old are you? ([English Wiktionary](https://en.wiktionary.org/wiki/Category:Elfdalian_lemmas) (CC BY-SA 4.0))\n- An ir ien laungg noske. — He is a tall Norwegian. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Estn ir stur. — The horse is big. ([Swedish Wiktionary](https://sv.wiktionary.org/wiki/Kategori:%C3%84lvdalska/Alla_uppslag) (CC BY-SA 4.0))\n\n## From one to six\n- Påytjin ir bar fem, men kann rieð simma. — The boy is only five, but he can already swim. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## From seven to twelve\n- Amm trettitųo skaulkripp jär i bymm nų. — Now we have thirty-two schoolchildren here in the village. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## From twenty to a thousand\n- I wikų so kumb ar ig fyllt femti. — Next week I will have turned fifty. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## The house\n- Eð ir ien duk ą̊ buordę. — There is a cloth on the table. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Eð fanns twer stuoler. Inggandier tuog ig. — There were two chairs. I took none. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Breakfast\n- Will du åvå iet eppel? — Do you want to have an apple? (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Ar du druttjeð yr mjotję? — Have you drunk up the milk? (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Dinner\n- Jät it tjyöteð idag! — Do not eat the meat today! (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Åtum grötn. — We ate the porridge. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Farm animals\n- Ar rattjin it ietið tjyöteð idag? — Has the dog not eaten the meat today? (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Colours\n- Imiln war grą’ll roð. — The sky was totally red. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Bears and wolves\n- Byönn bruker wakken i aprill. — The bear usually wakes up in April. ([Swedish Wiktionary](https://sv.wiktionary.org/wiki/Kategori:%C3%84lvdalska/Alla_uppslag) (CC BY-SA 4.0))\n- Ig såg wardjin. — I saw the wolf. ([Swedish Wiktionary](https://sv.wiktionary.org/wiki/Kategori:%C3%84lvdalska/Alla_uppslag) (CC BY-SA 4.0))\n- Um wittern ir erin wait i ferg. — In the winter the hare is white in colour. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## The forest and the river\n- Jär ir įe bru. — Here is a bridge. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## The sky\n- Suolę skain. — The sun is shining. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Eð raingner. — It is raining. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Cold and heat\n- Ųa, ur kold du ir! — Oh, how cold you are! (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Eð snair um wittern. — It snows in winter. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Eð werd kolt i ną̊t. — It will be cold tonight. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## From day to night\n- Fą̊r ig war jär um ną̊t? — May I be here tonight? (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Duktern kumb i morgų. — The doctor comes tomorrow. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## The week\n- Dier kumå um lovda’n. — They come on Saturday. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## The face\n- Eð far gainum iett är og aut gainum oðrað. — It goes through one ear and out through the other. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Twåið nevą̊! — Wash the hands! ([Swedish Wiktionary](https://sv.wiktionary.org/wiki/Kategori:%C3%84lvdalska/Alla_uppslag) (CC BY-SA 4.0))\n\n## The body\n- Dug du it brågå finggrum? — Can you not move the fingers? (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Questions\n- Wen djär du? — What are you doing? (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Ukin war eð? — Who was it? (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Wen ulum wįð djärå? — What are we going to do? ([Swedish Wiktionary](https://sv.wiktionary.org/wiki/Kategori:%C3%84lvdalska/Alla_uppslag) (CC BY-SA 4.0))\n- Witið war irið? — Do you know where you are? (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Wiso kåytið? — Why are you running? ([Swedish Wiktionary](https://sv.wiktionary.org/wiki/Kategori:%C3%84lvdalska/Alla_uppslag) (CC BY-SA 4.0))\n\n## Eating and running\n- Krippär go i skaulam. — The children go to school. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Ar du sovið guott? — Have you slept well? (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Seeing and knowing\n- Ig bigrip it wen du ser. — I do not understand what you are saying. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Eð ir it guott witå. — It is not good to know. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Ulum spyr ið. — We are going to ask you. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Ig willd glåmå min dig. — I would like to talk with you. ([English Wiktionary](https://en.wiktionary.org/wiki/Category:Elfdalian_lemmas) (CC BY-SA 4.0))\n\n## Reading and singing\n- Spilåkalln war duktin spilå. — The musician was skilled at playing. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Giving and taking\n- Wiso will du jåp mig? — Why do you want to help me? (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Ig tjyöpt eð upi bymm wikų so war. — I bought it up in the village last week. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Remembering and forgetting\n- Eð ir guott livå. — It is good to live. ([Swedish Wiktionary](https://sv.wiktionary.org/wiki/Kategori:%C3%84lvdalska/Alla_uppslag) (CC BY-SA 4.0))\n- Summt ar ig glemmt. — Some of it I have forgotten. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Ig kumb tä sakken dig uvendes. — I will miss you enormously. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## The summer cabin\n- Warum i buðum wenn såmår. — We were in the shielings every summer. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- So war eð i buðum för. — So it was in the shielings before. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## The village\n- Irum i Övdalim. — We are in Älvdalen. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Og we’n gor dar, gambel-gambel-we’n. — And the road goes there, the old, old road. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## The fire\n- Yvyr jäldem aindjer eð ien ketil. — Over the fire hangs a cauldron. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Ig al lat slukken jäldn. — I am going to let the fire go out. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Spruces and berries\n- Nordą̊ til ir eð kwer berę. — Up north there are berries left. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Dar eð blås slipp an muggum og flugum. — When it blows, one is spared mosquitoes and flies. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Clothes\n- Tråyą war full i åre. — The sweater was full of hair. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Ig fą̊r luv tag åv mig tråyų. — I have to take off the sweater. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## How you are\n- Ą̊ ir it redd rakkan. — She is not scared of the dog. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Dier irå so latir! — They are so lazy! (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Dauvur irå jär og irå unggruger. — The doves are here and are hungry. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Yesterday and today\n- Au, ur tiðę far! — Oh, how time flies! (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Baðeðum niði tiennam igår. — Yesterday we swam down in the pond. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Always and never\n- Eð ar ig int gart åtą̊ iessn. — That I have not done except once. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Eð war mitjið djärå. — There was much to do. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Inside and outside\n- Dier fårå en að yöger, en að wįster. — They go sometimes to the right, sometimes to the left. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Travelling\n- An ir ą̊ rįesun sta’dd. — He is on a journey. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Ig wär nyögd um ig edd funneð att sykkeln. — I would be content if I had found the bicycle. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Songs and stories\n- Eð ir įe eller istorr. — That is another story. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Eð war įe wais um ien junggfru. — It was a ballad about a maiden. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## The troll cat\n- Amm older it apt inggan bårå, wįð itjä. — We have never had any troll cat, not we. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Feasts\n- Eð war i juni. — It was in June. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Wari taimstyöð sę! — Be punctual, then! (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Books\n- Ig add roðbuotję min mig. — I had the red book with me. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## Trades\n- Ig al aut og fistja. — I am going to go out and fish. (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n\n## See you later\n- Welkumin atter! — Welcome again! (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n- Eð war liuottrivlit glåmå min dig. Sją̊ums sę! — It was very pleasant to talk with you. See you, then! (Sapir and Lundgren, [*A Grammar of Elfdalian*](https://doi.org/10.14324/111.9781787355392), UCL Press, 2024 (CC BY-NC 4.0))\n"}
