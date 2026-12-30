@@ -1,0 +1,29 @@
+{
+"familia": [
+"Indoeuropea",
+"Germánica",
+"Germánica occidental",
+"Anglofrisona"
+],
+"hablantes": "Nadie desde el siglo XII",
+"detalle": "Se habló más o menos entre los años 450 y 1150. No murió: fue cambiando hasta ser el inglés de hoy, que tiene unos 1.500 millones de hablantes y no puede leerlo sin estudiar. El pariente vivo más cercano, aparte del inglés y el escocés, es el frisón, que también está en esta app.",
+"historia": [
+"En el siglo V, cuando los romanos se fueron de Britania, llegaron por mar anglos, sajones y jutos desde lo que hoy es Alemania y Dinamarca. Fundaron varios reinos: Wessex, Mercia, Northumbria, Kent, Anglia Oriental y otros más. Al principio escribían con runas, y los monjes trajeron las letras latinas hacia el año 600.",
+"A finales del siglo IX los vikingos habían acabado con todos los reinos menos uno. Alfredo de Wessex los frenó, abrió escuelas y mandó traducir libros al inglés. Por eso casi todo lo que nos queda está en el dialecto de Wessex, y es el de este curso.",
+"En 1066 los normandos conquistaron Inglaterra, y los nobles y los obispos pasaron a hablar francés. El inglés siguió en el campo sin que nadie lo cuidara. Cuando volvió a escribirse, había perdido los géneros y casi todas las terminaciones, y estaba lleno de palabras francesas."
+],
+"fuentes": [
+[
+"Wikipedia: Old English",
+"https://en.wikipedia.org/wiki/Old_English"
+],
+[
+"Wikipedia: Wessex",
+"https://en.wikipedia.org/wiki/Wessex"
+],
+[
+"Wikipedia: Anglo-Saxon runes",
+"https://en.wikipedia.org/wiki/Anglo-Saxon_runes"
+]
+]
+}

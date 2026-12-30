@@ -1,0 +1,946 @@
+{"niveles":[
+["A0","El colegio de Ælfric","Saludar, la familia, la casa, la comida, los números, los animales y el cielo.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18]],
+["A1","Los oficios","El fuego, los días, el cuerpo, las preguntas, el labrador, el pescador, el mercader y los verbos.",[19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35]],
+["A2","Beowulf","Los pueblos, el camino, el año, la iglesia, la guerra, la sala del rey, el dragón y el destino.",[36,37,38,39,40,41,42,43,44,45,46,47,48,49,50]]],
+"lecciones":[
+{"n":"Salud",
+"w":[
+["hāl","ᚻᚪᛚ","sano/salud","j aa l","","jaal"],
+["þanc","ᚦᚪᚾᚳ","gracias/agradecimiento","z a n k","","zank"],
+["ġēa","ᛄᛠ","sí","y éa","","yéa"],
+["nese","ᚾᛖᛋᛖ","no (respuesta)/no","n e s e","","nése"],
+["þū","ᚦᚢ","tú","z uu","","zuu"],
+["lēof","ᛚᛖᚩᚠ","querido señor/querido","l é o f","","léof"]],
+"f":[
+["wæs","ᚹᚫᛋ","sé (saludo)/era/estuve","","","wes"],
+["Hrōþgār","ᚻᚱᚩᚦᚷᚪᚱ","Hrothgar","","","jróozgaar"]],
+"p":[
+["Wæs þū, Hrōþgār, hāl!","ᚹᚫᛋ ᚦᚢ ᚻᚱᚩᚦᚷᚪᚱ ᚻᚪᛚ","¡Salud, Hrothgar!",[],"wes zuu, jróozgaar, jaal!"],
+["Ġēa, lēof.","ᛄᛠ ᛚᛖᚩᚠ","Sí, querido señor.",[],"yéa, léof."]],
+"g":["Estate sano","Así saluda Beowulf al rey Hrothgar: «sé tú sano». De ese brindis viene la palabra inglesa wassail, y de hāl salen también whole, «entero», y health, «salud». El curso usa el inglés antiguo de Wessex, el del rey Alfredo, de hacia los años 900 y 1000.",[0,1]]},
+
+{"n":"Yo y él",
+"w":[
+["iċ","ᛁᚳ","yo","i ch","","ich"],
+["hē","ᚻᛖ","él","j ee","","jee"],
+["hēo","ᚻᛖᚩ","ella","j é o","","jéo"],
+["hit","ᚻᛁᛏ","ello/eso","j i t","","jit"],
+["wē","ᚹᛖ","nosotros","w ee","","wee"],
+["ġē","ᚷᛖ","vosotros","y ee","","yee"]],
+"f":[
+["eom","ᛖᚩᛗ","soy/estoy","","","éom"],
+["is","ᛁᛋ","es/está/hay","","","is"],
+["fisċere","ᚠᛁᛋᚳᛖᚱᛖ","pescador","","","físhere"],
+["hunta","ᚻᚢᚾᛏᚪ","cazador","","","júnta"]],
+"p":[
+["Iċ hit eom.","ᛁᚳ ᚻᛁᛏ ᛖᚩᛗ","Soy yo.",[],"ich jit éom."],
+["Iċ eom fisċere.","ᛁᚳ ᛖᚩᛗ ᚠᛁᛋᚳᛖᚱᛖ","Yo soy pescador.",[],"ich éom físhere."],
+["Hunta iċ eom.","ᚻᚢᚾᛏᚪ ᛁᚳ ᛖᚩᛗ","Cazador soy yo.",[],"júnta ich éom."],
+["Ġēa, hē is.","ᛄᛠ ᚻᛖ ᛁᛋ","Sí, lo es.",[],"yéa, jee is."]],
+"g":["Un puntito que cambia el sonido","ċ con punto suena ch y ġ con punto suena como nuestra y; sin punto son k y g. sċ es siempre sh. Los puntos y las rayas de las vocales largas los pusieron los estudiosos: los monjes no los escribían.",[0,1,2,3]]},
+
+{"n":"La familia",
+"w":[
+["fæder","ᚠᚫᛞᛖᚱ","padre","f e d e r","","féder"],
+["mōdor","ᛗᚩᛞᚩᚱ","madre","m oo d o r","","móodor"],
+["brōþor","ᛒᚱᚩᚦᚩᚱ","hermano","b r oo d o r","","bróodor"],
+["sweostor","ᛋᚹᛖᚩᛋᛏᚩᚱ","hermana","s w é o s t o r","","swéostor"],
+["sunu","ᛋᚢᚾᚢ","hijo","s u n u","","súnu"],
+["dohtor","ᛞᚩᚻᛏᚩᚱ","hija","d o j t o r","","dójtor"]],
+"f":[
+["sōþlīċe","ᛋᚩᚦᛚᛁᚳᛖ","en verdad","","","sóodliiche"],
+["eart","ᛠᚱᛏ","eres/estás","","","éart"],
+["Godes","ᚷᚩᛞᛖᛋ","de Dios","","","gódes"]],
+"p":[
+["Sōþlīċe þū eart Godes sunu.","ᛋᚩᚦᛚᛁᚳᛖ ᚦᚢ ᛠᚱᛏ ᚷᚩᛞᛖᛋ ᛋᚢᚾᚢ","En verdad tú eres hijo de Dios.",[],"sóodliiche zuu éart gódes súnu."]],
+"g":["La espina","La þ se llama þorn, «espina», y viene de las runas. Suena como la z de España, y entre vocales, como la d de «cada»: brōþor. En los manuscritos hay otra letra, ð, para lo mismo; aquí se usa siempre þ.",[0]]},
+
+{"n":"La gente",
+"w":[
+["mann","ᛗᚪᚾᚾ","hombre/persona","m a n n","","man"],
+["wīf","ᚹᛁᚠ","mujer/esposa","w ii f","","wiif"],
+["ċild","ᚳᛁᛚᛞ","niño","ch i l d","","child"],
+["cnapa","ᚳᚾᚪᛈᚪ","chico/criado","k n a p a","","knápa"],
+["frēond","ᚠᚱᛖᚩᚾᛞ","amigo","f r é o n d","","fréond"],
+["fēond","ᚠᛖᚩᚾᛞ","enemigo","f é o n d","","féond"]],
+"f":[
+["lufiaþ","ᛚᚢᚠᛁᚪᚦ","amad","","","lúviaz"],
+["ēowre","ᛖᚩᚹᚱᛖ","vuestros/vuestras","","","éowre"],
+["fīend","ᚠᛁᛖᚾᛞ","enemigos","","","fíend"]],
+"p":[
+["Lufiaþ ēowre fīend.","ᛚᚢᚠᛁᚪᚦ ᛖᚩᚹᚱᛖ ᚠᛁᛖᚾᛞ","Amad a vuestros enemigos.",[],"lúviaz éowre fíend."]],
+"g":["Plurales que cambian por dentro","fēond, enemigo, hace el plural cambiando la vocal: fīend. Igual que mann y menn, fōt y fēt, gōs y gēs. El inglés de hoy todavía lo hace en men, feet y geese. wīf era cualquier mujer, no solo la casada.",[0]]},
+
+{"n":"La casa",
+"w":[
+["hūs","ᚻᚢᛋ","casa","j uu s","","juus"],
+["hām","ᚻᚪᛗ","hogar","j aa m","","jaam"],
+["duru","ᛞᚢᚱᚢ","puerta","d u r u","","dúru"],
+["ēagþȳrel","ᛠᚷᚦᚣᚱᛖᛚ","ventana","éa g z üü r e l","","éagzüürel"],
+["bedd","ᛒᛖᛞᛞ","cama","b e d d","","bed"],
+["hrōf","ᚻᚱᚩᚠ","techo","j r oo f","","jroof"]],
+"f":[
+["þæt","ᚦᚫᛏ","el (neutro)/la/eso/que","","","zet"],
+["fēoll","ᚠᛖᚩᛚᛚ","cayó","","","féol"],
+["nā","ᚾᚪ","de ningún modo","","","naa"],
+["ne","ᚾᛖ","no","","","ne"]],
+"p":[
+["Þæt hūs fēoll.","ᚦᚫᛏ ᚻᚢᛋ ᚠᛖᚩᛚᛚ","La casa cayó.",[],"zet juus féol."],
+["Hit nā ne fēoll.","ᚻᛁᛏ ᚾᚪ ᚾᛖ ᚠᛖᚩᛚᛚ","No se cayó de ningún modo.",[],"jit naa ne féol."]],
+"g":["El agujero del ojo","Ventana era ēagþȳrel, «agujero del ojo». La palabra de hoy, window, la trajeron los vikingos: «ojo del viento». La h se pronunciaba siempre, también delante de otra consonante: hrōf, hlāf.",[0,1]]},
+
+{"n":"Pan y cerveza",
+"w":[
+["hlāf","ᚻᛚᚪᚠ","pan","j l aa f","","jlaaf"],
+["wæter","ᚹᚫᛏᛖᚱ","agua","w e t e r","","wéter"],
+["mete","ᛗᛖᛏᛖ","comida","m e t e","","méte"],
+["ealu","ᛠᛚᚢ","cerveza","éa l u","","éalu"],
+["wīn","ᚹᛁᚾ","vino","w ii n","","wiin"],
+["ċȳse","ᚳᚣᛋᛖ","queso","ch üü s e","","chǘüse"]],
+"f":[
+["and","ᚪᚾᛞ","y","","","and"],
+["hwæt","ᚻᚹᚫᛏ","qué","","","jwet"],
+["drincst","ᛞᚱᛁᚾᚳᛋᛏ","bebes","","","drinkst"],
+["ġif","ᚷᛁᚠ","si","","","yif"],
+["hæbbe","ᚻᚫᛒᛒᛖ","tengo/tenéis","","","jébe"],
+["oþþe","ᚩᚦᚦᛖ","o","","","óze"],
+["næbbe","ᚾᚫᛒᛒᛖ","no tengo","","","nébe"]],
+"p":[
+["And hwæt drincst þū?","ᚪᚾᛞ ᚻᚹᚫᛏ ᛞᚱᛁᚾᚳᛋᛏ ᚦᚢ","¿Y qué bebes tú?",[],"and jwet drinkst zuu?"],
+["Ealu ġif iċ hæbbe, oþþe wæter ġif iċ næbbe ealu.","ᛠᛚᚢ ᚷᛁᚠ ᛁᚳ ᚻᚫᛒᛒᛖ ᚩᚦᚦᛖ ᚹᚫᛏᛖᚱ ᚷᛁᚠ ᛁᚳ ᚾᚫᛒᛒᛖ ᛠᛚᚢ","Cerveza si tengo, o agua si no tengo cerveza.",[],"éalu yif ich jébe, óze wéter yif ich nébe éalu."]],
+"g":["Un colegio de hace mil años","Esto lo contesta un alumno en el Coloquio de Ælfric, un diálogo para aprender latín escrito hacia el año 1000. Alguien puso encima la traducción palabra por palabra, y gracias a eso oímos hablar a gente corriente.",[0,1]]},
+
+{"n":"La despensa",
+"w":[
+["butere","ᛒᚢᛏᛖᚱᛖ","mantequilla","b u t e r e","","bútere"],
+["ǣġ","ᚫᚷ","huevo","ee y","","eey"],
+["fisċ","ᚠᛁᛋᚳ","pescado","f i s h","","fish"],
+["sealt","ᛋᛠᛚᛏ","sal","s éa l t","","séalt"],
+["wyrt","ᚹᚣᚱᛏ","hierba/verdura","w ü r t","","würt"],
+["bēan","ᛒᛠᚾ","judía","b éa n","","béan"]],
+"f":[
+["māre","ᛗᚪᚱᛖ","más","","","máare"],
+["ytst","ᚣᛏᛋᛏ","comes","","","ütst"],
+["wyrta","ᚹᚣᚱᛏᚪ","verduras","","","wǘrta"],
+["ǣġra","ᚫᚷᚱᚪ","huevos","","","éeyra"],
+["buteran","ᛒᚢᛏᛖᚱᚪᚾ","mantequilla (acusativo)/mantequilla","","","búteran"],
+["bēana","ᛒᛠᚾᚪ","judías","","","béana"],
+["ete","ᛖᛏᛖ","como","","","éte"]],
+"p":[
+["Hwæt māre ytst þū?","ᚻᚹᚫᛏ ᛗᚪᚱᛖ ᚣᛏᛋᛏ ᚦᚢ","¿Qué más comes?",[],"jwet máare ütst zuu?"],
+["Wyrta and ǣġra, fisċ and ċȳse, buteran and bēana iċ ete.","ᚹᚣᚱᛏᚪ ᚪᚾᛞ ᚫᚷᚱᚪ ᚠᛁᛋᚳ ᚪᚾᛞ ᚳᚣᛋᛖ ᛒᚢᛏᛖᚱᚪᚾ ᚪᚾᛞ ᛒᛠᚾᚪ ᛁᚳ ᛖᛏᛖ","Verduras y huevos, pescado y queso, mantequilla y judías como yo.",[],"wǘrta and éeyra, fish and chǘüse, búteran and béana ich éte."]],
+"g":["Dos huevos","ǣġ suena casi «ei». El inglés de hoy dice egg porque se quedó con la palabra de los vikingos. Durante siglos convivieron las dos, y en 1490 un impresor contaba que una mujer no entendió a quien le pedía egges: creyó que hablaba francés.",[0,1]]},
+
+{"n":"El reino",
+"w":[
+["cyning","ᚳᚣᚾᛁᛝ","rey","k ü n i ng","","kǘning"],
+["cwēn","ᚳᚹᛖᚾ","reina","k w ee n","","kween"],
+["hlāford","ᚻᛚᚪᚠᚩᚱᛞ","señor (amo)/señor","j l aa v o r d","","jláavord"],
+["eorl","ᛖᚩᚱᛚ","conde/guerrero","é o r l","","éorl"],
+["þeġn","ᚦᛖᚷᚾ","vasallo","z e y n","","zeyn"],
+["land","ᛚᚪᚾᛞ","tierra/país","l a n d","","land"]],
+"f":[
+["ælmihtiġ","ᚫᛚᛗᛁᚻᛏᛁᚷ","todopoderoso","","","élmijti"],
+["ealra","ᛠᛚᚱᚪ","de todos","","","éalra"],
+["cyninga","ᚳᚣᚾᛁᛝᚪ","de los reyes","","","kǘninga"],
+["God","ᚷᚩᛞ","Dios","","","god"]],
+"p":[
+["God ælmihtiġ is ealra cyninga cyning.","ᚷᚩᛞ ᚫᛚᛗᛁᚻᛏᛁᚷ ᛁᛋ ᛠᛚᚱᚪ ᚳᚣᚾᛁᛝᚪ ᚳᚣᚾᛁᛝ","Dios todopoderoso es el rey de todos los reyes.",[],"god élmijti is éalra kǘninga kǘning."]],
+"g":["El guardián del pan","hlāford, señor, era hlāf-weard, «el que guarda el pan», y de ahí salió lord. La señora era hlǣfdīġe, «la que amasa el pan»: lady. Los criados eran los «comedores de pan».",[0]]},
+
+{"n":"Del uno al seis",
+"w":[
+["ān","ᚪᚾ","uno/un","aa n","","aan"],
+["twēġen","ᛏᚹᛖᚷᛖᚾ","dos","t w ee y e n","","twéeyen"],
+["þrīe","ᚦᚱᛁᛖ","tres","z r í e","","zríe"],
+["fēower","ᚠᛖᚩᚹᛖᚱ","cuatro","f é o w e r","","féower"],
+["fīf","ᚠᛁᚠ","cinco","f ii f","","fiif"],
+["siex","ᛋᛁᛖᛉ","seis","s í e ks","","síeks"]],
+"f":[
+["þā","ᚦᚪ","entonces/los/cuando","","","zaa"],
+["cōmon","ᚳᚩᛗᚩᚾ","vinieron","","","kóomon"],
+["þrēo","ᚦᚱᛖᚩ","tres (neutro)/tres","","","zréo"],
+["sċipu","ᛋᚳᛁᛈᚢ","barcos","","","shípu"]],
+"p":[
+["Þā cōmon þrēo sċipu.","ᚦᚪ ᚳᚩᛗᚩᚾ ᚦᚱᛖᚩ ᛋᚳᛁᛈᚢ","Entonces vinieron tres barcos.",[],"zaa kóomon zréo shípu."]],
+"g":["Masculino, femenino y neutro","El inglés antiguo tenía tres géneros. Dos hombres son twēġen, y dos mujeres, twā. De ahí vienen twain y two. Los barcos son neutros, y por eso son þrēo y no þrīe.",[0]]},
+
+{"n":"Del siete al doce",
+"w":[
+["seofon","ᛋᛖᚩᚠᚩᚾ","siete","s é o v o n","","séovon"],
+["eahta","ᛠᚻᛏᚪ","ocho","éa j t a","","éajta"],
+["nigon","ᚾᛁᚷᚩᚾ","nueve","n i g o n","","nígon"],
+["tīen","ᛏᛁᛖᚾ","diez","t í e n","","tíen"],
+["endleofan","ᛖᚾᛞᛚᛖᚩᚠᚪᚾ","once","e n d l é o v a n","","éndleovan"],
+["twelf","ᛏᚹᛖᛚᚠ","doce","t w e l f","","twelf"]],
+"f":[
+["hū","ᚻᚢ","cómo/cuán","","","juu"],
+["fela","ᚠᛖᛚᚪ","muchos","","","féla"],
+["hlāfa","ᚻᛚᚪᚠᚪ","panes","","","jláava"],
+["fēa","ᚠᛠ","pocos","","","féa"],
+["fisca","ᚠᛁᛋᚳᚪ","de peces/peces","","","físka"]],
+"p":[
+["Hū fela hlāfa hæbbe ġē? Seofon, and fēa fisca.","ᚻᚢ ᚠᛖᛚᚪ ᚻᛚᚪᚠᚪ ᚻᚫᛒᛒᛖ ᚷᛖ ᛋᛖᚩᚠᚩᚾ ᚪᚾᛞ ᚠᛠ ᚠᛁᛋᚳᚪ","¿Cuántos panes tenéis? Siete, y pocos peces.",[],"juu féla jláava jébe yee? séovon, and féa físka."]],
+"g":["Uno que sobra","endleofan es «uno que queda» y twelf, «dos que quedan», después de contar diez. La h de eahta suena como nuestra j: «eajta». Es la gh que el inglés aún escribe en eight, pero ya no pronuncia.",[0]]},
+
+{"n":"Animales de la granja",
+"w":[
+["hund","ᚻᚢᚾᛞ","perro/cien","j u n d","","jund"],
+["catt","ᚳᚪᛏᛏ","gato","k a t t","","kat"],
+["hors","ᚻᚩᚱᛋ","caballo","j o r s","","jors"],
+["cū","ᚳᚢ","vaca","k uu","","kuu"],
+["sċēap","ᛋᚳᛠᛈ","oveja","s h éa p","","shéap"],
+["oxa","ᚩᛉᚪ","buey","o ks a","","óksa"]],
+"f":[
+["drīfe","ᛞᚱᛁᚠᛖ","llevo","","","dríive"],
+["mīne","ᛗᛁᚾᛖ","mis","","","míine"],
+["tō","ᛏᚩ","a/para","","","too"],
+["hira","ᚻᛁᚱᚪ","sus (de ellos)/sus","","","jíra"],
+["lǣse","ᛚᚫᛋᛖ","pastos","","","léese"]],
+"p":[
+["Iċ drīfe sċēap mīne tō hira lǣse.","ᛁᚳ ᛞᚱᛁᚠᛖ ᛋᚳᛠᛈ ᛗᛁᚾᛖ ᛏᚩ ᚻᛁᚱᚪ ᛚᚫᛋᛖ","Yo llevo mis ovejas a sus pastos.",[],"ich dríive shéap míine too jíra léese."]],
+"g":["En la mesa, francés","sċēap, cū y oxa son sheep, cow y ox. Después de 1066 los señores hablaban francés y los campesinos inglés, y por eso el animal conservó su nombre y la carne se llamó mutton y beef.",[0]]},
+
+{"n":"De veinte a mil",
+"w":[
+["twentiġ","ᛏᚹᛖᚾᛏᛁᚷ","veinte","t w e n t i ·","","twénti"],
+["þrītiġ","ᚦᚱᛁᛏᛁᚷ","treinta","z r ii t i ·","","zríiti"],
+["fīftiġ","ᚠᛁᚠᛏᛁᚷ","cincuenta","f ii f t i ·","","fíifti"],
+["siextiġ","ᛋᛁᛖᛉᛏᛁᚷ","sesenta","s í e ks t i ·","","síeksti"],
+["þūsend","ᚦᚢᛋᛖᚾᛞ","mil","z uu s e n d","","zúusend"],
+["winter","ᚹᛁᚾᛏᛖᚱ","invierno/año","w i n t e r","","wínter"]],
+"f":[
+["ofer","ᚩᚠᛖᚱ","sobre/durante","","","óver"],
+["eall","ᛠᛚᛚ","todo/toda","","","éal"],
+["Englaland","ᛖᛝᛚᚪᛚᚪᚾᛞ","Inglaterra","","","énglaland"],
+["wintra","ᚹᛁᚾᛏᚱᚪ","inviernos","","","wíntra"]],
+"p":[
+["Hē wæs cyning ofer eall Englaland twentiġ wintra.","ᚻᛖ ᚹᚫᛋ ᚳᚣᚾᛁᛝ ᚩᚠᛖᚱ ᛠᛚᛚ ᛖᛝᛚᚪᛚᚪᚾᛞ ᛏᚹᛖᚾᛏᛁᚷ ᚹᛁᚾᛏᚱᚪ","Él fue rey de toda Inglaterra veinte inviernos.",[],"jee wes kǘning óver éal énglaland twénti wíntra."]],
+"g":["Contar por inviernos","La edad y los años se contaban por inviernos: quien había pasado uno más, había sobrevivido a lo peor. Englaland es «la tierra de los anglos», y de tanto decirlo perdió una sílaba: England.",[0]]},
+
+{"n":"Bueno y malo",
+"w":[
+["gōd","ᚷᚩᛞ","bueno/bien","g oo d","","good"],
+["yfel","ᚣᚠᛖᛚ","malo/mal","ü v e l","","ǘvel"],
+["eald","ᛠᛚᛞ","viejo","éa l d","","éald"],
+["ġeong","ᛄᛖᚩᛝ","joven","y é o ng","","yéong"],
+["nīwe","ᚾᛁᚹᛖ","nuevo","n ii w e","","níiwe"],
+["wīs","ᚹᛁᛋ","sabio","w ii s","","wiis"]],
+"f":[
+["of","ᚩᚠ","de/desde","","","of"],
+["gōdum","ᚷᚩᛞᚢᛗ","bueno (dativo)/bueno","","","góodum"],
+["goldhorde","ᚷᚩᛚᛞᚻᚩᚱᛞᛖ","tesoro","","","góldjorde"],
+["bringþ","ᛒᚱᛁᛝᚦ","saca/trae","","","bringz"],
+["forþ","ᚠᚩᚱᚦ","adelante/fuera","","","forz"]],
+"p":[
+["Gōd mann of gōdum goldhorde bringþ gōd forþ.","ᚷᚩᛞ ᛗᚪᚾᚾ ᚩᚠ ᚷᚩᛞᚢᛗ ᚷᚩᛚᛞᚻᚩᚱᛞᛖ ᛒᚱᛁᛝᚦ ᚷᚩᛞ ᚠᚩᚱᚦ","El hombre bueno saca lo bueno de un buen tesoro.",[],"good man of góodum góldjorde bringz good forz."]],
+"g":["Dios y bueno","God, Dios, y gōd, bueno, solo se distinguen por la vocal larga, y no tienen el mismo origen. La vocal larga dura el doble, y es importante: is es «es» e īs es «hielo».",[0]]},
+
+{"n":"Grande y largo",
+"w":[
+["miċel","ᛗᛁᚳᛖᛚ","grande/mucho","m i ch e l","","míchel"],
+["lȳtel","ᛚᚣᛏᛖᛚ","pequeño","l üü t e l","","lǘütel"],
+["lang","ᛚᚪᛝ","largo","l a ng","","lang"],
+["sċort","ᛋᚳᚩᚱᛏ","corto","s h o r t","","short"],
+["brād","ᛒᚱᚪᛞ","ancho","b r aa d","","braad"],
+["nearu","ᚾᛠᚱᚢ","estrecho","n éa r u","","néaru"]],
+"f":[
+["Breten","ᛒᚱᛖᛏᛖᚾ","Bretaña","","","bréten"],
+["īeġland","ᛁᛖᚷᛚᚪᚾᛞ","isla","","","íeyland"],
+["mīla","ᛗᛁᛚᚪ","millas","","","míila"],
+["twā","ᛏᚹᚪ","dos (femenino)/dos","","","twaa"]],
+"p":[
+["Breten īeġland is eahta hund mīla lang, and twā hund mīla brād.","ᛒᚱᛖᛏᛖᚾ ᛁᛖᚷᛚᚪᚾᛞ ᛁᛋ ᛠᚻᛏᚪ ᚻᚢᚾᛞ ᛗᛁᛚᚪ ᛚᚪᛝ ᚪᚾᛞ ᛏᚹᚪ ᚻᚢᚾᛞ ᛗᛁᛚᚪ ᛒᚱᚪᛞ","La isla de Bretaña tiene ochocientas millas de largo y doscientas de ancho.",[],"bréten íeyland is éajta jund míila lang, and twaa jund míila braad."]],
+"g":["El primer libro de historia","Así empieza la Crónica anglosajona, que los monjes fueron escribiendo año por año desde los tiempos del rey Alfredo hasta 1154. Es una de las primeras historias de Europa escritas en la lengua de la gente y no en latín.",[0]]},
+
+{"n":"Bestias",
+"w":[
+["wulf","ᚹᚢᛚᚠ","lobo","w u l f","","wulf"],
+["bera","ᛒᛖᚱᚪ","oso","b e r a","","béra"],
+["heorot","ᚻᛖᚩᚱᚩᛏ","ciervo","j é o r o t","","jéorot"],
+["bār","ᛒᚪᚱ","jabalí","b aa r","","baar"],
+["hara","ᚻᚪᚱᚪ","liebre","j a r a","","jára"],
+["fox","ᚠᚩᛉ","zorro","f o ks","","foks"]],
+"f":[
+["ġelǣhtest","ᚷᛖᛚᚫᚻᛏᛖᛋᛏ","cogiste","","","yeléejtest"],
+["heortas","ᚻᛖᚩᚱᛏᚪᛋ","ciervos","","","jéortas"],
+["ānne","ᚪᚾᚾᛖ","un/uno","","","áane"]],
+"p":[
+["Hwæt ġelǣhtest þū?","ᚻᚹᚫᛏ ᚷᛖᛚᚫᚻᛏᛖᛋᛏ ᚦᚢ","¿Qué cogiste?",[],"jwet yeléejtest zuu?"],
+["Twēġen heortas and ānne bār.","ᛏᚹᛖᚷᛖᚾ ᚻᛖᚩᚱᛏᚪᛋ ᚪᚾᛞ ᚪᚾᚾᛖ ᛒᚪᚱ","Dos ciervos y un jabalí.",[],"twéeyen jéortas and áane baar."]],
+"g":["Lobos en el nombre","Los nombres anglosajones se hacían con dos palabras: Wulfstān es «piedra de lobo», y Æþelwulf, «lobo noble». Beowulf quizá sea «lobo de las abejas», o sea, el oso, que les roba la miel. El palacio del poema se llama Heorot, el Ciervo.",[0,1]]},
+
+{"n":"Pájaros",
+"w":[
+["fugol","ᚠᚢᚷᚩᛚ","pájaro","f u g o l","","fúgol"],
+["earn","ᛠᚱᚾ","águila","éa r n","","éarn"],
+["hafoc","ᚻᚪᚠᚩᚳ","halcón","j a v o k","","jávok"],
+["hræfn","ᚻᚱᚫᚠᚾ","cuervo","j r e v n","","jrevn"],
+["swan","ᛋᚹᚪᚾ","cisne","s w a n","","swan"],
+["gōs","ᚷᚩᛋ","ganso","g oo s","","goos"]],
+"f":[
+["hæfst","ᚻᚫᚠᛋᛏ","tienes","","","jefst"],
+["canst","ᚳᚪᚾᛋᛏ","sabes","","","kanst"],
+["temian","ᛏᛖᛗᛁᚪᚾ","domar","","","témian"],
+["hīe","ᚻᛁᛖ","ellos/los","","","jíe"],
+["cann","ᚳᚪᚾᚾ","sé","","","kan"]],
+"p":[
+["Hæfst þū hafoc?","ᚻᚫᚠᛋᛏ ᚦᚢ ᚻᚪᚠᚩᚳ","¿Tienes un halcón?",[],"jefst zuu jávok?"],
+["Iċ hæbbe.","ᛁᚳ ᚻᚫᛒᛒᛖ","Lo tengo.",[],"ich jébe."],
+["Canst þū temian hīe?","ᚳᚪᚾᛋᛏ ᚦᚢ ᛏᛖᛗᛁᚪᚾ ᚻᛁᛖ","¿Sabes domarlos?",[],"kanst zuu témian jíe?"],
+["Ġēa, iċ cann.","ᛄᛠ ᛁᚳ ᚳᚪᚾᚾ","Sí, sé.",[],"yéa, ich kan."]],
+"g":["Las bestias de la batalla","En los poemas, cuando va a haber una batalla, aparecen siempre los mismos tres: el lobo, el águila y el cuervo, que esperan la comida. La f entre vocales suena v: hafoc es «havoc».",[0,1,2,3]]},
+
+{"n":"El bosque",
+"w":[
+["wudu","ᚹᚢᛞᚢ","bosque/madera","w u d u","","wúdu"],
+["trēow","ᛏᚱᛖᚩᚹ","árbol","t r é o w","","tréow"],
+["stān","ᛋᛏᚪᚾ","piedra","s t aa n","","staan"],
+["ēa","ᛠ","río","éa","","éa"],
+["feld","ᚠᛖᛚᛞ","campo","f e l d","","feld"],
+["dūn","ᛞᚢᚾ","colina","d uu n","","duun"]],
+"f":[
+["ǣlċ","ᚫᛚᚳ","cada/todo","","","eelch"],
+["bierþ","ᛒᛁᛖᚱᚦ","da (fruto)/da","","","bíerz"],
+["gōde","ᚷᚩᛞᛖ","buenos","","","góode"],
+["wæstmas","ᚹᚫᛋᛏᛗᚪᛋ","frutos","","","wéstmas"]],
+"p":[
+["Ǣlċ gōd trēow bierþ gōde wæstmas.","ᚫᛚᚳ ᚷᚩᛞ ᛏᚱᛖᚩᚹ ᛒᛁᛖᚱᚦ ᚷᚩᛞᛖ ᚹᚫᛋᛏᛗᚪᛋ","Todo buen árbol da buenos frutos.",[],"eelch good tréow bíerz góode wéstmas."]],
+"g":["Un mapa en inglés antiguo","Los pueblos ingleses llevan estas palabras: Stanton es «granja de las piedras», Oxford, «el vado de los bueyes», y Swindon, «la colina de los cerdos». dūn quedó en las Downs, que son colinas.",[0]]},
+
+{"n":"El cielo",
+"w":[
+["sunne","ᛋᚢᚾᚾᛖ","sol","s u n n e","","súne"],
+["mōna","ᛗᚩᚾᚪ","luna","m oo n a","","móona"],
+["steorra","ᛋᛏᛖᚩᚱᚱᚪ","estrella","s t é o r r a","","stéora"],
+["heofon","ᚻᛖᚩᚠᚩᚾ","cielo","j é o v o n","","jéovon"],
+["wind","ᚹᛁᚾᛞ","viento","w i n d","","wind"],
+["reġn","ᚱᛖᚷᚾ","lluvia","r e y n","","reyn"]],
+"f":[
+["se","ᛋᛖ","el","","","se"],
+["his","ᚻᛁᛋ","su","","","jis"],
+["lēoht","ᛚᛖᚩᚻᛏ","luz","","","léojt"],
+["selþ","ᛋᛖᛚᚦ","da","","","selz"],
+["steorran","ᛋᛏᛖᚩᚱᚱᚪᚾ","estrellas","","","stéoran"],
+["heofone","ᚻᛖᚩᚠᚩᚾᛖ","cielo (dativo)/cielo","","","jéovone"],
+["feallaþ","ᚠᛠᛚᛚᚪᚦ","caen","","","féalaz"]],
+"p":[
+["Se mōna his lēoht ne selþ, and steorran of heofone feallaþ.","ᛋᛖ ᛗᚩᚾᚪ ᚻᛁᛋ ᛚᛖᚩᚻᛏ ᚾᛖ ᛋᛖᛚᚦ ᚪᚾᛞ ᛋᛏᛖᚩᚱᚱᚪᚾ ᚩᚠ ᚻᛖᚩᚠᚩᚾᛖ ᚠᛠᛚᛚᚪᚦ","La luna no da su luz, y las estrellas caen del cielo.",[],"se móona jis léojt ne selz, and stéoran of jéovone féalaz."]],
+"g":["La sol y el luna","Al revés que en español: el sol es femenino, sēo sunne, y la luna, masculina, se mōna, como en alemán. mōnaþ, mes, viene de la luna, y también month.",[0]]},
+
+{"n":"Fuego y hielo",
+"w":[
+["fȳr","ᚠᚣᚱ","fuego","f üü r","","füür"],
+["īs","ᛁᛋ","hielo","ii s","","iis"],
+["snāw","ᛋᚾᚪᚹ","nieve","s n aa w","","snaaw"],
+["ċeald","ᚳᛠᛚᛞ","frío","ch éa l d","","chéald"],
+["hāt","ᚻᚪᛏ","caliente","j aa t","","jaat"],
+["sumor","ᛋᚢᛗᚩᚱ","verano","s u m o r","","súmor"]],
+"f":[
+["swā","ᛋᚹᚪ","así/como/tan","","","swaa"],
+["ādwǣsċþ","ᚪᛞᚹᚫᛋᚳᚦ","apaga","","","aadwéeshz"],
+["sēo","ᛋᛖᚩ","la","","","séo"],
+["ælmesse","ᚫᛚᛗᛖᛋᛋᛖ","limosna","","","élmese"],
+["synna","ᛋᚣᚾᚾᚪ","pecados","","","sǘna"]],
+"p":[
+["Swā swā wæter ādwǣsċþ fȳr, swā ādwǣsċþ sēo ælmesse synna.","ᛋᚹᚪ ᛋᚹᚪ ᚹᚫᛏᛖᚱ ᚪᛞᚹᚫᛋᚳᚦ ᚠᚣᚱ ᛋᚹᚪ ᚪᛞᚹᚫᛋᚳᚦ ᛋᛖᚩ ᚫᛚᛗᛖᛋᛋᛖ ᛋᚣᚾᚾᚪ","Como el agua apaga el fuego, así apaga la limosna los pecados.",[],"swaa swaa wéter aadwéeshz füür, swaa aadwéeshz séo élmese sǘna."]],
+"g":["Una vocal perdida","La ȳ se dice como la u francesa, con la boca de la u y la lengua de la i. El inglés la perdió: fȳr es fire y mȳs, los ratones, mice. snāw se dice con una w muy clara al final.",[0]]},
+
+{"n":"El día y la noche",
+"w":[
+["dæġ","ᛞᚫᚷ","día","d e y","","dey"],
+["niht","ᚾᛁᚻᛏ","noche","n i j t","","nijt"],
+["ǣfen","ᚫᚠᛖᚾ","tarde","ee v e n","","éeven"],
+["morgen","ᛗᚩᚱᚷᛖᚾ","mañana","m o r g e n","","mórguen"],
+["tōdæġ","ᛏᚩᛞᚫᚷ","hoy","t oo d e y","","toodéy"],
+["ġyrstandæġ","ᚷᚣᚱᛋᛏᚪᚾᛞᚫᚷ","ayer","y ü r s t a n d e y","","yǘrstandey"]],
+"f":[
+["wǣre","ᚹᚫᚱᛖ","estuviste/fuera","","","wéere"],
+["on","ᚩᚾ","en/sobre","","","on"],
+["huntoþe","ᚻᚢᚾᛏᚩᚦᛖ","caza","","","júntode"],
+["næs","ᚾᚫᛋ","no estuve/no era","","","nes"],
+["for","ᚠᚩᚱ","por","","","for"],
+["þām","ᚦᚪᛗ","eso (dativo)/eso","","","zaam"],
+["sunnandæġ","ᛋᚢᚾᚾᚪᚾᛞᚫᚷ","domingo","","","súnandey"]],
+"p":[
+["Wǣre þū tōdæġ on huntoþe?","ᚹᚫᚱᛖ ᚦᚢ ᛏᚩᛞᚫᚷ ᚩᚾ ᚻᚢᚾᛏᚩᚦᛖ","¿Estuviste hoy de caza?",[],"wéere zuu toodéy on júntode?"],
+["Iċ næs, for þām sunnandæġ is.","ᛁᚳ ᚾᚫᛋ ᚠᚩᚱ ᚦᚪᛗ ᛋᚢᚾᚾᚪᚾᛞᚫᚷ ᛁᛋ","No estuve, porque es domingo.",[],"ich nes, for zaam súnandey is."]],
+"g":["La æ de dæġ","La æ suena entre la a y la e, como en el inglés cat. Se llama æsċ, «fresno», por su runa. dæġ se dice casi «dei», igual que hoy day. for þām, «por eso», quiere decir «porque».",[0,1]]},
+
+{"n":"La semana",
+"w":[
+["mōnandæġ","ᛗᚩᚾᚪᚾᛞᚫᚷ","lunes","m oo n a n d e y","","móonandey"],
+["tīwesdæġ","ᛏᛁᚹᛖᛋᛞᚫᚷ","martes","t ii w e s d e y","","tíiwesdey"],
+["wōdnesdæġ","ᚹᚩᛞᚾᛖᛋᛞᚫᚷ","miércoles","w oo d n e s d e y","","wóodnesdey"],
+["þunresdæġ","ᚦᚢᚾᚱᛖᛋᛞᚫᚷ","jueves","z u n r e s d e y","","zúnresdey"],
+["frīġedæġ","ᚠᚱᛁᚷᛖᛞᚫᚷ","viernes","f r ii y e d e y","","fríiyedey"],
+["sæternesdæġ","ᛋᚫᛏᛖᚱᚾᛖᛋᛞᚫᚷ","sábado","s e t e r n e s d e y","","séternesdey"]],
+"f":[
+["huntunge","ᚻᚢᚾᛏᚢᛝᛖ","cacería","","","júntungue"]],
+"p":[
+["And ġyrstandæġ iċ wæs on huntunge.","ᚪᚾᛞ ᚷᚣᚱᛋᛏᚪᚾᛞᚫᚷ ᛁᚳ ᚹᚫᛋ ᚩᚾ ᚻᚢᚾᛏᚢᛝᛖ","Y ayer estuve de cacería.",[],"and yǘrstandey ich wes on júntungue."]],
+"g":["Los dioses de la semana","Los anglosajones tradujeron los días romanos con sus dioses: el de Marte fue el de Tīw; el de Mercurio, el de Wōden; el de Júpiter, el de Þunor, el trueno; y el de Venus, el de Frīġ. Para Saturno no encontraron pareja.",[0]]},
+
+{"n":"La cabeza",
+"w":[
+["hēafod","ᚻᛠᚠᚩᛞ","cabeza","j éa v o d","","jéavod"],
+["ēage","ᛠᚷᛖ","ojo","éa g e","","éague"],
+["ēare","ᛠᚱᛖ","oreja","éa r e","","éare"],
+["mūþ","ᛗᚢᚦ","boca","m uu z","","muuz"],
+["tōþ","ᛏᚩᚦ","diente","t oo z","","tooz"],
+["feax","ᚠᛠᛉ","pelo","f éa ks","","féaks"]],
+"f":[
+["ēadigu","ᛠᛞᛁᚷᚢ","dichosos (neutro)/dichosos","","","éadigu"],
+["sind","ᛋᛁᚾᛞ","son/sois","","","sind"],
+["ēowru","ᛖᚩᚹᚱᚢ","vuestros (neutro)","","","éowru"],
+["ēagan","ᛠᚷᚪᚾ","ojos","","","éagan"],
+["þǣm","ᚦᚫᛗ","eso (otra forma)/los","","","zeem"],
+["þe","ᚦᛖ","que","","","ze"],
+["ġesēoþ","ᚷᛖᛋᛖᚩᚦ","ven (de ver)/ven","","","yeséoz"]],
+"p":[
+["Ēadigu sind ēowru ēagan, for þǣm þe hīe ġesēoþ.","ᛠᛞᛁᚷᚢ ᛋᛁᚾᛞ ᛖᚩᚹᚱᚢ ᛠᚷᚪᚾ ᚠᚩᚱ ᚦᚫᛗ ᚦᛖ ᚻᛁᛖ ᚷᛖᛋᛖᚩᚦ","Dichosos son vuestros ojos, porque ven.",[],"éadigu sind éowru éagan, for zeem ze jíe yeséoz."]],
+"g":["Camino de la ballena","A los poetas les gustaban los acertijos de dos palabras, los kennings: el mar es «el camino de la ballena», el cuerpo, «la casa de huesos», y el sol, «la vela del cielo».",[0]]},
+
+{"n":"El cuerpo",
+"w":[
+["heorte","ᚻᛖᚩᚱᛏᛖ","corazón","j é o r t e","","jéorte"],
+["hand","ᚻᚪᚾᛞ","mano","j a n d","","jand"],
+["fōt","ᚠᚩᛏ","pie","f oo t","","foot"],
+["finger","ᚠᛁᛝᛖᚱ","dedo","f i ng e r","","fínguer"],
+["blōd","ᛒᛚᚩᛞ","sangre","b l oo d","","blood"],
+["bān","ᛒᚪᚾ","hueso","b aa n","","baan"]],
+"f":[
+["heortan","ᚻᛖᚩᚱᛏᚪᚾ","corazón (acusativo)/corazón","","","jéortan"],
+["mannes","ᛗᚪᚾᚾᛖᛋ","del hombre","","","mánes"],
+["ġestrangie","ᚷᛖᛋᛏᚱᚪᛝᛁᛖ","fortalezco","","","yestránguie"]],
+"p":[
+["Iċ heortan mannes ġestrangie.","ᛁᚳ ᚻᛖᚩᚱᛏᚪᚾ ᛗᚪᚾᚾᛖᛋ ᚷᛖᛋᛏᚱᚪᛝᛁᛖ","Yo fortalezco el corazón del hombre.",[],"ich jéortan mánes yestránguie."]],
+"g":["El panadero se defiende","Lo dice el panadero del Coloquio, para explicar que sin él no se puede vivir. mannes, «del hombre», lleva la -es del genitivo: es el mismo ’s de man’s.",[0]]},
+
+{"n":"Preguntas",
+"w":[
+["hwā","ᚻᚹᚪ","quién","j w aa","","jwaa"],
+["hwǣr","ᚻᚹᚫᚱ","dónde","j w ee r","","jweer"],
+["hwonne","ᚻᚹᚩᚾᚾᛖ","cuándo","j w o n n e","","jwóne"],
+["forhwȳ","ᚠᚩᚱᚻᚹᚣ","por qué","f o r j w üü","","forjwǘü"],
+["hwelċ","ᚻᚹᛖᛚᚳ","cuál/qué","j w e l ch","","jwelch"],
+["hwanon","ᚻᚹᚪᚾᚩᚾ","de dónde","j w a n o n","","jwánon"]],
+"f":[
+["ċȳpst","ᚳᚣᛈᛋᛏ","vendes","","","chüüpst"],
+["fiscas","ᚠᛁᛋᚳᚪᛋ","peces","","","fískas"],
+["þīne","ᚦᛁᚾᛖ","tus","","","zíine"],
+["ċeastre","ᚳᛠᛋᛏᚱᛖ","la ciudad","","","chéastre"],
+["byġþ","ᛒᚣᚷᚦ","compra","","","büyz"],
+["hī","ᚻᛁ","los (otra forma)/los","","","jii"]],
+"p":[
+["Hwǣr ċȳpst þū fiscas þīne?","ᚻᚹᚫᚱ ᚳᚣᛈᛋᛏ ᚦᚢ ᚠᛁᛋᚳᚪᛋ ᚦᛁᚾᛖ","¿Dónde vendes tus peces?",[],"jweer chüüpst zuu fískas zíine?"],
+["On ċeastre.","ᚩᚾ ᚳᛠᛋᛏᚱᛖ","En la ciudad.",[],"on chéastre."],
+["Hwā byġþ hī?","ᚻᚹᚪ ᛒᚣᚷᚦ ᚻᛁ","¿Quién los compra?",[],"jwaa büyz jii?"]],
+"g":["hw y no wh","Todas las preguntas empiezan por hw, y la h se oía: una jota suave y luego una u. Más tarde los escribas le dieron la vuelta a las letras, y así salieron what, where y why.",[0,1,2]]},
+
+{"n":"Los colores",
+"w":[
+["rēad","ᚱᛠᛞ","rojo","r éa d","","réad"],
+["hwīt","ᚻᚹᛁᛏ","blanco","j w ii t","","jwiit"],
+["blæc","ᛒᛚᚫᚳ","negro","b l e k","","blek"],
+["grēne","ᚷᚱᛖᚾᛖ","verde/verdes","g r ee n e","","gréene"],
+["ġeolu","ᛄᛖᚩᛚᚢ","amarillo","y é o l u","","yéolu"],
+["hǣwen","ᚻᚫᚹᛖᚾ","azul","j ee w e n","","jéewen"]],
+"f":[
+["etaþ","ᛖᛏᚪᚦ","coméis/comen","","","étaz"],
+["flǣscmettas","ᚠᛚᚫᛋᚳᛗᛖᛏᛏᚪᛋ","carnes","","","fléeskmetas"],
+["hrēawe","ᚻᚱᛠᚹᛖ","crudas","","","jréawe"]],
+"p":[
+["Ġē etaþ wyrta ēowre grēne, and flǣscmettas ēowre hrēawe.","ᚷᛖ ᛖᛏᚪᚦ ᚹᚣᚱᛏᚪ ᛖᚩᚹᚱᛖ ᚷᚱᛖᚾᛖ ᚪᚾᛞ ᚠᛚᚫᛋᚳᛗᛖᛏᛏᚪᛋ ᛖᚩᚹᚱᛖ ᚻᚱᛠᚹᛖ","Coméis vuestras verduras verdes y vuestras carnes crudas.",[],"yee étaz wǘrta éowre gréene, and fléeskmetas éowre jréawe."]],
+"g":["El cocinero amenaza","«Si me echáis —dice el cocinero—, comeréis la verdura verde y la carne cruda». Los nombres de colores hablaban más del brillo que del tono: blāc, brillante, y blæc, negro, son parientes.",[0]]},
+
+{"n":"El labrador",
+"w":[
+["yrþling","ᚣᚱᚦᛚᛁᛝ","labrador","ü r d l i ng","","ǘrdling"],
+["æcer","ᚫᚳᛖᚱ","campo de labor","e k e r","","éker"],
+["sulh","ᛋᚢᛚᚻ","arado","s u l j","","sulj"],
+["weorc","ᚹᛖᚩᚱᚳ","trabajo/obra","w é o r k","","wéork"],
+["hwǣte","ᚻᚹᚫᛏᛖ","trigo","j w ee t e","","jwéete"],
+["bern","ᛒᛖᚱᚾ","granero","b e r n","","bern"]],
+"f":[
+["sæġst","ᛋᚫᚷᛋᛏ","dices","","","seyst"],
+["begǣst","ᛒᛖᚷᚫᛋᛏ","haces (un oficio)/haces","","","beguéest"],
+["þīn","ᚦᛁᚾ","tu","","","ziin"],
+["ēalā","ᛠᛚᚪ","ay/oh","","","éalaa"],
+["þearle","ᚦᛠᚱᛚᛖ","muchísimo","","","zéarle"],
+["deorfe","ᛞᛖᚩᚱᚠᛖ","me esfuerzo","","","déorve"]],
+"p":[
+["Hwæt sæġst þū, yrþling?","ᚻᚹᚫᛏ ᛋᚫᚷᛋᛏ ᚦᚢ ᚣᚱᚦᛚᛁᛝ","¿Qué dices tú, labrador?",[],"jwet seyst zuu, ǘrdling?"],
+["Hū begǣst þū weorc þīn?","ᚻᚢ ᛒᛖᚷᚫᛋᛏ ᚦᚢ ᚹᛖᚩᚱᚳ ᚦᛁᚾ","¿Cómo haces tu trabajo?",[],"juu beguéest zuu wéork ziin?"],
+["Ēalā, lēof hlāford, þearle iċ deorfe.","ᛠᛚᚪ ᛚᛖᚩᚠ ᚻᛚᚪᚠᚩᚱᛞ ᚦᛠᚱᛚᛖ ᛁᚳ ᛞᛖᚩᚱᚠᛖ","¡Ay, querido señor, me esfuerzo muchísimo!",[],"éalaa, léof jláavord, zéarle ich déorve."]],
+"g":["El trabajo al que nadie quiere ir","El labrador cuenta que sale al alba con los bueyes y que tiene que arar un campo entero al día. Un æcer era lo que se araba en un día, y de ahí salió la medida de acre.",[0,1,2]]},
+
+{"n":"El invierno del labrador",
+"w":[
+["ġedeorf","ᚷᛖᛞᛖᚩᚱᚠ","fatiga/esfuerzo","y e d é o r f","","yedéorf"],
+["frēoh","ᚠᚱᛖᚩᚻ","libre","f r é o j","","fréoj"],
+["þēow","ᚦᛖᚩᚹ","siervo","z é o w","","zéow"],
+["hungor","ᚻᚢᛝᚩᚱ","hambre","j u ng o r","","júngor"],
+["sorg","ᛋᚩᚱᚷ","pena","s o r g","","sorg"],
+["slǣp","ᛋᛚᚫᛈ","sueño","s l ee p","","sleep"]],
+"f":[
+["nis","ᚾᛁᛋ","no es/no hay","","","nis"],
+["stearc","ᛋᛏᛠᚱᚳ","duro","","","stéark"],
+["durre","ᛞᚢᚱᚱᛖ","atreva","","","dúre"],
+["lūtian","ᛚᚢᛏᛁᚪᚾ","esconderme","","","lúutian"],
+["æt","ᚫᛏ","en (casa)/junto a","","","et"],
+["neom","ᚾᛖᚩᛗ","no soy","","","néom"]],
+"p":[
+["Nis hit swā stearc winter þæt iċ durre lūtian æt hām.","ᚾᛁᛋ ᚻᛁᛏ ᛋᚹᚪ ᛋᛏᛠᚱᚳ ᚹᛁᚾᛏᛖᚱ ᚦᚫᛏ ᛁᚳ ᛞᚢᚱᚱᛖ ᛚᚢᛏᛁᚪᚾ ᚫᛏ ᚻᚪᛗ","No hay invierno tan duro que me atreva a esconderme en casa.",[],"nis jit swaa stéark wínter zet ich dúre lúutian et jaam."],
+["Ġēa lēof, miċel ġedeorf hit is, for þām iċ neom frēoh.","ᛄᛠ ᛚᛖᚩᚠ ᛗᛁᚳᛖᛚ ᚷᛖᛞᛖᚩᚱᚠ ᚻᛁᛏ ᛁᛋ ᚠᚩᚱ ᚦᚪᛗ ᛁᚳ ᚾᛖᚩᛗ ᚠᚱᛖᚩᚻ","Sí, señor, es mucho esfuerzo, porque no soy libre.",[],"yéa léof, míchel yedéorf jit is, for zaam ich néom fréoj."]],
+"g":["Porque no soy libre","Es la frase más triste del Coloquio, y casi la única de aquel tiempo en que habla un siervo. ne se pega al verbo: ne eom es neom, «no soy», y ne is es nis, «no es».",[0,1]]},
+
+{"n":"El pescador",
+"w":[
+["sǣ","ᛋᚫ","mar","s ee","","see"],
+["sċip","ᛋᚳᛁᛈ","barco","s h i p","","ship"],
+["nett","ᚾᛖᛏᛏ","red","n e t t","","net"],
+["hwæl","ᚻᚹᚫᛚ","ballena","j w e l","","jwel"],
+["ǣl","ᚫᛚ","anguila","ee l","","eel"],
+["leax","ᛚᛠᛉ","salmón","l éa ks","","léaks"]],
+"f":[
+["fiscast","ᚠᛁᛋᚳᚪᛋᛏ","pescas","","","fískast"],
+["hwīlum","ᚻᚹᛁᛚᚢᛗ","a veces","","","jwíilum"],
+["dō","ᛞᚩ","hago","","","doo"],
+["ac","ᚪᚳ","pero/sino","","","ak"],
+["seldon","ᛋᛖᛚᛞᚩᚾ","raras veces","","","séldon"],
+["wilt","ᚹᛁᛚᛏ","quieres","","","wilt"],
+["fōn","ᚠᚩᚾ","atrapar","","","foon"],
+["sumne","ᛋᚢᛗᚾᛖ","algún/alguna","","","súmne"],
+["niċ","ᚾᛁᚳ","yo no","","","nich"]],
+"p":[
+["Forhwȳ ne fiscast þū on sǣ?","ᚠᚩᚱᚻᚹᚣ ᚾᛖ ᚠᛁᛋᚳᚪᛋᛏ ᚦᚢ ᚩᚾ ᛋᚫ","¿Por qué no pescas en el mar?",[],"forjwǘü ne fískast zuu on see?"],
+["Hwīlum iċ dō, ac seldon.","ᚻᚹᛁᛚᚢᛗ ᛁᚳ ᛞᚩ ᚪᚳ ᛋᛖᛚᛞᚩᚾ","A veces lo hago, pero raras veces.",[],"jwíilum ich doo, ak séldon."],
+["Wilt þū fōn sumne hwæl?","ᚹᛁᛚᛏ ᚦᚢ ᚠᚩᚾ ᛋᚢᛗᚾᛖ ᚻᚹᚫᛚ","¿Quieres atrapar alguna ballena?",[],"wilt zuu foon súmne jwel?"],
+["Niċ.","ᚾᛁᚳ","Yo no.",[],"nich."]],
+"g":["Yo no","niċ es ne iċ, «no yo»: una manera muy seca de decir que no. Luego explica que prefiere pescar algo que él pueda matar, y no algo que de un golpe lo pueda hundir a él y a sus compañeros.",[0,1,2,3]]},
+
+{"n":"Los oficios",
+"w":[
+["smiþ","ᛋᛗᛁᚦ","herrero","s m i z","","smiz"],
+["bæcere","ᛒᚫᚳᛖᚱᛖ","panadero","b e k e r e","","békere"],
+["hierde","ᚻᛁᛖᚱᛞᛖ","pastor","j í e r d e","","jíerde"],
+["mangere","ᛗᚪᛝᛖᚱᛖ","mercader","m a ng e r e","","mánguere"],
+["sċōwyrhta","ᛋᚳᚩᚹᚣᚱᚻᛏᚪ","zapatero","s h oo w ü r j t a","","shóowürjta"],
+["trēowwyrhta","ᛏᚱᛖᚩᚹᚹᚣᚱᚻᛏᚪ","carpintero","t r é o w w ü r j t a","","tréowwürjta"]],
+"f":[
+["ǣniġ","ᚫᚾᛁᚷ","alguna/alguno","","","éeni"],
+["þing","ᚦᛁᛝ","cosa/cosas","","","zing"],
+["cræft","ᚳᚱᚫᚠᛏ","oficio","","","kreft"],
+["ǣnne","ᚫᚾᚾᛖ","un (acusativo)/un","","","éene"]],
+"p":[
+["Canst þū ǣniġ þing?","ᚳᚪᚾᛋᛏ ᚦᚢ ᚫᚾᛁᚷ ᚦᛁᛝ","¿Sabes hacer alguna cosa?",[],"kanst zuu éeni zing?"],
+["Ǣnne cræft iċ cann.","ᚫᚾᚾᛖ ᚳᚱᚫᚠᛏ ᛁᚳ ᚳᚪᚾᚾ","Sé un oficio.",[],"éene kreft ich kan."]],
+"g":["Quién es más importante","Al final los oficios discuten cuál vale más. El maestro les dice que hagan las paces, y que cada uno haga bien lo suyo: «lo que seas, sélo, porque es gran vergüenza no querer ser lo que uno es».",[0,1]]},
+
+{"n":"El mercader",
+"w":[
+["gold","ᚷᚩᛚᛞ","oro","g o l d","","gold"],
+["seolfor","ᛋᛖᚩᛚᚠᚩᚱ","plata","s é o l v o r","","séolvor"],
+["ġimm","ᚷᛁᛗᛗ","joya","y i m m","","yim"],
+["seolc","ᛋᛖᚩᛚᚳ","seda","s é o l k","","séolk"],
+["glæs","ᚷᛚᚫᛋ","vidrio","g l e s","","gles"],
+["tin","ᛏᛁᚾ","estaño","t i n","","tin"]],
+"f":[
+["hwelċe","ᚻᚹᛖᛚᚳᛖ","qué (plural)","","","jwélche"],
+["ġelǣdst","ᚷᛖᛚᚫᛞᛋᛏ","traes","","","yeléedst"],
+["ūs","ᚢᛋ","nos/a nosotros","","","uus"],
+["pællas","ᛈᚫᛚᛚᚪᛋ","telas de púrpura","","","pélas"],
+["sīdan","ᛋᛁᛞᚪᚾ","sedas","","","síidan"],
+["dēorwierþe","ᛞᛖᚩᚱᚹᛁᛖᚱᚦᛖ","preciosas","","","déorwierde"],
+["ġimmas","ᚷᛁᛗᛗᚪᛋ","joyas","","","yímas"]],
+"p":[
+["Hwelċe þing ġelǣdst þū ūs?","ᚻᚹᛖᛚᚳᛖ ᚦᛁᛝ ᚷᛖᛚᚫᛞᛋᛏ ᚦᚢ ᚢᛋ","¿Qué cosas nos traes?",[],"jwélche zing yeléedst zuu uus?"],
+["Pællas and sīdan, dēorwierþe ġimmas and gold.","ᛈᚫᛚᛚᚪᛋ ᚪᚾᛞ ᛋᛁᛞᚪᚾ ᛞᛖᚩᚱᚹᛁᛖᚱᚦᛖ ᚷᛁᛗᛗᚪᛋ ᚪᚾᛞ ᚷᚩᛚᛞ","Telas de púrpura y sedas, joyas preciosas y oro.",[],"pélas and síidan, déorwierde yímas and gold."]],
+"g":["De lejos","En la tumba de Sutton Hoo, de hacia el año 625, había plata de Constantinopla y granates que quizá vinieran de la India. Era de un rey que casi seguro fue Rædwald, de Anglia Oriental. El casco de la portada es de allí.",[0,1]]},
+
+{"n":"Comer, ir y venir",
+"w":[
+["etan","ᛖᛏᚪᚾ","comer","e t a n","","étan"],
+["drincan","ᛞᚱᛁᚾᚳᚪᚾ","beber","d r i n k a n","","drínkan"],
+["slǣpan","ᛋᛚᚫᛈᚪᚾ","dormir","s l ee p a n","","sléepan"],
+["gān","ᚷᚪᚾ","ir","g aa n","","gaan"],
+["cuman","ᚳᚢᛗᚪᚾ","venir","k u m a n","","kúman"],
+["standan","ᛋᛏᚪᚾᛞᚪᚾ","estar de pie","s t a n d a n","","stándan"]],
+"f":[
+["ǣton","ᚫᛏᚩᚾ","comimos","","","éeton"],
+["druncon","ᛞᚱᚢᚾᚳᚩᚾ","bebimos","","","drúnkon"],
+["slēpon","ᛋᛚᛖᛈᚩᚾ","dormimos","","","sléepon"],
+["gā","ᚷᚪ","ve (ir)","","","gaa"],
+["gǣþ","ᚷᚫᚦ","va","","","gueez"],
+["ōþrum","ᚩᚦᚱᚢᛗ","otro (dativo)/otro","","","óodrum"],
+["cum","ᚳᚢᛗ","ven (aquí)/ven","","","kum"],
+["cymþ","ᚳᚣᛗᚦ","viene","","","kümz"]],
+"p":[
+["And ǣton and druncon and slēpon.","ᚪᚾᛞ ᚫᛏᚩᚾ ᚪᚾᛞ ᛞᚱᚢᚾᚳᚩᚾ ᚪᚾᛞ ᛋᛚᛖᛈᚩᚾ","Y comimos y bebimos y dormimos.",[],"and éeton and drúnkon and sléepon."],
+["Gā, and hē gǣþ.","ᚷᚪ ᚪᚾᛞ ᚻᛖ ᚷᚫᚦ","Ve, y él va.",[],"gaa, and jee gueez."],
+["And tō ōþrum: Cum, and hē cymþ.","ᚪᚾᛞ ᛏᚩ ᚩᚦᚱᚢᛗ ᚳᚢᛗ ᚪᚾᛞ ᚻᛖ ᚳᚣᛗᚦ","Y a otro: Ven, y él viene.",[],"and too óodrum: kum, and jee kümz."]],
+"g":["Verbos que cambian la vocal","etan y ǣton son eat y ate; drincan y druncon, drink y drunk. Los verbos fuertes cambian la vocal para decir el pasado, y el inglés conserva todavía unas decenas.",[0,1,2]]},
+
+{"n":"Ver y oír",
+"w":[
+["sēon","ᛋᛖᚩᚾ","ver","s é o n","","séon"],
+["hīeran","ᚻᛁᛖᚱᚪᚾ","oír","j í e r a n","","jíeran"],
+["sprecan","ᛋᛈᚱᛖᚳᚪᚾ","hablar","s p r e k a n","","sprékan"],
+["seċġan","ᛋᛖᚳᚷᚪᚾ","decir","s e d y a n","","sédyan"],
+["āscian","ᚪᛋᚳᛁᚪᚾ","preguntar","aa s k i a n","","áaskian"],
+["singan","ᛋᛁᛝᚪᚾ","cantar","s i ng a n","","síngan"]],
+"f":[
+["sē","ᛋᛖ","quien/aquel","","","see"],
+["ēaran","ᛠᚱᚪᚾ","oídos","","","éaran"],
+["ġehīerenne","ᚷᛖᚻᛁᛖᚱᛖᚾᚾᛖ","oír (tras tō)/oír","","","yejíerene"],
+["ġehīere","ᚷᛖᚻᛁᛖᚱᛖ","oiga","","","yejíere"],
+["wille","ᚹᛁᛚᛚᛖ","queréis/quiera","","","wíle"]],
+"p":[
+["Sē þe ēaran hæbbe tō ġehīerenne, ġehīere.","ᛋᛖ ᚦᛖ ᛠᚱᚪᚾ ᚻᚫᛒᛒᛖ ᛏᚩ ᚷᛖᚻᛁᛖᚱᛖᚾᚾᛖ ᚷᛖᚻᛁᛖᚱᛖ","Quien tenga oídos para oír, que oiga.",[],"see ze éaran jébe too yejíerene, yejíere."],
+["Hwonne wille ġē singan ǣfen?","ᚻᚹᚩᚾᚾᛖ ᚹᛁᛚᛚᛖ ᚷᛖ ᛋᛁᛝᚪᚾ ᚫᚠᛖᚾ","¿Cuándo queréis cantar las vísperas?",[],"jwóne wíle yee síngan éeven?"]],
+"g":["ċġ","ċġ suena como la j inglesa, parecida a la y de «cónyuge»: seċġan. Es la letra doble de bridge y edge. Las vísperas son el rezo de la tarde, y por eso «cantar la tarde».",[0,1]]},
+
+{"n":"Dar y tomar",
+"w":[
+["sellan","ᛋᛖᛚᛚᚪᚾ","dar","s e l l a n","","sélan"],
+["niman","ᚾᛁᛗᚪᚾ","tomar","n i m a n","","níman"],
+["byċġan","ᛒᚣᚳᚷᚪᚾ","comprar","b ü d y a n","","bǘdyan"],
+["sēċan","ᛋᛖᚳᚪᚾ","buscar","s ee ch a n","","séechan"],
+["findan","ᚠᛁᚾᛞᚪᚾ","encontrar","f i n d a n","","fíndan"],
+["healdan","ᚻᛠᛚᛞᚪᚾ","guardar/sostener","j éa l d a n","","jéaldan"]],
+"f":[
+["syle","ᛋᚣᛚᛖ","da (dar)/dame","","","sǘle"],
+["mē","ᛗᛖ","me/a mí","","","mee"],
+["sylle","ᛋᚣᛚᛚᛖ","doy","","","sǘle"],
+["lustlīċe","ᛚᚢᛋᛏᛚᛁᚳᛖ","con gusto","","","lústliiche"],
+["sylst","ᛋᚣᛚᛋᛏ","das","","","sülst"],
+["swiftne","ᛋᚹᛁᚠᛏᚾᛖ","veloz","","","swíftne"]],
+"p":[
+["Syle mē ānne hafoc.","ᛋᚣᛚᛖ ᛗᛖ ᚪᚾᚾᛖ ᚻᚪᚠᚩᚳ","Dame un halcón.",[],"sǘle mee áane jávok."],
+["Iċ sylle lustlīċe, ġif þū sylst mē ānne swiftne hund.","ᛁᚳ ᛋᚣᛚᛚᛖ ᛚᚢᛋᛏᛚᛁᚳᛖ ᚷᛁᚠ ᚦᚢ ᛋᚣᛚᛋᛏ ᛗᛖ ᚪᚾᚾᛖ ᛋᚹᛁᚠᛏᚾᛖ ᚻᚢᚾᛞ","Lo doy con gusto, si tú me das un perro veloz.",[],"ich sǘle lústliiche, yif zuu sülst mee áane swíftne jund."]],
+"g":["Vender era dar","sellan quería decir dar, y de ahí viene sell, vender. Para tomar se decía niman; el take de hoy es otra palabra de los vikingos. Un halcón por un perro: el trato parece bueno.",[0,1]]},
+
+{"n":"Aprender",
+"w":[
+["leornian","ᛚᛖᚩᚱᚾᛁᚪᚾ","aprender","l é o r n i a n","","léornian"],
+["þenċan","ᚦᛖᚾᚳᚪᚾ","pensar","z e n ch a n","","zénchan"],
+["witan","ᚹᛁᛏᚪᚾ","saber","w i t a n","","wítan"],
+["lufian","ᛚᚢᚠᛁᚪᚾ","amar","l u v i a n","","lúvian"],
+["wyrċan","ᚹᚣᚱᚳᚪᚾ","hacer/fabricar","w ü r ch a n","","wǘrchan"],
+["willan","ᚹᛁᛚᛚᚪᚾ","querer","w i l l a n","","wílan"]],
+"f":[
+["ġeornlīċe","ᛄᛖᚩᚱᚾᛚᛁᚳᛖ","con ganas","","","yéornliiche"],
+["leorniġe","ᛚᛖᚩᚱᚾᛁᚷᛖ","aprendéis","","","léorniye"],
+["nellaþ","ᚾᛖᛚᛚᚪᚦ","no queremos","","","nélaz"],
+["wesan","ᚹᛖᛋᚪᚾ","ser/estar","","","wésan"],
+["stunte","ᛋᛏᚢᚾᛏᛖ","tontas","","","stúnte"],
+["nīetenu","ᚾᛁᛖᛏᛖᚾᚢ","bestias","","","níetenu"]],
+"p":[
+["Forhwȳ swā ġeornlīċe leorniġe ġē?","ᚠᚩᚱᚻᚹᚣ ᛋᚹᚪ ᛄᛖᚩᚱᚾᛚᛁᚳᛖ ᛚᛖᚩᚱᚾᛁᚷᛖ ᚷᛖ","¿Por qué aprendéis con tantas ganas?",[],"forjwǘü swaa yéornliiche léorniye yee?"],
+["For þām wē nellaþ wesan swā stunte nīetenu.","ᚠᚩᚱ ᚦᚪᛗ ᚹᛖ ᚾᛖᛚᛚᚪᚦ ᚹᛖᛋᚪᚾ ᛋᚹᚪ ᛋᛏᚢᚾᛏᛖ ᚾᛁᛖᛏᛖᚾᚢ","Porque no queremos ser como bestias tontas.",[],"for zaam wee nélaz wésan swaa stúnte níetenu."]],
+"g":["Un buen motivo","«Que no saben nada, salvo hierba y agua», añaden los niños. ne se junta con willan igual que con «ser»: nellaþ, no queremos. Queda en la expresión inglesa willy-nilly, «quiera o no quiera».",[0,1]]},
+
+{"n":"La escuela",
+"w":[
+["bōc","ᛒᚩᚳ","libro","b oo k","","book"],
+["lārēow","ᛚᚪᚱᛖᚩᚹ","maestro","l aa r é o w","","láareow"],
+["stæf","ᛋᛏᚫᚠ","letra/bastón","s t e f","","stef"],
+["word","ᚹᚩᚱᛞ","palabra","w o r d","","word"],
+["lār","ᛚᚪᚱ","enseñanza","l aa r","","laar"],
+["leornere","ᛚᛖᚩᚱᚾᛖᚱᛖ","alumno","l é o r n e r e","","léornere"]],
+"f":[
+["willaþ","ᚹᛁᛚᛚᚪᚦ","queremos","","","wílaz"],
+["wīse","ᚹᛁᛋᛖ","sabios","","","wíise"]],
+"p":[
+["And hwæt wille ġē?","ᚪᚾᛞ ᚻᚹᚫᛏ ᚹᛁᛚᛚᛖ ᚷᛖ","¿Y qué queréis vosotros?",[],"and jwet wíle yee?"],
+["Wē willaþ wesan wīse.","ᚹᛖ ᚹᛁᛚᛚᚪᚦ ᚹᛖᛋᚪᚾ ᚹᛁᛋᛖ","Queremos ser sabios.",[],"wee wílaz wésan wíise."]],
+"g":["El rey que aprendió latín","Alfredo de Wessex aprendió latín de mayor, y mandó traducir al inglés «los libros que más necesitan conocer todos los hombres». Quería que todos los jóvenes libres supieran leer en su lengua.",[0,1]]},
+
+{"n":"Las lenguas",
+"w":[
+["sprǣċ","ᛋᛈᚱᚫᚳ","lengua/habla","s p r ee ch","","spreech"],
+["Englisċ","ᛖᛝᛚᛁᛋᚳ","inglés","e ng l i s h","","énglish"],
+["Lǣden","ᛚᚫᛞᛖᚾ","latín","l ee d e n","","léeden"],
+["nama","ᚾᚪᛗᚪ","nombre","n a m a","","náma"],
+["tunge","ᛏᚢᛝᛖ","lengua (de la boca)","t u ng e","","túngue"],
+["folc","ᚠᚩᛚᚳ","pueblo/gente","f o l k","","folk"]],
+"f":[
+["hēr","ᚻᛖᚱ","aquí","","","jeer"],
+["īeġlande","ᛁᛖᚷᛚᚪᚾᛞᛖ","isla (dativo)/isla","","","íeylande"],
+["ġeþēodu","ᚷᛖᚦᛖᚩᛞᚢ","lenguas","","","yezéodu"],
+["Brettisċ","ᛒᚱᛖᛏᛏᛁᛋᚳ","britano","","","brétish"],
+["Sċyttisċ","ᛋᚳᚣᛏᛏᛁᛋᚳ","escoto","","","shǘtish"],
+["Pihtisċ","ᛈᛁᚻᛏᛁᛋᚳ","picto","","","píjtish"],
+["Bōclǣden","ᛒᚩᚳᛚᚫᛞᛖᚾ","latín de los libros","","","bóokleeden"]],
+"p":[
+["And hēr sind on þǣm īeġlande fīf ġeþēodu: Englisċ, Brettisċ, Sċyttisċ, Pihtisċ and Bōclǣden.","ᚪᚾᛞ ᚻᛖᚱ ᛋᛁᚾᛞ ᚩᚾ ᚦᚫᛗ ᛁᛖᚷᛚᚪᚾᛞᛖ ᚠᛁᚠ ᚷᛖᚦᛖᚩᛞᚢ ᛖᛝᛚᛁᛋᚳ ᛒᚱᛖᛏᛏᛁᛋᚳ ᛋᚳᚣᛏᛏᛁᛋᚳ ᛈᛁᚻᛏᛁᛋᚳ ᚪᚾᛞ ᛒᚩᚳᛚᚫᛞᛖᚾ","Y aquí en la isla hay cinco lenguas: inglés, britano, escoto, picto y latín de los libros.",[],"and jeer sind on zeem íeylande fiif yezéodu: énglish, brétish, shǘtish, píjtish and bóokleeden."]],
+"g":["Cinco lenguas en una isla","El britano es el padre del galés, del córnico y del bretón; el escoto, el gaélico, que venía de Irlanda; y el picto se perdió casi sin dejar rastro. El galés, el córnico, el bretón y el gaélico tienen curso en esta app.",[0]]},
+
+{"n":"Los pueblos",
+"w":[
+["Engle","ᛖᛝᛚᛖ","anglos","e ng l e","","éngle"],
+["Seaxe","ᛋᛠᛉᛖ","sajones","s éa ks e","","séakse"],
+["Īotan","ᛁᚩᛏᚪᚾ","jutos","ii o t a n","","íiotan"],
+["Brettas","ᛒᚱᛖᛏᛏᚪᛋ","britanos","b r e t t a s","","brétas"],
+["Dene","ᛞᛖᚾᛖ","daneses","d e n e","","déne"],
+["Wēalas","ᚹᛠᛚᚪᛋ","galeses","w éa l a s","","wéalas"]],
+"f":[
+["Īotum","ᛁᚩᛏᚢᛗ","los jutos","","","íiotum"],
+["Cantware","ᚳᚪᚾᛏᚹᚪᚱᛖ","gente de Kent","","","kántware"]],
+"p":[
+["Of Īotum cōmon Cantware.","ᚩᚠ ᛁᚩᛏᚢᛗ ᚳᚩᛗᚩᚾ ᚳᚪᚾᛏᚹᚪᚱᛖ","De los jutos vinieron los de Kent.",[],"of íiotum kóomon kántware."]],
+"g":["Extranjeros en su casa","wēalh, en plural Wēalas, quería decir extranjero, y así llamaron los recién llegados a los que ya vivían allí: de ahí viene Wales, Gales. Los sajones se llamaban así por el seax, su cuchillo largo.",[0]]},
+
+{"n":"El camino",
+"w":[
+["weġ","ᚹᛖᚷ","camino","w e y","","wey"],
+["bryċġ","ᛒᚱᚣᚳᚷ","puente","b r ü d y","","brüdy"],
+["strǣt","ᛋᛏᚱᚫᛏ","calle/calzada","s t r ee t","","street"],
+["sīþ","ᛋᛁᚦ","viaje","s ii z","","siiz"],
+["tūn","ᛏᚢᚾ","aldea","t uu n","","tuun"],
+["ġeat","ᛄᛠᛏ","portón","y éa t","","yéat"]],
+"f":[
+["swīþe","ᛋᚹᛁᚦᛖ","muy","","","swíide"],
+["sticol","ᛋᛏᛁᚳᚩᛚ","áspero","","","stíkol"]],
+"p":[
+["Se weġ is swīþe nearu and sticol.","ᛋᛖ ᚹᛖᚷ ᛁᛋ ᛋᚹᛁᚦᛖ ᚾᛠᚱᚢ ᚪᚾᛞ ᛋᛏᛁᚳᚩᛚ","El camino es muy estrecho y áspero.",[],"se wey is swíide néaru and stíkol."]],
+"g":["Calzadas de gigantes","strǣt viene del latín strata: eran las calzadas que dejaron los romanos. Un poeta llama a sus ruinas «obra de gigantes». tūn, un cercado con casas, acabó siendo town.",[0]]},
+
+{"n":"Dentro y fuera",
+"w":[
+["ūp","ᚢᛈ","arriba","uu p","","uup"],
+["niþer","ᚾᛁᚦᛖᚱ","abajo","n i d e r","","níder"],
+["inn","ᛁᚾᚾ","adentro","i n n","","in"],
+["ūt","ᚢᛏ","afuera","uu t","","uut"],
+["ēast","ᛠᛋᛏ","este (oriente)/al este","éa s t","","éast"],
+["west","ᚹᛖᛋᛏ","oeste/al oeste","w e s t","","west"]],
+"f":[
+["sċufon","ᛋᚳᚢᚠᚩᚾ","empujaron","","","shúvon"],
+["hiera","ᚻᛁᛖᚱᚪ","sus (otra forma)","","","jíera"],
+["ġewendon","ᚷᛖᚹᛖᚾᛞᚩᚾ","se fueron","","","yewéndon"],
+["him","ᚻᛁᛗ","se/a él","","","jim"],
+["beġeondan","ᛒᛖᚷᛖᚩᚾᛞᚪᚾ","al otro lado de","","","beyéondan"]],
+"p":[
+["Hīe sċufon ūt hiera sċipu, and ġewendon him beġeondan sǣ.","ᚻᛁᛖ ᛋᚳᚢᚠᚩᚾ ᚢᛏ ᚻᛁᛖᚱᚪ ᛋᚳᛁᛈᚢ ᚪᚾᛞ ᚷᛖᚹᛖᚾᛞᚩᚾ ᚻᛁᛗ ᛒᛖᚷᛖᚩᚾᛞᚪᚾ ᛋᚫ","Empujaron afuera sus barcos y se fueron al otro lado del mar.",[],"jíe shúvon uut jíera shípu, and yewéndon jim beyéondan see."]],
+"g":["Cuatro vientos para toda Europa","«Norte», «sur», «este» y «oeste» vienen del inglés antiguo: norþ, sūþ, ēast y west. Los marineros los llevaron al francés, y del francés pasaron al español.",[0]]},
+
+{"n":"El año",
+"w":[
+["ġēar","ᛄᛠᚱ","año (del calendario)/año","y éa r","","yéar"],
+["mōnaþ","ᛗᚩᚾᚪᚦ","mes","m oo n a z","","móonaz"],
+["wucu","ᚹᚢᚳᚢ","semana","w u k u","","wúku"],
+["tīd","ᛏᛁᛞ","hora/tiempo","t ii d","","tiid"],
+["lencten","ᛚᛖᚾᚳᛏᛖᚾ","primavera","l e n k t e n","","lénkten"],
+["hærfest","ᚻᚫᚱᚠᛖᛋᛏ","otoño","j e r v e s t","","jérvest"]],
+"f":[
+["ilcan","ᛁᛚᚳᚪᚾ","mismo","","","ílkan"],
+["ġēare","ᛄᛠᚱᛖ","año (dativo)","","","yéare"],
+["micla","ᛗᛁᚳᛚᚪ","gran","","","míkla"],
+["ġeond","ᛄᛖᚩᚾᛞ","por toda/por","","","yéond"],
+["Angelcynn","ᚪᛝᛖᛚᚳᚣᚾᚾ","el pueblo inglés","","","ánguelkün"]],
+"p":[
+["On þǣm ilcan ġēare wæs se micla hungor ġeond Angelcynn.","ᚩᚾ ᚦᚫᛗ ᛁᛚᚳᚪᚾ ᛄᛠᚱᛖ ᚹᚫᛋ ᛋᛖ ᛗᛁᚳᛚᚪ ᚻᚢᛝᚩᚱ ᛄᛖᚩᚾᛞ ᚪᛝᛖᛚᚳᚣᚾᚾ","En ese mismo año fue la gran hambre por todo el pueblo inglés.",[],"on zeem ílkan yéare wes se míkla júngor yéond ánguelkün."]],
+"g":["La cosecha y los días largos","hærfest, el otoño, es «la cosecha», harvest. lencten es la primavera, cuando los días se alargan, y quedó en Lent, la Cuaresma. Del nombre de una diosa, Ēostre, sacaron Easter.",[0]]},
+
+{"n":"La ropa",
+"w":[
+["sċrūd","ᛋᚳᚱᚢᛞ","ropa","s h r uu d","","shruud"],
+["sċōh","ᛋᚳᚩᚻ","zapato","s h oo j","","shooj"],
+["hæt","ᚻᚫᛏ","sombrero","j e t","","jet"],
+["mentel","ᛗᛖᚾᛏᛖᛚ","manto","m e n t e l","","méntel"],
+["glōf","ᚷᛚᚩᚠ","guante","g l oo f","","gloof"],
+["belt","ᛒᛖᛚᛏ","cinturón","b e l t","","belt"]],
+"f":[
+["sċrȳtt","ᛋᚳᚱᚣᛏᛏ","viste","","","shrüüt"],
+["wel","ᚹᛖᛚ","bien","","","wel"],
+["fētt","ᚠᛖᛏᛏ","alimenta","","","feet"]],
+"p":[
+["Hē sċrȳtt mē wel and fētt.","ᚻᛖ ᛋᚳᚱᚣᛏᛏ ᛗᛖ ᚹᛖᛚ ᚪᚾᛞ ᚠᛖᛏᛏ","Él me viste bien y me alimenta.",[],"jee shrüüt mee wel and feet."]],
+"g":["Broches","La gente se sujetaba el manto con un broche, y los ricos los llevaban de oro y granates. Quien habla es el cazador del rey: a veces, dice, el rey también le da un caballo o un anillo.",[0]]},
+
+{"n":"Cómo te sientes",
+"w":[
+["blīþe","ᛒᛚᛁᚦᛖ","alegre","b l ii d e","","blíide"],
+["sāriġ","ᛋᚪᚱᛁᚷ","triste","s aa r i ·","","sáari"],
+["earm","ᛠᚱᛗ","pobre/brazo","éa r m","","éarm"],
+["hungriġ","ᚻᚢᛝᚱᛁᚷ","hambriento","j u ng r i ·","","júngri"],
+["þurstiġ","ᚦᚢᚱᛋᛏᛁᚷ","sediento","z u r s t i ·","","zúrsti"],
+["wēriġ","ᚹᛖᚱᛁᚷ","cansado","w ee r i ·","","wéeri"]],
+"f":[
+["bēonne","ᛒᛖᚩᚾᚾᛖ","estar (tras tō)/estar","","","béone"]],
+"p":[
+["Gōd is ūs hēr tō bēonne.","ᚷᚩᛞ ᛁᛋ ᚢᛋ ᚻᛖᚱ ᛏᚩ ᛒᛖᚩᚾᚾᛖ","Bueno es para nosotros estar aquí.",[],"good is uus jeer too béone."]],
+"g":["Palabras que cambiaron de vida","sāriġ dio sorry; blīþe, blithe; y wēriġ, weary. sǣliġ quería decir feliz y bendito, y ha terminado siendo silly, tonto. earm se perdió como «pobre» y se quedó en «brazo».",[0]]},
+
+{"n":"Siempre y nunca",
+"w":[
+["ǣfre","ᚫᚠᚱᛖ","siempre/alguna vez","ee v r e","","éevre"],
+["nǣfre","ᚾᚫᚠᚱᛖ","nunca","n ee v r e","","néevre"],
+["oft","ᚩᚠᛏ","a menudo","o f t","","oft"],
+["nū","ᚾᚢ","ahora","n uu","","nuu"],
+["þonne","ᚦᚩᚾᚾᛖ","entonces (luego)/cuando/que","z o n n e","","zóne"],
+["sōna","ᛋᚩᚾᚪ","enseguida","s oo n a","","sóona"]],
+"f":[
+["ġeendaþ","ᚷᛖᛖᚾᛞᚪᚦ","acaba","","","yeéndaz"],
+["betere","ᛒᛖᛏᛖᚱᛖ","mejor","","","bétere"],
+["sāwol","ᛋᚪᚹᚩᛚ","alma","","","sáawol"]],
+"p":[
+["Hēo ne ġeendaþ nǣfre.","ᚻᛖᚩ ᚾᛖ ᚷᛖᛖᚾᛞᚪᚦ ᚾᚫᚠᚱᛖ","Ella no acaba nunca.",[],"jéo ne yeéndaz néevre."],
+["Betere is sēo sāwol þonne se mete.","ᛒᛖᛏᛖᚱᛖ ᛁᛋ ᛋᛖᚩ ᛋᚪᚹᚩᛚ ᚦᚩᚾᚾᛖ ᛋᛖ ᛗᛖᛏᛖ","Mejor es el alma que la comida.",[],"bétere is séo sáawol zóne se méte."]],
+"g":["Negar dos veces","«No acaba nunca» lleva dos negaciones, igual que en español: ne … nǣfre. Al inglés le duró siglos, hasta que los gramáticos decidieron que estaba mal. sōna era «ahora mismo»; soon ya no corre tanto.",[0,1]]},
+
+{"n":"La iglesia",
+"w":[
+["ċiriċe","ᚳᛁᚱᛁᚳᛖ","iglesia","ch i r i ch e","","chíriche"],
+["munuc","ᛗᚢᚾᚢᚳ","monje","m u n u k","","múnuk"],
+["prēost","ᛈᚱᛖᚩᛋᛏ","sacerdote","p r é o s t","","préost"],
+["enġel","ᛖᛝᛖᛚ","ángel","e ndy e l","","éndyel"],
+["bed","ᛒᛖᛞ","oración","b e d","","bed"],
+["bisċop","ᛒᛁᛋᚳᚩᛈ","obispo","b i s h o p","","bíshop"]],
+"f":[
+["ūre","ᚢᚱᛖ","nuestro","","","úure"],
+["heofonum","ᚻᛖᚩᚠᚩᚾᚢᛗ","los cielos","","","jéovonum"],
+["sīe","ᛋᛁᛖ","sea","","","síe"],
+["ġehālgod","ᚷᛖᚻᚪᛚᚷᚩᛞ","santificado","","","yejáalgod"]],
+"p":[
+["Fæder ūre, þū þe eart on heofonum, sīe þīn nama ġehālgod.","ᚠᚫᛞᛖᚱ ᚢᚱᛖ ᚦᚢ ᚦᛖ ᛠᚱᛏ ᚩᚾ ᚻᛖᚩᚠᚩᚾᚢᛗ ᛋᛁᛖ ᚦᛁᚾ ᚾᚪᛗᚪ ᚷᛖᚻᚪᛚᚷᚩᛞ","Padre nuestro, tú que estás en los cielos, santificado sea tu nombre.",[],"féder úure, zuu ze éart on jéovonum, síe ziin náma yejáalgod."]],
+"g":["No angli, sino ángeles","Cuentan que el papa Gregorio vio en Roma a unos esclavos rubios, preguntó de dónde eran, y le dijeron que anglos. «Parecen ángeles», contestó, y en 597 mandó misioneros a Kent.",[0]]},
+
+{"n":"El casco y la espada",
+"w":[
+["helm","ᚻᛖᛚᛗ","casco","j e l m","","jelm"],
+["sweord","ᛋᚹᛖᚩᚱᛞ","espada","s w é o r d","","swéord"],
+["sċield","ᛋᚳᛁᛖᛚᛞ","escudo","s h í e l d","","shíeld"],
+["spere","ᛋᛈᛖᚱᛖ","lanza","s p e r e","","spére"],
+["byrne","ᛒᚣᚱᚾᛖ","cota de malla","b ü r n e","","bǘrne"],
+["seax","ᛋᛠᛉ","cuchillo","s éa ks","","séaks"]],
+"f":[
+["cōm","ᚳᚩᛗ","vine/vino","","","koom"],
+["sibbe","ᛋᛁᛒᛒᛖ","paz","","","síbe"],
+["sendenne","ᛋᛖᚾᛞᛖᚾᚾᛖ","enviar","","","séndene"],
+["sċeal","ᛋᚳᛠᛚ","ha de/debe","","","shéal"],
+["bearme","ᛒᛠᚱᛗᛖ","regazo","","","béarme"],
+["drihtliċ","ᛞᚱᛁᚻᛏᛚᛁᚳ","señorial","","","dríjtlich"],
+["īsern","ᛁᛋᛖᚱᚾ","hierro","","","íisern"]],
+"p":[
+["Ne cōm iċ sibbe tō sendenne, ac sweord.","ᚾᛖ ᚳᚩᛗ ᛁᚳ ᛋᛁᛒᛒᛖ ᛏᚩ ᛋᛖᚾᛞᛖᚾᚾᛖ ᚪᚳ ᛋᚹᛖᚩᚱᛞ","No vine a enviar paz, sino espada.",[],"ne koom ich síbe too séndene, ak swéord."],
+["Sweord sċeal on bearme, drihtliċ īsern.","ᛋᚹᛖᚩᚱᛞ ᛋᚳᛠᛚ ᚩᚾ ᛒᛠᚱᛗᛖ ᛞᚱᛁᚻᛏᛚᛁᚳ ᛁᛋᛖᚱᚾ","La espada ha de estar en el regazo, hierro señorial.",[],"swéord shéal on béarme, dríjtlich íisern."]],
+"g":["El casco de Sutton Hoo","Solo se han encontrado un puñado de cascos anglosajones. El de Sutton Hoo salió roto en cientos de trozos, y rehacerlo llevó años. Las cejas, la nariz y el bigote forman un dragón que vuela con las alas abiertas.",[0,1]]},
+
+{"n":"La guerra",
+"w":[
+["here","ᚻᛖᚱᛖ","ejército (enemigo)/ejército","j e r e","","jére"],
+["fierd","ᚠᛁᛖᚱᛞ","ejército (del reino)","f í e r d","","fíerd"],
+["siġe","ᛋᛁᚷᛖ","victoria","s i y e","","síye"],
+["sibb","ᛋᛁᛒᛒ","paz (tiempo de paz)/paz","s i b b","","sib"],
+["dēaþ","ᛞᛠᚦ","muerte","d éa z","","déaz"],
+["līf","ᛚᛁᚠ","vida","l ii f","","liif"]],
+"f":[
+["fuhton","ᚠᚢᚻᛏᚩᚾ","lucharon","","","fújton"],
+["burg","ᛒᚢᚱᚷ","ciudad (fuerte)/fortaleza","","","burg"],
+["ealne","ᛠᛚᚾᛖ","todo el","","","éalne"],
+["þǣr","ᚦᚫᚱ","allí","","","zeer"],
+["nāmon","ᚾᚪᛗᚩᚾ","tomaron/lograron","","","náamon"]],
+"p":[
+["Hīe fuhton on þā burg ealne dæġ.","ᚻᛁᛖ ᚠᚢᚻᛏᚩᚾ ᚩᚾ ᚦᚪ ᛒᚢᚱᚷ ᛠᛚᚾᛖ ᛞᚫᚷ","Lucharon contra la fortaleza todo el día.",[],"jíe fújton on zaa burg éalne dey."],
+["And þǣr siġe nāmon.","ᚪᚾᛞ ᚦᚫᚱ ᛋᛁᚷᛖ ᚾᚪᛗᚩᚾ","Y allí lograron la victoria.",[],"and zeer síye náamon."]],
+"g":["¿Banda o ejército?","Las leyes lo dejaban claro: hasta siete hombres eran ladrones; de siete a treinta y cinco, una banda; y de ahí para arriba, un here. El ejército del rey se llamaba fierd, para no confundirlos.",[0,1]]},
+
+{"n":"Los daneses",
+"w":[
+["wīcing","ᚹᛁᚳᛁᛝ","vikingo/pirata","w ii k i ng","","wíiking"],
+["flota","ᚠᛚᚩᛏᚪ","flota","f l o t a","","flóta"],
+["strand","ᛋᛏᚱᚪᚾᛞ","playa","s t r a n d","","strand"],
+["stefn","ᛋᛏᛖᚠᚾ","voz/proa","s t e v n","","stevn"],
+["stēor","ᛋᛏᛖᚩᚱ","timón","s t é o r","","stéor"],
+["flōd","ᚠᛚᚩᛞ","marea/inundación","f l oo d","","flood"]],
+"f":[
+["wǣron","ᚹᚫᚱᚩᚾ","fueron/eran","","","wéeron"],
+["ǣrestan","ᚫᚱᛖᛋᛏᚪᚾ","primeros","","","éerestan"],
+["Denisċra","ᛞᛖᚾᛁᛋᚳᚱᚪ","daneses (genitivo)","","","dénishra"],
+["manna","ᛗᚪᚾᚾᚪ","de hombres","","","mána"],
+["Angelcynnes","ᚪᛝᛖᛚᚳᚣᚾᚾᛖᛋ","del pueblo inglés","","","ánguelkünes"],
+["ġesōhton","ᚷᛖᛋᚩᚻᛏᚩᚾ","buscaron","","","yesóojton"]],
+"p":[
+["Þæt wǣron þā ǣrestan sċipu Denisċra manna þe Angelcynnes land ġesōhton.","ᚦᚫᛏ ᚹᚫᚱᚩᚾ ᚦᚪ ᚫᚱᛖᛋᛏᚪᚾ ᛋᚳᛁᛈᚢ ᛞᛖᚾᛁᛋᚳᚱᚪ ᛗᚪᚾᚾᚪ ᚦᛖ ᚪᛝᛖᛚᚳᚣᚾᚾᛖᛋ ᛚᚪᚾᛞ ᚷᛖᛋᚩᚻᛏᚩᚾ","Esos fueron los primeros barcos de hombres daneses que buscaron la tierra del pueblo inglés.",[],"zet wéeron zaa éerestan shípu dénishra mána ze ánguelkünes land yesóojton."]],
+"g":["Tres barcos","Lo cuenta la Crónica en el año 787. El oficial del rey fue a caballo a pedirles que lo acompañaran, porque no sabía quiénes eran, y lo mataron. Pocos años después, en 793, saquearon el monasterio de Lindisfarne.",[0]]},
+
+{"n":"La sala",
+"w":[
+["heall","ᚻᛠᛚᛚ","sala","j éa l l","","jéal"],
+["medu","ᛗᛖᛞᚢ","hidromiel","m e d u","","médu"],
+["bēor","ᛒᛖᚩᚱ","licor","b é o r","","béor"],
+["hearpe","ᚻᛠᚱᛈᛖ","arpa","j éa r p e","","jéarpe"],
+["lēoþ","ᛚᛖᚩᚦ","poema","l é o z","","léoz"],
+["sċop","ᛋᚳᚩᛈ","poeta","s h o p","","shop"]],
+"f":[
+["hearpan","ᚻᛠᚱᛈᚪᚾ","del arpa","","","jéarpan"],
+["swēġ","ᛋᚹᛖᚷ","música/sonido","","","sweey"],
+["swutol","ᛋᚹᚢᛏᚩᛚ","claro","","","swútol"],
+["sang","ᛋᚪᛝ","canto","","","sang"],
+["sċopes","ᛋᚳᚩᛈᛖᛋ","del poeta","","","shópes"]],
+"p":[
+["Þǣr wæs hearpan swēġ, swutol sang sċopes.","ᚦᚫᚱ ᚹᚫᛋ ᚻᛠᚱᛈᚪᚾ ᛋᚹᛖᚷ ᛋᚹᚢᛏᚩᛚ ᛋᚪᛝ ᛋᚳᚩᛈᛖᛋ","Allí había música de arpa, el claro canto del poeta.",[],"zeer wes jéarpan sweey, swútol sang shópes."]],
+"g":["La fiesta que despertó al monstruo","Es de Beowulf: en la sala Heorot cantan cada noche, y fuera, en la oscuridad, el monstruo Grendel no lo soporta. El poema tiene 3182 versos y se salvó en un solo manuscrito, medio quemado.",[0]]},
+
+{"n":"El dragón",
+"w":[
+["draca","ᛞᚱᚪᚳᚪ","dragón","d r a k a","","dráka"],
+["hord","ᚻᚩᚱᛞ","tesoro (escondido)","j o r d","","jord"],
+["beorg","ᛒᛖᚩᚱᚷ","túmulo/monte","b é o r g","","béorg"],
+["ent","ᛖᚾᛏ","gigante","e n t","","ent"],
+["ielf","ᛁᛖᛚᚠ","elfo","í e l f","","íelf"],
+["wyrm","ᚹᚣᚱᛗ","serpiente/gusano","w ü r m","","würm"]],
+"f":[
+["hlǣwe","ᚻᛚᚫᚹᛖ","túmulo (dativo)","","","jléewe"],
+["frōd","ᚠᚱᚩᛞ","viejo y sabio/viejo","","","frood"],
+["frætwum","ᚠᚱᚫᛏᚹᚢᛗ","adornos","","","frétwum"],
+["wlanc","ᚹᛚᚪᚾᚳ","orgulloso","","","wlank"],
+["wætere","ᚹᚫᛏᛖᚱᛖ","agua (dativo)","","","wétere"]],
+"p":[
+["Draca sċeal on hlǣwe, frōd, frætwum wlanc.","ᛞᚱᚪᚳᚪ ᛋᚳᛠᛚ ᚩᚾ ᚻᛚᚫᚹᛖ ᚠᚱᚩᛞ ᚠᚱᚫᛏᚹᚢᛗ ᚹᛚᚪᚾᚳ","El dragón ha de estar en su túmulo, viejo y sabio, orgulloso de sus adornos.",[],"dráka shéal on jléewe, frood, frétwum wlank."],
+["Fisċ sċeal on wætere.","ᚠᛁᛋᚳ ᛋᚳᛠᛚ ᚩᚾ ᚹᚫᛏᛖᚱᛖ","El pez ha de estar en el agua.",[],"fish shéal on wétere."]],
+"g":["Cada cosa en su sitio","Es un poema que dice dónde va cada cosa: el pez en el agua, el rey en su sala y el dragón en su túmulo. Tolkien, que enseñaba inglés antiguo en Oxford, se inspiró en estas palabras para sus dragones, sus ents y sus elfos.",[0,1]]},
+
+{"n":"Los anillos",
+"w":[
+["hring","ᚻᚱᛁᛝ","anillo","j r i ng","","jring"],
+["bēag","ᛒᛠᚷ","brazalete/aro","b éa g","","béag"],
+["māþum","ᛗᚪᚦᚢᛗ","objeto precioso","m aa d u m","","máadum"],
+["ġiefu","ᚷᛁᛖᚠᚢ","regalo","y í e v u","","yíevu"],
+["feoh","ᚠᛖᚩᚻ","riqueza/ganado","f é o j","","féoj"],
+["rūn","ᚱᚢᚾ","secreto/runa","r uu n","","ruun"]],
+"f":[
+["healle","ᚻᛠᛚᛚᛖ","sala (dativo)","","","jéale"],
+["bēagas","ᛒᛠᚷᚪᛋ","brazaletes","","","béagas"],
+["dǣlan","ᛞᚫᛚᚪᚾ","repartir","","","déelan"],
+["biþ","ᛒᛁᚦ","es (siempre)/será","","","biz"],
+["frōfor","ᚠᚱᚩᚠᚩᚱ","consuelo","","","fróovor"],
+["fīra","ᚠᛁᚱᚪ","de los hombres","","","fíira"],
+["ġehwelcum","ᚷᛖᚻᚹᛖᛚᚳᚢᛗ","para cada uno","","","yejwélkum"]],
+"p":[
+["Cyning sċeal on healle bēagas dǣlan.","ᚳᚣᚾᛁᛝ ᛋᚳᛠᛚ ᚩᚾ ᚻᛠᛚᛚᛖ ᛒᛠᚷᚪᛋ ᛞᚫᛚᚪᚾ","El rey ha de repartir brazaletes en su sala.",[],"kǘning shéal on jéale béagas déelan."],
+["Feoh biþ frōfor fīra ġehwelcum.","ᚠᛖᚩᚻ ᛒᛁᚦ ᚠᚱᚩᚠᚩᚱ ᚠᛁᚱᚪ ᚷᛖᚻᚹᛖᛚᚳᚢᛗ","La riqueza es un consuelo para cada uno de los hombres.",[],"féoj biz fróovor fíira yejwélkum."]],
+"g":["El poema de las runas","Un buen rey era «el que da anillos». La segunda frase abre el poema de las runas, que dedica una estrofa a cada una, y empieza por la primera, feoh. Luego avisa: pero hay que repartirla.",[0,1]]},
+
+{"n":"El destino",
+"w":[
+["wyrd","ᚹᚣᚱᛞ","destino","w ü r d","","würd"],
+["mōd","ᛗᚩᛞ","ánimo/mente","m oo d","","mood"],
+["lof","ᛚᚩᚠ","fama","l o f","","lof"],
+["ellen","ᛖᛚᛚᛖᚾ","valor","e l l e n","","élen"],
+["hæleþ","ᚻᚫᛚᛖᚦ","héroe","j e l e z","","jélez"],
+["middanġeard","ᛗᛁᛞᛞᚪᚾᚷᛠᚱᛞ","mundo","m i d d a n y éa r d","","mídanyeard"]],
+"f":[
+["ā","ᚪ","siempre (eternamente)","","","aa"],
+["hīo","ᚻᛁᚩ","ella (otra forma)","","","jíio"],
+["sċel","ᛋᚳᛖᛚ","debe","","","shel"],
+["þæs","ᚦᚫᛋ","de aquello","","","zes"],
+["oferēode","ᚩᚠᛖᚱᛖᚩᛞᛖ","pasó","","","overéode"],
+["þisses","ᚦᛁᛋᛋᛖᛋ","de esto","","","zíses"],
+["mæġ","ᛗᚫᚷ","puede","","","mey"]],
+"p":[
+["Gǣþ ā wyrd swā hīo sċel.","ᚷᚫᚦ ᚪ ᚹᚣᚱᛞ ᛋᚹᚪ ᚻᛁᚩ ᛋᚳᛖᛚ","El destino va siempre como debe.",[],"gueez aa würd swaa jíio shel."],
+["Þæs oferēode, þisses swā mæġ.","ᚦᚫᛋ ᚩᚠᛖᚱᛖᚩᛞᛖ ᚦᛁᛋᛋᛖᛋ ᛋᚹᚪ ᛗᚫᚷ","Aquello pasó, y esto también puede pasar.",[],"zes overéode, zíses swaa mey."]],
+"g":["Esto también pasará","La primera frase es de Beowulf. La segunda es el estribillo de Dēor, un poeta que ha perdido su puesto y se consuela recordando desgracias peores. middanġeard, «el cercado del medio», es la Tierra Media de Tolkien.",[0,1]]}]}

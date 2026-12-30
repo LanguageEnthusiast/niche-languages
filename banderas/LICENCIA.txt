@@ -1,3 +1,4 @@
+wessex.svg es un dibujo propio del dragón dorado de Wessex, hecho para la app.
 elfdaliano.svg es un dibujo inventado para la app.
 griko.svg es un dibujo inventado para la app.
 indoeuropeos.svg es un dibujo inventado para la app: un carro de guerra con dos caballos blancos delante del sol.

@@ -1,0 +1,691 @@
+{
+"titulo": "Textos anglosajones",
+"texto": "El principio de Beowulf, la llegada de los primeros sajones según su Crónica, un lamento que copió Tolkien y una adivinanza del poema de las runas. Toca una línea para ver la traducción y las palabras. Las palabras de los textos no salen en las lecciones.",
+"poemas": [
+{
+"a": "Beowulf",
+"n": "¡Escuchad!",
+"d": "entre los siglos VIII y XI",
+"c": "Así empieza el poema más largo que se conserva en inglés antiguo, con el elogio de un rey danés. Cada verso tiene dos mitades unidas por el mismo sonido inicial.",
+"v": [
+[
+"Hwæt! Wē Gār-Dena in ġēardagum,",
+"ᚻᚹᚫᛏ ᚹᛖ ᚷᚪᚱ ᛞᛖᚾᚪ ᛁᚾ ᛄᛠᚱᛞᚪᚷᚢᛗ",
+"¡Escuchad! Nosotros, de los daneses de las lanzas, en días de antaño,",
+[
+[
+"Hwæt",
+"ᚻᚹᚫᛏ",
+"escuchad"
+],
+[
+"Gār-Dena",
+"ᚷᚪᚱ ᛞᛖᚾᚪ",
+"de los daneses de lanza"
+],
+[
+"ġēardagum",
+"ᛄᛠᚱᛞᚪᚷᚢᛗ",
+"días de antaño"
+]
+],
+"jwet! wee gaar-déna in yéardagum,"
+],
+[
+"þēodcyninga, þrym ġefrūnon,",
+"ᚦᛖᚩᛞᚳᚣᚾᛁᛝᚪ ᚦᚱᚣᛗ ᚷᛖᚠᚱᚢᚾᚩᚾ",
+"de los reyes del pueblo, supimos la gloria:",
+[
+[
+"þēodcyninga",
+"ᚦᛖᚩᛞᚳᚣᚾᛁᛝᚪ",
+"de reyes del pueblo"
+],
+[
+"þrym",
+"ᚦᚱᚣᛗ",
+"gloria"
+],
+[
+"ġefrūnon",
+"ᚷᛖᚠᚱᚢᚾᚩᚾ",
+"supimos"
+]
+],
+"zéodküninga, zrüm yefrúunon,"
+],
+[
+"hū þā æþelingas ellen fremedon.",
+"ᚻᚢ ᚦᚪ ᚫᚦᛖᛚᛁᛝᚪᛋ ᛖᛚᛚᛖᚾ ᚠᚱᛖᛗᛖᛞᚩᚾ",
+"cómo aquellos príncipes hicieron hazañas.",
+[
+[
+"æþelingas",
+"ᚫᚦᛖᛚᛁᛝᚪᛋ",
+"príncipes"
+],
+[
+"ellen",
+"ᛖᛚᛚᛖᚾ",
+"valor"
+],
+[
+"fremedon",
+"ᚠᚱᛖᛗᛖᛞᚩᚾ",
+"hicieron"
+]
+],
+"juu zaa édelingas élen frémedon."
+],
+[
+"Oft Sċyld Sċēfing sċeaþena þrēatum,",
+"ᚩᚠᛏ ᛋᚳᚣᛚᛞ ᛋᚳᛖᚠᛁᛝ ᛋᚳᛠᚦᛖᚾᚪ ᚦᚱᛠᛏᚢᛗ",
+"Muchas veces Scyld Scefing a tropas de enemigos,",
+[
+[
+"Oft",
+"ᚩᚠᛏ",
+"a menudo"
+],
+[
+"sċeaþena",
+"ᛋᚳᛠᚦᛖᚾᚪ",
+"de enemigos"
+],
+[
+"þrēatum",
+"ᚦᚱᛠᛏᚢᛗ",
+"tropas"
+]
+],
+"oft shüld shéeving shéadena zréatum,"
+],
+[
+"monegum mǣġþum, meodosetla oftēah,",
+"ᛗᚩᚾᛖᚷᚢᛗ ᛗᚫᚷᚦᚢᛗ ᛗᛖᚩᛞᚩᛋᛖᛏᛚᚪ ᚩᚠᛏᛠᚻ",
+"a muchos pueblos, les quitó los bancos del hidromiel,",
+[
+[
+"mǣġþum",
+"ᛗᚫᚷᚦᚢᛗ",
+"pueblos"
+],
+[
+"meodosetla",
+"ᛗᛖᚩᛞᚩᛋᛖᛏᛚᚪ",
+"bancos del hidromiel"
+],
+[
+"oftēah",
+"ᚩᚠᛏᛠᚻ",
+"quitó"
+]
+],
+"mónegum méeydum, méodosetla oftéaj,"
+],
+[
+"egsode eorlas, syþþan ǣrest wearþ",
+"ᛖᚷᛋᚩᛞᛖ ᛖᚩᚱᛚᚪᛋ ᛋᚣᚦᚦᚪᚾ ᚫᚱᛖᛋᛏ ᚹᛠᚱᚦ",
+"aterró a los guerreros, después de que al principio",
+[
+[
+"egsode",
+"ᛖᚷᛋᚩᛞᛖ",
+"aterró"
+],
+[
+"syþþan",
+"ᛋᚣᚦᚦᚪᚾ",
+"después de que"
+],
+[
+"ǣrest",
+"ᚫᚱᛖᛋᛏ",
+"al principio"
+]
+],
+"égsode éorlas, sǘzan éerest wéarz"
+],
+[
+"fēasċeaft funden. Hē þæs frōfre ġebād,",
+"ᚠᛠᛋᚳᛠᚠᛏ ᚠᚢᚾᛞᛖᚾ ᚻᛖ ᚦᚫᛋ ᚠᚱᚩᚠᚱᛖ ᚷᛖᛒᚪᛞ",
+"lo encontraran sin nada. De eso tuvo consuelo:",
+[
+[
+"fēasċeaft",
+"ᚠᛠᛋᚳᛠᚠᛏ",
+"sin nada"
+],
+[
+"funden",
+"ᚠᚢᚾᛞᛖᚾ",
+"encontrado"
+],
+[
+"frōfre",
+"ᚠᚱᚩᚠᚱᛖ",
+"consuelo"
+],
+[
+"ġebād",
+"ᚷᛖᛒᚪᛞ",
+"vivió para ver"
+]
+],
+"féasheaft fúnden. jee zes fróovre yebáad,"
+],
+[
+"wēox under wolcnum, weorþmyndum þāh,",
+"ᚹᛖᚩᛉ ᚢᚾᛞᛖᚱ ᚹᚩᛚᚳᚾᚢᛗ ᚹᛖᚩᚱᚦᛗᚣᚾᛞᚢᛗ ᚦᚪᚻ",
+"creció bajo las nubes, prosperó en honores,",
+[
+[
+"wēox",
+"ᚹᛖᚩᛉ",
+"creció"
+],
+[
+"wolcnum",
+"ᚹᚩᛚᚳᚾᚢᛗ",
+"nubes"
+],
+[
+"weorþmyndum",
+"ᚹᛖᚩᚱᚦᛗᚣᚾᛞᚢᛗ",
+"honores"
+]
+],
+"wéoks únder wólknum, wéordmündum zaaj,"
+],
+[
+"oþþæt him ǣġhwylċ þāra ymbsittendra",
+"ᚩᚦᚦᚫᛏ ᚻᛁᛗ ᚫᚷᚻᚹᚣᛚᚳ ᚦᚪᚱᚪ ᚣᛗᛒᛋᛁᛏᛏᛖᚾᛞᚱᚪ",
+"hasta que todos los pueblos de alrededor,",
+[
+[
+"oþþæt",
+"ᚩᚦᚦᚫᛏ",
+"hasta que"
+],
+[
+"ǣġhwylċ",
+"ᚫᚷᚻᚹᚣᛚᚳ",
+"cada uno"
+],
+[
+"ymbsittendra",
+"ᚣᛗᛒᛋᛁᛏᛏᛖᚾᛞᚱᚪ",
+"vecinos de alrededor"
+]
+],
+"ozét jim éeyjwülch záara ǘmbsitendra"
+],
+[
+"ofer hronrāde hȳran sċolde,",
+"ᚩᚠᛖᚱ ᚻᚱᚩᚾᚱᚪᛞᛖ ᚻᚣᚱᚪᚾ ᛋᚳᚩᛚᛞᛖ",
+"por el camino de la ballena, tuvieron que obedecerle",
+[
+[
+"hronrāde",
+"ᚻᚱᚩᚾᚱᚪᛞᛖ",
+"camino de la ballena, el mar"
+],
+[
+"hȳran",
+"ᚻᚣᚱᚪᚾ",
+"obedecer"
+]
+],
+"óver jrónraade jǘüran shólde,"
+],
+[
+"gomban ġyldan. Þæt wæs gōd cyning!",
+"ᚷᚩᛗᛒᚪᚾ ᚷᚣᛚᛞᚪᚾ ᚦᚫᛏ ᚹᚫᛋ ᚷᚩᛞ ᚳᚣᚾᛁᛝ",
+"y pagarle tributo. ¡Ese fue un buen rey!",
+[
+[
+"gomban",
+"ᚷᚩᛗᛒᚪᚾ",
+"tributo"
+],
+[
+"ġyldan",
+"ᚷᚣᛚᛞᚪᚾ",
+"pagar"
+],
+[
+"gōd cyning",
+"ᚷᚩᛞ ᚳᚣᚾᛁᛝ",
+"buen rey"
+]
+],
+"gómban yǘldan. zet wes good kǘning!"
+]
+],
+"q": [
+[
+"¿Qué es el camino de la ballena?",
+"El mar",
+"El río",
+"La nieve"
+],
+[
+"¿Cómo encontraron a Scyld de niño?",
+"Sin nada",
+"Con un tesoro",
+"Con su madre"
+],
+[
+"¿Qué tuvieron que pagarle los vecinos?",
+"Tributo",
+"Una boda",
+"Un barco"
+]
+]
+},
+{
+"a": "Crónica anglosajona",
+"n": "Hengest y Horsa",
+"d": "sobre el año 449",
+"c": "Los britanos pidieron ayuda a dos hermanos sajones, y salió muy mal. Hengest quiere decir «semental» y Horsa, «caballo».",
+"v": [
+[
+"Henġest and Horsa, fram Wyrtġeorne ġelaþode, Bretta cyninge, ġesōhton Bretene,",
+"ᚻᛖᛝᛖᛋᛏ ᚪᚾᛞ ᚻᚩᚱᛋᚪ ᚠᚱᚪᛗ ᚹᚣᚱᛏᚷᛖᚩᚱᚾᛖ ᚷᛖᛚᚪᚦᚩᛞᛖ ᛒᚱᛖᛏᛏᚪ ᚳᚣᚾᛁᛝᛖ ᚷᛖᛋᚩᚻᛏᚩᚾ ᛒᚱᛖᛏᛖᚾᛖ",
+"Hengest y Horsa, invitados por Vortigern, rey de los britanos, vinieron a Bretaña,",
+[
+[
+"ġelaþode",
+"ᚷᛖᛚᚪᚦᚩᛞᛖ",
+"invitados"
+],
+[
+"Bretta",
+"ᛒᚱᛖᛏᛏᚪ",
+"de los britanos"
+],
+[
+"ġesōhton",
+"ᚷᛖᛋᚩᚻᛏᚩᚾ",
+"buscaron"
+]
+],
+"jéndyest and jórsa, fram wǘrtyeorne yeládode, bréta kǘningue, yesóojton brétene,"
+],
+[
+"ǣrest Brettum tō fultume, ac hīe eft on hīe fuhton.",
+"ᚫᚱᛖᛋᛏ ᛒᚱᛖᛏᛏᚢᛗ ᛏᚩ ᚠᚢᛚᛏᚢᛗᛖ ᚪᚳ ᚻᛁᛖ ᛖᚠᛏ ᚩᚾ ᚻᛁᛖ ᚠᚢᚻᛏᚩᚾ",
+"primero en ayuda de los britanos, pero después lucharon contra ellos.",
+[
+[
+"fultume",
+"ᚠᚢᛚᛏᚢᛗᛖ",
+"ayuda"
+],
+[
+"eft",
+"ᛖᚠᛏ",
+"después"
+],
+[
+"fuhton",
+"ᚠᚢᚻᛏᚩᚾ",
+"lucharon"
+]
+],
+"éerest brétum too fúltume, ak jíe eft on jíe fújton."
+],
+[
+"Se cyning hēt hīe feohtan onġēan Peohtas;",
+"ᛋᛖ ᚳᚣᚾᛁᛝ ᚻᛖᛏ ᚻᛁᛖ ᚠᛖᚩᚻᛏᚪᚾ ᚩᚾᚷᛠᚾ ᛈᛖᚩᚻᛏᚪᛋ",
+"El rey les mandó luchar contra los pictos;",
+[
+[
+"hēt",
+"ᚻᛖᛏ",
+"mandó"
+],
+[
+"feohtan",
+"ᚠᛖᚩᚻᛏᚪᚾ",
+"luchar"
+],
+[
+"onġēan",
+"ᚩᚾᚷᛠᚾ",
+"contra"
+],
+[
+"Peohtas",
+"ᛈᛖᚩᚻᛏᚪᛋ",
+"pictos"
+]
+],
+"se kǘning jeet jíe féojtan onyéan péojtas;"
+],
+[
+"and hīe swā dydon, and siġe hæfdon swā hwǣr swā hīe cōmon.",
+"ᚪᚾᛞ ᚻᛁᛖ ᛋᚹᚪ ᛞᚣᛞᚩᚾ ᚪᚾᛞ ᛋᛁᚷᛖ ᚻᚫᚠᛞᚩᚾ ᛋᚹᚪ ᚻᚹᚫᚱ ᛋᚹᚪ ᚻᛁᛖ ᚳᚩᛗᚩᚾ",
+"y así lo hicieron, y tuvieron la victoria adondequiera que fueron.",
+[
+[
+"dydon",
+"ᛞᚣᛞᚩᚾ",
+"hicieron"
+],
+[
+"siġe",
+"ᛋᛁᚷᛖ",
+"victoria"
+],
+[
+"swā hwǣr swā",
+"ᛋᚹᚪ ᚻᚹᚫᚱ ᛋᚹᚪ",
+"dondequiera que"
+]
+],
+"and jíe swaa dǘdon, and síye jéfdon swaa jweer swaa jíe kóomon."
+],
+[
+"Hīe þā sendon tō Angle, and hēton him sendan māran fultum;",
+"ᚻᛁᛖ ᚦᚪ ᛋᛖᚾᛞᚩᚾ ᛏᚩ ᚪᛝᛚᛖ ᚪᚾᛞ ᚻᛖᛏᚩᚾ ᚻᛁᛗ ᛋᛖᚾᛞᚪᚾ ᛗᚪᚱᚪᚾ ᚠᚢᛚᛏᚢᛗ",
+"Entonces mandaron aviso a Anglia, y pidieron que les enviaran más ayuda;",
+[
+[
+"sendon",
+"ᛋᛖᚾᛞᚩᚾ",
+"mandaron"
+],
+[
+"Angle",
+"ᚪᛝᛚᛖ",
+"Anglia"
+],
+[
+"māran",
+"ᛗᚪᚱᚪᚾ",
+"más"
+]
+],
+"jíe zaa séndon too ángle, and jéeton jim séndan máaran fúltum;"
+],
+[
+"and hēton him seċġan Bretwēala nāhtnesse and þæs landes cysta.",
+"ᚪᚾᛞ ᚻᛖᛏᚩᚾ ᚻᛁᛗ ᛋᛖᚳᚷᚪᚾ ᛒᚱᛖᛏᚹᛠᛚᚪ ᚾᚪᚻᛏᚾᛖᛋᛋᛖ ᚪᚾᛞ ᚦᚫᛋ ᛚᚪᚾᛞᛖᛋ ᚳᚣᛋᛏᚪ",
+"y que les contaran la cobardía de los britanos y lo buena que era la tierra.",
+[
+[
+"seċġan",
+"ᛋᛖᚳᚷᚪᚾ",
+"decir"
+],
+[
+"nāhtnesse",
+"ᚾᚪᚻᛏᚾᛖᛋᛋᛖ",
+"cobardía"
+],
+[
+"cysta",
+"ᚳᚣᛋᛏᚪ",
+"bondades"
+]
+],
+"and jéeton jim sédyan brétweala náajtnese and zes lándes kǘsta."
+]
+],
+"q": [
+[
+"¿Quién los invitó?",
+"El rey de los britanos",
+"Los pictos",
+"El papa"
+],
+[
+"¿Qué contaron de aquella tierra?",
+"Que era buena",
+"Que no había nada",
+"Que hacía frío"
+],
+[
+"¿Qué hicieron al final?",
+"Volverse contra los britanos",
+"Irse a casa",
+"Hacerse monjes"
+]
+]
+},
+{
+"a": "Anónimo",
+"n": "¿Adónde fue el caballo?",
+"d": "El errante, antes del año 1000",
+"c": "Un guerrero sin señor mira unas ruinas. Tolkien lo imitó en la canción de Rohan de «El Señor de los Anillos».",
+"v": [
+[
+"Hwǣr cwōm mearg? Hwǣr cwōm mago? Hwǣr cwōm māþþumġyfa?",
+"ᚻᚹᚫᚱ ᚳᚹᚩᛗ ᛗᛠᚱᚷ ᚻᚹᚫᚱ ᚳᚹᚩᛗ ᛗᚪᚷᚩ ᚻᚹᚫᚱ ᚳᚹᚩᛗ ᛗᚪᚦᚦᚢᛗᚷᚣᚠᚪ",
+"¿Adónde fue el caballo? ¿Adónde el joven? ¿Adónde el que daba tesoros?",
+[
+[
+"mearg",
+"ᛗᛠᚱᚷ",
+"caballo"
+],
+[
+"mago",
+"ᛗᚪᚷᚩ",
+"joven"
+],
+[
+"māþþumġyfa",
+"ᛗᚪᚦᚦᚢᛗᚷᚣᚠᚪ",
+"dador de tesoros"
+]
+],
+"jweer kwoom méarg? jweer kwoom mágo? jweer kwoom máazumyüva?"
+],
+[
+"Hwǣr cwōm symbla ġesetu? Hwǣr sindon seledrēamas?",
+"ᚻᚹᚫᚱ ᚳᚹᚩᛗ ᛋᚣᛗᛒᛚᚪ ᚷᛖᛋᛖᛏᚢ ᚻᚹᚫᚱ ᛋᛁᚾᛞᚩᚾ ᛋᛖᛚᛖᛞᚱᛠᛗᚪᛋ",
+"¿Adónde los asientos del banquete? ¿Dónde están las alegrías de la sala?",
+[
+[
+"symbla",
+"ᛋᚣᛗᛒᛚᚪ",
+"de los banquetes"
+],
+[
+"ġesetu",
+"ᚷᛖᛋᛖᛏᚢ",
+"asientos"
+],
+[
+"seledrēamas",
+"ᛋᛖᛚᛖᛞᚱᛠᛗᚪᛋ",
+"alegrías de la sala"
+]
+],
+"jweer kwoom sǘmbla yesétu? jweer síndon séledreamas?"
+],
+[
+"Ēalā beorht bune! Ēalā byrnwiga!",
+"ᛠᛚᚪ ᛒᛖᚩᚱᚻᛏ ᛒᚢᚾᛖ ᛠᛚᚪ ᛒᚣᚱᚾᚹᛁᚷᚪ",
+"¡Ay, copa brillante! ¡Ay, guerrero de la cota!",
+[
+[
+"beorht",
+"ᛒᛖᚩᚱᚻᛏ",
+"brillante"
+],
+[
+"bune",
+"ᛒᚢᚾᛖ",
+"copa"
+],
+[
+"byrnwiga",
+"ᛒᚣᚱᚾᚹᛁᚷᚪ",
+"guerrero con cota"
+]
+],
+"éalaa béorjt búne! éalaa bǘrnwiga!"
+],
+[
+"Ēalā þēodnes þrym! Hū sēo þrāg ġewāt,",
+"ᛠᛚᚪ ᚦᛖᚩᛞᚾᛖᛋ ᚦᚱᚣᛗ ᚻᚢ ᛋᛖᚩ ᚦᚱᚪᚷ ᚷᛖᚹᚪᛏ",
+"¡Ay, gloria del príncipe! Cómo se fue aquel tiempo,",
+[
+[
+"þēodnes",
+"ᚦᛖᚩᛞᚾᛖᛋ",
+"del príncipe"
+],
+[
+"þrāg",
+"ᚦᚱᚪᚷ",
+"tiempo"
+],
+[
+"ġewāt",
+"ᚷᛖᚹᚪᛏ",
+"se fue"
+]
+],
+"éalaa zéodnes zrüm! juu séo zraag yewáat,"
+],
+[
+"ġenāp under nihthelm, swā hēo nō wǣre!",
+"ᚷᛖᚾᚪᛈ ᚢᚾᛞᛖᚱ ᚾᛁᚻᛏᚻᛖᛚᛗ ᛋᚹᚪ ᚻᛖᚩ ᚾᚩ ᚹᚫᚱᛖ",
+"se oscureció bajo el casco de la noche, como si no hubiera sido.",
+[
+[
+"ġenāp",
+"ᚷᛖᚾᚪᛈ",
+"se oscureció"
+],
+[
+"nihthelm",
+"ᚾᛁᚻᛏᚻᛖᛚᛗ",
+"casco de la noche"
+],
+[
+"nō",
+"ᚾᚩ",
+"no"
+]
+],
+"yenáap únder níjtjelm, swaa jéo noo wéere!"
+]
+],
+"q": [
+[
+"¿Qué es el casco de la noche?",
+"La oscuridad",
+"Un yelmo negro",
+"La luna"
+],
+[
+"¿Quién es el que daba tesoros?",
+"El señor",
+"Un ladrón",
+"Un mercader"
+]
+]
+},
+{
+"a": "Poema de las runas",
+"n": "La runa del hielo",
+"d": "siglos VIII a X",
+"c": "Cada estrofa describe el nombre de una runa. Esta es la de ᛁ, īs.",
+"v": [
+[
+"Īs biþ oferċeald, unġemetum slidor,",
+"ᛁᛋ ᛒᛁᚦ ᚩᚠᛖᚱᚳᛠᛚᛞ ᚢᚾᚷᛖᛗᛖᛏᚢᛗ ᛋᛚᛁᛞᚩᚱ",
+"El hielo es muy frío, resbaladizo sin medida;",
+[
+[
+"oferċeald",
+"ᚩᚠᛖᚱᚳᛠᛚᛞ",
+"muy frío"
+],
+[
+"unġemetum",
+"ᚢᚾᚷᛖᛗᛖᛏᚢᛗ",
+"sin medida"
+],
+[
+"slidor",
+"ᛋᛚᛁᛞᚩᚱ",
+"resbaladizo"
+]
+],
+"iis biz óvercheald, únyemetum slídor,"
+],
+[
+"glisnaþ glæshlūttur, ġimmum ġelīcust,",
+"ᚷᛚᛁᛋᚾᚪᚦ ᚷᛚᚫᛋᚻᛚᚢᛏᛏᚢᚱ ᚷᛁᛗᛗᚢᛗ ᚷᛖᛚᛁᚳᚢᛋᛏ",
+"brilla claro como el vidrio, lo más parecido a las joyas;",
+[
+[
+"glisnaþ",
+"ᚷᛚᛁᛋᚾᚪᚦ",
+"brilla"
+],
+[
+"glæshlūttur",
+"ᚷᛚᚫᛋᚻᛚᚢᛏᛏᚢᚱ",
+"claro como vidrio"
+],
+[
+"ġelīcust",
+"ᚷᛖᛚᛁᚳᚢᛋᛏ",
+"lo más parecido"
+]
+],
+"glísnaz glésjluutur, yímum yelíikust,"
+],
+[
+"flōr forste ġeworuht, fæġer ansȳne.",
+"ᚠᛚᚩᚱ ᚠᚩᚱᛋᛏᛖ ᚷᛖᚹᚩᚱᚢᚻᛏ ᚠᚫᚷᛖᚱ ᚪᚾᛋᚣᚾᛖ",
+"un suelo hecho por la helada, hermoso de ver.",
+[
+[
+"flōr",
+"ᚠᛚᚩᚱ",
+"suelo"
+],
+[
+"forste",
+"ᚠᚩᚱᛋᛏᛖ",
+"por la helada"
+],
+[
+"ġeworuht",
+"ᚷᛖᚹᚩᚱᚢᚻᛏ",
+"hecho"
+],
+[
+"fæġer",
+"ᚠᚫᚷᛖᚱ",
+"hermoso"
+]
+],
+"floor fórste yewórujt, féyer ánsüüne."
+]
+],
+"q": [
+[
+"¿A qué se parece el hielo?",
+"A las joyas",
+"Al pan",
+"A la sangre"
+],
+[
+"¿Quién hizo ese suelo?",
+"La helada",
+"Un gigante",
+"El rey"
+]
+]
+}
+]
+}
