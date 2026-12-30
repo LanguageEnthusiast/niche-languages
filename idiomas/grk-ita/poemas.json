@@ -1,0 +1,57 @@
+{"titulo":"Canciones griko",
+"texto":"Una serenata que hoy es casi un himno, una canción de amor recogida en 1866 y un canto burlón. Toca un verso para ver la traducción y las palabras. Las palabras de los textos no salen en las lecciones.",
+
+"poemas":[
+{"a":"Vito Domenico Palumbo",
+"n":"Kalinifta",
+"d":"finales del siglo XIX",
+"c":"La serenata más famosa en griko. Palumbo (1854-1918) la llamó «Matinata».",
+"v":[
+["Ti en glicèa tusi nifta, ti en òria","ti en glichéa túsi nífta, ti en ória","Qué dulce es esta noche, qué bonita,",[["glicèa","glichéa","dulce"],["tusi","túsi","esta"],["nifta","nífta","noche"],["òria","ória","bonita"]]],
+["c'evò 'e pplonno pensèonta s'esèna","chevó e pplónno penséonta seséna","y yo no duermo pensando en ti",[["c'evò","chevó","y yo"],["pplonno","pplónno","duermo"],["pensèonta","penséonta","pensando"]]],
+["c'ettù mpì sti ffenèstra-su, agàpi-mu,","chettú mpi sti ffenéstra-su, agápi-mu,","y aquí, detrás de tu ventana, amor mío,",[["ettù","ettú","aquí"],["mpì","mpi","detrás"],["agàpi-mu","agápi-mu","amor mío"]]],
+["tis kardìa-mmu su nifto ti ppena.","tis kardía-mmu su nífto ti ppéna.","de mi corazón te abro la pena.",[["kardìa-mmu","kardía-mmu","mi corazón"],["nifto","nífto","abro"],["ppena","ppéna","pena"]]],
+["Evò panta s'esèna pensèo,","evó pánta seséna penséo,","Yo siempre pienso en ti,",[["panta","pánta","siempre"],["pensèo","penséo","pienso"]]],
+["jatì sena, fsichì-mmu, gapò,","yatí séna, fsijí-mmu, gapó,","porque a ti, alma mía, te amo,",[["jatì","yatí","porque"],["fsichì-mmu","fsijí-mmu","alma mía"],["gapò","gapó","amo"]]],
+["ce pu pao, pu sirno, pu steo","che pu páo, pu sírno, pu stéo","y donde voy, donde me arrastro, donde estoy",[["pao","páo","voy"],["sirno","sírno","me arrastro"],["steo","stéo","estoy"]]],
+["sti kkardìa panta sena vastò.","sti kkardía pánta séna vastó.","en el corazón siempre te llevo.",[["kkardìa","kkardía","corazón"],["vastò","vastó","llevo"]]],
+["T'asteràcia pu panu me vlèpune","tasterácha pu pánu me vlépune","Las estrellitas de arriba me miran",[["asteràcia","asterácha","estrellitas"],["panu","pánu","arriba"],["vlèpune","vlépune","miran"]]],
+["ce m'o fengo krifìzzun nomèna","che mo féngo krifítsun noména","y con la luna cuchichean juntas,",[["fengo","féngo","luna"],["krifìzzun","krifítsun","cuchichean"]]],
+["ce jelù ce mu lèune: ston ànemo","che yelú che mu léune: ston ánemo","y ríen y me dicen: al viento",[["jelù","yelú","ríen"],["lèune","léune","dicen"],["ànemo","ánemo","viento"]]],
+["ta traùdia pelìs, ì chamèna.","ta traúdia pelís, i jaména.","tiras las canciones, están perdidas.",[["traùdia","traúdia","canciones"],["pelìs","pelís","tiras"],["chamèna","jaména","perdidas"]]],
+["Kalinìfta! Se finno ce feo,","kalinífta! se fínno che féo,","¡Buenas noches! Te dejo y me voy;",[["finno","fínno","dejo"],["feo","féo","me voy"]]],
+["plàja esù ti 'vò pirta prikò,","pláya esú ti vo pírta prikó,","duerme tú, que yo me fui amargo,",[["plàja","pláya","duerme"],["pirta","pírta","me fui"],["prikò","prikó","amargo"]]],
+["ma pu pao, pu sirno, pu steo","ma pu páo, pu sírno, pu stéo","pero donde voy, donde me arrastro, donde estoy",[["ma","ma","pero"]]],
+["sti kkardìa panta sena vastò.","sti kkardía pánta séna vastó.","en el corazón siempre te llevo.",[["sena","séna","a ti"]]]],
+"q":[
+["¿Desde dónde canta?","Desde detrás de la ventana","Desde el mar","Desde la iglesia"],
+["¿Quién se ríe de él?","Las estrellas","Los vecinos","La madre de ella"],
+["¿Cómo se va?","Amargo","Contento","Dormido"]]},
+
+{"a":"Canto de Corigliano",
+"n":"Sol mío",
+"d":"recogido hacia 1866",
+"c":"Un enamorado le pregunta al sol, que lo ha visto todo.",
+"v":[
+["Ìjo-mu, i pu pai? Mino na di","íyo-mu, i pu pái? míno na di","Sol mío, ¿y adónde vas? Párate a ver",[["ìjo-mu","íyo-mu","sol mío"],["pai","pái","vas"],["mino","míno","párate"],["di","di","ver"]]],
+["Ìjo-mu, pu to kosmo i pratì,","íyo-mu, pu to kósmo i pratí,","Sol mío, que caminas por el mundo,",[["kosmo","kósmo","mundo"],["pratì","pratí","caminas"]]],
+["òria sekùndu tui ide tino?","ória sekúndu túi íde tíno?","¿has visto a alguna bonita como ella?",[["òria","ória","bonita"],["sekùndu","sekúndu","como"],["ide","íde","has visto"]]],
+["Ìjo-mu, pu to kosmo i pratimmèna","íyo-mu, pu to kósmo i pratimména","Sol mío, que has caminado el mundo,",[["pratimmèna","pratimména","has caminado"]]],
+["òria sekùndu tui 'en i domèna.","ória sekúndu túi en i doména.","bonita como ella no la has visto.",[["tui","túi","ella"],["'en","en","no"],["domèna","doména","has visto"]]]],
+"q":[
+["¿A quién le pregunta?","Al sol","A la luna","A su madre"],
+["¿Qué responde él mismo?","Que no hay otra tan bonita","Que se ha ido","Que tiene sueño"]]},
+
+{"a":"Canto popular",
+"n":"La semana de la perezosa",
+"d":"tradicional",
+"c":"Un dispetto, una burla. Contesta alguien que nunca encuentra día para trabajar.",
+"v":[
+["I deftera ce i triti cascio,","i deftéra che i tríti kásho,","El lunes y el martes, siéntate;",[["deftera","deftéra","lunes"],["triti","tríti","martes"],["cascio","kásho","siéntate"]]],
+["i tètrai mi polemìsi,","i tétrai mi polemísi,","el miércoles, no trabajes,",[["tètrai","tétrai","miércoles"],["mi","mi","no"],["polemìsi","polemísi","trabajes"]]],
+["ce amo i pefti, amo sti mesi!","che ámo i péfti, ámo sti mési!","y ve el jueves, ve a la plaza!",[["amo","ámo","ve"],["pefti","péfti","jueves"],["mesi","mési","plaza"]]],
+["I prassaì ce o samba es to fanò:","i prassaí che o sámba es to fanó:","El viernes y el sábado, al espejo:",[["prassaì","prassaí","viernes"],["samba","sámba","sábado"],["fanò","fanó","espejo"]]],
+["i ciuriacì 'vo posse polemò?","i churiachí vo pósse polemó?","y el domingo, ¿cómo voy a trabajar?",[["ciuriacì","churiachí","domingo"],["polemò","polemó","trabajo"]]]],
+"q":[
+["¿Qué hace el jueves?","Va a la plaza","Trabaja","Duerme"],
+["¿Y el viernes y el sábado?","Se mira al espejo","Va al campo","Hace pan"]]}]}

@@ -1,6 +1,7 @@
 {"niveles":[
 ["A0","El fuego y el carro","La familia, preguntar, reyes y dioses, la casa, los animales, el cielo, la tierra y el carro.",[0,1,2,3,4,5,6,7,8,9,10,11]],
-["A1","La fama que no se marchita","Contar, el cuerpo, describir, los verbos, los poetas, las estaciones y el campo.",[12,13,14,15,16,17,18,19,20,21,22,23]]],
+["A1","La fama que no se marchita","Contar, el cuerpo, describir, los verbos, los poetas, las estaciones y el campo.",[12,13,14,15,16,17,18,19,20,21,22,23]],
+["A2","Dioses, héroes y oficios","El clan, el cuerpo y los animales que faltaban, el hogar, los oficios, lo sagrado, el mito del primer hombre y los metales.",[24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43]]],
 "lecciones":[
 {"n":"La madre y el padre",
 "w":[
@@ -321,4 +322,225 @@
 ["bʰuged","bhugued","huyó","",""]],
 "p":[
 ["H₂ówis h₂eǵróm bʰuged.","jówis jegróm bhugued.","La oveja huyó al campo.",[]]],
-"g":["Una familia, no una raza","Es la última frase de la fábula. Hoy casi la mitad de la humanidad habla una hija de esta lengua. En el siglo XIX algunos la convirtieron en el mito de una raza «aria» superior, que acabó en el nazismo. Es falso: compartir una lengua no es compartir una raza, y aquellos pueblos se mezclaron con todos los que encontraron.",[0]]}]}
+"g":["Una familia, no una raza","Es la última frase de la fábula. Hoy casi la mitad de la humanidad habla una hija de esta lengua. En el siglo XIX algunos la convirtieron en el mito de una raza «aria» superior, que acabó en el nazismo. Es falso: compartir una lengua no es compartir una raza, y aquellos pueblos se mezclaron con todos los que encontraron.",[0]]},
+
+{"n":"La familia política",
+"w":[
+["népōts","népoots","nieto/sobrino","","Español nieto, inglés nephew, latín nepos, sánscrito nápāt."],
+["néptih₂","néptij","nieta/sobrina","","Español nieta, inglés niece, sánscrito naptī́."],
+["swéḱuros","swékuros","suegro","","Español suegro, griego hekyrós, sánscrito śváśuras."],
+["sweḱrúh₂s","swekrújs","suegra","","Español suegra, sánscrito śvaśrū́s, ruso svekróv'."],
+["dayh₂wḗr","daiəjwéer","cuñado","","Griego daḗr, latín levir, sánscrito devā́."],
+["h₁widʰéwh₂","hwidhéuəj","viuda","","Español viuda, inglés widow, sánscrito vidhávā."]],
+"g":["La novia se mudaba","Hay palabras para el suegro, la suegra y el cuñado, pero casi todas nombran a los parientes del marido, no a los de la mujer. De ahí se deduce que la novia dejaba su casa y se iba a vivir con la familia de él.",[]]},
+
+{"n":"El clan",
+"w":[
+["h₂nḗr","jnéer","héroe","","Griego anḗr, sánscrito nā́, armenio ayr."],
+["tewtéh₂","teutéj","pueblo","","Alemán Deutsch, irlandés túath, lituano tautà."],
+["wiḱpótis","wikpótis","jefe del clan","","Sánscrito viśpátis, lituano viẽšpats."],
+["h₂éwh₂os","jéujos","abuelo","","Español abuelo, latín avus, hitita ḫuḫḫas."],
+["ǵénh₁tōr","guénəhtoor","progenitor","","Latín genitor, griego genétōr, sánscrito janitā́."],
+["gʰóstis","ghóstis","extranjero/invitado","","Español huésped, inglés guest, ruso gost'."]],
+"f":[
+["ḱléwesh₂","kléwesəj","hazañas","",""],
+["h₂nróm","jnróm","de los héroes","",""],
+["súhnus","súhnus","hijo (en el cuento)/hijo","",""],
+["ǵn̥h₁yetōd","gənhyetood","que nazca","",""]],
+"p":[
+["ḱléwesh₂ h₂nróm.","kléwesəj jnróm.","Hazañas de los héroes.",[]],
+["Súhnus moy ǵn̥h₁yetōd!","súhnus moi gənhyetood!","¡Que me nazca un hijo!",[]]],
+"g":["El pueblo y el extranjero","De tewtéh₂, pueblo, salen Deutsch, alemán, y teutón. De weyḱ-, el clan, salen vecino y las ciudades inglesas en -wich. gʰóstis era el de fuera con quien te une un trato: por eso dio a la vez huésped y hostil.",[0,1]]},
+
+{"n":"La cara",
+"w":[
+["h₂ṓws","jóous","oreja","","Español oreja, inglés ear, griego oûs."],
+["h₁óh₃s","hójws","boca","","Español oral, latín os, sánscrito ās-."],
+["ǵénus","guénus","mandíbula","","Inglés chin, griego génys, sánscrito hánus."],
+["ǵómbʰos","gómbhos","fila de dientes","","Inglés comb, griego gómphos, sánscrito jámbhas."],
+["krep-","krep","cuerpo","","Español cuerpo, latín corpus, sánscrito kṛp-."],
+["yḗkʷr̥","yéekwər","hígado","","Latín iecur, griego hêpar, sánscrito yákṛt."]],
+"g":["El diente que come","Diente, h₃dónts, parece venir de «comer», h₁ed-: sería «el que come». Y ǵómbʰos, la fila de dientes, acabó en inglés en comb, el peine. En sánscrito es la dentadura, y en griego, un clavo.",[]]},
+
+{"n":"Manos y alas",
+"w":[
+["méh₂r̥","méjər","mano","","Español mano, latín manus."],
+["h₃nṓgʰs","jwnóoghs","uña","","Español uña, inglés nail, griego ónyx."],
+["péth₂r̥","pétjər","ala/pluma","","Inglés feather, latín penna, griego pterón."],
+["h₃nóbʰis","jwnóbhis","ombligo","","Español ombligo, inglés navel, sánscrito nā́bhis."],
+["kréwh₂s","kréuəjs","carne cruda","","Español crudo, inglés raw, griego kréas."],
+["tpḗrsneh₂","tpéersnej","talón","","Latín perna, griego ptérnē, sánscrito pā́rṣṇis."]],
+"g":["El ala del helicóptero","péth₂r̥, ala, viene de volar, peth₂-. En griego es pterón, y se esconde en helicóptero, «ala que gira», y en pterodáctilo, «dedo con ala». En inglés dio feather, y en latín, penna, de donde viene pen, la pluma de escribir.",[]]},
+
+{"n":"Aves y peces",
+"w":[
+["h₂éwis","jéwis","pájaro","","Español ave, latín avis, sánscrito vís."],
+["h₂énh₂ts","jénəjts","pato","","Español ánade, latín anas, alemán Ente."],
+["peysk-","peisk","pez","","Español pez, inglés fish, latín piscis."],
+["laḱs-","laks","salmón","","Alemán Lachs, ruso losós', tocario B laks."],
+["h₁élh₁ēn","hélheen","ciervo","","Griego élaphos, lituano élnis, ruso olén'."],
+["h₁eǵʰis","heghis","erizo","","Griego ekhînos, alemán Igel, ruso ëzh."]],
+"g":["La prueba del salmón","laḱs- es salmón en alemán y en ruso, pero en tocario, en mitad de Asia, laks es pez sin más. Durante mucho tiempo se usó para buscar la patria: ¿dónde había salmones? Hoy se cree que nombraba a una trucha, y la prueba ya no vale mucho.",[]]},
+
+{"n":"El viento y los ríos",
+"w":[
+["h₂wéh₁n̥tos","jwéhəntos","viento","","Español viento, inglés wind, sánscrito vā́tas."],
+["gel-","guel","helar","","Español hielo, inglés cold, latín gelu."],
+["srew-","sreu","fluir","","Inglés stream, griego rhéein, sánscrito srav-."],
+["sámh₂dʰos","sáməjdhos","arena","","Inglés sand, griego ámathos."],
+["bʰérǵʰs","bhérghs","monte","","Alemán Berg, sánscrito bṛhánt-, armenio berj."],
+["dʰol-","dhol","valle","","Inglés dale, alemán Tal, ruso dolína."]],
+"g":["Los ríos con su nombre","Danubio, Don, Dniéper y Dniéster llevan la misma raíz, dʰenh₂-, correr el agua. Son los ríos de la estepa. Los nombres de los ríos son de lo que más dura: siguen ahí aunque cambien la lengua y la gente.",[]]},
+
+{"n":"El hogar",
+"w":[
+["dʰegʷʰ-","dhegwh","quemar","","Latín fovere, sánscrito dah-, lituano dègti."],
+["h₁ews-","heus","arder","","Latín urere, griego heúein, sánscrito oṣ-."],
+["h₂éHs","jéhs","ceniza","","Inglés ash, latín ara, hitita ḫāšša-."],
+["bʰrewh₁-","bhreuəh","hervir","","Español hervir, inglés brew, latín fervere."],
+["ǵews-","gueus","probar","","Español gustar, inglés choose, griego geúesthai."],
+["sweyd-","sweid","sudar","","Español sudar, inglés sweat, sánscrito svid-."]],
+"g":["Hogar viene de fuego","En latín, ara, el altar, es de la raíz de ceniza: el altar era el sitio del fuego. Hogar es, en español, el lugar donde se enciende la lumbre. De hervir, bʰrewh₁-, sale en inglés brew, hacer cerveza, y quizá bread, pan.",[]]},
+
+{"n":"El molino",
+"w":[
+["ǵr̥h₂nóm","gərjnóm","semilla","","Español grano, inglés corn, ruso zernó."],
+["melh₂-","meləj","moler","","Español moler, inglés meal, lituano málti."],
+["yewH-","yeuəh","amasar","","Sánscrito yu-, lituano jaũti."],
+["gʰreh₁-","ghreh","crecer","","Inglés grow, alemán grün."],
+["h₂ewg-","jeug","aumentar","","Español aumentar, inglés eke, griego aúxein."],
+["kwh₂et-","kwjet","fermentar","","Español queso, sánscrito kvath-, ruso kvas."]],
+"g":["Verde es lo que crece","En inglés, grow, crecer; green, verde, y grass, hierba, son la misma raíz, gʰreh₁-. De fermentar, kwh₂et-, sale el kvas ruso, una bebida de pan, y puede que también nuestro queso.",[]]},
+
+{"n":"Arriba y abajo",
+"w":[
+["upér","upér","sobre","","Español sobre, inglés over, griego hypér."],
+["h₁én","hén","en","","Español en, inglés in, griego en."],
+["per-","per","a través","","Español por, inglés for, griego perí."],
+["h₂epó","jepó","lejos de/desde","","Inglés of, griego apó, sánscrito ápa."],
+["h₂énti","jénti","delante","","Español antes, griego antí, hitita ḫanti."],
+["médʰyos","médhyos","medio","","Español medio, inglés mid, sánscrito mádhyas."]],
+"f":[
+["Wérunos","wérunos","Váruna","","Un dios de la India antigua. En el cuento sale con su nombre en protoindoeuropeo."],
+["diwés","diwés","desde el cielo","",""],
+["km̥tá","kəmtá","abajo","",""],
+["gʷah₂t","gwajt","vino","",""]],
+"p":[
+["Deywós Wérunos diwés km̥tá gʷah₂t.","deiwós wérunos diwés kəmtá gwajt.","El dios Váruna vino abajo desde el cielo.",[]]],
+"g":["Palabritas sueltas","Sobre, en, delante no se ponían aún delante del nombre como ahora: eran palabras sueltas que acompañaban al verbo. De upér salen super e hiper, y de per-, por, para y también primero, «el que va delante».",[0]]},
+
+{"n":"Otro y verdadero",
+"w":[
+["h₂élyos","jélyos","otro","","Español ajeno, inglés else, griego állos."],
+["h₂yuHn̥ḱós","jyuhənkós","joven","","Español joven, inglés young, sánscrito yuvaśás."],
+["h₁wésus","hwésus","excelente","","Sánscrito vásus, hitita āššus."],
+["weh₁ros","wehros","verdadero","","Español verdadero, alemán wahr, irlandés fíor."],
+["nogʷós","nogwós","desnudo","","Español desnudo, inglés naked, sánscrito nagnás."],
+["h₁ln̥gʷʰrós","hləngwhrós","ligero","","Español leve, inglés lung, griego elaphrós."]],
+"g":["Alguien ajeno","h₂élyos, otro, es en latín alius: de ahí ajeno, alias y alienígena. En inglés es else. weh₁ros, verdadero, dio en ruso vera, fe: lo verdadero es lo que se cree.",[]]},
+
+{"n":"Mirar y amar",
+"w":[
+["derḱ-","derk","mirar","","Griego dérkesthai, sánscrito dṛś-, irlandés dearc."],
+["speḱ-","spek","vigilar","","Español espectáculo, inglés spy, sánscrito paś-."],
+["lewbʰ-","leubh","amar","","Inglés love, latín lubet, ruso ljubít'."],
+["smer-","smer","recordar","","Español memoria, sánscrito smar-."],
+["mers-","mers","olvidar","","Sánscrito mṛṣ-, lituano mir̃šti, armenio moṙanal."],
+["kelh₁-","keləh","llamar","","Español clamar, griego kaleîn, latín calare."]],
+"g":["El que vigila","De speḱ-, vigilar, salen espejo, espía, especie y respeto. En griego se le cambiaron las letras de sitio, skep-, y dio escéptico, el que mira mucho antes de creer, y obispo, epí-skopos, «el que vigila desde arriba».",[]]},
+
+{"n":"En marcha",
+"w":[
+["steygʰ-","steigh","marchar","","Inglés stair, griego steíkhein, alemán steigen."],
+["peth₂-","petəj","volar","","Griego pétesthai, latín petere, sánscrito pat-."],
+["legʰ-","legh","tumbarse","","Inglés lie, griego lékhos, ruso ležát'."],
+["wert-","wert","volverse","","Español convertir, alemán werden, sánscrito vart-."],
+["welH-","weləh","rodar","","Español volver, inglés wallow, latín volvere."],
+["tḱey-","tkei","habitar","","Griego ktízein, sánscrito kṣi-."]],
+"g":["Dar vueltas","De welH-, rodar, salen volver, revolver, voluta y vals, que es lo que se baila dando vueltas. De wert-, volverse, vienen verso, el arado que da la vuelta al llegar al final, y universo, «vuelto uno».",[]]},
+
+{"n":"Manos a la obra",
+"w":[
+["dʰeh₁-","dheh","poner","","Español hacer, inglés do, griego tithénai."],
+["kap-","kap","agarrar","","Español captar, inglés have, latín capere."],
+["bʰreg-","bhreg","romper","","Español frágil, inglés break, latín frangere."],
+["sek-","sek","cortar","","Español segar, inglés saw, latín secare."],
+["leykʷ-","leikw","dejar","","Inglés loan, latín linquere, griego leípein."],
+["dem-","dem","construir","","Inglés timber, griego démein."]],
+"g":["Hacer era poner","dʰeh₁-, poner, es de las raíces con más hijas: en latín, hacer; en inglés, do; en griego, tesis y tema, «lo puesto». Nuestras palabras hecho, fácil, oficio y edificio la llevan dentro.",[]]},
+
+{"n":"La ropa y el cercado",
+"w":[
+["wes-","wes","vestirse","","Español vestir, inglés wear, sánscrito vas-."],
+["syuH-","syuh","coser","","Español coser, inglés sew, sánscrito sīv-."],
+["yewg-","yeug","uncir","","Español juntar, griego zeugnýnai, sánscrito yuj-."],
+["gʰórdʰos","ghórdhos","cercado","","Español huerto, inglés yard, ruso górod."],
+["Hrewk-","hreuk","cavar","","Latín runcare, griego orýssein."],
+["ḱey-","kei","estar echado","","Inglés home, griego keîsthai, sánscrito śī-."]],
+"g":["Yoga y yugo","yewg-, uncir, es atar dos animales al yugo. De ahí salen yugo, juntar, cónyuge y, en sánscrito, yoga, «unión». gʰórdʰos, cercado, dio huerto, garden, yard, y la -grad de Belgrado, «ciudad blanca».",[]]},
+
+{"n":"Los años",
+"w":[
+["ǵerh₂-","guerəj","envejecer","","Griego gérōn, sánscrito jar-, armenio cer."],
+["kʷeh₂s-","kwejs","toser","","Alemán Husten, sánscrito kās-, lituano kósėti."],
+["weyp-","weip","temblar","","Español vibrar, sánscrito vip-."],
+["skey-","skei","partir","","Español escindir, inglés shed, griego skhízein."],
+["gʰabʰ-","ghabh","coger","","Español haber, latín habere, irlandés gabh."],
+["deyḱ-","deik","señalar","","Español decir, inglés teach, griego deiknýnai."]],
+"g":["Decir es señalar","deyḱ-, señalar, se quedó en griego como «mostrar». En latín, mostrar con palabras acabó siendo dicere, decir. También son de la familia índice, juez, «el que señala la ley», y el inglés teach, enseñar.",[]]},
+
+{"n":"Lo sagrado",
+"w":[
+["seh₂k-","sejk","consagrar","","Español sagrado, latín sacer, hitita šaklāi-."],
+["gʷerH-","gwerəh","alabar","","Español grato, latín gratus, sánscrito gir-."],
+["h₁wegʷʰ-","hwegwh","prometer","","Español voto, latín vovere, griego eúkhesthai."],
+["deh₂p-","dejp","sacrificar","","Latín daps, griego dapánē."],
+["seǵʰ-","segh","vencer","","Alemán Sieg, griego ékhein, sánscrito sah-."],
+["bʰruHg-","bhruhg","disfrutar","","Español fruto, latín frui, alemán brauchen."]],
+"g":["Un trato con los dioses","El rito era un intercambio. La persona alababa, prometía y ofrecía un animal, que luego se comía en una fiesta: en latín, daps es a la vez sacrificio y banquete. Los dioses, a cambio, daban lluvia, hijos y ganado.",[]]},
+
+{"n":"Los dioses",
+"w":[
+["Perkʷū́nos","perkwúunos","dios del trueno","","Lituano Perkūnas, sánscrito Parjányas."],
+["Péh₂usōn","péjusoon","dios pastor","","Griego Pán, sánscrito Pūṣán."],
+["diwyós","diuyós","celestial","","Latín dius, griego dîos, sánscrito divyás."],
+["n̥mr̥tós","ənmərtós","inmortal","","Español inmortal, griego ámbrotos, sánscrito amṛ́tas."],
+["h₂ep-","jep","agua que corre","","Sánscrito ā́pas, lituano ùpė, hitita ḫāpa-."],
+["h₁n̥gʷnís","həngwnís","fuego vivo","","Español ígneo, sánscrito agnís, ruso ogón'."]],
+"f":[
+["h₂epóm","jepóm","de las aguas","",""]],
+"p":[
+["H₂epóm népōts.","jepóm népoots.","Nieto de las aguas.",[]]],
+"g":["El del roble y el del agua","Perkʷū́nos, el que truena, se relaciona con el roble, perkʷus, en latín quercus: es el árbol donde caen los rayos. El nieto de las aguas es Apam Napat en la India y en Persia, y quizá Neptuno en Roma. Los inmortales, n̥mr̥tós, beben ambrosía, «lo que no muere».",[0]]},
+
+{"n":"El primer hombre",
+"w":[
+["mánus","mánus","el primer hombre","","Inglés man, sánscrito Mánus, ruso muž."],
+["yemHós","yemhós","gemelo","","Sánscrito Yamás, irlandés eamhain."],
+["tritós","tritós","tercero","","Inglés third, griego trítos, sánscrito Tritás."],
+["táwros","táuros","toro","","Español toro, griego taûros, lituano taũras."],
+["péḱu","péku","ganado","","Español pecuario, inglés fee, sánscrito páśu."],
+["kóryos","kóryos","banda de guerreros","","Alemán Heer, griego koíranos, lituano kãrias."]],
+"g":["El mito del principio","Al comparar relatos de la India, Roma y los germanos se ha reconstruido uno: Manu y Yemo, el hombre y el gemelo, iban por el mundo con una vaca. Manu sacrificó a Yemo, y de su cuerpo hizo el cielo, la tierra y la gente. Trito, el tercero, recuperó el ganado que le había robado una serpiente. Se cree que los jóvenes pasaban un tiempo en una banda, el kóryos, vestidos con pieles de lobo.",[]]},
+
+{"n":"El bronce y el arado",
+"w":[
+["h₂éyos","jéyos","bronce","","Latín aes, inglés ore, sánscrito áyas."],
+["h₂erǵn̥tóm","jergəntóm","plata","","Español argentino, latín argentum, sánscrito rajatám."],
+["h₂éwsom","jéusom","oro","","Español oro, latín aurum, lituano áuksas."],
+["h₂éḱs","jéks","eje","","Español eje, inglés axle, griego áxōn."],
+["h₂érh₃trom","jérəjwtrom","arado","","Español arado, griego árotron, irlandés arathar."],
+["h₁ōḱús","hookús","veloz","","Griego ōkýs, sánscrito āśús."]],
+"g":["Sin hierro","Tenían palabras para el bronce o el cobre, la plata y el oro, pero ninguna común para el hierro: cada rama le puso nombre por su cuenta. Eso encaja con que vivieran antes de la Edad del Hierro. Plata, h₂erǵn̥tóm, es «la brillante», y de ahí viene Argentina.",[]]},
+
+{"n":"La fuerza de la vida",
+"w":[
+["h₂óyu","jóyu","fuerza de vida","","Español edad, griego aiṓn, sánscrito ā́yu."],
+["h₁su-","hsu","bien/bueno (delante)","","Griego eu-, sánscrito su-."],
+["dus-","dus","mal (delante)/mal","","Griego dys-, sánscrito dus-."],
+["som-","som","juntos","","Inglés same, griego homós, sánscrito sám."],
+["ǵʰéslom","ghéslom","mil","","Griego khílioi, sánscrito sahásram."],
+["wóyde","wóide","sabe","","Inglés wit, griego oîde, sánscrito véda."]],
+"f":[
+["dus-ḱléwes","duskléwes","de mala fama","",""]],
+"g":["Joven es quien tiene vida","h₂óyu es la fuerza vital, la vida larga. Joven, h₂yuHn̥ḱós, es quien la tiene. En griego dio aiṓn, era, y en latín, eterno y edad. Con h₁su- y dus-, bien y mal, se hacían palabras nuevas: en griego, eu- y dys-, como en eufonía y disfonía. Los poetas prometían a los héroes justo eso: vida sin fin en las canciones.",[]]}]}

@@ -1,6 +1,7 @@
 {"niveles":[
 ["The fire and the wagon","Family, asking, kings and gods, the house, animals, the sky, the earth and the wagon."],
-["The fame that does not wither","Counting, the body, describing, verbs, the poets, the seasons and the fields."]],
+["The fame that does not wither","Counting, the body, describing, verbs, the poets, the seasons and the fields."],
+["Gods, heroes and crafts","The clan, more of the body and the animals, the hearth, the crafts, the sacred, the myth of the first man and metals."]],
 
 "lecciones":[
 {"n":"Mother and father",
@@ -322,7 +323,228 @@
 ["fled","bhoo-ged"]],
 "p":[
 ["The sheep fled to the field.","KHOH-wees kheh-GROM bhoo-ged."]],
-"g":["A family, not a race","This is the last sentence of the fable. Today almost half of humanity speaks a daughter of this language. In the 19th century some people turned it into the myth of a superior “Aryan” race, which ended in Nazism. It is false: sharing a language is not sharing a race, and those peoples mixed with everyone they met."]}],
+"g":["A family, not a race","This is the last sentence of the fable. Today almost half of humanity speaks a daughter of this language. In the 19th century some people turned it into the myth of a superior “Aryan” race, which ended in Nazism. It is false: sharing a language is not sharing a race, and those peoples mixed with everyone they met."]},
+
+{"n":"The in-laws",
+"w":[
+["grandson/nephew","NEH-pohts","English nephew, Spanish nieto, Latin nepos, Sanskrit nápāt."],
+["granddaughter/niece","NEP-teekh","English niece, Spanish nieta, Sanskrit naptī́."],
+["father-in-law","SWEH-koo-ros","Spanish suegro, Greek hekyrós, Sanskrit śváśuras."],
+["mother-in-law","sweh-KROOKHS","Spanish suegra, Sanskrit śvaśrū́s, Russian svekróv'."],
+["brother-in-law","dah-yuh-KHWAYR","Greek daḗr, Latin levir, Sanskrit devā́."],
+["widow","hwee-DHEH-wuhkh","English widow, Spanish viuda, Sanskrit vidhávā."]],
+"g":["The bride moved house","There are words for father-in-law, mother-in-law and brother-in-law, but nearly all of them name the husband's relatives, not the wife's. From this it is deduced that the bride left her home and went to live with his family."]},
+
+{"n":"The clan",
+"w":[
+["hero","khnayr","Greek anḗr, Sanskrit nā́, Armenian ayr."],
+["people","tehw-TEKH","German Deutsch, Irish túath, Lithuanian tautà."],
+["clan chief","week-POH-tees","Sanskrit viśpátis, Lithuanian viẽšpats."],
+["grandfather","KHEHW-khos","Spanish abuelo, Latin avus, Hittite ḫuḫḫas."],
+["begetter","GEH-nuh-tohr","Latin genitor, Greek genétōr, Sanskrit janitā́."],
+["stranger/guest","GHOS-tees","English guest, Spanish huésped, Russian gost'."]],
+"f":[
+["deeds","KLEH-weh-suhkh"],
+["of the heroes","khnrom"],
+["son (in the tale)/son","SOOH-noos"],
+["may be born","guhn-hyeh-TOHD"]],
+"p":[
+["Deeds of the heroes.","KLEH-weh-suhkh khnrom."],
+["May a son be born to me!","SOOH-noos moy guhn-hyeh-TOHD!"]],
+"g":["The people and the stranger","From tewtéh₂, people, come Deutsch, German, and also Dutch. From weyḱ-, the clan, come vicinity and the English towns in -wich. gʰóstis was the outsider with whom you had a bond: that is why it gave both guest and hostile."]},
+
+{"n":"The face",
+"w":[
+["ear","khohs","English ear, Spanish oreja, Greek oûs."],
+["mouth","hokhws","Spanish oral, Latin os, Sanskrit ās-."],
+["jaw","GEH-noos","English chin, Greek génys, Sanskrit hánus."],
+["row of teeth","GOMB-hos","English comb, Greek gómphos, Sanskrit jámbhas."],
+["body","krep","Spanish cuerpo, Latin corpus, Sanskrit kṛp-."],
+["liver","YAY-kwuhr","Latin iecur, Greek hêpar, Sanskrit yákṛt."]],
+"g":["The tooth that eats","Tooth, h₃dónts, seems to come from “to eat”, h₁ed-: it would be “the eater”. And ǵómbʰos, the row of teeth, ended up in English as comb. In Sanskrit it is the set of teeth, and in Greek, a nail."]},
+
+{"n":"Hands and wings",
+"w":[
+["hand","MEH-khuhr","Spanish mano, Latin manus."],
+["nail","khwnohghs","English nail, Spanish uña, Greek ónyx."],
+["wing/feather","PET-khuhr","English feather, Latin penna, Greek pterón."],
+["navel","KHWNOB-hees","English navel, Spanish ombligo, Sanskrit nā́bhis."],
+["raw flesh","KREH-wuhkhs","English raw, Spanish crudo, Greek kréas."],
+["heel","TPAYRS-nekh","Latin perna, Greek ptérnē, Sanskrit pā́rṣṇis."]],
+"g":["The helicopter's wing","péth₂r̥, wing, comes from flying, peth₂-. In Greek it is pterón, hidden in helicopter, “turning wing”, and in pterodactyl, “finger with a wing”. In English it gave feather, and in Latin, penna, from which pen comes."]},
+
+{"n":"Birds and fish",
+"w":[
+["bird","KHEH-wees","Spanish ave, Latin avis, Sanskrit vís."],
+["duck","KHEH-nuhkhts","Spanish ánade, Latin anas, German Ente."],
+["fish","paysk","English fish, Spanish pez, Latin piscis."],
+["salmon","lahks","German Lachs, Russian losós', Tocharian B laks."],
+["deer","HEH-lhayn","Greek élaphos, Lithuanian élnis, Russian olén'."],
+["hedgehog","heh-ghees","Greek ekhînos, German Igel, Russian ëzh."]],
+"g":["The salmon test","laḱs- is salmon in German and in Russian, and lox in English, but in Tocharian, in the middle of Asia, laks is just fish. For a long time it was used to look for the homeland: where were there salmon? Today it is thought to have named a kind of trout, and the test no longer counts for much."]},
+
+{"n":"The wind and the rivers",
+"w":[
+["wind","KHWEH-huhn-tos","English wind, Spanish viento, Sanskrit vā́tas."],
+["to freeze","gel","English cold, Spanish hielo, Latin gelu."],
+["to flow","srehw","English stream, Greek rhéein, Sanskrit srav-."],
+["sand","SAH-muhkh-dhos","English sand, Greek ámathos."],
+["hill","bherghs","German Berg, Sanskrit bṛhánt-, Armenian berj."],
+["valley","dhol","English dale, German Tal, Russian dolína."]],
+"g":["The rivers that kept their name","Danube, Don, Dnieper and Dniester carry the same root, dʰenh₂-, for running water. They are the rivers of the steppe. River names are among the things that last longest: they are still there though the language and the people change."]},
+
+{"n":"The hearth",
+"w":[
+["to burn","dhegwh","Latin fovere, Sanskrit dah-, Lithuanian dègti."],
+["to blaze","hehws","Latin urere, Greek heúein, Sanskrit oṣ-."],
+["ashes","khehs","English ash, Latin ara, Hittite ḫāšša-."],
+["to boil","bhreh-wuh","English brew, Spanish hervir, Latin fervere."],
+["to taste","gehws","English choose, Spanish gustar, Greek geúesthai."],
+["to sweat","swayd","English sweat, Spanish sudar, Sanskrit svid-."]],
+"g":["Ash and altar","In Latin, ara, the altar, is from the root of ash: the altar was the place of the fire. From boiling, bʰrewh₁-, come brew and broth, and perhaps bread."]},
+
+{"n":"The mill",
+"w":[
+["seed","guhrkh-NOM","English corn, Spanish grano, Russian zernó."],
+["to grind","meh-luhkh","English meal, Spanish moler, Lithuanian málti."],
+["to knead","yeh-wuh","Sanskrit yu-, Lithuanian jaũti."],
+["to grow","ghreh","English grow, German grün."],
+["to increase","khehwg","English eke, Spanish aumentar, Greek aúxein."],
+["to ferment","kwkhet","Spanish queso, Sanskrit kvath-, Russian kvas."]],
+"g":["Green is what grows","In English, grow, green and grass are the same root, gʰreh₁-. From fermenting, kwh₂et-, comes Russian kvass, a drink made from bread, and maybe the word cheese too."]},
+
+{"n":"Up and down",
+"w":[
+["over","oo-PER","English over, Spanish sobre, Greek hypér."],
+["in","hen","English in, Spanish en, Greek en."],
+["through","per","English for, Spanish por, Greek perí."],
+["away from/from","kheh-POH","English of, Greek apó, Sanskrit ápa."],
+["in front","KHEN-tee","Spanish antes, Greek antí, Hittite ḫanti."],
+["middle","MEH-dhyos","English mid, Spanish medio, Sanskrit mádhyas."]],
+"f":[
+["Varuna","WEH-roo-nos","A god of ancient India. In the tale he appears with his name in Proto-Indo-European."],
+["from the sky","dee-WES"],
+["down","kuhm-TAH"],
+["came","gwahkht"]],
+"p":[
+["The god Varuna came down from the sky.","day-WOS WEH-roo-nos dee-WES kuhm-TAH gwahkht."]],
+"g":["Little loose words","Over, in and in front did not yet go before the noun as they do now: they were loose words that went along with the verb. From upér come super and hyper, and from per-, for, fore and also first, “the one in front”."]},
+
+{"n":"Other and true",
+"w":[
+["other","KHEH-lyos","English else, Spanish ajeno, Greek állos."],
+["young","khyoo-huhn-KOS","English young, Spanish joven, Sanskrit yuvaśás."],
+["excellent","HWEH-soos","Sanskrit vásus, Hittite āššus."],
+["true","weh-ros","Spanish verdadero, German wahr, Irish fíor."],
+["naked","noh-GWOS","English naked, Spanish desnudo, Sanskrit nagnás."],
+["light (not heavy)/light","hluhngwh-ROS","English lung, Spanish leve, Greek elaphrós."]],
+"g":["Someone else","h₂élyos, other, is alius in Latin: hence alias, alien and alibi. In English it is else. weh₁ros, true, gave Russian vera, faith: what is true is what you believe."]},
+
+{"n":"Looking and loving",
+"w":[
+["to look","derk","Greek dérkesthai, Sanskrit dṛś-, Irish dearc."],
+["to watch","spek","English spy, Spanish espectáculo, Sanskrit paś-."],
+["to love","lehwbh","English love, Latin lubet, Russian ljubít'."],
+["to remember","smer","Spanish memoria, Sanskrit smar-."],
+["to forget","mers","Sanskrit mṛṣ-, Lithuanian mir̃šti, Armenian moṙanal."],
+["to call","keh-luh","Spanish clamar, Greek kaleîn, Latin calare."]],
+"g":["The one who watches","From speḱ-, to watch, come spy, species, spectacle and respect. In Greek the letters swapped places, skep-, and gave sceptic, someone who looks hard before believing, and bishop, from epí-skopos, “the one who watches from above”."]},
+
+{"n":"On the move",
+"w":[
+["to march","staygh","English stair, Greek steíkhein, German steigen."],
+["to fly","peh-tuhkh","Greek pétesthai, Latin petere, Sanskrit pat-."],
+["to lie down","legh","English lie, Greek lékhos, Russian ležát'."],
+["to turn into","wert","Spanish convertir, German werden, Sanskrit vart-."],
+["to roll","weh-luh","English wallow, Spanish volver, Latin volvere."],
+["to dwell","tkay","Greek ktízein, Sanskrit kṣi-."]],
+"g":["Turning round","From welH-, to roll, come revolve, volume, wallow and waltz, which you dance by turning. From wert-, to turn, come verse, the plough that turns at the end of the furrow, universe, “turned into one”, and the English ending -ward."]},
+
+{"n":"Getting to work",
+"w":[
+["to put","dheh","English do, Spanish hacer, Greek tithénai."],
+["to grab","kahp","English have, Spanish captar, Latin capere."],
+["to break","bhreg","English break, Spanish frágil, Latin frangere."],
+["to cut","sek","English saw, Spanish segar, Latin secare."],
+["to leave","laykw","English loan, Latin linquere, Greek leípein."],
+["to build","dem","English timber, Greek démein."]],
+"g":["To do was to put","dʰeh₁-, to put, is one of the roots with the most daughters: in English, do and deed; in Latin, facere, to make; in Greek, thesis and theme, “what is put”. Fact, office and edifice carry it inside."]},
+
+{"n":"Clothes and fences",
+"w":[
+["to wear","wes","English wear, Spanish vestir, Sanskrit vas-."],
+["to sew","syooh","English sew, Spanish coser, Sanskrit sīv-."],
+["to harness","yehwg","Spanish juntar, Greek zeugnýnai, Sanskrit yuj-."],
+["enclosure","GHOR-dhos","English yard, Spanish huerto, Russian górod."],
+["to dig","hrehwk","Latin runcare, Greek orýssein."],
+["to be lying","kay","English home, Greek keîsthai, Sanskrit śī-."]],
+"g":["Yoga and yoke","yewg-, to harness, is to tie two animals to the yoke. From it come yoke, join, conjugal and, in Sanskrit, yoga, “union”. gʰórdʰos, enclosure, gave yard, garden, and the -grad in Belgrade, “white city”."]},
+
+{"n":"The years",
+"w":[
+["to grow old","geh-ruhkh","Greek gérōn, Sanskrit jar-, Armenian cer."],
+["to cough","kwekhs","German Husten, Sanskrit kās-, Lithuanian kósėti."],
+["to tremble","wayp","Spanish vibrar, Sanskrit vip-."],
+["to split","skay","English shed, Spanish escindir, Greek skhízein."],
+["to take","ghahbh","Spanish haber, Latin habere, Irish gabh."],
+["to point out","dayk","English teach, Spanish decir, Greek deiknýnai."]],
+"g":["To say is to point","deyḱ-, to point out, stayed in Greek as “to show”. In Latin, showing with words ended up as dicere, to say. Index and judge, “the one who points out the law”, are in the same family, and so are teach and token."]},
+
+{"n":"The sacred",
+"w":[
+["to make holy","sekhk","Spanish sagrado, Latin sacer, Hittite šaklāi-."],
+["to praise","gweh-ruh","Spanish grato, Latin gratus, Sanskrit gir-."],
+["to vow","hwegwh","Spanish voto, Latin vovere, Greek eúkhesthai."],
+["to sacrifice","dekhp","Latin daps, Greek dapánē."],
+["to overpower","segh","German Sieg, Greek ékhein, Sanskrit sah-."],
+["to enjoy","bhroohg","Spanish fruto, Latin frui, German brauchen."]],
+"g":["A bargain with the gods","The rite was an exchange. People praised, vowed and offered an animal, which was then eaten at a feast: in Latin, daps is both sacrifice and banquet. The gods, in return, gave rain, sons and cattle."]},
+
+{"n":"The gods",
+"w":[
+["thunder god","per-KWOO-nos","Lithuanian Perkūnas, Sanskrit Parjányas."],
+["shepherd god","PEH-khoo-sohn","Greek Pán, Sanskrit Pūṣán."],
+["heavenly","dyoo-YOS","Latin dius, Greek dîos, Sanskrit divyás."],
+["immortal","uhn-muhr-TOS","Spanish inmortal, Greek ámbrotos, Sanskrit amṛ́tas."],
+["running water","khep","Sanskrit ā́pas, Lithuanian ùpė, Hittite ḫāpa-."],
+["living fire","huhngw-NEES","Spanish ígneo, Sanskrit agnís, Russian ogón'."]],
+"f":[
+["of the waters","kheh-POM"]],
+"p":[
+["Grandson of the waters.","kheh-POM NEH-pohts."]],
+"g":["The one of the oak and the one of the water","Perkʷū́nos, the thunderer, is linked to the oak, perkʷus, quercus in Latin: it is the tree that lightning strikes. The grandson of the waters is Apam Napat in India and Persia, and perhaps Neptune in Rome. The immortals, n̥mr̥tós, drink ambrosia, “what does not die”."]},
+
+{"n":"The first man",
+"w":[
+["the first man","MAH-noos","English man, Sanskrit Mánus, Russian muž."],
+["twin","yem-HOS","Sanskrit Yamás, Irish eamhain."],
+["third","tree-TOS","English third, Greek trítos, Sanskrit Tritás."],
+["bull","TOW-ros","Spanish toro, Greek taûros, Lithuanian taũras."],
+["cattle","PEH-koo","English fee, Spanish pecuario, Sanskrit páśu."],
+["war-band","KOH-ryos","German Heer, Greek koíranos, Lithuanian kãrias."]],
+"g":["The myth of the beginning","By comparing stories from India, Rome and the Germanic peoples, one has been reconstructed: Manu and Yemo, the man and the twin, travelled the world with a cow. Manu sacrificed Yemo, and from his body made the sky, the earth and the people. Trito, the third, won back the cattle that a serpent had stolen from him. Young men are thought to have spent some time in a band, the kóryos, dressed in wolf skins."]},
+
+{"n":"Bronze and plough",
+"w":[
+["bronze","KHEH-yos","English ore, Latin aes, Sanskrit áyas."],
+["silver","kher-guhn-TOM","Spanish argentino, Latin argentum, Sanskrit rajatám."],
+["gold","KHEHW-som","Spanish oro, Latin aurum, Lithuanian áuksas."],
+["axle","kheks","English axle, Spanish eje, Greek áxōn."],
+["plough","KHEH-ruhkhw-trom","Spanish arado, Greek árotron, Irish arathar."],
+["fast/swift","hoh-KOOS","Greek ōkýs, Sanskrit āśús."]],
+"g":["Without iron","They had words for bronze or copper, silver and gold, but no shared one for iron: each branch named it on its own. That fits with their living before the Iron Age. Silver, h₂erǵn̥tóm, is “the shining one”, and Argentina comes from it."]},
+
+{"n":"The force of life",
+"w":[
+["life force","KHOH-yoo","Spanish edad, Greek aiṓn, Sanskrit ā́yu."],
+["well/good- (in front)","hsoo","Greek eu-, Sanskrit su-."],
+["bad- (in front)/bad","doos","Greek dys-, Sanskrit dus-."],
+["together","som","English same, Greek homós, Sanskrit sám."],
+["thousand","GHEH-slom","Greek khílioi, Sanskrit sahásram."],
+["he knows/knows","WOY-deh","English wit, Greek oîde, Sanskrit véda."]],
+"f":[
+["of ill fame","doos-KLEH-wes"]],
+"g":["Young is who has life","h₂óyu is the life force, long life. Young, h₂yuHn̥ḱós, is the one who has it. In Greek it gave aiṓn, aeon, and in Latin, eternal and age. With h₁su- and dus-, well and badly, new words were made: in Greek, eu- and dys-, as in eulogy and dystopia. The poets promised the heroes just that: endless life in songs."]}],
 
 "poemas":{"titulo":"Schleicher's fable","texto":"In 1868 the German linguist August Schleicher dared to write a whole tale in Proto-Indo-European. This is his version, now in the public domain. It looks a lot like Sanskrit, because at the time it was thought to be the most faithful daughter. Today it is reconstructed differently, as in the lessons: compare avis with h₂ówis. Tap a line to see the translation and the words.",
 "poemas":[
@@ -344,7 +566,20 @@
 "q":[
 ["What does the sheep lack?","Its wool","Its owner","Grass"],
 ["Why does it pity the horses?","Because the man drives them","Because they are hungry","Because they are alone"],
-["What do the horses answer?","That the man makes clothes from its wool","That it should leave","That it should sing"]]}]},
+["What do the horses answer?","That the man makes clothes from its wool","That it should leave","That it should sing"]]},
+
+{"n":"The sheep and the horses, seventy years later",
+"c":"The same fable, written again. Hirt already believes that the vowels e and o were old, and so it does not look so much like Sanskrit. The ь is a very short vowel.",
+"v":[
+["A sheep that had no wool","oh-wees, yes-meen wluh-NAH neh ayst,",[["sheep","oh-wees"],["on which","yes-meen"],["wool","wluh-NAH"],["not","neh"],["was","ayst"]]],
+["saw some horses:","deh-dor-keh eh-kwons,",[["saw","deh-dor-keh"],["horses","eh-kwons"]]],
+["one was pulling a heavy wagon;","tom, woh-ghom gwroom weh-ghon-tuhm,",[["wagon","woh-ghom"],["heavy","gwroom"],["pulling","weh-ghon-tuhm"]]],
+["another, a great load,","tom, bhoh-rom meh-gahm,",[["load","bhoh-rom"],["great","meh-gahm"]]],
+["and another, swiftly, a man.","tom, guh-moh-nuhm OH-koo bheh-ron-tuhm.",[["a man","guh-moh-nuhm"],["swiftly","OH-koo"],["carrying","bheh-ron-tuhm"]]],
+["On hearing this, the sheep fled to the field.","tod keh-kroo-wos oh-wees ah-grom eb-hoo-get.",[["this","tod"],["having heard","keh-kroo-wos"],["to the field","ah-grom"],["fled","eb-hoo-get"]]]],
+"q":[
+["What is different from Schleicher?","There are vowels e and o","There are more animals","The ending is happy"],
+["How does Hirt write “horses”?","ek'wons","akvams","equos"]]}]},
 
 "info":{
 "familia": [
@@ -375,4 +610,4 @@
 
 "arte":"Dawn on the steppe: a war chariot at full gallop with two white horses and two warriors, another behind in the dust, a caravan of ox carts, a burial mound with a stele, and in the sky a sun wheel with paths leading west and east",
 
-"creditos":"# Sources of the Proto-Indo-European course\n\nWarning: Proto-Indo-European was never written. Everything in this course is a reconstruction by linguists, and not all of them agree on the details. The custom is to put an asterisk before each reconstructed word: here it has been left out, because every word would have one.\n\nWords: mostly from the table [Indo-European vocabulary](https://en.wikipedia.org/wiki/Indo-European_vocabulary) on Wikipedia (CC BY-SA 4.0). Some were put into their nominative form from memory. The descendants given below them were chosen from memory among those in that table and other very well-known ones. “Spanish” and “Latin” mean that the word comes from there, sometimes through a derivative.\n\nSentences: none was made up for the course. They are formulas of Indo-European poetry reconstructed by specialists such as Calvert Watkins and Martin West, and very short quotations from two modern texts: “The king and the god” and Schleicher's fable, in the versions by the linguist Andrew Byrd. Each one says where it comes from. The translations were written for the course.\n\nText: the fable by August Schleicher (1821-1868), from 1868, in the public domain, copied from [Wikipedia](https://en.wikipedia.org/wiki/Schleicher%27s_fable).\n\nSpelling: w and y are written where others put u̯ and i̯, and H when it is not known which of the three laryngeals it is.\n\nThe pronunciation was adapted from the Spanish version of the course. It is only one possibility among several. h₁ is read h; h₂, kh; h₃, khw. bh, dh and gh are b, d and g with a puff of breath after them. The uh helps to say the consonants that act as vowels.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No specialist has reviewed them.\n\nFlag (`banderas/indoeuropeos.svg`): a drawing made for the app. The Indo-Europeans had no flag. It shows a war chariot with two white horses in front of the sun. Cover and border: drawn for the app, with the steppe, the burial mounds, the chariots on the move and the paths to Europe and India.\n\n## You and I\n- Só n̥putlós. — He, without sons. (“The king and the god”, version by Andrew Byrd, on [Wikipedia](https://en.wikipedia.org/wiki/The_king_and_the_god))\n\n## Who, what\n- Kʷíd wēlh₁si? — What do you want? (“The king and the god”, version by Andrew Byrd, on [Wikipedia](https://en.wikipedia.org/wiki/The_king_and_the_god))\n\n## The king and the god\n- H₃rḗḱs h₁est. — There was a king. (“The king and the god”, version by Andrew Byrd, on [Wikipedia](https://en.wikipedia.org/wiki/The_king_and_the_god))\n\n## The horse and the flock\n- H₂ówis h₁éḱwōs-kʷe — The sheep and the horses. (Schleicher's fable, version by Andrew Byrd (2013), on [Wikipedia](https://en.wikipedia.org/wiki/Schleicher%27s_fable))\n- H₁ōḱéwes h₁éḱwōs — Swift horses. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_society))\n\n## The wolf and the serpent\n- Gʷʰént h₁ógʷʰim. — He slew the serpent. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_mythology))\n\n## Father sky\n- Dyḗws ph₂tḗr. — Father sky. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_mythology))\n- Dʰugh₂tḗr diwós. — Daughter of the sky. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_mythology))\n\n## Mother earth\n- Pléth₂wih₁ méh₂tēr. — Broad mother. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_mythology))\n\n## The wagon\n- Sh₂wéns kʷékʷlos. — Wheel of the sun. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_society))\n- Só gʷr̥Húm wóǵʰom weǵʰed. — That one was pulling the heavy wagon. (Schleicher's fable, version by Andrew Byrd (2013), on [Wikipedia](https://en.wikipedia.org/wiki/Schleicher%27s_fable))\n\n## Bright and black\n- Lewkós deywós. — Bright god. (“The king and the god”, version by Andrew Byrd, on [Wikipedia](https://en.wikipedia.org/wiki/The_king_and_the_god))\n\n## Carrying and giving\n- Déh₃tōr h₁weswom. — Giver of good things. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_mythology))\n- Só méǵh₂m̥ bʰórom. — That one, a great load. (Schleicher's fable, version by Andrew Byrd (2013), on [Wikipedia](https://en.wikipedia.org/wiki/Schleicher%27s_fable))\n\n## Seeing, knowing, hearing\n- ḱludʰí moy, pter! — Hear me, father! (“The king and the god”, version by Andrew Byrd, on [Wikipedia](https://en.wikipedia.org/wiki/The_king_and_the_god))\n- ḱludʰí, h₂ówey! — Hear, sheep! (Schleicher's fable, version by Andrew Byrd (2013), on [Wikipedia](https://en.wikipedia.org/wiki/Schleicher%27s_fable))\n\n## Fame\n- ḱléwos ń̥dʰgʷʰitom. — Fame which does not wither. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_society))\n- ḱléwos méǵh₂. — Great fame. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_society))\n- ḱléwos wéru. — Wide fame. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_society))\n- Wékʷos teḱs- — To carve the word. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_society))\n\n## The king's son\n- H₃rḗḱs súHnum wl̥nh₁to. — The king wanted a son. (“The king and the god”, version by Andrew Byrd, on [Wikipedia](https://en.wikipedia.org/wiki/The_king_and_the_god))\n- Súhnum wēlh₁mi. — I want a son. (“The king and the god”, version by Andrew Byrd, on [Wikipedia](https://en.wikipedia.org/wiki/The_king_and_the_god))\n- Tód h₁éstu. — Let that be. (“The king and the god”, version by Andrew Byrd, on [Wikipedia](https://en.wikipedia.org/wiki/The_king_and_the_god))\n\n## The field and the wool\n- H₂ówis h₂eǵróm bʰuged. — The sheep fled to the field. (Schleicher's fable, version by Andrew Byrd (2013), on [Wikipedia](https://en.wikipedia.org/wiki/Schleicher%27s_fable))\n"}
+"creditos":"# Sources of the Proto-Indo-European course\n\nWarning: Proto-Indo-European was never written. Everything in this course is a reconstruction by linguists, and not all of them agree on the details. The custom is to put an asterisk before each reconstructed word: here it has been left out, because every word would have one.\n\nWords: mostly from the table [Indo-European vocabulary](https://en.wikipedia.org/wiki/Indo-European_vocabulary) on Wikipedia (CC BY-SA 4.0). Some were put into their nominative form from memory. The descendants given below them were chosen from memory among those in that table and other very well-known ones. “Spanish” and “Latin” mean that the word comes from there, sometimes through a derivative.\n\nSentences: none was made up for the course. They are formulas of Indo-European poetry reconstructed by specialists such as Calvert Watkins and Martin West, and very short quotations from two modern texts: “The king and the god” and Schleicher's fable, in the versions by the linguist Andrew Byrd. Each one says where it comes from. The translations were written for the course.\n\nTexts: the fable by August Schleicher (1821-1868), from 1868, and part of the version by Hermann Hirt (1865-1936), published in 1939. Both are in the public domain in Europe, and were copied from [Wikipedia](https://en.wikipedia.org/wiki/Schleicher%27s_fable).\n\nMyths: the one about Manu, Yemo and Trito is a reconstruction by Bruce Lincoln and others, and not everyone accepts all of it.\n\nSpelling: w and y are written where others put u̯ and i̯, and H when it is not known which of the three laryngeals it is.\n\nThe pronunciation was adapted from the Spanish version of the course. It is only one possibility among several. h₁ is read h; h₂, kh; h₃, khw. bh, dh and gh are b, d and g with a puff of breath after them. The uh helps to say the consonants that act as vowels.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No specialist has reviewed them.\n\nFlag (`banderas/indoeuropeos.svg`): a drawing made for the app. The Indo-Europeans had no flag. It shows a war chariot with two white horses in front of the sun. Cover and border: drawn for the app, with the steppe, the burial mounds, the chariots on the move and the paths to Europe and India.\n\n## You and I\n- Só n̥putlós. — He, without sons. (“The king and the god”, version by Andrew Byrd, on [Wikipedia](https://en.wikipedia.org/wiki/The_king_and_the_god))\n\n## Who, what\n- Kʷíd wēlh₁si? — What do you want? (“The king and the god”, version by Andrew Byrd, on [Wikipedia](https://en.wikipedia.org/wiki/The_king_and_the_god))\n\n## The king and the god\n- H₃rḗḱs h₁est. — There was a king. (“The king and the god”, version by Andrew Byrd, on [Wikipedia](https://en.wikipedia.org/wiki/The_king_and_the_god))\n\n## The horse and the flock\n- H₂ówis h₁éḱwōs-kʷe — The sheep and the horses. (Schleicher's fable, version by Andrew Byrd (2013), on [Wikipedia](https://en.wikipedia.org/wiki/Schleicher%27s_fable))\n- H₁ōḱéwes h₁éḱwōs — Swift horses. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_society))\n\n## The wolf and the serpent\n- Gʷʰént h₁ógʷʰim. — He slew the serpent. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_mythology))\n\n## Father sky\n- Dyḗws ph₂tḗr. — Father sky. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_mythology))\n- Dʰugh₂tḗr diwós. — Daughter of the sky. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_mythology))\n\n## Mother earth\n- Pléth₂wih₁ méh₂tēr. — Broad mother. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_mythology))\n\n## The wagon\n- Sh₂wéns kʷékʷlos. — Wheel of the sun. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_society))\n- Só gʷr̥Húm wóǵʰom weǵʰed. — That one was pulling the heavy wagon. (Schleicher's fable, version by Andrew Byrd (2013), on [Wikipedia](https://en.wikipedia.org/wiki/Schleicher%27s_fable))\n\n## Bright and black\n- Lewkós deywós. — Bright god. (“The king and the god”, version by Andrew Byrd, on [Wikipedia](https://en.wikipedia.org/wiki/The_king_and_the_god))\n\n## Carrying and giving\n- Déh₃tōr h₁weswom. — Giver of good things. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_mythology))\n- Só méǵh₂m̥ bʰórom. — That one, a great load. (Schleicher's fable, version by Andrew Byrd (2013), on [Wikipedia](https://en.wikipedia.org/wiki/Schleicher%27s_fable))\n\n## Seeing, knowing, hearing\n- ḱludʰí moy, pter! — Hear me, father! (“The king and the god”, version by Andrew Byrd, on [Wikipedia](https://en.wikipedia.org/wiki/The_king_and_the_god))\n- ḱludʰí, h₂ówey! — Hear, sheep! (Schleicher's fable, version by Andrew Byrd (2013), on [Wikipedia](https://en.wikipedia.org/wiki/Schleicher%27s_fable))\n\n## Fame\n- ḱléwos ń̥dʰgʷʰitom. — Fame which does not wither. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_society))\n- ḱléwos méǵh₂. — Great fame. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_society))\n- ḱléwos wéru. — Wide fame. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_society))\n- Wékʷos teḱs- — To carve the word. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_society))\n\n## The king's son\n- H₃rḗḱs súHnum wl̥nh₁to. — The king wanted a son. (“The king and the god”, version by Andrew Byrd, on [Wikipedia](https://en.wikipedia.org/wiki/The_king_and_the_god))\n- Súhnum wēlh₁mi. — I want a son. (“The king and the god”, version by Andrew Byrd, on [Wikipedia](https://en.wikipedia.org/wiki/The_king_and_the_god))\n- Tód h₁éstu. — Let that be. (“The king and the god”, version by Andrew Byrd, on [Wikipedia](https://en.wikipedia.org/wiki/The_king_and_the_god))\n\n## The field and the wool\n- H₂ówis h₂eǵróm bʰuged. — The sheep fled to the field. (Schleicher's fable, version by Andrew Byrd (2013), on [Wikipedia](https://en.wikipedia.org/wiki/Schleicher%27s_fable))\n\n## The clan\n- ḱléwesh₂ h₂nróm. — Deeds of the heroes. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_society))\n- Súhnus moy ǵn̥h₁yetōd! — May a son be born to me! (“The king and the god”, version by Andrew Byrd, on [Wikipedia](https://en.wikipedia.org/wiki/The_king_and_the_god))\n\n## Up and down\n- Deywós Wérunos diwés km̥tá gʷah₂t. — The god Varuna came down from the sky. (“The king and the god”, version by Andrew Byrd, on [Wikipedia](https://en.wikipedia.org/wiki/The_king_and_the_god))\n\n## The gods\n- H₂epóm népōts. — Grandson of the waters. (reconstructed poetic formula, on [Wikipedia](https://en.wikipedia.org/wiki/Proto-Indo-European_mythology))\n"}

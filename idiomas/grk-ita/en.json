@@ -1,0 +1,500 @@
+{"niveles":[
+["Under the window","Greetings, family, food, the house, animals, the night, the countryside and colours."],
+["Kalinifta","Asking, counting, the body, days, verbs, love, the village and the storm."]],
+
+"lecciones":[
+{"n":"Good morning, good night",
+"w":[
+["good morning","kah-lee-MEH-rah"],
+["good night","kah-lee-NEEF-tah"],
+["yes","OO-meh"],
+["no","DEN-gyeh"],
+["and","cheh"],
+["now","AHR-teh"]],
+"f":[
+["you (object)/you","seh"],
+["I leave/leave","FEE-noh"],
+["I'm off","FEH-oh"]],
+"p":[
+["Good night! I leave you and I'm off.","kah-lee-NEEF-tah! seh FEE-noh cheh FEH-oh."]],
+"g":["Greek in the heel of Italy","Griko is spoken in just a few villages of Salento, the heel of the boot. One of them is called Calimera, “good morning”. The sentence is from “Kalinifta”, a serenade more than a century old that all of southern Italy sings today."]},
+
+{"n":"I and you",
+"w":[
+["I","eh-VOH"],
+["you","eh-SOO"],
+["he/that","CHEE-noh"],
+["she/they","CHEE-nee"],
+["we","eh-MEE"],
+["you all/you","eh-SEE"]],
+"f":[
+["where to/where/that","poo"],
+["are you/are","steh"],
+["going","py"],
+["I go/go","PAH-oh"],
+["home/inside","EH-ssoo"],
+["what","tee"],
+["do we do/do","KAH-noh-meh"]],
+"p":[
+["Where are you going?","poo steh py?"],
+["I go home.","eh-VOH PAH-oh EH-ssoo."],
+["What do we do now?","tee KAH-noh-meh AHR-teh eh-MEE?"]],
+"g":["The c that sounds ch","Before e or i, c sounds like ch in church: cino is “cheeno”. k is always hard, ch is the ch in loch, and j is the y in yes. The last sentence is from a song from Martano about a terrible storm."]},
+
+{"n":"The family",
+"w":[
+["mother","MAH-nah"],
+["father","CHOO-ree"],
+["brother","ah-der-FOH"],
+["sister","ah-der-FEE"],
+["child/son","peh-DEE"],
+["girl/daughter","kyah-TEH-rah"]],
+"f":[
+["have/has/there is","EH-khee"],
+["my mother","MAH-nah-moo"]],
+"p":[
+["And what do you have, what do you have, my mother?","cheh tee EH-khee, tee EH-khee, MAH-nah-moo?"]],
+"g":["Mine is stuck behind","mana-mu, my mother; mana-su, your mother. The hyphen is only there to make it clearer. ciuri, father, comes from “lord”, kýrios. The sentence is from a sad song from Corigliano, in which a daughter talks to her mother."]},
+
+{"n":"Elders and uncles",
+"w":[
+["grandfather","PAHP-poh"],
+["grandmother","NAH-nee"],
+["uncle","TEE-oh"],
+["aunt","TEE-ah"],
+["man/husband","AHN-drah"],
+["woman/wife","yee-NEH-kah"]],
+"f":[
+["she stayed/stayed","EH-mee-neh"],
+["unmarried/girl","koh-RAH-see"]],
+"p":[
+["She stayed unmarried.","CHEE-nee EH-mee-neh koh-RAH-see."]],
+"g":["My husband is leaving","Many Griko songs speak of those who emigrated. The best known, “Àndra-mu pai”, is from the seventies: “My husband is leaving”. It is sung by a woman whose husband takes the train to work in the mines of Belgium or Germany."]},
+
+{"n":"The table",
+"w":[
+["bread","tsoh-MEE"],
+["water","neh-ROH"],
+["wine","krah-SEE"],
+["oil","ah-LY"],
+["apple/mill","MEE-loh"],
+["fig","SEE-koh"]],
+"g":["Water, wine and oil","nerò and krasì are the words used in Greece, not Homer's, who said hýdor and oînos. Griko changes the th sound of ancient Greek theta into t or s: thálassa, the sea, is tàlassa."]},
+
+{"n":"The house",
+"w":[
+["house","SPEE-tee"],
+["door","POR-tah"],
+["window","feh-NES-trah"],
+["table","TAH-vlah"],
+["bed","GRAHT-tee"],
+["bell","kahm-PAH-nah"]],
+"f":[
+["how many/how much","POH-ssoh"],
+["people","YEH-noh"],
+["in your house","EH-ssoo-soo"],
+["and here","chet-TOO"],
+["behind","mpee"],
+["in the/of the","stee"],
+["your window","feh-NES-trah-soo"],
+["my love","ah-GAH-pee-moo"]],
+"p":[
+["How many people there are in your house!","POH-ssoh YEH-noh poo EH-khee EH-ssoo-soo!"],
+["And here behind your window, my love.","chet-TOO mpee stee feh-NES-trah-soo, ah-GAH-pee-moo."]],
+"g":["Under the window","Love songs were sung at night, in the street, under her window. Hence the Italian names serenata and mattinata. ce, “and”, loses its vowel if another follows: c'ettù."]},
+
+{"n":"Animals at home",
+"w":[
+["dog","SHEED-doh"],
+["cat","MOO-shah"],
+["horse","ahm-PAH-ree"],
+["ox","vooy"],
+["goat","EE-tsah"],
+["sheep","prah-DEE-nah"]],
+"g":["A southern sound","ddh is a d said with the tip of the tongue curled back, against the palate. Sicilian, Sardinian and the other dialects of Salento have it too. sci sounds sh: sciddho is “sheeddo”."]},
+
+{"n":"Wolves and birds",
+"w":[
+["wolf","LEE-koh"],
+["fish","ahf-SAH-ree"],
+["bird","pee-koo-LEE"],
+["snake","ah-FEE-dee"],
+["hen","OR-nee-sah"],
+["mouse","pon-dee-KOH"]],
+"g":["Children of Homer, or of Byzantium","People have argued for centuries over whether Griko comes from the Greeks who founded Taranto around 700 BC or from those brought by the Byzantine Empire thirteen hundred years later. Today many think it is a bit of both: it has Doric words that were lost in Greece."]},
+
+{"n":"The night",
+"w":[
+["sun","EE-yoh"],
+["moon","FEN-goh"],
+["star","ahs-TEH-ree"],
+["sky/weather","cheh-ROH"],
+["wind","AH-neh-moh"],
+["night","NEEF-tah"]],
+"f":[
+["is","en"],
+["sweet","glee-CHEH-ah"],
+["this","TOO-see"],
+["lovely","OH-ryah"],
+["the little stars","tahs-teh-RAH-chah"],
+["above","PAH-noo"],
+["me","meh"],
+["look at/watch","VLEH-poo-neh"]],
+"p":[
+["How sweet is this night, how lovely!","tee en glee-CHEH-ah TOO-see NEEF-tah, tee en OH-ryah!"],
+["The little stars above look at me.","tahs-teh-RAH-chah poo PAH-noo meh VLEH-poo-neh."]],
+"g":["The beacon of the night","fengo, moon, comes from ancient Greek phéngos, radiance. In Greece the moon is fengári. Both sentences are from “Kalinifta”, written by Vito Domenico Palumbo, a teacher from Calimera, at the end of the 19th century."]},
+
+{"n":"The sea and the land",
+"w":[
+["sea","TAH-lah-ssah"],
+["earth","KHOH-mah"],
+["tree","AHR-goo-loh"],
+["field","koh-RAH-fee"],
+["well","FREH-ah"],
+["stone","lee-SAH-ree"]],
+"f":[
+["the eyes","tah-MAHD-dyah"],
+["like","KOON-doo"],
+["the","oh"]],
+"p":[
+["You have eyes like the sea.","EH-khee tah-MAHD-dyah KOON-doo oh TAH-lah-ssah."]],
+"g":["Stones with holes","Salento is full of menhirs and dolmens. In a chapel in Calimera there is a huge stone with a hole, the sasso di San Vito: on Easter Monday people crawl through it for luck and fertility."]},
+
+{"n":"Olive trees and wheat",
+"w":[
+["wheat","see-TAH-ree"],
+["barley","kree-SAH-ree"],
+["olive tree","poh-RAH-dee"],
+["fig tree","soo-CHEH-ah"],
+["almond","MEN-doo-lah"],
+["grass","KHOR-toh"]],
+"g":["Thousand-year-old olive trees","Salento was a sea of olive trees, some more than a thousand years old. Since 2013 a bacterium, Xylella, has withered millions of them. frèa, the well, and the dry-stone huts, the furnài, are what is left of the old countryside."]},
+
+{"n":"Colours",
+"w":[
+["red","roh-dee-NOH"],
+["white","AHS-proh"],
+["black","MAH-vroh"],
+["yellow","shah-LEH-noh"],
+["dark","skoh-tee-NOH"],
+["clean","kah-tah-ROH"]],
+"f":[
+["today (short form)/today","SEE-meh-rah"],
+["is (he, she, it)/is","EH-neh"]],
+"p":[
+["Today the sky is black and dark.","SEE-meh-rah oh cheh-ROH EH-neh MAH-vroh cheh skoh-tee-NOH."]],
+"g":["White as lime","The houses of Salento are painted white, aspro, to keep the heat out. aspro is not the ancient word, leukós, but a medieval one that came from a silver coin, the aspron. It is used in Greece too."]},
+
+{"n":"Questions",
+"w":[
+["who","tees"],
+["how","pos"],
+["when","POH-ah"],
+["why/because","yah-TEE"],
+["nothing","TEE-poh-tee"],
+["always","PAHN-tah"]],
+"f":[
+["are we going/we go","PAH-meh"]],
+"p":[
+["How are we going?","pos PAH-meh?"]],
+"g":["Why and because","jatì does for both, as in Greek. Pos pame?, “how are we going?”, is the way to ask how things are. tìpoti, nothing, also means something when the sentence is a question."]},
+
+{"n":"From one to six",
+"w":[
+["one/a","EH-nah"],
+["two","DEE-oh"],
+["three","TREE-ah"],
+["four","TEH-ssah-rah"],
+["five","PEN-teh"],
+["six","EH-sseh"]],
+"g":["Almost the same in Athens","An Athenian would understand them with no trouble: éna, dío, tría, téssera, pénte, éxi. Griko turns x into ss: éxi, èsse. For big numbers many people use the Italian ones."]},
+
+{"n":"From seven to a thousand",
+"w":[
+["seven","ef-TAH"],
+["eight","ot-TOH"],
+["nine","eh-NEH-ah"],
+["ten","DEH-kah"],
+["twenty","EE-koh-see"],
+["thousand","KHEE-yee"]],
+"g":["Ten and eight, all in one","Eleven to nineteen are made with deka and the number after it: dekatrìa, thirteen; dekattà, seventeen; dekottò, eighteen. In Greek they are dekatría, dekaeftá and dekaoktó."]},
+
+{"n":"The body",
+"w":[
+["head","choh-FAH-lee"],
+["eye","ah-MY"],
+["hand","KHEH-ree"],
+["foot","POH-dee"],
+["heart","kahr-DEE-ah"],
+["mouth/neck","leh-MOH"]],
+"f":[
+["you (stressed)/you","SEH-nah"],
+["I carry/carry","vahs-TOH"]],
+"p":[
+["In my heart I always carry you.","stee kahr-DEE-ah PAHN-tah SEH-nah vahs-TOH."]],
+"g":["Words that Greece forgot","Eye, ammài, comes from ancient ómma, ommátion. In Greece it became máti. The sentence is the refrain of “Kalinifta”, the line that everybody knows."]},
+
+{"n":"Ear and nose",
+"w":[
+["ear","aht-TEE"],
+["nose","MEET-tee"],
+["finger","DAHT-tee-loh"],
+["body","SOH-mah"],
+["tongue/language","GLOH-ssah"],
+["voice","foh-NEE"]],
+"g":["The tongue you speak","glossa, tongue, is both the one in your mouth and the one you speak. It is the same in modern Greek. Speakers call theirs to griko, and the older ones also said griko milùme, “we speak Griko”."]},
+
+{"n":"Today and tomorrow",
+"w":[
+["today","SEE-meh-ree"],
+["tomorrow","AH-vree"],
+["yesterday","et-TEH"],
+["day","eh-MEH-rah"],
+["week","ahd-doh-MAH-dah"],
+["year","KHROH-noh"]],
+"f":[
+["to you","soo"],
+["I write/write","GRAH-foh"]],
+"p":[
+["Today I write to you.","SEE-meh-ree soo GRAH-foh."]],
+"g":["A letter from 1866","The sentence begins a letter written in Griko by a man from Calimera to a scholar, Domenico Comparetti, who was collecting Greek songs in southern Italy. He apologises for not using Greek letters: nobody there knew them any more. It has been written in Italian ones ever since."]},
+
+{"n":"The week",
+"w":[
+["Monday","def-TEH-rah"],
+["Tuesday","TREE-tee"],
+["Wednesday","teh-TRAH-dee"],
+["Thursday","PEF-tee"],
+["Saturday","SAHM-bah"],
+["Sunday","choo-ryah-CHEE"]],
+"f":[
+["Friday","prah-ssah-EE"],
+["the (day)","ee"],
+["I (short)/I","voh"],
+["how come","POH-sseh"],
+["I work/work","poh-leh-MOH"]],
+"p":[
+["On Sunday, how come I work?","ee choo-ryah-CHEE voh POH-sseh poh-leh-MOH?"]],
+"g":["The woman who never worked","This is the end of a mocking song: on Monday and Tuesday she sits down, on Wednesday she does not work, on Thursday she goes to the square, on Friday and Saturday she looks in the mirror, and on Sunday, of course, how is she going to work? It is whole in the texts. polemò, to work, means to make war in Greece."]},
+
+{"n":"Good and beautiful",
+"w":[
+["good","kah-LOH"],
+["beautiful","OH-ryoh"],
+["old","pah-LEH-oh"],
+["soft","ah-pah-LOH"],
+["light/quick","eh-lah-FROH"],
+["tall","ahf-see-LOH"]],
+"g":["Three genders","As in Greek, there is masculine, feminine and neuter: kalò, good; kalì, good, for a woman. The article changes too: o, i, to. Masculines and neuters have lost their final s and n, and so they sometimes get mixed up."]},
+
+{"n":"I come, I eat, I drink",
+"w":[
+["I come","ER-koh-meh"],
+["I eat","troh"],
+["I drink","PEE-noh"],
+["I say","LEH-oh"],
+["I open","ah-NEE-oh"],
+["I speak","mee-LOH"]],
+"f":[
+["not/don't","eh"],
+["to you all","sahs"],
+["the (plural)/the","tah"],
+["lies","FSEH-mah-tah"],
+["to me/my","moo"],
+["they say/say","LEHW-neh"]],
+"p":[
+["I don't say the lies to you all.","eh-VOH eh sahs LEH-oh tah FSEH-mah-tah."],
+["I always write to you.","eh-VOH PAHN-tah soo GRAH-foh."],
+["And they say to me.","cheh moo LEHW-neh."]],
+"g":["An infinitive that survived","In the dictionary verbs are in the first person: leo, “I say”. Modern Greek lost the infinitive centuries ago, but Griko still uses it after “can”: sozo pai, “I can go”. It is one of its treasures for linguists."]},
+
+{"n":"I think, I love, I look",
+"w":[
+["I have","EH-khoh"],
+["I am","STEH-oh"],
+["I see","toh-ROH"],
+["I look","kah-noh-NOH"],
+["I think","pen-SEH-oh"],
+["I love","ah-gah-POH"]],
+"f":[
+["of you","seh-SEH-nah"],
+["I told/told","pah"],
+["I love (short)/love","gah-POH"],
+["stay","STAH-soo"],
+["well (a woman)/well","kah-LEE"],
+["think","PEN-sah"],
+["of me","seh-MEH-nah"]],
+"p":[
+["I always think of you.","eh-VOH PAHN-tah seh-SEH-nah pen-SEH-oh."],
+["I told you how much I love you.","soo pah POH-ssoh seh gah-POH."],
+["Stay well and always think of me.","STAH-soo kah-LEE cheh PEN-sah PAHN-tah seh-MEH-nah."]],
+"g":["Love letters","The last two sentences are from a love letter from Calimera, from before 1866. “Stay well” is the usual goodbye. pensèo is Italian; Griko has lived with Salentino for a thousand years and has taken many of its words."]},
+
+{"n":"I sleep, I laugh, I hear",
+"w":[
+["I do","KAH-noh"],
+["I take","PYAH-noh"],
+["I sleep","PLOH-noh"],
+["I laugh","yeh-LOH"],
+["I hear","KOO-oh"],
+["I die","peh-SEH-noh"]],
+"f":[
+["and I","cheh-VOH"],
+["sleep (after not)/sleep","PPLOH-noh"],
+["thinking","pen-SEH-on-tah"],
+["they laugh/laugh","yeh-LOO"]],
+"p":[
+["And I don't sleep, thinking of you.","cheh-VOH eh PPLOH-noh pen-SEH-on-tah seh-SEH-nah."],
+["And they laugh and say to me.","cheh yeh-LOO cheh moo LEHW-neh."]],
+"g":["Double letters","Double consonants are really heard, twice as long, as in Italian. Sometimes they appear at the start of a word, pushed by the one before: 'e pplonno, I don't sleep. The ones laughing are the stars."]},
+
+{"n":"Love and song",
+"w":[
+["love","ah-GAH-pee"],
+["soul","fsee-KHEE"],
+["life","zoh-EE"],
+["death","KHAH-roh"],
+["song","trah-OO-dee"],
+["words","LOH-yah"]],
+"f":[
+["my soul","fsee-KHEE-moo"],
+["to the","ston"],
+["songs","trah-OO-dyah"],
+["you throw/throw","peh-LEES"],
+["I crawl/crawl","SEER-noh"]],
+"p":[
+["Because I love you, my soul.","yah-TEE SEH-nah, fsee-KHEE-moo, gah-POH."],
+["To the wind you throw the songs.","ston AH-neh-moh tah trah-OO-dyah peh-LEES."],
+["And where I go, where I crawl, where I am.","cheh poo PAH-oh, poo SEER-noh, poo STEH-oh."]],
+"g":["Charon is still alive","charo, death, is Charon, the boatman of the dead in mythology. In the moroloja, the laments for the dead, people insulted him for taking their loved ones away. They were sung by hired women, the mourners, until the middle of the 20th century."]},
+
+{"n":"The village",
+"w":[
+["village","KHOH-rah"],
+["square","MEH-see"],
+["church","ah-glee-SEE-ah"],
+["shop","poo-TEH-kah"],
+["oven","FOOR-noh"],
+["feast","yor-TEE"]],
+"f":[
+["all","OH-loh"],
+["the (neuter)/the","toh"],
+["Corigliano","koh-RYAH-nah"],
+["home town/country","pah-EE-see"],
+["my own","dee-KOH-moo"],
+["bless","vloh-EE-soh"],
+["your Martano","mahr-TAH-noh-soo"]],
+"p":[
+["There is all Corigliano.","EH-khee OH-loh toh koh-RYAH-nah."],
+["Calimera, my own home town.","kah-lee-MEH-rah, pah-EE-see dee-KOH-moo."],
+["Bless your Martano.","vloh-EE-soh toh mahr-TAH-noh-soo."]],
+"g":["Seven villages","Griko is still alive in Calimera, Martano, Corigliano, Sternatia, Zollino, Martignano and Castrignano. In others, such as Soleto or Melpignano, it was lost one or two centuries ago. Every summer, in Melpignano, the Night of the Taranta brings together tens of thousands of people to dance the pizzica, the dance that was said to cure the bite of the tarantula."]},
+
+{"n":"The storm",
+"w":[
+["hail","khah-LAH-zee"],
+["thunder","vron-TAH"],
+["lightning","STREH-mah-tah"],
+["darkness","skoh-TEE-nah"],
+["winds","AH-neh-mee"],
+["stones","lee-SAH-ryah"]],
+"f":[
+["went/did go","PEER-tah-neh"],
+["the (several)/the","eh"],
+["very/much","pod-DEE"],
+["ugly","AH-shee-mee"]],
+"p":[
+["Hail and water.","khah-LAH-zee cheh neh-ROH."],
+["Where did the thunder go?","poo PEER-tah-neh eh vron-TAH?"],
+["Very ugly night!","NEEF-tah pod-DEE AH-shee-mee!"]],
+"g":["The night of Martano","A long song tells of a dreadful storm: stones were falling from the sky, walls and trees were coming down, and the whole village ran to the Virgin of the Assumption. The next morning not a single person from Martano had died."]}],
+
+"poemas":{"titulo":"Griko songs","texto":"A serenade that is almost an anthem today, a love song collected in 1866 and a mocking song. Tap a line to see the translation and the words. The words of the texts do not appear in the lessons.",
+"poemas":[
+{"n":"Kalinifta",
+"d":"late 19th century",
+"c":"The most famous serenade in Griko. Palumbo (1854-1918) called it “Matinata”.",
+"v":[
+["How sweet is this night, how lovely,","tee en glee-CHEH-ah TOO-see NEEF-tah, tee en OH-ryah",[["sweet","glee-CHEH-ah"],["this","TOO-see"],["night","NEEF-tah"],["lovely","OH-ryah"]]],
+["and I don't sleep, thinking of you","cheh-VOH eh PPLOH-noh pen-SEH-on-tah seh-SEH-nah",[["and I","cheh-VOH"],["sleep","PPLOH-noh"],["thinking","pen-SEH-on-tah"]]],
+["and here, behind your window, my love,","chet-TOO mpee stee ffeh-NES-trah-soo, ah-GAH-pee-moo,",[["here","et-TOO"],["behind","mpee"],["my love","ah-GAH-pee-moo"]]],
+["I open to you the sorrow of my heart.","tees kahr-DEE-ah-moo soo NEEF-toh tee PPEH-nah.",[["my heart","kahr-DEE-ah-moo"],["I open","NEEF-toh"],["sorrow","PPEH-nah"]]],
+["I always think of you,","eh-VOH PAHN-tah seh-SEH-nah pen-SEH-oh,",[["always","PAHN-tah"],["I think","pen-SEH-oh"]]],
+["because it is you, my soul, that I love,","yah-TEE SEH-nah, fsee-KHEE-moo, gah-POH,",[["because","yah-TEE"],["my soul","fsee-KHEE-moo"],["I love","gah-POH"]]],
+["and where I go, where I crawl, where I am","cheh poo PAH-oh, poo SEER-noh, poo STEH-oh",[["I go","PAH-oh"],["I crawl","SEER-noh"],["I am","STEH-oh"]]],
+["in my heart I always carry you.","stee kkahr-DEE-ah PAHN-tah SEH-nah vahs-TOH.",[["heart","kkahr-DEE-ah"],["I carry","vahs-TOH"]]],
+["The little stars above look at me","tahs-teh-RAH-chah poo PAH-noo meh VLEH-poo-neh",[["little stars","ahs-teh-RAH-chah"],["above","PAH-noo"],["look at","VLEH-poo-neh"]]],
+["and with the moon they whisper together,","cheh moh FEN-goh kree-FEE-tsoon noh-MEH-nah",[["moon","FEN-goh"],["whisper","kree-FEE-tsoon"]]],
+["and they laugh and say to me: to the wind","cheh yeh-LOO cheh moo LEHW-neh: ston AH-neh-moh",[["they laugh","yeh-LOO"],["say","LEHW-neh"],["wind","AH-neh-moh"]]],
+["you throw the songs, they are lost.","tah trah-OO-dyah peh-LEES, ee khah-MEH-nah.",[["songs","trah-OO-dyah"],["you throw","peh-LEES"],["lost","khah-MEH-nah"]]],
+["Good night! I leave you and I'm off,","kah-lee-NEEF-tah! seh FEE-noh cheh FEH-oh,",[["I leave","FEE-noh"],["I'm off","FEH-oh"]]],
+["sleep, for I have gone away bitter,","PLAH-yah eh-SOO tee voh PEER-tah pree-KOH,",[["sleep","PLAH-yah"],["I went away","PEER-tah"],["bitter","pree-KOH"]]],
+["but where I go, where I crawl, where I am","mah poo PAH-oh, poo SEER-noh, poo STEH-oh",[["but","mah"]]],
+["in my heart I always carry you.","stee kkahr-DEE-ah PAHN-tah SEH-nah vahs-TOH.",[["you","SEH-nah"]]]],
+"q":[
+["Where is he singing from?","From behind the window","From the sea","From the church"],
+["Who laughs at him?","The stars","The neighbours","Her mother"],
+["How does he leave?","Bitter","Happy","Asleep"]]},
+
+{"a":"Song from Corigliano",
+"n":"My sun",
+"d":"collected around 1866",
+"c":"A lover asks the sun, which has seen everything.",
+"v":[
+["My sun, where are you going? Stop and see,","EE-yoh-moo, ee poo py? MEE-noh nah dee",[["my sun","EE-yoh-moo"],["are you going","py"],["stop","MEE-noh"],["see","dee"]]],
+["my sun, you who walk the world,","EE-yoh-moo, poo toh KOS-moh ee prah-TEE,",[["world","KOS-moh"],["walk","prah-TEE"]]],
+["have you seen any girl as lovely as her?","OH-ryah seh-KOON-doo tooy EE-deh TEE-noh?",[["lovely","OH-ryah"],["like","seh-KOON-doo"],["have you seen","EE-deh"]]],
+["My sun, you who have walked the world,","EE-yoh-moo, poo toh KOS-moh ee prah-tee-MEH-nah",[["have walked","prah-tee-MEH-nah"]]],
+["one as lovely as her you have not seen.","OH-ryah seh-KOON-doo tooy en ee doh-MEH-nah.",[["her","tooy"],["not","en"],["have seen","doh-MEH-nah"]]]],
+"q":[
+["Whom is he asking?","The sun","The moon","His mother"],
+["What does he answer himself?","That there is no other so lovely","That she has left","That he is sleepy"]]},
+
+{"a":"Folk song",
+"n":"The lazy girl's week",
+"d":"traditional",
+"c":"A dispetto, a tease. It mocks someone who never finds a day to work.",
+"v":[
+["On Monday and Tuesday, sit down;","ee def-TEH-rah cheh ee TREE-tee KAH-shoh,",[["Monday","def-TEH-rah"],["Tuesday","TREE-tee"],["sit down","KAH-shoh"]]],
+["on Wednesday, don't work,","ee TEH-try mee poh-leh-MEE-see,",[["Wednesday","TEH-try"],["don't","mee"],["work","poh-leh-MEE-see"]]],
+["and go on Thursday, go to the square!","cheh AH-moh ee PEF-tee, AH-moh stee MEH-see!",[["go","AH-moh"],["Thursday","PEF-tee"],["square","MEH-see"]]],
+["On Friday and Saturday, to the mirror:","ee prah-ssah-EE cheh oh SAHM-bah es toh fah-NOH:",[["Friday","prah-ssah-EE"],["Saturday","SAHM-bah"],["mirror","fah-NOH"]]],
+["and on Sunday, how am I going to work?","ee choo-ryah-CHEE voh POH-sseh poh-leh-MOH?",[["Sunday","choo-ryah-CHEE"],["I work","poh-leh-MOH"]]]],
+"q":[
+["What does she do on Thursday?","She goes to the square","She works","She sleeps"],
+["And on Friday and Saturday?","She looks in the mirror","She goes to the fields","She bakes bread"]]}]},
+
+"info":{
+"familia": [
+"Indo-European",
+"Greek",
+"Italiot Greek",
+"Griko"
+],
+"hablantes": "A few thousand, nearly all elderly",
+"detalle": "There is no certain count: the figure of about 20,000 that is often quoted is from 1981, and also includes those in Calabria. Unesco considers it severely endangered. All of them also speak Italian and Salentino. In Calabria there is a very similar cousin, Grecanico, with even fewer speakers.",
+"historia": [
+"The Greeks founded cities in southern Italy from the 8th century BC: that is why the Romans called it Magna Graecia. Centuries later the Byzantine Empire brought Greek people and the Greek language again. Which of the two periods Griko comes from is still debated.",
+"Until the 17th century mass was said in Greek in many villages. Then the Latin rite was imposed, and with schooling in Italian, emigration and the shame of speaking “dialect”, parents stopped teaching it to their children in the 20th century.",
+"At the end of the 19th century Vito Domenico Palumbo, a teacher from Calimera, collected tales and songs and wrote “Kalinifta”. Since 1999 Italian law has protected Griko as the language of a historical minority. Today it lives above all in music."
+],
+"fuentes": [
+[
+"Wikipedia: Griko language",
+"https://en.wikipedia.org/wiki/Griko_language"
+],
+[
+"Wikipedia: Griko people",
+"https://en.wikipedia.org/wiki/Griko_people"
+],
+[
+"Wikipedia: Dialetto griko",
+"https://it.wikipedia.org/wiki/Dialetto_griko"
+]
+]
+},
+
+"arte":"A moonlit night in a village of Salento: a man with a guitar and a woman with a tambourine sing a serenade under a girl's balcony; behind them, the bell tower, olive trees on the red earth, a stone hut and the sea",
+
+"creditos":"# Sources of the Griko course\n\nVariety: the Griko of Salento, in Apulia. It is not the Grecanico of Calabria, which is another Greek dialect of Italy. Each village has its own variants.\n\nSentences: none is invented. They come from three places:\n\n- “Matinata” or “Kalinifta”, by Vito Domenico Palumbo (1854-1918), in the public domain, copied from [Wikisource](https://it.wikisource.org/wiki/Matinata).\n- Domenico Comparetti, [*Saggi dei dialetti greci dell'Italia meridionale*](https://archive.org/details/saggideidialett00compgoog), Pisa, 1866, in the public domain: songs from Corigliano and Martano and a letter from Calimera, with their Italian translation. The automatic scan has errors. The course has put the words into today's spelling, and some sentences are part of a longer one: there may be mistakes in reading them.\n- [Italian Wikipedia](https://it.wikipedia.org/wiki/Dialetto_griko) (CC BY-SA 4.0): expressions and a folk song.\n\nThe translations were written for the course.\n\nWords: from the glossaries in the [Italian Wikipedia](https://it.wikipedia.org/wiki/Dialetto_griko), the [English Wiktionary](https://en.wiktionary.org/wiki/Category:Italiot_Greek_lemmas) (CC BY-SA 4.0) and the texts themselves. A few very common ones, such as kalimèra or the numbers four, five, seven and nine, are from memory.\n\nWriting: in Italian letters, as it has been written since the 19th century. There is no single standard: here c sounds ch before e or i, ch is the ch in loch, j is y, sci is sh, and ddh is a d with the tongue curled back. The hyphen that separates mu and su from the word is an aid of the course.\n\nThe pronunciation was adapted from the Spanish version of the course. It follows those rules and is approximate.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them.\n\nFlag (`banderas/griko.svg`): invented for the app, because no flag used by all the Griko villages was found. The blue and the Greek key are for Greece; the red earth and the olive tree, for Salento. Cover and border: drawn for the app, with a serenade under the window, the bell tower, the olive trees and the sea.\n\n## Good morning, good night\n- Kalinìfta! Se finno ce feo. — Good night! I leave you and I'm off. (“Kalinifta”, by Vito Domenico Palumbo, on [Wikisource](https://it.wikisource.org/wiki/Matinata))\n\n## I and you\n- Pu ste pai? — Where are you going? ([Italian Wikipedia](https://it.wikipedia.org/wiki/Dialetto_griko))\n- Evò pao essu. — I go home. ([Italian Wikipedia](https://it.wikipedia.org/wiki/Dialetto_griko))\n- Ti kànnome arte emì? — What do we do now? (song from Martano, in Comparetti, [*Saggi dei dialetti greci dell’Italia meridionale*, 1866](https://archive.org/details/saggideidialett00compgoog))\n\n## The family\n- Ce ti èchi, ti èchi, mana-mu? — And what do you have, what do you have, my mother? (song from Corigliano, in Comparetti, [*Saggi dei dialetti greci dell’Italia meridionale*, 1866](https://archive.org/details/saggideidialett00compgoog))\n\n## Elders and uncles\n- Cini èmine koràsi. — She stayed unmarried. ([Italian Wikipedia](https://it.wikipedia.org/wiki/Dialetto_griko))\n\n## The house\n- Posso jèno pu èchi èssu-su! — How many people there are in your house! (song from Corigliano, in Comparetti, [*Saggi dei dialetti greci dell’Italia meridionale*, 1866](https://archive.org/details/saggideidialett00compgoog))\n- C'ettù mpì sti fenèstra-su, agàpi-mu. — And here behind your window, my love. (“Kalinifta”, by Vito Domenico Palumbo, on [Wikisource](https://it.wikisource.org/wiki/Matinata))\n\n## The night\n- Ti en glicèa tusi nifta, ti en òria! — How sweet is this night, how lovely! (“Kalinifta”, by Vito Domenico Palumbo, on [Wikisource](https://it.wikisource.org/wiki/Matinata))\n- T'asteràcia pu panu me vlèpune. — The little stars above look at me. (“Kalinifta”, by Vito Domenico Palumbo, on [Wikisource](https://it.wikisource.org/wiki/Matinata))\n\n## The sea and the land\n- Èchi t'ammàddia kundu o tàlassa. — You have eyes like the sea. ([Italian Wikipedia](https://it.wikipedia.org/wiki/Dialetto_griko))\n\n## Colours\n- Sìmmera o cerò ene mavro ce skotinò. — Today the sky is black and dark. ([Italian Wikipedia](https://it.wikipedia.org/wiki/Dialetto_griko))\n\n## Questions\n- Pos pame? — How are we going? ([Italian Wikipedia](https://it.wikipedia.org/wiki/Dialetto_griko))\n\n## The body\n- Sti kardìa panta sena vastò. — In my heart I always carry you. (“Kalinifta”, by Vito Domenico Palumbo, on [Wikisource](https://it.wikisource.org/wiki/Matinata))\n\n## Today and tomorrow\n- Sìmmeri su grafo. — Today I write to you. (letter from Calimera, in Comparetti, [*Saggi dei dialetti greci dell’Italia meridionale*, 1866](https://archive.org/details/saggideidialett00compgoog))\n\n## The week\n- I ciuriacì 'vo posse polemò? — On Sunday, how come I work? (folk song, on [Italian Wikipedia](https://it.wikipedia.org/wiki/Dialetto_griko))\n\n## I come, I eat, I drink\n- Evò 'e sas leo ta fsèmata. — I don't say the lies to you all. (song from Martano, in Comparetti, [*Saggi dei dialetti greci dell’Italia meridionale*, 1866](https://archive.org/details/saggideidialett00compgoog))\n- Evò panta su grafo. — I always write to you. (letter from Calimera, in Comparetti, [*Saggi dei dialetti greci dell’Italia meridionale*, 1866](https://archive.org/details/saggideidialett00compgoog))\n- Ce mu lèune. — And they say to me. (“Kalinifta”, by Vito Domenico Palumbo, on [Wikisource](https://it.wikisource.org/wiki/Matinata))\n\n## I think, I love, I look\n- Evò panta s'esèna pensèo. — I always think of you. (“Kalinifta”, by Vito Domenico Palumbo, on [Wikisource](https://it.wikisource.org/wiki/Matinata))\n- Su 'pa posso se gapò. — I told you how much I love you. (letter from Calimera, in Comparetti, [*Saggi dei dialetti greci dell’Italia meridionale*, 1866](https://archive.org/details/saggideidialett00compgoog))\n- Stàsu kalì ce pensa panta s'emèna. — Stay well and always think of me. (letter from Calimera, in Comparetti, [*Saggi dei dialetti greci dell’Italia meridionale*, 1866](https://archive.org/details/saggideidialett00compgoog))\n\n## I sleep, I laugh, I hear\n- C'evò 'e pplonno pensèonta s'esèna. — And I don't sleep, thinking of you. (“Kalinifta”, by Vito Domenico Palumbo, on [Wikisource](https://it.wikisource.org/wiki/Matinata))\n- Ce jelù ce mu lèune. — And they laugh and say to me. (“Kalinifta”, by Vito Domenico Palumbo, on [Wikisource](https://it.wikisource.org/wiki/Matinata))\n\n## Love and song\n- Jatì sena, fsichì-mmu, gapò. — Because I love you, my soul. (“Kalinifta”, by Vito Domenico Palumbo, on [Wikisource](https://it.wikisource.org/wiki/Matinata))\n- Ston ànemo ta traùdia pelìs. — To the wind you throw the songs. (“Kalinifta”, by Vito Domenico Palumbo, on [Wikisource](https://it.wikisource.org/wiki/Matinata))\n- Ce pu pao, pu sirno, pu steo. — And where I go, where I crawl, where I am. (“Kalinifta”, by Vito Domenico Palumbo, on [Wikisource](https://it.wikisource.org/wiki/Matinata))\n\n## The village\n- Èchi olo to Koriàna. — There is all Corigliano. (song from Corigliano, in Comparetti, [*Saggi dei dialetti greci dell’Italia meridionale*, 1866](https://archive.org/details/saggideidialett00compgoog))\n- Kalimèra, paìsi dikò-mmu. — Calimera, my own home town. (letter from Calimera, in Comparetti, [*Saggi dei dialetti greci dell’Italia meridionale*, 1866](https://archive.org/details/saggideidialett00compgoog))\n- Vloìso to Martàno-su. — Bless your Martano. (song from Martano, in Comparetti, [*Saggi dei dialetti greci dell’Italia meridionale*, 1866](https://archive.org/details/saggideidialett00compgoog))\n\n## The storm\n- Chalàzi ce nerò. — Hail and water. (song from Martano, in Comparetti, [*Saggi dei dialetti greci dell’Italia meridionale*, 1866](https://archive.org/details/saggideidialett00compgoog))\n- Pu pìrtane e vrontà? — Where did the thunder go? (song from Martano, in Comparetti, [*Saggi dei dialetti greci dell’Italia meridionale*, 1866](https://archive.org/details/saggideidialett00compgoog))\n- Nifta poddhì àscimi! — Very ugly night! (song from Martano, in Comparetti, [*Saggi dei dialetti greci dell’Italia meridionale*, 1866](https://archive.org/details/saggideidialett00compgoog))\n"}

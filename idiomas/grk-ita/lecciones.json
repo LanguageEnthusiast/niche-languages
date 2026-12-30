@@ -1,0 +1,410 @@
+{"niveles":[
+["A0","Bajo la ventana","Saludar, la familia, la mesa, la casa, los animales, la noche, el campo y los colores.",[0,1,2,3,4,5,6,7,8,9,10,11]],
+["A1","Kalinifta","Preguntar, contar, el cuerpo, los días, los verbos, el amor, el pueblo y la tormenta.",[12,13,14,15,16,17,18,19,20,21,22,23,24,25]]],
+"lecciones":[
+{"n":"Buenos días, buenas noches",
+"w":[
+["kalimèra","kaliméra","buenos días","",""],
+["kalinìfta","kalinífta","buenas noches","",""],
+["ùmme","úmme","sí","",""],
+["dènghie","dénguie","no","",""],
+["ce","che","y","",""],
+["arte","árte","ahora","",""]],
+"f":[
+["se","se","te","",""],
+["finno","fínno","dejo","",""],
+["feo","féo","me voy","",""]],
+"p":[
+["Kalinìfta! Se finno ce feo.","kalinífta! se fínno che féo.","¡Buenas noches! Te dejo y me voy.",[]]],
+"g":["Griego en el tacón de Italia","El griko se habla en unos pocos pueblos del Salento, el tacón de la bota. Uno de ellos se llama Calimera, «buenos días». La frase es de «Kalinifta», una serenata de hace más de un siglo que hoy canta todo el sur de Italia.",[0]]},
+
+{"n":"Yo y tú",
+"w":[
+["evò","evó","yo","",""],
+["esù","esú","tú","",""],
+["cino","chíno","él/eso","",""],
+["cini","chíni","ella/ellos","",""],
+["emì","emí","nosotros","",""],
+["esì","esí","vosotros","",""]],
+"f":[
+["pu","pu","adónde/que/donde","",""],
+["ste","ste","estás","",""],
+["pai","pái","yendo/vas","",""],
+["pao","páo","voy","",""],
+["essu","éssu","a casa/dentro","",""],
+["ti","ti","qué","",""],
+["kànnome","kánnome","hacemos","",""]],
+"p":[
+["Pu ste pai?","pu ste pái?","¿Adónde estás yendo?",[]],
+["Evò pao essu.","evó páo éssu.","Yo voy a casa.",[]],
+["Ti kànnome arte emì?","ti kánnome árte emí?","¿Qué hacemos ahora nosotros?",[]]],
+"g":["La c que suena ch","Delante de e o i, la c suena como nuestra ch: cino es «chino». La k es siempre dura, la ch suena como nuestra j, y la j, como una y. La última frase es de un canto de Martano sobre una tormenta terrible.",[0,1,2]]},
+
+{"n":"La familia",
+"w":[
+["mana","mána","madre","",""],
+["ciuri","chúri","padre","",""],
+["aderfò","aderfó","hermano","",""],
+["aderfì","aderfí","hermana","",""],
+["pedì","pedí","niño/hijo","",""],
+["kiatèra","kiatéra","niña/hija","",""]],
+"f":[
+["èchi","éji","tienes/tiene/hay","",""],
+["mana-mu","mána-mu","madre mía","",""]],
+"p":[
+["Ce ti èchi, ti èchi, mana-mu?","che ti éji, ti éji, mána-mu?","¿Y qué tienes, qué tienes, madre mía?",[]]],
+"g":["Mío se pega detrás","mana-mu, madre mía; mana-su, tu madre. El guion solo sirve para verlo mejor. ciuri, padre, viene de «señor», kýrios. La frase es de una canción triste de Corigliano: una hija habla con su madre.",[0]]},
+
+{"n":"Los mayores y los tíos",
+"w":[
+["pappo","páppo","abuelo","",""],
+["nanni","nánni","abuela","",""],
+["tio","tío","tío","",""],
+["tia","tía","tía","",""],
+["andra","ándra","hombre/marido","",""],
+["jinèka","yinéka","mujer/esposa","",""]],
+"f":[
+["èmine","émine","se quedó","",""],
+["koràsi","korási","soltera/muchacha","",""]],
+"p":[
+["Cini èmine koràsi.","chíni émine korási.","Ella se quedó soltera.",[]]],
+"g":["Mi marido se va","Muchas canciones griko hablan de los que emigraban. La más conocida, «Àndra-mu pai», es de los años setenta: «Mi marido se va». La canta una mujer cuyo marido coge el tren para trabajar en las minas de Bélgica o Alemania.",[0]]},
+
+{"n":"La mesa",
+"w":[
+["tzomì","tsomí","pan","",""],
+["nerò","neró","agua","",""],
+["krasì","krasí","vino","",""],
+["alài","alái","aceite","",""],
+["milo","mílo","manzana/molino","",""],
+["siko","síko","higo","",""]],
+"g":["Agua, vino y aceite","nerò y krasì son las palabras de Grecia, no las de Homero, que decía hýdor y oînos. El griko cambia el sonido de la z española, que en griego antiguo tenía theta, por una t o una s: thálassa, el mar, es tàlassa.",[]]},
+
+{"n":"La casa",
+"w":[
+["spiti","spíti","casa","",""],
+["porta","pórta","puerta","",""],
+["fenèstra","fenéstra","ventana","",""],
+["tavla","távla","mesa/tabla","",""],
+["gratti","grátti","cama","",""],
+["kampàna","kampána","campana","",""]],
+"f":[
+["posso","pósso","cuánta/cuánto","",""],
+["jèno","yéno","gente","",""],
+["èssu-su","éssu-su","en tu casa","",""],
+["c'ettù","chettú","y aquí","",""],
+["mpì","mpi","detrás","",""],
+["sti","sti","en el/en la/de","",""],
+["fenèstra-su","fenéstra-su","tu ventana","",""],
+["agàpi-mu","agápi-mu","amor mío","",""]],
+"p":[
+["Posso jèno pu èchi èssu-su!","pósso yéno pu éji éssu-su!","¡Cuánta gente que hay en tu casa!",[]],
+["C'ettù mpì sti fenèstra-su, agàpi-mu.","chettú mpi sti fenéstra-su, agápi-mu.","Y aquí detrás de tu ventana, amor mío.",[]]],
+"g":["Bajo la ventana","Las canciones de amor se cantaban de noche, en la calle, debajo de la ventana de ella. De ahí el nombre italiano, serenata o mattinata. ce, «y», pierde la vocal si sigue otra: c'ettù.",[0,1]]},
+
+{"n":"Animales de casa",
+"w":[
+["sciddho","shíddo","perro","",""],
+["muscia","músha","gata/gato","",""],
+["ampàri","ampári","caballo","",""],
+["vui","vúi","buey","",""],
+["izza","ítsa","cabra","",""],
+["pradìna","pradína","oveja","",""]],
+"g":["Un sonido del sur","ddh es una d dicha con la punta de la lengua hacia atrás, contra el paladar. También la tienen el siciliano, el sardo y los demás dialectos del Salento. sci suena sh: sciddho es «shiddo».",[]]},
+
+{"n":"Lobos y pájaros",
+"w":[
+["liko","líko","lobo","",""],
+["afsàri","afsári","pez","",""],
+["pikulì","pikulí","pájaro","",""],
+["afìdi","afídi","serpiente","",""],
+["òrnisa","órnisa","gallina","",""],
+["pondikò","pondikó","ratón","",""]],
+"g":["Hijos de Homero, o de Bizancio","Se discute desde hace siglos si el griko viene de los griegos que fundaron Tarento hacia el 700 antes de Cristo o de los que trajo el Imperio bizantino mil trescientos años después. Hoy muchos creen que un poco de las dos cosas: tiene palabras dóricas que en Grecia se perdieron.",[]]},
+
+{"n":"La noche",
+"w":[
+["ìjo","íyo","sol","",""],
+["fengo","féngo","luna","",""],
+["astèri","astéri","estrella","",""],
+["cerò","cheró","cielo/tiempo","",""],
+["ànemo","ánemo","viento","",""],
+["nifta","nífta","noche","",""]],
+"f":[
+["en","en","es","",""],
+["glicèa","glichéa","dulce","",""],
+["tusi","túsi","esta","",""],
+["òria","ória","bonita (ella)/bonita","",""],
+["t'asteràcia","tasterácha","las estrellitas","",""],
+["panu","pánu","arriba","",""],
+["me","me","me","",""],
+["vlèpune","vlépune","miran","",""]],
+"p":[
+["Ti en glicèa tusi nifta, ti en òria!","ti en glichéa túsi nífta, ti en ória!","¡Qué dulce es esta noche, qué bonita!",[]],
+["T'asteràcia pu panu me vlèpune.","tasterácha pu pánu me vlépune.","Las estrellitas que arriba me miran.",[]]],
+"g":["El faro de la noche","fengo, luna, viene del griego antiguo phéngos, resplandor. En Grecia la luna es fengári. Las dos frases son de «Kalinifta», que escribió Vito Domenico Palumbo, un maestro de Calimera, a finales del siglo XIX.",[0,1]]},
+
+{"n":"El mar y el campo",
+"w":[
+["tàlassa","tálassa","mar","",""],
+["chòma","jóma","tierra","",""],
+["àrgulo","árgulo","árbol","",""],
+["koràfi","koráfi","campo de cultivo","",""],
+["frèa","fréa","pozo","",""],
+["lisàri","lisári","piedra","",""]],
+"f":[
+["t'ammàddia","tammáddia","los ojos","",""],
+["kundu","kúndu","como (igual que)/como","",""],
+["o","o","el/al","",""]],
+"p":[
+["Èchi t'ammàddia kundu o tàlassa.","éji tammáddia kúndu o tálassa.","Tienes los ojos como el mar.",[]]],
+"g":["Piedras con agujero","El Salento está lleno de menhires y de dólmenes. En una capilla de Calimera hay una piedra enorme con un agujero, el sasso di San Vito: el lunes de Pascua la gente se arrastra por él para tener suerte y fertilidad.",[0]]},
+
+{"n":"Olivos y trigo",
+"w":[
+["sitàri","sitári","trigo","",""],
+["krisàri","krisári","cebada","",""],
+["poràdi","porádi","olivo","",""],
+["sucèa","suchéa","higuera","",""],
+["mèndula","méndula","almendra","",""],
+["chorto","jórto","hierba","",""]],
+"g":["Olivos de mil años","El Salento era un mar de olivos, algunos con más de mil años. Desde 2013 una bacteria, la Xylella, ha secado millones. frèa, el pozo, y las cabañas de piedra seca, los furnài, son lo que queda del campo antiguo.",[]]},
+
+{"n":"Colores",
+"w":[
+["rodinò","rodinó","rojo","",""],
+["aspro","áspro","blanco","",""],
+["mavro","mávro","negro","",""],
+["scialèno","shaléno","amarillo","",""],
+["skotinò","skotinó","oscuro","",""],
+["katarò","kataró","limpio","",""]],
+"f":[
+["sìmmera","símmera","hoy (sìmmeri)/hoy","",""],
+["ene","éne","está/es","",""]],
+"p":[
+["Sìmmera o cerò ene mavro ce skotinò.","símmera o cheró éne mávro che skotinó.","Hoy el cielo está negro y oscuro.",[]]],
+"g":["Blanco como la cal","Las casas del Salento se pintan de blanco, aspro, para que no entre el calor. aspro no es la palabra antigua, leukós, sino una medieval que venía de una moneda de plata, el áspron. En Grecia también se usa.",[0]]},
+
+{"n":"Preguntas",
+"w":[
+["tis","tis","quién","",""],
+["pos","pos","cómo","",""],
+["poa","póa","cuándo","",""],
+["jatì","yatí","por qué/porque","",""],
+["tìpoti","típoti","nada","",""],
+["panta","pánta","siempre","",""]],
+"f":[
+["pame","páme","vamos","",""]],
+"p":[
+["Pos pame?","pos páme?","¿Cómo vamos?",[]]],
+"g":["Por qué y porque","jatì vale para las dos cosas, como en griego. Pos pame?, «¿cómo vamos?», es la manera de preguntar qué tal. tìpoti, nada, también significa algo cuando la frase es una pregunta.",[0]]},
+
+{"n":"Del uno al seis",
+"w":[
+["ena","éna","uno/un","",""],
+["dio","dío","dos","",""],
+["tria","tría","tres","",""],
+["tèssara","téssara","cuatro","",""],
+["pente","pénte","cinco","",""],
+["èsse","ésse","seis","",""]],
+"g":["Casi iguales en Atenas","Un ateniense los entendería sin problema: éna, dío, tría, téssera, pénte, éxi. El griko cambia la x por ss: éxi, èsse; éxo, fuera, ettsu. Para números grandes mucha gente usa los italianos.",[]]},
+
+{"n":"Del siete al mil",
+"w":[
+["eftà","eftá","siete","",""],
+["ottò","ottó","ocho","",""],
+["ennèa","ennéa","nueve","",""],
+["deka","déka","diez","",""],
+["ìkosi","íkosi","veinte","",""],
+["chìji","jíyi","mil","",""]],
+"g":["Diez y ocho, todo junto","Los de once a diecinueve se hacen con deka y el número detrás: dekatrìa, trece; dekattà, diecisiete; dekottò, dieciocho. En griego son dekatría, dekaeftá y dekaoktó.",[]]},
+
+{"n":"El cuerpo",
+"w":[
+["ciofàli","chofáli","cabeza","",""],
+["ammài","ammái","ojo","",""],
+["chèri","jéri","mano","",""],
+["pòdi","pódi","pie","",""],
+["kardìa","kardía","corazón","",""],
+["lemò","lemó","boca/cuello","",""]],
+"f":[
+["sena","séna","a ti/te","",""],
+["vastò","vastó","llevo","",""]],
+"p":[
+["Sti kardìa panta sena vastò.","sti kardía pánta séna vastó.","En el corazón siempre te llevo.",[]]],
+"g":["Palabras que Grecia olvidó","Ojo, ammài, viene del antiguo ómma, ommátion. En Grecia se quedó en máti. La frase es el estribillo de «Kalinifta», el verso que todo el mundo se sabe.",[0]]},
+
+{"n":"Oreja y nariz",
+"w":[
+["attì","attí","oreja","",""],
+["mitti","mítti","nariz","",""],
+["dàttilo","dáttilo","dedo","",""],
+["soma","sóma","cuerpo","",""],
+["glossa","glóssa","lengua","",""],
+["fonì","foní","voz","",""]],
+"g":["La lengua de la que se habla","glossa, lengua, es la de la boca y la que se habla. En griego moderno es igual. A la suya los hablantes la llaman to griko, y los mayores decían también griko milùme, «hablamos griko».",[]]},
+
+{"n":"Hoy y mañana",
+"w":[
+["sìmmeri","símmeri","hoy","",""],
+["avri","ávri","mañana","",""],
+["ettè","etté","ayer","",""],
+["emèra","eméra","día","",""],
+["addomàda","addomáda","semana","",""],
+["chrono","jróno","año","",""]],
+"f":[
+["su","su","te (a ti)/te","",""],
+["grafo","gráfo","escribo","",""]],
+"p":[
+["Sìmmeri su grafo.","símmeri su gráfo.","Hoy te escribo.",[]]],
+"g":["Una carta de 1866","La frase empieza una carta escrita en griko por un vecino de Calimera para un filólogo, Domenico Comparetti, que recogía cantos griegos por el sur de Italia. Pide perdón por no usar letras griegas: allí ya nadie las sabía. Desde entonces se escribe con las italianas.",[0]]},
+
+{"n":"La semana",
+"w":[
+["deftera","deftéra","lunes","",""],
+["triti","tríti","martes","",""],
+["tetràdi","tetrádi","miércoles","",""],
+["pefti","péfti","jueves","",""],
+["samba","sámba","sábado","",""],
+["ciuriacì","churiachí","domingo","",""]],
+"f":[
+["prassaì","prassaí","viernes","",""],
+["i","i","el (día)/la","",""],
+["'vo","vo","yo (corto)/yo","",""],
+["posse","pósse","cómo es que/cómo","",""],
+["polemò","polemó","trabajo","",""]],
+"p":[
+["I ciuriacì 'vo posse polemò?","i churiachí vo pósse polemó?","El domingo, ¿yo cómo es que trabajo?",[]]],
+"g":["La mujer que no trabajaba nunca","Es el final de un canto burlón: el lunes y el martes se sienta, el miércoles no trabaja, el jueves va a la plaza, el viernes y el sábado se mira al espejo, y el domingo, claro, ¿cómo va a trabajar? Está entero en los textos. polemò, trabajar, en Grecia es hacer la guerra.",[0]]},
+
+{"n":"Bueno y bonito",
+"w":[
+["kalò","kaló","bueno","",""],
+["òrio","ório","bonito","",""],
+["palèo","paléo","viejo/antiguo","",""],
+["apalò","apaló","blando","",""],
+["elafrò","elafró","ligero/rápido","",""],
+["afsilò","afsiló","alto","",""]],
+"g":["Tres géneros","Como en griego, hay masculino, femenino y neutro: kalò, bueno; kalì, buena. El artículo también cambia: o, i, to. Los masculinos y los neutros han perdido la s y la n del final, y por eso a veces se confunden.",[]]},
+
+{"n":"Voy, como, bebo",
+"w":[
+["èrkome","érkome","vengo","",""],
+["tròo","tróo","como (algo)/como","",""],
+["pinno","pínno","bebo","",""],
+["leo","léo","digo","",""],
+["anìo","anío","abro","",""],
+["milò","miló","hablo","",""]],
+"f":[
+["'e","e","no (con verbo)/no","",""],
+["sas","sas","os","",""],
+["ta","ta","las/los","",""],
+["fsèmata","fsémata","mentiras","",""],
+["mu","mu","me (a mí)/me/mi","",""],
+["lèune","léune","dicen","",""]],
+"p":[
+["Evò 'e sas leo ta fsèmata.","evó e sas léo ta fsémata.","Yo no os digo las mentiras.",[]],
+["Evò panta su grafo.","evó pánta su gráfo.","Yo siempre te escribo.",[]],
+["Ce mu lèune.","che mu léune.","Y me dicen.",[]]],
+"g":["Un infinitivo que sobrevivió","En el diccionario los verbos van en primera persona: leo, «digo». El griego moderno perdió el infinitivo hace siglos, pero el griko aún lo usa detrás de poder: sozo pai, «puedo ir». Es uno de sus tesoros para los lingüistas.",[0,1,2]]},
+
+{"n":"Pienso, amo, miro",
+"w":[
+["ècho","éjo","tengo","",""],
+["steo","stéo","estoy","",""],
+["torò","toró","veo","",""],
+["kanonò","kanonó","miro","",""],
+["pensèo","penséo","pienso","",""],
+["agapò","agapó","amo","",""]],
+"f":[
+["s'esèna","seséna","en ti","",""],
+["'pa","pa","dije","",""],
+["gapò","gapó","amo (corto)/amo","",""],
+["stàsu","stásu","quédate","",""],
+["kalì","kalí","buena","",""],
+["pensa","pénsa","piensa","",""],
+["s'emèna","seména","en mí","",""]],
+"p":[
+["Evò panta s'esèna pensèo.","evó pánta seséna penséo.","Yo siempre en ti pienso.",[]],
+["Su 'pa posso se gapò.","su pa pósso se gapó.","Te dije cuánto te amo.",[]],
+["Stàsu kalì ce pensa panta s'emèna.","stásu kalí che pénsa pánta seména.","Quédate buena y piensa siempre en mí.",[]]],
+"g":["Cartas de amor","Las dos últimas frases son de una carta de amor de Calimera, de antes de 1866. «Quédate buena» es la despedida corriente. pensèo es italiano; el griko lleva mil años viviendo con el salentino y ha tomado muchas palabras suyas.",[0,1,2]]},
+
+{"n":"Duermo, río, oigo",
+"w":[
+["kanno","kánno","hago","",""],
+["pianno","piánno","tomo/cojo","",""],
+["plonno","plónno","duermo","",""],
+["jelò","yeló","río","",""],
+["kùo","kúo","oigo","",""],
+["pesèno","peséno","muero","",""]],
+"f":[
+["c'evò","chevó","y yo","",""],
+["pplonno","pplónno","duermo (tras no)/duermo","",""],
+["pensèonta","penséonta","pensando","",""],
+["jelù","yelú","ríen","",""]],
+"p":[
+["C'evò 'e pplonno pensèonta s'esèna.","chevó e pplónno penséonta seséna.","Y yo no duermo pensando en ti.",[]],
+["Ce jelù ce mu lèune.","che yelú che mu léune.","Y ríen y me dicen.",[]]],
+"g":["Letras dobles","Las consonantes dobles se oyen de verdad, el doble de largas, como en italiano. A veces aparecen al empezar palabra, empujadas por la de antes: 'e pplonno, no duermo. Las que ríen son las estrellas.",[0,1]]},
+
+{"n":"El amor y la canción",
+"w":[
+["agàpi","agápi","amor","",""],
+["fsichì","fsijí","alma","",""],
+["zoì","zoí","vida","",""],
+["charo","járo","muerte","",""],
+["traùdi","traúdi","canción","",""],
+["lòja","lóya","palabras","",""]],
+"f":[
+["fsichì-mmu","fsijí-mmu","alma mía","",""],
+["ston","ston","al","",""],
+["traùdia","traúdia","canciones","",""],
+["pelìs","pelís","tiras","",""],
+["sirno","sírno","me arrastro","",""]],
+"p":[
+["Jatì sena, fsichì-mmu, gapò.","yatí séna, fsijí-mmu, gapó.","Porque a ti, alma mía, amo.",[]],
+["Ston ànemo ta traùdia pelìs.","ston ánemo ta traúdia pelís.","Al viento las canciones tiras.",[]],
+["Ce pu pao, pu sirno, pu steo.","che pu páo, pu sírno, pu stéo.","Y donde voy, donde me arrastro, donde estoy.",[]]],
+"g":["Caronte sigue vivo","charo, la muerte, es Caronte, el barquero de los muertos de la mitología. En los moroloja, los llantos por los difuntos, lo insultaban por llevarse a la gente. Los cantaban mujeres contratadas, las plañideras, hasta mediados del siglo XX.",[0,1,2]]},
+
+{"n":"El pueblo",
+"w":[
+["chora","jóra","pueblo","",""],
+["mesi","mési","plaza","",""],
+["aglisìa","aglisía","iglesia","",""],
+["putèka","putéka","tienda","",""],
+["furno","fúrno","horno","",""],
+["jortì","yortí","fiesta","",""]],
+"f":[
+["olo","ólo","todo","",""],
+["to","to","lo/el","",""],
+["Koriàna","koriána","Corigliano","",""],
+["paìsi","paísi","país/pueblo","",""],
+["dikò-mmu","dikó-mmu","mío","",""],
+["vloìso","vloíso","bendice","",""],
+["Martàno-su","martáno-su","tu Martano","",""]],
+"p":[
+["Èchi olo to Koriàna.","éji ólo to koriána.","Hay todo Corigliano.",[]],
+["Kalimèra, paìsi dikò-mmu.","kaliméra, paísi dikó-mmu.","Calimera, país mío.",[]],
+["Vloìso to Martàno-su.","vloíso to martáno-su.","Bendice a tu Martano.",[]]],
+"g":["Siete pueblos","El griko sigue vivo en Calimera, Martano, Corigliano, Sternatia, Zollino, Martignano y Castrignano. En otros, como Soleto o Melpignano, se perdió hace uno o dos siglos. Cada verano, en Melpignano, la Noche de la Taranta reúne a decenas de miles de personas para bailar pizzica, el baile que curaba, decían, la picadura de la tarántula.",[0,1,2]]},
+
+{"n":"La tormenta",
+"w":[
+["chalàzi","jalázi","granizo","",""],
+["vrontà","vrontá","truenos","",""],
+["strèmmata","strémmata","relámpagos","",""],
+["skotìna","skotína","oscuridad","",""],
+["ànemi","ánemi","vientos","",""],
+["lisària","lisária","piedras","",""]],
+"f":[
+["pìrtane","pírtane","fueron","",""],
+["e","e","los/las","",""],
+["poddhì","poddí","muy/mucha","",""],
+["àscimi","áshimi","fea","",""]],
+"p":[
+["Chalàzi ce nerò.","jalázi che neró.","Granizo y agua.",[]],
+["Pu pìrtane e vrontà?","pu pírtane e vrontá?","¿Adónde fueron los truenos?",[]],
+["Nifta poddhì àscimi!","nífta poddí áshimi!","¡Noche muy fea!",[]]],
+"g":["La noche de Martano","Un canto largo cuenta una tormenta espantosa: caían piedras del cielo, los muros y los árboles se venían abajo, y todo el pueblo corrió a la Virgen de la Asunción. A la mañana siguiente no había muerto ni un solo martanés.",[0,1,2]]}]}

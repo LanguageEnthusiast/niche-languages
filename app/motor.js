@@ -37,8 +37,8 @@ const limpia=s=>s.replace(PUN,''),bare=s=>IGN?limpia(s).replace(IGN,''):limpia(s
 const D=Object.assign({best:{},miss:{},tl:true,snd:true,abc:{},lm:{},rd:{},rc:{}},leer(I.codigo));
 // sig: nombre de la siguiente lección pendiente. La pantalla principal ya no lo enseña, pero es parte del progreso guardado
 const save=()=>{const k=ORD.find(k=>D.best[k]==null);D.sig=k==null?'':U[k].n;guardar(I.codigo,D)};
-// letras y palabras que sobran en los ejercicios de montar; si el idioma no las da, salen de sus propias palabras
-const LT=SB.letras?[...SB.letras]:[...new Set(W.flatMap(w=>chars(w.pal).map(bare)))].filter(c=>c.trim()),RE=SB.palabras||W.map(w=>w.pal);
+// letras y palabras que sobran en los ejercicios de montar; si el idioma no las da, salen de sus propias palabras. Las mayúsculas de los nombres propios no sobran nunca, porque se notaría que no van
+const LT=SB.letras?[...SB.letras]:[...new Set(W.flatMap(w=>chars(w.pal).map(bare)))].filter((c,_,l)=>c.trim()&&(c===c.toLowerCase()||!l.includes(c.toLowerCase())&&W.some(w=>w.pal.slice(1).includes(c)))),RE=SB.palabras||W.map(w=>w.pal);
 const OM=ID.omitibles?.length?new RegExp(`^(${ID.omitibles.join('|')}) `,'iu'):/^$/;
 const co=(...a)=>a.filter(Boolean).join(', '),pt=(...a)=>a.filter(Boolean).join(' · '),neg=(s,f='')=>s?`<b>${s}</b>${f}`:'';
 // alfabeto (opcional): letra | nombre | sonido | explicación | palabra de ejemplo. NJ solo existe si las letras se unen al escribir

@@ -22,4 +22,19 @@
 "q":[
 ["¿Qué le falta a la oveja?","La lana","El dueño","La hierba"],
 ["¿Por qué le dan pena los caballos?","Porque el hombre los guía","Porque tienen hambre","Porque están solos"],
-["¿Qué le contestan los caballos?","Que el hombre se hace ropa con su lana","Que se vaya","Que cante"]]}]}
+["¿Qué le contestan los caballos?","Que el hombre se hace ropa con su lana","Que se vaya","Que cante"]]},
+
+{"a":"Hermann Hirt",
+"n":"La oveja y los caballos, setenta años después",
+"d":"1939",
+"c":"La misma fábula, escrita otra vez. Hirt ya cree que las vocales e y o eran antiguas, y por eso no se parece tanto al sánscrito. La ь es una vocal cortísima.",
+"v":[
+["owis, jesmin wьlənā ne ēst,","owis, yesmin wьlənaa ne eest,","Una oveja que no tenía lana",[["owis","owis","oveja"],["jesmin","yesmin","en la que"],["wьlənā","wьlənaa","lana"],["ne","ne","no"],["ēst","eest","era"]]],
+["dedork'e ek'wons,","dedork'e ek'wons,","vio unos caballos:",[["dedork'e","dedork'e","vio"],["ek'wons","ek'wons","caballos"]]],
+["tom, woghom gʷьrum weghontm̥,","tom, woghom gwьrum weghontəm,","uno llevaba un carro pesado;",[["woghom","woghom","carro"],["gʷьrum","gwьrum","pesado"],["weghontm̥","weghontəm","llevando"]]],
+["tom, bhorom megam,","tom, bhorom megam,","otro, una gran carga,",[["bhorom","bhorom","carga"],["megam","megam","grande"]]],
+["tom, gh'ьmonm̥ ōk'u bherontm̥.","tom, gəh'ьmonəm ook'u bherontəm.","y otro, deprisa, a un hombre.",[["gh'ьmonm̥","gəh'ьmonəm","a un hombre"],["ōk'u","ook'u","deprisa"],["bherontm̥","bherontəm","llevando"]]],
+["tod k'ek'ruwos owis ag'rom ebhuget.","tod k'ek'ruwos owis ag'rom ebhuguet.","Al oír esto, la oveja huyó al campo.",[["tod","tod","esto"],["k'ek'ruwos","k'ek'ruwos","habiendo oído"],["ag'rom","ag'rom","al campo"],["ebhuget","ebhuguet","huyó"]]]],
+"q":[
+["¿Qué cambia respecto a Schleicher?","Hay vocales e y o","Hay más animales","El final es feliz"],
+["¿Cómo escribe Hirt «caballos»?","ek'wons","akvams","equos"]]}]}
