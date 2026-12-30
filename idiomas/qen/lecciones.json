@@ -1,0 +1,1304 @@
+{"niveles":[
+["A0","Las primeras claves","El cielo, la tierra, las criaturas, las voces, las órdenes a los ángeles, la alabanza y lo santo.",[0,1,2,3,4,5,6,7,8,9]],
+["A1","Las torres de vigía","La ira, los cuatro lados, los números, los espíritus, el tiempo, la tormenta y los treinta aires.",[10,11,12,13,14,15,16,17,18,19]],
+["A2","Las claves, una a una","Leer enteras las nueve primeras claves: la ley, el círculo, la tierra regada, la casa de los cantos y el gran dragón.",[20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46]],
+["B1","Los truenos y los aires","Leer las claves que quedan y la de los treinta aires, hasta la última palabra que se tradujo.",[47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67]]],
+"lecciones":[
+{"n":"Yo reino sobre vosotros",
+"w":[
+["","ol","yo","o l","","ol"],
+["","sonf","reino/reinar","s o n f","","sonf"],
+["","vorsg","sobre vosotros","v o r s g","","vorsg"],
+["","goho","dice","g o j o","","gojo"],
+["","Iad","el Dios/Dios","y a d","","yad"],
+["","balt","de la justicia","b a l t","","balt"]],
+"p":[
+["  ,   !","Ol sonf vorsg, goho Iad balt!","¡Yo reino sobre vosotros, dice el Dios de la justicia!",[],"ol sonf vorsg, gojo yad balt!"]],
+"g":["La lengua de los ángeles","Entre 1582 y 1587, John Dee, matemático y consejero de la reina Isabel I de Inglaterra, quiso hablar con los ángeles. Edward Kelley miraba en un cristal y decía lo que veía, y Dee lo apuntaba. Así salió esta lengua, letra a letra, y a menudo al revés, porque decían que del derecho era peligrosa. Dee la llamaba angélica. La frase de esta lección abre la primera clave.",[]]},
+
+{"n":"El cielo",
+"w":[
+["","ror","sol","r o r","","ror"],
+["","graa","luna","g r a a","","graa"],
+["","calz","firmamento","k a l z","","kalz"],
+["","piripsol","cielos","p i r i p s o l","","piripsol"],
+["","zong","vientos","z o n g","","zong"],
+["","luciftian","resplandor","l u s i f t i a n","","lusiftian"]],
+"f":[
+["","i","es/está","i","","i"],
+["","ta","como","t a","","ta"],
+["","nazpsad","una espada","n a z p s a d","","nazpsad"]],
+"p":[
+["   ","Ror i ta nazpsad","El sol es como una espada",[],"ror i ta nazpsad"]],
+"g":["Las claves","Los ángeles dictaron 48 llamadas o claves, con su traducción al inglés. Servían para abrir las puertas de la sabiduría. Todo lo que se entiende de la lengua sale de ahí: unas 250 palabras. Nadie sabe si fue un engaño de Kelley, un sueño o un juego de la mente.",[0]]},
+
+{"n":"Tierra y fuego",
+"w":[
+["","caosg","tierra","k a o s g","","kaosg"],
+["","prge","fuego","p r y e","","prye"],
+["","pilzin","aguas","p i l z i n","","pilzin"],
+["","orri","piedra","o r r i","","orri"],
+["","paeb","roble","p a e b","","paeb"],
+["","ialprt","llama","y a l p r t","","yalprt"]],
+"f":[
+["","ils","oh, tú","i l s","","ils"],
+["","tabaan","gobernador","t a b a a n","","tabaan"],
+["","l","primera/primero","l","","l"]],
+"p":[
+["   !","Ils tabaan l ialprt!","¡Oh, tú, gobernador de la primera llama!",[],"ils tabaan l yalprt!"]],
+"g":["Sin artículos ni preposiciones","La gramática se parece sospechosamente a la del inglés, la lengua de Kelley, pero sin «el», «la» ni casi «de». Las palabras se ponen una detrás de otra. Tabaan l ialprt es, tal cual, «gobernador primera llama».",[0]]},
+
+{"n":"Las criaturas",
+"w":[
+["","toltorg","criaturas","t o l t o r g","","toltorg"],
+["","vabzir","águila","v a b z i r","","vabzir"],
+["","abaivonin","dragón","a b a i v o n i n","","abaivonin"],
+["","siatris","escorpiones","s i a t r i s","","siatris"],
+["","noromi","hijos","n o r o m i","","noromi"],
+["","pasbs","hijas","p a s b s","","pasbs"]],
+"f":[
+["","bagie","de la furia","b a y i e","","bayie"]],
+"p":[
+[" !","Noromi bagie!","¡Hijos de la furia!",[],"noromi bayie!"]],
+"g":["Imágenes de fuego","Las claves hablan como el Apocalipsis: dragones, escorpiones, coronas, truenos. Dee era un hombre muy religioso, y para él esto era rezar, no hacer brujería.",[0]]},
+
+{"n":"El cuerpo",
+"w":[
+["","lusd","pies","l u s d","","lusd"],
+["","butmoni","bocas","b u t m o n i","","butmoni"],
+["","dazis","cabezas","d a z i s","","dazis"],
+["","ooanoan","ojos","o o a n o a n","","ooanoan"],
+["","nobloh","palmas","n o b l o muda","","noblo"],
+["","cnila","sangre","k n i l a","","knila"]],
+"g":["Casi no hay plurales ni géneros","La misma palabra sirve para uno y para muchos, y muchas salen una sola vez en todos los textos. Por eso no se puede sacar una gramática segura.",[]]},
+
+{"n":"Las voces",
+"w":[
+["","bia","voces","b i a","","bia"],
+["","bial","voz","b i a l","","bial"],
+["","faaip","vuestras voces","f a a i p","","faaip"],
+["","camliax","habló","k a m l i a ks","","kamliaks"],
+["","bahal","gritó","b a j a l","","bajal"],
+["","brita","he hablado","b r i t a","","brita"]],
+"f":[
+["","micma","mirad","m i k m a","","mikma"],
+["","Oiad","de Dios","o i a d","","oiad"],
+["","adgt","pueden","a d g t","","adgt"],
+["","upaah","las alas de los","u p a a muda","","upaa"],
+["","om","entender","o m","","om"],
+["","sald","de maravilla","s a l d","","sald"]],
+"p":[
+["  !","Micma bial Oiad!","¡Mirad la voz de Dios!",[],"mikma bial oiad!"],
+["     ?","Adgt upaah zong om faaip sald?","¿Pueden las alas de los vientos entender vuestras voces de maravilla?",[],"adgt upaa zong om faaip sald?"]],
+"g":["La segunda clave","La pregunta abre la segunda clave, y es quizá la frase más bonita de la lengua. Upaah, «alas», es una palabra que vuelve varias veces: los seres de las claves casi siempre las llevan.",[0,1]]},
+
+{"n":"Moveos",
+"w":[
+["","zacare","moveos","z a k a r e","","zakare"],
+["","zamran","mostraos","z a m r a n","","zamran"],
+["","torzu","levantaos","t o r z u","","torzu"],
+["","niiso","venid","n i i s o","","niiso"],
+["","odo","abrid","o d o","","odo"],
+["","solpeth","escuchad","s o l p e th muda","","solpeth"]],
+"f":[
+["","ca","pues","k a","","ka"],
+["","od","y","o d","","od"],
+["","cicle","los misterios","s i k l e","","sikle"],
+["","qaa","de vuestra creación","ku a a","","kuaa"],
+["","gohel","dice el primero","g o j e l","","gojel"],
+["","bien","mi voz","b i e n","","bien"]],
+"p":[
+[", ,  !","Zacare, ca, od zamran!","¡Moveos, pues, y mostraos!",[],"zakare, ka, od zamran!"],
+["  !","Odo cicle qaa!","¡Abrid los misterios de vuestra creación!",[],"odo sikle kuaa!"],
+["! ","Torzu! gohel","¡Levantaos! dice el primero",[],"torzu! gojel"],
+[" !","Solpeth bien!","¡Escuchad mi voz!",[],"solpeth bien!"]],
+"g":["El final de casi todas","Las dos primeras frases cierran la mayoría de las claves, como un estribillo. Son órdenes a los ángeles, o más bien ruegos, para que se dejen ver.",[0,1,2,3]]},
+
+{"n":"El siervo",
+"w":[
+["","zirdo","soy","z i r d o","","zirdo"],
+["","noco","siervo","n o k o","","noko"],
+["","Mad","de vuestro Dios","m a d","","mad"],
+["","hoath","adorador verdadero","j o a th muda","","joath"],
+["","Iaida","del Altísimo","y a i d a","","yaida"],
+["","zorge","sed amables conmigo","z o r y e","","zorye"]],
+"f":[
+["","lap","porque","l a p","","lap"]],
+"p":[
+[",    !","Zorge, lap zirdo noco Mad!","¡Sed amables conmigo, porque soy siervo de vuestro Dios!",[],"zorye, lap zirdo noko mad!"],
+[" ","Hoath Iaida","Adorador verdadero del Altísimo",[],"joath yaida"]],
+"g":["Muchos nombres para Dios","Iad es el más corriente, y con él se forman otros: Oiad, Iaida, Iaidon. Recuerda al Yah de la Biblia. Mad se usa para «vuestro Dios».",[0,1]]},
+
+{"n":"La alabanza",
+"w":[
+["","luiahe","canción de honor","l u i a j e","","luiaje"],
+["","ecrin","alabanza","e k r i n","","ekrin"],
+["","oecrimi","cantando alabanzas","o e k r i m i","","oekrimi"],
+["","blior","consuelo","b l i o r","","blior"],
+["","moz","gozo","m o z","","moz"],
+["","busd","gloria","b u s d","","busd"]],
+"g":["Los coros","En las claves los ángeles cantan sin parar. Luiahe recuerda a aleluya, y luciftian, «resplandor», a Lucifer, «el que lleva la luz». Quizá Kelley tiraba de lo que tenía en la memoria.",[]]},
+
+{"n":"Lo santo",
+"w":[
+["","pir","los santos","p i r","","pir"],
+["","iadnah","conocimiento","y a d n a muda","","yadna"],
+["","adna","obediencia","a d n a","","adna"],
+["","gono","fe","g o n o","","gono"],
+["","vaoan","verdad","v a o a n","","vaoan"],
+["","piap","balanza","p i a p","","piap"]],
+"g":["Palabras que se parecen","Iadnah, «conocimiento», lleva dentro a Dios, iad. Son de los pocos casos en que se ve cómo se forma una palabra a partir de otra.",[]]},
+
+{"n":"La ira",
+"w":[
+["","vonpho","ira","v o n f muda o","","vonfo"],
+["","babalon","malvado","b a b a l o n","","babalon"],
+["","madrid","maldad","m a d r i d","","madrid"],
+["","teloch","muerte","t e l o k muda","","telok"],
+["","ciaosi","terror","s i a o s i","","siaosi"],
+["","coraxo","truenos de ira","k o r a ks o","","korakso"]],
+"f":[
+["","ohio","ay","o j i o","","ojio"],
+["","noib","sí","n o i b","","noib"],
+["","caosgon","de la tierra","k a o s g o n","","kaosgon"]],
+"p":[
+["!   !","Ohio! noib ohio caosgon!","¡Ay! ¡Sí, ay de la tierra!",[],"ojio! noib ojio kaosgon!"]],
+"g":["Madrid en la lengua de los ángeles","No tiene nada que ver con la ciudad, pero ahí está: madrid es «maldad». En la décima clave se repite «ay» seis veces seguidas.",[0]]},
+
+{"n":"Los cuatro lados",
+"w":[
+["","raas","este","r a a s","","raas"],
+["","babage","sur","b a b a y e","","babaye"],
+["","soboln","oeste","s o b o l n","","soboln"],
+["","lucal","norte","l u k a l","","lukal"],
+["","bazmelo","mediodía","b a z m e l o","","bazmelo"],
+["","dosig","noche","d o s i g","","dosig"]],
+"f":[
+["","napeai","oh, espadas","n a p e a i","","napeai"],
+["","babagen","del sur","b a b a y e n","","babayen"]],
+"p":[
+[" !","Napeai babagen!","¡Oh, espadas del sur!",[],"napeai babayen!"]],
+"g":["Las torres de vigía","Dee dividió el mundo en cuatro torres, una por punto cardinal, cada una con sus reyes y sus ángeles escritos en grandes tablas de letras. Siglos después, los magos de la Golden Dawn montaron con ellas todo su sistema.",[0]]},
+
+{"n":"La casa",
+"w":[
+["","salman","casa","s a l m a n","","salman"],
+["","ooge","cámara","o o y e","","ooye"],
+["","trof","edificio","t r o f","","trof"],
+["","poamal","palacio","p o a m a l","","poamal"],
+["","momao","coronas","m o m a o","","momao"],
+["","thil","asientos","th muda i l","","thil"]],
+"f":[
+["","paradiz","de vírgenes","p a r a d i z","","paradiz"]],
+"p":[
+["   ","Raas i salman paradiz","El este es casa de vírgenes",[],"raas i salman paradiz"],
+["!  ","Niiso! salman teloch","¡Venid! de la casa de la muerte",[],"niiso! salman telok"]],
+"g":["Leer sin preposiciones","Salman teloch es «casa muerte», y según la frase quiere decir «la casa de la muerte» o «de la casa de la muerte». Lo sabemos por la traducción que dieron los ángeles.",[0,1]]},
+
+{"n":"Los números",
+"w":[
+["","viiv","segunda/segundo","v i i v","","viiv"],
+["","norz","seis","n o r z","","norz"],
+["","os","doce","o s","","os"],
+["","ox","veintiséis","o ks","","oks"],
+["","pd","treinta y tres","p d","","pd"],
+["","em","nueve","e m","","em"]],
+"f":[
+["","d","tercera","d","","d"]],
+"p":[
+["  !","Ils viiv ialprt!","¡Oh, tú, segunda llama!",[],"ils viiv yalprt!"],
+["  !","Ils d ialprt!","¡Oh, tú, tercera llama!",[],"ils d yalprt!"]],
+"g":["Números sin orden","Con los números la lengua se rompe: 26 es ox, 33 es pd y 456 es cla, y nadie ha encontrado el sistema. Un lingüista dijo que la próxima vez que hable un ángel habría que preguntarle por los números.",[0,1]]},
+
+{"n":"Los espíritus",
+"w":[
+["","gah","espíritus","g a muda","","ga"],
+["","bransg","guardia","b r a n s g","","bransg"],
+["","cnoqod","sus siervos","k n o ku o d","","knokuod"],
+["","micaolz","poderoso","m i k a o l z","","mikaolz"],
+["","ugear","fuerza de los hombres","u y e a r","","uyear"],
+["","Iaidon","el Todopoderoso","y a i d o n","","yaidon"]],
+"f":[
+["","s","del cuarto","s","","s"],
+["","diu","ángulo","d i u","","diu"],
+["","chis","son","k muda i s","","kis"]],
+"p":[
+["    ","Gah s diu chis em","Los espíritus del cuarto ángulo son nueve",[],"ga s diu kis em"]],
+"g":["Quién habla","Los ángeles de Dee tenían nombre y carácter: Uriel, Nalvage, Ave, y Madimi, una niña que saltaba entre los libros. A Dee le gustaba especialmente y le puso su nombre a una hija.",[0]]},
+
+{"n":"El tiempo",
+"w":[
+["","cocasb","tiempo","k o k a s b","","kokasb"],
+["","iaod","principio","y a o d","","yaod"],
+["","ul","fin","u l","","ul"],
+["","basgim","día","b a s y i m","","basyim"],
+["","homil","eras","j o m i l","","jomil"],
+["","apila","vive para siempre","a p i l a","","apila"]],
+"g":["La lengua del Paraíso","Dee pensaba que esta era la lengua de Adán en el Paraíso, la que se hablaba antes de Babel. Por eso la llamaba también adámica. El nombre de enoquiana viene del patriarca Enoc, el último, decían, que la supo.",[]]},
+
+{"n":"Lo que hacen",
+"w":[
+["","hom","vive","j o m","","jom"],
+["","toh","triunfa","t o muda","","to"],
+["","loholo","brilla","l o j o l o","","lojolo"],
+["","holq","mide","j o l k","","jolk"],
+["","znrza","juró","z n r z a","","znrza"],
+["","commah","os ha unido","k o m m a muda","","komma"]],
+"g":["Los verbos","No hay conjugación que se pueda aprender: cada forma aparece como cayó. Compara hom, «vive», con sonf, «reino», o zirdo, «soy». Lo único claro es goh-, «decir»: goho, «dice», gohel, «dice el primero».",[]]},
+
+{"n":"Los regalos",
+"w":[
+["","cab","vara","k a b","","kab"],
+["","talho","copas","t a l j o","","taljo"],
+["","lorslq","flores","l o r s l k","","lorslk"],
+["","qanis","aceitunas","ku a n i s","","kuanis"],
+["","obloc","guirnalda","o b l o k","","oblok"],
+["","zimz","vestiduras","z i m z","","zimz"]],
+"g":["Palabras difíciles de decir","Lorslq o znrza no se pueden pronunciar sin poner alguna vocal. Dee las leía casi letra a letra. Los magos del siglo XIX les metieron vocales por todas partes: para ellos, zacare era zodacare.",[]]},
+
+{"n":"La tormenta",
+"w":[
+["","avavago","truenos","a v a v a g o","","avavago"],
+["","sapah","sonidos poderosos","s a p a muda","","sapa"],
+["","malprg","fuego que atraviesa","m a l p r g","","malprg"],
+["","malpirgi","fuegos de vida","m a l p i r y i","","malpiryi"],
+["","salbrox","azufre","s a l b r o ks","","salbroks"],
+["","gizyax","terremotos","y i z y a ks","","yizyaks"]],
+"f":[
+["","zimii","han entrado en","z i m i i","","zimii"],
+["","duiv","el tercer ángulo","d u i v","","duiv"],
+["","oxiayal","el asiento poderoso","o ks i a y a l","","oksiayal"],
+["","holdo","gimió","j o l d o","","joldo"]],
+"p":[
+["  ","Sapah zimii duiv","Los sonidos poderosos han entrado en el tercer ángulo",[],"sapa zimii duiv"],
+[" ","Oxiayal holdo","El asiento poderoso gimió",[],"oksiayal joldo"]],
+"g":["Ruido de cielo","Los truenos salen en casi todas las claves. Avavago los llama de una manera, y coraxo, de otra, cuando están enfadados.",[0,1]]},
+
+{"n":"Los treinta aires",
+"w":[
+["","madriax","oh, cielos","m a d r i a ks","","madriaks"],
+["","Lil","primer aire","l i l","","lil"],
+["","saanir","partes","s a a n i r","","saanir"],
+["","balzizras","juicio","b a l z i z r a s","","balzizras"],
+["","oadriax","cielos de abajo","o a d r i a ks","","oadriaks"],
+["","lansh","en poder exaltado","l a n sh muda","","lansh"]],
+"f":[
+["","ds","que","d s","","ds"],
+["","praf","habitáis en","p r a f","","praf"]],
+"p":[
+["   ","Madriax ds praf Lil","Oh, cielos, que habitáis en el primer aire",[],"madriaks ds praf lil"]],
+"g":["Hasta aquí llega","La última clave sirve para treinta cielos, uno dentro de otro: el más alto es Lil, y el más bajo, Tex. Dee y Kelley se separaron en 1589 y no recibieron más. Hoy hay quien usa la lengua para la magia. Este curso la enseña por su historia: es una de las lenguas inventadas más antiguas y más raras que hay.",[0]]},
+
+{"n":"Las manos de Dios",
+"w":[
+["","sobra","en cuyas","s o b r a","","sobra"],
+["","zol","manos","z o l","","zol"],
+["","soba","cuyo/cuyos/cuyas/cuya","s o b a","","soba"],
+["","gnonp","adorné con","g n o n p","","gnonp"],
+["","aldi","de la unión","a l d i","","aldi"],
+["","urbs","embelleció","u r b s","","urbs"]],
+"f":[
+["","nothoa","en el centro de","n o th muda o a","","nothoa"],
+["","zien","de mis manos","z i e n","","zien"],
+["","oboleh","vuestras prendas","o b o l e muda","","obole"],
+["","grsam","con admiración","g r s a m","","grsam"]],
+"p":[
+["     ","Sobra zol ror i ta nazpsad","En cuyas manos el sol es como una espada",[],"sobra zol ror i ta nazpsad"],
+["  ","Graa ta malprg","La luna, como fuego que atraviesa",[],"graa ta malprg"],
+["    ","Ds holq qaa nothoa zimz","Que mide lo de vuestra creación en el centro de mis vestiduras",[],"ds jolk kuaa nothoa zimz"],
+["    ","Od commah ta nobloh zien","Y os ha unido como las palmas de mis manos",[],"od komma ta noblo zien"],
+["    ","Soba thil gnonp prge aldi","Cuyos asientos adorné con el fuego de la unión",[],"soba thil gnonp prye aldi"],
+["   ","Ds urbs oboleh grsam","Que embelleció vuestras prendas con admiración",[],"ds urbs obole grsam"]],
+"g":["Las claves, en orden","A partir de aquí el curso lee las claves enteras, de la primera a la última, saltándose solo lo que ya has visto. Cada lección sigue donde lo dejó la anterior. Al final las tendrás completas en «Textos».",[0,1,2,3,4,5]]},
+
+{"n":"La ley y el arca",
+"w":[
+["","casarm","a quienes","k a s a r m","","kasarm"],
+["","ohorela","di una ley","o j o r e l a","","ojorela"],
+["","zonrensg","os entregó","z o n r e n s g","","zonrensg"],
+["","pilah","además","p i l a muda","","pila"],
+["","iadpil","a aquel","y a d p i l","","yadpil"],
+["","ipam","no es","i p a m","","ipam"]],
+"f":[
+["","caba","para gobernar","k a b a","","kaba"],
+["","erm","con el arca de","e r m","","erm"],
+["","farzm","alzasteis la voz","f a r z m","","farzm"],
+["","ipamis","no puede ser","i p a m i s","","ipamis"]],
+"p":[
+["   ","Casarm ohorela caba pir","A quienes di una ley para gobernar a los santos",[],"kasarm ojorela kaba pir"],
+["    ","Ds zonrensg cab erm iadnah","Que os entregó una vara con el arca del conocimiento",[],"ds zonrensg kab erm yadna"],
+["     ","Pilah farzm znrza adna gono iadpil","Además alzasteis la voz: jurasteis obediencia y fe a aquel",[],"pila farzm znrza adna gono yadpil"],
+["   ","Ds hom od toh","Que vive y triunfa",[],"ds jom od to"],
+["    ","Soba iaod ipam ul ipamis","Cuyo principio no es, y su fin no puede ser",[],"soba yaod ipam ul ipamis"]],
+"g":["Casarm","Casarm es «a quienes», y tiene parientes: casarma, «a los cuales», casarmg, «en quien», casarman, «bajo quien». Es de las pocas palabras que cambian el final con algo de orden.",[0,1,2,3,4]]},
+
+{"n":"El palacio y las copas",
+"w":[
+["","vep","como llama","v e p","","vep"],
+["","zomd","en medio de","z o m d","","zomd"],
+["","sobam","a los que","s o b a m","","sobam"],
+["","izazaz","formaron","i z a z a z","","izazaz"],
+["","casarma","a los cuales","k a s a r m a","","kasarma"],
+["","abramg","preparé","a b r a m g","","abramg"]],
+"f":[
+["","bogpa","reina (de reinar)/reina","b o g p a","","bogpa"],
+["","aai","entre vosotros","a a i","","aai"],
+["","piamol","de la rectitud","p i a m o l","","piamol"],
+["","ialprg","llamas ardientes","y a l p r g","","yalprg"],
+["","piadph","en el fondo de mis fauces","p i a d f muda","","piadf"],
+["","paracleda","para una boda","p a r a k l e d a","","parakleda"]],
+"p":[
+["    ","Ds loholo vep zomd poamal","Que brilla como llama en medio de vuestro palacio",[],"ds lojolo vep zomd poamal"],
+["       .","Od bogpa aai ta piap piamol od vaoan.","Y reina entre vosotros como balanza de la rectitud y de la verdad.",[],"od bogpa aai ta piap piamol od vaoan."],
+[" ","Viiv l","Segundos del primero",[],"viiv l"],
+["   ","Sobam ialprg izazaz piadph","A los que las llamas ardientes formaron en el fondo de mis fauces",[],"sobam yalprg izazaz piadf"],
+["    ","Casarma abramg ta talho paracleda","A los cuales preparé como copas para una boda",[],"kasarma abramg ta taljo parakleda"]],
+"g":["Fin de la primera","Aquí acaba la primera clave y empieza la segunda. Dee creía que la primera era la de Dios Padre, y por eso tiene el tono más solemne.",[0,1,2,3,4]]},
+
+{"n":"Más fuertes que la piedra",
+"w":[
+["","q","o","k","","k"],
+["","baltoh","del justo","b a l t o muda","","balto"],
+["","givi","más fuertes","y i v i","","yivi"],
+["","cors","tal","k o r s","","kors"],
+["","ge","no","y e","","ye"],
+["","oq","sino","o k","","ok"]],
+"f":[
+["","turbs","en su belleza","t u r b s","","turbs"],
+["","micalp","más poderosas","m i k a l p","","mikalp"],
+["","ozongon","muchos vientos","o z o n g o n","","ozongon"],
+["","noan","os habéis vuelto","n o a n","","noan"],
+["","manin","en la mente de","m a n i n","","manin"]],
+"p":[
+["     ?","Q ta lorslq turbs ooge baltoh?","O como las flores en su belleza para la cámara del justo?",[],"k ta lorslk turbs ooye balto?"],
+["   ","Givi chis lusd orri","Más fuertes son vuestros pies que la piedra",[],"yivi kis lusd orri"],
+["    .","Od micalp chis bia ozongon.","Y más poderosas son vuestras voces que muchos vientos.",[],"od mikalp kis bia ozongon."],
+["        .","Lap noan trof cors ta ge oq manin Iaidon.","Porque os habéis vuelto un edificio tal como no hay, sino en la mente del Todopoderoso.",[],"lap noan trof kors ta ye ok manin yaidon."]],
+"g":["Comparar","Para comparar no hay una terminación fija: givi es «más fuertes», y micalp, «más poderosas», del mismo tronco que micaolz, «poderoso».",[0,1,2,3]]},
+
+{"n":"El círculo",
+"w":[
+["","micalzo","en poder","m i k a l z o","","mikalzo"],
+["","ozazm","hacedme","o z a z m","","ozazm"],
+["","vrelp","vidente","v r e l p","","vrelp"],
+["","comselh","círculo","k o m s e l j","","komselj"],
+["","biab","hay","b i a b","","biab"],
+["","londoh","reinos","l o n d o muda","","londo"]],
+"f":[
+["","zir","soy (forma corta)/soy","z i r","","zir"],
+["","Ioiad","del que siempre vive","y o i a d","","yoiad"],
+["","Piad","vuestro propio Dios","p i a d","","piad"],
+["","azien","sobre cuyas manos","a z i e n","","azien"]],
+"p":[
+[" ","Zamran micalzo","Mostraos en poder",[],"zamran mikalzo"],
+["  ","Od ozazm vrelp","Y hacedme vidente",[],"od ozazm vrelp"],
+["  .","Lap zir Ioiad.","Porque soy del que siempre vive.",[],"lap zir yoiad."],
+["!  ","Micma! goho Piad","¡Mirad! dice vuestro propio Dios",[],"mikma! gojo piad"],
+["     .","Zir comselh azien biab os londoh.","Soy un círculo sobre cuyas manos hay doce reinos.",[],"zir komselj azien biab os londo."]],
+"g":["Doce reinos","La tercera clave habla de doce reinos y seis asientos. A Dee le gustaban los números: era matemático, y escribió el prólogo de la primera traducción inglesa de Euclides, en 1570.",[0,1,2,3,4]]},
+
+{"n":"Hoces y cuernos",
+"w":[
+["","undl","lo demás","u n d l","","undl"],
+["","puim","hoces","p u i m","","puim"],
+["","mospleh","cuernos","m o s p l e muda","","mosple"],
+["","quiin","donde","ku u i i n","","kuuiin"],
+["","ichisge","y no son","i k muda i s y e","","ikisye"],
+["","brgda","duermen","b r g d a","","brgda"]],
+"f":[
+["","othil","asientos de/he puesto","o th muda i l","","othil"],
+["","gigipah","aliento vivo","y i y i p a muda","","yiyipa"],
+["","m","salvo en","m","","m"],
+["","ozien","mis propias manos","o z i e n","","ozien"],
+["","dst","las cuales","d s t","","dst"],
+["","torzul","se levantarán","t o r z u l","","torzul"]],
+"p":[
+["   ","Norz chis othil gigipah","Seis son asientos de aliento vivo",[],"norz kis othil yiyipa"],
+["      ","Undl chis ta puim q mospleh teloch","Lo demás son como hoces o cuernos de la muerte",[],"undl kis ta puim k mosple telok"],
+["     ","Quiin toltorg chis ichisge m ozien","Donde las criaturas son y no son, salvo en mis propias manos",[],"kuuiin toltorg kis ikisye m ozien"],
+["   .","Dst brgda od torzul.","Las cuales duermen y se levantarán.",[],"dst brgda od torzul."]],
+"g":["Ser y no ser","Chis es «son», e ichisge, «y no son». La negación, ge, va pegada detrás: de las pocas reglas que se cumplen.",[0,1,2,3]]},
+
+{"n":"Los administradores",
+"w":[
+["","eol","os hice","e o l","","eol"],
+["","aala","os puse en","a a l a","","aala"],
+["","thiln","sillas","th muda i l n","","thiln"],
+["","dluga","dando","d l u g a","","dluga"],
+["","lonsa","poder","l o n s a","","lonsa"],
+["","capmiali","por turno","k a p m i a l i","","kapmiali"]],
+"f":[
+["","ili","al principio","i l i","","ili"],
+["","balzarg","administradores","b a l z a r g","","balzarg"],
+["","netaab","de gobierno","n e t a a b","","netaab"],
+["","vomsarg","a cada uno de vosotros","v o m s a r g","","vomsarg"]],
+"p":[
+["  ","Ili eol balzarg","Al principio os hice administradores",[],"ili eol balzarg"],
+["    ","Od aala thiln os netaab","Y os puse en doce sillas de gobierno",[],"od aala thiln os netaab"],
+["   ","Dluga vomsarg lonsa capmiali","Dando a cada uno de vosotros poder por turno",[],"dluga vomsarg lonsa kapmiali"]],
+"g":["Quién gobierna","Dios dice aquí que hizo a los ángeles administradores del tiempo, por turno. Para Dee, saber a qué ángel le tocaba mandar era cosa muy seria.",[0,1,2]]},
+
+{"n":"Las esquinas del mundo",
+"w":[
+["","vors","sobre","v o r s","","vors"],
+["","fafen","para que/vuestro séquito","f a f e n","","fafen"],
+["","de","de","d e","","de"],
+["","vaun","obréis","v a u n","","vaun"],
+["","nanaeel","mi poder","n a n a e e l","","nanaeel"],
+["","pild","sin cesar","p i l d","","pild"]],
+"f":[
+["","cla","cuatrocientos cincuenta y seis","k l a","","kla"],
+["","izizop","desde los vasos más altos","i z i z o p","","izizop"],
+["","miinoag","las esquinas","m i i n o a g","","miinoag"],
+["","gnetaab","vuestros gobiernos","g n e t a a b","","gnetaab"],
+["","panpir","derramando","p a n p i r","","panpir"]],
+"p":[
+["   ","Vors cla homil cocasb","Sobre cuatrocientas cincuenta y seis eras de tiempo",[],"vors kla jomil kokasb"],
+["     ","Fafen izizop od miinoag de gnetaab","Para que desde los vasos más altos y las esquinas de vuestros gobiernos",[],"fafen izizop od miinoag de gnetaab"],
+[" ","Vaun nanaeel","Obréis mi poder",[],"vaun nanaeel"],
+["   .","Panpir malpirgi caosg pild.","Derramando fuegos de vida en la tierra sin cesar.",[],"panpir malpiryi kaosg pild."]],
+"g":["Una lengua sin preposiciones","De es «de», igual que en español, pero sale una sola vez en todas las claves. Lo demás va dentro de las palabras: izizop es, ella sola, «desde los vasos más altos».",[0,1,2,3]]},
+
+{"n":"En el nombre de Dios",
+"w":[
+["","unalah","las faldas","u n a l a muda","","unala"],
+["","goholor","alzad","g o j o l o r","","gojolor"],
+["","gohus","digo","g o j u s","","gojus"],
+["","cacacom","florecen","k a k a k o m","","kakakom"],
+["","dooain","nombre","d o o a i n","","dooain"],
+["","noar","se ha hecho","n o a r","","noar"]],
+"f":[
+["","dooiap","en el nombre","d o o i a p","","dooiap"],
+["","amiran","a vosotros mismos","a m i r a n","","amiran"],
+["","iehusoz","sus misericordias","y e j u s o z","","yejusoz"],
+["","aaiom","entre nosotros","a a i o m","","aaiom"]],
+"p":[
+["    .","Noan unalah balt od vaoan.","Os habéis vuelto las faldas de la justicia y de la verdad.",[],"noan unala balt od vaoan."],
+[" , , , !","Dooiap Mad, goholor, gohus, amiran!","En el nombre de vuestro Dios, ¡alzad, digo, a vosotros mismos!",[],"dooiap mad, gojolor, gojus, amiran!"],
+["!  ","Micma! iehusoz cacacom","¡Mirad! sus misericordias florecen",[],"mikma! yejusoz kakakom"],
+["    .","Od dooain noar micaolz aaiom.","Y su nombre se ha hecho poderoso entre nosotros.",[],"od dooain noar mikaolz aaiom."]],
+"g":["Goho otra vez","Gohus es «digo», goho, «dice», gohia, «decimos», gohol, «diciendo», y gohon, «han dicho» o «han hablado». Es el verbo del que se conocen más formas.",[0,1,2,3]]},
+
+{"n":"La sabiduría secreta",
+"w":[
+["","casarmg","en quien","k a s a r m g","","kasarmg"],
+["","gohia","decimos","g o j i a","","gojia"],
+["","imvamar","acercaos","i m v a m a r","","imvamar"],
+["","pugo","como a","p u g o","","pugo"],
+["","lasdi","mis pies","l a s d i","","lasdi"],
+["","gohol","diciendo","g o j o l","","gojol"]],
+"f":[
+["","uniglag","descended","u n i g l a g","","uniglag"],
+["","plapli","partícipes","p l a p l i","","plapli"],
+["","ananael","de la sabiduría secreta","a n a n a e l","","ananael"],
+["","qaan","de su creación","ku a a n","","kuaan"],
+["","dorpha","he mirado alrededor","d o r f muda a","","dorfa"]],
+"p":[
+[" : , ","Casarmg gohia: zacare, uniglag","En quien decimos: moveos, descended",[],"kasarmg gojia: zakare, uniglag"],
+["     .","Od imvamar pugo plapli ananael qaan.","Y acercaos como a partícipes de la sabiduría secreta de su creación.",[],"od imvamar pugo plapli ananael kuaan."],
+["  ","Othil lasdi babage","He puesto mis pies en el sur",[],"othil lasdi babaye"],
+[" , ","Od dorpha, gohol","Y he mirado alrededor, diciendo",[],"od dorfa, gojol"]],
+"g":["Ananael","Dee tenía la mejor biblioteca de Inglaterra, con unos cuatro mil libros y manuscritos. Cuando se fue a Europa se la saquearon. Lo que buscaba en los ángeles era lo que no encontraba en ella.",[0,1,2,3]]},
+
+{"n":"Contar truenos",
+"w":[
+["","g","acaso","g","","g"],
+["","cormp","contados","k o r m p","","kormp"],
+["","oali","coloqué","o a l i","","oali"],
+["","ag","nadie","a g","","ag"],
+["","cormpo","ha contado","k o r m p o","","kormpo"],
+["","crpl","sino uno","k r p l","","krpl"]],
+"f":[
+["","casarmi","bajo los cuales","k a s a r m i","","kasarmi"],
+["","mapm","nueve mil seiscientos treinta y nueve","m a p m","","mapm"],
+["","croodzi","los segundos principios","k r o o d z i","","kroodzi"],
+["","ugeg","se hacen fuertes","u y e g","","uyeg"]],
+"p":[
+["     ","G chis ge avavago cormp pd","¿acaso no son los truenos contados treinta y tres",[],"g kis ye avavago kormp pd"],
+["   ?","Ds sonf viiv diu?","Que reino en el segundo ángulo?",[],"ds sonf viiv diu?"],
+["  ","Casarmi oali mapm","Bajo los cuales coloqué nueve mil seiscientos treinta y nueve",[],"kasarmi oali mapm"],
+["   ","Sobam ag cormpo crpl","A los que nadie ha contado, sino uno",[],"sobam ag kormpo krpl"],
+["    ","Casarmg croodzi chis od ugeg","En quien los segundos principios son y se hacen fuertes",[],"kasarmg kroodzi kis od uyeg"]],
+"g":["Cormp","Cormp, «contados», cormpo, «ha contado», cormfa, «números», y cormf, «número»: esta familia sale en cinco claves. Los ángeles cuentan sin parar.",[0,1,2,3,4]]},
+
+{"n":"Los hijos del placer",
+"w":[
+["","t","también","t","","t"],
+["","capimali","por orden","k a p i m a l i","","kapimali"],
+["","lo","el primer","l o","","lo"],
+["","torgu","alzaos","t o r g u","","torgu"],
+["","f","visitad","f","","f"],
+["","caosga","el mundo","k a o s g a","","kaosga"]],
+"f":[
+["","capimaon","los números del tiempo","k a p i m a o n","","kapimaon"],
+["","lonshin","sus poderes","l o n sh muda i n","","lonshin"],
+["","nor","hijos (forma corta)/hijos","n o r","","nor"],
+["","quasahi","del placer","ku u a s a j i","","kuuasaji"]],
+"p":[
+["    ","Ds t capimali chis capimaon","Que también por orden son los números del tiempo",[],"ds t kapimali kis kapimaon"],
+["     .","Od lonshin chis ta lo cla.","Y sus poderes son como el primer cuatrocientos cincuenta y seis.",[],"od lonshin kis ta lo kla."],
+[",  ","Torgu, nor quasahi","Alzaos, hijos del placer",[],"torgu, nor kuuasaji"],
+["  ","Od f caosga","Y visitad el mundo",[],"od f kaosga"]],
+"g":["456","El número cla, 456, sale dos veces, en la tercera clave y en la cuarta. Dee preguntó por el sentido de los números, y no le contestaron.",[0,1,2,3]]},
+
+{"n":"En nombre del creador",
+"w":[
+["","bagle","ya que/por qué/para","b a g l e","","bagle"],
+["","enay","el Señor","e n a y","","enay"],
+["","dooaip","en nombre de","d o o a i p","","dooaip"],
+["","qaal","el creador","ku a a l","","kuaal"],
+["","restel","para alabarlo","r e s t e l","","restel"],
+["","aaf","entre","a a f","","aaf"]],
+"f":[
+["","obelisong","como libertadores agradables","o b e l i s o n g","","obelisong"],
+["","normolap","los hijos de los hombres","n o r m o l a p","","normolap"],
+["","noas","se han vuelto","n o a s","","noas"],
+["","adroch","en el Monte de los Olivos","a d r o k muda","","adrok"]],
+"p":[
+["   ","Bagle zir enay Iad","Ya que soy el Señor Dios",[],"bagle zir enay yad"],
+["   .","Ds i od apila.","Que es y vive para siempre.",[],"ds i od apila."],
+[" ,   ","Dooaip qaal, zacare od zamran","En nombre del creador, moveos y mostraos",[],"dooaip kuaal, zakare od zamran"],
+[",   .","Obelisong, restel aaf normolap.","Como libertadores agradables, para alabarlo entre los hijos de los hombres.",[],"obelisong, restel aaf normolap."],
+["    ","Od noas ta qanis adroch","Y se han vuelto como aceitunas en el Monte de los Olivos",[],"od noas ta kuanis adrok"]],
+"g":["Bagle","Bagle sirve para «ya que» y para «¿por qué?», según el sitio. En la clave de los treinta aires es la pregunta que Dios se hace a sí mismo.",[0,1,2,3,4]]},
+
+{"n":"Regar la tierra",
+"w":[
+["","faonts","morando en","f a o n t s","","faonts"],
+["","amipzi","até","a m i p z i","","amipzi"],
+["","af","diecinueve","a f","","af"],
+["","dlugar","les di","d l u g a r","","dlugar"],
+["","zizop","vasos","z i z o p","","zizop"],
+["","zlida","para regar","z l i d a","","zlida"]],
+"f":[
+["","dorphal","mirando con alegría","d o r f muda a l","","dorfal"],
+["","tablior","como consoladores","t a b l i o r","","tablior"],
+["","nazarth","pilares de alegría","n a z a r th muda","","nazarth"],
+["","caosgi","esta tierra","k a o s y i","","kaosyi"],
+["","toltorgi","con sus criaturas","t o l t o r y i","","toltoryi"]],
+"p":[
+[" ","Dorphal caosg","Mirando con alegría la tierra",[],"dorfal kaosg"],
+["   .","Od faonts piripsol tablior.","Y morando en los cielos como consoladores.",[],"od faonts piripsol tablior."],
+["   ","Casarm amipzi nazarth af","A quienes até diecinueve pilares de alegría",[],"kasarm amipzi nazarth af"],
+["     ","Od dlugar zizop zlida caosgi toltorgi","Y les di vasos para regar esta tierra con sus criaturas",[],"od dlugar zizop zlida kaosyi toltoryi"]],
+"g":["El Monte de los Olivos","Qanis, «aceitunas», y adroch, «en el Monte de los Olivos»: la quinta clave es la más amable de todas, la de la tierra regada y los hermanos.",[0,1,2,3]]},
+
+{"n":"Lámparas encendidas",
+"w":[
+["","zchis","ellos son","z k muda i s","","zkis"],
+["","esiasch","hermanos","e s i a s k muda","","esiask"],
+["","taviv","del segundo","t a v i v","","taviv"],
+["","hubar","lámparas","j u b a r","","jubar"],
+["","cormfa","números","k o r m f a","","kormfa"],
+["","uls","los finales","u l s","","uls"]],
+"f":[
+["","thild","de sus propios asientos","th muda i l d","","thild"],
+["","peral","sesenta y nueve mil seiscientas treinta y seis","p e r a l","","peral"],
+["","la","los primeros","l a","","la"],
+["","qcocasb","el contenido del tiempo","ku k o k a s b","","kukokasb"]],
+"p":[
+["    ","Od zchis esiasch l taviv","Y ellos son hermanos del primero y del segundo",[],"od zkis esiask l taviv"],
+["  ,   ","Od iaod thild, ds hubar peral","Y principio de sus propios asientos, que tienen lámparas, sesenta y nueve mil seiscientas treinta y seis",[],"od yaod thild, ds jubar peral"],
+["    ,   .","Soba cormfa chis ta la, uls od qcocasb.","Cuyos números son como los primeros, los finales y el contenido del tiempo.",[],"soba kormfa kis ta la, uls od kukokasb."]],
+"g":["El número más largo","Peral es 69.636. Con cinco letras dice lo que nosotros con ocho palabras. Nadie ha encontrado la cuenta que hay detrás, si es que la hay.",[0,1,2]]},
+
+{"n":"Visitadnos en paz",
+"w":[
+["","niis","acudid","n i i s","","niis"],
+["","darbs","obedeced","d a r b s","","darbs"],
+["","etharzi","en paz","e th muda a r z i","","etharzi"],
+["","bliora","con consuelo","b l i o r a","","bliora"],
+["","ednas","receptores","e d n a s","","ednas"],
+["","il","es todo uno","i l","","il"]],
+"f":[
+["","qaas","a vuestra creación","ku a a s","","kuaas"],
+["","iaial","tomadnos por","y a i a l","","yaial"],
+["","cicles","de vuestros misterios","s i k l e s","","sikles"],
+["","geiad","nuestro Señor","y e i a d","","yeiad"]],
+"p":[
+["    ","Ca niis od darbs qaas","Acudid, pues, y obedeced a vuestra creación",[],"ka niis od darbs kuaas"],
+["   ","F etharzi od bliora","Visitadnos en paz y con consuelo",[],"f etharzi od bliora"],
+["  .","Iaial ednas cicles.","Tomadnos por receptores de vuestros misterios.",[],"yaial ednas sikles."],
+["?  .","Bagle? geiad il.","¿Por qué? Nuestro Señor es todo uno.",[],"bagle? yeiad il."]],
+"g":["Una visita","Los que preguntaban eran dos hombres en una habitación, con un cristal encima de una mesa pintada y unos sellos de cera. La mesa se perdió, pero los sellos están en el Museo Británico.",[0,1,2,3]]},
+
+{"n":"Aventar la tierra",
+"w":[
+["","harg","plantó","j a r g","","jarg"],
+["","mir","tormento para","m i r","","mir"],
+["","ar","para aventar/para que","a r","","ar"],
+["","sobolzar","cuyos pasos","s o b o l z a r","","sobolzar"],
+["","a","en","a","","a"],
+["","miam","continuidad","m i a m","","miam"]],
+"f":[
+["","el","el primero de todos","e l","","el"],
+["","samvelg","para los justos","s a m v e l g","","samvelg"],
+["","acam","siete mil seiscientos noventa y nueve","a k a m","","akam"],
+["","canal","trabajadores constantes","k a n a l","","kanal"],
+["","fbliard","visitan con consuelo","f b l i a r d","","fbliard"]],
+"p":[
+["    ","Sobam el harg mir babalon","A los que el primero de todos plantó, tormento para el malvado",[],"sobam el jarg mir babalon"],
+["  ","Od obloc samvelg","Y guirnalda para los justos",[],"od oblok samvelg"],
+["   ","Dlugar malprg ar caosgi","Les di fuego que atraviesa para aventar esta tierra",[],"dlugar malprg ar kaosyi"],
+["  ","Od acam canal","Y siete mil seiscientos noventa y nueve trabajadores constantes",[],"od akam kanal"],
+["  ","Sobolzar fbliard caosgi","Cuyos pasos visitan con consuelo esta tierra",[],"sobolzar fbliard kaosyi"],
+["         .","Od chis a netaab od miam ta viiv od d.","Y son de gobierno y continuidad como la segunda y la tercera.",[],"od kis a netaab od miam ta viiv od d."]],
+"g":["El malvado y el justo","La sexta clave manda fuego para el malvado y una guirnalda para el justo. Compara babalon, «malvado», con babalond, «ramera», que verás al final. Las dos recuerdan a la Babilonia del Apocalipsis.",[0,1,2,3,4,5]]},
+
+{"n":"Poder y presencia",
+"w":[
+["","darsar","por eso","d a r s a r","","darsar"],
+["","zacam","os muevo","z a k a m","","zakam"],
+["","sobha","cuyas propias","s o b j a","","sobja"],
+["","ath","obras","a th muda","","ath"],
+["","trian","serán/será","t r i a n","","trian"],
+["","aao","entre las","a a o","","aao"]],
+"f":[
+["","gmicalzo","en poder y presencia","g m i k a l z o","","gmikalzo"],
+["","qaaon","en vuestra creación","ku a a o n","","kuaaon"],
+["","ialpirgah","llamas de la primera gloria","y a l p i r g a muda","","yalpirga"],
+["","butmon","ha abierto la boca","b u t m o n","","butmon"]],
+"p":[
+["  ","Darsar solpeth bien","Por eso escuchad mi voz",[],"darsar solpeth bien"],
+["   ","Brita od zacam gmicalzo","He hablado y os muevo en poder y presencia",[],"brita od zakam gmikalzo"],
+["   ","Sobha ath trian luiahe","Cuyas propias obras serán canción de honor",[],"sobja ath trian luiaje"],
+["   .","Od ecrin Mad qaaon.","Y alabanza de vuestro Dios en vuestra creación.",[],"od ekrin mad kuaaon."],
+["  ","Oecrimi aao ialpirgah","Cantando alabanzas entre las llamas de la primera gloria",[],"oekrimi aao yalpirga"],
+["  ","Quiin enay butmon","Donde el Señor ha abierto la boca",[],"kuuiin enay butmon"]],
+"g":["La casa de los cantos","Con la séptima clave llega el amanecer. Butmon, «ha abierto la boca», y butmoni, «bocas», son de la misma raíz.",[0,1,2,3,4,5]]},
+
+{"n":"Moradas vivas",
+"w":[
+["","inoas","se volvieron","i n o a s","","inoas"],
+["","ni","veintiocho","n i","","ni"],
+["","paradial","moradas vivas","p a r a d i a l","","paradial"],
+["","chirlan","se alegra","k muda i r l a n","","kirlan"],
+["","es","el cuarto","e s","","es"],
+["","umadea","torres fuertes","u m a d e a","","umadea"]],
+"f":[
+["","zonac","van vestidas de","z o n a k","","zonak"],
+["","vaulzirn","obra maravillas en","v a u l z i r n","","vaulzirn"],
+["","tolhami","todas las criaturas","t o l j a m i","","toljami"],
+["","pibliar","lugares de consuelo","p i b l i a r","","pibliar"]],
+"p":[
+["   ","Od inoas ni paradial","Y se volvieron veintiocho moradas vivas",[],"od inoas ni paradial"],
+["  ","Casarmg ugear chirlan","En quien la fuerza de los hombres se alegra",[],"kasarmg uyear kirlan"],
+["  ","Od zonac luciftian","Y van vestidas de resplandor",[],"od zonak lusiftian"],
+["   .","Cors ta vaulzirn tolhami.","Tal como obra maravillas en todas las criaturas.",[],"kors ta vaulzirn toljami."],
+["        ","Soba londoh od miam chis ta d od es","Cuyos reinos y continuidad son como la tercera y el cuarto",[],"soba londo od miam kis ta d od es"],
+["  ","Umadea od pibliar","Torres fuertes y lugares de consuelo",[],"umadea od pibliar"]],
+"g":["Kelley","Edward Kelley era el que veía. Decían que le habían cortado las orejas por falsificar documentos. Más tarde fue alquimista del emperador Rodolfo II, que lo nombró caballero y después lo encerró por no fabricar oro.",[0,1,2,3,4,5]]},
+
+{"n":"Los siervos de la misericordia",
+"w":[
+["","cnoquol","oh, siervos","k n o ku u o l","","knokuuol"],
+["","qadah","al creador","ku a d a muda","","kuada"],
+["","omicaolz","sed poderosos","o m i k a o l z","","omikaolz"],
+["","idlugam","se le da","i d l u g a m","","idlugam"],
+["","lonshi","el poder","l o n sh muda i","","lonshi"],
+["","ugegi","crece","u y e y i","","uyeyi"]],
+"f":[
+["","rit","de misericordia","r i t","","rit"],
+["","papnor","a este recuerdo","p a p n o r","","papnor"],
+["","umplif","nuestra fuerza","u m p l i f","","umplif"],
+["","bigliad","en nuestro consolador","b i g l i a d","","bigliad"]],
+"p":[
+["   .","Othil rit od miam.","Asientos de misericordia y continuidad.",[],"othil rit od miam."],
+[" , , ","Cnoquol rit, zacare, zamran","Oh, siervos de misericordia, moveos, mostraos",[],"knokuuol rit, zakare, zamran"],
+[" ","Oecrimi qadah","Cantando alabanzas al creador",[],"oekrimi kuada"],
+["  .","Od omicaolz aaiom.","Y sed poderosos entre nosotros.",[],"od omikaolz aaiom."],
+["   ","Bagle papnor idlugam lonshi","Ya que a este recuerdo se le da el poder",[],"bagle papnor idlugam lonshi"],
+["   .","Od umplif ugegi bigliad.","Y nuestra fuerza crece en nuestro consolador.",[],"od umplif uyeyi bigliad."]],
+"g":["Las formas de «poder»","Micaolz, «poderoso», omicaolz, «sed poderosos», micalzo, «en poder», gmicalzo, «en poder y presencia». Es la palabra que mejor enseña cómo crecían: añadiendo letras por delante y por detrás.",[0,1,2,3,4,5]]},
+
+{"n":"El tercer cielo",
+"w":[
+["","oln","hecho de","o l n","","oln"],
+["","rior","una viuda","r i o r","","rior"],
+["","irgil","cuántos","i r y i l","","iryil"],
+["","da","allí","d a","","da"],
+["","paaox","quedan en","p a a o ks","","paaoks"],
+["","caosgo","del mundo","k a o s g o","","kaosgo"]],
+"f":[
+["","piripson","el tercer cielo","p i r i p s o n","","piripson"],
+["","nazavabh","pilares de jacinto","n a z a v a b j","","nazavabj"],
+["","uran","los ancianos","u r a n","","uran"],
+["","baltoha","para mi propia rectitud","b a l t o j a","","baltoja"],
+["","lolcis","escudos para","l o l s i s","","lolsis"],
+["","aziagier","como la cosecha de","a z i a y i e r","","aziayier"]],
+"p":[
+["   ","Bazmelo i ta piripson","El mediodía es como el tercer cielo",[],"bazmelo i ta piripson"],
+["  ","Oln nazavabh ox","Hecho de veintiséis pilares de jacinto",[],"oln nazavabj oks"],
+["   ","Casarmg uran chis ugeg","En quien los ancianos se hacen fuertes",[],"kasarmg uran kis uyeg"],
+["  ,  ","Ds abramg baltoha, goho Iad","Que preparé para mi propia rectitud, dice el Dios",[],"ds abramg baltoja, gojo yad"],
+["     ","Soba miam trian ta lolcis abaivonin","Cuya continuidad será como escudos para el dragón",[],"soba miam trian ta lolsis abaivonin"],
+["  .","Od aziagier rior.","Y como la cosecha de una viuda.",[],"od aziayier rior."],
+["      ","Irgil chis da ds paaox busd caosgo","¿Cuántos son allí los que quedan en la gloria del mundo",[],"iryil kis da ds paaoks busd kaosgo"]],
+"g":["La viuda y el dragón","La octava clave compara a los ancianos con escudos y con la cosecha de una viuda. Son imágenes que no explican nada, y seguramente por eso impresionan.",[0,1,2,3,4,5,6]]},
+
+{"n":"Hasta que la casa caiga",
+"w":[
+["","ipuran","no verán","i p u r a n","","ipuran"],
+["","cacrg","hasta que","k a k r g","","kakrg"],
+["","oi","esta","o i","","oi"],
+["","loncho","caiga","l o n k muda o","","lonko"],
+["","carbaf","se hunda","k a r b a f","","karbaf"],
+["","siaion","del templo","s i a i o n","","siaion"]],
+"f":[
+["","vovina","gran dragón","v o v i n a","","vovina"],
+["","gohon","han hablado","g o j o n","","gojon"]],
+"p":[
+["    ","Ds chis od ipuran teloch","Que son y no verán la muerte",[],"ds kis od ipuran telok"],
+["   ","Cacrg oi salman loncho","Hasta que esta casa caiga",[],"kakrg oi salman lonko"],
+["  ?","Od vovina carbaf?","Y el gran dragón se hunda?",[],"od vovina karbaf?"],
+["!   ","Niiso! bagle avavago gohon","¡Venid! ya que los truenos han hablado",[],"niiso! bagle avavago gojon"],
+["!   ","Niiso! bagle momao siaion","¡venid! ya que las coronas del templo",[],"niiso! bagle momao siaion"]],
+"g":["Dos dragones","Vovina es «gran dragón», y abaivonin, el dragón que se inclina. Salen en la misma clave, con dos palabras distintas, y Dee no preguntó por qué.",[0,1,2,3,4]]},
+
+{"n":"El manto dividido",
+"w":[
+["","mabza","el manto","m a b z a","","mabza"],
+["","iado","del Dios que","y a d o","","yado"],
+["","as","era","a s","","as"],
+["","corsi","para tales","k o r s i","","korsi"],
+["","micaoli","una fuerte","m i k a o l i","","mikaoli"],
+["","prgel","de fuego","p r y e l","","pryel"]],
+"f":[
+["","momar","será coronado","m o m a r","","momar"],
+["","poilp","están divididos","p o i l p","","poilp"],
+["","bliors","para consuelo","b l i o r s","","bliors"],
+["","abramig","están preparados","a b r a m i g","","abramig"]],
+"p":[
+["     , .","Od mabza iado i as momar, poilp.","Y el manto del Dios que es, era y será coronado están divididos.",[],"od mabza yado i as momar, poilp."],
+["!   ","Niis! zamran ciaosi caosgo","¡Acudid! mostraos para terror del mundo",[],"niis! zamran siaosi kaosgo"],
+["     .","Od bliors od corsi ta abramig.","Y para consuelo, y para tales como están preparados.",[],"od bliors od korsi ta abramig."],
+["  ","Micaoli bransg prgel","Una fuerte guardia de fuego",[],"mikaoli bransg pryel"]],
+"g":["Es, era y será","I, «es», as, «era», y momar, «será coronado», salen juntas en una sola frase. Es casi la única vez que se ven los tiempos del verbo «ser» uno al lado de otro.",[0,1,2,3]]},
+
+{"n":"Ocho frascos de ira",
+"w":[
+["","brin","tienen","b r i n","","brin"],
+["","efafafe","frascos","e f a f a f e","","efafafe"],
+["","p","ocho","p","","p"],
+["","obza","media","o b z a","","obza"],
+["","tranan","tuétano","t r a n a n","","tranan"],
+["","balye","de sal","b a l y e","","balye"]],
+"f":[
+["","napta","espadas de dos filos","n a p t a","","napta"],
+["","ialpor","llameantes","y a l p o r","","yalpor"],
+["","olani","para dos veces","o l a n i","","olani"],
+["","tatan","de ajenjo","t a t a n","","tatan"]],
+"p":[
+[" ","Napta ialpor","Con espadas de dos filos llameantes",[],"napta yalpor"],
+["    ","Ds brin efafafe p vonpho","Que tienen ocho frascos de ira",[],"ds brin efafafe p vonfo"],
+["  ","Olani od obza","Para dos veces y media",[],"olani od obza"],
+["      ","Soba upaah chis tatan od tranan balye","Cuyas alas son de ajenjo y de tuétano de sal",[],"soba upaa kis tatan od tranan balye"]],
+"g":["Como en el Apocalipsis","Los frascos de ira vienen del Apocalipsis, y el ajenjo también. Kelley y Dee conocían la Biblia de memoria.",[0,1,2,3]]},
+
+{"n":"El tesoro del rico",
+"w":[
+["","lusda","sus pies","l u s d a","","lusda"],
+["","unal","estos","u n a l","","unal"],
+["","aldon","recogen/ciñe","a l d o n","","aldon"],
+["","mom","el musgo","m o m","","mom"],
+["","las","rico","l a s","","las"],
+["","gnay","hace con","g n a y","","gnay"]],
+"f":[
+["","alar","han plantado","a l a r","","alar"],
+["","cnoquodi","con sus ministros","k n o ku u o d i","","knokuuodi"],
+["","cial","nueve mil novecientos noventa y seis","s i a l","","sial"],
+["","ollor","el hombre","o l l o r","","ollor"],
+["","limlal","su tesoro","l i m l a l","","limlal"]],
+"p":[
+["  ","Alar lusda soboln","Han plantado sus pies en el oeste",[],"alar lusda soboln"],
+["    .","Od chis holq cnoquodi cial.","Y se mide con sus ministros, nueve mil novecientos noventa y seis.",[],"od kis jolk knokuuodi sial."],
+["   ","Unal aldon mom caosgo","Estos recogen el musgo del mundo",[],"unal aldon mom kaosgo"],
+["    .","Ta las ollor gnay limlal.","Como el rico hombre hace con su tesoro.",[],"ta las ollor gnay limlal."]],
+"g":["Al revés","Los ángeles dictaban las primeras claves empezando por la última letra, y señalándolas una a una en una tabla. Una frase corta podía llevar una mañana entera.",[0,1,2,3]]},
+
+{"n":"Mares de sangre",
+"w":[
+["","amma","malditos","a m m a","","amma"],
+["","sobca","aquellos cuya","s o b k a","","sobka"],
+["","drilpi","mayores que","d r i l p i","","drilpi"],
+["","parm","corren","p a r m","","parm"],
+["","zumvi","mares de","z u m v i","","zumvi"],
+["","achildao","de diamantes","a k muda i l d a o","","akildao"]],
+"f":[
+["","aviny","piedras de molino","a v i n y","","aviny"],
+["","caosgin","la tierra entera","k a o s y i n","","kaosyin"],
+["","ethamz","están cubiertas","e th muda a m z","","ethamz"]],
+"p":[
+["    !","Amma chis sobca madrid zchis!","¡Malditos son aquellos cuya maldad son ellos!",[],"amma kis sobka madrid zkis!"],
+["    ","Ooanoan chis aviny drilpi caosgin","Sus ojos son piedras de molino mayores que la tierra entera",[],"ooanoan kis aviny drilpi kaosyin"],
+["    .","Od butmoni parm zumvi cnila.","Y de sus bocas corren mares de sangre.",[],"od butmoni parm zumvi knila."],
+["  ","Dazis ethamz achildao","Sus cabezas están cubiertas de diamantes",[],"dazis ethamz akildao"]],
+"g":["La clave más dura","La novena es la más terrible: piedras de molino en los ojos y mares de sangre en la boca. Va del oeste, por donde se pone el sol.",[0,1,2,3]]},
+
+{"n":"Feliz aquel",
+"w":[
+["","mirc","encima de","m i r k","","mirk"],
+["","collal","mangas","k o l l a l","","kollal"],
+["","ulcinin","feliz","u l s i n i n","","ulsinin"],
+["","par","en ellos","p a r","","par"],
+["","ip","y no/no con","i p","","ip"],
+["","unig","pide","u n i g","","unig"]],
+"f":[
+["","ozol","sus manos","o z o l","","ozol"],
+["","pidiai","de mármol","p i d i a i","","pidiai"],
+["","asobam","aquel a quien","a s o b a m","","asobam"],
+["","ucim","no fruncen el ceño","u s i m","","usim"],
+["","acocasb","el tiempo de ahora","a k o k a s b","","akokasb"],
+["","icorsca","es tal que","i k o r s k a","","ikorska"]],
+"p":[
+["     .","Od mirc ozol chis pidiai collal.","Y encima de sus manos hay mangas de mármol.",[],"od mirk ozol kis pidiai kollal."],
+["  .","Ulcinin asobam ucim.","Feliz aquel a quien no fruncen el ceño.",[],"ulsinin asobam usim."],
+["?    .","Bagle? Iad baltoh chirlan par.","¿Por qué? El Dios del justo se alegra en ellos.",[],"bagle? yad balto kirlan par."],
+["!   ","Niiso! od ip efafafe","¡Venid! y no con los frascos",[],"niiso! od ip efafafe"],
+["    .","Bagle acocasb icorsca unig blior.","Ya que el tiempo de ahora es tal que pide consuelo.",[],"bagle akokasb ikorska unig blior."]],
+"g":["Un respiro","En medio de tanta amenaza hay una palabra buena, ulcinin, «feliz». Sale una sola vez en todas las claves.",[0,1,2,3,4]]},
+
+{"n":"Nidos de lamento",
+"w":[
+["","lilonon","ramas","l i l o n o n","","lilonon"],
+["","op","veintidós","o p","","op"],
+["","virq","nidos","v i r k","","virk"],
+["","raclir","llanto","r a k l i r","","raklir"],
+["","ialpon","arden","y a l p o n","","yalpon"],
+["","oxex","vomitan","o ks e ks","","okseks"]],
+"f":[
+["","blans","albergados en","b l a n s","","blans"],
+["","aziazor","a semejanza de","a z i a z o r","","aziazor"],
+["","eophan","de lamento","e o f muda a n","","eofan"],
+["","maasi","guardados","m a a s i","","maasi"]],
+"p":[
+["     ","Coraxo chis cormp od blans lucal","Los truenos de ira están contados y albergados en el norte",[],"korakso kis kormp od blans lukal"],
+[" ","Aziazor paeb","A semejanza de un roble",[],"aziazor paeb"],
+["       ","Soba lilonon chis op virq eophan od raclir","Cuyas ramas son veintidós nidos de lamento y llanto",[],"soba lilonon kis op virk eofan od raklir"],
+["  ","Maasi bagle caosgi","Guardados para esta tierra",[],"maasi bagle kaosyi"],
+["    ","Ds ialpon dosig od basgim","Que arden noche y día",[],"ds yalpon dosig od basyim"],
+["   ","Od oxex dazis siatris","Y vomitan cabezas de escorpiones",[],"od okseks dazis siatris"]],
+"g":["El roble de los truenos","Los truenos anidan en un roble con veintidós nidos. Veintidós son también las letras del alfabeto hebreo, que Dee conocía bien. Puede ser casualidad.",[0,1,2,3,4,5]]},
+
+{"n":"Cien terremotos",
+"w":[
+["","cynxir","mezclado con","k y n ks i r","","kynksir"],
+["","faboan","veneno","f a b o a n","","faboan"],
+["","cocasg","veces","k o k a s g","","kokasg"],
+["","yor","rugen","y o r","","yor"],
+["","eors","mil","e o r s","","eors"],
+["","molui","olas","m o l u i","","molui"]],
+"f":[
+["","const","los truenos roncos","k o n s t","","konst"],
+["","daox","cinco mil seiscientas setenta y ocho","d a o ks","","daoks"],
+["","oloanio","en un instante","o l o a n i o","","oloanio"],
+["","vohim","con cien enormes","v o j i m","","vojim"],
+["","plosi","otras tantas","p l o s i","","plosi"]],
+"p":[
+["   .","Od salbrox cynxir faboan.","Y azufre mezclado con veneno.",[],"od salbroks kynksir faboan."],
+["      ","Unal chis const ds daox cocasg oloanio","Estos son los truenos roncos que cinco mil seiscientas setenta y ocho veces en un instante",[],"unal kis konst ds daoks kokasg oloanio"],
+["  ","Yor vohim gizyax","Rugen con cien enormes terremotos",[],"yor vojim yizyaks"],
+["    ","Od eors cocasg plosi molui","Y mil veces otras tantas olas",[],"od eors kokasg plosi molui"]],
+"g":["Contar en voz alta","Prueba a decir la frase seguida: yor vohim gizyax. Aunque la lengua no sea de los ángeles, suena a lo que dice.",[0,1,2,3]]},
+
+{"n":"La roca y el corazón",
+"w":[
+["","larag","ni","l a r a g","","larag"],
+["","droln","ningún","d r o l n","","droln"],
+["","matorb","eco","m a t o r b","","matorb"],
+["","emna","aquí","e m n a","","emna"],
+["","patralx","roca","p a t r a l ks","","patralks"],
+["","yolci","da","y o l s i","","yolsi"]],
+"f":[
+["","pageip","no descansan","p a y e i p","","payeip"],
+["","matb","un millar","m a t b","","matb"],
+["","nomig","igual que","n o m i g","","nomig"],
+["","monons","el corazón","m o n o n s","","monons"],
+["","olora","del ser humano","o l o r a","","olora"],
+["","angelard","sus pensamientos","a n y e l a r d","","anyelard"]],
+"p":[
+[" ,      .","Ds pageip, larag om droln matorb cocasb emna.","Que no descansan, ni entienden ningún eco de tiempo aquí.",[],"ds payeip, larag om droln matorb kokasb emna."],
+["   ","L patralx yolci matb","La primera roca da un millar",[],"l patralks yolsi matb"],
+["    .","Nomig monons olora gnay angelard.","Igual que el corazón del ser humano hace con sus pensamientos.",[],"nomig monons olora gnay anyelard."]],
+"g":["Nomig monons","Monons es «el corazón», de los sentimientos. Es una de las comparaciones más bonitas: una roca da mil, igual que un corazón da pensamientos.",[0,1,2]]},
+
+{"n":"Volaron al este",
+"w":[
+["","zirop","fue","z i r o p","","zirop"],
+["","chiso","será","k muda i s o","","kiso"],
+["","drilpa","grande","d r i l p a","","drilpa"],
+["","crip","pero","k r i p","","krip"],
+["","zirom","hubo","z i r o m","","zirom"],
+["","o","cinco","o","","o"]],
+"f":[
+["","nidali","vuestros ruidos","n i d a l i","","nidali"],
+["","zildar","volaron","z i l d a r","","zildar"],
+["","raasy","hacia el este","r a a s y","","raasy"],
+["","cormf","número","k o r m f","","kormf"],
+["","ga","treinta y uno","g a","","ga"]],
+"p":[
+["  , ,  .","Bagle madrid i, zirop, chiso drilpa.","Ya que su maldad es, fue y será grande.",[],"bagle madrid i, zirop, kiso drilpa."],
+["!   .","Niiso! crip ip nidali.","¡Venid! pero no con vuestros ruidos.",[],"niiso! krip ip nidali."],
+["   ","Od zirom o coraxo","Y hubo cinco truenos de ira",[],"od zirom o korakso"],
+["  ","Ds zildar raasy","Que volaron hacia el este",[],"ds zildar raasy"],
+["    ","Od vabzir camliax od bahal","Y el águila habló y gritó",[],"od vabzir kamliaks od bajal"],
+["   .","Soba cormf i ga.","Cuyo número es treinta y uno.",[],"soba kormf i ga."]],
+"g":["Fue y será","I, «es», zirop, «fue», chiso, «será»: otra vez los tres tiempos, y otra vez distintos de los de la octava clave. Por eso los lingüistas desconfían.",[0,1,2,3,4,5]]},
+
+{"n":"Faroles de tristeza",
+"w":[
+["","niisa","venid aquí","n i i s a","","niisa"],
+["","nonci","oh, vosotros","n o n s i","","nonsi"],
+["","hubaio","faroles","j u b a i o","","jubaio"],
+["","tibibp","de tristeza","t i b i b p","","tibibp"],
+["","allar","ceñíos","a l l a r","","allar"],
+["","drix","bajad","d r i ks","","driks"]],
+"f":[
+["","noncp","un sitio para vosotros","n o n k p","","nonkp"],
+["","ob","los veintiocho","o b","","ob"],
+["","atraah","los cinturones","a t r a a muda","","atraa"],
+["","ef","venid a vernos","e f","","ef"],
+["","mian","tres mil seiscientos sesenta y tres","m i a n","","mian"]],
+"p":[
+["!   .","Niisa! bagle abramg noncp.","¡Venid aquí! ya que preparé un sitio para vosotros.",[],"niisa! bagle abramg nonkp."],
+["   ","Nonci ds sonf babage","Oh, vosotros que reináis en el sur",[],"nonsi ds sonf babaye"],
+["    ","Od chis ob hubaio tibibp","Y sois los veintiocho faroles de tristeza",[],"od kis ob jubaio tibibp"],
+["   .","Allar atraah od ef.","Ceñíos los cinturones y venid a vernos.",[],"allar atraa od ef."],
+["  ","Drix fafen mian","Bajad vuestro séquito, tres mil seiscientos sesenta y tres",[],"driks fafen mian"]],
+"g":["Hacia el sur","Las claves de la doce a la catorce van dirigidas al sur. Son cortas, y todas acaban con el estribillo que ya te sabes.",[0,1,2,3,4]]},
+
+{"n":"La ira del pecado",
+"w":[
+["","vonph","la ira","v o n f muda","","vonf"],
+["","doalim","del pecado","d o a l i m","","doalim"],
+["","eolis","haciendo","e o l i s","","eolis"],
+["","ollog","a la gente","o l l o g","","ollog"],
+["","orsba","borracha","o r s b a","","orsba"],
+["","affa","vacíos","a f f a","","affa"]],
+"f":[
+["","ovof","sea engrandecido","o v o f","","ovof"],
+["","vx","cuarenta y dos","v ks","","vks"],
+["","ooaona","ojos abiertos","o o a o n a","","ooaona"],
+["","lring","para avivar","l r i n g","","lring"]],
+"p":[
+["  ","Ar enay ovof","Para que el Señor sea engrandecido",[],"ar enay ovof"],
+["    .","Soba dooain aai i vonph.","Cuyo nombre entre vosotros es la ira.",[],"soba dooain aai i vonf."],
+[", ,  !","Zacare, gohus, od zamran!","¡Moveos, digo, y mostraos!",[],"zakare, gojus, od zamran!"],
+["   ","Ds brin vx ooaona","Que tenéis cuarenta y dos ojos abiertos",[],"ds brin vks ooaona"],
+["  ","Lring vonph doalim","Para avivar la ira del pecado",[],"lring vonf doalim"],
+["  ","Eolis ollog orsba","Haciendo a la gente borracha",[],"eolis ollog orsba"],
+["  .","Ds chis affa.","Que son vacíos.",[],"ds kis affa."]],
+"g":["Tres maneras de escribir «ira»","Vonpho, vonph y vonpovnph: tres formas para la ira. No se sabe si quieren decir cosas distintas o si Kelley no siempre decía lo mismo.",[0,1,2,3,4,5,6]]},
+
+{"n":"El amargo aguijón",
+"w":[
+["","isro","la promesa","i s r o","","isro"],
+["","tox","suyo","t o ks","","toks"],
+["","iumd","se llama","y u m d","","yumd"],
+["","trint","os sentáis","t r i n t","","trint"],
+["","dods","afligiendo","d o d s","","dods"],
+["","oroch","por debajo","o r o k muda","","orok"]],
+"f":[
+["","grosb","amargo aguijón","g r o s b","","grosb"],
+["","tolham","a cada criatura","t o l j a m","","toljam"],
+["","homin","con la vejez","j o m i n","","jomin"],
+["","quar","mil seiscientos treinta y seis","ku u a r","","kuuar"]],
+"p":[
+["     ","Micma isro Mad od lonshi tox","¡Mirad la promesa de vuestro Dios y el poder suyo",[],"mikma isro mad od lonshi toks"],
+["   .","Ds iumd aai grosb.","Que se llama entre vosotros amargo aguijón.",[],"ds yumd aai grosb."],
+[" ,  ","Noromi bagie, pasbs Oiad","Hijos de la furia, hijas de Dios",[],"noromi bayie, pasbs oiad"],
+["   ","Dods tolham caosgo homin","Afligiendo a cada criatura del mundo con la vejez",[],"dods toljam kaosgo jomin"],
+["   .","Ds brin oroch quar.","Que tenéis por debajo mil seiscientos treinta y seis.",[],"ds brin orok kuuar."]],
+"g":["La promesa","Isro es «la promesa», y aisro, «promesa de». El que promete no dice su nombre, solo cómo lo llaman: amargo aguijón en una clave y justicia extrema en la otra.",[0,1,2,3,4]]},
+
+{"n":"Tejer con sequedad",
+"w":[
+["","aisro","promesa","a i s r o","","aisro"],
+["","casarman","bajo quien","k a s a r m a n","","kasarman"],
+["","oado","tejen","o a d o","","oado"],
+["","orscor","con sequedad","o r s k o r","","orskor"],
+["","omax","conoces","o m a ks","","omaks"],
+["","baeovib","Rectitud","b a e o v i b","","baeovib"]],
+"f":[
+["","baltim","justicia extrema","b a l t i m","","baltim"],
+["","upaahi","las propias alas","u p a a j i","","upaaji"],
+["","darg","seis mil setecientas treinta y nueve","d a r g","","darg"],
+["","monasci","el gran nombre","m o n a s s i","","monassi"]],
+"p":[
+["     .","Aisro tox ds iumd aai baltim.","Promesa del suyo que se llama entre vosotros justicia extrema.",[],"aisro toks ds yumd aai baltim."],
+["   ","Casarman upaahi chis darg","Bajo quien las propias alas son seis mil setecientas treinta y nueve",[],"kasarman upaaji kis darg"],
+["   ","Ds oado caosgi orscor","Que tejen esta tierra con sequedad",[],"ds oado kaosyi orskor"],
+["   ","Ds omax monasci baeovib","Que conoces el gran nombre, Rectitud",[],"ds omaks monassi baeovib"]],
+"g":["Las cuatro llamas","Las claves de la quince a la dieciocho empiezan igual, ils, «oh, tú», y hablan a una llama: la primera, la segunda, la tercera y la luz.",[0,1,2,3]]},
+
+{"n":"El sello del honor",
+"w":[
+["","emetgis","el sello","e m e t y i s","","emetyis"],
+["","iaiadix","del honor","y a i a d i ks","","yaiadiks"],
+["","bliorax","consolarás","b l i o r a ks","","blioraks"],
+["","insi","caminas por","i n s i","","insi"],
+["","lusdan","pies firmes","l u s d a n","","lusdan"],
+["","geh","eres","y e muda","","ye"]],
+"f":[
+["","acroodzi","tienes tu principio en","a k r o o d z i","","akroodzi"],
+["","balit","al que es justo","b a l i t","","balit"],
+["","emod","ocho mil setecientos sesenta y tres","e m o d","","emod"],
+["","tliob","separas las criaturas","t l i o b","","tliob"],
+["","zilodarp","de la conquista","z i l o d a r p","","zilodarp"]],
+"p":[
+["  .","Od emetgis iaiadix.","Y el sello del honor.",[],"od emetyis yaiadiks."],
+["  ,  ","Ils viiv ialprt, salman balt","Oh, tú, segunda llama, casa de la justicia",[],"ils viiv yalprt, salman balt"],
+["  ","Ds acroodzi busd","Que tienes tu principio en la gloria",[],"ds akroodzi busd"],
+["  ","Od bliorax balit","Y consolarás al que es justo",[],"od blioraks balit"],
+["    ","Ds insi caosg lusdan emod","Que caminas por la tierra con ocho mil setecientos sesenta y tres pies firmes",[],"ds insi kaosg lusdan emod"],
+["   .","Ds om od tliob.","Que entiendes y separas las criaturas.",[],"ds om od tliob."],
+["    .","Drilpa geh ils Mad zilodarp.","Grande eres, oh, tú, de vuestro Dios de la conquista.",[],"drilpa ye ils mad zilodarp."]],
+"g":["Grande eres","Drilpa geh ils, «grande eres, oh, tú», es una de las frases que más se parecen a un salmo.",[0,1,2,3,4,5,6]]},
+
+{"n":"Alas de espinas",
+"w":[
+["","nanba","espinas","n a n b a","","nanba"],
+["","brint","tienes","b r i n t","","brint"],
+["","tastax","van delante","t a s t a ks","","tastaks"],
+["","ylsi","de ti","y l s i","","ylsi"],
+["","daxil","tus lomos","d a ks i l","","daksil"],
+["","toatar","escucha","t o a t a r","","toatar"]],
+"f":[
+["","zixlay","para remover","z i ks l a y","","zikslay"],
+["","dodsih","la aflicción","d o d s i muda","","dodsi"],
+["","taxs","siete mil trescientas treinta y seis","t a ks s","","takss"],
+["","hubaro","lámparas vivas","j u b a r o","","jubaro"],
+["","vonpovnph","ira en la furia","v o n p o v n f muda","","vonpovnf"]],
+"p":[
+["     ","Soba upaah chis nanba zixlay dodsih","Cuyas alas son espinas para remover la aflicción",[],"soba upaa kis nanba zikslay dodsi"],
+["     ","Od brint taxs hubaro tastax ylsi","Y tienes siete mil trescientas treinta y seis lámparas vivas que van delante de ti",[],"od brint takss jubaro tastaks ylsi"],
+["   .","Soba Iad i vonpovnph.","Cuyo Dios es ira en la furia.",[],"soba yad i vonpovnf."],
+["   !","Aldon daxil od toatar!","¡Ciñe tus lomos y escucha!",[],"aldon daksil od toatar!"]],
+"g":["Ceñirse los lomos","«Ceñir los lomos» es una expresión de la Biblia: recogerse la ropa para trabajar o para luchar. En la lengua de los ángeles son dos palabras, aldon daxil.",[0,1,2,3]]},
+
+{"n":"Los secretos de la verdad",
+"w":[
+["","olprt","luz","o l p r t","","olprt"],
+["","ovoars","al centro","o v o a r s","","ovoars"],
+["","brints","tienen siempre","b r i n t s","","brints"],
+["","cafafam","su morada","k a f a f a m","","kafafam"],
+["","aqlo","en tu","a ku l o","","akulo"],
+["","adohi","el reino","a d o j i","","adoji"]],
+"f":[
+["","busdir","la gloria misma","b u s d i r","","busdir"],
+["","laiad","los secretos de la verdad","l a i a d","","laiad"],
+["","eran","seis mil trescientos treinta y dos","e r a n","","eran"],
+["","maoffas","no se puede medir","m a o f f a s","","maoffas"]],
+"p":[
+["  ,  ","Ils micaolz olprt, ialprg bliors","Oh, tú, luz poderosa, llamas ardientes para consuelo",[],"ils mikaolz olprt, yalprg bliors"],
+["     ","Ds odo busdir Oiad ovoars caosgo","Que abres la gloria misma de Dios al centro del mundo",[],"ds odo busdir oiad ovoars kaosgo"],
+["    ","Casarmg laiad eran brints cafafam","En quien los secretos de la verdad, seis mil trescientos treinta y dos, tienen siempre su morada",[],"kasarmg laiad eran brints kafafam"],
+["    ,  .","Ds iumd aqlo adohi moz, od maoffas.","Que se llama en tu reino gozo, y no se puede medir.",[],"ds yumd akulo adoji moz, od maoffas."]],
+"g":["La última del grupo","La dieciocho cierra la primera parte. Después de tanta ira acaba hablando de gozo, moz, y pidiendo consuelo.",[0,1,2,3]]},
+
+{"n":"Una ventana",
+"w":[
+["","bolp","sé","b o l p","","bolp"],
+["","pambt","para mí","p a m b t","","pambt"],
+["","fisis","ejecutáis","f i s i s","","fisis"],
+["","gohulim","se dice","g o j u l i m","","gojulim"],
+["","adoian","el rostro","a d o i a n","","adoian"],
+["","luciftias","el brillo","l u s i f t i a s","","lusiftias"]],
+"f":[
+["","como","una ventana","k o m o","","komo"],
+["","bliort","del consuelo","b l i o r t","","bliort"],
+["","nonca","a vosotros","n o n k a","","nonka"],
+["","bliorb","de todo consuelo","b l i o r b","","bliorb"]],
+"p":[
+["   !","Bolp como bliort pambt!","¡Sé una ventana del consuelo para mí!",[],"bolp komo bliort pambt!"],
+["   ","Chis micaolz saanir caosgo","Sois poderosos en las partes del mundo",[],"kis mikaolz saanir kaosgo"],
+["   ","Od fisis balzizras Iaida","Y ejecutáis el juicio del Altísimo",[],"od fisis balzizras yaida"],
+[" ","Nonca gohulim","A vosotros se dice",[],"nonka gojulim"],
+["  ,  ","Micma adoian Mad, iaod bliorb","Mirad el rostro de vuestro Dios, principio de todo consuelo",[],"mikma adoian mad, yaod bliorb"],
+["    ","Soba ooaona chis luciftias piripsol","Cuyos ojos abiertos son el brillo de los cielos",[],"soba ooaona kis lusiftias piripsol"]],
+"g":["La clave de los treinta aires","Aquí empieza la última, que vale para treinta: solo cambia el nombre del aire. Lil es el más alto. Los demás se llaman Arn, Zom, Paz, Lit, Maz, Deo, Zid, Zip, Zax, y así hasta Tex, el treinta.",[0,1,2,3,4,5]]},
+
+{"n":"El mando de la tierra",
+"w":[
+["","abraassa","proveyó","a b r a a s s a","","abraassa"],
+["","noncf","os/equipándoos","n o n k f","","nonkf"],
+["","netaaib","del mando","n e t a a i b","","netaaib"],
+["","tilb","de ella/su","t i l b","","tilb"],
+["","adphaht","indecible","a d f muda a muda t","","adfat"],
+["","damploz","variedad","d a m p l o z","","damploz"]],
+"f":[
+["","tooat","equipando","t o o a t","","tooat"],
+["","gmicalzoma","el poder de entender","g m i k a l z o m a","","gmikalzoma"]],
+"p":[
+["    ","Ds abraassa noncf netaaib caosgi","Que os proveyó del mando de esta tierra",[],"ds abraassa nonkf netaaib kaosyi"],
+["   ","Od tilb adphaht damploz","Y de su indecible variedad",[],"od tilb adfat damploz"],
+["  ","Tooat noncf gmicalzoma","Equipándoos con el poder de entender",[],"tooat nonkf gmikalzoma"]],
+"g":["El décimo aire","Los magos dicen que el aire más peligroso es Zax, el décimo, donde está el abismo. Aleister Crowley recorrió los treinta en el desierto de Argelia, en 1909, y lo contó en un libro.",[0,1,2]]},
+
+{"n":"La providencia",
+"w":[
+["","lrasd","para disponer","l r a s d","","lrasd"],
+["","marb","según","m a r b","","marb"],
+["","torzulp","se levantó","t o r z u l p","","torzulp"],
+["","christeos","haya","k muda r i s t e o s","","kristeos"],
+["","yrpoil","división","y r p o i l","","yrpoil"],
+["","tiobl","en ella","t i o b l","","tiobl"]],
+"f":[
+["","tofglo","todas las cosas","t o f g l o","","tofglo"],
+["","yarry","la providencia","y a r r y","","yarry"],
+["","Idoigo","del que se sienta en el trono","i d o i g o","","idoigo"],
+["","iaodaf","en el principio de todo","y a o d a f","","yaodaf"],
+["","tabaord","sea gobernado por","t a b a o r d","","tabaord"]],
+"p":[
+["    ","Lrasd tofglo marb yarry Idoigo","Para disponer todas las cosas según la providencia del que se sienta en el trono",[],"lrasd tofglo marb yarry idoigo"],
+["   ","Od torzulp iaodaf gohol","Y se levantó en el principio de todo, diciendo",[],"od torzulp yaodaf gojol"],
+["  ","Caosga tabaord saanir","Que el mundo sea gobernado por sus partes",[],"kaosga tabaord saanir"],
+["   ","Od christeos yrpoil tiobl","Y haya división en ella",[],"od kristeos yrpoil tiobl"]],
+"g":["El principio","Iaod es «principio», iaodaf, «en el principio de todo». Dentro lleva iad, «Dios», como iadnah, «conocimiento».",[0,1,2,3]]},
+
+{"n":"Borracha de gloria",
+"w":[
+["","noaln","esté","n o a l n","","noaln"],
+["","paid","siempre","p a i d","","paid"],
+["","elzap","el curso","e l z a p","","elzap"],
+["","parmgi","corra","p a r m y i","","parmyi"],
+["","oucho","confunda","o u k muda o","","ouko"],
+["","symp","a otra","s y m p","","symp"]],
+"f":[
+["","dodrmni","atormentada","d o d r m n i","","dodrmni"],
+["","zylna","en sí misma","z y l n a","","zylna"],
+["","piripsax","los cielos altos","p i r i p s a ks","","piripsaks"],
+["","qurlst","una sierva","ku u r l s t","","kuurlst"],
+["","booapis","les sirva","b o o a p i s","","booapis"],
+["","lnibm","una estación","l n i b m","","lnibm"]],
+"p":[
+["    ","Busdir tilb noaln paid orsba","Que la gloria misma de ella esté siempre borracha",[],"busdir tilb noaln paid orsba"],
+["  .","Od dodrmni zylna.","Y atormentada en sí misma.",[],"od dodrmni zylna."],
+["   ","Elzap tilb parmgi piripsax","Que el curso de ella corra con los cielos altos",[],"elzap tilb parmyi piripsaks"],
+["   .","Od ta qurlst booapis.","Y como una sierva les sirva.",[],"od ta kuurlst booapis."],
+["  ","Lnibm oucho symp","Que una estación confunda a otra",[],"lnibm ouko symp"]],
+"g":["La tierra es ella","En esta clave la tierra es «ella», una mujer castigada. Tilb es «su», y tiobl, «en ella». Es el único sitio donde la lengua distingue algo parecido al género.",[0,1,2,3,4]]},
+
+{"n":"Que todo difiera",
+"w":[
+["","toltorn","criatura","t o l t o r n","","toltorn"],
+["","lel","la misma","l e l","","lel"],
+["","ton","todos","t o n","","ton"],
+["","parach","igual a","p a r a k muda","","parak"],
+["","asymp","las demás","a s y m p","","asymp"],
+["","dodpal","se aflijan","d o d p a l","","dodpal"]],
+"f":[
+["","paombd","sus miembros","p a o m b d","","paombd"],
+["","dilzmo","difieran en","d i l z m o","","dilzmo"],
+["","aspian","sus cualidades","a s p i a n","","aspian"],
+["","cordziz","las criaturas con razón","k o r d z i z","","kordziz"],
+["","fifalz","se arranquen","f i f a l z","","fifalz"],
+["","lsmnad","unas a otras","l s m n a d","","lsmnad"]],
+"p":[
+["       .","Od christeos ag toltorn mirc q tiobl lel.","Y haya nadie, criatura encima o en ella, que sea la misma.",[],"od kristeos ag toltorn mirk k tiobl lel."],
+["   ","Ton paombd dilzmo aspian","Que todos sus miembros difieran en sus cualidades",[],"ton paombd dilzmo aspian"],
+["      .","Od christeos ag l toltorn parach asymp.","Y haya nadie, ni la primera criatura, igual a las demás.",[],"od kristeos ag l toltorn parak asymp."],
+["    ","Cordziz dodpal od fifalz lsmnad","Que las criaturas con razón se aflijan y se arranquen unas a otras",[],"kordziz dodpal od fifalz lsmnad"]],
+"g":["Como en Babel","Que no haya dos criaturas iguales, que se peleen, que olviden sus nombres: recuerda a la torre de Babel, la que acabó, según Dee, con esta misma lengua.",[0,1,2,3]]},
+
+{"n":"Cuevas para las bestias",
+"w":[
+["","bams","olviden","b a m s","","bams"],
+["","avavox","su pompa","a v a v o ks","","avavoks"],
+["","tonug","se borren","t o n u g","","tonug"],
+["","orsca","edificios","o r s k a","","orska"],
+["","tbl","suyos","t b l","","tbl"],
+["","tabges","cuevas","t a b y e s","","tabyes"]],
+"f":[
+["","fargt","sus viviendas","f a r g t","","fargt"],
+["","omaoas","sus nombres","o m a o a s","","omaoas"],
+["","conisbra","la obra del hombre","k o n i s b r a","","konisbra"],
+["","noasmi","se conviertan en","n o a s m i","","noasmi"],
+["","levithmong","para las bestias del campo","l e v i th muda m o n g","","levithmong"]],
+"p":[
+["   .","Od fargt bams omaoas.","Y sus viviendas olviden sus nombres.",[],"od fargt bams omaoas."],
+["   .","Conisbra od avavox tonug.","Que la obra del hombre y su pompa se borren.",[],"konisbra od avavoks tonug."],
+["    .","Orsca tbl noasmi tabges levithmong.","Que los edificios suyos se conviertan en cuevas para las bestias del campo.",[],"orska tbl noasmi tabyes levithmong."]],
+"g":["Conisbra","Conisbra, «la obra del hombre», es una de esas palabras largas que parecen de verdad de otra lengua. No se repite nunca.",[0,1,2]]},
+
+{"n":"El arrepentimiento",
+"w":[
+["","unchi","confundid","u n k muda i","","unki"],
+["","ors","con tinieblas","o r s","","ors"],
+["","capimao","rato","k a p i m a o","","kapimao"],
+["","ixomaxip","sea conocida","i ks o m a ks i p","","iksomaksip"],
+["","cacocasb","otro rato","k a k o k a s b","","kakokasb"],
+["","gosaa","una extraña","g o s a a","","gosaa"]],
+"f":[
+["","omptilb","su entendimiento","o m p t i l b","","omptilb"],
+["","moooah","me arrepiento de","m o o o a muda","","moooa"],
+["","olcordziz","haber hecho al hombre","o l k o r d z i z","","olkordziz"]],
+"p":[
+["  .","Unchi omptilb ors.","Confundid su entendimiento con tinieblas.",[],"unki omptilb ors."],
+["?  .","Bagle? moooah olcordziz.","¿Por qué? Me arrepiento de haber hecho al hombre.",[],"bagle? moooa olkordziz."],
+["  ,   ","L capimao ixomaxip, od cacocasb gosaa","Que el primer rato sea conocida, y otro rato, una extraña",[],"l kapimao iksomaksip, od kakokasb gosaa"]],
+"g":["Me arrepiento","«Me arrepiento de haber hecho al hombre» lo dice Dios en el Génesis, antes del diluvio. Moooah lleva tres oes seguidas: parece un gemido.",[0,1,2]]},
+
+{"n":"Gobernad a los que gobiernan",
+"w":[
+["","pii","ella es","p i i","","pii"],
+["","tianta","la cama","t i a n t a","","tianta"],
+["","faorgt","la morada","f a o r g t","","faorgt"],
+["","aboapri","os sirvan","a b o a p r i","","aboapri"],
+["","tabaori","gobernad","t a b a o r i","","tabaori"],
+["","artabas","gobiernan","a r t a b a s","","artabas"]],
+"f":[
+["","baglen","por cuanto","b a g l e n","","baglen"],
+["","babalond","de una ramera","b a b a l o n d","","babalond"],
+["","telocvovim","del que ha caído","t e l o k v o v i m","","telokvovim"],
+["","orocho","a vuestros pies","o r o k muda o","","oroko"],
+["","priaz","a aquellos que","p r i a z","","priaz"]],
+"p":[
+["   ","Baglen pii tianta babalond","Por cuanto ella es la cama de una ramera",[],"baglen pii tianta babalond"],
+["  .","Od faorgt telocvovim.","Y la morada del que ha caído.",[],"od faorgt telokvovim."],
+[", !","Madriax, torzu!","¡Oh, cielos, levantaos!",[],"madriaks, torzu!"],
+["  !","Oadriax orocho aboapri!","¡Que los cielos de abajo, a vuestros pies, os sirvan!",[],"oadriaks oroko aboapri!"],
+["  ","Tabaori priaz artabas","Gobernad a aquellos que gobiernan",[],"tabaori priaz artabas"]],
+"g":["Tabaori","Tabaori, «gobernad», artabas, «gobiernan», tabaord, «sea gobernado», y tabaan, «gobernador»: la raíz tab se ve a la primera. Con más familias así, la lengua se podría aprender de verdad.",[0,1,2,3,4]]},
+
+{"n":"Ningún lugar",
+"w":[
+["","adrpan","derribad","a d r p a n","","adrpan"],
+["","dobix","cae","d o b i ks","","dobiks"],
+["","arcoazior","crecen","a r k o a z i o r","","arkoazior"],
+["","quasb","destruid","ku u a s b","","kuuasb"],
+["","qting","lo podrido","ku t i n g","","kuting"],
+["","paaoxt","permanezca","p a a o ks t","","paaokst"]],
+"f":[
+["","iolcam","sacad adelante","y o l k a m","","yolkam"],
+["","priazi","con los que","p r i a z i","","priazi"],
+["","ripir","ningún lugar","r i p i r","","ripir"],
+["","sagacor","en un solo número","s a g a k o r","","sagakor"]],
+"p":[
+["   ","Adrpan cors ta dobix","Derribad a tal como cae",[],"adrpan kors ta dobiks"],
+["  ","Iolcam priazi arcoazior","Sacad adelante con los que crecen",[],"yolkam priazi arkoazior"],
+["  .","Od quasb qting.","Y destruid lo podrido.",[],"od kuuasb kuting."],
+["  .","Ripir paaoxt sagacor.","Que ningún lugar permanezca en un solo número.",[],"ripir paaokst sagakor."]],
+"g":["Un cajón secreto","Los cuadernos de Dee aparecieron en 1662, en el cajón oculto de un arcón que alguien había comprado de segunda mano. La criada usó unas cuantas hojas para la cocina antes de que se dieran cuenta. Las claves se salvaron.",[0,1,2,3]]},
+
+{"n":"La alianza",
+"w":[
+["","uml","añadid","u m l","","uml"],
+["","prdzar","quitad","p r d z a r","","prdzar"],
+["","aspt","ante","a s p t","","aspt"],
+["","surzas","ha jurado","s u r z a s","","surzas"],
+["","baltan","justicia","b a l t a n","","baltan"],
+["","ozazma","volvednos","o z a z m a","","ozazma"]],
+"f":[
+["","aoiveae","las estrellas","a o i v e a e","","aoiveae"],
+["","cormpt","estén contadas","k o r m p t","","kormpt"],
+["","sibsi","la alianza","s i b s i","","sibsi"],
+["","butmona","de su boca","b u t m o n a","","butmona"],
+["","tia","en su propia","t i a","","tia"],
+["","iadnamad","del conocimiento sin mancha","y a d n a m a d","","yadnamad"]],
+"p":[
+["     .","Uml od prdzar cacrg aoiveae cormpt.","Añadid y quitad hasta que las estrellas estén contadas todas.",[],"uml od prdzar kakrg aoiveae kormpt."],
+[",      ","Torzu, zacare od zamran aspt sibsi butmona","Levantaos, moveos y mostraos ante la alianza de su boca",[],"torzu, zakare od zamran aspt sibsi butmona"],
+["   .","Ds surzas tia baltan.","Que ha jurado en su propia justicia.",[],"ds surzas tia baltan."],
+["   .","Od ozazma plapli iadnamad.","Y volvednos partícipes del conocimiento sin mancha.",[],"od ozazma plapli yadnamad."]],
+"g":["El final de las claves","Se acaba con el estribillo del principio, zacare od zamran. Con esto has leído todo lo que los ángeles tradujeron a John Dee, que murió pobre y casi olvidado hacia 1608. Ya no queda más: lo demás de sus cuadernos son palabras sin traducción.",[0,1,2,3]]}]}

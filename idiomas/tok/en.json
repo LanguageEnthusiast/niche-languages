@@ -1,0 +1,371 @@
+{"niveles":[
+["Simple is good","Talk about yourself and others, eat, sleep, ask, give, animals, counting, the world, colours, the body and time."],
+["Getting by with little","Explain why, do things, cold and heat, places, shopping, playing and the 17 words that came later."]],
+
+"lecciones":[
+{"n":"The good language",
+"w":[
+["I/we","mee"],
+["you","SEE-nah"],
+["he/she/they","OH-nah"],
+["to talk/language/hello","TOH-kee"],
+["good/simple","POH-nah"],
+["bad","EE-keh"]],
+"p":[
+["I am you. You are me.","mee SEE-nah. SEE-nah mee."],
+["I am me. You are you.","mee mee. SEE-nah SEE-nah."],
+["You are bad.","SEE-nah EE-keh."]],
+"g":["A language with 138 words","Toki Pona was created in 2001 by Sonja Lang, a translator from Toronto. She wanted to see how far you can get with very little: 120 words, with a few more added later. Here you have all of them. Each word says several things, and the listener understands which from the situation. Toki pona means “good language” or “simple talk”. There is no verb “to be”: you just put things together."]},
+
+{"n":"People",
+"w":[
+["is, does (separates who and what they do)/is/does","lee"],
+["person","yahn"],
+["big/important","SOO-lee"],
+["small/little","LEE-lee"],
+["to eat/food","MOH-koo"],
+["to sleep","LAH-peh"]],
+"p":[
+["A person is a person.","yahn lee yahn."],
+["He is big.","OH-nah lee SOO-lee."],
+["Food is good.","MOH-koo lee POH-nah."]],
+"g":["The little word li","Between who and what they do goes li: ona li suli, “he is big”. With mi and sina on their own it is left out: mi suli, “I am big”. There are no plurals, genders or tenses. Moku covers “to eat”, “food” and “edible”."]},
+
+{"n":"Wanting and knowing",
+"w":[
+["the (points to what receives the action)/the","eh"],
+["to see/eye","LOO-keen"],
+["to want/to need","WEE-leh"],
+["to know","SOH-nah"],
+["water/liquid","TEH-loh"],
+["fruit/vegetable","KEE-lee"]],
+"p":[
+["I want to sleep.","mee WEE-leh LAH-peh."],
+["I eat fruit.","mee MOH-koo eh KEE-lee."],
+["I drink water.","mee MOH-koo eh TEH-loh."],
+["He wants to know.","OH-nah lee WEE-leh SOH-nah."]],
+"g":["The little word e","What receives the action has e in front: mi moku e kili, “I eat fruit”. Without e everything would change: mi moku kili would be something like “I am fruit food”. Drinking and eating are the same, moku."]},
+
+{"n":"Where and what?",
+"w":[
+["no/nothing/zero","AH-lah"],
+["this/that","nee"],
+["what","SEH-meh"],
+["to go/to/for","TAH-wah"],
+["to be at/real","lon"],
+["house/room","TOH-moh"]],
+"p":[
+["I am here!","mee lon!"],
+["He sleeps in my house.","OH-nah lee LAH-peh lon TOH-moh mee."],
+["What person drinks the water?","yahn SEH-meh lee MOH-koo eh TEH-loh?"],
+["Do you want food?","SEE-nah WEE-leh AH-lah WEE-leh eh MOH-koo?"]],
+"g":["Yes or no","To ask, you repeat the verb with ala in the middle: sina wile ala wile, “do you want or not want?”. You answer by repeating the verb, wile, or denying it, wile ala. There are no words for “yes” and “no”. For everything else, seme goes in the place of what is missing."]},
+
+{"n":"Giving and having",
+"w":[
+["ah","ah"],
+["oh (gives an order)/oh","oh"],
+["to come/to become","KAH-mah"],
+["to give","PAH-nah"],
+["to have","yoh"],
+["thing","EE-yoh"]],
+"p":[
+["Don't go.","oh TAH-wah AH-lah."],
+["I want to give.","mee WEE-leh PAH-nah."],
+["He wants to come to know.","OH-nah lee WEE-leh KAH-mah SOH-nah."],
+["Ah, this is good to me!","nee lee POH-nah TAH-wah mee ah!"]],
+"g":["Learning and liking","Kama sona, “to come to know”, is “to learn”. And “I like it” is said “it is good to me”, pona tawa mi. With few words you have to think about what you really mean, and that is the fun of it."]},
+
+{"n":"The family",
+"w":[
+["parent","MAH-mah"],
+["woman","MEH-lee"],
+["man","MEE-yeh"],
+["non-binary person/trans person","TON-see"],
+["to love someone","OH-leen"],
+["group/family","KOO-loo-poo"]],
+"p":[
+["I love you.","mee OH-leen eh SEE-nah."],
+["She is my mother.","OH-nah lee MAH-mah MEH-lee mee."],
+["The group is good.","KOO-loo-poo lee POH-nah."],
+["The father sleeps.","MAH-mah MEE-yeh lee LAH-peh."]],
+"g":["What describes goes after","Mama is “parent”; mama meli, “mother”, and mama mije, “father”. What describes always goes after, the other way round from English. Jan sama, “same person”, is “sibling”. Most people avoid meli and mije unless they are needed."]},
+
+{"n":"Animals",
+"w":[
+["land animal","SOH-weh-lee"],
+["bird","WAH-soh"],
+["fish","KAH-lah"],
+["insect","PEE-pee"],
+["reptile","AH-keh-see"],
+["raccoon","KEE-yeh-teh-sahn-tah-kah-loo"]],
+"p":[
+["The fish goes.","KAH-lah lee TAH-wah."],
+["The bird is not real.","WAH-soh lee lon AH-lah."],
+["The animal is not a person.","SOH-weh-lee lee yahn AH-lah."],
+["The going animal sleeps.","SOH-weh-lee TAH-wah lee LAH-peh."]],
+"g":["The horse and the raccoon","There is no word for “cat” or “dog”: both are soweli. A horse is soweli tawa, “going animal”. Kijetesantakalu is the longest word, and was born as an April Fools' joke in 2009. People liked it so much that it stayed. The second sentence is a well-known joke on the internet."]},
+
+{"n":"Counting",
+"w":[
+["of (groups words)/of","pee"],
+["much/many","MOO-teh"],
+["one","wahn"],
+["two","too"],
+["hand/five","LOO-kah"],
+["all/hundred","AH-leh"]],
+"p":[
+["One, two, three!","wahn, too, too wahn!"],
+["I want to sleep a lot.","mee WEE-leh LAH-peh MOO-teh."],
+["We are not small.","mee MOO-teh lee LEE-lee AH-lah."],
+["I go to the house of coming to know.","mee TAH-wah TOH-moh pee KAH-mah SOH-nah."]],
+"g":["Numbers add up","Three is “two one”, tu wan. Four is tu tu, and six, luka wan. Many people are happy with “one, two, many”. Pi joins what comes after it: tomo pi kama sona is “house of (coming to know)”, a school."]},
+
+{"n":"The world",
+"w":[
+["sun/light","SOO-noh"],
+["moon","moon"],
+["above/sacred","SEH-wee"],
+["land/country","mah"],
+["plant","KAH-see"],
+["air/spirit","kon"]],
+"p":[
+["The house is full of light.","TOH-moh lee SOO-noh."],
+["What country is your country?","mah SEE-nah lee mah SEH-meh?"],
+["I am a person of all the land.","mee yahn pee mah AH-leh."],
+["Light!","oh SOO-noh!"]],
+"g":["Names","The names of countries and people are adapted and go after an ordinary word: ma Epanja is Spain, and jan Mawija, Maria. There are only fourteen letters, and two consonants never go together, unless the first is n."]},
+
+{"n":"Colours",
+"w":[
+["red","LOH-yeh"],
+["yellow","YEH-loh"],
+["blue/green","LAH-soh"],
+["white","WAH-loh"],
+["black/dark","PEE-meh-yah"],
+["colour","KOO-leh"]],
+"p":[
+["The plant is green.","KAH-see lee LAH-soh."],
+["The colour plant is white.","KAH-see KOO-leh lee WAH-loh."],
+["My going house is red.","TOH-moh TAH-wah mee lee LOH-yeh."],
+["Not all colour plants are red.","KAH-see KOO-leh AH-leh lee LOH-yeh AH-lah."]],
+"g":["Mixing words and colours","Laso is blue and green at the same time. Purple is laso loje, and orange, loje jelo. Kasi kule, “colour plant”, is “flower”. Tomo tawa, “going house”, is “car”."]},
+
+{"n":"The body",
+"w":[
+["body","SEE-yeh-loh"],
+["head/to lead","LAH-wah"],
+["mouth","OO-tah"],
+["foot/leg","NOH-kah"],
+["to feel/heart","PEE-leen"],
+["to hear/ear","KOO-teh"]],
+"p":[
+["Hello! What do you feel?","TOH-kee! SEE-nah PEE-leen SEH-meh?"],
+["I don't feel sleepy.","mee PEE-leen LAH-peh AH-lah."],
+["Your ears are very small.","KOO-teh SEE-nah lee LEE-lee MOO-teh."],
+["The person who leads comes.","yahn LAH-wah lee KAH-mah."]],
+"g":["How are you?","Sina pilin seme, “what do you feel?”, is the normal way of asking how you are. Jan lawa, “head person”, can be a king, a boss or a mayor."]},
+
+{"n":"Time",
+"w":[
+["time","TEN-poh"],
+["if, when (separates the situation)/if/when","lah"],
+["to finish/past","PEE-nee"],
+["new/again","seen"],
+["to open/to begin","OH-pen"],
+["to stay/to keep on","AH-wen"]],
+"p":[
+["At all times, the sacred is real.","TEN-poh AH-leh lah SEH-wee lee lon."],
+["I stay in the house.","mee AH-wen lon TOH-moh."],
+["In the past sun time, I did not eat.","TEN-poh SOO-noh PEE-nee lah mee MOH-koo AH-lah."],
+["I want to hear this again.","mee WEE-leh KOO-teh seen eh nee."]],
+"g":["The little word la","In front of la goes the situation, and after it, what happens. It is used to say when: tenpo suno pini, “the past sun time”, is “yesterday”, and tenpo pini, “in the past”. It also works for “if”: sina suli la mi lili, “if you are big, I am small”."]},
+
+{"n":"Because and like",
+"w":[
+["can/maybe","ken"],
+["to use/with","KEH-peh-ken"],
+["from/because","tahn"],
+["same/like","SAH-mah"],
+["but/only","TAH-soh"],
+["or","AH-noo"]],
+"p":[
+["I can see.","mee ken LOO-keen."],
+["I eat with my hand.","mee MOH-koo KEH-peh-ken LOO-kah."],
+["Why is this real?","nee lee lon tahn SEH-meh?"],
+["You look the same as your mother.","SEE-nah LOO-keen SAH-mah MAH-mah SEE-nah."],
+["Am I good, or what?","mee POH-nah AH-noo SEH-meh?"]],
+"g":["Or what?","Tan seme, “from what”, is “why”. And anu seme, “or what”, at the end of a sentence turns it into a question, as in English."]},
+
+{"n":"Doing things",
+"w":[
+["tool/machine","EE-loh"],
+["paper/book","LEE-poo"],
+["picture/to write","SEE-teh-len"],
+["word/name","NEE-mee"],
+["number","NAHN-pah"],
+["to work/to do","PAH-lee"]],
+"p":[
+["I do many things.","mee PAH-lee eh EE-yoh MOO-teh."],
+["This name is good to me.","NEE-mee nee lee POH-nah TAH-wah mee."],
+["I come to know new words.","mee KAH-mah SOH-nah eh NEE-mee seen."],
+["This sun is sun number one.","SOO-noh nee lee SOO-noh NAHN-pah wahn."]],
+"g":["A script of drawings","Toki Pona is written with our letters, but it also has a script of little drawings, one for each word, called sitelen pona. That of ma is a cross inside a circle, and that of suno, a sun. Ilo toki, “talking machine”, is a phone."]},
+
+{"n":"Cold and heat",
+"w":[
+["heat/fire","SEH-lee"],
+["cold","LEH-teh"],
+["stone/hard","KEE-wen"],
+["powder/paste","koh"],
+["clothes/cloth","len"],
+["box/container","POH-kee"]],
+"p":[
+["I want cold powder.","mee WEE-leh eh koh LEH-teh."],
+["They are not cold.","OH-nah MOO-teh lee LEH-teh AH-lah."],
+["Open this box.","oh OH-pen eh POH-kee nee."],
+["This is hot plant water.","nee lee TEH-loh KAH-see SEH-lee."]],
+"g":["Guess what it is","Cold powder, ko lete, is snow. Hot plant water, telo kasi seli, is tea. Speaking Toki Pona is often like playing at riddles."]},
+
+{"n":"Inside and outside",
+"w":[
+["inside/belly","EEN-sah"],
+["below","AHN-pah"],
+["behind/back","MON-see"],
+["front/face/wall","SEEN-peen"],
+["side","POH-kah"],
+["table/surface","SOO-pah"]],
+"p":[
+["A thing is below this.","EE-yoh lee lon AHN-pah nee."],
+["He goes inside the house.","OH-nah lee TAH-wah EEN-sah TOH-moh."],
+["I can't go inside this.","mee ken AH-lah TAH-wah EEN-sah nee."],
+["His face is good to see.","SEEN-peen OH-nah lee POH-nah LOO-keen."]],
+"g":["Places are things","“On top of the table” is lon sewi supa, “to be at the above of the table”. Pona lukin, “good to see”, is “good-looking”. Supa lape, “sleeping surface”, is a bed."]},
+
+{"n":"Strong and strange",
+"w":[
+["way/path","NAH-seen"],
+["strange/crazy","NAH-sah"],
+["strong","WAH-wah"],
+["different/to change","AHN-teh"],
+["away/to remove","WEH-kah"],
+["and","en"]],
+"p":[
+["The strange person is good to me.","yahn NAH-sah lee POH-nah TAH-wah mee."],
+["I am big and strong.","mee SOO-lee lee WAH-wah."],
+["This is my way.","nee lee NAH-seen mee."],
+["The spirit and the body are not the same.","kon en SEE-yeh-loh lee SAH-mah AH-lah."]],
+"g":["Two ways of saying “and”","En joins those who do something: kon en sijelo. But for what they do, li is repeated: mi suli li wawa, “I am big and strong”. And for what receives the action, e is repeated."]},
+
+{"n":"Shopping",
+"w":[
+["bread/cereal","pahn"],
+["sweet/cute","sooy"],
+["mushroom","SOH-koh"],
+["spice/extra","NAH-mah-koh"],
+["money","MAH-nee"],
+["shop/to buy","EH-soon"]],
+"p":[
+["Ah, the reptile is sweet!","AH-keh-see lee sooy ah!"],
+["I eat white cereal.","mee MOH-koo eh pahn WAH-loh."],
+["I buy a going animal.","mee EH-soon eh SOH-weh-lee TAH-wah."],
+["Liquid mushroom food is good to me.","MOH-koo TEH-loh SOH-koh lee POH-nah TAH-wah mee."]],
+"g":["The words that came later","Soko and namako were not among the 120 of the first book. In 2021 Sonja Lang published a dictionary made from people's answers, and it gathered 17 more, which are used less. You will find them listed in the last part of the course."]},
+
+{"n":"Bad things",
+"w":[
+["to die/to kill","MOH-lee"],
+["to fight/war","OO-tah-lah"],
+["to break/mistake","PAH-kah-lah"],
+["to look for/to hunt","AH-lah-sah"],
+["dirty/disgusting","YAH-kee"],
+["fear/monster","MON-soo-tah"]],
+"p":[
+["I have broken something big.","mee PAH-kah-lah SOO-lee."],
+["Not fighting is possible.","OO-tah-lah AH-lah lee ken."],
+["What is he looking for?","OH-nah lee AH-lah-sah eh SEH-meh?"],
+["This is disgusting to me.","nee lee YAH-kee TAH-wah mee."]],
+"g":["Bad things are simple too","Pakala is used as an exclamation when something goes wrong, more or less “oh, blast!”. Utala ala, “no war”, is peace."]},
+
+{"n":"Playing",
+"w":[
+["to play/fun","MOO-see"],
+["sound","KAH-lah-mah"],
+["animal voice/miaow/woof/moo","moo"],
+["hole/door","LOO-pah"],
+["circle/year","SEE-keh"],
+["stick","PAH-lee-sah"]],
+"p":[
+["I want to play.","mee WEE-leh MOO-see."],
+["The game is finished.","MOO-see lee PEE-nee."],
+["I hear a person sound.","mee KOO-teh eh KAH-lah-mah yahn."],
+["This is a light hole.","nee lee LOO-pah SOO-noh."],
+["I love the circle fruit!","mee OH-leen eh KEE-lee SEE-keh!"]],
+"g":["Mu","Mu is any animal voice: miaow, woof and moo. It is the only word that is there for fun, or almost. Kalama musi, “fun sound”, is music. Lupa suno, “light hole”, a window."]},
+
+{"n":"Parts",
+"w":[
+["thread/hair","LEE-nyah"],
+["bump/mountain/nose","NEH-nah"],
+["skin","SEH-loh"],
+["to have sex","OON-pah"],
+["medicine","MEE-see-keh-keh"],
+["square/block","LEH-koh"]],
+"p":[
+["Your hair is good to see.","LEE-nyah SEE-nah lee POH-nah LOO-keen."],
+["I feel the bread with my nose.","mee PEE-leen eh pahn KEH-peh-ken NEH-nah."],
+["I remove the skin from the fruit.","mee WEH-kah eh SEH-loh tahn KEE-lee."],
+["Stay in a thread group.","oh AH-wen lon KOO-loo-poo LEE-nyah."]],
+"g":["Shapes","Many words speak of shapes, not things: linja is everything long and flexible, palisa, long and hard, sike, round, and nena, whatever sticks out. Kulupu linja, “thread group”, is a queue."]},
+
+{"n":"The seventeen that came later",
+"w":[
+["also","keen"],
+["eye (only the eye)/eye","OH-koh"],
+["all (another form of ale)/all","AH-lee"],
+["to cut","KEE-pee-see"],
+["to take/to steal","LAHN-pahn"],
+["middle","MEH-soh"]],
+"p":[
+["I am here at this too.","mee keen lee lon nee."],
+["A person has two eyes.","yahn lee yoh eh OH-koh too."],
+["At all times, I am different.","TEN-poh AH-lee lah mee AHN-teh."],
+["What has been stolen?","SEH-meh lee KAH-mah LAHN-pahn?"]],
+"g":["They are used less","Kin, oko, kipisi, lanpan and meso are among the 17 gathered by the 2021 dictionary, and not everybody uses them. Ali is just another way of saying ale, so that it is not confused with ala. Also among those 17 are tonsi, kijetesantakalu, soko, namako, monsuta, misikeke and leko, which you have already seen."]},
+
+{"n":"The last six",
+"w":[
+["great","EH-pee-koo"],
+["mirror/to reflect","YAH-see-mah"],
+["to speak another language among Toki Pona speakers/to speak another language","KOH-koh-see-lah"],
+["to read the Toki Pona dictionary/to read the dictionary","koo"],
+["to read the Toki Pona book/to read the book","poo"],
+["hmm","n"]],
+"p":[
+["I don't have the book of reading the Toki Pona dictionary.","mee yoh AH-lah eh LEE-poo koo."],
+["Hmm, it is real: this surface is from surface.","n, lon, SOO-pah nee lee tahn SOO-pah."]],
+"g":["Now you know them all","Pu and ku are Sonja Lang's jokes: they are verbs that mean “to use my book” and “to use my dictionary”. Kokosila comes from Esperanto, where people are told off for speaking their own language at a meeting. With this you have finished: there are no more words. The hard part starts now, which is getting by with them."]}],
+
+"info":{
+"familia": [
+"Invented languages",
+"Philosophical languages",
+"Toki Pona"
+],
+"hablantes": "A few thousand",
+"detalle": "They are above all young people who have learned it on the internet. Nobody has it as a mother tongue.",
+"historia": [
+"Sonja Lang published the first version on the internet in 2001.",
+"In 2014 the book “Toki Pona: The Language of Good” came out, and in 2021, the dictionary."
+],
+"fuentes": [
+[
+"Wikipedia: Toki Pona",
+"https://en.wikipedia.org/wiki/Toki_Pona"
+]
+]
+},
+
+"arte":"A sunny field drawn with simple shapes: a round person fishing by the water, a house, a tree with fruit, a cat, a bird and a smiling sun",
+
+"creditos":"# Sources of the Toki Pona course\n\nToki Pona was created by Sonja Lang in 2001. This course is not official and has no connection with her or her books, which have not been copied.\n\nWords: the 138 gathered by the 2014 book (“pu”) and the 2021 dictionary (“ku”), according to [Linku](https://linku.la), the community's free dictionary, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The meanings have been shortened.\n\nSentences: none is made up. They are from [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). The translations are the course's own, made word by word to show how the language works. We cannot tell whether their authors are fluent.\n\nPronunciation: worked out by a program of the course. The j sounds like the y in “yes”, the w like the w in “we”, and the stress is always on the first syllable.\n\nRule of the course: no sentence contains a word that has not been taught before. Grammar and culture notes: our own. No speaker has reviewed them.\n\nFlag (`banderas/toki-pona.svg`): drawn for the app, inspired by the Toki Pona symbol, a circle that smiles and talks. Cover and border: our own drawings.\n\n## The good language\n- mi sina. sina mi. — I am you. You are me. ([Tatoeba n.º 13634711](https://tatoeba.org/en/sentences/show/13634711), EugeneGS)\n- mi mi. sina sina. — I am me. You are you. ([Tatoeba n.º 13457972](https://tatoeba.org/en/sentences/show/13457972), EugeneGS)\n- sina ike. — You are bad. ([Tatoeba n.º 9330318](https://tatoeba.org/en/sentences/show/9330318), Tepan)\n\n## People\n- jan li jan. — A person is a person. ([Tatoeba n.º 13713981](https://tatoeba.org/en/sentences/show/13713981), rul)\n- ona li suli. — He is big. ([Tatoeba n.º 1725069](https://tatoeba.org/en/sentences/show/1725069), soweli_Elepanto)\n- moku li pona. — Food is good. ([Tatoeba n.º 1120804](https://tatoeba.org/en/sentences/show/1120804), cntrational)\n\n## Wanting and knowing\n- mi wile lape. — I want to sleep. ([Tatoeba n.º 641071](https://tatoeba.org/en/sentences/show/641071), janmato)\n- mi moku e kili. — I eat fruit. ([Tatoeba n.º 657705](https://tatoeba.org/en/sentences/show/657705), dafp)\n- mi moku e telo. — I drink water. ([Tatoeba n.º 7068916](https://tatoeba.org/en/sentences/show/7068916), Tepan)\n- ona li wile sona. — He wants to know. ([Tatoeba n.º 12047540](https://tatoeba.org/en/sentences/show/12047540), Harger)\n\n## Where and what?\n- mi lon! — I am here! ([Tatoeba n.º 11983739](https://tatoeba.org/en/sentences/show/11983739), DJ_Saidez)\n- ona li lape lon tomo mi. — He sleeps in my house. ([Tatoeba n.º 12819548](https://tatoeba.org/en/sentences/show/12819548), rul)\n- jan seme li moku e telo? — What person drinks the water? ([Tatoeba n.º 10181818](https://tatoeba.org/en/sentences/show/10181818), soweli_Elepanto)\n- sina wile ala wile e moku? — Do you want food? ([Tatoeba n.º 11103906](https://tatoeba.org/en/sentences/show/11103906), DJ_Saidez)\n\n## Giving and having\n- o tawa ala. — Don't go. ([Tatoeba n.º 12494780](https://tatoeba.org/en/sentences/show/12494780), rul)\n- mi wile pana. — I want to give. ([Tatoeba n.º 11636350](https://tatoeba.org/en/sentences/show/11636350), DJ_Saidez)\n- ona li wile kama sona. — He wants to come to know. ([Tatoeba n.º 12098354](https://tatoeba.org/en/sentences/show/12098354), DJ_Saidez)\n- ni li pona tawa mi a! — Ah, this is good to me! ([Tatoeba n.º 12263093](https://tatoeba.org/en/sentences/show/12263093), soweli_Elepanto)\n\n## The family\n- mi olin e sina. — I love you. ([Tatoeba n.º 660602](https://tatoeba.org/en/sentences/show/660602), Vortarulo)\n- ona li mama meli mi. — She is my mother. ([Tatoeba n.º 12896636](https://tatoeba.org/en/sentences/show/12896636), rul)\n- kulupu li pona. — The group is good. ([Tatoeba n.º 6634534](https://tatoeba.org/en/sentences/show/6634534), Reonaato)\n- mama mije li lape. — The father sleeps. ([Tatoeba n.º 13459030](https://tatoeba.org/en/sentences/show/13459030), EugeneGS)\n\n## Animals\n- kala li tawa. — The fish goes. ([Tatoeba n.º 13321767](https://tatoeba.org/en/sentences/show/13321767), rul)\n- waso li lon ala. — The bird is not real. ([Tatoeba n.º 10723135](https://tatoeba.org/en/sentences/show/10723135), shekitten)\n- soweli li jan ala. — The animal is not a person. ([Tatoeba n.º 13322912](https://tatoeba.org/en/sentences/show/13322912), rul)\n- soweli tawa li lape. — The going animal sleeps. ([Tatoeba n.º 13711796](https://tatoeba.org/en/sentences/show/13711796), EugeneGS)\n\n## Counting\n- wan, tu, tu wan! — One, two, three! ([Tatoeba n.º 13964378](https://tatoeba.org/en/sentences/show/13964378), EugeneGS)\n- mi wile lape mute. — I want to sleep a lot. ([Tatoeba n.º 9644843](https://tatoeba.org/en/sentences/show/9644843), carlosalberto)\n- mi mute li lili ala. — We are not small. ([Tatoeba n.º 10060546](https://tatoeba.org/en/sentences/show/10060546), carlosalberto)\n- mi tawa tomo pi kama sona. — I go to the house of coming to know. ([Tatoeba n.º 11072510](https://tatoeba.org/en/sentences/show/11072510), DJ_Saidez)\n\n## The world\n- tomo li suno. — The house is full of light. ([Tatoeba n.º 13750156](https://tatoeba.org/en/sentences/show/13750156), EugeneGS)\n- ma sina li ma seme? — What country is your country? ([Tatoeba n.º 11248576](https://tatoeba.org/en/sentences/show/11248576), DJ_Saidez)\n- mi jan pi ma ale. — I am a person of all the land. ([Tatoeba n.º 12786512](https://tatoeba.org/en/sentences/show/12786512), rul)\n- o suno! — Light! ([Tatoeba n.º 12901123](https://tatoeba.org/en/sentences/show/12901123), rul)\n\n## Colours\n- kasi li laso. — The plant is green. ([Tatoeba n.º 2059151](https://tatoeba.org/en/sentences/show/2059151), soweli_Elepanto)\n- kasi kule li walo. — The colour plant is white. ([Tatoeba n.º 13272257](https://tatoeba.org/en/sentences/show/13272257), Biderl)\n- tomo tawa mi li loje. — My going house is red. ([Tatoeba n.º 10964022](https://tatoeba.org/en/sentences/show/10964022), carlosalberto)\n- kasi kule ale li loje ala. — Not all colour plants are red. ([Tatoeba n.º 9148645](https://tatoeba.org/en/sentences/show/9148645), carlosalberto)\n\n## The body\n- toki! sina pilin seme? — Hello! What do you feel? ([Tatoeba n.º 11297458](https://tatoeba.org/en/sentences/show/11297458), Biderl)\n- mi pilin lape ala. — I don't feel sleepy. ([Tatoeba n.º 11983740](https://tatoeba.org/en/sentences/show/11983740), DJ_Saidez)\n- kute sina li lili mute. — Your ears are very small. ([Tatoeba n.º 13273679](https://tatoeba.org/en/sentences/show/13273679), EugeneGS)\n- jan lawa li kama. — The person who leads comes. ([Tatoeba n.º 12982374](https://tatoeba.org/en/sentences/show/12982374), rul)\n\n## Time\n- tenpo ale la sewi li lon. — At all times, the sacred is real. ([Tatoeba n.º 11570316](https://tatoeba.org/en/sentences/show/11570316), carlosalberto)\n- mi awen lon tomo. — I stay in the house. ([Tatoeba n.º 11101494](https://tatoeba.org/en/sentences/show/11101494), DJ_Saidez)\n- tenpo suno pini la mi moku ala. — In the past sun time, I did not eat. ([Tatoeba n.º 9700341](https://tatoeba.org/en/sentences/show/9700341), carlosalberto)\n- mi wile kute sin e ni. — I want to hear this again. ([Tatoeba n.º 13245512](https://tatoeba.org/en/sentences/show/13245512), jan_Junipa)\n\n## Because and like\n- mi ken lukin. — I can see. ([Tatoeba n.º 13453657](https://tatoeba.org/en/sentences/show/13453657), EugeneGS)\n- mi moku kepeken luka. — I eat with my hand. ([Tatoeba n.º 9816973](https://tatoeba.org/en/sentences/show/9816973), Raizin)\n- ni li lon tan seme? — Why is this real? ([Tatoeba n.º 12820589](https://tatoeba.org/en/sentences/show/12820589), rul)\n- sina lukin sama mama sina. — You look the same as your mother. ([Tatoeba n.º 12635333](https://tatoeba.org/en/sentences/show/12635333), rul)\n- mi pona anu seme? — Am I good, or what? ([Tatoeba n.º 10030993](https://tatoeba.org/en/sentences/show/10030993), Tepan)\n\n## Doing things\n- mi pali e ijo mute. — I do many things. ([Tatoeba n.º 11188000](https://tatoeba.org/en/sentences/show/11188000), DJ_Saidez)\n- nimi ni li pona tawa mi. — This name is good to me. ([Tatoeba n.º 13282817](https://tatoeba.org/en/sentences/show/13282817), soweli_Elepanto)\n- mi kama sona e nimi sin. — I come to know new words. ([Tatoeba n.º 13719291](https://tatoeba.org/en/sentences/show/13719291), EugeneGS)\n- suno ni li suno nanpa wan. — This sun is sun number one. ([Tatoeba n.º 13245508](https://tatoeba.org/en/sentences/show/13245508), jan_Junipa)\n\n## Cold and heat\n- mi wile e ko lete. — I want cold powder. ([Tatoeba n.º 12590759](https://tatoeba.org/en/sentences/show/12590759), rul)\n- ona mute li lete ala. — They are not cold. ([Tatoeba n.º 13244974](https://tatoeba.org/en/sentences/show/13244974), rul)\n- o open e poki ni. — Open this box. ([Tatoeba n.º 13316869](https://tatoeba.org/en/sentences/show/13316869), EugeneGS)\n- ni li telo kasi seli. — This is hot plant water. ([Tatoeba n.º 9611659](https://tatoeba.org/en/sentences/show/9611659), carlosalberto)\n\n## Inside and outside\n- ijo li lon anpa ni. — A thing is below this. ([Tatoeba n.º 13227391](https://tatoeba.org/en/sentences/show/13227391), jan_Junipa)\n- ona li tawa insa tomo. — He goes inside the house. ([Tatoeba n.º 13245626](https://tatoeba.org/en/sentences/show/13245626), EugeneGS)\n- mi ken ala tawa insa ni. — I can't go inside this. ([Tatoeba n.º 9584207](https://tatoeba.org/en/sentences/show/9584207), Tepan)\n- sinpin ona li pona lukin. — His face is good to see. ([Tatoeba n.º 1795021](https://tatoeba.org/en/sentences/show/1795021), soweli_Elepanto)\n\n## Strong and strange\n- jan nasa li pona tawa mi. — The strange person is good to me. ([Tatoeba n.º 10740957](https://tatoeba.org/en/sentences/show/10740957), Raizin)\n- mi suli li wawa. — I am big and strong. ([Tatoeba n.º 10127063](https://tatoeba.org/en/sentences/show/10127063), shekitten)\n- ni li nasin mi. — This is my way. ([Tatoeba n.º 13346180](https://tatoeba.org/en/sentences/show/13346180), rul)\n- kon en sijelo li sama ala. — The spirit and the body are not the same. ([Tatoeba n.º 11570279](https://tatoeba.org/en/sentences/show/11570279), carlosalberto)\n\n## Shopping\n- akesi li suwi a! — Ah, the reptile is sweet! ([Tatoeba n.º 11294498](https://tatoeba.org/en/sentences/show/11294498), kulupuJeti)\n- mi moku e pan walo. — I eat white cereal. ([Tatoeba n.º 12786508](https://tatoeba.org/en/sentences/show/12786508), rul)\n- mi esun e soweli tawa. — I buy a going animal. ([Tatoeba n.º 13711783](https://tatoeba.org/en/sentences/show/13711783), EugeneGS)\n- moku telo soko li pona tawa mi. — Liquid mushroom food is good to me. ([Tatoeba n.º 14089381](https://tatoeba.org/en/sentences/show/14089381), EugeneGS)\n\n## Bad things\n- mi pakala suli. — I have broken something big. ([Tatoeba n.º 13245504](https://tatoeba.org/en/sentences/show/13245504), jan_Junipa)\n- utala ala li ken. — Not fighting is possible. ([Tatoeba n.º 13469147](https://tatoeba.org/en/sentences/show/13469147), rul)\n- ona li alasa e seme? — What is he looking for? ([Tatoeba n.º 12070402](https://tatoeba.org/en/sentences/show/12070402), shekitten)\n- ni li jaki tawa mi. — This is disgusting to me. ([Tatoeba n.º 12393472](https://tatoeba.org/en/sentences/show/12393472), Marigold)\n\n## Playing\n- mi wile musi. — I want to play. ([Tatoeba n.º 11945885](https://tatoeba.org/en/sentences/show/11945885), soweli_Elepanto)\n- musi li pini. — The game is finished. ([Tatoeba n.º 13181110](https://tatoeba.org/en/sentences/show/13181110), EugeneGS)\n- mi kute e kalama jan. — I hear a person sound. ([Tatoeba n.º 12883047](https://tatoeba.org/en/sentences/show/12883047), rul)\n- ni li lupa suno. — This is a light hole. ([Tatoeba n.º 13414176](https://tatoeba.org/en/sentences/show/13414176), EugeneGS)\n- mi olin e kili sike! — I love the circle fruit! ([Tatoeba n.º 12380490](https://tatoeba.org/en/sentences/show/12380490), rul)\n\n## Parts\n- linja sina li pona lukin. — Your hair is good to see. ([Tatoeba n.º 4485555](https://tatoeba.org/en/sentences/show/4485555), ToinhoAlam)\n- mi pilin e pan kepeken nena. — I feel the bread with my nose. ([Tatoeba n.º 13245493](https://tatoeba.org/en/sentences/show/13245493), jan_Junipa)\n- mi weka e selo tan kili. — I remove the skin from the fruit. ([Tatoeba n.º 13068769](https://tatoeba.org/en/sentences/show/13068769), rul)\n- o awen lon kulupu linja. — Stay in a thread group. ([Tatoeba n.º 7805064](https://tatoeba.org/en/sentences/show/7805064), Goatstein)\n\n## The seventeen that came later\n- mi kin li lon ni. — I am here at this too. ([Tatoeba n.º 4771756](https://tatoeba.org/en/sentences/show/4771756), carlosalberto)\n- jan li jo e oko tu. — A person has two eyes. ([Tatoeba n.º 13584440](https://tatoeba.org/en/sentences/show/13584440), rul)\n- tenpo ali la mi ante. — At all times, I am different. ([Tatoeba n.º 12042228](https://tatoeba.org/en/sentences/show/12042228), shekitten)\n- seme li kama lanpan? — What has been stolen? ([Tatoeba n.º 12553116](https://tatoeba.org/en/sentences/show/12553116), rul)\n\n## The last six\n- mi jo ala e lipu ku. — I don't have the book of reading the Toki Pona dictionary. ([Tatoeba n.º 10647869](https://tatoeba.org/en/sentences/show/10647869), shekitten)\n- n, lon, supa ni li tan supa. — Hmm, it is real: this surface is from surface. ([Tatoeba n.º 11099026](https://tatoeba.org/en/sentences/show/11099026), DJ_Saidez)\n"}

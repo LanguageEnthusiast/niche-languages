@@ -1,0 +1,527 @@
+{"niveles":[
+["The road of the Elves","Greet people, the family, the sky, the land, trees, colours, animals, the body and counting."],
+["The old stories","The names on the map, the towers, Moria, battle, time, treasures and the sentences from the books."]],
+
+"lecciones":[
+{"n":"Well met",
+"w":[
+["well","migh","","m ah eh"],
+["met","goh-VAH-nen","","g o v ah nn eh n"],
+["friend","MEL-lon","","m eh l l o n"],
+["greeting","SOOY-lahd","","s ooy l ah d"],
+["speak/say","PEH-doh","","p eh d o"],
+["enter","MEE-noh","","m ee nn o"]],
+"f":[
+["and/oh","ah","","ah"]],
+"p":[
+["Well met!","migh goh-VAH-nen!"],
+["Speak, friend, and enter.","PEH-doh MEL-lon ah MEE-noh."]],
+"g":["An invented language with centuries of history","Sindarin is the language of the Grey Elves in the books of J. R. R. Tolkien. He created it himself, being a scholar of old languages, and kept changing it all his life. He wanted it to sound like Welsh, and even made up a history of how it had evolved. The second sentence is written on the door of Moria, and there is a catch: it can also be read as “Say ‘friend’ and enter”."]},
+
+{"n":"Who are you?",
+"w":[
+["I","eem","","ee m"],
+["elf","EH-dhel","","eh dh eh l"],
+["human","AH-dahn","","ah d ah n"],
+["dwarf","nowg","","n ow g"],
+["halfling","PEH-ree-ahn","It is the Elvish name for the hobbits.","p eh r ee ah n"],
+["orc","orkh","","o r kh"]],
+"f":[
+["Narvi","NAHR-vee","The dwarf who made the door of Moria.","n ah r v ee"],
+["them","highn","","h igh n"],
+["I made/made","EH-khahnt","","eh kh ah nt"]],
+"p":[
+["I, Narvi, made them.","eem NAHR-vee highn EH-khahnt."]],
+"g":["The plural goes inside","To say “elves” nothing is added at the end: the vowel changes. One edhel, two edhil. One adan, two edain. One orch, two yrch. Welsh does the same, and that is where Tolkien took it from."]},
+
+{"n":"The family",
+"w":[
+["father","AH-dahr","","ah d ah r"],
+["mother","NAH-neth","","n ah n eh th"],
+["son","yon","","y o n"],
+["daughter","yel","","y eh l l"],
+["child","hayn","","h ay n"],
+["lord/sir","heer","","h ee r"]],
+"f":[
+["tale/story","nahrn","","n ah r n"],
+["Beren","BEH-ren","","b eh r eh n"],
+["Barahir","BAH-rah-heer","","b ah r ah h ee r"],
+["the","ee","","ee"],
+["children (after the article)","kheen","On its own it is hîn.","kh ee n"],
+["Húrin","HOO-reen","","h oo r ee n"]],
+"p":[
+["Tale of Beren, son of Barahir","nahrn BEH-ren yon BAH-rah-heer"],
+["Tale of the children of Húrin","nahrn ee kheen HOO-reen"]],
+"g":["Words that change at the front","Hîn, “children”, becomes chîn after the article. This is called mutation: the first letter changes depending on the word before it. It also happens in Welsh, Breton and Irish. Both titles belong to stories that Tolkien told in “The Silmarillion”."]},
+
+{"n":"The sky",
+"w":[
+["heaven/sky","MEH-nel","","m eh n eh l"],
+["sun","AH-nor","","ah n o r"],
+["moon","EE-theel","","ee th ee l"],
+["star","geel","","g ee l"],
+["light","KAH-lahd","","k ah l ah d"],
+["darkness","fween","","f ooy n"]],
+"f":[
+["from","oh","","o"],
+["glory","AH-glahr","","ah g l ah r"],
+["all the stars","EH-leh-nahth","","eh l eh n ah th"]],
+"p":[
+["From heaven, the glory of all the stars!","oh MEH-nel AH-glahr EH-leh-nahth!"]],
+"g":["A few or all of them","Sindarin has two plurals. Elin are “stars”, just some. Elenath are all those in the sky. The ending -ath gathers all those of a kind, and you will see it in more words."]},
+
+{"n":"The land",
+"w":[
+["land","dohr","","d oh r"],
+["mountain","OH-rod","","o r o d"],
+["hill","AH-mon","","ah m o n"],
+["valley","nahn","","n ah n"],
+["stone","gond","","g o nd"],
+["great forest","towr","","t ow r"]],
+"f":[
+["mountains","EH-red","","eh r eh d"],
+["of the house","eh-mbahr","","eh mb ah r"],
+["my","neen","","n ee n"]],
+"p":[
+["Mountains of my house!","EH-red eh-mbahr neen!"]],
+"g":["A map you can read","Almost every name on the map of Middle-earth means something. With the words of this course you will be able to translate many. Dôr and gond, for example, make Gondor, the land of stone."]},
+
+{"n":"Water",
+"w":[
+["water","nen","","n eh n"],
+["sea","AH-eh-ahr","Also written gaear.","ah eh ah r"],
+["river","dween","","d ooy n"],
+["lake","ile","","ah eh l"],
+["harbour/haven","lond","","l o nd"],
+["ship","kighr","","k igh r"]],
+"f":[
+["long foam","AHN-dros","","ah nd r o s"],
+["on this side of","nev","","n eh v"],
+["here","see","","s ee"],
+["ocean","AH-eh-ah-ron","","ah eh ah r o n"]],
+"p":[
+["Ship of long foam","kighr AHN-dros"],
+["On this side of the sea, here on this side of the ocean","nev AH-eh-ahr, see nev AH-eh-ah-ron"]],
+"g":["The island that looks like a ship","Cair Andros is an island in the river Anduin. It is shaped like a ship and the water foams at its tip. The name of the river can be understood too: and, “long”, and duin, “river”."]},
+
+{"n":"Trees and flowers",
+"w":[
+["tree","GAH-lahdh","","g ah l ah dh"],
+["flower","loth","","l o th"],
+["leaf","lahs","","l ah s s"],
+["forest/wood","EH-rün","","eh r ü n"],
+["holly","EH-reg","","eh r eh g"],
+["pine","thohn","","th oh n"]],
+"f":[
+["of green leaves","LAHS-gah-len","","l ah s g ah l eh n"]],
+"p":[
+["Forest of green leaves","EH-rün LAHS-gah-len"]],
+"g":["The forest that changed its name","Eryn Lasgalen is the new name of Mirkwood after the war. The Elves of “The Lord of the Rings” live surrounded by trees, and so Sindarin has several words for “forest” and for “tree”."]},
+
+{"n":"Colours",
+"w":[
+["red","KAH-rahn","","k ah r ah n"],
+["green","KAH-len","","k ah l eh n"],
+["blue","lween","","l ooy n"],
+["white","neem","","n ee m"],
+["black/dark","morn","","m o r n"],
+["yellow","MAH-len","","m ah l eh n"]],
+"f":[
+["grey (plural)/grey","MEETH-reen","","m ee th r ee n"],
+["of the white horns","NEEM-righs","","n ee m r igh s"]],
+"p":[
+["Blue mountains","EH-red lween"],
+["Grey mountains","EH-red MEETH-reen"],
+["Mountains of the white horns","EH-red NEEM-righs"]],
+"g":["Three mountain ranges","The Blue Mountains are in the west, near the sea. The Grey ones, in the north. Those of the white horns are the White Mountains, those of Gondor, named after the snow on their peaks."]},
+
+{"n":"Animals",
+"w":[
+["horse","rokh","","r o kh"],
+["wolf","drowg","","d r ow g"],
+["dog","hoo","","h oo"],
+["eagle","THOH-ron","","th o r o n"],
+["bear","brohg","","b r oh g"],
+["swan","ahlf","The ph at the end sounds like f. A final f would sound like v.","ah l f"]],
+"f":[
+["run","NOH-roh","","n o r o"],
+["swift","leem","","l ee m"],
+["Asfaloth","AHS-fah-loth","The white horse of the elf Glorfindel.","ah s f ah l o th"],
+["pass","KEE-reeth","","k ee r ee th"],
+["of all the eagles","THOH-roh-nahth","","th o r o n ah th"]],
+"p":[
+["Run swift, Asfaloth!","NOH-roh leem, AHS-fah-loth!"],
+["Pass of all the eagles","KEE-reeth THOH-roh-nahth"]],
+"g":["The horse and the one in charge","Commands end in -o and work for one or for many: noro, “run”, pedo, “speak”, minno, “enter”. In the book, this cry is Glorfindel's. In the film it was given to Arwen."]},
+
+{"n":"More animals",
+"w":[
+["bird","ah-ehw","","ah eh oo"],
+["snake","lüg","","l ü g"],
+["dragon","AHM-loog","","ah m l oo g"],
+["spider","OON-gol","","oo ng o l"],
+["elephant","AH-nah-bon","It means “the one with the long snout”.","ah nn ah b o n"],
+["butterfly","GWEE-lwee-leth","","gw ee l oo ee l eh th"]],
+"f":[
+["lair","TOH-rekh","","t o r eh kh"]],
+"p":[
+["Pass of the spider","KEE-reeth OON-gol"],
+["Lair of the spider","TOH-rekh OON-gol"]],
+"g":["The name was a warning","Frodo and Sam cross into Mordor through Cirith Ungol. Anyone who knows Sindarin can already guess what is inside. Between two nouns there is no need for “of”: it is enough to put them together."]},
+
+{"n":"The body",
+"w":[
+["foot","tahl","","t ah l"],
+["eye","hen","","h eh n"],
+["tongue","lahm","The one in the mouth, and also the one you speak.","l ah m"],
+["hand","kahm","","k ah m"],
+["head","dohl","","d oh l"],
+["heart","goor","","g oo r"]],
+"f":[
+["ears","low","","lh ah oo"],
+["listen to","LAHS-toh","","l ah s t o"],
+["the word","beth","","b eh th"],
+["of my tongue","LAH-men","","l ah mm eh n"],
+["my heart","GOO-ren","","g oo r eh n"],
+["tells","bayd","","b ay d"],
+["me","EH-nee","","eh nn ee"]],
+"p":[
+["Hill of the eye","AH-mon hen"],
+["Hill of the ears","AH-mon low"],
+["Listen to the word of my tongue!","LAHS-toh beth LAH-men!"],
+["My heart tells me","GOO-ren bayd EH-nee"]],
+"g":["Mine, stuck to the end","“My” can be stuck on at the back: gûr is “heart”, and guren, “my heart”. Tell hen, “eye”, from hên, “child”. The circumflex says that the vowel is long."]},
+
+{"n":"From one to six",
+"w":[
+["one","meen","","m ee n"],
+["two","tahd","","t ah d"],
+["three","NEH-ledh","","n eh l eh dh"],
+["four","KAH-nahd","","k ah n ah d"],
+["five","LEH-ben","","l eh b eh n"],
+["six","EH-neg","","eh n eh g"]],
+"g":["Counting on your fingers","Leben, “five”, looks like leber, “finger”, and it is no accident. Tolkien's Elves counted in twelves, not in tens."]},
+
+{"n":"From seven to a thousand",
+"w":[
+["seven","OH-dog","","o d o g"],
+["eight","TOH-loth","","t o l o th"],
+["nine","NEH-der","","n eh d eh r"],
+["ten","pigh","","p ah eh"],
+["hundred","HAH-rahn","","h ah r ah n"],
+["thousand","MEH-neg","","m eh n eh g"]],
+"g":["Numbers that changed","Tolkien corrected his languages endlessly, and the numbers did not escape. For “ten” he used another word before, caer. Here you have the last one known, pae."]},
+
+{"n":"Names on the map",
+"w":[
+["land of stone","GON-dor","","g o nd o r"],
+["black land","MOR-dor","","m o r d o r"],
+["valley of the cleft","EEM-lah-drees","In English it is called Rivendell.","ee m l ah d r ee s"],
+["grey havens","MEETH-lond","","m ee th l o nd"],
+["dark tower","BAH-rahd-door","It is Sauron's tower.","b ah r ah d d oo r"],
+["thousand caves","MEH-neh-groth","","m eh n eh g r o th"]],
+"g":["Names made of pieces","Menegroth is made of meneg, “thousand”, and groth, “cave”. Mithlond, of mith, “grey”, and lond, “haven”. When they join, words sometimes lose or change a letter."]},
+
+{"n":"The towers",
+"w":[
+["tower","MEE-nahs","Rather a city or fortress with a tower.","m ee n ah s"],
+["high tower","BAH-rahd","","b ah r ah d"],
+["guard","TEE-reeth","","t ee r ee th"],
+["great gate","AH-non","","ah nn o n"],
+["city","KAH-rahs","","k ah r ah s"],
+["house","bahr","","b ah r"]],
+"f":[
+["of sorcery","MOR-gool","","m o r g oo l"],
+["of the trees","GAH-lah-dhon","","g ah l ah dh o n"]],
+"p":[
+["Tower of the guard","MEE-nahs TEE-reeth"],
+["Tower of the sun","MEE-nahs AH-nor"],
+["Tower of the moon","MEE-nahs EE-theel"],
+["Tower of sorcery","MEE-nahs MOR-gool"],
+["City of the trees","KAH-rahs GAH-lah-dhon"]],
+"g":["Two towers that changed their names","At first there was a tower of the sun and a tower of the moon, facing each other. The one of the moon fell into the hands of the enemy and became Minas Morgul. The one of the sun was left on watch, and so it was called Minas Tirith."]},
+
+{"n":"The door of Moria",
+"w":[
+["doors","EH-nün","","eh nn ü n"],
+["king","AH-rahn","","ah r ah n"],
+["entrance","FEH-nahs","","f eh nn ah s"],
+["word","peth","","p eh th"],
+["rune","kerth","","k eh r th"],
+["cave","groth","","g r o th"]],
+"f":[
+["Durin","DOO-reen","The first of the dwarf kings.","d oo r ee n"],
+["Moria","MOH-ryah","It means “black chasm”.","m o r ee ah"],
+["Elvish","edh-EL-len","","eh dh eh l l eh n"],
+["open","EH-droh","","eh d r o"],
+["now","hee","","h ee"],
+["for us/of us","AH-men","","ah mm eh n"]],
+"p":[
+["Doors of Durin, king of Moria","EH-nün DOO-reen AH-rahn MOH-ryah"],
+["Elvish great gate, open now for us!","AH-non edh-EL-len EH-droh hee AH-men!"]],
+"g":["Gandalf's riddle","Gandalf tries spells in front of the closed door, this one among them. None works. The answer was written above it: you had to say mellon, “friend”, out loud."]},
+
+{"n":"Fire and battle",
+"w":[
+["fire","nowr","","n ow r"],
+["flame","lahkh","","l ah kh"],
+["sword","MEH-geel","","m eh g ee l"],
+["bow","koo","","k oo"],
+["battle","DAH-gor","","d ah g o r"],
+["death","goorth","","g oo r th"]],
+"f":[
+["for/to","ahn","","ah n"],
+["the saving","EH-drighth","","eh d r igh th"],
+["the noisy horde","GLAHM-hoth","They are the orcs.","g l ah m h o th"],
+["burn","LAH-khoh","","l ah kh o"],
+["flee","DREH-goh","","d r eh g o"],
+["of sudden flame","brah-GOL-lahkh","","b r ah g o l l ah kh"]],
+"p":[
+["Fire for the saving of us!","nowr ahn EH-drighth AH-men!"],
+["Death to the noisy horde!","goorth ahn GLAHM-hoth!"],
+["Burn, light! Flee, dark!","LAH-khoh KAH-lahd! DREH-goh morn!"],
+["Battle of sudden flame","DAH-gor brah-GOL-lahkh"]],
+"g":["Cries and spells","The first is said by Gandalf to light a fire in the snow. The third is the battle cry of the humans of the north. Look at lach, “flame”, and lacho, “burn”: the same root."]},
+
+{"n":"The seasons",
+"w":[
+["spring","EH-thweel","","eh th ooy l"],
+["summer","lire","","l ah eh r"],
+["autumn","YAH-vahs","","y ah v ah s"],
+["winter","ree-oo","","rh ee oo"],
+["snow","los","","l o s s"],
+["wind","sool","","s oo l"]],
+"f":[
+["on the","EH-reen","","eh r ee n"],
+["eighth","DOH-loh-then","","d o l o th eh n"]],
+"p":[
+["Hill of the wind","AH-mon sool"],
+["On the eighth of spring","EH-reen DOH-loh-then EH-thweel"]],
+"g":["Six seasons","The Elves' calendar had six: between autumn and winter they put firith, when everything fades, and before spring, echuir, when everything stirs. The second sentence is a date from a letter of king Aragorn."]},
+
+{"n":"The day",
+"w":[
+["day","owr","","ow r"],
+["night","doo","","d oo"],
+["dawn","mee-NOO-yahl","","m ee n ooy ah l"],
+["dusk","ah-DOO-yahl","","ah d ooy ah l"],
+["Sunday","OH-rah-nor","","o r ah n o r"],
+["Monday","OH-ree-theel","","o r ee th ee l"]],
+"g":["The day of the sun and the day of the moon","Oranor is “day of the sun”, and Orithil, “day of the moon”. It is the same idea as in Sunday and Monday. Uial is the half light: there is one in the morning and another in the evening."]},
+
+{"n":"North and south",
+"w":[
+["north","FOH-rod","","f o r o d"],
+["south","HAH-rahd","","h ah r ah d"],
+["east","roon","","rh oo n"],
+["west","AH-noon","It is also the sunset.","ah nn oo n"],
+["street","rahth","","r ah th"],
+["bridge","yahnt","","y ah nt"]],
+"f":[
+["silent","DEE-nen","","d ee n eh n"],
+["princes","KOH-neen","","k o n ee n"],
+["of the","en","","eh n"]],
+"p":[
+["Silent street","rahth DEE-nen"],
+["Princes of the west","KOH-neen en AH-noon"]],
+"g":["Facing west","The Elves took their bearings facing west, towards the sea, and not north. Forod, “north”, comes from the word for “right hand”, and harad has to do with heat."]},
+
+{"n":"Big and old",
+"w":[
+["big","BEH-leg","","b eh l eh g"],
+["warm","lowg","","l ow g"],
+["cold","reeng","","r ee ng"],
+["short","thent","","th eh nt"],
+["old","yowr","","y ow r"],
+["good","mire","","m ah eh r"]],
+"f":[
+["the oldest","YAH-rwighn","","y ah r oo igh n"],
+["without father","ben-AH-dahr","","b eh n ah d ah r"]],
+"p":[
+["Old bridge","yahnt yowr"],
+["The oldest, without father","YAH-rwighn ben-AH-dahr"]],
+"g":["Tom Bombadil","Iarwain Ben-adar is the name the Elves gave to Tom Bombadil. Nobody knows where he came from, and the name says so. Adjectives go after the noun, the other way round from English."]},
+
+{"n":"Treasures",
+"w":[
+["silver","KEH-leb","","k eh l eh b"],
+["gold","mahlt","","m ah l t"],
+["jewel","meer","","m ee r"],
+["iron","ahng","","ah ng"],
+["crown","ree","","r ee"],
+["fortress","ost","","o s t"]],
+"f":[
+["of iron","ENG-reen","","eh ng r ee n"],
+["of the lamp makers","keh-LER-dighn","","k eh l eh r d igh n"]],
+"p":[
+["Mountains of iron","EH-red ENG-reen"],
+["Street of the lamp makers","rahth keh-LER-dighn"]],
+"g":["The lightest metal","Mithril, the metal of Frodo's mail shirt, is “grey glitter”: mith, “grey”, and ril, “glitter”. Rath Celerdain is a street in Minas Tirith, where the lamp makers lived."]},
+
+{"n":"Names of people",
+"w":[
+["green leaf","LEH-goh-lahs","It is a name of the wood Elves. In purer Sindarin it would be Laegolas.","l eh g o l ah s"],
+["grey pilgrim","meeth-RAHN-deer","That is what the Elves call Gandalf.","m ee th r ah nd ee r"],
+["dome of stars","EL-rond","","eh l r o nd"],
+["noble maiden","AH-rwen","","ah r oo eh n"],
+["tree of silver","KEH-leh-born","","k eh l eh b o r n"],
+["golden hair","glor-FEEN-del","","g l o r f ee nd eh l"]],
+"g":["Names that describe","None of these names is a random noise. Celeborn joins celeb, “silver”, and orn, another word for “tree”. Randir is “wanderer”, and it is inside Mithrandir."]},
+
+{"n":"Looking and singing",
+"w":[
+["comes","tohl","","t oh l"],
+["I sing","LEE-non","The “I” is already inside.","l ee nn o n"],
+["look","TEE-roh","","t ee r o"],
+["wizard","EETH-ron","","ee th r o n"],
+["lady","HEE-reel","","h ee r ee l"],
+["wanderer","RAHN-deer","","r ah nd ee r"]],
+"f":[
+["vengeance","AH-khahrn","","ah kh ah r n"],
+["to you","leh","","l eh"],
+["Tinúviel","tee-NOO-vyel","It means “nightingale”. It is another name of Lúthien.","t ee n oo v ee eh l"],
+["towards me","neen","","n ee n"],
+["Everwhite","fah-NOOY-los","One of the names of Elbereth, the queen of the stars.","f ah n ooy l o s"]],
+"p":[
+["Vengeance comes!","tohl AH-khahrn!"],
+["To you I sing, Tinúviel","leh LEE-non eem tee-NOO-vyel"],
+["Oh, look towards me, Everwhite!","ah TEE-roh neen, fah-NOOY-los!"]],
+"g":["I is inside the verb","The -n at the end of linnon already says “I”. In the second sentence im, “I”, is added as well, so that there is no doubt about who is singing."]},
+
+{"n":"Long life",
+"w":[
+["hope","ES-tel","","eh s t eh l"],
+["life","kweel","","k ooy l"],
+["people","gwighth","","gw igh th"],
+["horde","hoth","","h o th"],
+["elves","EH-dheel","","eh dh ee l"],
+["friends","MEL-lün","","m eh l l ü n"]],
+"f":[
+["may they live/live","KOO-yoh","","k ooy o"],
+["halflings (after the article)/halflings","FEH-ryighn","","f eh r ee igh n"],
+["a long time","AH-nahn","","ah n ah nn"],
+["glory to","AH-glahr-nee","","ah g l ah r n ee"],
+["all the halflings","feh-RYAH-nahth","","f eh r ee ah nn ah th"],
+["I have given","OH-nen","","oh n eh n"],
+["hope (with the article)/hope","ee-ES-tel","","ee eh s t eh l"],
+["humans","EH-dighn","","eh d igh n"]],
+"p":[
+["May the halflings live a long time!","KOO-yoh ee FEH-ryighn AH-nahn!"],
+["Glory to all the halflings!","AH-glahr-nee feh-RYAH-nahth!"],
+["I have given hope to the humans","OH-nen ee-ES-tel EH-dighn"]],
+"g":["This is as far as it goes","The first two are the cheers that Frodo and Sam receive at the end. The third is said by the mother of Aragorn, who as a child was called Estel, “hope”: that is why it has two meanings. Tolkien left thousands of words, but few sentences. Almost all the Elvish you find on the internet, and that of the films, was put together by other people."]}],
+
+"poemas":{"titulo":"Texts","texto":"Three very short texts, taken from the books. There are no more because Tolkien left few, and because they are still under copyright. Tap a line to see what it says.",
+"poemas":[
+{"d":"The Lord of the Rings, 1954",
+"c":"What the west door of Moria says, written in letters that shine in the moonlight.",
+"v":[
+["Doors of Durin, king of Moria:","",[["doors",""],["king",""]]],
+["speak, friend, and enter.","",[["speak, say",""],["friend",""],["and",""],["enter",""]]]],
+"q":[
+["Which word opens the door?","Mellon","Aran","Moria"],
+["Whose are the doors?","Durin's","Gandalf's","Elrond's"]]},
+
+{"d":"The Lord of the Rings, 1954",
+"c":"One of the spells Gandalf tries at the door. It does not work.",
+"v":[
+["Elvish great gate, open now for us!","",[["great gate",""],["Elvish",""],["open",""],["now",""],["for us",""]]],
+["Entrance of the dwarf people, listen to the word of my tongue!","",[["entrance",""],["dwarf people",""],["listen",""],["the word",""],["of my tongue",""]]]],
+"q":[
+["What does he ask the door to do?","To open","To close","To sing"],
+["Whose entrance does he say it is?","The dwarves'","The humans'","The orcs'"]]},
+
+{"a":"Names of Middle-earth",
+"n":"A walk through the map",
+"d":"Several books",
+"c":"This is not a text by Tolkien but a list of his names put in order for this course. Try to translate them before you tap.",
+"v":[
+["Grey havens","",[["mith, grey, and lond, haven",""]]],
+["Blue mountains","",[["mountains",""],["blue",""]]],
+["Hill of the wind","",[["hill",""],["wind",""]]],
+["Valley of the cleft","",[["deep valley in a cleft",""]]],
+["City of the trees","",[["city",""],["of the trees",""]]],
+["Hill of the eye","",[["hill",""],["eye",""]]],
+["Tower of the guard","",[["tower",""],["guard",""]]],
+["Pass of the spider","",[["pass",""],["spider",""]]],
+["Dark tower","",[["high tower",""],["dark",""]]]],
+"q":[
+["Which one has a spider?","Cirith Ungol","Amon Hen","Ered Luin"],
+["What colour are the mountains?","Blue","Red","White"],
+["Which is the hill of the wind?","Amon Sûl","Amon Hen","Minas Tirith"]]}]},
+
+"alfabeto":{"texto":"The Elvish letters are called tengwar. In the books Fëanor invented them, and they are the ones on the One Ring. They are not placed at random: the shape tells you the sound. Here they are used as on the door of Moria, where each vowel has its own letter. In other ways of writing, the vowels are signs above the consonants. The names are those the Elves gave them, in Quenya. Tap one to see its name and an example.",
+"letras":[
+["","t","Metal. A stem going down and a curve."],
+["","p","Book. Like tinco, with the curve closed by a line."],
+["","k","Lamp. The curve is on the left."],
+["","d","Gate. It is tinco with two curves."],
+["","b","Doom. It is parma with two curves."],
+["","g","Iron. It is calma with two curves. Always as in “go”."],
+["","th","Spirit. The th in “think”. Like tinco, with the stem going up."],
+["","f","North. Like parma, with the stem going up."],
+["","kh","Treasure. The ch in “loch”. Like calma, with the stem going up."],
+["","dh","Mouth. The th in “this”. Like ando, with the stem going up."],
+["","v","Hook. It is also used for the f at the end, which sounds like v."],
+["","n","Heart. One curve without a stem."],
+["","m","Power. Like óre, closed by a line."],
+["","nn","West. Two curves without a stem: a double n."],
+["","mm","Gold. Two closed curves: a double m."],
+["","ng","Noldo, one of the peoples of the Elves. As in “sing”, at the end of a word."],
+["","w","Air or sky. The w in “we”."],
+["","r","East."],
+["","rh","Realm. A breathed r, without voice."],
+["","l","Tongue. Double l is written with two."],
+["","lh","Tree. A breathed l, without voice."],
+["","s","Starlight."],
+["","h","South. The h in “house”."],
+["","ah","It looks like a c. On the door of Moria it is the a."],
+["","eh","Bridge."],
+["","ee","Stem. A short little stick, without a dot."],
+["","o","Gift. It looks like a u with a tail, but here it is the o."],
+["","oo","Heat. It looks like an o, but here it is the u."],
+["","ü","Silme upside down. It is the French u."],
+["long telco","y","A long stick: the i before another vowel, at the beginning of a word."],
+["long a","ah (long)","The stroke above makes the vowel long. It works for all of them."],
+["","igh","The two dots add an i: ai, ei, ui."],
+["","ow","This sign adds a u."],
+["","nd","The long line above puts an n or an m in front: nd, nt, mb, ng."],
+["","gw","The same sign as in au, on top of the g."]],
+"grupos":[
+"The first six teach you the trick. The shape of the curve tells you where the sound is made, and if the curve is double, the sound has voice: t and d, p and b, k and g.",
+"If the stem goes up instead of down, the air rubs as it passes: t gives th, p gives f, k gives kh. With two curves they have voice: dh and v.",
+"Without a stem, almost all are nasal. One curve is single and two are double. Vilya looks like vala, but the line runs along the top.",
+"These do not follow the system: you have to learn them by heart. In arda and alda, the extra tail takes the voice away.",
+"The vowels are misleading, because they look like other letters of ours: the one that looks like an o is u, and the one that looks like a c is a.",
+"The signs go above the letter and save writing another one."],
+"ejemplos":[],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Invented languages",
+"Tolkien's Elvish languages",
+"Sindarin"
+],
+"hablantes": "Nobody as a mother tongue",
+"detalle": "There are enthusiasts who study it and write in it, filling in what is missing.",
+"historia": [
+"Around 1915 J. R. R. Tolkien began a language inspired by Welsh, which kept changing its name and its form.",
+"In the 1940s, while he was writing “The Lord of the Rings”, he turned it into Sindarin, the language of the Grey Elves.",
+"He went on correcting it until his death, in 1973. Since then many of his notes have been published."
+],
+"fuentes": [
+[
+"Wikipedia: Sindarin",
+"https://en.wikipedia.org/wiki/Sindarin"
+],
+[
+"Ardalambion, de Helge Fauskanger",
+"https://ardalambion.net/sindarin.htm"
+]
+]
+},
+
+"arte":"An Elvish valley at dusk: a house with slender arches beside a waterfall, a fine bridge over the river, silver trees with golden leaves, and the moon with stars",
+
+"creditos":"# Sources of the Sindarin course\n\nA fan-made course, unofficial and with no connection to the heirs of J. R. R. Tolkien or his publishers. Sindarin was invented by Tolkien (1892-1973), and his works are still under copyright. Here there are only single words, names and very short quotations, each with its origin.\n\nSentences: none is made up or comes from the films. They are short quotations and place names from the books. Some are a piece of a longer sentence.\n\n- The quotations were copied from [Ardalambion](https://ardalambion.net/sindarin.htm), by Helge Fauskanger, which gathers the corpus. The translations are the course's own, made word by word.\n- The names of places and people, and what they mean, were put in from memory. They have not been checked against the books one by one.\n\nWords: from the Sindarin appendix of the English [Wiktionary](https://en.wiktionary.org/wiki/Appendix:Sindarin) (CC BY-SA 4.0) and from [Ardalambion](https://ardalambion.net/sindarin.htm). A few were put in from memory, above all those that make up names. Tolkien changed his mind many times, and some belong to an earlier stage, which he called Noldorin.\n\nPronunciation: worked out by a program of the course with the rules Tolkien gave, and approximate. dh is the th of “this”, th that of “thin”, and kh a rough h, like the ch of “loch”.\n\nWriting: the Elvish letters are called tengwar, and Tolkien used them in several ways. Here we follow that of the door of Moria, the mode of Beleriand, where the vowels are letters. A program of the course converts them with the rules of appendix E, checked against those of [Glǽmscribe](https://github.com/BenTalagan/glaemscribe), by Benjamin Babut. There may be mistakes.\n\nFont: [Alcarin Tengwar](https://github.com/Tosche/Alcarin-Tengwar), by Toshi Omagari, under the SIL OFL 1.1 licence.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Grammar and culture notes: our own. No specialist has reviewed them.\n\nFlag (`banderas/sindarin.svg`), cover and border: our own drawings, invented for the app. They do not copy the heraldry of the books or the films.\n\n## Well met\n- Mae govannen! — Well met! (“The Lord of the Rings”, book I, chapter 12, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n- Pedo mellon a minno. — Speak, friend, and enter. (“The Lord of the Rings”, inscription on the door of Moria, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n\n## Who are you?\n- Im Narvi hain echant. — I, Narvi, made them. (“The Lord of the Rings”, inscription on the door of Moria, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n\n## The family\n- Narn Beren ion Barahir — Tale of Beren, son of Barahir (title, “Morgoth's Ring”, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n- Narn i Chîn Húrin — Tale of the children of Húrin (title, “Unfinished Tales”, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n\n## The sky\n- O menel aglar elenath! — From heaven, the glory of all the stars! (“The Lord of the Rings”, hymn to Elbereth, piece, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n\n## The land\n- Ered e-mbar nín! — Mountains of my house! (“Unfinished Tales”, piece, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n\n## Water\n- Cair Andros — Ship of long foam (place name from “The Lord of the Rings”)\n- Nef aear, sí nef aearon — On this side of the sea, here on this side of the ocean (“The Lord of the Rings”, hymn to Elbereth, piece, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n\n## Trees and flowers\n- Eryn Lasgalen — Forest of green leaves (place name from “The Lord of the Rings”)\n\n## Colours\n- Ered Luin — Blue mountains (place name from “The Lord of the Rings”)\n- Ered Mithrin — Grey mountains (place name from “The Lord of the Rings”)\n- Ered Nimrais — Mountains of the white horns (place name from “The Lord of the Rings”)\n\n## Animals\n- Noro lim, Asfaloth! — Run swift, Asfaloth! (“The Lord of the Rings”, book I, chapter 12, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n- Cirith Thoronath — Pass of all the eagles (place name from “The Silmarillion”)\n\n## More animals\n- Cirith Ungol — Pass of the spider (place name from “The Lord of the Rings”)\n- Torech Ungol — Lair of the spider (place name from “The Lord of the Rings”)\n\n## The body\n- Amon Hen — Hill of the eye (place name from “The Lord of the Rings”)\n- Amon Lhaw — Hill of the ears (place name from “The Lord of the Rings”)\n- Lasto beth lammen! — Listen to the word of my tongue! (“The Lord of the Rings”, book II, chapter 4, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n- Guren bêd enni — My heart tells me (journal “Vinyar Tengwar” 41, piece, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n\n## The towers\n- Minas Tirith — Tower of the guard (place name from “The Lord of the Rings”)\n- Minas Anor — Tower of the sun (place name from “The Lord of the Rings”)\n- Minas Ithil — Tower of the moon (place name from “The Lord of the Rings”)\n- Minas Morgul — Tower of sorcery (place name from “The Lord of the Rings”)\n- Caras Galadhon — City of the trees (place name from “The Lord of the Rings”)\n\n## The door of Moria\n- Ennyn Durin Aran Moria — Doors of Durin, king of Moria (“The Lord of the Rings”, inscription on the door of Moria, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n- Annon edhellen, edro hi ammen! — Elvish great gate, open now for us! (“The Lord of the Rings”, book II, chapter 4, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n\n## Fire and battle\n- Naur an edraith ammen! — Fire for the saving of us! (“The Lord of the Rings”, book II, chapters 3 y 4, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n- Gurth an Glamhoth! — Death to the noisy horde! (“Unfinished Tales”, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n- Lacho calad! Drego morn! — Burn, light! Flee, dark! (“Unfinished Tales”, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n- Dagor Bragollach — Battle of sudden flame (place name from “The Silmarillion”)\n\n## The seasons\n- Amon Sûl — Hill of the wind (place name from “The Lord of the Rings”)\n- Erin dolothen Ethuil — On the eighth of spring (the King's letter, “Sauron Defeated”, piece, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n\n## North and south\n- Rath Dínen — Silent street (place name from “The Lord of the Rings”)\n- Conin en Annûn — Princes of the west (“The Lord of the Rings”, book VI, chapter 4, piece, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n\n## Big and old\n- Iant Iaur — Old bridge (place name from “The Silmarillion”)\n- Iarwain Ben-adar — The oldest, without father (“The Lord of the Rings”, book II, chapter 2)\n\n## Treasures\n- Ered Engrin — Mountains of iron (place name from “The Silmarillion”)\n- Rath Celerdain — Street of the lamp makers (place name from “The Lord of the Rings”)\n\n## Looking and singing\n- Tôl acharn! — Vengeance comes! (“The War of the Jewels”, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n- Le linnon im Tinúviel — To you I sing, Tinúviel (Lúthien's song, “The Lays of Beleriand”, piece, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n- A tiro nin, Fanuilos! — Oh, look towards me, Everwhite! (“The Lord of the Rings”, Sam's invocation, piece, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n\n## Long life\n- Cuio i Pheriain anann! — May the halflings live a long time! (“The Lord of the Rings”, book VI, chapter 4, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n- Aglar'ni Pheriannath! — Glory to all the halflings! (“The Lord of the Rings”, book VI, chapter 4, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n- Ónen i-Estel Edain — I have given hope to the humans (“The Lord of the Rings”, appendix A, piece, in [Ardalambion](https://ardalambion.net/sindarin.htm))\n"}

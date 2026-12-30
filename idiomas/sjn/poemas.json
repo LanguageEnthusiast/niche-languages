@@ -1,0 +1,329 @@
+{
+"titulo": "Textos",
+"texto": "Tres textos muy cortos, sacados de los libros. No hay más porque Tolkien dejó pocos, y porque siguen teniendo derechos de autor. Toca una línea para ver qué dice.",
+"poemas": [
+{
+"a": "J. R. R. Tolkien",
+"n": "Ennyn Durin",
+"d": "El Señor de los Anillos, 1954",
+"c": "Lo que dice la puerta oeste de Moria, escrito con letras que brillan a la luz de la luna.",
+"v": [
+[
+"   ",
+"Ennyn Durin Aran Moria:",
+"Puertas de Durin, rey de Moria:",
+[
+[
+"",
+"Ennyn",
+"puertas"
+],
+[
+"",
+"Aran",
+"rey"
+]
+]
+],
+[
+"   ",
+"pedo mellon a minno.",
+"habla, amigo, y entra.",
+[
+[
+"",
+"pedo",
+"habla, di"
+],
+[
+"",
+"mellon",
+"amigo"
+],
+[
+"",
+"a",
+"y"
+],
+[
+"",
+"minno",
+"entra"
+]
+]
+]
+],
+"q": [
+[
+"¿Qué palabra abre la puerta?",
+"Mellon",
+"Aran",
+"Moria"
+],
+[
+"¿De quién son las puertas?",
+"De Durin",
+"De Gandalf",
+"De Elrond"
+]
+]
+},
+{
+"a": "J. R. R. Tolkien",
+"n": "Annon edhellen",
+"d": "El Señor de los Anillos, 1954",
+"c": "Uno de los conjuros que prueba Gandalf ante la puerta. No funciona.",
+"v": [
+[
+"    ",
+"Annon edhellen, edro hi ammen!",
+"¡Gran puerta élfica, ábrete ahora para nosotros!",
+[
+[
+"",
+"Annon",
+"gran puerta"
+],
+[
+"",
+"edhellen",
+"élfica"
+],
+[
+"",
+"edro",
+"ábrete"
+],
+[
+"",
+"hi",
+"ahora"
+],
+[
+"",
+"ammen",
+"para nosotros"
+]
+]
+],
+[
+"    ",
+"Fennas nogothrim, lasto beth lammen!",
+"¡Entrada del pueblo de los enanos, escucha la palabra de mi lengua!",
+[
+[
+"",
+"Fennas",
+"entrada"
+],
+[
+"",
+"nogothrim",
+"pueblo de los enanos"
+],
+[
+"",
+"lasto",
+"escucha"
+],
+[
+"",
+"beth",
+"la palabra"
+],
+[
+"",
+"lammen",
+"de mi lengua"
+]
+]
+]
+],
+"q": [
+[
+"¿Qué le pide a la puerta?",
+"Que se abra",
+"Que se cierre",
+"Que cante"
+],
+[
+"¿De quién dice que es la entrada?",
+"De los enanos",
+"De los humanos",
+"De los orcos"
+]
+]
+},
+{
+"a": "Nombres de la Tierra Media",
+"n": "Un paseo por el mapa",
+"d": "Varios libros",
+"c": "No es un texto de Tolkien, sino una lista de nombres suyos puesta en orden para este curso. Intenta traducirlos antes de tocar.",
+"v": [
+[
+"",
+"Mithlond",
+"Puertos grises",
+[
+[
+"",
+"Mithlond",
+"mith, gris, y lond, puerto"
+]
+]
+],
+[
+" ",
+"Ered Luin",
+"Montañas azules",
+[
+[
+"",
+"Ered",
+"montañas"
+],
+[
+"",
+"Luin",
+"azul"
+]
+]
+],
+[
+" ",
+"Amon Sûl",
+"Colina del viento",
+[
+[
+"",
+"Amon",
+"colina"
+],
+[
+"",
+"Sûl",
+"viento"
+]
+]
+],
+[
+"",
+"Imladris",
+"Valle de la hendidura",
+[
+[
+"",
+"Imladris",
+"valle hondo y hendido"
+]
+]
+],
+[
+" ",
+"Caras Galadhon",
+"Ciudad de los árboles",
+[
+[
+"",
+"Caras",
+"ciudad"
+],
+[
+"",
+"Galadhon",
+"de los árboles"
+]
+]
+],
+[
+" ",
+"Amon Hen",
+"Colina del ojo",
+[
+[
+"",
+"Amon",
+"colina"
+],
+[
+"",
+"Hen",
+"ojo"
+]
+]
+],
+[
+" ",
+"Minas Tirith",
+"Torre de la guardia",
+[
+[
+"",
+"Minas",
+"torre"
+],
+[
+"",
+"Tirith",
+"guardia"
+]
+]
+],
+[
+" ",
+"Cirith Ungol",
+"Paso de la araña",
+[
+[
+"",
+"Cirith",
+"paso"
+],
+[
+"",
+"Ungol",
+"araña"
+]
+]
+],
+[
+"",
+"Barad-dûr",
+"Torre oscura",
+[
+[
+"",
+"Barad",
+"torre alta"
+],
+[
+"",
+"dûr",
+"oscura"
+]
+]
+]
+],
+"q": [
+[
+"¿En cuál hay una araña?",
+"Cirith Ungol",
+"Amon Hen",
+"Ered Luin"
+],
+[
+"¿De qué color son las montañas?",
+"Azules",
+"Rojas",
+"Blancas"
+],
+[
+"¿Cuál es la colina del viento?",
+"Amon Sûl",
+"Amon Hen",
+"Minas Tirith"
+]
+]
+}
+]
+}

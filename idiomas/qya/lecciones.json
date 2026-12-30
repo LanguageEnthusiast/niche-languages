@@ -1,0 +1,382 @@
+{"niveles":[
+["A0","La luz del oeste","Saludar, la familia, el cielo, la tierra, el mar, los colores, los animales, el cuerpo y contar.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13]],
+["A1","Las canciones de Valinor","Los nombres del oeste, las estaciones, reyes y anillos, la guerra, los tesoros y las frases de los libros.",[14,15,16,17,18,19,20,21,22,23,24]]],
+"lecciones":[
+{"n":"Una estrella brilla",
+"w":[
+["","elen","estrella","e le n","","élen"],
+["","lúmë","hora","l uu me","","lúume"],
+["","síla","brilla","s ii la","","síila"],
+["","aiya","salve","ai ya","","áiya"],
+["","meldo","amigo","me ldo","","méldo"],
+["","namárië","adiós","na m aa ri e","","namáarie"]],
+"f":[
+["","lúmenn'","sobre la hora","l uu me nn","","lúumenn"],
+["","omentielvo","de nuestro encuentro","o me nti e l vo","","omentiélvo"],
+["","Eärendil","Eärendil","e a re ndi l","El marinero que lleva una estrella en la frente.","earéndil"],
+["","elenion","de las estrellas","e le ni o n","","elénion"],
+["","ancalima","la más brillante","a nka li ma","","ankálima"]],
+"p":[
+["   ","Elen síla lúmenn' omentielvo!","¡Una estrella brilla sobre la hora de nuestro encuentro!",[],"élen síila lúumenn omentiélvo!"],
+["   ","Aiya Eärendil elenion ancalima!","¡Salve, Eärendil, la más brillante de las estrellas!",[],"áiya earéndil elénion ankálima!"]],
+"g":["La lengua de los sabios","El quenya es la lengua antigua de los elfos, la de las canciones, las leyes y la magia. En los libros de Tolkien ya casi nadie la habla a diario, como el latín en la Edad Media. Tolkien la hizo pensando en el finés, que le parecía precioso, con algo de latín y de griego. Con la primera frase saluda Frodo a unos elfos, y se quedan asombrados.",[0,1]]},
+
+{"n":"¿Quién?",
+"w":[
+["","inyë","yo","i ñe","","íñe"],
+["","elda","elfo","e lda","","élda"],
+["","atan","humano","a ta n","","átan"],
+["","nauco","enano","n au ko","","náuko"],
+["","quén","persona","ku ee n","","kueen"],
+["","ohtar","guerrero","o j ta r","","ójtar"]],
+"f":[
+["","sí","ahora","s ii","","sii"],
+["","man","quién","ma n","","man"],
+["","i","el/la/los/los que","i","","i"],
+["","yulma","copa","yu l ma","","yúlma"],
+["","nin","para mí","ni n","","nin"],
+["","enquantuva","volverá a llenar","e nkua ntu va","","enkuántuva"]],
+"p":[
+["     ","Sí man i yulma nin enquantuva?","¿Quién volverá a llenar ahora la copa para mí?",[],"sii man i yúlma nin enkuántuva?"]],
+"g":["Palabras que terminan bien","En quenya casi todas las palabras acaban en vocal, o en n, r, s, t o l. No hay grupos de consonantes al empezar. Por eso suena suave y cantado. La frase es de «Namárië», la canción con que Galadriel se despide de Frodo.",[0]]},
+
+{"n":"La familia",
+"w":[
+["","atar","padre","a ta r","","átar"],
+["","amil","madre","a mi l","","ámil"],
+["","yondo","hijo","yo ndo","","yóndo"],
+["","yeldë","hija","ye lde","","yélde"],
+["","hína","niño","jh ii na","","jíina"],
+["","seler","hermana","se le r","","séler"]],
+"f":[
+["","a","oh/y","a","","a"],
+["","yonya","hijo mío","yo ña","","yóña"],
+["","tye-méla","te quiero","tye m ee la","","tye-méela"]],
+"p":[
+["   ","A yonya inyë tye-méla","Oh, hijo mío, yo te quiero",[],"a yóña íñe tye-méela"]],
+"g":["Mío, al final","Para decir «mío» se añade -nya: atar es «padre», y atarinya, «padre mío». Yondo, «hijo», se acorta, y queda yonya. La frase se la dice un padre a su hijo en una novela que Tolkien dejó sin terminar.",[0]]},
+
+{"n":"El cielo",
+"w":[
+["","menel","cielo","me ne l","","ménel"],
+["","Anar","sol","a na r","","ánar"],
+["","Isil","luna","i si l","","ísil"],
+["","cala","luz","ka la","","kála"],
+["","lómë","noche","l oo me","","lóome"],
+["","fanya","nube","fa ña","","fáña"]],
+"f":[
+["","kaluva","brillará","ka lu va","","káluva"],
+["","tielyanna","sobre tu camino","ti e lya nna","","tielyánna"],
+["","auta","se va","au ta","","áuta"]],
+"p":[
+["  ","Anar kaluva tielyanna!","¡El sol brillará sobre tu camino!",[],"ánar káluva tielyánna!"],
+["  ","Auta i lómë!","¡Se va la noche!",[],"áuta i lóome!"]],
+"g":["Adónde, con una terminación","En quenya no hacen falta muchas preposiciones: se cambia el final. Tië es «camino», tielya, «tu camino», y tielyanna, «hacia tu camino» o «sobre tu camino». El finés funciona igual.",[0,1]]},
+
+{"n":"El día",
+"w":[
+["","aurë","día","au re","","áure"],
+["","ára","alba","aa ra","","áara"],
+["","arin","mañana","a ri n","","árin"],
+["","undómë","anochecer","u nd oo me","","undóome"],
+["","andúnë","puesta de sol","a nd uu ne","","andúune"],
+["","loa","año","lo a","","lóa"]],
+"f":[
+["","entuluva","volverá","e ntu lu va","","entúluva"],
+["","utúlie'n","ha llegado","u t uu li e n","","utúulien"]],
+"p":[
+[" ","Aurë entuluva!","¡El día volverá!",[],"áure entúluva!"],
+[" ","Utúlie'n aurë!","¡Ha llegado el día!",[],"utúulien áure!"]],
+"g":["Dos gritos de una batalla","El segundo lo lanza Fingon cuando empieza la batalla y cree que va a ganar. El primero lo repite Húrin al final, cuando todo está perdido, una y otra vez, hasta que lo capturan.",[0,1]]},
+
+{"n":"La tierra",
+"w":[
+["","nórë","país","n oo re","","nóore"],
+["","ambar","mundo","a mba r","","ámbar"],
+["","oron","montaña","o ro n","","óron"],
+["","ambo","colina","a mbo","","ámbo"],
+["","arda","reino","a rda","","árda"],
+["","ondo","piedra","o ndo","","óndo"]],
+"f":[
+["","tenn'","hasta","te nn","","tenn"],
+["","Ambar-metta","el fin del mundo","a mba r me tta","","ámbar-métta"]],
+"p":[
+[" ","Tenn' Ambar-metta!","¡Hasta el fin del mundo!",[],"tenn ámbar-métta!"]],
+"g":["Primas hermanas","El quenya y el sindarin vienen de la misma lengua, como el español y el francés. Ondo es el gond del sindarin, y oron, su orod. El sindarin gastó los finales, y el quenya los guardó.",[0]]},
+
+{"n":"El agua",
+"w":[
+["","nén","agua","n ee n","","neen"],
+["","eär","mar","e a r","","éar"],
+["","sírë","río","s ii re","","síire"],
+["","cirya","barco","ki rya","","kírya"],
+["","falma","ola","fa l ma","","fálma"],
+["","londë","puerto","lo nde","","lónde"]],
+"f":[
+["","et","desde","e t","","et"],
+["","Eärello","el gran mar","e a re llo","","earél-lo"],
+["","Endorenna","a la Tierra Media","e ndo re nna","","endorénna"],
+["","utúlien","he venido","u t uu li e n","","utúulien"]],
+"p":[
+["   ","Et Eärello Endorenna utúlien","Desde el gran mar a la Tierra Media he venido",[],"et earél-lo endorénna utúulien"]],
+"g":["Las palabras del rey","Lo dijo Elendil al desembarcar, después de que se hundiera su isla. Miles de años más tarde lo repite Aragorn cuando lo coronan. La lección de antes tenía el final de la misma frase.",[0]]},
+
+{"n":"Árboles y flores",
+"w":[
+["","alda","árbol","a lda","","álda"],
+["","lassë","hoja","la sse","","lásse"],
+["","lótë","flor","l oo te","","lóote"],
+["","taurë","bosque","t au re","","táure"],
+["","norno","roble","no r no","","nórno"],
+["","yávë","fruto","y aa ve","","yáave"]],
+"f":[
+["","ai","ay","ai","","ai"],
+["","laurië","doradas","l au ri e","","láurie"],
+["","lantar","caen","la nta r","","lántar"],
+["","lassi","hojas","la ssi","","lássi"],
+["","súrinen","con el viento","s uu ri ne n","","súurinen"]],
+"p":[
+["    ","Ai! laurië lantar lassi súrinen","¡Ay! Doradas caen las hojas con el viento",[],"ai! láurie lántar lássi súurinen"]],
+"g":["Una o muchas","Los plurales salen de dos maneras. Con -r si la palabra acaba en -a, -i, -o o -ië: alda, aldar. Con -i si acaba en -ë: lassë, lassi. La frase es el principio de «Namárië».",[0]]},
+
+{"n":"Los colores",
+"w":[
+["","carnë","rojo","ka r ne","","kárne"],
+["","laiqua","verde","l ai kua","","láikua"],
+["","luinë","azul","l ui ne","","lúine"],
+["","ninquë","blanco","ni nkue","","nínkue"],
+["","morë","negro","mo re","","móre"],
+["","malina","amarillo","ma li na","","málina"]],
+"g":["Dos árboles de luz","Antes del sol y la luna, según el relato, el mundo tenía la luz de dos árboles, uno plateado y otro dorado. De ellos quedaron un fruto y una flor, que son el sol y la luna. Malina viene de la misma raíz que malta, «oro».",[]]},
+
+{"n":"Los animales",
+"w":[
+["","rocco","caballo","ro kko","","rókko"],
+["","ráca","lobo","r aa ka","","ráaka"],
+["","huo","perro","jhu o","","júo"],
+["","soron","águila","so ro n","","sóron"],
+["","morco","oso","mo r ko","","mórko"],
+["","alqua","cisne","a l kua","","álkua"]],
+"g":["Un sonido que cambió","En soron la s sonaba al principio como nuestra z: en sindarin sigue siendo thoron. Los elfos sabios lo recordaban al escribir, y usaban para esa s una letra distinta. La verás en el alfabeto con el nombre de súlë.",[]]},
+
+{"n":"Más animales",
+"w":[
+["","aiwë","pájaro","ai ue","","áiue"],
+["","leuca","serpiente","l eu ka","","léuka"],
+["","lócë","dragón","l oo ke","","lóoke"],
+["","liantë","araña","li a nte","","liánte"],
+["","lingwë","pez","li ngüe","","língüe"],
+["","wilwarin","mariposa","ui l ua ri n","","uíluarin"]],
+"g":["Wilwarin","«Mariposa» es también una constelación en los libros. La w suena como en inglés. A veces, al empezar una palabra, acabó sonando v.",[]]},
+
+{"n":"El cuerpo",
+"w":[
+["","má","mano","m aa","","maa"],
+["","tál","pie","t aa l","","taal"],
+["","hen","ojo","jhe n","","jen"],
+["","lambë","lengua","la mbe","","lámbe"],
+["","óma","voz","oo ma","","óoma"],
+["","ranco","brazo","ra nko","","ránko"]],
+"f":[
+["","manen","cómo","ma ne n","","mánen"],
+["","Quendion","de los elfos (de todos)","kue ndi o n","","kuéndion"],
+["","ahyanë","cambió","a jya ne","","ájyane"],
+["","karir","hacen","ka ri r","","kárir"],
+["","quettar","palabras","kue tta r","","kuéttar"],
+["","ómainen","con voces","oo m ai ne n","","oomáinen"]],
+"p":[
+["   ","Manen lambë Quendion ahyanë?","¿Cómo cambió la lengua de los elfos?",[],"mánen lámbe kuéndion ájyane?"],
+["   ","I karir quettar ómainen","Los que hacen palabras con voces",[],"i kárir kuéttar oomáinen"]],
+"g":["Los que hablan","Quendi, el nombre más viejo de los elfos, quiere decir «los que hablan con voces», porque al despertar no conocían a nadie más que hablara. La segunda frase es la explicación que da Tolkien. Unas veces escribía k y otras c: suenan igual.",[0,1]]},
+
+{"n":"Del uno al seis",
+"w":[
+["","minë","uno","mi ne","","míne"],
+["","atta","dos","a tta","","átta"],
+["","neldë","tres","ne lde","","nélde"],
+["","canta","cuatro","ka nta","","kánta"],
+["","lempë","cinco","le mpe","","lémpe"],
+["","enquë","seis","e nkue","","énkue"]],
+"g":["Contar por docenas","Los elfos contaban de seis en seis y de doce en doce. Por eso sus números de dos cifras no se parecen a los nuestros cuando los escriben.",[]]},
+
+{"n":"Del siete al doce",
+"w":[
+["","otso","siete","o t so","","ótso"],
+["","tolto","ocho","to l to","","tólto"],
+["","nertë","nueve","ne r te","","nérte"],
+["","quëan","diez","kue a n","","kuéan"],
+["","minquë","once","mi nkue","","mínkue"],
+["","yunquë","doce","yu nkue","","yúnkue"]],
+"g":["Tolkien duda","Para «diez» puso primero cainen, y años después lo cambió por quëan. Con las lenguas de Tolkien pasa mucho: hay varias versiones, y aquí va la última que se conoce.",[]]},
+
+{"n":"Nombres del oeste",
+"w":[
+["","Valinor","tierra de los Valar","va li no r","","válinor"],
+["","Númenor","tierra del oeste","n uu me no r","","núumenor"],
+["","Eldamar","hogar de los elfos","e lda ma r","","éldamar"],
+["","Alqualondë","puerto de los cisnes","a l kua lo nde","","alkualónde"],
+["","Elentári","reina de las estrellas","e le nt aa ri","","elentáari"],
+["","Elessar","piedra élfica","e le ssa r","El nombre de rey de Aragorn.","eléssar"]],
+"f":[
+["","Valar","Valar","va la r","Los poderes que cuidan el mundo, un poco como dioses.","válar"],
+["","valuvar","mandarán","va lu va r","","váluvar"]],
+"p":[
+[" ","Valar valuvar","Los Valar mandarán",[],"válar váluvar"]],
+"g":["Al otro lado del mar","Casi todos los nombres en quenya son de lugares del oeste, donde vivían los elfos que lo hablaban. Alqualondë une alqua, «cisne», y londë, «puerto»: sus barcos tenían forma de cisne.",[0]]},
+
+{"n":"Las estaciones",
+"w":[
+["","tuilë","primavera","t ui le","","túile"],
+["","lairë","verano","l ai re","","láire"],
+["","yávië","otoño","y aa vi e","","yáavie"],
+["","hrívë","invierno","jh r ii ve","","jríive"],
+["","lossë","nieve","lo sse","","lósse"],
+["","súrë","viento","s uu re","","súure"]],
+"g":["Yávië, el tiempo de la fruta","Yávië, «otoño», viene de yávë, «fruto»: es el tiempo de la cosecha. Lossë vale también para «blanco como la nieve».",[]]},
+
+{"n":"Los puntos cardinales",
+"w":[
+["","formen","norte","fo r me n","","fórmen"],
+["","hyarmen","sur","jhya r me n","","jyármen"],
+["","rómen","este","r oo me n","","róomen"],
+["","númen","oeste","n uu me n","","núumen"],
+["","vilya","aire","vi lya","","vílya"],
+["","hwesta","brisa","jue s ta","","juésta"]],
+"g":["Palabras que son letras","Las seis son también nombres de letras élficas. Cada letra se llama con una palabra que lleva su sonido, como si dijéramos «be de barco». La de formen es la f, y la de númen, la n.",[]]},
+
+{"n":"Cómo es",
+"w":[
+["","vanya","hermoso","va ña","","váña"],
+["","titta","pequeño","ti tta","","títta"],
+["","yára","antiguo","y aa ra","","yáara"],
+["","vinya","nuevo","vi ña","","víña"],
+["","linta","rápido","li nta","","línta"],
+["","halla","alto","jha lla","","jál-la"]],
+"f":[
+["","Arwen","Arwen","a r ue n","","áruen"],
+["","vanimelda","bella y querida","va ni me lda","","vanimélda"],
+["","vanimar","hermosos","va ni ma r","","vánimar"],
+["","vanimálion","de hijos hermosos","va ni m aa li o n","","vanimáalion"],
+["","nostari","padres (los dos)","no s ta ri","","nóstari"]],
+"p":[
+["  ","Arwen vanimelda, namárië!","¡Arwen, bella y querida, adiós!",[],"áruen vanimélda, namáarie!"],
+["   ","A vanimar, vanimálion nostari!","¡Oh, hermosos, padres de hijos hermosos!",[],"a vánimar, vanimáalion nóstari!"]],
+"g":["Bárbol y Aragorn","La primera la dice Aragorn a la mujer que ama. La segunda, Bárbol, el pastor de árboles, al saludar a Galadriel y a Celeborn. En la primera edición del libro ponía vanimalda, y Tolkien la corrigió.",[0,1]]},
+
+{"n":"Reyes y anillos",
+"w":[
+["","aran","rey","a ra n","","áran"],
+["","tári","reina","t aa ri","","táari"],
+["","heru","señor","jhe ru","","jéru"],
+["","heri","señora","jhe ri","","jéri"],
+["","corma","anillo","ko r ma","","kórma"],
+["","ríë","corona","r ii e","","ríie"]],
+"f":[
+["","laita","bendecid","l ai ta","","láita"],
+["","te","a ellos","te","","te"],
+["","andavë","largo tiempo","a nda ve","","ándave"],
+["","laituvalmet","los bendeciremos","l ai tu va l me t","","laituválmet"]],
+"p":[
+["    ","A laita te, laita te!","¡Oh, bendecid a ellos, bendecid a ellos!",[],"a láita te, láita te!"],
+[" ","Andavë laituvalmet!","¡Largo tiempo los bendeciremos!",[],"ándave laituválmet!"]],
+"g":["Una palabra que es una frase","Laituvalmet junta cuatro cosas: laita, «bendecir», -uva, que lo pone en futuro, -lme, «nosotros», y -t, «a ellos». Es lo que gritan a Frodo y a Sam cuando todo ha acabado.",[0,1]]},
+
+{"n":"La guerra",
+"w":[
+["","macil","espada","ma ki l","","mákil"],
+["","ehtë","lanza","e j te","","éjte"],
+["","ohta","guerra","o j ta","","ójta"],
+["","nár","llama","n aa r","","naar"],
+["","nuru","muerte","nu ru","","núru"],
+["","apairë","victoria","a p ai re","","apáire"]],
+"f":[
+["","Túrin","Túrin","t uu ri n","","túurin"],
+["","Turambar","dueño del destino","tu ra mba r","","turámbar"],
+["","turun","vencido","tu ru n","","túrun"],
+["","ambartanen","por el destino","a mba r ta ne n","","ambártanen"]],
+"p":[
+["    ","A Túrin Turambar turun ambartanen","Oh, Túrin, dueño del destino, vencido por el destino",[],"a túurin turámbar túrun ambártanen"]],
+"g":["El que quiso mandar en su destino","Túrin se puso él mismo el nombre de Turambar. La frase la dice su hermana, Nienor, y juega con las dos palabras: el dueño del destino ha sido vencido por él. La h delante de t suena fuerte, como nuestra j.",[0]]},
+
+{"n":"Las palabras",
+"w":[
+["","quetta","palabra","kue tta","","kuétta"],
+["","tengwa","letra","te ngua","","téngua"],
+["","parma","libro","pa r ma","","párma"],
+["","lírë","canción","l ii re","","líire"],
+["","nyarna","cuento","ña r na","","ñárna"],
+["","essë","nombre","e sse","","ésse"]],
+"f":[
+["","mana","qué es","ma na","","mána"],
+["","coimas","el pan de la vida","k oi ma s","Es el lembas, el pan de los elfos.","kóimas"],
+["","Eldaron","de los elfos","e lda ro n","","éldaron"]],
+"p":[
+["   ","Mana i coimas Eldaron?","¿Qué es el pan de la vida de los elfos?",[],"mána i kóimas éldaron?"]],
+"g":["Tengwar","Tengwa es «letra», y el plural es tengwar, el nombre de esta escritura. Las inventó Fëanor, el mismo que hizo los Silmarils. En quenya las vocales no son letras: son signos que se ponen encima.",[0]]},
+
+{"n":"Comer y beber",
+"w":[
+["","massa","pan","ma ssa","","mássa"],
+["","apsa","comida","a p sa","","ápsa"],
+["","orva","manzana","o r va","","órva"],
+["","sulpa","sopa","su l pa","","súlpa"],
+["","limpë","vino","li mpe","","límpe"],
+["","miruvórë","hidromiel","mi ru v oo re","","miruvóore"]],
+"f":[
+["","yéni","los largos años","y ee ni","","yéeni"],
+["","ve","como","ve","","ve"],
+["","lintë","rápidos","li nte","","línte"],
+["","yuldar","tragos","yu lda r","","yúldar"],
+["","avánier","han pasado","a v aa ni e r","","aváanier"]],
+"p":[
+["    ","Yéni ve lintë yuldar avánier","Los largos años han pasado como tragos rápidos",[],"yéeni ve línte yúldar aváanier"]],
+"g":["Años de elfo","Un yén son ciento cuarenta y cuatro años de los nuestros. Para Galadriel, que ha vivido miles, han pasado como sorbos de hidromiel. Algunas palabras de esta lección, como sulpa y orva, son de las primeras listas de Tolkien.",[0]]},
+
+{"n":"Los tesoros",
+"w":[
+["","telpë","plata","te l pe","","télpe"],
+["","malta","oro","ma l ta","","málta"],
+["","mírë","joya","m ii re","","míire"],
+["","anga","hierro","a nga","","ánga"],
+["","urus","cobre","u ru s","","úrus"],
+["","tinco","metal","ti nko","","tínko"]],
+"f":[
+["","yé","mira","y ee","","yee"],
+["","utúvienyes","lo he encontrado","u t uu vi e ñe s","","utuuviéñes"]],
+"p":[
+[" ","Yé! utúvienyes!","¡Mira! ¡Lo he encontrado!",[],"yee! utuuviéñes!"]],
+"g":["El árbol blanco","Lo exclama Aragorn al hallar en la nieve un brote del Árbol Blanco. Otra palabra que lo dice todo: utúvie, «ha encontrado», -nye, «yo», y -s, «lo».",[0]]},
+
+{"n":"La casa",
+"w":[
+["","coa","casa","ko a","","kóa"],
+["","ando","puerta","a ndo","","ándo"],
+["","tië","camino","ti e","","tíe"],
+["","osto","ciudad","o s to","","ósto"],
+["","mindon","torre","mi ndo n","","míndon"],
+["","yanta","puente","ya nta","","yánta"]],
+"f":[
+["","sinomë","en este lugar","si no me","","sínome"],
+["","maruvan","viviré","ma ru va n","","máruvan"]],
+"p":[
+[" ","Sinomë maruvan","En este lugar viviré",[],"sínome máruvan"]],
+"g":["Más nombres de letras","Ando y yanta también son letras. Sinomë maruvan sigue a la frase de Elendil sobre el mar: ha llegado, y aquí se queda, él y los que vengan detrás.",[0]]},
+
+{"n":"Hasta la vista",
+"w":[
+["","cuilë","vida","k ui le","","kúile"],
+["","melmë","amor","me l me","","mélme"],
+["","estel","esperanza","e s te l","","éstel"],
+["","alassë","alegría","a la sse","","alásse"],
+["","sérë","paz","s ee re","","séere"],
+["","metta","fin","me tta","","métta"]],
+"f":[
+["","nai","ojalá","n ai","","nai"],
+["","hiruvalyë","encuentres","jhi ru va lye","","jiruválye"],
+["","Valimar","Valimar","va li ma r","La ciudad de los Valar.","válimar"],
+["","áva","no (para prohibir)","aa va","","áava"],
+["","carë","lo hagas","ka re","","káre"]],
+"p":[
+["  ","Nai hiruvalyë Valimar!","¡Ojalá encuentres Valimar!",[],"nai jiruválye válimar!"],
+[" ","Áva carë!","¡No lo hagas!",[],"áava káre!"]],
+"g":["Adiós en quenya","Namárië quiere decir literalmente «que esté bien». El quenya es la lengua élfica con más textos de Tolkien, pero tampoco da para hablar de todo. Lo que se lee en internet, muchas veces, lo han compuesto sus lectores.",[0,1]]}]}

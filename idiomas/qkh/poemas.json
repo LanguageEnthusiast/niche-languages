@@ -1,0 +1,212 @@
+{
+"titulo": "Textos",
+"texto": "Los textos en khuzdul son estos dos. El tercero es una lista de nombres. Toca una línea para ver qué dice.",
+"poemas": [
+{
+"a": "J. R. R. Tolkien",
+"n": "La losa de Balin",
+"d": "El Señor de los Anillos, 1954",
+"c": "La inscripción de la tumba, en la cámara de Mazarbul. Debajo ponía lo mismo en la lengua común.",
+"v": [
+[
+" ",
+"Balin Fundinul",
+"Balin, hijo de Fundin,",
+[
+[
+"",
+"Balin",
+"Balin"
+],
+[
+"",
+"Fundinul",
+"hijo de Fundin"
+]
+]
+],
+[
+" ",
+"uzbad Khazaddûmu",
+"señor de Khazad-dûm",
+[
+[
+"",
+"uzbad",
+"señor"
+],
+[
+"",
+"Khazaddûmu",
+"de Khazad-dûm"
+]
+]
+]
+],
+"q": [
+[
+"¿De quién es la tumba?",
+"De Balin",
+"De Durin",
+"De Gimli"
+],
+[
+"¿De qué lugar era señor?",
+"De Khazad-dûm",
+"De Gabilgathol",
+"De Mordor"
+]
+]
+},
+{
+"a": "J. R. R. Tolkien",
+"n": "El grito de Gimli",
+"d": "El Señor de los Anillos, 1954",
+"c": "El grito de guerra de los enanos. Lo decían ya en los tiempos antiguos.",
+"v": [
+[
+" !",
+"Baruk Khazâd!",
+"¡Hachas de los enanos!",
+[
+[
+"",
+"Baruk",
+"hachas de"
+],
+[
+"",
+"Khazâd",
+"los enanos"
+]
+]
+],
+[
+" !",
+"Khazâd ai-mênu!",
+"¡Los enanos, sobre vosotros!",
+[
+[
+"",
+"Khazâd",
+"los enanos"
+],
+[
+"",
+"ai-mênu",
+"sobre vosotros"
+]
+]
+]
+],
+"q": [
+[
+"¿Qué armas nombra?",
+"Hachas",
+"Espadas",
+"Arcos"
+],
+[
+"¿A quién se lo gritan?",
+"A los enemigos",
+"A los amigos",
+"A los caballos"
+]
+]
+},
+{
+"a": "Nombres de Moria",
+"n": "Lo que ve Gimli",
+"d": "El Señor de los Anillos, 1954",
+"c": "No es un texto de Tolkien, sino una lista de nombres suyos puesta en orden para este curso. Intenta traducirlos antes de tocar.",
+"v": [
+[
+"",
+"Barazinbar",
+"Cuerno rojo",
+[
+[
+"",
+"Barazinbar",
+"baraz, rojo, e inbar, cuerno"
+]
+]
+],
+[
+"",
+"Zirak-zigil",
+"Pico de plata",
+[
+[
+"",
+"Zirak-zigil",
+"zirak, pico, y zigil, plateado"
+]
+]
+],
+[
+"",
+"Bundushathûr",
+"Cabeza en las nubes",
+[
+[
+"",
+"Bundushathûr",
+"bund, cabeza, u, en, y shathûr, nubes"
+]
+]
+],
+[
+"",
+"Kheled-zâram",
+"Lago de cristal",
+[
+[
+"",
+"Kheled-zâram",
+"kheled, cristal, y zâram, lago"
+]
+]
+],
+[
+"",
+"Kibil-nâla",
+"Cauce de plata",
+[
+[
+"",
+"Kibil-nâla",
+"kibil, plata, y nâla, cauce"
+]
+]
+],
+[
+"",
+"Khazad-dûm",
+"Mansión de los enanos",
+[
+[
+"",
+"Khazad-dûm",
+"khazâd, enanos, y dûm, salas excavadas"
+]
+]
+]
+],
+"q": [
+[
+"¿De qué color es el primer cuerno?",
+"Rojo",
+"Negro",
+"Azul"
+],
+[
+"¿Qué hay en el lago?",
+"Cristal",
+"Oro",
+"Sombra"
+]
+]
+}
+]
+}

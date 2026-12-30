@@ -1,0 +1,82 @@
+{"niveles":[
+["A0","Todo lo que se sabe","El Anillo Único, los siervos de Sauron, sus torres y sus pueblos, y un insulto de orco.",[0,1,2,3,4,5]]],
+"lecciones":[
+{"n":"El Anillo",
+"w":[
+["","nazg","anillo","n az g","","nazg"],
+["","ash","un/uno","ash","","ash"],
+["","agh","y","agh","","agh"],
+["","burzum","oscuridad","b ur z um","","burzum"],
+["","búrz","oscuro","b uur z","","búurz"],
+["","ishi","en","ish i","Va detrás de la palabra, no delante.","ishi"]],
+"f":[
+["","durbatulûk","para gobernarlos a todos","d ur b at ul uuk","","durbatulúuk"],
+["","gimbatul","para encontrarlos","g imb at ul","","guimbatul"]],
+"p":[
+["  ","Ash nazg durbatulûk","Un anillo para gobernarlos a todos",[],"ash nazg durbatulúuk"],
+["  ","Ash nazg gimbatul","Un anillo para encontrarlos",[],"ash nazg guimbatul"]],
+"g":["La lengua de Sauron","En los libros de Tolkien, Sauron inventó la lengua negra para que la hablaran todos sus siervos. Le salió mal: casi ninguno la aprendió bien, y los orcos la mezclaban con lo que oían. Lo único que queda de la buena es lo que está escrito en el Anillo Único. Aquí está el principio.",[0,1]]},
+
+{"n":"La inscripción",
+"w":[
+["","durbat","gobernar","d ur b at","","durbat"],
+["","gimbat","encontrar","g imb at","","guimbat"],
+["","thrakat","traer","th r ak at","","thrakat"],
+["","krimpat","atar","k r imp at","","krimpat"],
+["","-ul","los (a ellos)/los/ellos","ul","Se pega al final del verbo.","-ul"],
+["","-ûk","a todos","uuk","Se pega detrás de -ul.","-úuk"]],
+"f":[
+["","thrakatulûk","para traerlos a todos","th r ak at ul uuk","","thrakatulúuk"],
+["","burzum-ishi","en la oscuridad","b ur z um ish i","","burzum-ishi"],
+["","krimpatul","para atarlos","k r imp at ul","","krimpatul"]],
+"p":[
+["  ","Ash nazg thrakatulûk","Un anillo para traerlos a todos",[],"ash nazg thrakatulúuk"],
+["  ","Agh burzum-ishi krimpatul","Y en la oscuridad para atarlos",[],"agh burzum-ishi krimpatul"]],
+"g":["Todo pegado","Es una lengua que pega piezas: durb-at-ul-ûk es «gobernar-para-los-a todos». Y burzum-ishi, «oscuridad-en». El turco y el húngaro hacen lo mismo. Con estas dos lecciones ya puedes leer el Anillo entero.",[0,1]]},
+
+{"n":"Los siervos",
+"w":[
+["","gûl","espectro","g uul","","gúul"],
+["","Nazgûl","espectro del Anillo","n az g uul","","nazgúul"],
+["","uruk","gran orco","ur uk","","uruk"],
+["","olog","trol de guerra","ol og","","olog"],
+["","snaga","esclavo","s n ag a","","snaga"],
+["","hai","pueblo","h a i","","jai"]],
+"g":["Nazg y gûl","Los nueve reyes que cayeron en poder de Sauron son los Nazgûl: nazg, «anillo», y gûl, «espectro». Los orcos grandes llamaban snaga, «esclavo», a los pequeños.",[]]},
+
+{"n":"Torres y pueblos",
+"w":[
+["","lug","torre","l ug","","lug"],
+["","Lugbúrz","torre oscura","l ug b uur z","El Barad-dûr del sindarin.","lugbúurz"],
+["","Uruk-hai","pueblo de los grandes orcos","ur uk h a i","","uruk-jai"],
+["","Olog-hai","pueblo de los troles","ol og h a i","","olog-jai"],
+["","Oghor-hai","pueblo de los hombres salvajes","ogh or h a i","","oghor-jai"],
+["","ghâsh","fuego","gh aa sh","","gháash"]],
+"g":["El adjetivo va detrás","Lug búrz es «torre oscura», con el adjetivo detrás, como en español. Ghâsh se lo oyen los de la Compañía a los orcos en Moria: anuncia que viene algo con fuego.",[]]},
+
+{"n":"El insulto del orco",
+"w":[
+["","bagronk","pozo negro","b ag r onk","","bagronk"],
+["","pushdug","estiércol","p ush d ug","","pushdug"],
+["","glob","necio","g l ob","","glob"],
+["","búbhosh","gran/grande","b uub h osh","","búubosh"],
+["","skai","bah","s k a i","","skai"],
+["","sha","puaj","sh a","","sha"]],
+"f":[
+["","Uglúk","Uglúk","ug l uuk","El jefe de los orcos de Isengard.","uglúuk"],
+["","u","al","u","","u"],
+["","Saruman-glob","necio de Saruman","s ar um an g l ob","","saruman-glob"]],
+"p":[
+["  ","Uglúk u bagronk!","¡Uglúk al pozo negro!",[],"uglúuk u bagronk!"],
+["    ","Sha! pushdug Saruman-glob búbhosh, skai!","¡Puaj! ¡El estiércol, el gran necio de Saruman, bah!",[],"sha! pushdug saruman-glob búubosh, skai!"]],
+"g":["Orco contra orco","Un orco de Mordor maldice a los de Saruman. Es lengua negra estropeada, la que hablaban los soldados. Tolkien la tradujo de varias maneras a lo largo de los años: aquí va una de ellas.",[0,1]]},
+
+{"n":"Restos",
+"w":[
+["","sharkû","viejo","sh ar k uu","De ahí sale Zarquino, el apodo de Saruman en la Comarca.","sharkúu"],
+["","tark","hombre de Gondor","t ar k","","tark"],
+["","bag","aguas sucias","b ag","Es una suposición, sacada de bagronk.","bag"],
+["","ronk","pozo","r onk","Es una suposición, sacada de bagronk.","ronk"],
+["","push","boñiga","p ush","Es una suposición, sacada de pushdug.","push"],
+["","dug","porquería","d ug","Es una suposición, sacada de pushdug.","dug"]],
+"g":["Hasta aquí llega todo","Con esto has visto casi todas las palabras de la lengua negra que dejó Tolkien. A él le parecía tan fea que, cuando un lector le mandó una copa grabada con la inscripción del Anillo, solo la usó de cenicero. Lo demás que circula, como la lengua negra de las películas, lo han inventado otros.",[]]}]}

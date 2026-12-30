@@ -1,0 +1,20 @@
+{
+"portada": {
+"svg": "portada.svg"
+},
+"tema": "tema.css",
+"sobrantes": {
+"evitar": [
+"",
+"",
+"",
+"",
+"",
+""
+]
+},
+"escritura": {
+"combinan": "",
+"puntuacion": ""
+}
+}

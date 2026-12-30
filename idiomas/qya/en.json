@@ -1,0 +1,498 @@
+{"niveles":[
+["The light of the west","Greet people, the family, the sky, the land, the sea, colours, animals, the body and counting."],
+["The songs of Valinor","The names of the west, the seasons, kings and rings, war, treasures and the sentences from the books."]],
+
+"lecciones":[
+{"n":"A star shines",
+"w":[
+["star","EH-len","","eh leh n"],
+["hour","LOO-meh","","l oo meh"],
+["shines","SEE-lah","","s ee lah"],
+["hail","EYE-yah","","eye yah"],
+["friend","MEL-doh","","meh ldoh"],
+["farewell","nah-MAH-ryeh","","nah m ah ree eh"]],
+"f":[
+["on the hour","LOO-men","","l oo meh n"],
+["of our meeting","oh-men-TYEL-voh","","oh meh ntee eh l voh"],
+["Eärendil","eh-ah-REN-deel","The sailor who wears a star on his forehead.","eh ah reh ndee l"],
+["of the stars","eh-LEH-nyon","","eh leh nee oh n"],
+["the brightest","ahn-KAH-lee-mah","","ah nkah lee mah"]],
+"p":[
+["A star shines on the hour of our meeting!","EH-len SEE-lah LOO-men oh-men-TYEL-voh!"],
+["Hail, Eärendil, the brightest of the stars!","EYE-yah eh-ah-REN-deel eh-LEH-nyon ahn-KAH-lee-mah!"]],
+"g":["The language of the wise","Quenya is the ancient language of the Elves, that of songs, laws and magic. In Tolkien's books hardly anyone speaks it every day any more, like Latin in the Middle Ages. Tolkien made it with Finnish in mind, which he found beautiful, and some Latin and Greek. With the first sentence Frodo greets some Elves, and they are amazed."]},
+
+{"n":"Who?",
+"w":[
+["I","EE-nyeh","","ee nyeh"],
+["elf","EL-dah","","eh ldah"],
+["human","AH-tahn","","ah tah n"],
+["dwarf","NOW-koh","","n ow koh"],
+["person","kwayn","","koo ay n"],
+["warrior","OKH-tahr","","oh h tah r"]],
+"f":[
+["now","see","","s ee"],
+["who","mahn","","mah n"],
+["the/those who","ee","","ee"],
+["cup","YOOL-mah","","yoo l mah"],
+["for me","neen","","nee n"],
+["will refill","en-KWAHN-too-vah","","eh nkwah ntoo vah"]],
+"p":[
+["Who will refill the cup for me now?","see mahn ee YOOL-mah neen en-KWAHN-too-vah?"]],
+"g":["Words that end well","In Quenya almost every word ends in a vowel, or in n, r, s, t or l. There are no groups of consonants at the beginning. That is why it sounds soft and sung. The sentence is from “Namárië”, the song with which Galadriel says goodbye to Frodo."]},
+
+{"n":"The family",
+"w":[
+["father","AH-tahr","","ah tah r"],
+["mother","AH-meel","","ah mee l"],
+["son","YON-doh","","yoh ndoh"],
+["daughter","YEL-deh","","yeh ldeh"],
+["child","HEE-nah","","hh ee nah"],
+["sister","SEH-ler","","seh leh r"]],
+"f":[
+["oh/and","ah","","ah"],
+["my son","YOH-nyah","","yoh nyah"],
+["love you","tyeh-MAY-lah","","tyeh m ay lah"]],
+"p":[
+["Oh, my son, I love you","ah YOH-nyah EE-nyeh tyeh-MAY-lah"]],
+"g":["Mine, at the end","To say “my” you add -nya: atar is “father”, and atarinya, “my father”. Yondo, “son”, gets shorter and gives yonya. The sentence is said by a father to his son in a novel that Tolkien left unfinished."]},
+
+{"n":"The sky",
+"w":[
+["heaven/sky","MEH-nel","","meh neh l"],
+["sun","AH-nahr","","ah nah r"],
+["moon","EE-seel","","ee see l"],
+["light","KAH-lah","","kah lah"],
+["night","LOH-meh","","l oh meh"],
+["cloud","FAH-nyah","","fah nyah"]],
+"f":[
+["will shine","KAH-loo-vah","","kah loo vah"],
+["on your path","tyeh-LYAH-nah","","tee eh lyah nah"],
+["passes","OW-tah","","ow tah"]],
+"p":[
+["The sun will shine on your path!","AH-nahr KAH-loo-vah tyeh-LYAH-nah!"],
+["The night passes!","OW-tah ee LOH-meh!"]],
+"g":["Where to, with an ending","In Quenya you don't need many prepositions: you change the end. Tië is “path”, tielya, “your path”, and tielyanna, “towards your path” or “on your path”. Finnish works the same way."]},
+
+{"n":"The day",
+"w":[
+["day","OW-reh","","ow reh"],
+["dawn","AH-rah","","ah rah"],
+["morning","AH-reen","","ah ree n"],
+["twilight","oon-DOH-meh","","oo nd oh meh"],
+["sunset","ahn-DOO-neh","","ah nd oo neh"],
+["year","LOH-ah","","loh ah"]],
+"f":[
+["will come again","en-TOO-loo-vah","","eh ntoo loo vah"],
+["has come","oo-TOO-lyen","","oo t oo lee eh n"]],
+"p":[
+["The day will come again!","OW-reh en-TOO-loo-vah!"],
+["The day has come!","oo-TOO-lyen OW-reh!"]],
+"g":["Two cries from one battle","The second is Fingon's, when the battle begins and he thinks he will win. The first is repeated by Húrin at the end, when all is lost, again and again, until he is captured."]},
+
+{"n":"The land",
+"w":[
+["country","NOH-reh","","n oh reh"],
+["world","AHM-bahr","","ah mbah r"],
+["mountain","OH-ron","","oh roh n"],
+["hill","AHM-boh","","ah mboh"],
+["realm","AHR-dah","","ah rdah"],
+["stone","ON-doh","","oh ndoh"]],
+"f":[
+["until","ten","","teh n"],
+["the end of the world","AHM-bahr-MET-tah","","ah mbah r meh ttah"]],
+"p":[
+["Until the end of the world!","ten AHM-bahr-MET-tah!"]],
+"g":["First cousins","Quenya and Sindarin come from the same language, like Spanish and French. Ondo is Sindarin gond, and oron, its orod. Sindarin wore the endings away, and Quenya kept them."]},
+
+{"n":"Water",
+"w":[
+["water","nayn","","n ay n"],
+["sea","EH-ahr","","eh ah r"],
+["river","SEE-reh","","s ee reh"],
+["ship","KEE-ryah","","kee ryah"],
+["wave","FAHL-mah","","fah l mah"],
+["harbour/haven","LON-deh","","loh ndeh"]],
+"f":[
+["out of","et","","eh t"],
+["the great sea","eh-ah-REL-loh","","eh ah reh lyoh"],
+["to Middle-earth","en-doh-REH-nah","","eh ndoh reh nah"],
+["I have come","oo-TOO-lyen","","oo t oo lee eh n"]],
+"p":[
+["Out of the great sea to Middle-earth I have come","et eh-ah-REL-loh en-doh-REH-nah oo-TOO-lyen"]],
+"g":["The king's words","Elendil said it when he landed, after his island had sunk. Thousands of years later Aragorn repeats it when he is crowned. The lesson before had the end of the same sentence."]},
+
+{"n":"Trees and flowers",
+"w":[
+["tree","AHL-dah","","ah ldah"],
+["leaf","LAH-sseh","","lah sseh"],
+["flower","LOH-teh","","l oh teh"],
+["forest","TOW-reh","","t ow reh"],
+["oak","NOR-noh","","noh r noh"],
+["fruit","YAH-veh","","y ah veh"]],
+"f":[
+["ah","eye","","eye"],
+["golden","LOW-ryeh","","l ow ree eh"],
+["fall","LAHN-tahr","","lah ntah r"],
+["leaves","LAH-ssee","","lah ssee"],
+["in the wind","SOO-ree-nen","","s oo ree neh n"]],
+"p":[
+["Ah! golden fall the leaves in the wind","eye! LOW-ryeh LAHN-tahr LAH-ssee SOO-ree-nen"]],
+"g":["One or many","Plurals are made in two ways. With -r if the word ends in -a, -i, -o or -ië: alda, aldar. With -i if it ends in -ë: lassë, lassi. The sentence is the beginning of “Namárië”."]},
+
+{"n":"Colours",
+"w":[
+["red","KAHR-neh","","kah r neh"],
+["green","LY-kwah","","l eye kwah"],
+["blue","LOOY-neh","","l wee neh"],
+["white","NEEN-kweh","","nee nkweh"],
+["black","MOH-reh","","moh reh"],
+["yellow","MAH-lee-nah","","mah lee nah"]],
+"g":["Two trees of light","Before the sun and the moon, says the story, the world had the light of two trees, one silver and one golden. A fruit and a flower were left of them: the sun and the moon. Malina comes from the same root as malta, “gold”."]},
+
+{"n":"Animals",
+"w":[
+["horse","ROK-koh","","roh kkoh"],
+["wolf","RAH-kah","","r ah kah"],
+["dog","HOO-oh","","hhoo oh"],
+["eagle","SOH-ron","","soh roh n"],
+["bear","MOR-koh","","moh r koh"],
+["swan","AHL-kwah","","ah l kwah"]],
+"g":["A sound that changed","In soron the s used to sound like the th in “think”: in Sindarin it is still thoron. Learned Elves remembered it when they wrote, and used a different letter for that s. You will see it in the alphabet under the name of súlë."]},
+
+{"n":"More animals",
+"w":[
+["bird","AH-ee-weh","","eye weh"],
+["snake","LEHW-kah","","l ehw kah"],
+["dragon","LOH-keh","","l oh keh"],
+["spider","LYAHN-teh","","lee ah nteh"],
+["fish","LEEN-gweh","","lee ngweh"],
+["butterfly","WEE-lwah-reen","","wee l wah ree n"]],
+"g":["Wilwarin","“Butterfly” is also a constellation in the books. The w sounds as in English. At the beginning of a word it sometimes ended up as v."]},
+
+{"n":"The body",
+"w":[
+["hand","mah","","m ah"],
+["foot","tahl","","t ah l"],
+["eye","hen","","hheh n"],
+["language/tongue","LAHM-beh","","lah mbeh"],
+["voice","OH-mah","","oh mah"],
+["arm","RAHN-koh","","rah nkoh"]],
+"f":[
+["how","MAH-nen","","mah neh n"],
+["of the elves (all of them)","KWEN-dyon","","kweh ndee oh n"],
+["changed","AH-hyah-neh","","ah hyah neh"],
+["make","KAH-reer","","kah ree r"],
+["words","KWET-tahr","","kweh ttah r"],
+["with voices","oh-MY-nen","","oh m eye neh n"]],
+"p":[
+["How changed the language of the elves?","MAH-nen LAHM-beh KWEN-dyon AH-hyah-neh?"],
+["Those who make words with voices","ee KAH-reer KWET-tahr oh-MY-nen"]],
+"g":["Those who speak","Quendi, the oldest name of the Elves, means “those who speak with voices”, because when they awoke they knew nobody else who spoke. The second sentence is Tolkien's explanation. Sometimes he wrote k and sometimes c: they sound the same."]},
+
+{"n":"From one to six",
+"w":[
+["one","MEE-neh","","mee neh"],
+["two","AHT-tah","","ah ttah"],
+["three","NEL-deh","","neh ldeh"],
+["four","KAHN-tah","","kah ntah"],
+["five","LEM-peh","","leh mpeh"],
+["six","EN-kweh","","eh nkweh"]],
+"g":["Counting by dozens","The Elves counted in sixes and in twelves. That is why their two-figure numbers don't look like ours when they write them."]},
+
+{"n":"From seven to twelve",
+"w":[
+["seven","OH-tsoh","","oh t soh"],
+["eight","TOL-toh","","toh l toh"],
+["nine","NER-teh","","neh r teh"],
+["ten","KWEH-ahn","","kweh ah n"],
+["eleven","MEEN-kweh","","mee nkweh"],
+["twelve","YOON-kweh","","yoo nkweh"]],
+"g":["Tolkien hesitates","For “ten” he first wrote cainen, and years later changed it to quëan. This happens a lot with Tolkien's languages: there are several versions, and here you have the last one known."]},
+
+{"n":"Names of the west",
+"w":[
+["land of the Valar","VAH-lee-nor","","vah lee noh r"],
+["land of the west","NOO-meh-nor","","n oo meh noh r"],
+["home of the elves","EL-dah-mahr","","eh ldah mah r"],
+["haven of the swans","ahl-kwah-LON-deh","","ah l kwah loh ndeh"],
+["queen of the stars","eh-len-TAH-ree","","eh leh nt ah ree"],
+["elf stone","eh-LEH-ssahr","Aragorn's name as king.","eh leh ssah r"]],
+"f":[
+["Valar","VAH-lahr","The powers who look after the world, a little like gods.","vah lah r"],
+["will rule","VAH-loo-vahr","","vah loo vah r"]],
+"p":[
+["The Valar will rule","VAH-lahr VAH-loo-vahr"]],
+"g":["On the other side of the sea","Almost all the names in Quenya are of places in the west, where the Elves who spoke it lived. Alqualondë joins alqua, “swan”, and londë, “haven”: their ships were shaped like swans."]},
+
+{"n":"The seasons",
+"w":[
+["spring","TOOY-leh","","t wee leh"],
+["summer","LY-reh","","l eye reh"],
+["autumn","YAH-vyeh","","y ah vee eh"],
+["winter","HREE-veh","","hh r ee veh"],
+["snow","LOH-sseh","","loh sseh"],
+["wind","SOO-reh","","s oo reh"]],
+"g":["Yávië, fruit time","Yávië, “autumn”, comes from yávë, “fruit”: it is harvest time. Lossë also means “white as snow”."]},
+
+{"n":"The points of the compass",
+"w":[
+["north","FOR-men","","foh r meh n"],
+["south","HYAHR-men","","hhyah r meh n"],
+["east","ROH-men","","r oh meh n"],
+["west","NOO-men","","n oo meh n"],
+["air","VEE-lyah","","vee lyah"],
+["breeze","HWES-tah","","hweh s tah"]],
+"g":["Words that are letters","All six are also names of Elvish letters. Each letter is called by a word that has its sound, as in “b for boat”. That of formen is f, and that of númen, n."]},
+
+{"n":"What it is like",
+"w":[
+["beautiful","VAH-nyah","","vah nyah"],
+["small","TEET-tah","","tee ttah"],
+["ancient","YAH-rah","","y ah rah"],
+["new","VEE-nyah","","vee nyah"],
+["swift","LEEN-tah","","lee ntah"],
+["tall","hahl-lah","","hhah lyah"]],
+"f":[
+["Arwen","AH-rwen","","ah r weh n"],
+["fair and beloved","vah-nee-MEL-dah","","vah nee meh ldah"],
+["beautiful ones","VAH-nee-mahr","","vah nee mah r"],
+["of beautiful children","vah-nee-MAH-lyon","","vah nee m ah lee oh n"],
+["parents","NOS-tah-ree","","noh s tah ree"]],
+"p":[
+["Arwen, fair and beloved, farewell!","AH-rwen vah-nee-MEL-dah, nah-MAH-ryeh!"],
+["Oh, beautiful ones, parents of beautiful children!","ah VAH-nee-mahr, vah-nee-MAH-lyon NOS-tah-ree!"]],
+"g":["Treebeard and Aragorn","The first is said by Aragorn to the woman he loves. The second by Treebeard, the shepherd of trees, when he greets Galadriel and Celeborn. The first edition of the book had vanimalda, and Tolkien corrected it."]},
+
+{"n":"Kings and rings",
+"w":[
+["king","AH-rahn","","ah rah n"],
+["queen","TAH-ree","","t ah ree"],
+["lord","HEH-roo","","hheh roo"],
+["lady","HEH-ree","","hheh ree"],
+["ring","KOR-mah","","koh r mah"],
+["crown","REE-eh","","r ee eh"]],
+"f":[
+["bless","LY-tah","","l eye tah"],
+["them","teh","","teh"],
+["for a long time","AHN-dah-veh","","ah ndah veh"],
+["we will bless them","ly-too-VAHL-met","","l eye too vah l meh t"]],
+"p":[
+["Oh, bless them, bless them!","ah LY-tah teh, LY-tah teh!"],
+["For a long time we will bless them!","AHN-dah-veh ly-too-VAHL-met!"]],
+"g":["A word that is a sentence","Laituvalmet joins four things: laita, “bless”, -uva, which puts it in the future, -lme, “we”, and -t, “them”. It is what people shout to Frodo and Sam when it is all over."]},
+
+{"n":"War",
+"w":[
+["sword","MAH-keel","","mah kee l"],
+["spear","EKH-teh","","eh h teh"],
+["war","OKH-tah","","oh h tah"],
+["flame","nahr","","n ah r"],
+["death","NOO-roo","","noo roo"],
+["victory","ah-PY-reh","","ah p eye reh"]],
+"f":[
+["Túrin","TOO-reen","","t oo ree n"],
+["master of fate","too-RAHM-bahr","","too rah mbah r"],
+["mastered","TOO-roon","","too roo n"],
+["by fate","ahm-BAHR-tah-nen","","ah mbah r tah neh n"]],
+"p":[
+["Oh, Túrin, master of fate, mastered by fate","ah TOO-reen too-RAHM-bahr TOO-roon ahm-BAHR-tah-nen"]],
+"g":["The man who wanted to rule his fate","Túrin gave himself the name Turambar. The sentence is said by his sister, Nienor, and it plays with the two words: the master of fate has been mastered by it. The h before t is strong, like the ch in “loch”."]},
+
+{"n":"Words",
+"w":[
+["word","KWET-tah","","kweh ttah"],
+["letter","TEN-gwah","","teh ngwah"],
+["book","PAHR-mah","","pah r mah"],
+["song","LEE-reh","","l ee reh"],
+["tale","NYAHR-nah","","nyah r nah"],
+["name","EH-sseh","","eh sseh"]],
+"f":[
+["what is","MAH-nah","","mah nah"],
+["the bread of life","KOY-mahs","It is lembas, the bread of the Elves.","k oy mah s"],
+["of the elves","EL-dah-ron","","eh ldah roh n"]],
+"p":[
+["What is the bread of life of the elves?","MAH-nah ee KOY-mahs EL-dah-ron?"]],
+"g":["Tengwar","Tengwa is “letter”, and the plural is tengwar, the name of this script. It was invented by Fëanor, the same one who made the Silmarils. In Quenya the vowels are not letters: they are signs placed above."]},
+
+{"n":"Eating and drinking",
+"w":[
+["bread","MAH-ssah","","mah ssah"],
+["food","AHP-sah","","ah p sah"],
+["apple","OR-vah","","oh r vah"],
+["soup","SOOL-pah","","soo l pah"],
+["wine","LEEM-peh","","lee mpeh"],
+["mead","mee-roo-VOH-reh","","mee roo v oh reh"]],
+"f":[
+["the long years","YAY-nee","","y ay nee"],
+["like","veh","","veh"],
+["swift (plural)/swift","LEEN-teh","","lee nteh"],
+["draughts","YOOL-dahr","","yoo ldah r"],
+["have passed","ah-VAH-nyer","","ah v ah nee eh r"]],
+"p":[
+["The long years have passed like swift draughts","YAY-nee veh LEEN-teh YOOL-dahr ah-VAH-nyer"]],
+"g":["Elf years","One yén is a hundred and forty-four of our years. For Galadriel, who has lived thousands, they have gone by like sips of mead. Some words in this lesson, such as sulpa and orva, are from Tolkien's first lists."]},
+
+{"n":"Treasures",
+"w":[
+["silver","TEL-peh","","teh l peh"],
+["gold","MAHL-tah","","mah l tah"],
+["jewel","MEE-reh","","m ee reh"],
+["iron","AHN-gah","","ah ngah"],
+["copper","OO-roos","","oo roo s"],
+["metal","TEEN-koh","","tee nkoh"]],
+"f":[
+["look","yay","","y ay"],
+["I have found it","oo-too-VYEH-nyes","","oo t oo vee eh nyeh s"]],
+"p":[
+["Look! I have found it!","yay! oo-too-VYEH-nyes!"]],
+"g":["The white tree","Aragorn cries it when he finds a shoot of the White Tree in the snow. Another word that says it all: utúvie, “has found”, -nye, “I”, and -s, “it”."]},
+
+{"n":"The house",
+"w":[
+["house","KOH-ah","","koh ah"],
+["gate","AHN-doh","","ah ndoh"],
+["path","TEE-eh","","tee eh"],
+["city","OS-toh","","oh s toh"],
+["tower","MEEN-don","","mee ndoh n"],
+["bridge","YAHN-tah","","yah ntah"]],
+"f":[
+["in this place","SEE-noh-meh","","see noh meh"],
+["I will live","MAH-roo-vahn","","mah roo vah n"]],
+"p":[
+["In this place I will live","SEE-noh-meh MAH-roo-vahn"]],
+"g":["More names of letters","Ando and yanta are letters too. Sinomë maruvan follows Elendil's sentence about the sea: he has arrived, and here he stays, he and those who come after him."]},
+
+{"n":"See you",
+"w":[
+["life","KOOY-leh","","k wee leh"],
+["love","MEL-meh","","meh l meh"],
+["hope","ES-tel","","eh s teh l"],
+["joy","ah-LAH-sseh","","ah lah sseh"],
+["peace","SAY-reh","","s ay reh"],
+["end","MET-tah","","meh ttah"]],
+"f":[
+["may","ny","","n eye"],
+["you find","hee-roo-VAH-lyeh","","hhee roo vah lyeh"],
+["Valimar","VAH-lee-mahr","The city of the Valar.","vah lee mah r"],
+["don't","AH-vah","","ah vah"],
+["do it","KAH-reh","","kah reh"]],
+"p":[
+["May you find Valimar!","ny hee-roo-VAH-lyeh VAH-lee-mahr!"],
+["Don't do it!","AH-vah KAH-reh!"]],
+"g":["Goodbye in Quenya","Namárië literally means “may it be well”. Quenya is the Elvish language with the most texts by Tolkien, but even so it isn't enough to talk about everything. What you read on the internet was often put together by his readers."]}],
+
+"poemas":{"titulo":"Texts","texto":"Three very short texts, taken from the books. The long poems, such as “Namárië”, are not given whole because they are still under copyright. Tap a line to see what it says.",
+"poemas":[
+{"d":"The Silmarillion, 1977",
+"c":"Three cries from the same battle: that of the beginning, the army's answer and that of the end.",
+"v":[
+["The day has come!","",[["has come",""],["day",""]]],
+["The night passes!","",[["passes",""],["the",""],["night",""]]],
+["The day will come again!","",[["day",""],["will come again",""]]]],
+"q":[
+["What passes, according to the army?","The night","The king","The winter"],
+["What does the last cry promise?","That the day will come again","That there will be peace","That a ship will arrive"]]},
+
+{"d":"The Lord of the Rings, 1955",
+"c":"What Elendil said when he arrived in Middle-earth. The last line is the end of his sentence.",
+"v":[
+["Out of the great sea to Middle-earth I have come.","",[["out of",""],["the great sea",""],["to Middle-earth",""],["I have come",""]]],
+["In this place I will live","",[["in this place",""],["I will live",""]]],
+["until the end of the world!","",[["until",""],["the end of the world",""]]]],
+"q":[
+["Where does Elendil come from?","The sea","The mountains","The desert"],
+["How long will he stay?","Until the end of the world","Until the winter","One year"]]},
+
+{"a":"Names of the west",
+"n":"A journey to Valinor",
+"d":"Several books",
+"c":"This is not a text by Tolkien but a list of his names put in order for this course. Try to translate them before you tap.",
+"v":[
+["Land of the west","",[["númen, west, and nórë, country",""]]],
+["Haven of the swans","",[["alqua, swan, and londë, haven",""]]],
+["Home of the elves","",[["elda, elf, and mar, home",""]]],
+["Land of the Valar","",[["Valar, the powers, and nórë, country",""]]],
+["Queen of the stars","",[["elen, star, and tári, queen",""]]]],
+"q":[
+["Which animal is in the name of the haven?","The swan","The horse","The eagle"],
+["Who is Elentári?","The queen of the stars","The moon","The king's daughter"]]}]},
+
+"alfabeto":{"texto":"The Elvish letters are called tengwar, and this is their oldest form, the one Fëanor devised for Quenya. The vowels are not letters: they are signs placed above the consonant before them. If there is no consonant, they go on a little stick. That is why the same letters have other values here than in Sindarin. The names are Quenya words that contain that sound. Tap one to see its name and an example.",
+"letras":[
+["","t","Metal."],
+["","p","Book. Like tinco, with the curve closed."],
+["","k","Lamp. The curve, on the left."],
+["","kw","Feather. Like calma, with the curve closed."],
+["","nd","Gate. It is tinco with two curves."],
+["","mb","Doom. It is parma with two curves."],
+["","ng","Iron. It is calma with two curves."],
+["","ngw","Spider's web. It is quesse with two curves."],
+["","s","Spirit. It is an s that used to sound like the th in “think”."],
+["","f","North."],
+["","kh","Treasure. The h in the middle of a word, strong."],
+["","hw","Breeze. A breathed w."],
+["","nt","Mouth. The stem going up and two curves."],
+["","mp","Hook."],
+["","nk","Jaw."],
+["","nkw","Hollow."],
+["","n","West. Two curves without a stem."],
+["","m","Gold. Like númen, closed."],
+["","r","Heart. The r before a consonant or at the end."],
+["","v","Power."],
+["","yah","Gift. With two dots below it is y. Here, with the a on top."],
+["","v, w","Air. It used to sound like w."],
+["","r","East. The r before a vowel."],
+["","rd","Realm."],
+["","l","Tongue."],
+["","ld","Tree."],
+["","s","Starlight. When it has no vowel on top."],
+["","s","Silmë upside down, to leave room for the vowel."],
+["","ss","Name. It is the double s, also upside down."],
+["","h","South. The h at the beginning, as in “house”."],
+["","ah","Three dots. The short stick makes no sound: it holds the vowel."],
+["","eh","A slanting stroke."],
+["","ee","A dot."],
+["","o","A hook open to the left."],
+["","oo","The hook the other way round from o."],
+["long a","ah (long)","The long stick carries the long vowels."],
+["","igh","The letter yanta acts as i in diphthongs."],
+["","ow","The letter úrë acts as u in diphthongs."],
+["","tt","The line below doubles the consonant."],
+["","nyah","The two dots below add a y."]],
+"grupos":[
+"The four series: with the teeth, with the lips and two with the back of the mouth. Almost all the others come from them.",
+"If the curve is double, Quenya puts a nasal in front: t gives nd, p gives mb, k gives ng.",
+"With the stem going up, the air rubs as it passes.",
+"Stem up and two curves: a nasal again, but without voice: nt, mp, nk.",
+"Without a stem. Númen and malta are very common, and órë writes the r at the end.",
+"These do not follow the system: you have to learn them by heart. The s changes its position depending on whether it has a vowel on top.",
+"The vowels. They are read after the letter that carries them. The three dots of a were often written quickly, like a little hat.",
+"And the last ornaments."],
+"ejemplos":[],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Invented languages",
+"Tolkien's Elvish languages",
+"Quenya"
+],
+"hablantes": "Nobody as a mother tongue",
+"detalle": "There are enthusiasts who study it and write in it, filling in what is missing.",
+"historia": [
+"J. R. R. Tolkien began Quenya around 1915, inspired by Finnish.",
+"He kept remaking it for almost sixty years. In “The Lord of the Rings” it is the solemn language of the Elves.",
+"Since his death, in 1973, thousands of words from his notes have been published."
+],
+"fuentes": [
+[
+"Ardalambion, de Helge Fauskanger",
+"https://ardalambion.net/quenya.htm"
+]
+]
+},
+
+"arte":"A bay in full sun: a white city with slender towers on a cliff, an arch of rock over the sea, and white ships shaped like swans with golden sails",
+
+"creditos":"# Sources of the Quenya course\n\nA fan-made course, unofficial and with no connection to the heirs of J. R. R. Tolkien or his publishers. Quenya was invented by Tolkien (1892-1973), and his works are still under copyright. Here there are only single words, names and very short quotations, each with its origin.\n\nSentences: none is made up. They are short quotations from the books, copied from the [Ardalambion corpus](https://ardalambion.net/corpus.htm), by Helge Fauskanger. Some are a piece of a longer sentence. The translations are the course's own, made word by word.\n\nWords: checked one by one against the [Ardalambion Quenya dictionary](https://ardalambion.net/quen-eng.htm). Tolkien changed his mind many times: a few, such as sulpa, orva or urus, come from old or very late lists.\n\nPronunciation: worked out by a program of the course with the rules Tolkien gave, and approximate. kh is the ch in “loch”, and capitals mark the strong syllable.\n\nWriting: tengwar in the classical mode, with the vowels on top. A program of the course converts them with the rules of appendix E of “The Lord of the Rings”, checked against the sample text of the font's author. There may be mistakes.\n\nFont: [Alcarin Tengwar](https://github.com/Tosche/Alcarin-Tengwar), by Toshi Omagari, under the SIL OFL 1.1 licence.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Grammar and culture notes: our own. No specialist has reviewed them.\n\nFlag (`banderas/quenya.svg`), cover and border: our own drawings, invented for the app. They do not copy the heraldry of the books or the films.\n\n## A star shines\n- Elen síla lúmenn' omentielvo! — A star shines on the hour of our meeting! (“The Lord of the Rings”, book I, chapter 3, in [Ardalambion](https://ardalambion.net/corpus.htm))\n- Aiya Eärendil elenion ancalima! — Hail, Eärendil, the brightest of the stars! (“The Lord of the Rings”, book IV, chapter 9, in [Ardalambion](https://ardalambion.net/corpus.htm))\n\n## Who?\n- Sí man i yulma nin enquantuva? — Who will refill the cup for me now? (“The Lord of the Rings”, book II, chapter 8, “Namárië”, piece, in [Ardalambion](https://ardalambion.net/quenya.htm))\n\n## The family\n- A yonya inyë tye-méla — Oh, my son, I love you (“The Lost Road”, piece, in [Ardalambion](https://ardalambion.net/corpus.htm))\n\n## The sky\n- Anar kaluva tielyanna! — The sun will shine on your path! (“Unfinished Tales”, in [Ardalambion](https://ardalambion.net/corpus.htm))\n- Auta i lómë! — The night passes! (“The Silmarillion”, chapter 20, in [Ardalambion](https://ardalambion.net/corpus.htm))\n\n## The day\n- Aurë entuluva! — The day will come again! (“The Silmarillion”, chapter 20, in [Ardalambion](https://ardalambion.net/corpus.htm))\n- Utúlie'n aurë! — The day has come! (“The Silmarillion”, chapter 20, in [Ardalambion](https://ardalambion.net/corpus.htm))\n\n## The land\n- Tenn' Ambar-metta! — Until the end of the world! (“The Lord of the Rings”, book VI, chapter 5, piece, in [Ardalambion](https://ardalambion.net/corpus.htm))\n\n## Water\n- Et Eärello Endorenna utúlien — Out of the great sea to Middle-earth I have come (“The Lord of the Rings”, book VI, chapter 5, in [Ardalambion](https://ardalambion.net/corpus.htm))\n\n## Trees and flowers\n- Ai! laurië lantar lassi súrinen — Ah! golden fall the leaves in the wind (“The Lord of the Rings”, book II, chapter 8, “Namárië”, piece, in [Ardalambion](https://ardalambion.net/quenya.htm))\n\n## The body\n- Manen lambë Quendion ahyanë? — How changed the language of the elves? (“The Peoples of Middle-earth”, in [Ardalambion](https://ardalambion.net/corpus.htm))\n- I karir quettar ómainen — Those who make words with voices (“The War of the Jewels”, in [Ardalambion](https://ardalambion.net/corpus.htm))\n\n## Names of the west\n- Valar valuvar — The Valar will rule (“The War of the Jewels”, in [Ardalambion](https://ardalambion.net/corpus.htm))\n\n## What it is like\n- Arwen vanimelda, namárië! — Arwen, fair and beloved, farewell! (“The Lord of the Rings”, book II, chapter 6, in [Ardalambion](https://ardalambion.net/corpus.htm))\n- A vanimar, vanimálion nostari! — Oh, beautiful ones, parents of beautiful children! (“The Lord of the Rings”, book VI, chapter 6, in [Ardalambion](https://ardalambion.net/corpus.htm))\n\n## Kings and rings\n- A laita te, laita te! — Oh, bless them, bless them! (“The Lord of the Rings”, book VI, chapter 4, in [Ardalambion](https://ardalambion.net/corpus.htm))\n- Andavë laituvalmet! — For a long time we will bless them! (“The Lord of the Rings”, book VI, chapter 4, in [Ardalambion](https://ardalambion.net/corpus.htm))\n\n## War\n- A Túrin Turambar turun ambartanen — Oh, Túrin, master of fate, mastered by fate (“The Silmarillion”, chapter 21, in [Ardalambion](https://ardalambion.net/corpus.htm))\n\n## Words\n- Mana i coimas Eldaron? — What is the bread of life of the elves? (“The Peoples of Middle-earth”, in [Ardalambion](https://ardalambion.net/corpus.htm))\n\n## Eating and drinking\n- Yéni ve lintë yuldar avánier — The long years have passed like swift draughts (“The Lord of the Rings”, book II, chapter 8, “Namárië”, piece, in [Ardalambion](https://ardalambion.net/quenya.htm))\n\n## Treasures\n- Yé! utúvienyes! — Look! I have found it! (“The Lord of the Rings”, book VI, chapter 5, in [Ardalambion](https://ardalambion.net/corpus.htm))\n\n## The house\n- Sinomë maruvan — In this place I will live (“The Lord of the Rings”, book VI, chapter 5, piece, in [Ardalambion](https://ardalambion.net/corpus.htm))\n\n## See you\n- Nai hiruvalyë Valimar! — May you find Valimar! (“The Lord of the Rings”, book II, chapter 8, “Namárië”, piece, in [Ardalambion](https://ardalambion.net/quenya.htm))\n- Áva carë! — Don't do it! (“The War of the Jewels”, in [Ardalambion](https://ardalambion.net/corpus.htm))\n"}

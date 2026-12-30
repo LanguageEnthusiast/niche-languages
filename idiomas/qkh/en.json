@@ -1,0 +1,229 @@
+{"niveles":[
+["Everything that is known","The Dwarves, their battle cry, Balin's tomb, the mountains of Moria, working stone and the names."]],
+
+"lecciones":[
+{"n":"The Dwarves",
+"w":[
+["dwarf","kʰoozd","","kʰ oo z d"],
+["dwarves/the dwarves","kʰah-ZAHD","","kʰ ah z ah d"],
+["lord","ooz-bahd","","silent oo z b ah d"],
+["orc","rookʰs","","r oo kʰ s"],
+["orcs","rah-KʰAHS","","r ah kʰ ah s"],
+["the Maker","mah-hahl","The name the Dwarves give to Aulë, who made them.","m ah h ah l"]],
+"g":["A secret language","Khuzdul is the language of Tolkien's Dwarves. In the books they teach it to almost nobody: they don't even say their true names, or put them on tombs. That is why so little is known, and this course has nearly everything there is. Words are made with consonants, as in Arabic or Hebrew: kh-z-d has to do with Dwarves, and by changing the vowels you get khuzd, “dwarf”, or khazâd, “dwarves”. See how rukhs does the same."]},
+
+{"n":"The battle cry",
+"w":[
+["axes of","bah-rook","","b ah r oo k"],
+["upon","ah-yah","","silent ah y ah"],
+["you all","MAY-noo","","m ay n oo"],
+["the man with the staff","tʰahr-KOON","That is what the Dwarves call Gandalf.","tʰ ah r k oo n"],
+["long","see-geen","","s ee g ee n"],
+["beards","tah-RAHG","","t ah r ah g"]],
+"f":[
+["upon you","eye-MAY-noo","","silent ah ee m ay n oo"]],
+"p":[
+["Axes of the dwarves!","bah-rook kʰah-ZAHD!"],
+["The dwarves, upon you!","kʰah-ZAHD eye-MAY-noo!"]],
+"g":["One cry in two sentences","It is Gimli's cry at Helm's Deep, and a very old one. It has no verb: in Khuzdul there is no need to say “are”. Aya is shortened to ai when it joins another word. With this and Balin's tomb, the sentences that Tolkien published come to an end."]},
+
+{"n":"Balin's tomb",
+"w":[
+["carved halls","doom","","d oo m"],
+["underground hall","goon-doo","","g oo nd oo"],
+["mansion of the dwarves","kʰah-zahd-doom","It is Moria.","kʰ ah z ah d d oo m"],
+["of the records","mah-zahr-bool","From the chamber of Mazarbul, where the tomb is.","m ah z ah r b oo l"],
+["great","gah-beel","","g ah b ee l"],
+["fortress","gah-tʰol","","g ah tʰ o l"]],
+"f":[
+["Balin","bah-leen","","b ah l ee n"],
+["son of Fundin","foon-dee-nool","","f oo nd ee n oo l"],
+["of Khazad-dûm","kʰah-zahd-DOO-moo","","kʰ ah z ah d d oo m oo"]],
+"p":[
+["Balin, son of Fundin, lord of Khazad-dûm","bah-leen foon-dee-nool ooz-bahd kʰah-zahd-DOO-moo"]],
+"g":["Written in stone","It is what the slab found by the Company in Moria says, and it is written in these very runes. The ending -ul means “son of” or “of”. Balin and Fundin are not their true names, but the ones they used with other peoples."]},
+
+{"n":"The mountain",
+"w":[
+["horn","een-bahr","","silent ee n b ah r"],
+["red","bah-rahz","","b ah r ah z"],
+["spike","zee-rahk","Tolkien hesitated between “spike” and “silver”.","z ee r ah k"],
+["silvery","zee-geel","","z ee g ee l"],
+["head","boond","","b oo nd"],
+["clouds","shah-TʰOOR","","sh ah tʰ oo r"]],
+"g":["Pieces of three consonants","Tolkien wrote down the roots of almost all of them: b-r-z is “red”, b-n-d, “head”, z-g-l, “silvery”. The vowels go in between the consonants. These six words make the names of the three mountains above Moria."]},
+
+{"n":"Water and shadow",
+"w":[
+["glass","kʰeh-led","","kʰ eh l eh d"],
+["lake","ZAH-rahm","","z ah r ah m"],
+["silver","kee-beel","The metal.","k ee b ee l"],
+["river bed","NAH-lah","It is not certain: not even Tolkien made it clear.","n ah l ah"],
+["streams","ool","","silent oo l"],
+["shadow","oozn","","silent oo z n"]],
+"g":["A word that travels","The Elves took kheled, “glass”, from the Dwarves, and say heledh. Kibil seems to have made the opposite journey: it looks very much like celeb, Sindarin “silver”."]},
+
+{"n":"Around Moria",
+"w":[
+["red horn","bah-rah-zeen-bahr","Caradhras, the cruel mountain.","b ah r ah z ee n b ah r"],
+["silver spike","zee-rahk-zee-geel","","z ee r ah k z ee g ee l"],
+["head in the clouds","boon-doo-shah-TʰOOR","","b oo nd oo sh ah tʰ oo r"],
+["lake of glass","kʰeh-led-ZAH-rahm","In English, the Mirrormere.","kʰ eh l eh d z ah r ah m"],
+["silver river bed","kee-beel-NAH-lah","","k ee b ee l n ah l ah"],
+["dim streams","ah-zah-nool-bee-zahr","","silent ah z ah n oo l b ee z ah r"]],
+"f":[
+["valley of the","doo-bahn","","d oo b ah n"]],
+"p":[
+["Valley of the dim streams","doo-bahn ah-zah-nool-bee-zahr"]],
+"g":["Gimli knows them by heart","Gimli had never seen them, but he recognises the mountains from afar and names them one by one. Later Galadriel says some of these names to him in his own language, and the dwarf stops being angry."]},
+
+{"n":"Working stone",
+"w":[
+["to dig","goo-nood","","g oo n oo d"],
+["to hew rock","feh-lek","","f eh l eh k"],
+["chisel","feh-lahk","","f eh l ah k"],
+["hewer of caves","feh-lahk-goon-doo","","f eh l ah k g oo nd oo"],
+["valley/streams","bee-zahr","Tolkien gave both explanations.","b ee z ah r"],
+["shadows","ah-zahn","","silent ah z ah n"]],
+"g":["An elf with a dwarf name","The Dwarves gave the name Felakgundu to Finrod, an Elven king who knew how to carve stone. The Elves adapted it, and it became Felagund. Look at gunud and gundu: the root is the same, “to dig” and “what has been dug”."]},
+
+{"n":"Speaking",
+"w":[
+["language of the dwarves","kʰooz-dool","","kʰ oo z d oo l"],
+["spoken language","ah-GLAHB","","silent ah g l ah b"],
+["sign language","ee-gleesh-MAYK","","silent ee g l ee sh m ay k"],
+["black","nah-rahg","Only the root is known, n-r-g, and its form in one name.","n ah r ah g"],
+["falling swiftly","sah-LOHN","Tolkien thought of it for the name of a river.","s ah l oh n"],
+["the Longbeards","see-geen-tah-RAHG","The family of Durin and Thorin.","s ee g ee n t ah r ah g"]],
+"g":["Talking with your hands","The Dwarves had another language, of gestures, to understand each other without anyone noticing. It was called iglishmêk, and not one gesture is known. Aglâb and iglishmêk share the root g-l."]},
+
+{"n":"Fortresses and kingdoms",
+"w":[
+["great fortress","gah-beel-gah-tʰol","","g ah b ee l g ah tʰ o l"],
+["hollow dwelling","too-moon-zah-hahr","","t oo m oo n z ah h ah r"],
+["black land","nahr-GOON","It is Mordor.","n ah r g oo n"],
+["black lake","nah-rahg-ZAH-rahm","","n ah r ah g z ah r ah m"],
+["black root","boo-zoon-doosh","A river.","b oo z oo nd oo sh"],
+["great river","gah-bee-LAHN","","g ah b ee l ah n"]],
+"g":["The cities of the Blue Mountains","Gabilgathol and Tumunzahar were the two great cities of the Dwarves in ancient times. The Elves called them Belegost and Nogrod. Both were ruined at the end of the First Age."]},
+
+{"n":"Names hardly anyone understands",
+"w":[
+["mountain where Durin awoke","goon-dah-bahd","","g oo nd ah b ah d"],
+["caves of Nargothrond","noo-look-kʰeez-DEEN","","n oo l oo k kʰ ee z d ee ee n"],
+["bald hill","shahrb-hoond","The translation is a guess.","sh ah r b h oo nd"],
+["silvery river","zee-geel-NAHD","","z ee g ee l n ah d"],
+["Moria (rejected name)/Moria","oo-rook-tʰahr-boon","","silent oo r oo k tʰ ah r b oo n"],
+["horn of silver (rejected name)/horn of silver","zee-rah-keen-bahr","","z ee r ah k ee n b ah r"]],
+"g":["What Tolkien crossed out","The last two appear in the drafts: Tolkien tried them and changed them. As for Gundabad and Nulukkhizdîn, we know which places have those names, but not what they mean."]},
+
+{"n":"People",
+"w":[
+["lord of Belegost","ah-zah-GHAHL","Perhaps it means “warrior”.","silent ah z ah gh ah l"],
+["old spike","gah-meel zee-rahk","A smith. The translation is a guess."],
+["an outcast dwarf","meem","","m ee ee m"],
+["son of Mîm","kʰeem","","kʰ ee ee m"],
+["the other son of Mîm","ee-boon","","silent ee b oo n"],
+["dark streams (rejected name)/dark streams","ah-zah-NOOL","","silent ah z ah n oo l"]],
+"g":["This is as far as everything goes","These are the few names of Dwarves in Khuzdul that are known: Mîm and his sons did not mind saying them. With this lesson you have seen almost every word of the language that Tolkien left. The Khuzdul of the films and games was put together by other people."]}],
+
+"poemas":{"titulo":"Texts","texto":"The texts in Khuzdul are these two. The third is a list of names. Tap a line to see what it says.",
+"poemas":[
+{"n":"Balin's slab",
+"d":"The Lord of the Rings, 1954",
+"c":"The inscription on the tomb, in the chamber of Mazarbul. Below it said the same in the common tongue.",
+"v":[
+["Balin, son of Fundin,","",[["Balin",""],["son of Fundin",""]]],
+["lord of Khazad-dûm","",[["lord",""],["of Khazad-dûm",""]]]],
+"q":[
+["Whose tomb is it?","Balin's","Durin's","Gimli's"],
+["What place was he lord of?","Khazad-dûm","Gabilgathol","Mordor"]]},
+
+{"n":"Gimli's cry",
+"d":"The Lord of the Rings, 1954",
+"c":"The battle cry of the Dwarves. They already shouted it in ancient times.",
+"v":[
+["Axes of the dwarves!","",[["axes of",""],["the dwarves",""]]],
+["The dwarves, upon you!","",[["the dwarves",""],["upon you",""]]]],
+"q":[
+["Which weapons does it name?","Axes","Swords","Bows"],
+["Who do they shout it at?","Their enemies","Their friends","Their horses"]]},
+
+{"a":"Names of Moria",
+"n":"What Gimli sees",
+"d":"The Lord of the Rings, 1954",
+"c":"This is not a text by Tolkien but a list of his names put in order for this course. Try to translate them before you tap.",
+"v":[
+["Red horn","",[["baraz, red, and inbar, horn",""]]],
+["Silver spike","",[["zirak, spike, and zigil, silvery",""]]],
+["Head in the clouds","",[["bund, head, u, in, and shathûr, clouds",""]]],
+["Lake of glass","",[["kheled, glass, and zâram, lake",""]]],
+["Silver river bed","",[["kibil, silver, and nâla, river bed",""]]],
+["Mansion of the dwarves","",[["khazâd, dwarves, and dûm, carved halls",""]]]],
+"q":[
+["What colour is the first horn?","Red","Black","Blue"],
+["What is there in the lake?","Glass","Gold","Shadow"]]}]},
+
+"alfabeto":{"texto":"Tolkien's runes are called cirth. The Elves invented them to carve in wood and stone, and so they only have straight strokes. The Dwarves made them their own and changed the value of several. Here are those of the mode of Moria, the one on Balin's tomb, and only the ones needed for Khuzdul. They have no names of their own: they are known by their number in Tolkien's list. Tap one to see an example.",
+"letras":[
+["","t","A stem and a branch."],
+["","d","Like t, with one more stroke: the stroke gives it voice."],
+["","tʰ","A t with a puff of air. The second rune is the puff."],
+["","k","A stem and a branch going up."],
+["","g","Like k, with one more stroke."],
+["","kʰ","A k with a puff of air. It is the first one in khuzd."],
+["","b",""],
+["","f",""],
+["","m",""],
+["","n",""],
+["","nd","A single rune for n and d together."],
+["","r",""],
+["","l",""],
+["","s",""],
+["","sh","As in “ship”."],
+["","z","It buzzes, as in “zoo”."],
+["","h","As in “house”."],
+["","gh","A g that rasps in the throat."],
+["","y","As in “yes”."],
+["","ah",""],
+["","eh",""],
+["","ee","A single stick."],
+["","oo (short)",""],
+["","silent","It makes no sound. It goes before words that begin with a vowel."],
+["","ah (long)","The a with one more stroke is long."],
+["","ay",""],
+["","oh",""],
+["","oo (long)",""]],
+"grupos":[
+"The first ones show you the system: add a stroke to the rune of t and you get d; to that of k, g. The puff of air is a separate rune.",
+"With the lips and with the nose.",
+"The other consonants. Those of z and s changed their value when the Dwarves adopted the runes.",
+"The short vowels, and a silent rune that marks the catch in the voice at the beginning.",
+"The long ones come from doubling the short one and joining both in a single rune. No rune is known for î: here two i's are used."],
+"ejemplos":[],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Invented languages",
+"Languages of Tolkien",
+"Khuzdul"
+],
+"hablantes": "Nobody",
+"detalle": "Tolkien left some sixty words and names. What is heard in the films was made up by linguists for them.",
+"historia": [
+"Tolkien sketched it in the 1930s, with a structure like that of Hebrew and Arabic.",
+"In “The Lord of the Rings” it appears in a few names, a battle cry and a tomb.",
+"The rest comes from drafts and notes published after his death, in 1973."
+],
+"fuentes": [
+[
+"Ardalambion, de Helge Fauskanger",
+"https://ardalambion.net/khuzdul.htm"
+]
+]
+},
+
+"arte":"An immense hall carved inside a mountain, with two rows of sculpted stone pillars, lanterns and, at the end, a door where the light comes in; in front, an anvil with a hammer, a burning forge and an axe",
+
+"creditos":"# Sources of the Khuzdul course\n\nA fan-made course, unofficial and with no connection to the heirs of J. R. R. Tolkien or his publishers. Khuzdul was invented by Tolkien (1892-1973), and his works are still under copyright. Here there are only single words, names and two very short quotations, with their origin.\n\nWords and sentences: from the list and the commentary of [Ardalambion](https://ardalambion.net/khuzdul.htm), by Helge Fauskanger, which gathers what Tolkien published and his drafts. Whatever is doubtful or was rejected says so. The translations are the course's own.\n\nPronunciation: approximate. Where the stress fell is not known: only the last syllable is marked, when it is long, because Tolkien hints at it.\n\nWriting: cirth in the mode of Moria, following the table in [Wikipedia](https://en.wikipedia.org/wiki/Cirth). A program of the course converts them, and there may be mistakes. No rune is known for î, and two i's are used.\n\nFont: made for the app from the drawings of the runes by Tasnu Arakun, in the public domain, on [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Cirth).\n\nGrammar and culture notes: our own. No specialist has reviewed them.\n\nFlag (`banderas/khuzdul.svg`), cover and border: our own drawings, invented for the app. The dwarf wears iron armour in the Viking style. They do not copy the books or the films.\n\n## The battle cry\n- Baruk Khazâd! — Axes of the dwarves! (“The Lord of the Rings”, book III, chapter 7, in [Ardalambion](https://ardalambion.net/khuzdul.htm))\n- Khazâd ai-mênu! — The dwarves, upon you! (“The Lord of the Rings”, book III, chapter 7, in [Ardalambion](https://ardalambion.net/khuzdul.htm))\n\n## Balin's tomb\n- Balin Fundinul uzbad Khazaddûmu — Balin, son of Fundin, lord of Khazad-dûm (“The Lord of the Rings”, book II, chapter 4, in [Ardalambion](https://ardalambion.net/khuzdul.htm))\n\n## Around Moria\n- Duban Azanulbizar — Valley of the dim streams (full name of the valley, Tolkien's notes, in [Ardalambion](https://ardalambion.net/khuzdul.htm))\n"}

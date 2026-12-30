@@ -1,0 +1,249 @@
+{
+"titulo": "Textos",
+"texto": "Tres textos muy cortos, sacados de los libros. Los poemas largos, como «Namárië», no van enteros porque siguen teniendo derechos de autor. Toca una línea para ver qué dice.",
+"poemas": [
+{
+"a": "J. R. R. Tolkien",
+"n": "Aurë entuluva",
+"d": "El Silmarillion, 1977",
+"c": "Tres gritos de la misma batalla: el del principio, la respuesta del ejército y el del final.",
+"v": [
+[
+" ",
+"Utúlie'n aurë!",
+"¡Ha llegado el día!",
+[
+[
+"",
+"Utúlie'n",
+"ha llegado"
+],
+[
+"",
+"aurë",
+"día"
+]
+]
+],
+[
+"  ",
+"Auta i lómë!",
+"¡Se va la noche!",
+[
+[
+"",
+"Auta",
+"se va"
+],
+[
+"",
+"i",
+"la"
+],
+[
+"",
+"lómë",
+"noche"
+]
+]
+],
+[
+" ",
+"Aurë entuluva!",
+"¡El día volverá!",
+[
+[
+"",
+"Aurë",
+"día"
+],
+[
+"",
+"entuluva",
+"volverá"
+]
+]
+]
+],
+"q": [
+[
+"¿Qué se va, según el ejército?",
+"La noche",
+"El rey",
+"El invierno"
+],
+[
+"¿Qué promete el último grito?",
+"Que el día volverá",
+"Que habrá paz",
+"Que llegará un barco"
+]
+]
+},
+{
+"a": "J. R. R. Tolkien",
+"n": "Elendil",
+"d": "El Señor de los Anillos, 1955",
+"c": "Lo que dijo Elendil al llegar a la Tierra Media. La última línea es el final de su frase.",
+"v": [
+[
+"   ",
+"Et Eärello Endorenna utúlien.",
+"Desde el gran mar a la Tierra Media he venido.",
+[
+[
+"",
+"Et",
+"desde"
+],
+[
+"",
+"Eärello",
+"el gran mar"
+],
+[
+"",
+"Endorenna",
+"a la Tierra Media"
+],
+[
+"",
+"utúlien",
+"he venido"
+]
+]
+],
+[
+" ",
+"Sinomë maruvan",
+"En este lugar viviré",
+[
+[
+"",
+"Sinomë",
+"en este lugar"
+],
+[
+"",
+"maruvan",
+"viviré"
+]
+]
+],
+[
+" ",
+"tenn' Ambar-metta!",
+"¡hasta el fin del mundo!",
+[
+[
+"",
+"tenn'",
+"hasta"
+],
+[
+"",
+"Ambar-metta",
+"el fin del mundo"
+]
+]
+]
+],
+"q": [
+[
+"¿De dónde viene Elendil?",
+"Del mar",
+"De la montaña",
+"Del desierto"
+],
+[
+"¿Hasta cuándo se quedará?",
+"Hasta el fin del mundo",
+"Hasta el invierno",
+"Un año"
+]
+]
+},
+{
+"a": "Nombres del oeste",
+"n": "Un viaje a Valinor",
+"d": "Varios libros",
+"c": "No es un texto de Tolkien, sino una lista de nombres suyos puesta en orden para este curso. Intenta traducirlos antes de tocar.",
+"v": [
+[
+"",
+"Númenor",
+"Tierra del oeste",
+[
+[
+"",
+"Númenor",
+"númen, oeste, y nórë, país"
+]
+]
+],
+[
+"",
+"Alqualondë",
+"Puerto de los cisnes",
+[
+[
+"",
+"Alqualondë",
+"alqua, cisne, y londë, puerto"
+]
+]
+],
+[
+"",
+"Eldamar",
+"Hogar de los elfos",
+[
+[
+"",
+"Eldamar",
+"elda, elfo, y mar, hogar"
+]
+]
+],
+[
+"",
+"Valinor",
+"Tierra de los Valar",
+[
+[
+"",
+"Valinor",
+"Valar, los poderes, y nórë, país"
+]
+]
+],
+[
+"",
+"Elentári",
+"Reina de las estrellas",
+[
+[
+"",
+"Elentári",
+"elen, estrella, y tári, reina"
+]
+]
+]
+],
+"q": [
+[
+"¿Qué animal está en el nombre del puerto?",
+"El cisne",
+"El caballo",
+"El águila"
+],
+[
+"¿Quién es Elentári?",
+"La reina de las estrellas",
+"La luna",
+"La hija del rey"
+]
+]
+}
+]
+}

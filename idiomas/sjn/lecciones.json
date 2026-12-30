@@ -1,0 +1,411 @@
+{"niveles":[
+["A0","El camino de los elfos","Saludar, la familia, el cielo, la tierra, los árboles, los colores, los animales, el cuerpo y contar.",[0,1,2,3,4,5,6,7,8,9,10,11,12]],
+["A1","Las historias antiguas","Los nombres del mapa, las torres, Moria, la batalla, el tiempo, los tesoros y las frases de los libros.",[13,14,15,16,17,18,19,20,21,22,23,24]]],
+"lecciones":[
+{"n":"Bien encontrado",
+"w":[
+["","mae","bien","m a e","","mae"],
+["","govannen","encontrado","g o v a nn e n","","govánnen"],
+["","mellon","amigo","m e l l o n","","mél-lon"],
+["","suilad","saludo","s ui l a d","","súilad"],
+["","pedo","habla/di","p e d o","","pédo"],
+["","minno","entra","m i nn o","","mínno"]],
+"f":[
+["","a","y/oh","a","","a"]],
+"p":[
+[" ","Mae govannen!","¡Bien encontrado!",[],"mae govánnen!"],
+["   ","Pedo mellon a minno.","Habla, amigo, y entra.",[],"pédo mél-lon a mínno."]],
+"g":["Una lengua inventada con siglos de historia","El sindarin es la lengua de los Elfos Grises en los libros de J. R. R. Tolkien. La creó él, que era filólogo, y la fue cambiando toda su vida. Quería que sonara como el galés, y le inventó hasta una historia de cómo había evolucionado. La segunda frase está escrita en la puerta de Moria, y tiene trampa: también se puede leer «Di “amigo” y entra».",[0,1]]},
+
+{"n":"¿Quién eres?",
+"w":[
+["","im","yo","i m","","im"],
+["","edhel","elfo","e dh e l","","édhel"],
+["","adan","humano","a d a n","","ádan"],
+["","naug","enano","n au g","","naug"],
+["","perian","mediano","p e r i a n","Es el nombre élfico de los hobbits.","périan"],
+["","orch","orco","o r j","","orj"]],
+"f":[
+["","Narvi","Narvi","n a r v i","El enano que hizo la puerta de Moria.","nárvi"],
+["","hain","los (a ellos)","jh ai n","","jain"],
+["","echant","hice/hizo","e j a nt","","éjant"]],
+"p":[
+["   ","Im Narvi hain echant.","Yo, Narvi, los hice.",[],"im nárvi jain éjant."]],
+"g":["El plural va por dentro","Para decir «elfos» no se añade nada al final: cambia la vocal. Un edhel, dos edhil; un adan, dos edain; un orch, dos yrch. El galés hace lo mismo, y de ahí lo tomó Tolkien.",[0]]},
+
+{"n":"La familia",
+"w":[
+["","adar","padre","a d a r","","ádar"],
+["","naneth","madre","n a n e z","","nánez"],
+["","ion","hijo","y o n","","yon"],
+["","iell","hija","y e l l","","yel"],
+["","hên","niño","jh ee n","","jeen"],
+["","hîr","señor","jh ii r","","jiir"]],
+"f":[
+["","narn","historia","n a r n","","narn"],
+["","Beren","Beren","b e r e n","","béren"],
+["","Barahir","Barahir","b a r a jh i r","","bárajir"],
+["","i","los/el/la","i","","i"],
+["","Chîn","niños (tras el artículo)","j ii n","Suelto es hîn.","jiin"],
+["","Húrin","Húrin","jh uu r i n","","júurin"]],
+"p":[
+["   ","Narn Beren ion Barahir","Historia de Beren, hijo de Barahir",[],"narn béren yon bárajir"],
+["   ","Narn i Chîn Húrin","Historia de los niños de Húrin",[],"narn i jiin júurin"]],
+"g":["Palabras que cambian por delante","Hîn, «niños», se vuelve chîn detrás del artículo. A esto se le llama mutación: la primera letra cambia según la palabra anterior. También pasa en galés, bretón o irlandés. Los dos títulos son de historias que Tolkien contó en «El Silmarillion».",[0,1]]},
+
+{"n":"El cielo",
+"w":[
+["","menel","cielo","m e n e l","","ménel"],
+["","Anor","sol","a n o r","","ánor"],
+["","Ithil","luna","i z i l","","ízil"],
+["","gil","estrella","g i l","","guil"],
+["","calad","luz","k a l a d","","kálad"],
+["","fuin","oscuridad","f ui n","","fuin"]],
+"f":[
+["","o","desde/de","o","","o"],
+["","aglar","gloria","a g l a r","","áglar"],
+["","elenath","todas las estrellas","e l e n a z","","élenaz"]],
+"p":[
+["   ","O menel aglar elenath!","¡Desde el cielo, la gloria de todas las estrellas!",[],"o ménel áglar élenaz!"]],
+"g":["Unas pocas o todas","El sindarin tiene dos plurales. Elin son «estrellas», unas cuantas. Elenath son todas las que hay en el cielo. La terminación -ath junta a todos los de una clase, y la verás en más palabras.",[0]]},
+
+{"n":"La tierra",
+"w":[
+["","dôr","tierra","d oo r","","door"],
+["","orod","montaña","o r o d","","órod"],
+["","amon","colina","a m o n","","ámon"],
+["","nan","valle","n a n","","nan"],
+["","gond","piedra","g o nd","","gond"],
+["","taur","gran bosque","t au r","","taur"]],
+"f":[
+["","ered","montañas","e r e d","","éred"],
+["","e-mbar","de la casa","e mb a r","","e-mbar"],
+["","nín","mía/mi","n ii n","","niin"]],
+"p":[
+["  ","Ered e-mbar nín!","¡Montañas de la casa mía!",[],"éred e-mbar niin!"]],
+"g":["Un mapa que se puede leer","Casi todos los nombres del mapa de la Tierra Media significan algo. Con las palabras de este curso podrás traducir muchos. Dôr y gond, por ejemplo, forman Gondor, la tierra de la piedra.",[0]]},
+
+{"n":"El agua",
+"w":[
+["","nen","agua","n e n","","nen"],
+["","aear","mar","a e a r","También se escribe gaear.","áear"],
+["","duin","río","d ui n","","duin"],
+["","ael","lago","a e l","","ael"],
+["","lond","puerto","l o nd","","lond"],
+["","cair","barco","k ai r","","kair"]],
+"f":[
+["","Andros","larga espuma","a nd r o s","","ándros"],
+["","nef","a este lado de","n e v","","nev"],
+["","sí","aquí","s ii","","sii"],
+["","aearon","océano","a e a r o n","","áearon"]],
+"p":[
+[" ","Cair Andros","Barco de larga espuma",[],"kair ándros"],
+["    ","Nef aear, sí nef aearon","A este lado del mar, aquí a este lado del océano",[],"nev áear, sii nev áearon"]],
+"g":["La isla que parece un barco","Cair Andros es una isla del río Anduin. Tiene forma de barco y el agua hace espuma en su punta. El nombre del río también se entiende: and, «largo», y duin, «río».",[0,1]]},
+
+{"n":"Árboles y flores",
+"w":[
+["","galadh","árbol","g a l a dh","","gáladh"],
+["","loth","flor","l o z","","loz"],
+["","lass","hoja","l a s s","","las"],
+["","eryn","bosque","e r ü n","","érün"],
+["","ereg","acebo","e r e g","","éreg"],
+["","thôn","pino","z oo n","","zoon"]],
+"f":[
+["","Lasgalen","de hojas verdes","l a s g a l e n","","lásgalen"]],
+"p":[
+[" ","Eryn Lasgalen","Bosque de hojas verdes",[],"érün lásgalen"]],
+"g":["El bosque que cambió de nombre","Eryn Lasgalen es el nombre nuevo del Bosque Negro después de la guerra. Los elfos de «El Señor de los Anillos» viven rodeados de árboles, y por eso en sindarin hay varias palabras para «bosque» y para «árbol».",[0]]},
+
+{"n":"Los colores",
+"w":[
+["","caran","rojo","k a r a n","","káran"],
+["","calen","verde","k a l e n","","kálen"],
+["","luin","azul","l ui n","","luin"],
+["","nim","blanco","n i m","","nim"],
+["","morn","negro/oscuridad","m o r n","","morn"],
+["","malen","amarillo","m a l e n","","málen"]],
+"f":[
+["","mithrin","grises","m i z r i n","","mízrin"],
+["","Nimrais","de los cuernos blancos","n i m r ai s","","nímrais"]],
+"p":[
+[" ","Ered Luin","Montañas azules",[],"éred luin"],
+[" ","Ered Mithrin","Montañas grises",[],"éred mízrin"],
+[" ","Ered Nimrais","Montañas de los cuernos blancos",[],"éred nímrais"]],
+"g":["Tres cordilleras","Las Montañas Azules están al oeste, cerca del mar. Las Grises, al norte. Las de los cuernos blancos son las Montañas Blancas, las de Gondor, y se llaman así por la nieve de sus picos.",[0,1,2]]},
+
+{"n":"Los animales",
+"w":[
+["","roch","caballo","r o j","","roj"],
+["","draug","lobo","d r au g","","draug"],
+["","hû","perro","jh uu","","juu"],
+["","thoron","águila","z o r o n","","zóron"],
+["","brôg","oso","b r oo g","","broog"],
+["","alph","cisne","a l f","La ph del final suena f. Una f final sonaría v.","alf"]],
+"f":[
+["","noro","corre","n o r o","","nóro"],
+["","lim","veloz","l i m","","lim"],
+["","Asfaloth","Asfaloth","a s f a l o z","El caballo blanco del elfo Glorfindel.","ásfaloz"],
+["","cirith","paso/desfiladero","k i r i z","","kíriz"],
+["","Thoronath","de todas las águilas","z o r o n a z","","zóronaz"]],
+"p":[
+["  ","Noro lim, Asfaloth!","¡Corre veloz, Asfaloth!",[],"nóro lim, ásfaloz!"],
+[" ","Cirith Thoronath","Paso de todas las águilas",[],"kíriz zóronaz"]],
+"g":["El caballo y el que manda","Las órdenes acaban en -o y valen para uno o para muchos: noro, «corre», pedo, «habla», minno, «entra». En el libro, este grito es de Glorfindel. En la película se lo dieron a Arwen.",[0,1]]},
+
+{"n":"Más animales",
+"w":[
+["","aew","pájaro","a e u","","aeu"],
+["","lŷg","serpiente","l üü g","","lüüg"],
+["","amlug","dragón","a m l u g","","ámlug"],
+["","ungol","araña","u ng o l","","úngol"],
+["","annabon","elefante","a nn a b o n","Quiere decir «el del hocico largo».","ánnabon"],
+["","gwilwileth","mariposa","gu i l u i l e z","","guíluilez"]],
+"f":[
+["","torech","guarida","t o r e j","","tórej"]],
+"p":[
+[" ","Cirith Ungol","Paso de la araña",[],"kíriz úngol"],
+[" ","Torech Ungol","Guarida de la araña",[],"tórej úngol"]],
+"g":["El nombre ya avisaba","Frodo y Sam cruzan a Mordor por Cirith Ungol. Quien sabe sindarin ya se imagina lo que hay dentro. Entre dos nombres no hace falta poner «de»: basta con juntarlos.",[0,1]]},
+
+{"n":"El cuerpo",
+"w":[
+["","tâl","pie","t aa l","","taal"],
+["","hen","ojo","jh e n","","jen"],
+["","lam","lengua","l a m","La de la boca, y también la que se habla.","lam"],
+["","cam","mano","k a m","","kam"],
+["","dôl","cabeza","d oo l","","dool"],
+["","gûr","corazón","g uu r","","guur"]],
+"f":[
+["","lhaw","orejas","lh a u","","lau"],
+["","lasto","escucha","l a s t o","","lásto"],
+["","beth","la palabra","b e z","","bez"],
+["","lammen","de mi lengua","l a mm e n","","lámmen"],
+["","guren","mi corazón","g u r e n","","gúren"],
+["","bêd","dice","b ee d","","beed"],
+["","enni","me/a mí","e nn i","","énni"]],
+"p":[
+[" ","Amon Hen","Colina del ojo",[],"ámon jen"],
+[" ","Amon Lhaw","Colina de las orejas",[],"ámon lau"],
+["  ","Lasto beth lammen!","¡Escucha la palabra de mi lengua!",[],"lásto bez lámmen!"],
+["  ","Guren bêd enni","Mi corazón me dice",[],"gúren beed énni"]],
+"g":["Mío, pegado al final","«Mi» puede ir pegado detrás: gûr es «corazón», y guren, «mi corazón». Hay que distinguir hen, «ojo», de hên, «niño». El acento circunflejo dice que la vocal es larga.",[0,1,2,3]]},
+
+{"n":"Del uno al seis",
+"w":[
+["","min","uno","m i n","","min"],
+["","tâd","dos","t aa d","","taad"],
+["","neledh","tres","n e l e dh","","néledh"],
+["","canad","cuatro","k a n a d","","kánad"],
+["","leben","cinco","l e b e n","","lében"],
+["","eneg","seis","e n e g","","éneg"]],
+"g":["Contar con los dedos","Leben, «cinco», se parece a leber, «dedo», y no es casualidad. Los elfos de Tolkien contaban de doce en doce, no de diez en diez.",[]]},
+
+{"n":"Del siete al mil",
+"w":[
+["","odog","siete","o d o g","","ódog"],
+["","toloth","ocho","t o l o z","","tóloz"],
+["","neder","nueve","n e d e r","","néder"],
+["","pae","diez","p a e","","pae"],
+["","haran","cien","jh a r a n","","járan"],
+["","meneg","mil","m e n e g","","méneg"]],
+"g":["Números que cambiaron","Tolkien corregía sus lenguas sin parar, y los números no se libraron. Para «diez» usó antes otra palabra, caer. Aquí va la última que se le conoce, pae.",[]]},
+
+{"n":"Nombres del mapa",
+"w":[
+["","Gondor","tierra de piedra","g o nd o r","","góndor"],
+["","Mordor","tierra negra","m o r d o r","","mórdor"],
+["","Imladris","valle de la hendidura","i m l a d r i s","En español se llama Rivendel.","ímladris"],
+["","Mithlond","puertos grises","m i z l o nd","","mízlond"],
+["","Barad-dûr","torre oscura","b a r a d d uu r","Es la torre de Sauron.","bárad-duur"],
+["","Menegroth","mil cuevas","m e n e g r o z","","ménegroz"]],
+"g":["Nombres hechos de piezas","Menegroth se compone de meneg, «mil», y groth, «cueva». Mithlond, de mith, «gris», y lond, «puerto». Al unirse, las palabras a veces pierden o cambian alguna letra.",[]]},
+
+{"n":"Las torres",
+"w":[
+["","minas","torre","m i n a s","Más bien una ciudad o fortaleza con una torre.","mínas"],
+["","barad","torre alta","b a r a d","","bárad"],
+["","tirith","guardia","t i r i z","","tíriz"],
+["","annon","gran puerta","a nn o n","","ánnon"],
+["","caras","ciudad","k a r a s","","káras"],
+["","bâr","casa","b aa r","","baar"]],
+"f":[
+["","morgul","de la hechicería","m o r g u l","","mórgul"],
+["","Galadhon","de los árboles","g a l a dh o n","","gáladhon"]],
+"p":[
+[" ","Minas Tirith","Torre de la guardia",[],"mínas tíriz"],
+[" ","Minas Anor","Torre del sol",[],"mínas ánor"],
+[" ","Minas Ithil","Torre de la luna",[],"mínas ízil"],
+[" ","Minas Morgul","Torre de la hechicería",[],"mínas mórgul"],
+[" ","Caras Galadhon","Ciudad de los árboles",[],"káras gáladhon"]],
+"g":["Dos torres que cambiaron de nombre","Al principio había una torre del sol y una torre de la luna, una frente a otra. La de la luna cayó en manos del enemigo y pasó a ser Minas Morgul. La del sol se quedó vigilando, y por eso se llamó Minas Tirith.",[0,1,2,3,4]]},
+
+{"n":"La puerta de Moria",
+"w":[
+["","ennyn","puertas","e nn ü n","","énnün"],
+["","aran","rey","a r a n","","áran"],
+["","fennas","entrada","f e nn a s","","fénnas"],
+["","peth","palabra","p e z","","pez"],
+["","certh","runa","k e r z","","kerz"],
+["","groth","cueva","g r o z","","groz"]],
+"f":[
+["","Durin","Durin","d u r i n","El primero de los reyes enanos.","dúrin"],
+["","Moria","Moria","m o r i a","Quiere decir «abismo negro».","mória"],
+["","edhellen","élfica","e dh e l l e n","","edhél-len"],
+["","edro","ábrete","e d r o","","édro"],
+["","hi","ahora","jh i","","ji"],
+["","ammen","para nosotros/de nosotros","a mm e n","","ámmen"]],
+"p":[
+["   ","Ennyn Durin Aran Moria","Puertas de Durin, rey de Moria",[],"énnün dúrin áran mória"],
+["    ","Annon edhellen, edro hi ammen!","¡Gran puerta élfica, ábrete ahora para nosotros!",[],"ánnon edhél-len, édro ji ámmen!"]],
+"g":["El acertijo de Gandalf","Gandalf prueba conjuros delante de la puerta cerrada, entre ellos este. Ninguno sirve. La solución estaba escrita encima: había que decir mellon, «amigo», en voz alta.",[0,1]]},
+
+{"n":"El fuego y la batalla",
+"w":[
+["","naur","fuego","n au r","","naur"],
+["","lach","llama","l a j","","laj"],
+["","megil","espada","m e g i l","","méguil"],
+["","cû","arco","k uu","","kuu"],
+["","dagor","batalla","d a g o r","","dágor"],
+["","gurth","muerte","g u r z","","gurz"]],
+"f":[
+["","an","para","a n","","an"],
+["","edraith","la salvación","e d r ai z","","édraiz"],
+["","Glamhoth","la horda ruidosa","g l a m jh o z","Son los orcos.","glámjoz"],
+["","lacho","arde","l a j o","","lájo"],
+["","drego","huye","d r e g o","","drégo"],
+["","Bragollach","de la llama repentina","b r a g o l l a j","","bragól-laj"]],
+"p":[
+["   ","Naur an edraith ammen!","¡Fuego para la salvación de nosotros!",[],"naur an édraiz ámmen!"],
+["  ","Gurth an Glamhoth!","¡Muerte para la horda ruidosa!",[],"gurz an glámjoz!"],
+["   ","Lacho calad! Drego morn!","¡Arde, luz! ¡Huye, oscuridad!",[],"lájo kálad! drégo morn!"],
+[" ","Dagor Bragollach","Batalla de la llama repentina",[],"dágor bragól-laj"]],
+"g":["Gritos y conjuros","El primero lo dice Gandalf para encender fuego en la nieve. El tercero es el grito de guerra de los humanos del norte. Fíjate en lach, «llama», y lacho, «arde»: la misma raíz.",[0,1,2,3]]},
+
+{"n":"Las estaciones",
+"w":[
+["","ethuil","primavera","e z ui l","","ézuil"],
+["","laer","verano","l a e r","","laer"],
+["","iavas","otoño","y a v a s","","yávas"],
+["","rhîw","invierno","rh ii u","","riiu"],
+["","loss","nieve","l o s s","","los"],
+["","sûl","viento","s uu l","","suul"]],
+"f":[
+["","erin","en el","e r i n","","érin"],
+["","dolothen","octavo","d o l o z e n","","dólozen"]],
+"p":[
+[" ","Amon Sûl","Colina del viento",[],"ámon suul"],
+["  ","Erin dolothen Ethuil","En el octavo de primavera",[],"érin dólozen ézuil"]],
+"g":["Seis estaciones","El calendario de los elfos tenía seis: entre el otoño y el invierno ponían firith, cuando todo se marchita, y antes de la primavera, echuir, cuando todo despierta. La segunda frase es una fecha de una carta del rey Aragorn.",[0,1]]},
+
+{"n":"El día",
+"w":[
+["","aur","día","au r","","aur"],
+["","dû","noche","d uu","","duu"],
+["","minuial","amanecer","m i n ui a l","","minúial"],
+["","aduial","anochecer","a d ui a l","","adúial"],
+["","Oranor","domingo","o r a n o r","","óranor"],
+["","Orithil","lunes","o r i z i l","","órizil"]],
+"g":["El día del sol y el de la luna","Oranor es «día del sol», y Orithil, «día de la luna». Es la misma idea que hay en lunes o en el inglés Sunday. Uial es la media luz: hay una por la mañana y otra por la tarde.",[]]},
+
+{"n":"Norte y sur",
+"w":[
+["","forod","norte","f o r o d","","fórod"],
+["","harad","sur","jh a r a d","","járad"],
+["","rhûn","este","rh uu n","","ruun"],
+["","annûn","oeste","a nn uu n","También es la puesta de sol.","ánnuun"],
+["","rath","calle","r a z","","raz"],
+["","iant","puente","y a nt","","yant"]],
+"f":[
+["","Dínen","silenciosa","d ii n e n","","díinen"],
+["","conin","príncipes","k o n i n","","kónin"],
+["","en","de el/del","e n","","en"]],
+"p":[
+[" ","Rath Dínen","Calle silenciosa",[],"raz díinen"],
+["  ","Conin en Annûn","Príncipes del oeste",[],"kónin en ánnuun"]],
+"g":["Mirando al oeste","Los elfos se orientaban mirando al oeste, hacia el mar, y no al norte. Forod, «norte», viene de la palabra para «derecha», y harad tiene que ver con el calor.",[0,1]]},
+
+{"n":"Grande y viejo",
+"w":[
+["","beleg","grande","b e l e g","","béleg"],
+["","laug","cálido","l au g","","laug"],
+["","ring","frío","r i ng","","ring"],
+["","thent","corto","z e nt","","zent"],
+["","iaur","viejo","y au r","","yaur"],
+["","maer","bueno","m a e r","","maer"]],
+"f":[
+["","Iarwain","el más viejo","y a r u ai n","","yáruain"],
+["","Ben-adar","sin padre","b e n a d a r","","ben-ádar"]],
+"p":[
+[" ","Iant Iaur","Puente viejo",[],"yant yaur"],
+[" ","Iarwain Ben-adar","El más viejo, sin padre",[],"yáruain ben-ádar"]],
+"g":["Tom Bombadil","Iarwain Ben-adar es el nombre que daban los elfos a Tom Bombadil. Nadie sabe de dónde salió, y el nombre lo cuenta. Los adjetivos van detrás del nombre, como casi siempre en español.",[0,1]]},
+
+{"n":"Los tesoros",
+"w":[
+["","celeb","plata","k e l e b","","kéleb"],
+["","malt","oro","m a l t","","malt"],
+["","mîr","joya","m ii r","","miir"],
+["","ang","hierro","a ng","","ang"],
+["","rî","corona","r ii","","rii"],
+["","ost","fortaleza","o s t","","ost"]],
+"f":[
+["","Engrin","de hierro","e ng r i n","","éngrin"],
+["","Celerdain","de los faroleros","k e l e r d ai n","","kelérdain"]],
+"p":[
+[" ","Ered Engrin","Montañas de hierro",[],"éred éngrin"],
+[" ","Rath Celerdain","Calle de los faroleros",[],"raz kelérdain"]],
+"g":["El metal más ligero","Mithril, el metal de la cota de Frodo, es «brillo gris»: mith, «gris», y ril, «brillo». Rath Celerdain es una calle de Minas Tirith, donde vivían los que hacían faroles.",[0,1]]},
+
+{"n":"Nombres de personas",
+"w":[
+["","Legolas","hoja verde","l e g o l a s","Es un nombre de los elfos del bosque. En sindarin más puro sería Laegolas.","légolas"],
+["","Mithrandir","peregrino gris","m i z r a nd i r","Así llaman los elfos a Gandalf.","mizrándir"],
+["","Elrond","bóveda de estrellas","e l r o nd","","élrond"],
+["","Arwen","doncella noble","a r u e n","","áruen"],
+["","Celeborn","árbol de plata","k e l e b o r n","","kéleborn"],
+["","Glorfindel","cabello de oro","g l o r f i nd e l","","glorfíndel"]],
+"g":["Nombres que describen","Ninguno de estos nombres es un ruido al azar. Celeborn une celeb, «plata», y orn, otra palabra para «árbol». Randir es «caminante», y está dentro de Mithrandir.",[]]},
+
+{"n":"Mirar y cantar",
+"w":[
+["","tôl","llega","t oo l","","tool"],
+["","linnon","canto","l i nn o n","De cantar: yo canto.","línnon"],
+["","tiro","mira","t i r o","","tíro"],
+["","ithron","mago","i z r o n","","ízron"],
+["","hiril","señora","jh i r i l","","jíril"],
+["","randir","caminante","r a nd i r","","rándir"]],
+"f":[
+["","acharn","la venganza","a j a r n","","ájarn"],
+["","le","a ti","l e","","le"],
+["","Tinúviel","Tinúviel","t i n uu v i e l","Quiere decir «ruiseñor». Es otro nombre de Lúthien.","tinúuviel"],
+["","nin","hacia mí","n i n","","nin"],
+["","Fanuilos","Siempreblanca","f a n ui l o s","Uno de los nombres de Elbereth, la reina de las estrellas.","fanúilos"]],
+"p":[
+[" ","Tôl acharn!","¡Llega la venganza!",[],"tool ájarn!"],
+["   ","Le linnon im Tinúviel","A ti canto yo, Tinúviel",[],"le línnon im tinúuviel"],
+["   ","A tiro nin, Fanuilos!","¡Oh, mira hacia mí, Siempreblanca!",[],"a tíro nin, fanúilos!"]],
+"g":["Yo va dentro del verbo","La -n del final de linnon ya dice «yo», como la -o de «canto». En la segunda frase se añade además im, «yo», para que no haya duda de quién canta.",[0,1,2]]},
+
+{"n":"Larga vida",
+"w":[
+["","estel","esperanza","e s t e l","","éstel"],
+["","cuil","vida","k ui l","","kuil"],
+["","gwaith","gente","gu ai z","","guaiz"],
+["","hoth","horda","jh o z","","joz"],
+["","edhil","elfos","e dh i l","","édhil"],
+["","mellyn","amigos","m e l l ü n","","mél-lün"]],
+"f":[
+["","cuio","que vivan/vive","k ui o","","kúio"],
+["","Pheriain","medianos (tras el artículo)","f e r i ai n","","fériain"],
+["","anann","mucho tiempo","a n a nn","","ánan"],
+["","aglar'ni","gloria a","a g l a r n i","","áglar'ni"],
+["","Pheriannath","todos los medianos","f e r i a nn a z","","feriánnaz"],
+["","ónen","he dado","oo n e n","","óonen"],
+["","i-Estel","la esperanza","i e s t e l","","i-éstel"],
+["","Edain","humanos","e d ai n","","édain"]],
+"p":[
+["   ","Cuio i Pheriain anann!","¡Que vivan los medianos mucho tiempo!",[],"kúio i fériain ánan!"],
+[" ","Aglar'ni Pheriannath!","¡Gloria a todos los medianos!",[],"áglar'ni feriánnaz!"],
+["  ","Ónen i-Estel Edain","He dado la esperanza a los humanos",[],"óonen i-éstel édain"]],
+"g":["Hasta aquí llega","Los dos primeros son los vítores que reciben Frodo y Sam al final. La tercera la dice la madre de Aragorn, al que de niño llamaban Estel, «esperanza»: por eso tiene dos sentidos. Tolkien dejó miles de palabras, pero pocas frases. Casi todo el élfico que circula por internet, y el de las películas, lo han compuesto otras personas.",[0,1,2]]}]}

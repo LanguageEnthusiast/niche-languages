@@ -1,0 +1,346 @@
+{"niveles":[
+["A0","Lo sencillo es bueno","Hablar de ti y de los demás, comer, dormir, preguntar, dar, los animales, contar, el mundo, los colores, el cuerpo y el tiempo.",[0,1,2,3,4,5,6,7,8,9,10,11]],
+["A1","Apañarse con poco","Explicar por qué, hacer cosas, el frío y el calor, los sitios, comprar, jugar y las 17 palabras que llegaron después.",[12,13,14,15,16,17,18,19,20,21,22]]],
+"lecciones":[
+{"n":"La lengua buena",
+"w":[
+["mi","mi","yo/nosotros","",""],
+["sina","sína","tú/vosotros","",""],
+["ona","óna","él/ella/ellos","",""],
+["toki","tóki","hablar/lengua/hola","",""],
+["pona","póna","bueno/bien/sencillo","",""],
+["ike","íke","malo","",""]],
+"p":[
+["mi sina. sina mi.","mi sína. sína mi.","Yo soy tú. Tú eres yo.",[]],
+["mi mi. sina sina.","mi mi. sína sína.","Yo soy yo. Tú eres tú.",[]],
+["sina ike.","sína íke.","Tú eres malo.",[]]],
+"g":["Una lengua con 138 palabras","El toki pona lo creó en 2001 Sonja Lang, una traductora de Toronto. Quería ver hasta dónde se puede llegar con muy poco: 120 palabras, a las que después se sumaron unas pocas más. Aquí van todas. Cada palabra dice varias cosas, y el que escucha entiende cuál por la situación. Toki pona quiere decir «lengua buena» o «habla sencilla». No hay verbo «ser»: basta con juntar.",[]]},
+
+{"n":"Personas",
+"w":[
+["li","li","es, hace (separa quién y qué hace)/es/hace","",""],
+["jan","yan","persona","",""],
+["suli","súli","grande/importante","",""],
+["lili","líli","pequeño/poco","",""],
+["moku","móku","comer/comida","",""],
+["lape","lápe","dormir","",""]],
+"p":[
+["jan li jan.","yan li yan.","Una persona es una persona.",[]],
+["ona li suli.","óna li súli.","Él es grande.",[]],
+["moku li pona.","móku li póna.","La comida es buena.",[]]],
+"g":["La palabrita li","Entre quién y qué hace se pone li: ona li suli, «él es grande». Con mi y con sina solos no se pone: mi suli, «yo soy grande». No hay plurales, ni géneros, ni tiempos. Moku vale para «comer», «comida» y «comestible».",[]]},
+
+{"n":"Querer y saber",
+"w":[
+["e","e","a (señala lo que recibe la acción)/a/al","",""],
+["lukin","lúkin","ver/ojo","",""],
+["wile","uíle","querer/necesitar","",""],
+["sona","sóna","saber","",""],
+["telo","télo","agua/líquido","",""],
+["kili","kíli","fruta/verdura","",""]],
+"p":[
+["mi wile lape.","mi uíle lápe.","Yo quiero dormir.",[]],
+["mi moku e kili.","mi móku e kíli.","Yo como fruta.",[]],
+["mi moku e telo.","mi móku e télo.","Yo bebo agua.",[]],
+["ona li wile sona.","óna li uíle sóna.","Él quiere saber.",[]]],
+"g":["La palabrita e","Lo que recibe la acción lleva e delante: mi moku e kili, «yo como fruta». Sin la e cambiaría todo: mi moku kili sería algo como «yo soy comida de fruta». Beber y comer son lo mismo, moku.",[]]},
+
+{"n":"¿Dónde y qué?",
+"w":[
+["ala","ála","no/nada/cero","",""],
+["ni","ni","esto/ese","",""],
+["seme","séme","qué","",""],
+["tawa","táua","ir/hacia/para","",""],
+["lon","lon","estar en/real","",""],
+["tomo","tómo","casa/habitación","",""]],
+"p":[
+["mi lon!","mi lon!","¡Yo estoy aquí!",[]],
+["ona li lape lon tomo mi.","óna li lápe lon tómo mi.","Él duerme en mi casa.",[]],
+["jan seme li moku e telo?","yan séme li móku e télo?","¿Qué persona bebe el agua?",[]],
+["sina wile ala wile e moku?","sína uíle ála uíle e móku?","¿Quieres comida?",[]]],
+"g":["Sí o no","Para preguntar se repite el verbo con ala en medio: sina wile ala wile, «¿quieres o no quieres?». Se contesta repitiendo el verbo, wile, o negándolo, wile ala. No hay palabras para «sí» y «no». Para lo demás se pone seme en el sitio de lo que falta.",[]]},
+
+{"n":"Dar y tener",
+"w":[
+["a","a","ah","",""],
+["o","o","oh (da una orden)/oh","",""],
+["kama","káma","venir/llegar a ser","",""],
+["pana","pána","dar","",""],
+["jo","yo","tener","",""],
+["ijo","íyo","cosa","",""]],
+"p":[
+["o tawa ala.","o táua ála.","No vayas.",[]],
+["mi wile pana.","mi uíle pána.","Yo quiero dar.",[]],
+["ona li wile kama sona.","óna li uíle káma sóna.","Él quiere llegar a saber.",[]],
+["ni li pona tawa mi a!","ni li póna táua mi a!","¡Ah, esto es bueno para mí!",[]]],
+"g":["Aprender y gustar","Kama sona, «llegar a saber», es «aprender». Y «me gusta» se dice «es bueno para mí», pona tawa mi. Con pocas palabras hay que pensar qué quiere decir uno en el fondo, y ahí está la gracia.",[]]},
+
+{"n":"La familia",
+"w":[
+["mama","máma","padre o madre","",""],
+["meli","méli","mujer","",""],
+["mije","míye","hombre","",""],
+["tonsi","tónsi","persona no binaria/persona trans","",""],
+["olin","ólin","querer a alguien","",""],
+["kulupu","kúlupu","grupo/familia","",""]],
+"p":[
+["mi olin e sina.","mi ólin e sína.","Yo te quiero a ti.",[]],
+["ona li mama meli mi.","óna li máma méli mi.","Ella es mi madre.",[]],
+["kulupu li pona.","kúlupu li póna.","El grupo es bueno.",[]],
+["mama mije li lape.","máma míye li lápe.","El padre duerme.",[]]],
+"g":["Lo que describe va detrás","Mama es «padre o madre»; mama meli, «madre», y mama mije, «padre». Lo que describe va siempre detrás, como en español. Jan sama, «persona igual», es «hermano». La mayoría de la gente evita meli y mije si no hacen falta.",[]]},
+
+{"n":"Los animales",
+"w":[
+["soweli","sóueli","animal de tierra","",""],
+["waso","uáso","ave","",""],
+["kala","kála","pez","",""],
+["pipi","pípi","insecto","",""],
+["akesi","ákesi","reptil","",""],
+["kijetesantakalu","kíyetesantakalu","mapache","",""]],
+"p":[
+["kala li tawa.","kála li táua.","El pez va.",[]],
+["waso li lon ala.","uáso li lon ála.","El ave no es real.",[]],
+["soweli li jan ala.","sóueli li yan ála.","El animal no es una persona.",[]],
+["soweli tawa li lape.","sóueli táua li lápe.","El animal de ir duerme.",[]]],
+"g":["El caballo y el mapache","No hay palabra para «gato» o «perro»: los dos son soweli. El caballo es soweli tawa, «animal de ir». Kijetesantakalu es la palabra más larga, y nació como broma del Día de los Inocentes de 2009. Cayó tan bien que se quedó. La segunda frase es un chiste muy conocido de internet.",[]]},
+
+{"n":"Contar",
+"w":[
+["pi","pi","de (agrupa palabras)/de","",""],
+["mute","múte","mucho/muchos","",""],
+["wan","uan","uno","",""],
+["tu","tu","dos","",""],
+["luka","lúka","mano/cinco","",""],
+["ale","ále","todo/cien","",""]],
+"p":[
+["wan, tu, tu wan!","uan, tu, tu uan!","¡Uno, dos, tres!",[]],
+["mi wile lape mute.","mi uíle lápe múte.","Yo quiero dormir mucho.",[]],
+["mi mute li lili ala.","mi múte li líli ála.","Nosotros no somos pequeños.",[]],
+["mi tawa tomo pi kama sona.","mi táua tómo pi káma sóna.","Yo voy a la casa de llegar a saber.",[]]],
+"g":["Los números se suman","Tres es «dos uno», tu wan; cuatro, tu tu; seis, luka wan. Mucha gente se conforma con «uno, dos, muchos». Pi junta lo que viene detrás: tomo pi kama sona es «casa de (llegar a saber)», la escuela.",[]]},
+
+{"n":"El mundo",
+"w":[
+["suno","súno","sol/luz","",""],
+["mun","mun","luna","",""],
+["sewi","séui","arriba/sagrado","",""],
+["ma","ma","tierra/país","",""],
+["kasi","kási","planta","",""],
+["kon","kon","aire/espíritu","",""]],
+"p":[
+["tomo li suno.","tómo li súno.","La casa es de luz.",[]],
+["ma sina li ma seme?","ma sína li ma séme?","¿Qué país es tu país?",[]],
+["mi jan pi ma ale.","mi yan pi ma ále.","Yo soy persona de toda la tierra.",[]],
+["o suno!","o súno!","¡Luz!",[]]],
+"g":["Los nombres propios","Los nombres de países y personas se adaptan y van detrás de una palabra corriente: ma Epanja es España, y jan Mawija, María. Solo hay catorce letras, y nunca van dos consonantes juntas, salvo si la primera es n.",[]]},
+
+{"n":"Los colores",
+"w":[
+["loje","lóye","rojo","",""],
+["jelo","yélo","amarillo","",""],
+["laso","láso","azul/verde","",""],
+["walo","uálo","blanco","",""],
+["pimeja","pímeya","negro/oscuro","",""],
+["kule","kúle","color","",""]],
+"p":[
+["kasi li laso.","kási li láso.","La planta es verde.",[]],
+["kasi kule li walo.","kási kúle li uálo.","La planta de color es blanca.",[]],
+["tomo tawa mi li loje.","tómo táua mi li lóye.","Mi casa de ir es roja.",[]],
+["kasi kule ale li loje ala.","kási kúle ále li lóye ála.","No todas las plantas de color son rojas.",[]]],
+"g":["Mezclar palabras y colores","Laso es azul y verde a la vez. El morado es laso loje, y el naranja, loje jelo. Kasi kule, «planta de color», es «flor». Tomo tawa, «casa de ir», es «coche».",[]]},
+
+{"n":"El cuerpo",
+"w":[
+["sijelo","síyelo","cuerpo","",""],
+["lawa","láua","cabeza/dirigir","",""],
+["uta","úta","boca","",""],
+["noka","nóka","pie/pierna","",""],
+["pilin","pílin","sentir/corazón","",""],
+["kute","kúte","oír/oreja","",""]],
+"p":[
+["toki! sina pilin seme?","tóki! sína pílin séme?","¡Hola! ¿Qué sientes?",[]],
+["mi pilin lape ala.","mi pílin lápe ála.","Yo no siento sueño.",[]],
+["kute sina li lili mute.","kúte sína li líli múte.","Tus orejas son muy pequeñas.",[]],
+["jan lawa li kama.","yan láua li káma.","La persona que dirige viene.",[]]],
+"g":["¿Qué tal?","Sina pilin seme, «¿qué sientes?», es la manera normal de preguntar qué tal. Jan lawa, «persona cabeza», puede ser un rey, un jefe o un alcalde.",[]]},
+
+{"n":"El tiempo",
+"w":[
+["tenpo","ténpo","tiempo","",""],
+["la","la","si, cuando (separa la situación)/si/cuando","",""],
+["pini","píni","acabar/pasado","",""],
+["sin","sin","nuevo/otra vez","",""],
+["open","ópen","abrir/empezar","",""],
+["awen","áuen","quedarse/seguir","",""]],
+"p":[
+["tenpo ale la sewi li lon.","ténpo ále la séui li lon.","En todo tiempo, lo sagrado es real.",[]],
+["mi awen lon tomo.","mi áuen lon tómo.","Yo me quedo en casa.",[]],
+["tenpo suno pini la mi moku ala.","ténpo súno píni la mi móku ála.","En el tiempo de sol pasado, yo no comí.",[]],
+["mi wile kute sin e ni.","mi uíle kúte sin e ni.","Yo quiero oír esto otra vez.",[]]],
+"g":["La palabrita la","Delante de la va la situación, y detrás, lo que pasa. Con ella se dice el tiempo: tenpo suno pini, «el tiempo de sol pasado», es «ayer», y tenpo pini, «en el pasado». También sirve para «si»: sina suli la mi lili, «si tú eres grande, yo soy pequeño».",[]]},
+
+{"n":"Porque y como",
+"w":[
+["ken","ken","poder/quizá","",""],
+["kepeken","képeken","usar/con","",""],
+["tan","tan","desde/porque","",""],
+["sama","sáma","igual/como","",""],
+["taso","táso","pero/solo","",""],
+["anu","ánu","o","",""]],
+"p":[
+["mi ken lukin.","mi ken lúkin.","Yo puedo ver.",[]],
+["mi moku kepeken luka.","mi móku képeken lúka.","Yo como con la mano.",[]],
+["ni li lon tan seme?","ni li lon tan séme?","¿Por qué es esto real?",[]],
+["sina lukin sama mama sina.","sína lúkin sáma máma sína.","Tú te ves igual que tu madre.",[]],
+["mi pona anu seme?","mi póna ánu séme?","¿Yo soy bueno, o qué?",[]]],
+"g":["¿O qué?","Tan seme, «desde qué», es «por qué». Y anu seme, «o qué», al final de la frase, la convierte en pregunta, como en español.",[]]},
+
+{"n":"Hacer cosas",
+"w":[
+["ilo","ílo","herramienta/máquina","",""],
+["lipu","lípu","papel/libro","",""],
+["sitelen","sítelen","dibujo/escribir","",""],
+["nimi","ními","palabra/nombre","",""],
+["nanpa","nánpa","número","",""],
+["pali","páli","trabajar/hacer","",""]],
+"p":[
+["mi pali e ijo mute.","mi páli e íyo múte.","Yo hago muchas cosas.",[]],
+["nimi ni li pona tawa mi.","ními ni li póna táua mi.","Este nombre es bueno para mí.",[]],
+["mi kama sona e nimi sin.","mi káma sóna e ními sin.","Yo llego a saber palabras nuevas.",[]],
+["suno ni li suno nanpa wan.","súno ni li súno nánpa uan.","Este sol es el sol número uno.",[]]],
+"g":["Una escritura de dibujos","El toki pona se escribe con nuestras letras, pero tiene también una escritura de dibujitos, uno por palabra, que se llama sitelen pona. El de ma es una cruz dentro de un círculo, y el de suno, un sol. Ilo toki, «máquina de hablar», es el teléfono.",[]]},
+
+{"n":"Frío y calor",
+"w":[
+["seli","séli","calor/fuego","",""],
+["lete","léte","frío","",""],
+["kiwen","kíuen","piedra/duro","",""],
+["ko","ko","polvo/masa","",""],
+["len","len","ropa/tela","",""],
+["poki","póki","caja/recipiente","",""]],
+"p":[
+["mi wile e ko lete.","mi uíle e ko léte.","Yo quiero polvo frío.",[]],
+["ona mute li lete ala.","óna múte li léte ála.","Ellos no tienen frío.",[]],
+["o open e poki ni.","o ópen e póki ni.","Abre esta caja.",[]],
+["ni li telo kasi seli.","ni li télo kási séli.","Esto es agua caliente de planta.",[]]],
+"g":["Adivina qué es","Polvo frío, ko lete, es la nieve. Agua caliente de planta, telo kasi seli, es el té. Muchas veces hablar toki pona es jugar a las adivinanzas.",[]]},
+
+{"n":"Dentro y fuera",
+"w":[
+["insa","ínsa","dentro/barriga","",""],
+["anpa","ánpa","abajo","",""],
+["monsi","mónsi","detrás/espalda","",""],
+["sinpin","sínpin","delante/cara/pared","",""],
+["poka","póka","lado","",""],
+["supa","súpa","mesa/superficie","",""]],
+"p":[
+["ijo li lon anpa ni.","íyo li lon ánpa ni.","Una cosa está abajo de esto.",[]],
+["ona li tawa insa tomo.","óna li táua ínsa tómo.","Él va dentro de la casa.",[]],
+["mi ken ala tawa insa ni.","mi ken ála táua ínsa ni.","Yo no puedo ir dentro de esto.",[]],
+["sinpin ona li pona lukin.","sínpin óna li póna lúkin.","Su cara es buena de ver.",[]]],
+"g":["Los sitios son cosas","«Encima de la mesa» se dice lon sewi supa, «estar en lo de arriba de la mesa». Pona lukin, «bueno de ver», es «guapo». Supa lape, «superficie de dormir», es la cama.",[]]},
+
+{"n":"Fuerte y raro",
+"w":[
+["nasin","násin","camino/manera","",""],
+["nasa","nása","raro/loco","",""],
+["wawa","uáua","fuerte","",""],
+["ante","ánte","diferente/cambiar","",""],
+["weka","uéka","lejos/quitar","",""],
+["en","en","y","",""]],
+"p":[
+["jan nasa li pona tawa mi.","yan nása li póna táua mi.","La persona rara es buena para mí.",[]],
+["mi suli li wawa.","mi súli li uáua.","Yo soy grande y fuerte.",[]],
+["ni li nasin mi.","ni li násin mi.","Esta es mi manera.",[]],
+["kon en sijelo li sama ala.","kon en síyelo li sáma ála.","El espíritu y el cuerpo no son iguales.",[]]],
+"g":["Dos maneras de decir «y»","En une a los que hacen algo: kon en sijelo. Pero para lo que hacen se repite li: mi suli li wawa, «soy grande y fuerte». Y en lo que recibe la acción se repite e.",[]]},
+
+{"n":"De compras",
+"w":[
+["pan","pan","pan/cereal","",""],
+["suwi","súui","dulce/mono","",""],
+["soko","sóko","seta","",""],
+["namako","námako","especia/de más","",""],
+["mani","máni","dinero","",""],
+["esun","ésun","tienda/comprar","",""]],
+"p":[
+["akesi li suwi a!","ákesi li súui a!","¡Ah, el reptil es dulce!",[]],
+["mi moku e pan walo.","mi móku e pan uálo.","Yo como cereal blanco.",[]],
+["mi esun e soweli tawa.","mi ésun e sóueli táua.","Yo compro un animal de ir.",[]],
+["moku telo soko li pona tawa mi.","móku télo sóko li póna táua mi.","La comida líquida de seta es buena para mí.",[]]],
+"g":["Las palabras que llegaron después","Soko y namako no estaban entre las 120 del primer libro. En 2021 Sonja Lang publicó un diccionario hecho con respuestas de la gente, y recogió 17 más, que se usan menos. En el curso las verás marcadas en la última parte.",[]]},
+
+{"n":"Lo malo",
+"w":[
+["moli","móli","morir/matar","",""],
+["utala","útala","pelear/guerra","",""],
+["pakala","pákala","romper/error","",""],
+["alasa","álasa","buscar/cazar","",""],
+["jaki","yáki","sucio/asqueroso","",""],
+["monsuta","mónsuta","miedo/monstruo","",""]],
+"p":[
+["mi pakala suli.","mi pákala súli.","Yo he roto algo grande.",[]],
+["utala ala li ken.","útala ála li ken.","No pelear es posible.",[]],
+["ona li alasa e seme?","óna li álasa e séme?","¿Qué busca él?",[]],
+["ni li jaki tawa mi.","ni li yáki táua mi.","Esto es asqueroso para mí.",[]]],
+"g":["Lo malo también es sencillo","Pakala se usa como exclamación cuando algo sale mal, más o menos «¡mecachis!». Utala ala, «no guerra», es la paz.",[]]},
+
+{"n":"Jugar",
+"w":[
+["musi","músi","jugar/divertido","",""],
+["kalama","kálama","sonido","",""],
+["mu","mu","voz de animal/miau/guau/muu","",""],
+["lupa","lúpa","agujero/puerta","",""],
+["sike","síke","círculo/año","",""],
+["palisa","pálisa","palo","",""]],
+"p":[
+["mi wile musi.","mi uíle músi.","Yo quiero jugar.",[]],
+["musi li pini.","músi li píni.","El juego ha acabado.",[]],
+["mi kute e kalama jan.","mi kúte e kálama yan.","Yo oigo un sonido de persona.",[]],
+["ni li lupa suno.","ni li lúpa súno.","Esto es un agujero de luz.",[]],
+["mi olin e kili sike!","mi ólin e kíli síke!","¡Yo quiero a la fruta de círculo!",[]]],
+"g":["Mu","Mu es cualquier voz de animal: miau, guau y muu. Es la única palabra que está de broma, o casi. Kalama musi, «sonido divertido», es la música. Lupa suno, «agujero de luz», la ventana.",[]]},
+
+{"n":"Las partes",
+"w":[
+["linja","línya","hilo/pelo","",""],
+["nena","néna","bulto/montaña/nariz","",""],
+["selo","sélo","piel","",""],
+["unpa","únpa","tener relaciones sexuales","",""],
+["misikeke","mísikeke","medicina","",""],
+["leko","léko","cuadrado/bloque","",""]],
+"p":[
+["linja sina li pona lukin.","línya sína li póna lúkin.","Tu pelo es bueno de ver.",[]],
+["mi pilin e pan kepeken nena.","mi pílin e pan képeken néna.","Yo siento el pan con la nariz.",[]],
+["mi weka e selo tan kili.","mi uéka e sélo tan kíli.","Yo quito la piel de la fruta.",[]],
+["o awen lon kulupu linja.","o áuen lon kúlupu línya.","Quedaos en grupo de hilo.",[]]],
+"g":["Formas","Muchas palabras hablan de formas, no de cosas: linja es todo lo largo y flexible, palisa, lo largo y duro, sike, lo redondo, y nena, lo que sobresale. Kulupu linja, «grupo de hilo», es una fila.",[]]},
+
+{"n":"Las diecisiete de después",
+"w":[
+["kin","kin","también","",""],
+["oko","óko","ojo (solo el ojo)/ojo","",""],
+["ali","áli","todo (otra forma de ale)/todo","",""],
+["kipisi","kípisi","cortar","",""],
+["lanpan","lánpan","coger/robar","",""],
+["meso","méso","medio","",""]],
+"p":[
+["mi kin li lon ni.","mi kin li lon ni.","Yo también estoy en esto.",[]],
+["jan li jo e oko tu.","yan li yo e óko tu.","La persona tiene dos ojos.",[]],
+["tenpo ali la mi ante.","ténpo áli la mi ánte.","En todo tiempo, yo soy diferente.",[]],
+["seme li kama lanpan?","séme li káma lánpan?","¿Qué han robado?",[]]],
+"g":["Se usan menos","Kin, oko, kipisi, lanpan y meso son de las 17 que recogió el diccionario de 2021, y no todo el mundo las usa. Ali es solo otra manera de decir ale, para que no se confunda con ala. También son de esas 17 tonsi, kijetesantakalu, soko, namako, monsuta, misikeke y leko, que ya has visto.",[]]},
+
+{"n":"Las últimas seis",
+"w":[
+["epiku","épiku","genial","",""],
+["jasima","yásima","espejo/reflejar","",""],
+["kokosila","kókosila","hablar otra lengua entre los que hablan toki pona/hablar otra lengua","",""],
+["ku","ku","leer el diccionario de toki pona/leer el diccionario","",""],
+["pu","pu","leer el libro del toki pona/leer el libro","",""],
+["n","n","hum","",""]],
+"p":[
+["mi jo ala e lipu ku.","mi yo ála e lípu ku.","Yo no tengo el libro de leer el diccionario de toki pona.",[]],
+["n, lon, supa ni li tan supa.","n, lon, súpa ni li tan súpa.","Hum, es real: esta superficie es de superficie.",[]]],
+"g":["Ya las sabes todas","Pu y ku son bromas de Sonja Lang: son verbos que quieren decir «usar mi libro» y «usar mi diccionario». Kokosila sale del esperanto, donde se regaña al que habla su propia lengua en una reunión. Con esto has acabado: no hay más palabras. Lo difícil empieza ahora, que es apañarse con ellas.",[]]}]}

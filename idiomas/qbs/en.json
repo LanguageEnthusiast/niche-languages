@@ -1,0 +1,163 @@
+{"niveles":[
+["Everything that is known","The One Ring, Sauron's servants, their towers and peoples, and an orc's insult."]],
+
+"lecciones":[
+{"n":"The Ring",
+"w":[
+["ring","nahzg","","n ahz g"],
+["one/a","ahsh","","ahsh"],
+["and","ahgh","","ahgh"],
+["darkness","boor-zoom","","b oor z oom"],
+["dark","boorz","","b oor z"],
+["in","ee-shee","It goes after the word, not before.","eesh ee"]],
+"f":[
+["to rule them all","door-bah-too-LOOK","","d oor b aht ool ook"],
+["to find them","geem-bah-tool","","g eemb aht ool"]],
+"p":[
+["One ring to rule them all","ahsh nahzg door-bah-too-LOOK"],
+["One ring to find them","ahsh nahzg geem-bah-tool"]],
+"g":["Sauron's language","In Tolkien's books, Sauron invented the Black Speech for all his servants to use. It went badly: hardly any of them learned it well, and the orcs mixed it with whatever they heard. All that is left of the good kind is what is written on the One Ring. Here is the beginning."]},
+
+{"n":"The inscription",
+"w":[
+["to rule","door-baht","","d oor b aht"],
+["to find","geem-baht","","g eemb aht"],
+["to bring","thrah-kaht","","th r ahk aht"],
+["to bind","kreem-paht","","k r eemp aht"],
+["them","-ool","It is stuck to the end of the verb.","ool"],
+["all of them","-ook","It is stuck on after -ul.","ook"]],
+"f":[
+["to bring them all","thrah-kah-too-LOOK","","th r ahk aht ool ook"],
+["in the darkness","boor-zoom-ee-shee","","b oor z oom eesh ee"],
+["to bind them","kreem-pah-tool","","k r eemp aht ool"]],
+"p":[
+["One ring to bring them all","ahsh nahzg thrah-kah-too-LOOK"],
+["And in the darkness to bind them","ahgh boor-zoom-ee-shee kreem-pah-tool"]],
+"g":["Everything stuck together","It is a language that sticks pieces together: durb-at-ul-ûk is “rule-to-them-all”. And burzum-ishi, “darkness-in”. Turkish and Hungarian do the same. With these two lessons you can already read the whole Ring."]},
+
+{"n":"The servants",
+"w":[
+["wraith","gool","","g ool"],
+["ringwraith","nahz-GOOL","","n ahz g ool"],
+["great orc","oo-rook","","oor ook"],
+["war troll","oh-log","","ol og"],
+["slave","snah-gah","","s n ahg ah"],
+["people/folk","hy","","h ah ee"]],
+"g":["Nazg and gûl","The nine kings who fell under Sauron's power are the Nazgûl: nazg, “ring”, and gûl, “wraith”. The big orcs called the small ones snaga, “slave”."]},
+
+{"n":"Towers and peoples",
+"w":[
+["tower","loog","","l oog"],
+["dark tower","loog-BOORZ","The Barad-dûr of Sindarin.","l oog b oor z"],
+["people of the great orcs","oo-rook-hy","","oor ook h ah ee"],
+["people of the trolls","oh-log-hy","","ol og h ah ee"],
+["people of the wild men","oh-ghor-hy","","ogh or h ah ee"],
+["fire","ghahsh","","gh ah sh"]],
+"g":["The adjective goes after","Lug búrz is “tower dark”, with the adjective after the noun, the other way round from English. Ghâsh is heard by the Company from the orcs in Moria: it announces that something with fire is coming."]},
+
+{"n":"The orc's insult",
+"w":[
+["cesspool","bah-gronk","","b ahg r onk"],
+["dung","poosh-doog","","p oosh d oog"],
+["fool","glob","","g l ob"],
+["great/big","BOO-bosh","","b oob h osh"],
+["bah","sky","","s k ah ee"],
+["ugh","shah","","sh ah"]],
+"f":[
+["Uglúk","oo-GLOOK","The chief of the orcs of Isengard.","oog l ook"],
+["to the","oo","","oo"],
+["Saruman fool","sah-roo-mahn-glob","","s ahr oom ahn g l ob"]],
+"p":[
+["Uglúk to the cesspool!","oo-GLOOK oo bah-gronk!"],
+["Ugh! The dung, the great Saruman fool, bah!","shah! poosh-doog sah-roo-mahn-glob BOO-bosh, sky!"]],
+"g":["Orc against orc","An orc from Mordor curses those of Saruman. It is spoiled Black Speech, the kind soldiers spoke. Tolkien translated it in several ways over the years: here you have one of them."]},
+
+{"n":"Leftovers",
+"w":[
+["old man","shahr-KOO","From here comes Sharkey, Saruman's nickname in the Shire.","sh ahr k oo"],
+["man of Gondor","tahrk","","t ahr k"],
+["foul water","bahg","It is a guess, taken from bagronk.","b ahg"],
+["pit","ronk","It is a guess, taken from bagronk.","r onk"],
+["droppings","poosh","It is a guess, taken from pushdug.","p oosh"],
+["filth","doog","It is a guess, taken from pushdug.","d oog"]],
+"g":["This is as far as everything goes","With this you have seen almost every word of the Black Speech that Tolkien left. He found it so ugly that when a reader sent him a cup engraved with the Ring's inscription, he only used it as an ashtray. The rest that goes around, like the Black Speech of the films, was invented by others."]}],
+
+"poemas":{"titulo":"Texts","texto":"Everything written in Black Speech fits here. Tap a line to see what it says.",
+"poemas":[
+{"n":"The One Ring",
+"d":"The Lord of the Rings, 1954",
+"c":"The inscription on the Ring. It can only be seen when it is thrown into the fire.",
+"v":[
+["One ring to rule them all,","",[["one",""],["ring",""],["to rule them all",""]]],
+["one ring to find them,","",[["one",""],["ring",""],["to find them",""]]],
+["one ring to bring them all","",[["one",""],["ring",""],["to bring them all",""]]],
+["and in the darkness to bind them.","",[["and",""],["in the darkness",""],["to bind them",""]]]],
+"q":[
+["How many rings does it name?","One","Three","Nine"],
+["Where does it bind them?","In the darkness","In the tower","In the fire"],
+["When can the letters be seen?","When it is thrown into the fire","At night","Under water"]]},
+
+{"n":"The curse",
+"d":"The Lord of the Rings, 1954",
+"c":"What an orc from Mordor growls while Merry and Pippin are being carried off.",
+"v":[
+["Uglúk to the cesspool!","",[["the chief of the orcs of Isengard",""],["to the",""],["cesspool",""]]],
+["Ugh! The dung, the great Saruman fool, bah!","",[["ugh",""],["dung",""],["Saruman fool",""],["great",""],["bah",""]]]],
+"q":[
+["Who does he insult?","Uglúk and Saruman","Sauron","The hobbits"],
+["Where does he send Uglúk?","To a cesspool","To the tower","To the fire"]]}]},
+
+"alfabeto":{"texto":"The inscription on the Ring is in Elvish letters, the tengwar, because the Black Speech had no letters of its own: Gandalf says they are Elvish, of an ancient mode. The vowels are signs placed above the consonant that comes after them, the other way round from Quenya. Here are only the ones that are needed. Tap one to see its name and an example.",
+"letras":[
+["","t","A stem and a curve."],
+["","p","Like t, with the curve closed."],
+["","k","The curve, closed and on the left."],
+["","d","The t with two curves."],
+["","b","The p with two curves."],
+["","g","The k with two curves."],
+["","th","The th in “think”. Like t, with the stem going up."],
+["long calma","sh","With a stem above and below."],
+["long ungwe","gh","A g that rasps in the throat."],
+["","n","Two curves without a stem."],
+["","m","Like n, closed."],
+["","r","The r before a consonant."],
+["","r","The r before a vowel."],
+["","l",""],
+["","z","It buzzes, as in “zoo”."],
+["","s",""],
+["","h","With air, as in “house”."],
+["","ah","Three dots. On the little stick, if there is no consonant after it."],
+["","ee","A dot."],
+["","oog","The hook is u, and it is read before the letter: u and then g."],
+["","ool","Two hooks: the long u."],
+["","eemb","The little wave puts an m in front."]],
+"grupos":[
+"With one curve, no voice: t, p, k. With two, voice: d, b, g. It is the same rule as in Elvish.",
+"The stem going up, or both ways, lets the air through.",
+"The rest. There are two r's, depending on what comes after.",
+"The vowels. Remember: first you read the sign and then the letter."],
+"ejemplos":[],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Invented languages",
+"Languages of Tolkien",
+"Black Speech"
+],
+"hablantes": "Nobody",
+"detalle": "Tolkien left some thirty words.",
+"historia": [
+"Tolkien invented it for the inscription on the Ring, in the 1940s. He wanted it to be harsh and ugly."
+],
+"fuentes": [
+[
+"Ardalambion, de Helge Fauskanger",
+"https://ardalambion.net/orkish.htm"
+]
+]
+},
+
+"arte":"A black plain with rivers of lava, an erupting volcano, a dark tower full of battlements and, in front, a gold ring with marks of fire on a rock",
+
+"creditos":"# Sources of the Black Speech course\n\nA fan-made course, unofficial and with no connection to the heirs of J. R. R. Tolkien or his publishers. The Black Speech was invented by Tolkien (1892-1973), and his works are still under copyright. Here there are only single words and two very short quotations, with their origin.\n\nWords and sentences: from the list and the commentary of [Ardalambion](https://ardalambion.net/orkish.htm), by Helge Fauskanger. Whatever is a guess says so. Tark was put in from memory: it is in appendix F.\n\nPronunciation: approximate. Where the stress fell is not known.\n\nWriting: tengwar, as in the inscription on the Ring. A program of the course converts them, checked against the sample text of the font's author. For words that are not on the Ring it is a reconstruction.\n\nFont: [Alcarin Tengwar](https://github.com/Tosche/Alcarin-Tengwar), by Toshi Omagari, under the SIL OFL 1.1 licence.\n\nGrammar and culture notes: our own. No specialist has reviewed them.\n\nFlag (`banderas/lengua-negra.svg`), cover and border: our own drawings, invented for the app. They do not copy the books or the films.\n\n## The Ring\n- Ash nazg durbatulûk — One ring to rule them all (“The Lord of the Rings”, book II, chapter 2, in [Ardalambion](https://ardalambion.net/orkish.htm))\n- Ash nazg gimbatul — One ring to find them (“The Lord of the Rings”, book II, chapter 2, in [Ardalambion](https://ardalambion.net/orkish.htm))\n\n## The inscription\n- Ash nazg thrakatulûk — One ring to bring them all (“The Lord of the Rings”, book II, chapter 2, in [Ardalambion](https://ardalambion.net/orkish.htm))\n- Agh burzum-ishi krimpatul — And in the darkness to bind them (“The Lord of the Rings”, book II, chapter 2, in [Ardalambion](https://ardalambion.net/orkish.htm))\n\n## The orc's insult\n- Uglúk u bagronk! — Uglúk to the cesspool! (“The Lord of the Rings”, book III, chapter 3, in [Ardalambion](https://ardalambion.net/orkish.htm))\n- Sha! pushdug Saruman-glob búbhosh, skai! — Ugh! The dung, the great Saruman fool, bah! (“The Lord of the Rings”, book III, chapter 3, in [Ardalambion](https://ardalambion.net/orkish.htm))\n"}

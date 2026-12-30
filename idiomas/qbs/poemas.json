@@ -1,0 +1,198 @@
+{
+"titulo": "Textos",
+"texto": "Lo que hay escrito en lengua negra cabe aquí entero. Toca una línea para ver qué dice.",
+"poemas": [
+{
+"a": "J. R. R. Tolkien",
+"n": "El Anillo Único",
+"d": "El Señor de los Anillos, 1954",
+"c": "La inscripción del Anillo. Solo se ve cuando se echa al fuego.",
+"v": [
+[
+"  ",
+"Ash nazg durbatulûk,",
+"Un anillo para gobernarlos a todos,",
+[
+[
+"",
+"Ash",
+"un"
+],
+[
+"",
+"nazg",
+"anillo"
+],
+[
+"",
+"durbatulûk",
+"para gobernarlos a todos"
+]
+]
+],
+[
+"  ",
+"ash nazg gimbatul,",
+"un anillo para encontrarlos,",
+[
+[
+"",
+"ash",
+"un"
+],
+[
+"",
+"nazg",
+"anillo"
+],
+[
+"",
+"gimbatul",
+"para encontrarlos"
+]
+]
+],
+[
+"  ",
+"ash nazg thrakatulûk",
+"un anillo para traerlos a todos",
+[
+[
+"",
+"ash",
+"un"
+],
+[
+"",
+"nazg",
+"anillo"
+],
+[
+"",
+"thrakatulûk",
+"para traerlos a todos"
+]
+]
+],
+[
+"  ",
+"agh burzum-ishi krimpatul.",
+"y en la oscuridad para atarlos.",
+[
+[
+"",
+"agh",
+"y"
+],
+[
+"",
+"burzum-ishi",
+"en la oscuridad"
+],
+[
+"",
+"krimpatul",
+"para atarlos"
+]
+]
+]
+],
+"q": [
+[
+"¿Cuántos anillos nombra?",
+"Uno",
+"Tres",
+"Nueve"
+],
+[
+"¿Dónde los ata?",
+"En la oscuridad",
+"En la torre",
+"En el fuego"
+],
+[
+"¿Cuándo se ven las letras?",
+"Al echarlo al fuego",
+"De noche",
+"Bajo el agua"
+]
+]
+},
+{
+"a": "J. R. R. Tolkien",
+"n": "La maldición",
+"d": "El Señor de los Anillos, 1954",
+"c": "Lo que gruñe un orco de Mordor mientras lleva presos a Merry y a Pippin.",
+"v": [
+[
+"  ",
+"Uglúk u bagronk!",
+"¡Uglúk al pozo negro!",
+[
+[
+"",
+"Uglúk",
+"el jefe de los orcos de Isengard"
+],
+[
+"",
+"u",
+"al"
+],
+[
+"",
+"bagronk",
+"pozo negro"
+]
+]
+],
+[
+"    ",
+"Sha! pushdug Saruman-glob búbhosh, skai!",
+"¡Puaj! ¡El estiércol, el gran necio de Saruman, bah!",
+[
+[
+"",
+"Sha",
+"puaj"
+],
+[
+"",
+"pushdug",
+"estiércol"
+],
+[
+"",
+"Saruman-glob",
+"necio de Saruman"
+],
+[
+"",
+"búbhosh",
+"gran"
+],
+[
+"",
+"skai",
+"bah"
+]
+]
+]
+],
+"q": [
+[
+"¿A quién insulta?",
+"A Uglúk y a Saruman",
+"A Sauron",
+"A los hobbits"
+],
+[
+"¿Adónde manda a Uglúk?",
+"A un pozo negro",
+"A la torre",
+"Al fuego"
+]
+]
+}
+]
+}

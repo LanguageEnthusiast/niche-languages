@@ -1,0 +1,127 @@
+{"niveles":[
+["A0","Todo lo que se sabe","Los enanos, su grito de guerra, la tumba de Balin, las montañas de Moria, el trabajo de la piedra y los nombres.",[0,1,2,3,4,5,6,7,8,9,10]]],
+"lecciones":[
+{"n":"Los enanos",
+"w":[
+["","khuzd","enano","kʰ u z d","","kʰuzd"],
+["","khazâd","enanos/los enanos","kʰ a z aa d","","kʰazáad"],
+["","uzbad","señor","muda u z b a d","","uzbad"],
+["","rukhs","orco","r u kʰ s","","rukʰs"],
+["","rakhâs","orcos","r a kʰ aa s","","rakʰáas"],
+["","Mahal","el Hacedor","m a j a l","El nombre que dan los enanos a Aulë, el que los hizo.","majal"]],
+"g":["Una lengua secreta","El khuzdul es la lengua de los enanos de Tolkien. En los libros no se la enseñan casi a nadie: ni siquiera dicen su verdadero nombre, ni lo ponen en las tumbas. Por eso se sabe tan poco, y este curso trae casi todo lo que hay. Las palabras se hacen con consonantes, como en árabe o en hebreo: kh-z-d tiene que ver con los enanos, y cambiando las vocales sale khuzd, «enano», o khazâd, «enanos». Mira cómo rukhs hace lo mismo.",[]]},
+
+{"n":"El grito de guerra",
+"w":[
+["","baruk","hachas de","b a r u k","","baruk"],
+["","aya","sobre","muda a y a","","aya"],
+["","mênu","vosotros","m ee n u","","meenu"],
+["","Tharkûn","el hombre del bastón","tʰ a r k uu n","Así llaman los enanos a Gandalf.","tʰarkúun"],
+["","sigin","largas","s i g i n","","siguin"],
+["","tarâg","barbas","t a r aa g","","taráag"]],
+"f":[
+["","ai-mênu","sobre vosotros","muda a i m ee n u","","ai-meenu"]],
+"p":[
+[" !","Baruk Khazâd!","¡Hachas de los enanos!",[],"baruk kʰazáad!"],
+[" !","Khazâd ai-mênu!","¡Los enanos, sobre vosotros!",[],"kʰazáad ai-meenu!"]],
+"g":["Un grito en dos frases","Es el grito de Gimli en el Abismo de Helm, y uno muy antiguo. No lleva verbo: en khuzdul no hace falta decir «están». Aya se acorta en ai al pegarse a otra palabra. Con esto y con la tumba de Balin se acaban las frases que Tolkien publicó.",[0,1]]},
+
+{"n":"La tumba de Balin",
+"w":[
+["","dûm","salas excavadas","d uu m","","duum"],
+["","gundu","sala subterránea","g u nd u","","gundu"],
+["","Khazad-dûm","mansión de los enanos","kʰ a z a d d uu m","Es Moria.","kʰazad-duum"],
+["","mazarbul","de los archivos","m a z a r b u l","De la cámara de Mazarbul, donde está la tumba.","mazarbul"],
+["","gabil","grande","g a b i l","","gabil"],
+["","gathol","fortaleza","g a tʰ o l","","gatʰol"]],
+"f":[
+["","Balin","Balin","b a l i n","","balin"],
+["","Fundinul","hijo de Fundin","f u nd i n u l","","fundinul"],
+["","Khazaddûmu","de Khazad-dûm","kʰ a z a d d uu m u","","kʰazadduumu"]],
+"p":[
+["   ","Balin Fundinul uzbad Khazaddûmu","Balin, hijo de Fundin, señor de Khazad-dûm",[],"balin fundinul uzbad kʰazadduumu"]],
+"g":["Escrito en piedra","Es lo que dice la losa que encuentra la Compañía en Moria, y está escrito con estas mismas runas. La terminación -ul quiere decir «hijo de» o «de». Balin y Fundin no son sus nombres verdaderos, sino los que usaban con los demás pueblos.",[0]]},
+
+{"n":"La montaña",
+"w":[
+["","inbar","cuerno","muda i n b a r","","inbar"],
+["","baraz","rojo","b a r a z","","baraz"],
+["","zirak","pico","z i r a k","Tolkien dudó entre «pico» y «plata».","zirak"],
+["","zigil","plateado","z i g i l","","ziguil"],
+["","bund","cabeza","b u nd","","bund"],
+["","shathûr","nubes","sh a tʰ uu r","","shatʰúur"]],
+"g":["Piezas de tres consonantes","Tolkien apuntó las raíces de casi todas: b-r-z es «rojo», b-n-d, «cabeza», z-g-l, «plateado». Entre las consonantes se meten las vocales. Con estas seis palabras se hacen los nombres de las tres montañas que hay encima de Moria.",[]]},
+
+{"n":"El agua y la sombra",
+"w":[
+["","kheled","cristal","kʰ e l e d","","kʰeled"],
+["","zâram","lago","z aa r a m","","zaaram"],
+["","kibil","plata","k i b i l","El metal.","kibil"],
+["","nâla","cauce","n aa l a","No es seguro: ni Tolkien lo dejó claro.","naala"],
+["","ûl","arroyos","muda uu l","","uul"],
+["","uzn","sombra","muda u z n","","uzn"]],
+"g":["Una palabra viajera","Los elfos tomaron kheled, «cristal», de los enanos, y dicen heledh. Kibil parece hacer el viaje contrario: se parece mucho a celeb, la «plata» del sindarin.",[]]},
+
+{"n":"Alrededor de Moria",
+"w":[
+["","Barazinbar","cuerno rojo","b a r a z i n b a r","El Caradhras, la montaña cruel.","barazinbar"],
+["","Zirak-zigil","pico de plata","z i r a k z i g i l","","zirak-ziguil"],
+["","Bundushathûr","cabeza en las nubes","b u nd u sh a tʰ uu r","","bundushatʰúur"],
+["","Kheled-zâram","lago de cristal","kʰ e l e d z aa r a m","En español, el Lago Espejo.","kʰeled-zaaram"],
+["","Kibil-nâla","cauce de plata","k i b i l n aa l a","","kibil-naala"],
+["","Azanulbizar","arroyos sombríos","muda a z a n u l b i z a r","","azanulbizar"]],
+"f":[
+["","duban","valle de los","d u b a n","","duban"]],
+"p":[
+[" ","Duban Azanulbizar","Valle de los arroyos sombríos",[],"duban azanulbizar"]],
+"g":["Gimli los sabe de memoria","Gimli nunca los había visto, pero reconoce de lejos las montañas y las nombra una a una. Más tarde Galadriel le dice algunos de estos nombres en su lengua, y al enano se le pasa el enfado.",[0]]},
+
+{"n":"El trabajo de la piedra",
+"w":[
+["","gunud","excavar","g u n u d","","gunud"],
+["","felek","labrar la roca","f e l e k","","felek"],
+["","felak","cincel","f e l a k","","felak"],
+["","Felakgundu","labrador de cuevas","f e l a k g u nd u","","felakgundu"],
+["","bizar","valle/arroyos","b i z a r","Tolkien dio las dos explicaciones.","bizar"],
+["","azan","sombras","muda a z a n","","azan"]],
+"g":["Un elfo con nombre enano","Los enanos llamaron Felakgundu a Finrod, un rey elfo que sabía labrar la piedra. Los elfos lo adaptaron, y quedó Felagund. Fíjate en gunud y gundu: la raíz es la misma, «excavar» y «lo excavado».",[]]},
+
+{"n":"Hablar",
+"w":[
+["","Khuzdul","lengua de los enanos","kʰ u z d u l","","kʰuzdul"],
+["","aglâb","lengua hablada","muda a g l aa b","","agláab"],
+["","iglishmêk","lengua de gestos","muda i g l i sh m ee k","","iglishméek"],
+["","narag","negro","n a r a g","Solo se conoce la raíz, n-r-g, y su forma en un nombre.","narag"],
+["","salôn","que cae deprisa","s a l oo n","Tolkien lo pensó para el nombre de un río.","salóon"],
+["","Sigin-tarâg","los Barbiluengos","s i g i n t a r aa g","La familia de Durin y de Thorin.","siguin-taráag"]],
+"g":["Hablar con las manos","Los enanos tenían otra lengua, de gestos, para entenderse sin que nadie se diera cuenta. Se llamaba iglishmêk, y de ella no se sabe ni un gesto. Aglâb e iglishmêk comparten la raíz g-l.",[]]},
+
+{"n":"Fortalezas y reinos",
+"w":[
+["","Gabilgathol","gran fortaleza","g a b i l g a tʰ o l","","gabilgatʰol"],
+["","Tumunzahar","morada hueca","t u m u n z a j a r","","tumunzajar"],
+["","Nargûn","tierra negra","n a r g uu n","Es Mordor.","nargúun"],
+["","Narag-zâram","lago negro","n a r a g z aa r a m","","narag-zaaram"],
+["","Buzundush","raíz negra","b u z u nd u sh","Un río.","buzundush"],
+["","Gabilân","gran río","g a b i l aa n","","gabiláan"]],
+"g":["Las ciudades de las Montañas Azules","Gabilgathol y Tumunzahar eran las dos grandes ciudades de los enanos en los tiempos antiguos. Los elfos las llamaban Belegost y Nogrod. Las dos se hundieron al final de la Primera Edad.",[]]},
+
+{"n":"Nombres que casi nadie entiende",
+"w":[
+["","Gundabad","montaña donde despertó Durin","g u nd a b a d","","gundabad"],
+["","Nulukkhizdîn","cuevas de Nargothrond","n u l u k kʰ i z d i i n","","nulukkʰizdíin"],
+["","Sharbhund","monte pelado","sh a r b j u nd","La traducción es una suposición.","sharbjund"],
+["","Zigilnâd","río plateado","z i g i l n aa d","","ziguilnáad"],
+["","Uruktharbun","Moria (nombre desechado)/Moria","muda u r u k tʰ a r b u n","","uruktʰarbun"],
+["","Zirakinbar","cuerno de plata (nombre desechado)/cuerno de plata","z i r a k i n b a r","","zirakinbar"]],
+"g":["Lo que Tolkien tachó","Los dos últimos salen en los borradores: Tolkien los probó y los cambió. De Gundabad y Nulukkhizdîn se sabe a qué lugar llaman así, pero no lo que quieren decir.",[]]},
+
+{"n":"Personas",
+"w":[
+["","Azaghâl","señor de Belegost","muda a z a gh aa l","Quizá quiera decir «guerrero».","azagháal"],
+[" ","Gamil Zirak","viejo pico","","Un herrero. La traducción es una suposición.","gamil zirak"],
+["","Mîm","un enano proscrito","m i i m","","miim"],
+["","Khîm","hijo de Mîm","kʰ i i m","","kʰiim"],
+["","Ibun","el otro hijo de Mîm","muda i b u n","","ibun"],
+["","Azanûl","arroyos oscuros (nombre desechado)/arroyos oscuros","muda a z a n uu l","","azanúul"]],
+"g":["Hasta aquí llega todo","Son los pocos nombres de enanos en khuzdul que se conocen: Mîm y sus hijos no tenían reparo en decirlos. Con esta lección has visto casi todas las palabras de la lengua que dejó Tolkien. El khuzdul de las películas y de los juegos lo ha compuesto otra gente.",[]]}]}

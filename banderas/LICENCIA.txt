@@ -2,6 +2,12 @@ circasia.svg está dibujada para la app con el diseño de la bandera circasiana,
 turkmenistan.svg está dibujada para la app, con una versión simplificada de los cinco göl de la bandera de Turkmenistán.
 georgia.svg está dibujada para la app con el diseño oficial de la bandera de Georgia.
 armenia.svg está dibujada para la app con los colores oficiales de la bandera de Armenia.
+toki-pona.svg está dibujada para la app, inspirada en el símbolo del toki pona.
+lengua-negra.svg es un dibujo inventado para la app.
+enoquiano.svg es un dibujo inventado para la app: un serafín con seis alas.
+khuzdul.svg es un dibujo inventado para la app: un enano con armadura de hierro de estilo vikingo.
+quenya.svg es un dibujo inventado para la app.
+sindarin.svg es un dibujo inventado para la app.
 extremadura.svg está dibujada para la app a partir de la bandera de Extremadura.
 xalima.svg es un dibujo inventado para la app: el valle de Jálama no tiene bandera propia conocida.
 canarias.svg está dibujada para la app a partir de la bandera de Canarias.
