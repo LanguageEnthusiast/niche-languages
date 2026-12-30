@@ -26,7 +26,7 @@ const EQ=XE?.equivalencia||ID.equivalencia,seg=x=>x&&EQ?`<small class="eq">${EQ.
 const lec=x=>x?`<span class="lec"><small class="eq">${T`Se lee`}</small>${x}</span>`:'';
 const TR=hay('transliteracion')||hay('pronunciacion'),LA=`lang="${I.codigo}" dir="${I.dir}"`,SB=ID.sobrantes||{};
 // escritura: signos propios del idioma, caracteres que no cuentan al comparar y letras que no se unen a la siguiente
-const ES=ID.escritura||{},cl=s=>[...(s||'')].map(c=>'\\u{'+c.codePointAt(0).toString(16)+'}').join(''),PUN=new RegExp(`[¿?¡!.,;:${cl(ES.puntuacion)}]`,'gu'),IGN=ES.ignorar?new RegExp(`[${cl(ES.ignorar)}]`,'gu'):null,LET=new RegExp(`.[\\p{M}${cl(ES.ignorar)}]*`,'gu');
+const ES=ID.escritura||{},cl=s=>[...(s||'')].map(c=>'\\u{'+c.codePointAt(0).toString(16)+'}').join(''),PUN=new RegExp(`[¿?¡!.,;:${cl(ES.puntuacion)}]`,'gu'),IGN=ES.ignorar?new RegExp(`[${cl(ES.ignorar)}]`,'gu'):null,LET=new RegExp(`.[\\p{M}${cl(ES.ignorar)}${cl(ES.combinan)}]*`,'gu');
 const C0=[];{let n=0;RC.forEach((t,k)=>{C0[k]=n;n+=t.x.length})}
 // audio de textos (t0, t1...) y versos (v0, v1...), numerados en el orden de U y de RD
 const T0=[],V0=[];{let n=0;U.forEach((u,k)=>{T0[k]=n;n+=(u.x||[]).length});n=0;RD.forEach((p,k)=>{V0[k]=n;n+=p.v.length})}

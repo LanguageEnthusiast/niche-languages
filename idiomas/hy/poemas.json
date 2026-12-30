@@ -1,0 +1,584 @@
+{
+"titulo": "Poemas y cuartetas",
+"texto": "Hovhannes Tumanyan (1869-1923) es el poeta más querido de Armenia: sus cuentos en verso los sabe todo el mundo. Sus «cuartetas» tienen solo cuatro versos. Están copiadas de Wikisource. Toca un verso para ver la traducción y las palabras. Las palabras de los textos no salen en las lecciones.",
+"poemas": [
+{
+"a": "Hovhannes Tumanyan",
+"n": "Otoño",
+"d": "1908",
+"c": "Un poema para niños.",
+"v": [
+[
+"Դեղնած դաշտերին",
+"Deġnac dašterin",
+"Sobre los campos amarillos",
+[
+[
+"դեղնած",
+"deġnac",
+"amarillento"
+],
+[
+"դաշտերին",
+"dašterin",
+"sobre los campos"
+]
+]
+],
+[
+"Իջել է աշուն,",
+"Iǰel ē ašun,",
+"ha bajado el otoño,",
+[
+[
+"իջել է",
+"iǰel ē",
+"ha bajado"
+],
+[
+"աշուն",
+"ašun",
+"otoño"
+]
+]
+],
+[
+"Անտառը կրկին",
+"Antaṙə krkin",
+"y el bosque otra vez",
+[
+[
+"անտառը",
+"antaṙə",
+"el bosque"
+],
+[
+"կրկին",
+"krkin",
+"de nuevo"
+]
+]
+],
+[
+"Ներկել է նախշուն։",
+"Nerkel ē naxšun.",
+"lo ha pintado de colores.",
+[
+[
+"ներկել է",
+"nerkel ē",
+"ha pintado"
+],
+[
+"նախշուն",
+"naxšun",
+"de muchos colores"
+]
+]
+],
+[
+"Պաղ-պաղ մեգի հետ",
+"Paġ-paġ megi het",
+"Con la niebla muy fría",
+[
+[
+"պաղ",
+"paġ",
+"frío"
+],
+[
+"մեգի հետ",
+"megi het",
+"con la niebla"
+]
+]
+],
+[
+"Փչում է քամին,",
+"Pʿčʿum ē kʿamin,",
+"sopla el viento,",
+[
+[
+"փչում է",
+"pʿčʿum ē",
+"sopla"
+],
+[
+"քամին",
+"kʿamin",
+"el viento"
+]
+]
+],
+[
+"Քշում է տանում",
+"Kʿšum ē tanum",
+"barre y se lleva",
+[
+[
+"քշում",
+"kʿšum",
+"barre"
+],
+[
+"տանում",
+"tanum",
+"se lleva"
+]
+]
+],
+[
+"Տերևը դեղին։",
+"Terevə deġin.",
+"la hoja amarilla.",
+[
+[
+"տերևը",
+"terevə",
+"la hoja"
+],
+[
+"դեղին",
+"deġin",
+"amarillo"
+]
+]
+],
+[
+"Տխուր հանդերից,",
+"Txur handericʿ,",
+"De los campos tristes,",
+[
+[
+"տխուր",
+"txur",
+"triste"
+],
+[
+"հանդերից",
+"handericʿ",
+"de los campos"
+]
+]
+],
+[
+"Մարդ ու անասուն",
+"Mard u anasun",
+"personas y ganado",
+[
+[
+"մարդ",
+"mard",
+"persona"
+],
+[
+"ու",
+"u",
+"y"
+],
+[
+"անասուն",
+"anasun",
+"ganado"
+]
+]
+],
+[
+"Քաշվում են կամաց",
+"Kʿašvum en kamacʿ",
+"se retiran despacio",
+[
+[
+"քաշվում են",
+"kʿašvum en",
+"se retiran"
+],
+[
+"կամաց",
+"kamacʿ",
+"despacio"
+]
+]
+],
+[
+"Իրենց տունն ու բուն։",
+"Irencʿ tunn u bun.",
+"a su casa y su nido.",
+[
+[
+"իրենց",
+"irencʿ",
+"su, de ellos"
+],
+[
+"տունն",
+"tunn",
+"la casa"
+],
+[
+"բուն",
+"bun",
+"nido"
+]
+]
+]
+],
+"q": [
+[
+"¿Qué ha hecho el otoño con el bosque?",
+"Lo ha pintado de colores",
+"Lo ha talado",
+"Lo ha llenado de nieve"
+],
+[
+"¿Qué se lleva el viento?",
+"La hoja amarilla",
+"La puerta",
+"El nido"
+],
+[
+"¿Quiénes se retiran?",
+"Las personas y el ganado",
+"Los pájaros",
+"Los soldados"
+]
+]
+},
+{
+"a": "Hovhannes Tumanyan",
+"n": "Un mar es mi pena",
+"d": "1917",
+"c": "Una de las cuartetas más conocidas.",
+"v": [
+[
+"Ծով է իմ վիշտն, անափ ու խոր,",
+"Cov ē im vištn, anapʿ u xor,",
+"Un mar es mi pena, sin orilla y honda,",
+[
+[
+"ծով",
+"cov",
+"mar"
+],
+[
+"իմ",
+"im",
+"mi"
+],
+[
+"վիշտն",
+"vištn",
+"la pena"
+],
+[
+"անափ",
+"anapʿ",
+"sin orilla"
+],
+[
+"խոր",
+"xor",
+"hondo"
+]
+]
+],
+[
+"Լիքն ակունքով հազարավոր.",
+"Likʿn akunkʿov hazaravor.",
+"llena de miles de fuentes;",
+[
+[
+"լիքն",
+"likʿn",
+"lleno"
+],
+[
+"ակունքով",
+"akunkʿov",
+"de fuentes"
+],
+[
+"հազարավոր",
+"hazaravor",
+"miles"
+]
+]
+],
+[
+"Իմ զայրույթը լիքն է սիրով,",
+"Im zayruytʿə likʿn ē sirov,",
+"mi ira está llena de amor;",
+[
+[
+"զայրույթը",
+"zayruytʿə",
+"la ira"
+],
+[
+"սիրով",
+"sirov",
+"de amor"
+]
+]
+],
+[
+"Իմ գիշերը՝ լիքն աստղերով։",
+"Im gišerə likʿn astġerov.",
+"mi noche, llena de estrellas.",
+[
+[
+"գիշերը",
+"gišerə",
+"la noche"
+],
+[
+"աստղերով",
+"astġerov",
+"de estrellas"
+]
+]
+]
+],
+"q": [
+[
+"¿Con qué compara la pena?",
+"Con un mar",
+"Con una montaña",
+"Con un lobo"
+],
+[
+"¿De qué está llena su ira?",
+"De amor",
+"De miedo",
+"De nieve"
+],
+[
+"¿Y su noche?",
+"De estrellas",
+"De pájaros",
+"De lluvia"
+]
+]
+},
+{
+"a": "Hovhannes Tumanyan",
+"n": "¿Quién me hace señas?",
+"d": "1918",
+"c": "Los bosques de Lorí, su tierra, lo llaman desde lejos.",
+"v": [
+[
+"Ո՞վ է ձեռքով անում, ո՞վ,",
+"Ov ē jeṙkʿov anum, ov,",
+"¿Quién me hace señas con la mano, quién,",
+[
+[
+"ո՞վ",
+"ov",
+"quién"
+],
+[
+"ձեռքով",
+"jeṙkʿov",
+"con la mano"
+],
+[
+"անում",
+"anum",
+"hace"
+]
+]
+],
+[
+"Հեռվից անթիվ ձեռքերով.",
+"Heṙvicʿ antʿiv jeṙkʿerov.",
+"desde lejos, con manos sin número?",
+[
+[
+"հեռվից",
+"heṙvicʿ",
+"desde lejos"
+],
+[
+"անթիվ",
+"antʿiv",
+"sin número"
+],
+[
+"ձեռքերով",
+"jeṙkʿerov",
+"con manos"
+]
+]
+],
+[
+"Ջա՜ն, հայրենի՛ անտառներ,",
+"J̌an, hayreni antaṙner,",
+"¡Ay, queridos bosques de mi tierra,",
+[
+[
+"ջա՜ն",
+"ǰan",
+"querido"
+],
+[
+"հայրենի՛",
+"hayreni",
+"de la patria"
+],
+[
+"անտառներ",
+"antaṙner",
+"bosques"
+]
+]
+],
+[
+"Դուք եք կանչում ինձ ձեր քով։",
+"Dukʿ ekʿ kančʿum inj jer kʿov.",
+"sois vosotros los que me llamáis a vuestro lado!",
+[
+[
+"դուք",
+"dukʿ",
+"vosotros"
+],
+[
+"կանչում",
+"kančʿum",
+"llamando"
+],
+[
+"ինձ",
+"inj",
+"me"
+],
+[
+"ձեր քով",
+"jer kʿov",
+"a vuestro lado"
+]
+]
+]
+],
+"q": [
+[
+"¿Quién lo llama?",
+"Los bosques de su tierra",
+"Su madre",
+"Un amigo"
+],
+[
+"¿Desde dónde?",
+"Desde lejos",
+"Desde la casa",
+"Desde el mar"
+]
+]
+},
+{
+"a": "Hovhannes Tumanyan",
+"n": "El viejo mundo",
+"d": "1917",
+"c": "Otra cuarteta. Escribe «sk» con una ը delante, tal como se pronuncia.",
+"v": [
+[
+"Հին աշխարհքը ամեն օր",
+"Hin ašxarhkʿə amen ōr",
+"Al viejo mundo, cada día,",
+[
+[
+"հին",
+"hin",
+"viejo"
+],
+[
+"աշխարհքը",
+"ašxarhkʿə",
+"el mundo"
+],
+[
+"ամեն օր",
+"amen ōr",
+"cada día"
+]
+]
+],
+[
+"Հազար մարդ է մտնում նոր,",
+"Hazar mard ē mtnum nor,",
+"entran mil personas nuevas;",
+[
+[
+"հազար",
+"hazar",
+"mil"
+],
+[
+"մարդ",
+"mard",
+"persona"
+],
+[
+"մտնում",
+"mtnum",
+"entrando"
+],
+[
+"նոր",
+"nor",
+"nuevo"
+]
+]
+],
+[
+"Հազար տարվան փորձն ու գործ",
+"Hazar tarvan pʿorjn u gorc",
+"la experiencia y la obra de mil años",
+[
+[
+"տարվան",
+"tarvan",
+"de años"
+],
+[
+"փորձն",
+"pʿorjn",
+"la experiencia"
+],
+[
+"գործ",
+"gorc",
+"obra, trabajo"
+]
+]
+],
+[
+"Ըսկսում է ամեն օր։",
+"Əsksum ē amen ōr.",
+"empiezan cada día.",
+[
+[
+"ըսկսում է",
+"əsksum ē",
+"empieza"
+]
+]
+]
+],
+"q": [
+[
+"¿Cuántas personas nuevas entran cada día?",
+"Mil",
+"Diez",
+"Cien"
+],
+[
+"¿Qué vuelve a empezar?",
+"La obra de mil años",
+"El invierno",
+"La guerra"
+]
+]
+}
+]
+}

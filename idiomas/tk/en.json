@@ -1,0 +1,574 @@
+{"niveles":[
+["The white yurt","Greetings, family, food, the house, animals and nature."],
+["The golden horse","Colours, numbers, the body, describing, verbs and time."],
+["The carpet","The city, asking, reading, the country, travelling and music."]],
+
+"lecciones":[
+{"n":"Hello",
+"w":[
+["hello","thah-LAHM"],
+["good morning","er-tee-reen-GEEDH khah-yɨr-LƗ bol-THOON"],
+["thank you","thahg boh-LOONG"],
+["yes","khah-VAH"],
+["no/there is no","yok"],
+["goodbye","khosh gah-LƗNG"]],
+"f":[
+["of course","el-bet-DEH"],
+["with luck","thoh-VLƗ"],
+["let it be","bol-THOON"]],
+"p":[
+["Yes, of course.","khah-VAH, el-bet-DEH."],
+["Let it be with luck!","thoh-VLƗ bol-THOON."]],
+"g":["The s that isn't an s","In Turkmen, s is said like the th in think, and z, like the th in this. It is almost the only Turkic language that does so. sag boluň is “stay healthy”."]},
+
+{"n":"I and you",
+"w":[
+["I","men"],
+["you","then"],
+["he/she","ol"],
+["we","beedh"],
+["you all/you (polite)/you","theedh"],
+["they","oh-LAHR"]],
+"f":[
+["don't know","bee-leh-MOK"],
+["where from","nee-reh-DEN"],
+["happy","shaht"],
+["going to go","geet-JEK"]],
+"p":[
+["I don't know.","men bee-leh-MOK."],
+["Where are you from?","then nee-reh-DEN?"],
+["I am happy.","men shaht."],
+["I am going to go.","men geet-JEK."]],
+"g":["No verb to be","“I happy”, and that's it: in the present there is no need for “am” or “is”. ol is he, she and it, because there is no gender."]},
+
+{"n":"People",
+"w":[
+["person/man","ah-DAHM"],
+["man (male)/man","er-KEK"],
+["woman","ah-YAHL"],
+["child","chah-GAH"],
+["friend","dotht"],
+["my name","ah-DƗM"]],
+"f":[
+["good (kind)/good","on-GAHT"],
+["people","ah-dahm-LAHR"],
+["bad (wicked)/bad","yah-MAHN"]],
+"p":[
+["They are good people.","oh-LAHR on-GAHT ah-dahm-LAHR."],
+["I am a bad person.","men yah-MAHN ah-DAHM."]],
+"g":["Vowels that match","The plural is -lar or -ler, depending on the vowels of the word: adamlar, people; itler, dogs. Nearly all the endings change this way."]},
+
+{"n":"The family",
+"w":[
+["mother","eh-JEH"],
+["father","kah-KAH"],
+["brother","doh-GAHN"],
+["sister","oo-YAH"],
+["son","oh-GOOL"],
+["daughter/girl","gɨdh"]],
+"f":[
+["my daughter","gɨ-dhɨ-MƗ"],
+["did you see","gör-düng-MEE"],
+["my father","kah-KAHM"],
+["smoking","chee-lee-MEE"],
+["gave up","tah-shlah-DƗ"]],
+"p":[
+["Did you see my daughter?","gɨ-dhɨ-MƗ gör-düng-MEE?"],
+["My father gave up smoking.","kah-KAHM chee-lee-MEE tah-shlah-DƗ."]],
+"g":["My, at the end","An -m at the end is “my”: kakam, my father; ejem, my mother. An -ň is “your”: ejeň, your mother."]},
+
+{"n":"The grandparents' house",
+"w":[
+["grandfather","ah-TAH"],
+["grandmother","eh-NEH"],
+["family","mahsh-gah-LAH"],
+["husband","ehr"],
+["neighbour","gong-SHƗ"],
+["guest","mɨkh-MAHN"]],
+"f":[
+["our guest","mɨkh-mah-nɨ-MƗDH"],
+["be","boh-LOONG"]],
+"p":[
+["Be our guest.","mɨkh-mah-nɨ-MƗDH boh-LOONG."]],
+"g":["The guest comes first","On the steppe, whoever arrives is given bread and tea before being asked anything. ata and ene are the father's parents: the mother's have other names."]},
+
+{"n":"Bread and tea",
+"w":[
+["bread","chö-REK"],
+["water","thoov"],
+["milk","thüyt"],
+["cheese","pay-NEER"],
+["meat","et"],
+["salt","doodh"]],
+"f":[
+["I don't want/don't want","eeth-leh-meh-yeh-REEN"],
+["my friend","doth-TOOM"],
+["wants","eeth-leh-yehr"]],
+"p":[
+["I don't want meat.","et eeth-leh-meh-yeh-REEN."],
+["My friend wants milk.","doth-TOOM thüyt eeth-leh-yehr."]],
+"g":["Bread is respected","çörek is baked on the walls of a clay oven, the tamdyr. It is never thrown away or left upside down. The verb always goes at the end: “meat I-don't-want”."]},
+
+{"n":"Grapes and apples",
+"w":[
+["tea","chy"],
+["coffee","koh-FEH"],
+["wine","chah-KƗR"],
+["apple","ahl-MAH"],
+["grape/grapes","ü-DHÜM"],
+["pomegranate","nahr"]],
+"f":[
+["fell down/fell","gahch-DƗ"],
+["with me","men-DEH"],
+["there is/there are","bahr"]],
+"p":[
+["I have grapes.","men-DEH ü-DHÜM bahr."],
+["The apple fell down.","ahl-MAH gahch-DƗ."]],
+"g":["With me there is","This is how you say that you have something: “with me grapes there are”. The melon, gawun, has its own national holiday in August. Another typical thing is çal, fermented camel's milk, a little sour and fizzy."]},
+
+{"n":"The house",
+"w":[
+["house","öy"],
+["door","gah-PƗ"],
+["window","pen-jee-REH"],
+["table","thtol"],
+["chair","oh-toor-GƗCH"],
+["bed","kroh-VAHT"]],
+"f":[
+["is it open/open","ah-chɨk-MƗ"],
+["locked","gool-PLƗ"],
+["bought/got","ahl-DƗM"]],
+"p":[
+["Is the door open?","gah-PƗ ah-chɨk-MƗ?"],
+["The door is locked.","gah-PƗ gool-PLƗ."],
+["I bought a house.","men öy ahl-DƗM."]],
+"g":["Asking with -my","For a yes-or-no question you add -my or -mi: açyk, open; açykmy, is it open? stol and krowat come from Russian."]},
+
+{"n":"Animals at home",
+"w":[
+["dog","eet"],
+["cat","pee-SHEEK"],
+["horse/name","aht"],
+["cow","thɨ-GƗR"],
+["sheep","goh-YOON"],
+["bird","goosh"]],
+"f":[
+["meows","mah-vlah-YAHR"],
+["isn't sleeping","oo-klah-mah-YAHR"],
+["is not","dehl-DEER"]],
+"p":[
+["The cat meows.","pee-SHEEK mah-vlah-YAHR."],
+["The dog isn't sleeping.","eet oo-klah-mah-YAHR."],
+["The cat is not a person.","pee-SHEEK ah-DAHM dehl-DEER."]],
+"g":["The golden horses","The Akhal-Teke is a Turkmen breed of slender, fast horses, with a coat that shines like metal. It is on the country's coat of arms and has its own holiday in April."]},
+
+{"n":"Wild animals",
+"w":[
+["fish","bah-LƗK"],
+["wolf","mö-JEK"],
+["lion","ahrth-LAHN"],
+["bear","ah-YƗ"],
+["eagle","bür-GÜT"],
+["camel","dü-YEH"]],
+"g":["Ships of the desert","The Karakum desert covers most of the country: its name means “black sand”. Blankets and clothes are made with the hair of the camel, düýe."]},
+
+{"n":"The sky",
+"w":[
+["sun/day","gün"],
+["moon/month","eye"],
+["star","yɨl-DƗDH"],
+["sky","ahth-MAHN"],
+["rain","yah-GƗSH"],
+["snow","gahr"]],
+"f":[
+["falls","yah-GYAHR"],
+["the stars","yɨl-dɨ-dhlah-RƗ"],
+["do you see/see","gö-ryehr-theeng-MEE"],
+["I see/see","gö-ryeh-REEN"]],
+"p":[
+["Rain falls.","yah-GƗSH yah-GYAHR."],
+["Do you see the stars?","then yɨl-dɨ-dhlah-RƗ gö-ryehr-theeng-MEE?"],
+["I see a star.","men yɨl-DƗDH gö-ryeh-REEN"]],
+"g":["Crescent and stars","The flag of Turkmenistan has a crescent moon and five stars, one for each province. The object is marked: -y is “the” when it is known which ones."]},
+
+{"n":"Mountains and rivers",
+"w":[
+["mountain","dahg"],
+["river","deh-RYAH"],
+["sea","den-GEEDH"],
+["tree","ah-GAHCH"],
+["flower","gül"],
+["stone","dahsh"]],
+"f":[
+["in the sea","den-geedh-DEH"],
+["islands","ah-dah-LAHR"]],
+"p":[
+["There are islands in the sea.","den-geedh-DEH ah-dah-LAHR bahr."]],
+"g":["There is and there isn't","bar is “there is”, and ýok, “there isn't”. They are also used for “I have” and “I don't have”. The sea of Turkmenistan is the Caspian; its great river, the Amu Darya."]},
+
+{"n":"Colours",
+"w":[
+["red","gɨ-DHƗL"],
+["white","ahk"],
+["black","gah-RAH"],
+["green","yah-SHƗL"],
+["blue/sky/green","gök"],
+["yellow","thah-RƗ"]],
+"f":[
+["in the sky","gök-DEH"]],
+"p":[
+["The horse is white.","aht ahk."],
+["The horse is black.","aht gah-RAH."],
+["The bird is in the sky.","goosh gök-DEH."]],
+"g":["The red of the carpets","Turkmen carpets are mostly red, dyed with madder root. gök is blue, the sky and even the green of the grass."]},
+
+{"n":"From one to six",
+"w":[
+["one","beer"],
+["two","ee-KEE"],
+["three","üch"],
+["four","dört"],
+["five","behsh"],
+["six","ahl-TƗ"]],
+"f":[
+["my daughter (one of mine)/my daughter","gɨ-DHƗM"],
+["came","gel-DEE"]],
+"p":[
+["I have a daughter.","beer gɨ-DHƗM bahr."],
+["Three people came.","üch ah-DAHM gel-DEE."]],
+"g":["There is a daughter of mine","For “I have a daughter” you say “one my-daughter there is”. And after a number no plural is needed: üç adam, “three person”."]},
+
+{"n":"From seven to a thousand",
+"w":[
+["seven","yeh-DEE"],
+["eight","theh-KEEDH"],
+["nine","doh-KOODH"],
+["ten","on"],
+["hundred","yüdh"],
+["thousand","müng"]],
+"f":[
+["my dollars","doh-lyah-RƗM"]],
+"p":[
+["I don't have a hundred dollars.","yüdh doh-lyah-RƗM yok."]],
+"g":["Counting is easy","Eleven is on bir, “ten one”; twelve, on iki. Twenty is ýigrimi, and thirty, otuz. The currency of the country is the manat."]},
+
+{"n":"The body",
+"w":[
+["head","keh-LYEH"],
+["eye","gödh"],
+["hand","el"],
+["foot/leg","ah-YAHK"],
+["heart","yü-REK"],
+["mouth","ah-GƗDH"]],
+"g":["Vowel harmony","Look at ýürek, süýt or maşgala: front vowels, such as e, ö and ü, go with front ones, and back vowels, a, o, u, with back ones."]},
+
+{"n":"Big and small",
+"w":[
+["big","oo-LƗ"],
+["small","kee-CHEE"],
+["good","goh-VƗ"],
+["bad","er-BET"],
+["new","teh-DHEH"],
+["old","kö-NEH"]],
+"f":[
+["this","boo"],
+["student","oh-koov-CHƗ"],
+["not (short form)/not","dehl"]],
+"p":[
+["This is not small, it is big.","boo kee-CHEE dehl, oo-LƗ"],
+["This fish is good.","boo bah-LƗK goh-VƗ."],
+["This is good coffee.","boo goh-VƗ koh-FEH."],
+["You are a good student.","then goh-VƗ oh-koov-CHƗ."]],
+"g":["Order changes everything","bu balyk gowy is “this fish is good”; bu gowy balyk, “this is a good fish”. As there is no verb, the place of the adjective decides."]},
+
+{"n":"Beautiful and cold",
+"w":[
+["beautiful","oh-vah-DAHN"],
+["hot","gɨdh-GƗN"],
+["cold","thoh-VOOK"],
+["long/tall","oo-DHƗN"],
+["easy","ahng-THAHT"],
+["difficult","kɨn"]],
+"f":[
+["is she beautiful/beautiful","oh-vah-dahn-MƗ"],
+["than her mother","eh-jeh-theen-DEN"],
+["taller","oo-dhɨn-RAHK"]],
+"p":[
+["Is she beautiful?","ol oh-vah-dahn-MƗ?"],
+["She is taller than her mother.","ol eh-jeh-theen-DEN oo-dhɨn-RAHK."]],
+"g":["More than","To compare, you add -rak or -räk to the adjective, and -dan or -den to the other person: “she her-mother-than taller”."]},
+
+{"n":"Coming and going",
+"w":[
+["to go","geet-MEK"],
+["to come","gel-MEK"],
+["to eat","eey-MEK"],
+["to drink","eech-MEK"],
+["to sleep","oo-klah-MAHK"],
+["to see","gör-MEK"]],
+"f":[
+["want to sleep","oo-klah-mahk-CHƗ"]],
+"p":[
+["I don't want to eat.","eey-MEK eeth-leh-meh-yeh-REEN."],
+["I want to sleep.","men oo-klah-mahk-CHƗ."]],
+"g":["The infinitive","It ends in -mak or -mek, depending on the vowels: uklamak, to sleep; gelmek, to come. Add -çy and it means that you intend to do it."]},
+
+{"n":"Speaking and writing",
+"w":[
+["to speak","gür-leh-MEK"],
+["to read/to study","oh-kah-MAHK"],
+["to write","yahdh-MAHK"],
+["to know","beel-MEK"],
+["to want","eeth-leh-MEK"],
+["to work","ee-shleh-MEK"]],
+"g":["A little tail that matters","islemek is “to want”, and işlemek, “to work”: the only change is the ş, which sounds sh. Turkmen has been written in Arabic, Latin and Cyrillic letters. Today's Latin alphabet dates from 1993."]},
+
+{"n":"Today and tomorrow",
+"w":[
+["today","shoo gün"],
+["tomorrow","er-TEER"],
+["yesterday","düyn"],
+["now","kheh-DHEER"],
+["daytime/day","gün-DEEDH"],
+["night/at night","gee-JEH"]],
+"f":[
+["have to work","ee-shleh-meh-LEE"],
+["very","ö-rehn"],
+["was born","doh-gool-DƗ"],
+["weather","khoh-VAH"],
+["windy","sheh-mah-LYƗ"]],
+"p":[
+["Today the weather is windy.","shoo gün khoh-VAH sheh-mah-LYƗ."],
+["Now we have to work.","beedh kheh-DHEER ee-shleh-meh-LEE."],
+["The night is very cold.","gee-JEH ö-rehn thoh-VOOK"],
+["She was born yesterday.","ol düyn doh-gool-DƗ."]],
+"g":["Must, with -meli","işlemek is “to work”, and işlemeli, “must work”. The word in front says who has to do it: biz, we."]},
+
+{"n":"The week",
+"w":[
+["Monday","doo-shen-BEH"],
+["Friday","ah-NAH"],
+["Saturday","shen-BEH"],
+["Sunday","yeks-hen-BEH"],
+["week","khep-DEH"],
+["year","yɨl"]],
+"p":[
+["Tomorrow is Monday.","er-TEER doo-shen-BEH."]],
+"g":["Months with a name of their own","From 2002 to 2008 President Niyazov changed the names of the months: January was called Türkmenbaşy, after himself, and April, after his mother. Later the usual ones came back."]},
+
+{"n":"The seasons",
+"w":[
+["spring","yahdh"],
+["summer","toh-MOOTH"],
+["autumn/fall","güydh"],
+["winter","gɨsh"],
+["wind","yel"],
+["hour/clock","thah-GAHT"]],
+"f":[
+["at eight","theh-keedh-DEH"],
+["to school","mek-deh-BEH"],
+["I go/go","gee-jeh-REEN"]],
+"p":[
+["I go to school at eight o'clock.","thah-GAHT theh-keedh-DEH mek-deh-BEH gee-jeh-REEN."]],
+"g":["To and in","-a or -e is “to”: mekdebe, to school. -da or -de is “in” or “at”: sekizde, at eight. The traditional new year, Nowruz, is celebrated on 21 and 22 March, with the spring."]},
+
+{"n":"The city",
+"w":[
+["city","sheh-KHER"],
+["street","kö-CHEH"],
+["shop","dü-KAHN"],
+["school","mek-DEP"],
+["market","bah-DHAHR"],
+["road","yol"]],
+"f":[
+["your road","yoh-LOONG"]],
+"p":[
+["Let your road be white!","yoh-LOONG ahk bol-THOON!"]],
+"g":["Have a good journey","“Let your road be white” is said to someone who is leaving. Ashgabat, the capital, is white too: it has hundreds of buildings faced with marble."]},
+
+{"n":"Questions",
+"w":[
+["what","neh-MEH"],
+["who","keem"],
+["where","nee-reh-DEH"],
+["when","khah-CHAHN"],
+["why","neh-MEH ü-CHEEN"],
+["how","neh-khee-LEE"]],
+"f":[
+["your mother","eh-JENG"],
+["at school","mek-dep-DEH"],
+["did you learn/learned","ö-vren-deen-GEEDH"]],
+"p":[
+["How are you all?","theedh neh-khee-LEE?"],
+["Where is the house?","öy nee-reh-DEH?"],
+["How is your mother?","eh-JENG neh-khee-LEE?"],
+["Where is the market?","bah-DHAHR nee-reh-DEH?"],
+["What did you learn at school?","mek-dep-DEH neh-MEH ö-vren-deen-GEEDH?"]],
+"g":["The question doesn't move","The question word goes where the answer would go: “the house where?”. näme üçin, why, is “what for”."]},
+
+{"n":"Books",
+"w":[
+["book","kee-TAHP"],
+["letter","khaht"],
+["word","thödh"],
+["language","deel"],
+["teacher","moo-gah-LYƗM"],
+["question","thoh-RAHG"]],
+"f":[
+["to my mother","eh-jeh-MEH"],
+["I am writing/write","yah-dhyah-RƗN"],
+["books","kee-tah-PLAHR"],
+["with you","then-DEH"],
+["is there (question)/is there","bahr-MƗ"]],
+"p":[
+["I am a teacher.","men moo-gah-LYƗM."],
+["I am writing a letter to my mother.","eh-jeh-MEH khaht yah-dhyah-RƗN."],
+["Where are the books?","kee-tah-PLAHR nee-reh-DEH?"],
+["Do you have the book?","kee-TAHP then-DEH bahr-MƗ?"]],
+"g":["The book, is it with you?","This is how you ask if someone has something on them. ejeme has three pieces: eje, mother; -m, my; -e, to."]},
+
+{"n":"The country",
+"w":[
+["country","yoort"],
+["village","oh-BAH"],
+["homeland","vah-TAHN"],
+["Turkmenistan","türk-meh-neeth-TAHN"],
+["Turkmen language/Turkmen","türk-MEN dee-LEE"],
+["peace","pah-rah-khah-chɨ-LƗK"]],
+"f":[
+["Ashgabat","ahsh-gah-BAHT"],
+["of Turkmenistan","türk-meh-neeth-tah-NƗNG"],
+["the capital","py-tahg-TƗ"],
+["the language","dee-lee-NEE"],
+["learning/learn","ö-vreh-nyeh-REEN"]],
+"p":[
+["I am learning the Turkmen language.","men türk-MEN dee-lee-NEE ö-vreh-nyeh-REEN."],
+["Ashgabat is the capital of Turkmenistan.","ahsh-gah-BAHT türk-meh-neeth-tah-NƗNG py-tahg-TƗ."]],
+"g":["The gate of hell","In the middle of the desert the Derweze crater, a gas well that caved in, has been burning for half a century. Over time the flames have been dying down."]},
+
+{"n":"Life",
+"w":[
+["love","thöy-GEE"],
+["joy","shah-TLƗK"],
+["fear","gor-KƗ"],
+["dream","düysh"],
+["life","ö-MÜR"],
+["death","ö-LÜM"]],
+"f":[
+["and","veh"],
+["in your eyes","gö-dhleh-reeng-DEH"]],
+"p":[
+["Peace and love.","pah-rah-khah-chɨ-LƗK veh thöy-GEE."],
+["I see fear in your eyes.","gö-dhleh-reeng-DEH gor-KƗ gö-ryeh-REEN."]],
+"g":["Pieces in a row","gözleriňde comes apart completely: göz, eye; -ler, several; -iň, your; -de, in. Turkmen always joins the pieces in the same order."]},
+
+{"n":"Travelling",
+"w":[
+["car","mah-SHƗN"],
+["train","oh-TLƗ"],
+["plane","oo-CHAHR"],
+["ticket","peh-TEK"],
+["money","pool"],
+["bridge","kö-PREE"]],
+"f":[
+["own","ödh"],
+["in my car","mah-shɨ-nɨm-DAH"],
+["bought (a purchase)/bought","thah-TƗN ahl-DƗM"]],
+"p":[
+["I am in my own car.","men ödh mah-shɨ-nɨm-DAH."],
+["I bought a book.","kee-TAHP thah-TƗN ahl-DƗM."]],
+"g":["To fly and a plane","uçar, plane, comes from uçmak, to fly. The Silk Road crossed the country: the caravans stopped at Merv, one of the biggest cities in the world in the 12th century."]},
+
+{"n":"The yurt and the carpet",
+"w":[
+["song","eye-DƗM"],
+["dance","tahnth"],
+["music","thahdh"],
+["feast/wedding","toy"],
+["carpet","khah-LƗ"],
+["yurt","ahk öy","It is “white house”: the yurt of pale felt, the best one."]],
+"f":[
+["sing/say","eyet"]],
+"p":[
+["Sing a song!","eye-DƗM eyet!"]],
+"g":["Five patterns","The red stripe of the flag has five göl, the carpet patterns of five great tribes. The art of weaving them is Unesco heritage, and the carpet has its own day in May."]}],
+
+"poemas":{"titulo":"Verses by Magtymguly","texto":"Magtymguly Pyragy, of the 18th century, is the poet of the Turkmens: his verses are sung, and many are used as proverbs. They were copied from Wikisource. Tap a line to see the translation and the words. The words of the texts do not appear in the lessons.",
+"poemas":[
+{"n":"A sweet word",
+"d":"18th century",
+"c":"From “Delalat ýagşy”.",
+"v":[
+["When you see an orphan, show a cheerful face;","yeh-tee-MEE gö-reng-DEH, gü-LER yüdh ber-GEEL,",[["orphan","yeh-tee-MEE"],["when you see","gö-reng-DEH"],["laughing face","gü-LER yüdh"],["give","ber-GEEL"]]],
+["if you are able, give them food and salt;","gol-DAHN gel-THEH, on-GAH tah-GAHM-doodh ber-GEEL,",[["if you are able","gol-DAHN gel-THEH"],["to them","on-GAH"],["food","tah-GAHM"],["salt","doodh"]]],
+["if you see someone in sorrow, give them a sweet word.","beer gahm-LƗ gö-ren-DEH, shee-REEN thödh ber-GEEL,",[["one","beer"],["sorrowful","gahm-LƗ"],["on seeing","gö-ren-DEH"],["sweet","shee-REEN"],["word","thödh"]]]],
+"q":[
+["What should you show an orphan?","A cheerful face","A carpet","A name"],
+["What do you give someone in sorrow?","A sweet word","A horse","A book"]]},
+
+{"n":"You can tell beside",
+"d":"18th century",
+"c":"From “Är ýanynda bellidir”.",
+"v":[
+["The mean person does not know goodness:","yahg-shɨ-lɨ-GƗ peeth beel-MEDH, –",[["goodness","yahg-shɨ-lɨ-GƗ"],["mean","peeth"],["does not know","beel-MEDH"]]],
+["beside a worthy person it shows;","ehr yah-nɨn-DAH beh-lyee-DEER;",[["worthy man","ehr"],["beside","yah-nɨn-DAH"],["it shows","beh-lyee-DEER"]]],
+["the value of an eye that sees","gö-RER gö-DHÜNG gɨ-mah-TƗ",[["that sees","gö-RER"],["of the eye","gö-DHÜNG"],["the value","gɨ-mah-TƗ"]]],
+["shows beside the blind.","kör yah-nɨn-DAH beh-lyee-DEER.",[["blind","kör"]]]],
+"q":[
+["Beside whom does the value of a seeing eye show?","The blind","The king","The horse"],
+["Who does not know goodness?","The mean person","The child","The guest"]]},
+
+{"n":"The brave one's horse",
+"d":"18th century",
+"c":"From “Aty gerek”.",
+"v":[
+["The brave youth who wins a name","aht gah-dhah-NAHR goch yee-gee-DEENG",[["who wins a name","aht gah-dhah-NAHR"],["of the brave youth","goch yee-gee-DEENG"]]],
+["needs first of all a fine steed.","ov-VAHL beh-DEV ah-TƗ geh-REK.",[["first","ov-VAHL"],["thoroughbred horse","beh-DEV ah-TƗ"],["is needed","geh-REK"]]],
+["To go out and meet whoever comes","geh-leh-NEH gahr-SHƗ chɨk-mah-GAH",[["to the one who comes","geh-leh-NEH"],["to go out to meet","gahr-SHƗ chɨk-mah-GAH"]]],
+["he needs good conversation.","yahg-SHƗ moo-khahp-beh-TEE geh-REK.",[["good","yahg-SHƗ"],["conversation, company","moo-khahp-beh-TEE"]]]],
+"q":[
+["What does he need first of all?","A horse","A house","Money"],
+["And to meet whoever comes?","Good conversation","A carpet","Wine"]]},
+
+{"n":"The high mountains",
+"d":"18th century",
+"c":"The end of “Baglar, heý!”.",
+"v":[
+["All things change by themselves:","kheh-MEH dhah-TLAHR tah-GYƗR tah-PAHR ö-dhün-DEN,",[["all","kheh-MEH"],["things","dhah-TLAHR"],["change","tah-GYƗR tah-PAHR"],["by themselves","ö-dhün-DEN"]]],
+["oh Lord, will the high mountains not fall?","yah, reb, yɨ-kɨl-mahdh-MƗ beh-YEEK dah-GLAHR, khay!",[["Lord","reb"],["will not fall","yɨ-kɨl-mahdh-MƗ"],["high","beh-YEEK"],["mountains","dah-GLAHR"]]]],
+"q":[
+["Which things change?","All","None","Only the small ones"],
+["What does he ask?","Whether the mountains will fall","Whether the rain will come","His name"]]}]},
+
+"info":{
+"familia": [
+"Turkic",
+"Oghuz",
+"Turkmen"
+],
+"hablantes": "More than 6 million",
+"detalle": "About 4.7 million live in Turkmenistan, where it is the official language, and more than a million in Afghanistan. There are also Turkmens in the northeast of Iran. It is a close relative of Turkish and Azerbaijani. It is not the same as the language of the Turkmens of Iraq and Syria.",
+"historia": [
+"The Turkmens descend from the Oghuz, nomadic peoples who came from the steppes about a thousand years ago. They lived in yurts and raised horses, camels and sheep.",
+"In the 18th century the poet Magtymguly Pyragy wrote in a language close to the spoken one, and he is considered the father of Turkmen literature.",
+"It has been written in Arabic, Latin and Cyrillic letters. After independence in 1991, the country adopted a new Latin alphabet in 1993."
+],
+"fuentes": [
+[
+"Wikipedia: Turkmen language",
+"https://en.wikipedia.org/wiki/Turkmen_language"
+],
+[
+"Wikipedia: Turkmen alphabet",
+"https://en.wikipedia.org/wiki/Turkmen_alphabet"
+],
+[
+"Wikipedia: Magtymguly Pyragy",
+"https://en.wikipedia.org/wiki/Magtymguly_Pyragy"
+]
+]
+},
+
+"arte":"A white yurt and a golden Akhal-Teke horse in the Karakum desert at dusk, with camels far away, the crescent with five stars and a carpet with göl patterns",
+
+"creditos":"# Sources of the Turkmen course\n\nVariety: the Turkmen of Turkmenistan, in the official Latin alphabet. It is not the language of the Turkmens of Iraq and Syria.\n\nSentences: none is invented. They come from [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/), each with its number and author. Those with spelling mistakes were left out. The translations were written for the course from the Spanish or English ones on Tatoeba.\n\nWords: about a hundred and thirty of them are, with the same meaning, in the [English Wiktionary](https://en.wiktionary.org/wiki/Category:Turkmen_lemmas). Most of the rest were checked in Tatoeba sentences. A few very common ones, such as the word for yellow or the one for joy, were found in neither: they come from the knowledge of whoever prepared the course, and a speaker should look at them.\n\nTexts: Magtymguly Pyragy (18th century), in the public domain, copied from [Wikisource](https://wikisource.org/wiki/Author:Magtymguly_Pyragy). The translations were written for the course.\n\nThe pronunciation was adapted from the Spanish version of the course. It is approximate: th is the th in think, and dh, the th in this. ɨ is an ee said with the tongue pulled back; ö and ü are as in German.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them.\n\nFlag (`banderas/turkmenistan.svg`): the official flag of Turkmenistan, drawn for the app with simplified göl. Cover and border: drawn for the app, with a yurt, an Akhal-Teke horse, the Karakum desert and carpet patterns.\n\n## Hello\n- Hawa, elbetde. — Yes, of course. ([Tatoeba 3932444](https://tatoeba.org/en/sentences/show/3932444), by Balamax)\n- Sowly bolsun. — Let it be with luck! ([Tatoeba 7937969](https://tatoeba.org/en/sentences/show/7937969), by Shirina)\n\n## I and you\n- Men bilemok. — I don't know. ([Tatoeba 3740409](https://tatoeba.org/en/sentences/show/3740409), by porfiriy)\n- Sen nireden? — Where are you from? ([Tatoeba 7933603](https://tatoeba.org/en/sentences/show/7933603), by Nazar_Durdiyew)\n- Men şat. — I am happy. ([Tatoeba 2502696](https://tatoeba.org/en/sentences/show/2502696), by Yulduz)\n- Men gitjek. — I am going to go. ([Tatoeba 3720265](https://tatoeba.org/en/sentences/show/3720265), by Jum)\n\n## People\n- Olar oňat adamlar. — They are good people. ([Tatoeba 7951450](https://tatoeba.org/en/sentences/show/7951450), by aztkm)\n- Men ýaman adam. — I am a bad person. ([Tatoeba 7923234](https://tatoeba.org/en/sentences/show/7923234), by usmanmasaripov)\n\n## The family\n- Gyzymy gördüňmi? — Did you see my daughter? ([Tatoeba 8541687](https://tatoeba.org/en/sentences/show/8541687), by unknown author)\n- Kakam çilimi taşlady. — My father gave up smoking. ([Tatoeba 7934576](https://tatoeba.org/en/sentences/show/7934576), by usmanmasaripov)\n\n## The grandparents' house\n- Myhmanymyz boluň. — Be our guest. ([Tatoeba 7940438](https://tatoeba.org/en/sentences/show/7940438), by Ogulkeyik)\n\n## Bread and tea\n- Et islemeýärin. — I don't want meat. ([Tatoeba 2340114](https://tatoeba.org/en/sentences/show/2340114), by turkgucu)\n- Dostum süýt isleýär. — My friend wants milk. ([Tatoeba 11065744](https://tatoeba.org/en/sentences/show/11065744), by janTuki)\n\n## Grapes and apples\n- Mende üzüm bar. — I have grapes. ([Tatoeba 7898926](https://tatoeba.org/en/sentences/show/7898926), by Ogulkeyik)\n- Alma gaçdy. — The apple fell down. ([Tatoeba 7931789](https://tatoeba.org/en/sentences/show/7931789), by Nepes)\n\n## The house\n- Gapy açykmy? — Is the door open? ([Tatoeba 7964906](https://tatoeba.org/en/sentences/show/7964906), by Guljeren)\n- Gapy gulply. — The door is locked. ([Tatoeba 11427250](https://tatoeba.org/en/sentences/show/11427250), by janTuki)\n- Men öý aldym. — I bought a house. ([Tatoeba 7930498](https://tatoeba.org/en/sentences/show/7930498), by Myahri)\n\n## Animals at home\n- Pişik mawlaýar. — The cat meows. ([Tatoeba 8209005](https://tatoeba.org/en/sentences/show/8209005), by Balamax)\n- It uklamaýar. — The dog isn't sleeping. ([Tatoeba 9663374](https://tatoeba.org/en/sentences/show/9663374), by Balamax)\n- Pişik adam däldir. — The cat is not a person. ([Tatoeba 7942622](https://tatoeba.org/en/sentences/show/7942622), by Yulduz)\n\n## The sky\n- Ýagyş ýagýar. — Rain falls. ([Tatoeba 3954861](https://tatoeba.org/en/sentences/show/3954861), by Balamax)\n- Sen ýyldyzlary görýärsiňmi? — Do you see the stars? ([Tatoeba 7942630](https://tatoeba.org/en/sentences/show/7942630), by Yulduz)\n- Men ýyldyz görýärin — I see a star. ([Tatoeba 7939047](https://tatoeba.org/en/sentences/show/7939047), by Yulduz)\n\n## Mountains and rivers\n- Deňizde adalar bar. — There are islands in the sea. ([Tatoeba 3670194](https://tatoeba.org/en/sentences/show/3670194), by porfiriy)\n\n## Colours\n- At ak. — The horse is white. ([Tatoeba 3138587](https://tatoeba.org/en/sentences/show/3138587), by usmanmasaripov)\n- At gara. — The horse is black. ([Tatoeba 3138588](https://tatoeba.org/en/sentences/show/3138588), by usmanmasaripov)\n- Guş gökde. — The bird is in the sky. ([Tatoeba 3834479](https://tatoeba.org/en/sentences/show/3834479), by Lehceler)\n\n## From one to six\n- Bir gyzym bar. — I have a daughter. ([Tatoeba 10848045](https://tatoeba.org/en/sentences/show/10848045), by Balamax)\n- Üç adam geldi. — Three people came. ([Tatoeba 7940571](https://tatoeba.org/en/sentences/show/7940571), by Ogulkeyik)\n\n## From seven to a thousand\n- Ýüz dollarym ýok. — I don't have a hundred dollars. ([Tatoeba 7938543](https://tatoeba.org/en/sentences/show/7938543), by usmanmasaripov)\n\n## Big and small\n- Bu kiçi däl, uly — This is not small, it is big. ([Tatoeba 7940858](https://tatoeba.org/en/sentences/show/7940858), by Myahri)\n- Bu balyk gowy. — This fish is good. ([Tatoeba 7930572](https://tatoeba.org/en/sentences/show/7930572), by Myahri)\n- Bu gowy kofe. — This is good coffee. ([Tatoeba 7930496](https://tatoeba.org/en/sentences/show/7930496), by Myahri)\n- Sen gowy okuwçy. — You are a good student. ([Tatoeba 7939056](https://tatoeba.org/en/sentences/show/7939056), by usmanmasaripov)\n\n## Beautiful and cold\n- Ol owadanmy? — Is she beautiful? ([Tatoeba 2502700](https://tatoeba.org/en/sentences/show/2502700), by Yulduz)\n- Ol ejesinden uzynrak. — She is taller than her mother. ([Tatoeba 7951651](https://tatoeba.org/en/sentences/show/7951651), by aztkm)\n\n## Coming and going\n- Iýmek islemeýärin. — I don't want to eat. ([Tatoeba 3834442](https://tatoeba.org/en/sentences/show/3834442), by Lehceler)\n- Men uklamakçy. — I want to sleep. ([Tatoeba 3740880](https://tatoeba.org/en/sentences/show/3740880), by porfiriy)\n\n## Today and tomorrow\n- Şu gün howa şemally. — Today the weather is windy. ([Tatoeba 7898882](https://tatoeba.org/en/sentences/show/7898882), by Ogulkeyik)\n- Biz häzir işlemeli. — Now we have to work. ([Tatoeba 8019432](https://tatoeba.org/en/sentences/show/8019432), by Ogulkeyik)\n- Gije örän sowuk — The night is very cold. ([Tatoeba 7939774](https://tatoeba.org/en/sentences/show/7939774), by Myahri)\n- Ol düýn doguldy. — She was born yesterday. ([Tatoeba 7931100](https://tatoeba.org/en/sentences/show/7931100), by Myahri)\n\n## The week\n- Ertir duşenbe. — Tomorrow is Monday. ([Tatoeba 11065720](https://tatoeba.org/en/sentences/show/11065720), by janTuki)\n\n## The seasons\n- Sagat sekizde mekdebe gidýärin. — I go to school at eight o'clock. ([Tatoeba 2340092](https://tatoeba.org/en/sentences/show/2340092), by turkgucu)\n\n## The city\n- Ýoluň ak bolsun! — Let your road be white! ([Tatoeba 7922586](https://tatoeba.org/en/sentences/show/7922586), by Jum)\n\n## Questions\n- Siz nähili? — How are you all? ([Tatoeba 3936618](https://tatoeba.org/en/sentences/show/3936618), by Balamax)\n- Öý nirede? — Where is the house? ([Tatoeba 11259991](https://tatoeba.org/en/sentences/show/11259991), by janTuki)\n- Ejeň nähili? — How is your mother? ([Tatoeba 11062268](https://tatoeba.org/en/sentences/show/11062268), by janTuki)\n- Bazar nirede? — Where is the market? ([Tatoeba 7933036](https://tatoeba.org/en/sentences/show/7933036), by Ogulkeyik)\n- Mekdepde näme öwrendiňiz? — What did you learn at school? ([Tatoeba 14035331](https://tatoeba.org/en/sentences/show/14035331), by ninefi)\n\n## Books\n- Men mugallym. — I am a teacher. ([Tatoeba 3932448](https://tatoeba.org/en/sentences/show/3932448), by Balamax)\n- Ejeme hat ýazýaryn. — I am writing a letter to my mother. ([Tatoeba 13719133](https://tatoeba.org/en/sentences/show/13719133), by ninefi)\n- Kitaplar nirede? — Where are the books? ([Tatoeba 4857802](https://tatoeba.org/en/sentences/show/4857802), by porfiriy)\n- Kitap sende barmy? — Do you have the book? ([Tatoeba 2502690](https://tatoeba.org/en/sentences/show/2502690), by usmanmasaripov)\n\n## The country\n- Men türkmen dilini öwrenýärin. — I am learning the Turkmen language. ([Tatoeba 7898908](https://tatoeba.org/en/sentences/show/7898908), by Ogulkeyik)\n- Aşgabat Türkmenistanyň paýtagty. — Ashgabat is the capital of Turkmenistan. ([Tatoeba 8394989](https://tatoeba.org/en/sentences/show/8394989), by Balamax)\n\n## Life\n- Parahatçylyk we söýgi. — Peace and love. ([Tatoeba 7936354](https://tatoeba.org/en/sentences/show/7936354), by rahmanow)\n- Gözleriňde gorky görýärin. — I see fear in your eyes. ([Tatoeba 7941273](https://tatoeba.org/en/sentences/show/7941273), by usmanmasaripov)\n\n## Travelling\n- Men öz maşynymda. — I am in my own car. ([Tatoeba 7940811](https://tatoeba.org/en/sentences/show/7940811), by Yulduz)\n- Kitap satyn aldym. — I bought a book. ([Tatoeba 3932492](https://tatoeba.org/en/sentences/show/3932492), by Balamax)\n\n## The yurt and the carpet\n- Aýdym aýt! — Sing a song! ([Tatoeba 7922712](https://tatoeba.org/en/sentences/show/7922712), by Jum)\n"}

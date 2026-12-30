@@ -1,0 +1,734 @@
+{"niveles":[
+["From Yerevan to Ararat","Greetings, family, food, the house, animals and nature."],
+["Stone and apricot","Colours, numbers, the body, describing, verbs and time."],
+["The house of books","The city, asking, reading, the country, travelling and music."]],
+
+"lecciones":[
+{"n":"Hello",
+"w":[
+["hello","bah-REV","","b ah r ev"],
+["good morning","bah-REE lwees"],
+["thank you","uhsh-nor-hah-kah-loo-TʰYOON","","sh n oh r h ah k ah l oo tʰ y oo n"],
+["yes","ah-YOH","","ah y oh"],
+["no","vochʰ","","voh chʰ"],
+["goodbye","tsʰuh-teh-soo-TʰYOON","","tsʰ t eh s oo tʰ y oo n"]],
+"f":[
+["kind","bah-REE","","b ah r ee"],
+["be","yeh-GHEER","","yeh gh ee r"],
+["patience","hahm-beh-roo-TʰYAHN","","h ah m b eh r oo tʰ y ah n"],
+["for","hah-MAHR","","h ah m ah r"]],
+"p":[
+["Be kind.","bah-REE yeh-GHEER"],
+["Thank you for the patience.","uhsh-nor-hah-kah-loo-TʰYOON hahm-beh-roo-TʰYAHN hah-MAHR"]],
+"g":["A greeting with sunshine","բարև comes from “good sun”, and բարի լույս is “good light”. The Armenian full stop is two little dots, ։, and a question is marked with ՞ above the stressed vowel, not at the end."]},
+
+{"n":"I and you",
+"w":[
+["I/are","yes","","yeh s"],
+["you","doo","","d oo"],
+["he/she","nah","","n ah"],
+["we","menkʰ","","m eh n kʰ"],
+["you all/you (polite)/you","dookʰ","","d oo kʰ"],
+["they","nuh-RAHNKʰ","","n r ah n kʰ"]],
+"f":[
+["don't know","chʰuh-gee-TEM","","chʰ g ee t eh m"],
+["drank","khuh-meh-TSʰEEN","","kh m eh tsʰ ee n"],
+["hungry","soh-VAHTS","","s oh v ah ts"]],
+"p":[
+["I don't know.","yes chʰuh-gee-TEM"],
+["They drank.","nuh-RAHNKʰ khuh-meh-TSʰEEN"],
+["Are you hungry?","soh-VAHTS es"]],
+"g":["Neither he nor she","նա is both he and she: Armenian has no gender. դուք is “you all” and also polite “you”. And watch out for ես: it is “I”, but after another word it can be “are”."]},
+
+{"n":"People",
+"w":[
+["person","mahrd","","m ah r d"],
+["man","tuh-ghah-MAHRD","","t gh ah m ah r d"],
+["woman","keen","","k ee n"],
+["child","yeh-reh-KHAH","","yeh r eh kh ah"],
+["friend","uhn-KER","","uh n k eh r"],
+["name","ah-NOON","","ah n oo n"]],
+"f":[
+["am","em","","eh m"],
+["the man","tuh-ghah-MAHR-duh","","t gh ah m ah r d uh"],
+["young","yeh-ree-tah-SAHRD","","yeh r ee t ah s ah r d"],
+["was","er","","eh r"],
+["have","oo-NEN","","oo n eh n"],
+["twelve","tahs-ner-KOO","","t ah s n eh r k oo"]],
+"p":[
+["I am a woman.","yes keen em"],
+["The man was young.","tuh-ghah-MAHR-duh yeh-ree-tah-SAHRD er"],
+["They have twelve children.","nuh-RAHNKʰ oo-NEN tahs-ner-KOO yeh-reh-KHAH"]],
+"g":["The article goes at the end","“The” is stuck on the end: տղամարդ, man; տղամարդը, the man. After a vowel it is -ն. With a number, the noun stays singular: “twelve child”."]},
+
+{"n":"The family",
+"w":[
+["mother","mighr","","m ah y r"],
+["father","highr","","h ah y r"],
+["brother","yegh-BIGHR","","yeh gh b ah y r"],
+["sister","kʰweer","","kʰ oo y r"],
+["son","vor-DEE","","voh r d ee"],
+["daughter","doostr","","d oo s t r"]],
+"f":[
+["my mum","my-REE-kuhs","","m ah y r ee k s"],
+["at home","tahn","","t ah n n"],
+["is","eh","","eh"],
+["I have/have","oo-NEM","","oo n eh m"],
+["sisters","kʰwee-RER","","kʰ oo y r eh r"],
+["the brother","yegh-BY-ruh","","yeh gh b ah y r uh"],
+["writing/writes","guh-ROOM","","g r oo m"]],
+"p":[
+["My mum is at home.","my-REE-kuhs tahn eh"],
+["I have sisters.","yes oo-NEM kʰwee-RER"],
+["The brother is writing.","yegh-BY-ruh guh-ROOM eh"]],
+"g":["The verb at the end","“Is” usually closes the sentence. The present is made of two pieces, like “is writing”: գրում է. It also does for “writes”."]},
+
+{"n":"At the grandparents' house",
+"w":[
+["grandfather","pah-PEEK","","p ah p ee k"],
+["grandmother","tah-TEEK","","t ah t ee k"],
+["family","uhn-tah-NEEKʰ","","uh n t ah n ee kʰ"],
+["husband","ah-moo-SEEN","","ah m oo s ee n"],
+["neighbour","hah-reh-VAHN","","h ah r ev ah n"],
+["guest","hyoor","","h y oo r"]],
+"f":[
+["come on/come","yeh-KEKʰ","","yeh k eh kʰ"],
+["let's go back","veh-rah-dahrr-NAHNKʰ","","v eh r ah d ah rr n ah n kʰ"],
+["hotel","hyoo-rah-NOTSʰ","","h y oo r ah n oh tsʰ"]],
+"p":[
+["Come on, let's go back to the hotel.","yeh-KEKʰ veh-rah-dahrr-NAHNKʰ hyoo-rah-NOTSʰ"]],
+"g":["A place for guests","From հյուր, guest, comes հյուրանոց, hotel: -անոց is “the place for”. Armenian makes a great many words this way, by joining pieces together."]},
+
+{"n":"Bread and salt",
+"w":[
+["bread","hahtsʰ","","h ah tsʰ"],
+["water","joor","","dy oo r"],
+["milk","kahtʰ","","k ah tʰ"],
+["cheese","pah-NEER","","p ah n ee r"],
+["meat","mees","","m ee s"],
+["salt","ahgh","","ah gh"]],
+"f":[
+["didn't buy","chʰuhg-NETSʰ","","chʰ g n eh tsʰ"],
+["add","ah-veh-lahtsʰ-REKʰ","","ah v eh l ah tsʰ r eh kʰ"],
+["eating/eat","oo-TOOM","","oo t oo m"],
+["in the well","juhr-hoh-ROOM","","dy r h oh r oo m"],
+["there was no","chʰuh-KAHR","","chʰ k ah r"]],
+"p":[
+["He didn't buy bread.","nah hahtsʰ chʰuhg-NETSʰ"],
+["Add meat.","ah-veh-lahtsʰ-REKʰ mees"],
+["You eat meat.","doo mees es oo-TOOM"],
+["There was no water in the well.","juhr-hoh-ROOM joor chʰuh-KAHR"]],
+"g":["The չ that says no","A չ in front of the verb means “not”: գնեց, bought; չգնեց, didn't buy. Bread and salt are the traditional welcome for a guest."]},
+
+{"n":"Wine and pomegranates",
+"w":[
+["tea","tʰay","","tʰ eh y"],
+["coffee","soorch","","s oo r ch"],
+["wine","gee-NEE","","g ee n ee"],
+["apple","khuhn-DZOR","","kh n dz oh r"],
+["grape","khah-GHOGH","","kh ah gh oh gh"],
+["pomegranate","noorr","","n oo rr"]],
+"f":[
+["that","dah","","d ah"],
+["drinking/drinks","khuh-MOOM","","kh m oo m"],
+["not (with a verb)/not","chʰee","","chʰ ee"],
+["drew","nuh-kah-RETSʰ","","n k ah r eh tsʰ"],
+["the grapes","khah-GHOH-ghuh","","kh ah gh oh gh uh"],
+["sour","tʰuh-TʰOO","","tʰ tʰ oo"]],
+"p":[
+["Is that coffee?","dah soorch eh"],
+["He drew an apple.","nah khuhn-DZOR nuh-kah-RETSʰ"],
+["He doesn't drink coffee.","nah soorch chʰee khuh-MOOM"],
+["The grapes are sour.","khah-GHOH-ghuh tʰuh-TʰOO eh"]],
+"g":["The oldest winery","In the cave of Areni, in the south of Armenia, a winery about 6,000 years old was found. The pomegranate, նուռ, stands for plenty and appears on churches, manuscripts and carpets."]},
+
+{"n":"The house",
+"w":[
+["house","toon","","t oo n"],
+["door","doorr","","d oo rr"],
+["window","pah-too-HAHN","","p ah t oo h ah n"],
+["table","seh-GHAHN","","s eh gh ah n"],
+["chair","ah-TʰORR","","ah tʰ oh rr"],
+["bed","mah-chah-KAHL","","m ah h ch ah k ah l"]],
+"f":[
+["go","guh-NAH","","g n ah"],
+["this","sah","","s ah"],
+["is not","chʰeh","","chʰ eh"],
+["opened","bah-TSʰETSʰ","","b ah tsʰ eh tsʰ"],
+["the door","DOO-rruh","","d oo rr uh"]],
+"p":[
+["Go home.","guh-NAH toon"],
+["This is not a table.","sah seh-GHAHN chʰeh"],
+["That is a chair.","dah ah-TʰORR eh"],
+["He opened the door.","nah bah-TSʰETSʰ DOO-rruh"]],
+"g":["This and that","սա is what is near me, and դա, what is near you. With a noun after them they are այս and այդ. The sign ՛ in “go” shows that it is said with force."]},
+
+{"n":"Animals at home",
+"w":[
+["dog","shoon","","sh oo n"],
+["cat","kah-TOO","","k ah t oo"],
+["horse","dzee","","dz ee"],
+["cow","kov","","k oh v"],
+["sheep","vochʰ-KHAHR","","voh chʰ kh ah r"],
+["bird","tʰuhrr-CHʰOON","","tʰ rr chʰ oo n"]],
+"f":[
+["my cat","kah-TOOS","","k ah t oo s"],
+["my dog","shoo-nuhs","","sh oo n s"],
+["ran away","pʰah-KHAHV","","pʰ ah kh ah v"],
+["the birds","tʰuhrr-chʰoo-NEH-ruh","","tʰ rr chʰ oo n n eh r uh"],
+["flying","tʰuhrr-CHʰOOM","","tʰ rr chʰ oo m"],
+["are (they)/are","en","","eh n"]],
+"p":[
+["My cat is hungry.","kah-TOOS soh-VAHTS eh"],
+["My dog ran away.","shoo-nuhs pʰah-KHAHV"],
+["The birds are flying.","tʰuhrr-chʰoo-NEH-ruh tʰuhrr-CHʰOOM en"]],
+"g":["My and your, in one letter","An -ս at the end is “my”: շունս, my dog. A -դ is “your”: շունդ, your dog. The plural is -եր in words of one syllable, and -ներ in the rest."]},
+
+{"n":"Wild animals",
+"w":[
+["fish","dzook","","dz oo k"],
+["wolf","gighl","","g ah y l"],
+["lion","ah-RRYOOTS","","ah rr y oo ts"],
+["bear","ahrj","","ah r dy"],
+["eagle","ahr-TSEEV","","ah r ts ee v"],
+["camel","ooght","","oo gh t"]],
+"f":[
+["the lion","ah-RRYOO-tsuh","","ah rr y oo ts uh"],
+["animal","ken-dah-NEE","","k eh n d ah n ee"],
+["here","eyes-TEGH","","ah y s t eh gh"],
+["lives/living","ah-PROOM","","ah p r oo m"],
+["the bear","AHR-juh","","ah r dy uh"],
+["growling","muhrrn-CHʰOOM","","m rr n chʰ oo m"]],
+"p":[
+["The lion is an animal.","ah-RRYOO-tsuh ken-dah-NEE eh"],
+["A bear lives here.","eyes-TEGH ah-PROOM eh ahrj"],
+["The bear is growling.","AHR-juh muhrrn-CHʰOOM eh"]],
+"g":["The eagle and the lion","Both hold up the coat of arms of Armenia. In the middle is Mount Ararat, with Noah's ark on top."]},
+
+{"n":"The sky",
+"w":[
+["sun","ah-REV","","ah r ev"],
+["moon","loo-SEEN","","l oo s ee n"],
+["star","ahstgh","","ah s t gh"],
+["sky","yer-KEENKʰ","","yeh r k ee n kʰ"],
+["rain","ahndz-REV","","ah n dz r ev"],
+["snow","dzyoon","","dz y oo n"]],
+"f":[
+["the moon","loo-SEE-nuh","","l oo s ee n uh"],
+["atmosphere","muhtʰ-noh-LORT","","m tʰ n oh l oh r t"],
+["doesn't have","chʰoo-NEE","","chʰ oo n ee"],
+["hating/hate","ah-TOOM","","ah t oo m"],
+["the snow","DZYOO-nuh","","dz y oo n uh"]],
+"p":[
+["The moon doesn't have an atmosphere.","loo-SEE-nuh muhtʰ-noh-LORT chʰoo-NEE"],
+["I hate the snow.","ah-TOOM em DZYOO-nuh"]],
+"g":["Stress at the end","Armenian words are stressed on the last syllable: arév, lusín. The only exception is a final ը, which is hardly heard."]},
+
+{"n":"Mountains and rivers",
+"w":[
+["mountain","lerr","","l eh rr"],
+["river","get","","g eh t"],
+["sea","tsov","","ts oh v"],
+["tree","tsahrr","","ts ah rr"],
+["flower","tsah-GHEEK","","ts ah gh ee k"],
+["stone","kʰahr","","kʰ ah r"]],
+"f":[
+["the tree","TSAH-rruh","","ts ah rr uh"],
+["fell down/fell","uhn-KAHV","","uh n k ah v"],
+["plant","tuhn-KEKʰ","","t n k eh kʰ"],
+["swimming/swims","loh-GHOOM","","l oh gh oo m"],
+["in the river","geh-TOOM","","g eh t oo m"],
+["the flowers","tsah-gheek-NEH-ruh","","ts ah gh ee k n eh r uh"],
+["withered","chʰoh-rah-TSʰAHN","","chʰ oh r ah tsʰ ah n"]],
+"p":[
+["The tree fell down.","TSAH-rruh uhn-KAHV"],
+["Plant a tree.","tsahrr tuhn-KEKʰ"],
+["He is swimming in the river.","nah loh-GHOOM eh geh-TOOM"],
+["The flowers withered.","tsah-gheek-NEH-ruh chʰoh-rah-TSʰAHN"]],
+"g":["Inside","“In” is also stuck on the end: գետ, river; գետում, in the river. Armenia has no sea, but it does have Lake Sevan, about 1,900 metres up."]},
+
+{"n":"Colours",
+"w":[
+["red","kahr-MEER","","k ah r m ee r"],
+["white","uhs-pee-TAHK","","s p ee t ah k"],
+["black","sev","","s ev"],
+["green","kah-NAHCHʰ","","k ah n ah chʰ"],
+["blue","kah-POOYT","","k ah p oo y t"],
+["yellow","deh-GHEEN","","d eh gh ee n"]],
+"f":[
+["this (with a noun)/this","eyes","","ah y s"],
+["the apple","khuhn-DZOH-ruh","","kh n dz oh r uh"],
+["the apples","khuhn-dzor-NEH-ruh","","kh n dz oh r n eh r uh"],
+["the blue one","kah-POOYTN","","k ah p oo y t n"],
+["want/wanting","oo-ZOOM","","oo z oo m"]],
+"p":[
+["This apple is red.","eyes khuhn-DZOH-ruh kahr-MEER eh"],
+["The bear is black.","AHR-juh sev eh"],
+["The apples are red.","khuhn-dzor-NEH-ruh kahr-MEER en"],
+["I want the blue one.","yes kah-POOYTN em oo-ZOOM"]],
+"g":["Red, blue and orange","These are the colours of the flag. The last one is called ծիրանագույն in Armenian, “apricot-coloured”, after the national fruit."]},
+
+{"n":"From one to six",
+"w":[
+["one","mek","","m eh k"],
+["two","yer-KOO","","yeh r k oo"],
+["three","yeh-REKʰ","","yeh r eh kʰ"],
+["four","chʰors","","chʰ oh r s"],
+["five","heeng","","h ee n g"],
+["six","vetsʰ","","v eh tsʰ"]],
+"f":[
+["has","oo-NEE","","oo n ee"],
+["the book","geerkʰn","","g ee r kʰ n"],
+["costs","ahr-ZHEH","","ah r zh eh"],
+["dollars/dollar","doh-LAHR","","d oh l ah r"],
+["choose","uhn-TREKʰ","","uh n t r eh kʰ"],
+["one of them/one","MEH-kuh","","m eh k uh"]],
+"p":[
+["He has two daughters.","nah oo-NEE yer-KOO doostr"],
+["The book costs five dollars.","geerkʰn ahr-ZHEH heeng doh-LAHR"],
+["Choose one.","uhn-TREKʰ MEH-kuh"]],
+"g":["Letters that count","For centuries numbers were written with the letters of the alphabet: ա was 1, բ was 2, ժ was 10. You can still see them on churches and khachkars, the carved stone crosses."]},
+
+{"n":"From seven to a thousand",
+"w":[
+["seven","yotʰ","","y oh tʰ"],
+["eight","ootʰ","","oo tʰ"],
+["nine","EE-nuh","","ee n uh"],
+["ten","TAH-suh","","t ah s uh"],
+["hundred","hah-RYOOR","","h ah r y oo r"],
+["thousand","hah-ZAHR","","h ah z ah r"]],
+"f":[
+["minutes/minute","rroh-PEH","","rr oh p eh"],
+["waited","uhs-pah-seh-TSʰEE","","s p ah s eh tsʰ ee"]],
+"p":[
+["I waited ten minutes.","yes TAH-suh rroh-PEH uhs-pah-seh-TSʰEE"]],
+"g":["Counting further","Eleven to nineteen join ten and the number: տասնմեկ, eleven. Twenty is քսան. A hundred and five is հարյուր հինգ, just like that."]},
+
+{"n":"The body",
+"w":[
+["head","guh-LOOKH","","g l oo kh"],
+["eye","ahchʰkʰ","","ah chʰ kʰ"],
+["hand","dzerrkʰ","","dz eh rr kʰ"],
+["foot/leg","votkʰ","","voh t kʰ"],
+["heart","seert","","s ee r t"],
+["mouth","beh-RAHN","","b eh r ah n"]],
+"f":[
+["close","pʰah-KEKʰ","","pʰ ah k eh kʰ"],
+["your eyes/the eyes","ahchʰ-KʰEH-ruh","","ah chʰ kʰ eh r uh"],
+["my leg","vot-kʰuhs","","voh t kʰ s"],
+["hurts","tsʰah-VOOM","","tsʰ ah v oo m"],
+["open (to several)/open","bah-TSʰEKʰ","","b ah tsʰ eh kʰ"],
+["your mouth/the mouth","beh-RAH-nuh","","b eh r ah n uh"]],
+"p":[
+["Close your eyes.","pʰah-KEKʰ ahchʰ-KʰEH-ruh"],
+["My leg hurts.","vot-kʰuhs tsʰah-VOOM eh"],
+["Open your mouth.","bah-TSʰEKʰ beh-RAH-nuh"]],
+"g":["Open and close","-եք asks several people to do something, or one person politely. With a friend you use -իր: բացիր, open."]},
+
+{"n":"Big and small",
+"w":[
+["big","mets","","m eh ts"],
+["small","pʰokʰr","","pʰ oh kʰ r"],
+["good/well","lahv","","l ah v"],
+["bad","vaht","","v ah t"],
+["new","nor","","n oh r"],
+["old","heen","","h ee n"]],
+"f":[
+["little","pʰokʰ-REEK","","pʰ oh kʰ r ee k"]],
+"p":[
+["That is good.","dah lahv eh"],
+["The bear is big.","AHR-juh mets eh"],
+["I have a little dog.","yes pʰokʰ-REEK shoon oo-NEM"],
+["He swims well.","nah lahv eh loh-GHOOM"]],
+"g":["Adjectives don't change","They go before the noun and are always the same, for one or for many: մեծ տուն, big house; մեծ տներ, big houses."]},
+
+{"n":"Easy and difficult",
+"w":[
+["beautiful","geh-gheh-TSʰEEK","","g eh gh eh tsʰ ee k"],
+["hot","tahkʰ","","t ah kʰ"],
+["cold","SAH-rruh","","s ah rr uh"],
+["long","yer-KAHR","","yeh r k ah r"],
+["easy","hesht","","h eh sh t"],
+["difficult","duhzh-VAHR","","d zh v ah r"]],
+"f":[
+["the castle","ahm-ROH-tsʰuh","","ah m r oh tsʰ uh"],
+["to believe","hah-vah-TAHL","","h ah v ah t ah l"],
+["the pencil","mah-TEE-tuh","","m ah t ee t uh"]],
+"p":[
+["That is not easy.","dah hesht chʰeh"],
+["The castle is beautiful.","ahm-ROH-tsʰuh geh-gheh-TSʰEEK eh"],
+["It is difficult to believe.","duhzh-VAHR eh hah-vah-TAHL"],
+["Is the pencil long?","mah-TEE-tuh yer-KAHR eh"]],
+"g":["The question mark","In the last sentence, ՞ goes inside the word you are asking about: is it long? Placed on the pencil, it would ask whether the pencil is the long thing."]},
+
+{"n":"Coming and going",
+"w":[
+["to go","guh-NAHL","","g n ah l"],
+["to come","gahl","","g ah l"],
+["to eat","oo-TEL","","oo t eh l"],
+["to drink","khuh-MEL","","kh m eh l"],
+["to sleep","kʰuh-NEL","","kʰ n eh l"],
+["to see","tes-NEL","","t eh s n eh l"]],
+"f":[
+["didn't/wasn't","chʰeh-EE","","chʰ eh ee"],
+["falling/coming","gah-LEES","","g ah l ee s"],
+["my mother","my-ruhs","","m ah y r s"],
+["can","kah-ROGH","","k ah r oh gh"]],
+"p":[
+["I didn't want to come.","yes chʰeh-EE oo-ZOOM gahl"],
+["Snow was falling.","dzyoon er gah-LEES"],
+["My mother can't come.","my-ruhs chʰee kah-ROGH gahl"]],
+"g":["Verbs in -ել and -ալ","Infinitives end in -ել or -ալ: ուտել, to eat; գնալ, to go. In Armenian, snow and rain “come”: that is why գալիս, from “to come”, is used for falling snow."]},
+
+{"n":"Speaking and writing",
+"w":[
+["to speak","khoh-SEL","","kh oh s eh l"],
+["to read","kahr-DAHL","","k ah r d ah l"],
+["to write","guh-REL","","g r eh l"],
+["to know","ee-mah-NAHL","","ee m ah n ah l"],
+["to want","oo-ZEL","","oo z eh l"],
+["to work","ahsh-khah-TEL","","ah sh kh ah t eh l"]],
+"f":[
+["start","uhs-KSEER","","s k s ee r"],
+["keep/continue","shah-roo-nah-KEER","","sh ah r oo n ah k ee r"],
+["speaking","khoh-SEH-luh","","kh oh s eh l uh"],
+["writing (the act)/writing","guh-REH-luh","","g r eh l uh"]],
+"p":[
+["Start writing.","uhs-KSEER guh-REL"],
+["Keep working.","shah-roo-nah-KEER ahsh-khah-TEL"],
+["Speaking is easy.","khoh-SEH-luh hesht eh"],
+["Writing is not easy.","guh-REH-luh hesht chʰeh"]],
+"g":["A verb with an article","To say “speaking is easy”, Armenian puts an article on the verb: խոսելը, “the to-speak”."]},
+
+{"n":"Today and tomorrow",
+"w":[
+["today","eye-SOR","","ah y s oh r"],
+["tomorrow","VAH-ghuh","","v ah gh uh"],
+["yesterday","yeh-REK","","yeh r eh k"],
+["now","hee-MAH","","h ee m ah"],
+["day","or","","oh r"],
+["night","gee-SHER","","g ee sh eh r"]],
+"f":[
+["hot (weather)/hot","shog","","sh oh g"],
+["ate","keh-RAH","","k eh r ah"],
+["come (to one person)/come","ah-REE","","ah r ee"],
+["cold (weather)/cold","tsʰoort","","tsʰ oo r t"]],
+"p":[
+["Today it is hot.","eye-SOR shog eh"],
+["Yesterday I ate an apple.","yeh-REK yes khuhn-DZOR keh-RAH"],
+["Come tomorrow.","VAH-ghuh ah-REE"],
+["Today it is cold.","eye-SOR tsʰoort eh"]],
+"g":["Two kinds of cold","ցուրտ is cold weather, and սառը is for something you touch or drink. The same goes for heat: շոգ is only for the weather."]},
+
+{"n":"The week",
+"w":[
+["Monday","yer-koo-shahb-TʰEE","","yeh r k oo sh ah b tʰ ee"],
+["Friday","oor-BAHTʰ","","oo r b ah tʰ"],
+["Saturday/week","shah-BAHTʰ","","sh ah b ah tʰ"],
+["Sunday","kee-rah-KEE","","k ee r ah k ee"],
+["month","ah-MEES","","ah m ee s"],
+["year","tah-REE","","t ah r ee"]],
+"f":[
+["passed","ahn-TSʰAHV","","ah n tsʰ ah v"],
+["is left/was left","muh-NAHTSʰ","","m n ah tsʰ"]],
+"p":[
+["Two weeks passed.","yer-KOO shah-BAHTʰ ahn-TSʰAHV"],
+["One week is left.","muh-NAHTSʰ mek shah-BAHTʰ"]],
+"g":["Counting from Saturday","շաբաթ is “Saturday” and also “week”. Monday, երկուշաբթի, has two inside it, and Tuesday, երեքշաբթի, has three: the days are counted from Saturday."]},
+
+{"n":"The seasons",
+"w":[
+["spring","gah-ROON","","g ah r oo n"],
+["summer","ah-MAHRR","","ah m ah rr"],
+["autumn/fall","ah-SHOON","","ah sh oo n"],
+["winter","dzuh-MERR","","dz m eh rr"],
+["wind","kʰah-MEE","","kʰ ah m ee"],
+["hour/hours","zhahm","","zh ah m"]],
+"f":[
+["the hour","ZHAH-muh","","zh ah m uh"],
+["seven o'clock","yotʰn","","y oh tʰ n"],
+["the wind","kʰah-MEEN","","kʰ ah m ee n"],
+["blowing","pʰuh-CHʰOOM","","pʰ chʰ oo m"],
+["we waited/waited","uhs-pah-seh-TSʰEENKʰ","","s p ah s eh tsʰ ee n kʰ"]],
+"p":[
+["It is seven o'clock.","ZHAH-muh yotʰn eh"],
+["The wind is blowing.","kʰah-MEEN pʰuh-CHʰOOM eh"],
+["We waited three hours.","menkʰ uhs-pah-seh-TSʰEENKʰ yeh-REKʰ zhahm"]],
+"g":["Water in summer","In the middle of summer comes Vardavar: everybody throws buckets of water at each other in the street. For the time you say “the hour is seven”."]},
+
+{"n":"The city",
+"w":[
+["city","kʰah-GHAHKʰ","","kʰ ah gh ah kʰ"],
+["street","pʰoh-GHOTSʰ","","pʰ oh gh oh tsʰ"],
+["shop","khah-NOOTʰ","","kh ah n oo tʰ"],
+["school","duh-PROTSʰ","","d p r oh tsʰ"],
+["market","shoo-KAH","","sh oo k ah"],
+["road","chah-nah-PAHRH","","ch ah n ah p ah r h"]],
+"f":[
+["in the city","kʰah-ghah-KʰOOM","","kʰ ah gh ah kʰ oo m"],
+["in the shop","khah-noo-TʰOOM","","kh ah n oo tʰ oo m"]],
+"p":[
+["Go to school.","guh-NAH duh-PROTSʰ"],
+["I live in the city.","yes ah-PROOM em kʰah-ghah-KʰOOM"],
+["He was in the shop.","nah khah-noo-TʰOOM er"]],
+"g":["A pink city","Yerevan, the capital, has many houses made of tuff, a pinkish volcanic stone. In the schools of Armenia, chess has been a compulsory subject since 2011."]},
+
+{"n":"Questions",
+"w":[
+["what","eenchʰ","","ee n chʰ"],
+["who","ov","","oh v"],
+["where","vor-TEGH","","voh r t eh gh"],
+["when","yerb","","yeh r b"],
+["why","een-CHʰOO","","ee n chʰ oo"],
+["how","eenchʰ-PES","","ee n chʰ p eh s"]],
+"f":[
+["starts/starting","uhsks-VOOM","","s k s v oo m"],
+["said","ah-SAHTSʰ","","ah s ah tsʰ"],
+["your mother","my-ruhd","","m ah y r d"],
+["my tea","tʰeh-yuhs","","tʰ eh y s"]],
+"p":[
+["Why now?","een-CHʰOO hee-MAH"],
+["When does it start?","yerb eh uhsks-VOOM"],
+["What did your mother say?","eenchʰ ah-SAHTSʰ my-ruhd"],
+["Where is my tea?","vor-TEGH eh tʰeh-yuhs"]],
+"g":["Nearly all begin alike","ինչ, what; ինչու, why; ինչպես, how. To ask how someone is, you say ինչպե՞ս եք."]},
+
+{"n":"Books",
+"w":[
+["book","geerkʰ","","g ee r kʰ"],
+["letter","nah-MAHK","","n ah m ah k"],
+["word","bahrr","","b ah rr"],
+["language","leh-ZOO","","l eh z oo"],
+["teacher","oo-soo-TSʰEECHʰ","","oo s oo tsʰ ee chʰ"],
+["question","hahrtsʰ","","h ah r tsʰ"]],
+"f":[
+["open (to one person)/open","bah-TSʰEER","","b ah tsʰ ee r"],
+["the book (the usual form)/the book","GEER-kʰuh","","g ee r kʰ uh"],
+["sold","vah-chah-rreh-TSʰEE","","v ah ch ah rr eh tsʰ ee"],
+["received","uhs-tah-TSʰAH","","s t ah tsʰ ah"],
+["your letter","nah-MAH-kuhd","","n ah m ah k d"],
+["languages","leh-zoo-NER","","l eh z oo n eh r"],
+["know","gee-TEKʰ","","g ee t eh kʰ"]],
+"p":[
+["Open the book.","bah-TSʰEER GEER-kʰuh"],
+["I sold a book.","yes geerkʰ vah-chah-rreh-TSʰEE"],
+["I received your letter.","yes uhs-tah-TSʰAH nah-MAH-kuhd"],
+["What languages do you know?","eenchʰ leh-zoo-NER gee-TEKʰ"]],
+"g":["The house of books","The Matenadaran in Yerevan keeps more than 20,000 manuscripts. “The book” is գիրքը, and գիրքն if the next word starts with a vowel."]},
+
+{"n":"The country",
+"w":[
+["country","yer-KEER","","yeh r k ee r"],
+["village","gyoogh","","g y oo gh"],
+["homeland","hy-reh-NEEKʰ","","h ah y r eh n ee kʰ"],
+["Armenia","hah-yahs-TAHN","","h ah y ah s t ah n"],
+["Armenian","hah-yeh-REN","","h ah y eh r eh n"],
+["peace","khah-ghah-ghoo-TʰYOON","","kh ah gh ah gh oo tʰ y oo n"]],
+"f":[
+["loving/love/loves","see-ROOM","","s ee r oo m"],
+["my country","yer-KEE-ruhs","","yeh r k ee r s"],
+["Japan","chah-poh-NYAHN","","ch ah p oh n ee ah n"],
+["the Armenian language/Armenian","hah-yeh-REH-nuh","","h ah y eh r eh n uh"],
+["Indo-European","huhn-deh-vroh-pah-KAHN","","h n d eh v r oh p ah k ah n"]],
+"p":[
+["I love my country.","yes see-ROOM em yer-KEE-ruhs"],
+["Japan is a beautiful country.","chah-poh-NYAHN geh-gheh-TSʰEEK yer-KEER eh"],
+["Armenian is an Indo-European language.","hah-yeh-REH-nuh huhn-deh-vroh-pah-KAHN leh-ZOO eh"]],
+"g":["A branch of its own","Armenian is a distant relative of English, but it has no sisters: it is a whole branch of the family. In Armenian the country is called Հայաստան, the land of the հայ."]},
+
+{"n":"Life",
+"w":[
+["love","ser","","s eh r"],
+["joy","oo-rah-khoo-TʰYOON","","oo r ah kh oo tʰ y oo n"],
+["fear","vahkh","","v ah kh"],
+["dream","yeh-RAHZ","","yeh r ah z"],
+["life","kyahnkʰ","","k y ah n kʰ"],
+["death","mah","","m ah h"]],
+"f":[
+["the water","JOO-ruh","","dy oo r uh"],
+["without","ah-RRAHNTSʰ","","ah rr ah n tsʰ"],
+["jealousy","khahn-DEE","","kh ah n d ee"],
+["there is no","chʰuh-KAH","","chʰ k ah"]],
+"p":[
+["Water is life.","JOO-ruh kyahnkʰ eh"],
+["This is a dream.","sah yeh-RAHZ eh"],
+["Without jealousy there is no love.","ah-RRAHNTSʰ khahn-DEE ser chʰuh-KAH"]],
+"g":["The word factory","-ություն turns a quality into a noun: ուրախ, happy; ուրախություն, happiness. It is like our -ness. You already know it from շնորհակալություն."]},
+
+{"n":"Travelling",
+"w":[
+["car","meh-kʰeh-NAH","","m eh kʰ eh n ah"],
+["train","guh-NAHTSʰKʰ","","g n ah tsʰ kʰ"],
+["plane","eenkʰ-nah-TʰEERR","","ee n kʰ n ah tʰ ee rr"],
+["ticket","toms","","t oh m s"],
+["money","pʰogh","","pʰ oh gh"],
+["bridge","kah-MOORJ","","k ah m oo r dy"]],
+"f":[
+["have (you)/have","oo-NES","","oo n eh s"],
+["don't have","chʰoo-NEM","","chʰ oo n eh m"],
+["me/to me","eendz","","ee n dz"],
+["needed/need","petkʰ","","p eh t kʰ"],
+["sleeping/sleeps","kʰuh-NOOM","","kʰ n oo m"],
+["in the car","meh-kʰeh-nah-YOOM","","m eh kʰ eh n ah y oo m"]],
+"p":[
+["Do you have a ticket?","toms oo-NES"],
+["I don't have a car.","yes meh-kʰeh-NAH chʰoo-NEM"],
+["I need money.","eendz pʰogh eh petkʰ"],
+["She sleeps in the car.","nah kʰuh-NOOM eh meh-kʰeh-nah-YOOM"]],
+"g":["Two Armenians","This course teaches Eastern Armenian, the one spoken in Armenia. Western Armenian is spoken by the descendants of those who fled the Ottoman Empire, above all in Lebanon, France and the Americas. Speakers understand each other, though sounds and verbs change."]},
+
+{"n":"Music and bread",
+"w":[
+["song","yerg","","yeh r g"],
+["dance","pahr","","p ah r"],
+["music","yeh-rahzhsh-too-TʰYOON","","yeh r ah zh sh t oo tʰ y oo n"],
+["holiday","ton","","t oh n"],
+["lavash/flatbread","lah-VAHSH","A very thin bread, baked on the wall of the oven.","l ah v ah sh"],
+["duduk/flute","doo-DOOK","A flute made of apricot wood.","d oo d oo k"]],
+"f":[
+["singing/sings","yer-GOOM","","yeh r g oo m"],
+["the bird","tʰuhrr-CHʰOO-nuh","","tʰ rr chʰ oo n uh"]],
+"p":[
+["I am singing.","yes yer-GOOM em"],
+["My mother loves music.","my-ruhs see-ROOM eh yeh-rahzhsh-too-TʰYOON"],
+["This is a song.","sah yerg eh"],
+["The bird is singing.","tʰuhrr-CHʰOO-nuh yer-GOOM eh"]],
+"g":["Duduk and lavash","The duduk is a flute of apricot wood with a very sad sound. Lavash is a paper-thin bread baked on the wall of the oven. Both are on the Unesco heritage list."]}],
+
+"poemas":{"titulo":"Poems and quatrains","texto":"Hovhannes Tumanyan (1869-1923) is the best-loved poet of Armenia: everybody knows his tales in verse. His “quatrains” have only four lines. They were copied from Wikisource. Tap a line to see the translation and the words. The words of the texts do not appear in the lessons.",
+"poemas":[
+{"n":"Autumn",
+"c":"A poem for children.",
+"v":[
+["Upon the yellowed fields","",[["yellowed",""],["upon the fields",""]]],
+["autumn has come down,","",[["has come down",""],["autumn",""]]],
+["and the forest once again","",[["the forest",""],["again",""]]],
+["it has painted in many colours.","",[["has painted",""],["many-coloured",""]]],
+["With the chilly mist","",[["chilly",""],["with the mist",""]]],
+["the wind is blowing,","",[["blows",""],["the wind",""]]],
+["it sweeps up and carries off","",[["sweeps",""],["carries off",""]]],
+["the yellow leaf.","",[["the leaf",""],["yellow",""]]],
+["From the sad fields,","",[["sad",""],["from the fields",""]]],
+["people and cattle","",[["person",""],["and",""],["cattle",""]]],
+["slowly withdraw","",[["withdraw",""],["slowly",""]]],
+["to their house and nest.","",[["their",""],["the house",""],["nest",""]]]],
+"q":[
+["What has autumn done to the forest?","Painted it in many colours","Cut it down","Filled it with snow"],
+["What does the wind carry off?","The yellow leaf","The door","The nest"],
+["Who withdraws?","People and cattle","The birds","The soldiers"]]},
+
+{"n":"My sorrow is a sea",
+"c":"One of the best-known quatrains.",
+"v":[
+["My sorrow is a sea, shoreless and deep,","",[["sea",""],["my",""],["the sorrow",""],["shoreless",""],["deep",""]]],
+["full of thousands of springs;","",[["full",""],["of springs",""],["thousands",""]]],
+["my anger is full of love;","",[["the anger",""],["of love",""]]],
+["my night, full of stars.","",[["the night",""],["of stars",""]]]],
+"q":[
+["What is the sorrow compared to?","A sea","A mountain","A wolf"],
+["What is his anger full of?","Love","Fear","Snow"],
+["And his night?","Stars","Birds","Rain"]]},
+
+{"n":"Who is waving to me?",
+"c":"The forests of Lori, his homeland, call him from afar.",
+"v":[
+["Who is waving a hand, who,","",[["who",""],["with the hand",""],["makes",""]]],
+["from afar, with countless hands?","",[["from afar",""],["countless",""],["with hands",""]]],
+["Ah, dear forests of my homeland,","",[["dear",""],["of the homeland",""],["forests",""]]],
+["it is you calling me to your side!","",[["you",""],["calling",""],["me",""],["to your side",""]]]],
+"q":[
+["Who is calling him?","The forests of his homeland","His mother","A friend"],
+["From where?","From afar","From the house","From the sea"]]},
+
+{"n":"The old world",
+"c":"Another quatrain. It writes “sk” with a ը in front, just as it is pronounced.",
+"v":[
+["Into the old world, every day,","",[["old",""],["the world",""],["every day",""]]],
+["a thousand new people come;","",[["a thousand",""],["person",""],["entering",""],["new",""]]],
+["the experience and work of a thousand years","",[["of years",""],["the experience",""],["work",""]]],
+["begin every day.","",[["begins",""]]]],
+"q":[
+["How many new people come in every day?","A thousand","Ten","A hundred"],
+["What begins again?","The work of a thousand years","Winter","War"]]}]},
+
+"alfabeto":{"texto":"Armenian has an alphabet all to itself, invented by the monk Mesrop Mashtots around the year 405. It has 39 letters, and they nearly always sound the same. Here they are in lower case, the form you see most. The strangest part is the consonants that come in threes: one voiced, one dry and one with a puff of breath after it, written here with ʰ. English p, t and k usually have that puff; the dry ones are like the p in spin. Tap one to see its name and an example.",
+"letras":[
+["","ah",""],
+["yech","eh","At the start of a word it sounds ye, as in yes."],
+["","eh","It only appears at the start, and in es, “is”."],
+["","uh","A vowel that is hardly heard, like the a in about. At the end of a word it means “the”."],
+["","ee",""],
+["","oh","At the start of a word it sounds vo."],
+["","oh","An o at the start of a word."],
+["","oo","Two letters that make one."],
+["","b",""],
+["","g","Always as in go."],
+["","d",""],
+["","p","Dry, like the p in spin."],
+["","k","Dry, like the k in skin."],
+["","t","Dry, like the t in stop."],
+["","pʰ","A p with a puff, as in pin."],
+["","kʰ","A k with a puff, as in kin."],
+["","tʰ","A t with a puff, as in top."],
+["","m",""],
+["","n",""],
+["","l",""],
+["","r","A quick tap, like the tt in American butter."],
+["","rr","Rolled."],
+["","y","The y in yes."],
+["","v",""],
+["","f","Added much later, for foreign words."],
+["","s",""],
+["","z",""],
+["","sh",""],
+["","zh","The s in pleasure."],
+["","kh","The ch in Scottish loch."],
+["","gh","A g that rasps, like the French r."],
+["","h",""],
+["","ts","Dry, as in cats."],
+["","dz","As in adze."],
+["","tsʰ","With a puff."],
+["","ch","Dry."],
+["jheh","j","The j in jam."],
+["","chʰ","A ch with a puff, as in church."],
+["","yev","It is the word “and”, turned into a letter. Inside a word it sounds ev."]],
+"grupos":[
+"The vowels. Watch out for ե and ո, which change at the start of a word, and for ու, two letters for a single vowel.",
+"In threes: բ պ փ, b, p and pʰ; գ կ ք, g, k and kʰ; դ տ թ, d, t and tʰ.",
+"There are two r's: a tapped one and a rolled one. ֆ and օ were added in the Middle Ages.",
+"The ones that hiss and the ones that rasp. խ is the ch in loch, and հ, a plain h.",
+"Two more families of three: ձ ծ ց and ջ ճ չ. The last one, և, was once ե and ւ joined together."],
+"ejemplos":["donkey","my","film","to run"],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Indo-European",
+"Armenian"
+],
+"hablantes": "Between 5 and 7 million",
+"detalle": "About three million live in Armenia, where it is the official language. The rest are spread across Russia, Georgia, Iran, Lebanon, France and the Americas. There are two written forms: Eastern, the one in this course, and Western, which Unesco considers endangered.",
+"historia": [
+"The monk Mesrop Mashtots invented the alphabet around the year 405, to translate the Bible. With a few additions, it is the one still used today.",
+"Old Armenian, or Grabar, was the language of books until the 19th century. Then writers such as Khachatur Abovian began to write the way people spoke.",
+"In 1915 the Ottoman Empire killed or drove out most of its Armenians. The survivors took Western Armenian around the world. Since 1991 Eastern Armenian has been the language of independent Armenia."
+],
+"fuentes": [
+[
+"Wikipedia: Armenian language",
+"https://en.wikipedia.org/wiki/Armenian_language"
+],
+[
+"Wikipedia: Armenian alphabet",
+"https://en.wikipedia.org/wiki/Armenian_alphabet"
+],
+[
+"Wikipedia: Western Armenian",
+"https://en.wikipedia.org/wiki/Western_Armenian"
+]
+]
+},
+
+"arte":"Snow-capped Mount Ararat; in front of it, the monastery of Khor Virap among vineyards, a carved khachkar and a pomegranate branch",
+
+"creditos":"# Sources of the Armenian course\n\nVariety: Eastern Armenian, as spoken in Armenia, in the reformed spelling used there.\n\nSentences: none is invented. They come from [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/), each with its number and author. A few ended in a colon, which has been replaced with the Armenian full stop, ։. The translations were written for the course from the Spanish or English ones on Tatoeba.\n\nWords: they are all, with the same meaning, in the [English Wiktionary](https://en.wiktionary.org/wiki/Category:Armenian_lemmas).\n\nTexts: Hovhannes Tumanyan (1869-1923), in the public domain, copied from [Armenian Wikisource](https://hy.wikisource.org/wiki/Քառյակներ_(Հովհաննես_Թումանյան)): the quatrains and [“Աշուն”](https://hy.wikisource.org/wiki/Աշուն_(Հովհաննես_Թումանյան)). The translations were written for the course.\n\nScript: the Armenian alphabet. The second line is the transliteration (Hübschmann-Meillet, with y and ev). The pronunciation was adapted from the Spanish version of the course. It is approximate: ʰ marks a puff of breath, kh is the ch in loch, gh rasps like the French r, and uh is a vowel that is hardly heard.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them.\n\nFlag (`banderas/armenia.svg`): the official flag of Armenia, drawn for the app. Cover and border: drawn for the app, with Ararat, the monastery of Khor Virap, a khachkar and pomegranates.\n\n## Hello\n- Բարի եղիր։ — Be kind. ([Tatoeba 4901594](https://tatoeba.org/en/sentences/show/4901594), by venticello)\n- Շնորհակալություն համբերության համար։ — Thank you for the patience. ([Tatoeba 10715569](https://tatoeba.org/en/sentences/show/10715569), by vahanm)\n\n## I and you\n- Ես չգիտեմ։ — I don't know. ([Tatoeba 13363848](https://tatoeba.org/en/sentences/show/13363848), by Proxima5)\n- Նրանք խմեցին։ — They drank. ([Tatoeba 10752250](https://tatoeba.org/en/sentences/show/10752250), by vahanm)\n- Սովա՞ծ ես։ — Are you hungry? ([Tatoeba 10726075](https://tatoeba.org/en/sentences/show/10726075), by vahanm)\n\n## People\n- Ես կին եմ։ — I am a woman. ([Tatoeba 10715542](https://tatoeba.org/en/sentences/show/10715542), by vahanm)\n- Տղամարդը երիտասարդ էր։ — The man was young. ([Tatoeba 10734828](https://tatoeba.org/en/sentences/show/10734828), by vahanm)\n- Նրանք ունեն տասներկու երեխա։ — They have twelve children. ([Tatoeba 13996453](https://tatoeba.org/en/sentences/show/13996453), by Proxima5)\n\n## The family\n- Մայրիկս տանն է։ — My mum is at home. ([Tatoeba 5155608](https://tatoeba.org/en/sentences/show/5155608), by venticello)\n- Ես ունեմ քույրեր։ — I have sisters. ([Tatoeba 10728934](https://tatoeba.org/en/sentences/show/10728934), by vahanm)\n- Եղբայրը գրում է։ — The brother is writing. ([Tatoeba 13651590](https://tatoeba.org/en/sentences/show/13651590), by Proxima5)\n\n## At the grandparents' house\n- Եկեք վերադառնանք հյուրանոց։ — Come on, let's go back to the hotel. ([Tatoeba 13477580](https://tatoeba.org/en/sentences/show/13477580), by Proxima5)\n\n## Bread and salt\n- Նա հաց չգնեց։ — He didn't buy bread. ([Tatoeba 13651599](https://tatoeba.org/en/sentences/show/13651599), by Proxima5)\n- Ավելացրեք միս։ — Add meat. ([Tatoeba 13379577](https://tatoeba.org/en/sentences/show/13379577), by Proxima5)\n- Դու միս ես ուտում։ — You eat meat. ([Tatoeba 13975953](https://tatoeba.org/en/sentences/show/13975953), by Proxima5)\n- Ջրհորում ջուր չկար։ — There was no water in the well. ([Tatoeba 13996519](https://tatoeba.org/en/sentences/show/13996519), by Proxima5)\n\n## Wine and pomegranates\n- Դա սու՞րճ է։ — Is that coffee? ([Tatoeba 10800093](https://tatoeba.org/en/sentences/show/10800093), by vahanm)\n- Նա խնձոր նկարեց։ — He drew an apple. ([Tatoeba 13645680](https://tatoeba.org/en/sentences/show/13645680), by Proxima5)\n- Նա սուրճ չի խմում։ — He doesn't drink coffee. ([Tatoeba 13654952](https://tatoeba.org/en/sentences/show/13654952), by Proxima5)\n- Խաղողը թթու է։ — The grapes are sour. ([Tatoeba 13541993](https://tatoeba.org/en/sentences/show/13541993), by Proxima5)\n\n## The house\n- Գնա՛ տուն։ — Go home. ([Tatoeba 14104735](https://tatoeba.org/en/sentences/show/14104735), by Proxima5)\n- Սա սեղան չէ։ — This is not a table. ([Tatoeba 10744027](https://tatoeba.org/en/sentences/show/10744027), by vahanm)\n- Դա աթոռ է։ — That is a chair. ([Tatoeba 13548370](https://tatoeba.org/en/sentences/show/13548370), by Proxima5)\n- Նա բացեց դուռը։ — He opened the door. ([Tatoeba 10734831](https://tatoeba.org/en/sentences/show/10734831), by vahanm)\n\n## Animals at home\n- Կատուս սոված է։ — My cat is hungry. ([Tatoeba 10763731](https://tatoeba.org/en/sentences/show/10763731), by vahanm)\n- Շունս փախավ։ — My dog ran away. ([Tatoeba 13406352](https://tatoeba.org/en/sentences/show/13406352), by Proxima5)\n- Թռչունները թռչում են։ — The birds are flying. ([Tatoeba 14062633](https://tatoeba.org/en/sentences/show/14062633), by Proxima5)\n\n## Wild animals\n- Առյուծը կենդանի է։ — The lion is an animal. ([Tatoeba 14037123](https://tatoeba.org/en/sentences/show/14037123), by Proxima5)\n- Այստեղ ապրում է արջ։ — A bear lives here. ([Tatoeba 13517539](https://tatoeba.org/en/sentences/show/13517539), by Proxima5)\n- Արջը մռնչում է։ — The bear is growling. ([Tatoeba 13206867](https://tatoeba.org/en/sentences/show/13206867), by Proxima5)\n\n## The sky\n- Լուսինը մթնոլորտ չունի։ — The moon doesn't have an atmosphere. ([Tatoeba 14093279](https://tatoeba.org/en/sentences/show/14093279), by Proxima5)\n- Ատում եմ ձյունը։ — I hate the snow. ([Tatoeba 10729983](https://tatoeba.org/en/sentences/show/10729983), by vahanm)\n\n## Mountains and rivers\n- Ծառը ընկավ։ — The tree fell down. ([Tatoeba 10731303](https://tatoeba.org/en/sentences/show/10731303), by vahanm)\n- Ծառ տնկեք։ — Plant a tree. ([Tatoeba 13582444](https://tatoeba.org/en/sentences/show/13582444), by Proxima5)\n- Նա լողում է գետում։ — He is swimming in the river. ([Tatoeba 13746189](https://tatoeba.org/en/sentences/show/13746189), by Proxima5)\n- Ծաղիկները չորացան։ — The flowers withered. ([Tatoeba 13720941](https://tatoeba.org/en/sentences/show/13720941), by Proxima5)\n\n## Colours\n- Այս խնձորը կարմիր է։ — This apple is red. ([Tatoeba 13281650](https://tatoeba.org/en/sentences/show/13281650), by Proxima5)\n- Արջը սև է։ — The bear is black. ([Tatoeba 13620523](https://tatoeba.org/en/sentences/show/13620523), by Proxima5)\n- Խնձորները կարմիր են։ — The apples are red. ([Tatoeba 12965134](https://tatoeba.org/en/sentences/show/12965134), by JameezTranslates2)\n- Ես կապույտն եմ ուզում։ — I want the blue one. ([Tatoeba 14044948](https://tatoeba.org/en/sentences/show/14044948), by Proxima5)\n\n## From one to six\n- Նա ունի երկու դուստր։ — He has two daughters. ([Tatoeba 14017601](https://tatoeba.org/en/sentences/show/14017601), by Proxima5)\n- Գիրքն արժե հինգ դոլար։ — The book costs five dollars. ([Tatoeba 13824683](https://tatoeba.org/en/sentences/show/13824683), by Proxima5)\n- Ընտրեք մեկը։ — Choose one. ([Tatoeba 13387770](https://tatoeba.org/en/sentences/show/13387770), by Proxima5)\n\n## From seven to a thousand\n- Ես տասը րոպե սպասեցի։ — I waited ten minutes. ([Tatoeba 14151221](https://tatoeba.org/en/sentences/show/14151221), by Proxima5)\n\n## The body\n- Փակեք աչքերը։ — Close your eyes. ([Tatoeba 10729931](https://tatoeba.org/en/sentences/show/10729931), by vahanm)\n- Ոտքս ցավում է։ — My leg hurts. ([Tatoeba 10745843](https://tatoeba.org/en/sentences/show/10745843), by vahanm)\n- Բացեք բերանը։ — Open your mouth. ([Tatoeba 13382009](https://tatoeba.org/en/sentences/show/13382009), by Proxima5)\n\n## Big and small\n- Դա լավ է։ — That is good. ([Tatoeba 10720519](https://tatoeba.org/en/sentences/show/10720519), by vahanm)\n- Արջը մեծ է։ — The bear is big. ([Tatoeba 13620524](https://tatoeba.org/en/sentences/show/13620524), by Proxima5)\n- Ես փոքրիկ շուն ունեմ։ — I have a little dog. ([Tatoeba 13975940](https://tatoeba.org/en/sentences/show/13975940), by Proxima5)\n- Նա լավ է լողում։ — He swims well. ([Tatoeba 13645735](https://tatoeba.org/en/sentences/show/13645735), by Proxima5)\n\n## Easy and difficult\n- Դա հեշտ չէ։ — That is not easy. ([Tatoeba 13216833](https://tatoeba.org/en/sentences/show/13216833), by Proxima5)\n- Ամրոցը գեղեցիկ է։ — The castle is beautiful. ([Tatoeba 13983400](https://tatoeba.org/en/sentences/show/13983400), by Proxima5)\n- Դժվար է հավատալ։ — It is difficult to believe. ([Tatoeba 13645716](https://tatoeba.org/en/sentences/show/13645716), by Proxima5)\n- Մատիտը երկա՞ր է։ — Is the pencil long? ([Tatoeba 14049297](https://tatoeba.org/en/sentences/show/14049297), by Proxima5)\n\n## Coming and going\n- Ես չէի ուզում գալ։ — I didn't want to come. ([Tatoeba 13546176](https://tatoeba.org/en/sentences/show/13546176), by Proxima5)\n- Ձյուն էր գալիս։ — Snow was falling. ([Tatoeba 13870078](https://tatoeba.org/en/sentences/show/13870078), by Proxima5)\n- Մայրս չի կարող գալ։ — My mother can't come. ([Tatoeba 14114641](https://tatoeba.org/en/sentences/show/14114641), by Proxima5)\n\n## Speaking and writing\n- Սկսիր գրել։ — Start writing. ([Tatoeba 13377131](https://tatoeba.org/en/sentences/show/13377131), by Proxima5)\n- Շարունակիր աշխատել։ — Keep working. ([Tatoeba 4930722](https://tatoeba.org/en/sentences/show/4930722), by venticello)\n- Խոսելը հեշտ է։ — Speaking is easy. ([Tatoeba 13824640](https://tatoeba.org/en/sentences/show/13824640), by Proxima5)\n- Գրելը հեշտ չէ։ — Writing is not easy. ([Tatoeba 13824656](https://tatoeba.org/en/sentences/show/13824656), by Proxima5)\n\n## Today and tomorrow\n- Այսօր շոգ է։ — Today it is hot. ([Tatoeba 10729926](https://tatoeba.org/en/sentences/show/10729926), by vahanm)\n- Երեկ ես խնձոր կերա։ — Yesterday I ate an apple. ([Tatoeba 13161418](https://tatoeba.org/en/sentences/show/13161418), by Proxima5)\n- Վաղը արի։ — Come tomorrow. ([Tatoeba 13384512](https://tatoeba.org/en/sentences/show/13384512), by Proxima5)\n- Այսօր ցուրտ է։ — Today it is cold. ([Tatoeba 10729930](https://tatoeba.org/en/sentences/show/10729930), by vahanm)\n\n## The week\n- Երկու շաբաթ անցավ։ — Two weeks passed. ([Tatoeba 14056856](https://tatoeba.org/en/sentences/show/14056856), by Proxima5)\n- Մնաց մեկ շաբաթ։ — One week is left. ([Tatoeba 14159116](https://tatoeba.org/en/sentences/show/14159116), by Proxima5)\n\n## The seasons\n- Ժամը յոթն է։ — It is seven o'clock. ([Tatoeba 13539810](https://tatoeba.org/en/sentences/show/13539810), by Proxima5)\n- Քամին փչում է։ — The wind is blowing. ([Tatoeba 10726589](https://tatoeba.org/en/sentences/show/10726589), by vahanm)\n- Մենք սպասեցինք երեք ժամ։ — We waited three hours. ([Tatoeba 14159129](https://tatoeba.org/en/sentences/show/14159129), by Proxima5)\n\n## The city\n- Գնա՛ դպրոց։ — Go to school. ([Tatoeba 13369392](https://tatoeba.org/en/sentences/show/13369392), by Proxima5)\n- Ես ապրում եմ քաղաքում։ — I live in the city. ([Tatoeba 10763714](https://tatoeba.org/en/sentences/show/10763714), by vahanm)\n- Նա խանութում էր։ — He was in the shop. ([Tatoeba 13238406](https://tatoeba.org/en/sentences/show/13238406), by Proxima5)\n\n## Questions\n- Ինչո՞ւ հիմա։ — Why now? ([Tatoeba 13647597](https://tatoeba.org/en/sentences/show/13647597), by Proxima5)\n- Ե՞րբ է սկսվում։ — When does it start? ([Tatoeba 10763482](https://tatoeba.org/en/sentences/show/10763482), by vahanm)\n- Ի՞նչ ասաց մայրդ։ — What did your mother say? ([Tatoeba 13857474](https://tatoeba.org/en/sentences/show/13857474), by Proxima5)\n- Որտե՞ղ է թեյս։ — Where is my tea? ([Tatoeba 13992826](https://tatoeba.org/en/sentences/show/13992826), by Proxima5)\n\n## Books\n- Բացիր գիրքը։ — Open the book. ([Tatoeba 13663921](https://tatoeba.org/en/sentences/show/13663921), by Proxima5)\n- Ես գիրք վաճառեցի։ — I sold a book. ([Tatoeba 13980782](https://tatoeba.org/en/sentences/show/13980782), by Proxima5)\n- Ես ստացա նամակդ։ — I received your letter. ([Tatoeba 13953027](https://tatoeba.org/en/sentences/show/13953027), by Proxima5)\n- Ի՞նչ լեզուներ գիտեք։ — What languages do you know? ([Tatoeba 14019803](https://tatoeba.org/en/sentences/show/14019803), by Proxima5)\n\n## The country\n- Ես սիրում եմ երկիրս։ — I love my country. ([Tatoeba 13938713](https://tatoeba.org/en/sentences/show/13938713), by Proxima5)\n- Ճապոնիան գեղեցիկ երկիր է։ — Japan is a beautiful country. ([Tatoeba 13982241](https://tatoeba.org/en/sentences/show/13982241), by Proxima5)\n- Հայերենը հնդեվրոպական լեզու է։ — Armenian is an Indo-European language. ([Tatoeba 14030056](https://tatoeba.org/en/sentences/show/14030056), by Proxima5)\n\n## Life\n- Ջուրը կյանք է։ — Water is life. ([Tatoeba 5978194](https://tatoeba.org/en/sentences/show/5978194), by vahanm)\n- Սա երազ է։ — This is a dream. ([Tatoeba 10804074](https://tatoeba.org/en/sentences/show/10804074), by vahanm)\n- Առանց խանդի սեր չկա։ — Without jealousy there is no love. ([Tatoeba 13979756](https://tatoeba.org/en/sentences/show/13979756), by Proxima5)\n\n## Travelling\n- Տոմս ունե՞ս։ — Do you have a ticket? ([Tatoeba 10726684](https://tatoeba.org/en/sentences/show/10726684), by vahanm)\n- Ես մեքենա չունեմ։ — I don't have a car. ([Tatoeba 13058829](https://tatoeba.org/en/sentences/show/13058829), by Proxima5)\n- Ինձ փող է պետք։ — I need money. ([Tatoeba 14143662](https://tatoeba.org/en/sentences/show/14143662), by Proxima5)\n- Նա քնում է մեքենայում։ — She sleeps in the car. ([Tatoeba 13387902](https://tatoeba.org/en/sentences/show/13387902), by Proxima5)\n\n## Music and bread\n- Ես երգում եմ։ — I am singing. ([Tatoeba 2705598](https://tatoeba.org/en/sentences/show/2705598), by venticello)\n- Մայրս սիրում է երաժշտություն։ — My mother loves music. ([Tatoeba 14046902](https://tatoeba.org/en/sentences/show/14046902), by Proxima5)\n- Սա երգ է։ — This is a song. ([Tatoeba 13647479](https://tatoeba.org/en/sentences/show/13647479), by Proxima5)\n- Թռչունը երգում է։ — The bird is singing. ([Tatoeba 14062630](https://tatoeba.org/en/sentences/show/14062630), by Proxima5)\n"}

@@ -1,0 +1,493 @@
+{"niveles":[
+["A0","La yurta blanca","Saludar, la familia, la mesa, la casa, los animales y la naturaleza.",[0,1,2,3,4,5,6,7,8,9,10,11]],
+["A1","El caballo de oro","Colores, números, el cuerpo, describir, los verbos y el tiempo.",[12,13,14,15,16,17,18,19,20,21,22]],
+["A2","La alfombra","La ciudad, preguntar, leer, el país, viajar y la música.",[23,24,25,26,27,28,29]]],
+"lecciones":[
+{"n":"Hola",
+"w":[
+["salam","zalám","hola","",""],
+["ertiriňiz haýyrly bolsun","ertiringuídh jayɨrlɨ́ bolzún","buenos días","",""],
+["sag boluň","zag bolúng","gracias","",""],
+["hawa","javá","sí","",""],
+["ýok","yok","no/no hay","",""],
+["hoş galyň","josh galɨ́ng","adiós","",""]],
+"f":[
+["elbetde","elbetdé","claro","",""],
+["sowly","zovlɨ́","con suerte","",""],
+["bolsun","bolzún","que sea","",""]],
+"p":[
+["Hawa, elbetde.","javá, elbetdé.","Sí, claro.",[]],
+["Sowly bolsun.","zovlɨ́ bolzún.","¡Que sea con suerte!",[]]],
+"g":["La s que no es s","En turcomano la s se dice como la z de España, y la z, como la d de «cada». Es casi la única lengua túrquica que lo hace. sag boluň es «quedad sanos».",[0,1]]},
+
+{"n":"Yo y tú",
+"w":[
+["men","men","yo","",""],
+["sen","zen","tú","",""],
+["ol","ol","él/ella","",""],
+["biz","bidh","nosotros","",""],
+["siz","zidh","vosotros/usted","",""],
+["olar","olár","ellos","",""]],
+"f":[
+["bilemok","bilemók","no sé","",""],
+["nireden","niredén","de dónde","",""],
+["şat","shat","contento","",""],
+["gitjek","guitdyék","voy a ir/va a ir","",""]],
+"p":[
+["Men bilemok.","men bilemók.","Yo no sé.",[]],
+["Sen nireden?","zen niredén?","¿De dónde eres tú?",[]],
+["Men şat.","men shat.","Yo estoy contento.",[]],
+["Men gitjek.","men guitdyék.","Yo voy a ir.",[]]],
+"g":["Sin verbo ser","«Yo contento», y ya está: en presente no hace falta «soy» ni «estoy». ol vale para él, ella y eso, porque no hay género.",[0,1,2,3]]},
+
+{"n":"Personas",
+"w":[
+["adam","adám","persona/hombre","",""],
+["erkek","erkék","hombre/varón","",""],
+["aýal","ayál","mujer","",""],
+["çaga","chagá","niño","",""],
+["dost","dozt","amigo","",""],
+["adym","adɨ́m","mi nombre","",""]],
+"f":[
+["oňat","ongát","buenas/bueno","",""],
+["adamlar","adamlár","personas","",""],
+["ýaman","yamán","mala/malo","",""]],
+"p":[
+["Olar oňat adamlar.","olár ongát adamlár.","Ellos son buenas personas.",[]],
+["Men ýaman adam.","men yamán adám.","Yo soy una mala persona.",[]]],
+"g":["Vocales que se parecen","El plural es -lar o -ler, según las vocales de la palabra: adamlar, personas; itler, perros. Casi todas las terminaciones cambian así.",[0,1]]},
+
+{"n":"La familia",
+"w":[
+["eje","edyé","madre","",""],
+["kaka","kaká","padre","",""],
+["dogan","dogán","hermano","",""],
+["uýa","uyá","hermana","",""],
+["ogul","ogúl","hijo","",""],
+["gyz","gɨdh","hija/chica","",""]],
+"f":[
+["gyzymy","gɨdhɨmɨ́","a mi hija","",""],
+["gördüňmi","gördüngmí","has visto","",""],
+["kakam","kakám","mi padre","",""],
+["çilimi","chilimí","el tabaco","",""],
+["taşlady","tashladɨ́","dejó","",""]],
+"p":[
+["Gyzymy gördüňmi?","gɨdhɨmɨ́ gördüngmí?","¿Has visto a mi hija?",[]],
+["Kakam çilimi taşlady.","kakám chilimí tashladɨ́.","Mi padre dejó el tabaco.",[]]],
+"g":["Mi, detrás","Una -m al final es «mi»: kakam, mi padre; ejem, mi madre. Una -ň es «tu»: ejeň, tu madre.",[0,1]]},
+
+{"n":"La casa de los abuelos",
+"w":[
+["ata","atá","abuelo","",""],
+["ene","ené","abuela","",""],
+["maşgala","mashgalá","familia","",""],
+["är","èr","marido","",""],
+["goňşy","gongshɨ́","vecino","",""],
+["myhman","mɨjmán","invitado","",""]],
+"f":[
+["myhmanymyz","mɨjmanɨmɨ́dh","nuestro invitado","",""],
+["boluň","bolúng","sed","",""]],
+"p":[
+["Myhmanymyz boluň.","mɨjmanɨmɨ́dh bolúng.","Sed nuestro invitado.",[]]],
+"g":["El invitado manda","En la estepa, a quien llega se le da pan y té antes de preguntarle nada. ata y ene son los padres del padre: los de la madre se llaman de otra manera.",[0]]},
+
+{"n":"Pan y té",
+"w":[
+["çörek","chörék","pan","",""],
+["suw","zuv","agua","",""],
+["süýt","züyt","leche","",""],
+["peýnir","peynír","queso","",""],
+["et","et","carne","",""],
+["duz","dudh","sal","",""]],
+"f":[
+["islemeýärin","izlemeyèrín","no quiero","",""],
+["dostum","doztúm","mi amigo","",""],
+["isleýär","izleyèr","quiere","",""]],
+"p":[
+["Et islemeýärin.","et izlemeyèrín.","No quiero carne.",[]],
+["Dostum süýt isleýär.","doztúm züyt izleyèr.","Mi amigo quiere leche.",[]]],
+"g":["El pan se respeta","çörek se cuece pegado a las paredes de un horno de barro, el tamdyr. No se tira ni se deja boca abajo. El verbo va siempre al final: «carne no quiero».",[0,1]]},
+
+{"n":"Uvas y manzanas",
+"w":[
+["çaý","chay","té","",""],
+["kofe","kofé","café","",""],
+["çakyr","chakɨ́r","vino","",""],
+["alma","almá","manzana","",""],
+["üzüm","üdhǘm","uva","",""],
+["nar","nar","granada","",""]],
+"f":[
+["gaçdy","gachdɨ́","se cayó","",""],
+["mende","mendé","conmigo","",""],
+["bar","bar","hay","",""]],
+"p":[
+["Mende üzüm bar.","mendé üdhǘm bar.","Tengo uvas.",[]],
+["Alma gaçdy.","almá gachdɨ́.","La manzana se cayó.",[]]],
+"g":["Conmigo hay","Para decir que llevas o tienes algo: «conmigo uvas hay». El melón, gawun, tiene su propia fiesta nacional en agosto. También es muy típico el çal, leche de camella fermentada, algo ácida y con burbujas.",[0,1]]},
+
+{"n":"La casa",
+"w":[
+["öý","öy","casa","",""],
+["gapy","gapɨ́","puerta","",""],
+["penjire","pendyiré","ventana","",""],
+["stol","ztol","mesa","",""],
+["oturgyç","oturgɨ́ch","silla","",""],
+["krowat","krovát","cama","",""]],
+"f":[
+["açykmy","achɨkmɨ́","está abierta","",""],
+["gulply","gulplɨ́","cerrada con llave","",""],
+["aldym","aldɨ́m","compré/cogí","",""]],
+"p":[
+["Gapy açykmy?","gapɨ́ achɨkmɨ́?","¿La puerta está abierta?",[]],
+["Gapy gulply.","gapɨ́ gulplɨ́.","La puerta está cerrada con llave.",[]],
+["Men öý aldym.","men öy aldɨ́m.","Yo compré una casa.",[]]],
+"g":["Preguntar con -my","Para una pregunta de sí o no se añade -my o -mi: açyk, abierto; açykmy, ¿está abierto? stol y krowat vienen del ruso.",[0,1,2]]},
+
+{"n":"Animales de casa",
+"w":[
+["it","it","perro","",""],
+["pişik","pishík","gato","",""],
+["at","at","caballo/nombre","",""],
+["sygyr","zɨgɨ́r","vaca","",""],
+["goýun","goyún","oveja","",""],
+["guş","gush","pájaro","",""]],
+"f":[
+["mawlaýar","mavlayár","maúlla","",""],
+["uklamaýar","uklamayár","no duerme","",""],
+["däldir","dèldír","no es","",""]],
+"p":[
+["Pişik mawlaýar.","pishík mavlayár.","El gato maúlla.",[]],
+["It uklamaýar.","it uklamayár.","El perro no duerme.",[]],
+["Pişik adam däldir.","pishík adám dèldír.","El gato no es una persona.",[]]],
+"g":["Los caballos de oro","El ahal-teke es una raza turcomana de caballos finos y veloces, con un pelo que brilla como el metal. Sale en el escudo del país y tiene su fiesta en abril.",[0,1,2]]},
+
+{"n":"Animales salvajes",
+"w":[
+["balyk","balɨ́k","pez/pescado","",""],
+["möjek","mödyék","lobo","",""],
+["arslan","arzlán","león","",""],
+["aýy","ayɨ́","oso","",""],
+["bürgüt","bürgǘt","águila","",""],
+["düýe","düyé","camello","",""]],
+"g":["Barcos del desierto","El desierto de Karakum ocupa la mayor parte del país: su nombre quiere decir «arena negra». Con el pelo de la camella, düýe, se hacen mantas y ropa.",[]]},
+
+{"n":"El cielo",
+"w":[
+["gün","gün","sol/día","",""],
+["aý","ay","luna/mes","",""],
+["ýyldyz","yɨldɨ́dh","estrella","",""],
+["asman","azmán","cielo","",""],
+["ýagyş","yagɨ́sh","lluvia","",""],
+["gar","gar","nieve","",""]],
+"f":[
+["ýagýar","yagyár","cae","",""],
+["ýyldyzlary","yɨldɨdhlarɨ́","las estrellas","",""],
+["görýärsiňmi","göryèrzingmí","ves","",""],
+["görýärin","göryèrín","veo","",""]],
+"p":[
+["Ýagyş ýagýar.","yagɨ́sh yagyár.","Cae la lluvia.",[]],
+["Sen ýyldyzlary görýärsiňmi?","zen yɨldɨdhlarɨ́ göryèrzingmí?","¿Tú ves las estrellas?",[]],
+["Men ýyldyz görýärin","men yɨldɨ́dh göryèrín","Yo veo una estrella.",[]]],
+"g":["Media luna y estrellas","La bandera de Turkmenistán lleva una media luna y cinco estrellas, una por provincia. El complemento marca: -y es «las» o «los» cuando ya se sabe cuáles.",[0,1,2]]},
+
+{"n":"Montañas y ríos",
+"w":[
+["dag","dag","montaña","",""],
+["derýa","deryá","río","",""],
+["deňiz","denguídh","mar","",""],
+["agaç","agách","árbol","",""],
+["gül","gül","flor","",""],
+["daş","dash","piedra","",""]],
+"f":[
+["deňizde","denguidhdé","en el mar","",""],
+["adalar","adalár","islas","",""]],
+"p":[
+["Deňizde adalar bar.","denguidhdé adalár bar.","En el mar hay islas.",[]]],
+"g":["Hay y no hay","bar es «hay», y ýok, «no hay». Con ellos se dice también «tengo» y «no tengo». El mar de Turkmenistán es el Caspio; el gran río, el Amu Daryá.",[0]]},
+
+{"n":"Colores",
+"w":[
+["gyzyl","gɨdhɨ́l","rojo","",""],
+["ak","ak","blanco","",""],
+["gara","gará","negro","",""],
+["ýaşyl","yashɨ́l","verde","",""],
+["gök","gök","azul/cielo/verde","",""],
+["sary","zarɨ́","amarillo","",""]],
+"f":[
+["gökde","gökdé","en el cielo","",""]],
+"p":[
+["At ak.","at ak.","El caballo es blanco.",[]],
+["At gara.","at gará.","El caballo es negro.",[]],
+["Guş gökde.","gush gökdé.","El pájaro está en el cielo.",[]]],
+"g":["El rojo de las alfombras","Las alfombras turcomanas son sobre todo rojas, teñidas con raíz de rubia. gök es el azul, el cielo y hasta el verde de la hierba.",[0,1,2]]},
+
+{"n":"Del uno al seis",
+"w":[
+["bir","bir","uno","",""],
+["iki","ikí","dos","",""],
+["üç","üch","tres","",""],
+["dört","dört","cuatro","",""],
+["bäş","bèsh","cinco","",""],
+["alty","altɨ́","seis","",""]],
+"f":[
+["gyzym","gɨdhɨ́m","mi hija/una hija mía","",""],
+["geldi","gueldí","vinieron/vino","",""]],
+"p":[
+["Bir gyzym bar.","bir gɨdhɨ́m bar.","Tengo una hija.",[]],
+["Üç adam geldi.","üch adám gueldí.","Vinieron tres personas.",[]]],
+"g":["Hay una hija mía","Para «tengo una hija» se dice «una hija mía hay». Y detrás de un número no hace falta plural: üç adam, «tres persona».",[0,1]]},
+
+{"n":"Del siete al mil",
+"w":[
+["ýedi","yedí","siete","",""],
+["sekiz","zekídh","ocho","",""],
+["dokuz","dokúdh","nueve","",""],
+["on","on","diez","",""],
+["ýüz","yüdh","cien","",""],
+["müň","müng","mil","",""]],
+"f":[
+["dollarym","dollarɨ́m","mis dólares","",""]],
+"p":[
+["Ýüz dollarym ýok.","yüdh dollarɨ́m yok.","No tengo cien dólares.",[]]],
+"g":["Contar es fácil","Once es on bir, «diez uno»; doce, on iki. Veinte es ýigrimi, y treinta, otuz. La moneda del país es el manat.",[0]]},
+
+{"n":"El cuerpo",
+"w":[
+["kelle","kellé","cabeza","",""],
+["göz","gödh","ojo","",""],
+["el","el","mano","",""],
+["aýak","ayák","pie/pierna","",""],
+["ýürek","yürék","corazón","",""],
+["agyz","agɨ́dh","boca","",""]],
+"g":["La armonía de las vocales","Mira ýürek, süýt o maşgala: las vocales de delante, como e, ö y ü, van con las de delante, y las de atrás, a, o, u, con las de atrás.",[]]},
+
+{"n":"Grande y pequeño",
+"w":[
+["uly","ulɨ́","grande","",""],
+["kiçi","kichí","pequeño","",""],
+["gowy","govɨ́","bueno","",""],
+["erbet","erbét","malo","",""],
+["täze","tèdhé","nuevo","",""],
+["köne","köné","viejo","",""]],
+"f":[
+["bu","bu","este/esto","",""],
+["okuwçy","okuvchɨ́","alumno","",""],
+["däl","dèl","no es (corto)/no es (corto)/no es","",""]],
+"p":[
+["Bu kiçi däl, uly","bu kichí dèl, ulɨ́","Esto no es pequeño, es grande.",[]],
+["Bu balyk gowy.","bu balɨ́k govɨ́.","Este pescado es bueno.",[]],
+["Bu gowy kofe.","bu govɨ́ kofé.","Este es buen café.",[]],
+["Sen gowy okuwçy.","zen govɨ́ okuvchɨ́.","Tú eres un buen alumno.",[]]],
+"g":["El orden cambia todo","bu balyk gowy es «este pescado es bueno»; bu gowy balyk, «este es un buen pescado». Como no hay verbo, decide el sitio del adjetivo.",[0,1,2,3]]},
+
+{"n":"Bonito y frío",
+"w":[
+["owadan","ovadán","bonito","",""],
+["gyzgyn","gɨdhgɨ́n","caliente","",""],
+["sowuk","zovúk","frío","",""],
+["uzyn","udhɨ́n","largo/alto","",""],
+["aňsat","angzát","fácil","",""],
+["kyn","kɨn","difícil","",""]],
+"f":[
+["owadanmy","ovadanmɨ́","es bonita","",""],
+["ejesinden","edyezindén","que su madre","",""],
+["uzynrak","udhɨnrák","más alta","",""]],
+"p":[
+["Ol owadanmy?","ol ovadanmɨ́?","¿Ella es bonita?",[]],
+["Ol ejesinden uzynrak.","ol edyezindén udhɨnrák.","Ella es más alta que su madre.",[]]],
+"g":["Más que","Para comparar se añade -rak o -räk al adjetivo, y -dan o -den a la otra persona: «ella que-su-madre alta-más».",[0,1]]},
+
+{"n":"Ir y venir",
+"w":[
+["gitmek","guitmék","ir","",""],
+["gelmek","guelmék","venir","",""],
+["iýmek","iymék","comer","",""],
+["içmek","ichmék","beber","",""],
+["uklamak","uklamák","dormir","",""],
+["görmek","görmék","ver","",""]],
+"f":[
+["uklamakçy","uklamakchɨ́","quiero dormir","",""]],
+"p":[
+["Iýmek islemeýärin.","iymék izlemeyèrín.","No quiero comer.",[]],
+["Men uklamakçy.","men uklamakchɨ́.","Yo quiero dormir.",[]]],
+"g":["El infinitivo","Acaba en -mak o en -mek, según las vocales: uklamak, dormir; gelmek, venir. Si le añades -çy, quiere decir que tienes intención de hacerlo.",[0,1]]},
+
+{"n":"Hablar y escribir",
+"w":[
+["gürlemek","gürlemék","hablar","",""],
+["okamak","okamák","leer/estudiar","",""],
+["ýazmak","yadhmák","escribir","",""],
+["bilmek","bilmék","saber","",""],
+["islemek","izlemék","querer","",""],
+["işlemek","ishlemék","trabajar","",""]],
+"g":["Un rabito que importa","islemek es «querer», e işlemek, «trabajar»: solo cambia la ş, que suena sh. El turcomano se escribió con letras árabes, latinas y cirílicas. El alfabeto latino de ahora es de 1993.",[]]},
+
+{"n":"Hoy y mañana",
+"w":[
+["şu gün","shu gün","hoy","",""],
+["ertir","ertír","mañana","",""],
+["düýn","düyn","ayer","",""],
+["häzir","jèdhír","ahora","",""],
+["gündiz","gündídh","de día/día","",""],
+["gije","guidyé","noche/de noche","",""]],
+"f":[
+["işlemeli","ishlemelí","tenemos que trabajar","",""],
+["örän","örèn","muy","",""],
+["doguldy","doguldɨ́","nació","",""],
+["howa","jová","tiempo/aire","",""],
+["şemally","shemallɨ́","ventoso","",""]],
+"p":[
+["Şu gün howa şemally.","shu gün jová shemallɨ́.","Hoy el tiempo está ventoso.",[]],
+["Biz häzir işlemeli.","bidh jèdhír ishlemelí.","Nosotros ahora tenemos que trabajar.",[]],
+["Gije örän sowuk","guidyé örèn zovúk","La noche es muy fría.",[]],
+["Ol düýn doguldy.","ol düyn doguldɨ́.","Ella nació ayer.",[]]],
+"g":["Deber, con -meli","işlemek es «trabajar», e işlemeli, «hay que trabajar». Quién tiene que hacerlo lo dice la palabra de delante: biz, nosotros.",[0,1,2,3]]},
+
+{"n":"La semana",
+"w":[
+["duşenbe","dushenbé","lunes","",""],
+["anna","anná","viernes","",""],
+["şenbe","shenbé","sábado","",""],
+["ýekşenbe","yekshenbé","domingo","",""],
+["hepde","jepdé","semana","",""],
+["ýyl","yɨl","año","",""]],
+"p":[
+["Ertir duşenbe.","ertír dushenbé.","Mañana es lunes.",[]]],
+"g":["Meses con nombre propio","De 2002 a 2008 el presidente Nyýazow cambió los nombres de los meses: enero se llamó Türkmenbaşy, como él, y abril, como su madre. Después volvieron los de siempre.",[]]},
+
+{"n":"Las estaciones",
+"w":[
+["ýaz","yadh","primavera","",""],
+["tomus","tomúz","verano","",""],
+["güýz","güydh","otoño","",""],
+["gyş","gɨsh","invierno","",""],
+["ýel","yel","viento","",""],
+["sagat","zagát","hora/reloj","",""]],
+"f":[
+["sekizde","zekidhdé","a las ocho","",""],
+["mekdebe","mekdebé","a la escuela","",""],
+["gidýärin","guidyèrín","voy","",""]],
+"p":[
+["Sagat sekizde mekdebe gidýärin.","zagát zekidhdé mekdebé guidyèrín.","Voy a la escuela a las ocho.",[]]],
+"g":["A y en","-a o -e es «a»: mekdebe, a la escuela. -da o -de es «en»: sekizde, a las ocho. El año nuevo tradicional, Nowruz, se celebra el 21 y el 22 de marzo, con la primavera.",[0]]},
+
+{"n":"La ciudad",
+"w":[
+["şäher","shèjér","ciudad","",""],
+["köçe","köché","calle","",""],
+["dükan","dükán","tienda","",""],
+["mekdep","mekdép","escuela","",""],
+["bazar","badhár","mercado","",""],
+["ýol","yol","camino","",""]],
+"f":[
+["ýoluň","yolúng","tu camino","",""]],
+"p":[
+["Ýoluň ak bolsun!","yolúng ak bolzún!","¡Que tu camino sea blanco!",[]]],
+"g":["Buen viaje","«Que tu camino sea blanco» se dice a quien se marcha. Asjabad, la capital, es también blanca: tiene cientos de edificios forrados de mármol.",[0]]},
+
+{"n":"Preguntas",
+"w":[
+["näme","nèmé","qué","",""],
+["kim","kim","quién","",""],
+["nirede","niredé","dónde","",""],
+["haçan","jachán","cuándo","",""],
+["näme üçin","nèmé üchín","por qué","",""],
+["nähili","nèjilí","cómo","",""]],
+"f":[
+["ejeň","edyéng","tu madre","",""],
+["mekdepde","mekdepdé","en la escuela","",""],
+["öwrendiňiz","övrendinguídh","aprendisteis","",""]],
+"p":[
+["Siz nähili?","zidh nèjilí?","¿Cómo estáis vosotros?",[]],
+["Öý nirede?","öy niredé?","¿Dónde está la casa?",[]],
+["Ejeň nähili?","edyéng nèjilí?","¿Cómo está tu madre?",[]],
+["Bazar nirede?","badhár niredé?","¿Dónde está el mercado?",[]],
+["Mekdepde näme öwrendiňiz?","mekdepdé nèmé övrendinguídh?","¿Qué aprendisteis en la escuela?",[]]],
+"g":["La pregunta no se mueve","La palabra que pregunta va donde iría la respuesta: «la casa ¿dónde?». näme üçin, por qué, es «qué para».",[0,1,2,3,4]]},
+
+{"n":"Libros",
+"w":[
+["kitap","kitáp","libro","",""],
+["hat","jat","carta","",""],
+["söz","zödh","palabra","",""],
+["dil","dil","lengua","",""],
+["mugallym","mugallɨ́m","maestro","",""],
+["sorag","zorág","pregunta","",""]],
+"f":[
+["ejeme","edyemé","a mi madre","",""],
+["ýazýaryn","yadhyarɨ́n","escribo","",""],
+["kitaplar","kitaplár","libros","",""],
+["sende","zendé","contigo","",""],
+["barmy","barmɨ́","hay (al preguntar)/hay","",""]],
+"p":[
+["Men mugallym.","men mugallɨ́m.","Yo soy maestro.",[]],
+["Ejeme hat ýazýaryn.","edyemé jat yadhyarɨ́n.","Escribo una carta a mi madre.",[]],
+["Kitaplar nirede?","kitaplár niredé?","¿Dónde están los libros?",[]],
+["Kitap sende barmy?","kitáp zendé barmɨ́?","¿Tienes el libro?",[]]],
+"g":["El libro, ¿contigo hay?","Así se pregunta si alguien lleva algo encima. En ejeme van tres piezas: eje, madre; -m, mi; -e, a.",[0,1,2,3]]},
+
+{"n":"El país",
+"w":[
+["ýurt","yurt","país","",""],
+["oba","obá","pueblo","",""],
+["watan","vatán","patria","",""],
+["Türkmenistan","türkmeniztán","Turkmenistán","",""],
+["türkmen dili","türkmén dilí","lengua turcomana/turcomano","",""],
+["parahatçylyk","parajatchɨlɨ́k","paz","",""]],
+"f":[
+["Aşgabat","ashgabát","Asjabad","",""],
+["Türkmenistanyň","türkmeniztanɨ́ng","de Turkmenistán","",""],
+["paýtagty","paytagtɨ́","la capital","",""],
+["dilini","diliní","la lengua","",""],
+["öwrenýärin","övrenyèrín","aprendo/estoy aprendiendo","",""]],
+"p":[
+["Men türkmen dilini öwrenýärin.","men türkmén diliní övrenyèrín.","Yo estoy aprendiendo la lengua turcomana.",[]],
+["Aşgabat Türkmenistanyň paýtagty.","ashgabát türkmeniztanɨ́ng paytagtɨ́.","Asjabad es la capital de Turkmenistán.",[]]],
+"g":["La puerta del infierno","En medio del desierto arde desde hace medio siglo el cráter de Derweze, un pozo de gas que se hundió. Con el tiempo las llamas se han ido apagando.",[0,1]]},
+
+{"n":"La vida",
+"w":[
+["söýgi","zöyguí","amor","",""],
+["şatlyk","shatlɨ́k","alegría","",""],
+["gorky","gorkɨ́","miedo","",""],
+["düýş","düysh","sueño","",""],
+["ömür","ömǘr","vida","",""],
+["ölüm","ölǘm","muerte","",""]],
+"f":[
+["we","ve","y","",""],
+["gözleriňde","gödhleringdé","en tus ojos","",""]],
+"p":[
+["Parahatçylyk we söýgi.","parajatchɨlɨ́k ve zöyguí.","Paz y amor.",[]],
+["Gözleriňde gorky görýärin.","gödhleringdé gorkɨ́ göryèrín.","Veo miedo en tus ojos.",[]]],
+"g":["Piezas en fila","gözleriňde se desmonta entera: göz, ojo; -ler, varios; -iň, tus; -de, en. El turcomano pega las piezas siempre en el mismo orden.",[0,1]]},
+
+{"n":"De viaje",
+"w":[
+["maşyn","mashɨ́n","coche","",""],
+["otly","otlɨ́","tren","",""],
+["uçar","uchár","avión","",""],
+["petek","peték","billete","",""],
+["pul","pul","dinero","",""],
+["köpri","köprí","puente","",""]],
+"f":[
+["öz","ödh","propio","",""],
+["maşynymda","mashɨnɨmdá","en mi coche","",""],
+["satyn aldym","zatɨ́n aldɨ́m","he comprado/compré","",""]],
+"p":[
+["Men öz maşynymda.","men ödh mashɨnɨmdá.","Yo estoy en mi propio coche.",[]],
+["Kitap satyn aldym.","kitáp zatɨ́n aldɨ́m.","He comprado un libro.",[]]],
+"g":["Volar y pájaro","uçar, avión, sale de uçmak, volar. La ruta de la seda cruzaba el país: en Merw, una de las ciudades más grandes del mundo en el siglo XII, paraban las caravanas.",[0,1]]},
+
+{"n":"La yurta y la alfombra",
+"w":[
+["aýdym","aydɨ́m","canción","",""],
+["tans","tanz","baile","",""],
+["saz","zadh","música","",""],
+["toý","toy","fiesta/boda","",""],
+["haly","jalɨ́","alfombra","",""],
+["ak öý","ak öy","yurta","","Es «casa blanca»: la yurta de fieltro claro, la buena."]],
+"f":[
+["aýt","ayt","di/canta","",""]],
+"p":[
+["Aýdym aýt!","aydɨ́m ayt!","¡Canta una canción!",[]]],
+"g":["Cinco dibujos","La franja roja de la bandera lleva cinco göl, el dibujo de las alfombras de cinco grandes tribus. El arte de tejerlas es patrimonio de la Unesco, y la alfombra tiene su día en mayo.",[0]]}]}

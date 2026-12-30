@@ -1,3 +1,6 @@
+turkmenistan.svg está dibujada para la app, con una versión simplificada de los cinco göl de la bandera de Turkmenistán.
+georgia.svg está dibujada para la app con el diseño oficial de la bandera de Georgia.
+armenia.svg está dibujada para la app con los colores oficiales de la bandera de Armenia.
 extremadura.svg está dibujada para la app a partir de la bandera de Extremadura.
 xalima.svg es un dibujo inventado para la app: el valle de Jálama no tiene bandera propia conocida.
 canarias.svg está dibujada para la app a partir de la bandera de Canarias.

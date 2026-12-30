@@ -1,0 +1,52 @@
+{"titulo":"Versos de Magtymguly",
+"texto":"Magtymguly Pyragy, del siglo XVIII, es el poeta de los turcomanos: sus versos se cantan, y muchos se usan como refranes. Están copiados de Wikisource. Toca un verso para ver la traducción y las palabras. Las palabras de los textos no salen en las lecciones.",
+
+"poemas":[
+{"a":"Magtymguly",
+"n":"Una palabra dulce",
+"d":"siglo XVIII",
+"c":"De «Delalat ýagşy».",
+"v":[
+["Ýetimi göreňde, güler ýüz bergil,","yetimí görengdé, gülér yüdh berguíl,","Cuando veas a un huérfano, ponle cara alegre;",[["ýetimi","yetimí","al huérfano"],["göreňde","görengdé","cuando veas"],["güler ýüz","gülér yüdh","cara que ríe"],["bergil","berguíl","da"]]],
+["Goldan gelse, oňa tagam-duz bergil,","goldán guelzé, ongá tagám-dudh berguíl,","si está en tu mano, dale comida y sal;",[["goldan gelse","goldán guelzé","si está en tu mano"],["oňa","ongá","a él"],["tagam","tagám","comida"],["duz","dudh","sal"]]],
+["Bir gamly görende, şirin söz bergil,","bir gamlɨ́ görendé, shirín zödh berguíl,","si ves a alguien apenado, dale una palabra dulce.",[["bir","bir","uno"],["gamly","gamlɨ́","apenado"],["görende","görendé","al ver"],["şirin","shirín","dulce"],["söz","zödh","palabra"]]]],
+"q":[
+["¿Qué hay que ponerle a un huérfano?","Cara alegre","Una alfombra","Un nombre"],
+["¿Qué se le da al que está apenado?","Una palabra dulce","Un caballo","Un libro"]]},
+
+{"a":"Magtymguly",
+"n":"Se nota al lado",
+"d":"siglo XVIII",
+"c":"De «Är ýanynda bellidir».",
+"v":[
+["Ýagşylygy pis bilmez, –","yagshɨlɨgɨ́ piz bilmédh, –","El ruin no conoce el bien:",[["ýagşylygy","yagshɨlɨgɨ́","el bien"],["pis","piz","ruin"],["bilmez","bilmédh","no conoce"]]],
+["Är ýanynda bellidir;","èr yanɨndá bellidír;","junto a una persona de valía se nota;",[["är","èr","hombre de valía"],["ýanynda","yanɨndá","al lado de"],["bellidir","bellidír","se nota"]]],
+["Görer gözüň gymmaty","görér gödhǘng gɨmmatɨ́","el valor de un ojo que ve",[["görer","görér","que ve"],["gözüň","gödhǘng","del ojo"],["gymmaty","gɨmmatɨ́","el valor"]]],
+["Kör ýanynda bellidir.","kör yanɨndá bellidír.","se nota al lado del ciego.",[["kör","kör","ciego"]]]],
+"q":[
+["¿Al lado de quién se nota el valor de un ojo que ve?","Del ciego","Del rey","Del caballo"],
+["¿Quién no conoce el bien?","El ruin","El niño","El invitado"]]},
+
+{"a":"Magtymguly",
+"n":"El caballo del valiente",
+"d":"siglo XVIII",
+"c":"De «Aty gerek».",
+"v":[
+["At gazanar goç ýigidiň","at gadhanár goch yiguidíng","El joven valiente que gana fama",[["at gazanar","at gadhanár","que gana nombre"],["goç ýigidiň","goch yiguidíng","del joven valiente"]]],
+["Owwal bedew aty gerek.","ovvál bedév atɨ́ guerék.","necesita ante todo un buen corcel.",[["owwal","ovvál","primero"],["bedew aty","bedév atɨ́","caballo de raza"],["gerek","guerék","hace falta"]]],
+["Gelene garşy çykmaga","guelené garshɨ́ chɨkmagá","Para salir a recibir al que llega",[["gelene","guelené","al que viene"],["garşy çykmaga","garshɨ́ chɨkmagá","para salir a recibir"]]],
+["Ýagşy muhapbeti gerek.","yagshɨ́ mujapbetí guerék.","necesita una buena conversación.",[["ýagşy","yagshɨ́","bueno"],["muhapbeti","mujapbetí","conversación, trato"]]]],
+"q":[
+["¿Qué necesita antes que nada?","Un caballo","Una casa","Dinero"],
+["¿Y para recibir al que llega?","Buena conversación","Una alfombra","Vino"]]},
+
+{"a":"Magtymguly",
+"n":"Las altas montañas",
+"d":"siglo XVIII",
+"c":"El final de «Baglar, heý!».",
+"v":[
+["Hemme zatlar tagýyr tapar özünden,","jemmé dhatlár tagyɨ́r tapár ödhündén,","Todas las cosas cambian por sí mismas:",[["hemme","jemmé","todas"],["zatlar","dhatlár","cosas"],["tagýyr tapar","tagyɨ́r tapár","cambian"],["özünden","ödhündén","por sí mismas"]]],
+["Ýa, reb, ýykylmazmy beýik daglar, heý!","ya, reb, yɨkɨlmadhmɨ́ beyík daglár, jey!","¡oh, Señor!, ¿no caerán las altas montañas?",[["reb","reb","Señor"],["ýykylmazmy","yɨkɨlmadhmɨ́","no caerán"],["beýik","beyík","altas"],["daglar","daglár","montañas"]]]],
+"q":[
+["¿Qué cosas cambian?","Todas","Ninguna","Solo las pequeñas"],
+["¿Por qué se pregunta?","Por si caerán las montañas","Por si vendrá la lluvia","Por su nombre"]]}]}

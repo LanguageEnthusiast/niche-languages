@@ -1,0 +1,595 @@
+{"niveles":[
+["A0","De Ereván al Ararat","Saludar, la familia, la mesa, la casa, los animales y la naturaleza.",[0,1,2,3,4,5,6,7,8,9,10,11]],
+["A1","Piedra y albaricoque","Colores, números, el cuerpo, describir, los verbos y el tiempo.",[12,13,14,15,16,17,18,19,20,21,22]],
+["A2","La casa de los libros","La ciudad, preguntar, leer, el país, viajar y la música.",[23,24,25,26,27,28,29]]],
+"lecciones":[
+{"n":"Hola",
+"w":[
+["բարև","barev","hola","b a r ev","","barév"],
+["բարի լույս","bari luys","buenos días","","","barí luys"],
+["շնորհակալություն","šnorhakalutʿyun","gracias","sh n o r h a k a l u tʰ y u n","","əshnorhakalutʰyún"],
+["այո","ayo","sí","a y o","","ayó"],
+["ոչ","očʿ","no","vo chʰ","","vochʰ"],
+["ցտեսություն","cʿtesutʿyun","adiós","tsʰ t e s u tʰ y u n","","tsʰətesutʰyún"]],
+"f":[
+["բարի","bari","amable","b a r i","","barí"],
+["եղիր","eġir","sé","ye gh i r","","yeghír"],
+["համբերության","hamberutʿyan","paciencia","h a m b e r u tʰ y a n","","hamberutʰyán"],
+["համար","hamar","por/para","h a m a r","","hamár"]],
+"p":[
+["Բարի եղիր։","Bari eġir.","Sé amable.",[],"barí yeghír"],
+["Շնորհակալություն համբերության համար։","Šnorhakalutʿyun hamberutʿyan hamar.","Gracias por la paciencia.",[],"əshnorhakalutʰyún hamberutʰyán hamár"]],
+"g":["Un sol de saludo","բարև viene de «buen sol», y բարի լույս es «buena luz». El punto final armenio son dos puntitos, ։, y la pregunta se marca con ՞ encima de la vocal fuerte, no al final.",[0,1]]},
+
+{"n":"Yo y tú",
+"w":[
+["ես","es","yo/eres/estás","ye s","","yes"],
+["դու","du","tú","d u","","du"],
+["նա","na","él/ella","n a","","na"],
+["մենք","menkʿ","nosotros","m e n kʰ","","menkʰ"],
+["դուք","dukʿ","vosotros/usted","d u kʰ","","dukʰ"],
+["նրանք","nrankʿ","ellos","n r a n kʰ","","nəránkʰ"]],
+"f":[
+["չգիտեմ","čʿgitem","no sé","chʰ g i t e m","","chʰəgitém"],
+["խմեցին","xmecʿin","bebieron","j m e tsʰ i n","","jəmetsʰín"],
+["սոված","sovac","hambriento/con hambre","s o v a ts","","sováts"]],
+"p":[
+["Ես չգիտեմ։","Es čʿgitem.","Yo no sé.",[],"yes chʰəgitém"],
+["Նրանք խմեցին։","Nrankʿ xmecʿin.","Ellos bebieron.",[],"nəránkʰ jəmetsʰín"],
+["Սովա՞ծ ես։","Sovac es.","¿Estás hambriento?",[],"sováts es"]],
+"g":["Ni él ni ella","նա vale para él y para ella: el armenio no tiene género. դուք es «vosotros» y también «usted». Y ojo con ես: es «yo», pero detrás de otra palabra puede ser «eres».",[0,1,2]]},
+
+{"n":"Personas",
+"w":[
+["մարդ","mard","persona","m a r d","","mard"],
+["տղամարդ","tġamard","hombre","t gh a m a r d","","təghamárd"],
+["կին","kin","mujer","k i n","","kin"],
+["երեխա","erexa","niño","ye r e j a","","yerejá"],
+["ընկեր","ənker","amigo","ə n k e r","","ənkér"],
+["անուն","anun","nombre","a n u n","","anún"]],
+"f":[
+["եմ","em","soy/estoy","e m","","em"],
+["տղամարդը","tġamardə","el hombre","t gh a m a r d ə","","təghamárdə"],
+["երիտասարդ","eritasard","joven","ye r i t a s a r d","","yeritasárd"],
+["էր","ēr","era/estaba","e r","","er"],
+["ունեն","unen","tienen","u n e n","","unén"],
+["տասներկու","tasnerku","doce","t a s n e r k u","","tasnerkú"]],
+"p":[
+["Ես կին եմ։","Es kin em.","Yo soy una mujer.",[],"yes kin em"],
+["Տղամարդը երիտասարդ էր։","Tġamardə eritasard ēr.","El hombre era joven.",[],"təghamárdə yeritasárd er"],
+["Նրանք ունեն տասներկու երեխա։","Nrankʿ unen tasnerku erexa.","Ellos tienen doce niños.",[],"nəránkʰ unén tasnerkú yerejá"]],
+"g":["El artículo va detrás","«El» y «la» se pegan al final: տղամարդ, hombre; տղամարդը, el hombre. Tras una vocal es -ն. Con un número, la palabra se queda en singular: «doce niño».",[0,1,2]]},
+
+{"n":"La familia",
+"w":[
+["մայր","mayr","madre","m a y r","","mayr"],
+["հայր","hayr","padre","h a y r","","hayr"],
+["եղբայր","eġbayr","hermano","ye gh b a y r","","yeghbáyr"],
+["քույր","kʿuyr","hermana","kʰ u y r","","kʰuyr"],
+["որդի","ordi","hijo","vo r d i","","vordí"],
+["դուստր","dustr","hija","d u s t r","","dustr"]],
+"f":[
+["մայրիկս","mayriks","mi mamá","m a y r i k s","","mayríkəs"],
+["տանն","tann","en casa","t a n n","","tann"],
+["է","ē","es/está","e","","e"],
+["ունեմ","unem","tengo","u n e m","","uném"],
+["քույրեր","kʿuyrer","hermanas","kʰ u y r e r","","kʰuyrér"],
+["եղբայրը","eġbayrə","el hermano","ye gh b a y r ə","","yeghbáyrə"],
+["գրում","grum","escribiendo/escribe","g r u m","","gərúm"]],
+"p":[
+["Մայրիկս տանն է։","Mayriks tann ē.","Mi mamá está en casa.",[],"mayríkəs tann e"],
+["Ես ունեմ քույրեր։","Es unem kʿuyrer.","Yo tengo hermanas.",[],"yes uném kʰuyrér"],
+["Եղբայրը գրում է։","Eġbayrə grum ē.","El hermano está escribiendo.",[],"yeghbáyrə gərúm e"]],
+"g":["El verbo, al final","Lo normal es que «es» y «está» cierren la frase. El presente se hace con dos piezas, como «está escribiendo»: գրում է. Sirve también para «escribe».",[0,1,2]]},
+
+{"n":"En casa de los abuelos",
+"w":[
+["պապիկ","papik","abuelo","p a p i k","","papík"],
+["տատիկ","tatik","abuela","t a t i k","","tatík"],
+["ընտանիք","əntanikʿ","familia","ə n t a n i kʰ","","əntaníkʰ"],
+["ամուսին","amusin","marido","a m u s i n","","amusín"],
+["հարևան","harevan","vecino","h a r ev a n","","hareván"],
+["հյուր","hyur","invitado","h y u r","","hyur"]],
+"f":[
+["եկեք","ekekʿ","venid/venga","ye k e kʰ","","yekékʰ"],
+["վերադառնանք","veradaṙnankʿ","volvamos","v e r a d a rr n a n kʰ","","veradarrnánkʰ"],
+["հյուրանոց","hyuranocʿ","hotel","h y u r a n o tsʰ","","hyuranótsʰ"]],
+"p":[
+["Եկեք վերադառնանք հյուրանոց։","Ekekʿ veradaṙnankʿ hyuranocʿ.","Venga, volvamos al hotel.",[],"yekékʰ veradarrnánkʰ hyuranótsʰ"]],
+"g":["Un sitio para invitados","De հյուր, invitado, sale հյուրանոց, hotel: -անոց es «el sitio de». El armenio forma muchísimas palabras así, pegando piezas.",[0]]},
+
+{"n":"Pan y sal",
+"w":[
+["հաց","hacʿ","pan","h a tsʰ","","hatsʰ"],
+["ջուր","ǰur","agua","dy u r","","dyur"],
+["կաթ","katʿ","leche","k a tʰ","","katʰ"],
+["պանիր","panir","queso","p a n i r","","panír"],
+["միս","mis","carne","m i s","","mis"],
+["աղ","aġ","sal","a gh","","agh"]],
+"f":[
+["չգնեց","čʿgnecʿ","no compró","chʰ g n e tsʰ","","chʰəgnétsʰ"],
+["ավելացրեք","avelacʿrekʿ","añadid","a v e l a tsʰ r e kʰ","","avelatsʰrékʰ"],
+["ուտում","utum","comiendo/comes/come","u t u m","","utúm"],
+["ջրհորում","ǰrhorum","en el pozo","dy r h o r u m","","dyərhorúm"],
+["չկար","čʿkar","no había","chʰ k a r","","chʰəkár"]],
+"p":[
+["Նա հաց չգնեց։","Na hacʿ čʿgnecʿ.","Él no compró pan.",[],"na hatsʰ chʰəgnétsʰ"],
+["Ավելացրեք միս։","Avelacʿrekʿ mis.","Añadid carne.",[],"avelatsʰrékʰ mis"],
+["Դու միս ես ուտում։","Du mis es utum.","Tú comes carne.",[],"du mis es utúm"],
+["Ջրհորում ջուր չկար։","J̌rhorum ǰur čʿkar.","En el pozo no había agua.",[],"dyərhorúm dyur chʰəkár"]],
+"g":["La չ que niega","Una չ delante del verbo es «no»: գնեց, compró; չգնեց, no compró. El pan y la sal son el recibimiento tradicional a un invitado.",[0,1,2,3]]},
+
+{"n":"Vino y granadas",
+"w":[
+["թեյ","tʿey","té","tʰ e y","","tʰey"],
+["սուրճ","surč̣","café","s u r ch","","surch"],
+["գինի","gini","vino","g i n i","","giní"],
+["խնձոր","xnjor","manzana","j n dz o r","","jəndzór"],
+["խաղող","xaġoġ","uva","j a gh o gh","","jaghógh"],
+["նուռ","nuṙ","granada","n u rr","","nurr"]],
+"f":[
+["դա","da","eso","d a","","da"],
+["խմում","xmum","bebiendo/bebe","j m u m","","jəmúm"],
+["չի","čʿi","no (con verbo)/no","chʰ i","","chʰi"],
+["նկարեց","nkarecʿ","dibujó","n k a r e tsʰ","","nəkarétsʰ"],
+["խաղողը","xaġoġə","la uva","j a gh o gh ə","","jaghóghə"],
+["թթու","tʿtʿu","ácida/agria","tʰ tʰ u","","tʰətʰú"]],
+"p":[
+["Դա սու՞րճ է։","Da surč̣ ē.","¿Eso es café?",[],"da surch e"],
+["Նա խնձոր նկարեց։","Na xnjor nkarecʿ.","Él dibujó una manzana.",[],"na jəndzór nəkarétsʰ"],
+["Նա սուրճ չի խմում։","Na surč̣ čʿi xmum.","Él no bebe café.",[],"na surch chʰi jəmúm"],
+["Խաղողը թթու է։","Xaġoġə tʿtʿu ē.","La uva está ácida.",[],"jaghóghə tʰətʰú e"]],
+"g":["La bodega más antigua","En la cueva de Areni, en el sur de Armenia, se encontró una bodega de hace unos 6.000 años. La granada, նուռ, es símbolo de abundancia y sale en iglesias, manuscritos y alfombras.",[0,1,2,3]]},
+
+{"n":"La casa",
+"w":[
+["տուն","tun","casa","t u n","","tun"],
+["դուռ","duṙ","puerta","d u rr","","durr"],
+["պատուհան","patuhan","ventana","p a t u h a n","","patuhán"],
+["սեղան","seġan","mesa","s e gh a n","","seghán"],
+["աթոռ","atʿoṙ","silla","a tʰ o rr","","atʰórr"],
+["մահճակալ","mahč̣akal","cama","m a h ch a k a l","","mahchakál"]],
+"f":[
+["գնա","gna","ve","g n a","","gəná"],
+["սա","sa","esto","s a","","sa"],
+["չէ","čʿē","no es/no está","chʰ e","","chʰe"],
+["բացեց","bacʿecʿ","abrió","b a tsʰ e tsʰ","","batsʰétsʰ"],
+["դուռը","duṙə","la puerta","d u rr ə","","dúrrə"]],
+"p":[
+["Գնա՛ տուն։","Gna tun.","Ve a casa.",[],"gəná tun"],
+["Սա սեղան չէ։","Sa seġan čʿē.","Esto no es una mesa.",[],"sa seghán chʰe"],
+["Դա աթոռ է։","Da atʿoṙ ē.","Eso es una silla.",[],"da atʰórr e"],
+["Նա բացեց դուռը։","Na bacʿecʿ duṙə.","Él abrió la puerta.",[],"na batsʰétsʰ dúrrə"]],
+"g":["Esto y eso","սա es lo que está cerca de mí, y դա, lo que está cerca de ti. Con un nombre detrás son այս y այդ. El signo ՛ de «ve» marca que se dice con fuerza.",[0,1,2,3]]},
+
+{"n":"Animales de casa",
+"w":[
+["շուն","šun","perro","sh u n","","shun"],
+["կատու","katu","gato","k a t u","","katú"],
+["ձի","ji","caballo","dz i","","dzi"],
+["կով","kov","vaca","k o v","","kov"],
+["ոչխար","očʿxar","oveja","vo chʰ j a r","","vochʰjár"],
+["թռչուն","tʿṙčʿun","pájaro","tʰ rr chʰ u n","","tʰərrchʰún"]],
+"f":[
+["կատուս","katus","mi gato","k a t u s","","katús"],
+["շունս","šuns","mi perro","sh u n s","","shunəs"],
+["փախավ","pʿaxav","se escapó","pʰ a j a v","","pʰajáv"],
+["թռչունները","tʿṙčʿunnerə","los pájaros","tʰ rr chʰ u n n e r ə","","tʰərrchʰunnérə"],
+["թռչում","tʿṙčʿum","volando/vuelan","tʰ rr chʰ u m","","tʰərrchʰúm"],
+["են","en","son/están","e n","","en"]],
+"p":[
+["Կատուս սոված է։","Katus sovac ē.","Mi gato está hambriento.",[],"katús sováts e"],
+["Շունս փախավ։","Šuns pʿaxav.","Mi perro se escapó.",[],"shunəs pʰajáv"],
+["Թռչունները թռչում են։","Tʿṙčʿunnerə tʿṙčʿum en.","Los pájaros están volando.",[],"tʰərrchʰunnérə tʰərrchʰúm en"]],
+"g":["Mi y tu, en una letra","Una -ս al final es «mi»: շունս, mi perro. Una -դ es «tu»: շունդ, tu perro. El plural es -եր en las palabras de una sílaba, y -ներ en las demás.",[0,1,2]]},
+
+{"n":"Animales salvajes",
+"w":[
+["ձուկ","juk","pez/pescado","dz u k","","dzuk"],
+["գայլ","gayl","lobo","g a y l","","gayl"],
+["առյուծ","aṙyuc","león","a rr y u ts","","arryúts"],
+["արջ","arǰ","oso","a r dy","","ardy"],
+["արծիվ","arciv","águila","a r ts i v","","artsív"],
+["ուղտ","uġt","camello","u gh t","","ught"]],
+"f":[
+["առյուծը","aṙyucə","el león","a rr y u ts ə","","arryútsə"],
+["կենդանի","kendani","animal","k e n d a n i","","kendaní"],
+["այստեղ","aysteġ","aquí","a y s t e gh","","aystégh"],
+["ապրում","aprum","viviendo/vive","a p r u m","","aprúm"],
+["արջը","arǰə","el oso","a r dy ə","","árdyə"],
+["մռնչում","mṙnčʿum","gruñendo/gruñe","m rr n chʰ u m","","mərrnchʰúm"]],
+"p":[
+["Առյուծը կենդանի է։","Aṙyucə kendani ē.","El león es un animal.",[],"arryútsə kendaní e"],
+["Այստեղ ապրում է արջ։","Aysteġ aprum ē arǰ.","Aquí vive un oso.",[],"aystégh aprúm e ardy"],
+["Արջը մռնչում է։","Arǰə mṙnčʿum ē.","El oso está gruñendo.",[],"árdyə mərrnchʰúm e"]],
+"g":["El águila y el león","Los dos sostienen el escudo de Armenia. En el centro lleva el monte Ararat, con el arca de Noé en la cima.",[0,1,2]]},
+
+{"n":"El cielo",
+"w":[
+["արև","arev","sol","a r ev","","arév"],
+["լուսին","lusin","luna","l u s i n","","lusín"],
+["աստղ","astġ","estrella","a s t gh","","astgh"],
+["երկինք","erkinkʿ","cielo","ye r k i n kʰ","","yerkínkʰ"],
+["անձրև","anjrev","lluvia","a n dz r ev","","andzrév"],
+["ձյուն","jyun","nieve","dz y u n","","dzyun"]],
+"f":[
+["լուսինը","lusinə","la luna","l u s i n ə","","lusínə"],
+["մթնոլորտ","mtʿnolort","atmósfera","m tʰ n o l o r t","","mətʰnolórt"],
+["չունի","čʿuni","no tiene","chʰ u n i","","chʰuní"],
+["ատում","atum","odiando/odio","a t u m","","atúm"],
+["ձյունը","jyunə","la nieve","dz y u n ə","","dzyúnə"]],
+"p":[
+["Լուսինը մթնոլորտ չունի։","Lusinə mtʿnolort čʿuni.","La luna no tiene atmósfera.",[],"lusínə mətʰnolórt chʰuní"],
+["Ատում եմ ձյունը։","Atum em jyunə.","Odio la nieve.",[],"atúm em dzyúnə"]],
+"g":["La fuerza, al final","Las palabras armenias se dicen fuertes en la última sílaba: arév, lusín. Solo se libra la ը del final, que casi no suena.",[0,1]]},
+
+{"n":"Montañas y ríos",
+"w":[
+["լեռ","leṙ","montaña","l e rr","","lerr"],
+["գետ","get","río","g e t","","get"],
+["ծով","cov","mar","ts o v","","tsov"],
+["ծառ","caṙ","árbol","ts a rr","","tsarr"],
+["ծաղիկ","caġik","flor","ts a gh i k","","tsaghík"],
+["քար","kʿar","piedra","kʰ a r","","kʰar"]],
+"f":[
+["ծառը","caṙə","el árbol","ts a rr ə","","tsárrə"],
+["ընկավ","ənkav","se cayó","ə n k a v","","ənkáv"],
+["տնկեք","tnkekʿ","plantad","t n k e kʰ","","tənkékʰ"],
+["լողում","loġum","nadando/nada","l o gh u m","","loghúm"],
+["գետում","getum","en el río","g e t u m","","getúm"],
+["ծաղիկները","caġiknerə","las flores","ts a gh i k n e r ə","","tsaghiknérə"],
+["չորացան","čʿoracʿan","se secaron","chʰ o r a tsʰ a n","","chʰoratsʰán"]],
+"p":[
+["Ծառը ընկավ։","Caṙə ənkav.","El árbol se cayó.",[],"tsárrə ənkáv"],
+["Ծառ տնկեք։","Caṙ tnkekʿ.","Plantad un árbol.",[],"tsarr tənkékʰ"],
+["Նա լողում է գետում։","Na loġum ē getum.","Él está nadando en el río.",[],"na loghúm e getúm"],
+["Ծաղիկները չորացան։","Caġiknerə čʿoracʿan.","Las flores se secaron.",[],"tsaghiknérə chʰoratsʰán"]],
+"g":["Dentro de","«En» también se pega detrás: գետ, río; գետում, en el río. Armenia no tiene mar, pero sí el lago Sevan, a unos 1.900 metros de altura.",[0,1,2,3]]},
+
+{"n":"Colores",
+"w":[
+["կարմիր","karmir","rojo","k a r m i r","","karmír"],
+["սպիտակ","spitak","blanco","s p i t a k","","əspiták"],
+["սև","sev","negro","s ev","","sev"],
+["կանաչ","kanačʿ","verde","k a n a chʰ","","kanáchʰ"],
+["կապույտ","kapuyt","azul","k a p u y t","","kapúyt"],
+["դեղին","deġin","amarillo","d e gh i n","","deghín"]],
+"f":[
+["այս","ays","esta/este","a y s","","ays"],
+["խնձորը","xnjorə","la manzana","j n dz o r ə","","jəndzórə"],
+["խնձորները","xnjornerə","las manzanas","j n dz o r n e r ə","","jəndzornérə"],
+["կապույտն","kapuytn","el azul","k a p u y t n","","kapúytn"],
+["ուզում","uzum","queriendo/quiero/quería","u z u m","","uzúm"]],
+"p":[
+["Այս խնձորը կարմիր է։","Ays xnjorə karmir ē.","Esta manzana es roja.",[],"ays jəndzórə karmír e"],
+["Արջը սև է։","Arǰə sev ē.","El oso es negro.",[],"árdyə sev e"],
+["Խնձորները կարմիր են։","Xnjornerə karmir en.","Las manzanas son rojas.",[],"jəndzornérə karmír en"],
+["Ես կապույտն եմ ուզում։","Es kapuytn em uzum.","Yo quiero el azul.",[],"yes kapúytn em uzúm"]],
+"g":["Rojo, azul y naranja","Son los colores de la bandera. El último se llama en armenio ծիրանագույն, «color de albaricoque», la fruta nacional.",[0,1,2,3]]},
+
+{"n":"Del uno al seis",
+"w":[
+["մեկ","mek","uno","m e k","","mek"],
+["երկու","erku","dos","ye r k u","","yerkú"],
+["երեք","erekʿ","tres","ye r e kʰ","","yerékʰ"],
+["չորս","čʿors","cuatro","chʰ o r s","","chʰors"],
+["հինգ","hing","cinco","h i n g","","hing"],
+["վեց","vecʿ","seis","v e tsʰ","","vetsʰ"]],
+"f":[
+["ունի","uni","tiene","u n i","","uní"],
+["գիրքն","girkʿn","el libro","g i r kʰ n","","girkʰn"],
+["արժե","arže","cuesta","a r zh e","","arzhé"],
+["դոլար","dolar","dólares/dólar","d o l a r","","dolár"],
+["ընտրեք","əntrekʿ","elegid","ə n t r e kʰ","","əntrékʰ"],
+["մեկը","mekə","uno de ellos/uno","m e k ə","","mékə"]],
+"p":[
+["Նա ունի երկու դուստր։","Na uni erku dustr.","Él tiene dos hijas.",[],"na uní yerkú dustr"],
+["Գիրքն արժե հինգ դոլար։","Girkʿn arže hing dolar.","El libro cuesta cinco dólares.",[],"girkʰn arzhé hing dolár"],
+["Ընտրեք մեկը։","Əntrekʿ mekə.","Elegid uno.",[],"əntrékʰ mékə"]],
+"g":["Letras que cuentan","Durante siglos los números se escribieron con las letras del alfabeto: ա era 1, բ era 2, ժ era 10. Aún se ven en iglesias y khachkars, las cruces de piedra.",[0,1,2]]},
+
+{"n":"Del siete al mil",
+"w":[
+["յոթ","yotʿ","siete","y o tʰ","","yotʰ"],
+["ութ","utʿ","ocho","u tʰ","","utʰ"],
+["ինը","inə","nueve","i n ə","","ínə"],
+["տասը","tasə","diez","t a s ə","","tásə"],
+["հարյուր","haryur","cien","h a r y u r","","haryúr"],
+["հազար","hazar","mil","h a z a r","","hazár"]],
+"f":[
+["րոպե","rope","minutos/minuto","rr o p e","","rropé"],
+["սպասեցի","spasecʿi","esperé","s p a s e tsʰ i","","əspasetsʰí"]],
+"p":[
+["Ես տասը րոպե սպասեցի։","Es tasə rope spasecʿi.","Yo esperé diez minutos.",[],"yes tásə rropé əspasetsʰí"]],
+"g":["Contar hasta más","Los de once a diecinueve juntan diez y el número: տասնմեկ, once. Veinte es քսան. Ciento cinco es հարյուր հինգ, tal cual.",[0]]},
+
+{"n":"El cuerpo",
+"w":[
+["գլուխ","glux","cabeza","g l u j","","gəlúj"],
+["աչք","ačʿkʿ","ojo","a chʰ kʰ","","achʰkʰ"],
+["ձեռք","jeṙkʿ","mano","dz e rr kʰ","","dzerrkʰ"],
+["ոտք","otkʿ","pie/pierna","vo t kʰ","","votkʰ"],
+["սիրտ","sirt","corazón","s i r t","","sirt"],
+["բերան","beran","boca","b e r a n","","berán"]],
+"f":[
+["փակեք","pʿakekʿ","cerrad","pʰ a k e kʰ","","pʰakékʰ"],
+["աչքերը","ačʿkʿerə","los ojos","a chʰ kʰ e r ə","","achʰkʰérə"],
+["ոտքս","otkʿs","mi pierna/la pierna","vo t kʰ s","","votkʰəs"],
+["ցավում","cʿavum","doliendo/duele","tsʰ a v u m","","tsʰavúm"],
+["բացեք","bacʿekʿ","abrid","b a tsʰ e kʰ","","batsʰékʰ"],
+["բերանը","beranə","la boca","b e r a n ə","","beránə"]],
+"p":[
+["Փակեք աչքերը։","Pʿakekʿ ačʿkʿerə.","Cerrad los ojos.",[],"pʰakékʰ achʰkʰérə"],
+["Ոտքս ցավում է։","Otkʿs cʿavum ē.","Me duele la pierna.",[],"votkʰəs tsʰavúm e"],
+["Բացեք բերանը։","Bacʿekʿ beranə.","Abrid la boca.",[],"batsʰékʰ beránə"]],
+"g":["Abrid y cerrad","-եք pide algo a varios, o a alguien de usted. A un amigo se le pide con -իր: բացիր, abre.",[0,1,2]]},
+
+{"n":"Grande y pequeño",
+"w":[
+["մեծ","mec","grande","m e ts","","mets"],
+["փոքր","pʿokʿr","pequeño","pʰ o kʰ r","","pʰokʰr"],
+["լավ","lav","bueno/bien","l a v","","lav"],
+["վատ","vat","malo","v a t","","vat"],
+["նոր","nor","nuevo","n o r","","nor"],
+["հին","hin","viejo","h i n","","hin"]],
+"f":[
+["փոքրիկ","pʿokʿrik","pequeñito","pʰ o kʰ r i k","","pʰokʰrík"]],
+"p":[
+["Դա լավ է։","Da lav ē.","Eso es bueno.",[],"da lav e"],
+["Արջը մեծ է։","Arǰə mec ē.","El oso es grande.",[],"árdyə mets e"],
+["Ես փոքրիկ շուն ունեմ։","Es pʿokʿrik šun unem.","Yo tengo un perro pequeñito.",[],"yes pʰokʰrík shun uném"],
+["Նա լավ է լողում։","Na lav ē loġum.","Él nada bien.",[],"na lav e loghúm"]],
+"g":["El adjetivo no cambia","Va delante del nombre y siempre igual, sea uno o sean muchos: մեծ տուն, casa grande; մեծ տներ, casas grandes.",[0,1,2,3]]},
+
+{"n":"Fácil y difícil",
+"w":[
+["գեղեցիկ","geġecʿik","bonito","g e gh e tsʰ i k","","geghetsʰík"],
+["տաք","takʿ","caliente","t a kʰ","","takʰ"],
+["սառը","saṙə","frío","s a rr ə","","sárrə"],
+["երկար","erkar","largo","ye r k a r","","yerkár"],
+["հեշտ","hešt","fácil","h e sh t","","hesht"],
+["դժվար","džvar","difícil","d zh v a r","","dəzhvár"]],
+"f":[
+["ամրոցը","amrocʿə","el castillo","a m r o tsʰ ə","","amrótsʰə"],
+["հավատալ","havatal","creer","h a v a t a l","","havatál"],
+["մատիտը","matitə","el lápiz","m a t i t ə","","matítə"]],
+"p":[
+["Դա հեշտ չէ։","Da hešt čʿē.","Eso no es fácil.",[],"da hesht chʰe"],
+["Ամրոցը գեղեցիկ է։","Amrocʿə geġecʿik ē.","El castillo es bonito.",[],"amrótsʰə geghetsʰík e"],
+["Դժվար է հավատալ։","Džvar ē havatal.","Es difícil creer.",[],"dəzhvár e havatál"],
+["Մատիտը երկա՞ր է։","Matitə erkar ē.","¿El lápiz es largo?",[],"matítə yerkár e"]],
+"g":["El signo de la pregunta","En la última frase, ՞ va dentro de la palabra por la que se pregunta: ¿es largo? Si fuera sobre el lápiz, la pregunta sería si lo largo es el lápiz.",[0,1,2,3]]},
+
+{"n":"Ir y venir",
+"w":[
+["գնալ","gnal","ir","g n a l","","gənál"],
+["գալ","gal","venir","g a l","","gal"],
+["ուտել","utel","comer","u t e l","","utél"],
+["խմել","xmel","beber","j m e l","","jəmél"],
+["քնել","kʿnel","dormir","kʰ n e l","","kʰənél"],
+["տեսնել","tesnel","ver","t e s n e l","","tesnél"]],
+"f":[
+["չէի","čʿēi","no estaba/no","chʰ e i","","chʰeí"],
+["գալիս","galis","cayendo/viniendo","g a l i s","","galís"],
+["մայրս","mayrs","mi madre","m a y r s","","mayrəs"],
+["կարող","karoġ","puede/capaz","k a r o gh","","karógh"]],
+"p":[
+["Ես չէի ուզում գալ։","Es čʿēi uzum gal.","Yo no quería venir.",[],"yes chʰeí uzúm gal"],
+["Ձյուն էր գալիս։","Jyun ēr galis.","Estaba cayendo nieve.",[],"dzyun er galís"],
+["Մայրս չի կարող գալ։","Mayrs čʿi karoġ gal.","Mi madre no puede venir.",[],"mayrəs chʰi karógh gal"]],
+"g":["Verbos en -ել y -ալ","Los infinitivos acaban en -ել o en -ալ: ուտել, comer; գնալ, ir. En armenio la nieve y la lluvia «vienen»: por eso գալիս, de «venir», sirve para decir que cae nieve.",[0,1,2]]},
+
+{"n":"Hablar y escribir",
+"w":[
+["խոսել","xosel","hablar","j o s e l","","josél"],
+["կարդալ","kardal","leer","k a r d a l","","kardál"],
+["գրել","grel","escribir","g r e l","","gərél"],
+["իմանալ","imanal","saber","i m a n a l","","imanál"],
+["ուզել","uzel","querer","u z e l","","uzél"],
+["աշխատել","ašxatel","trabajar","a sh j a t e l","","ashjatél"]],
+"f":[
+["սկսիր","sksir","empieza a/empieza","s k s i r","","əsksír"],
+["շարունակիր","šarunakir","sigue","sh a r u n a k i r","","sharunakír"],
+["խոսելը","xoselə","el hablar/hablar","j o s e l ə","","josélə"],
+["գրելը","grelə","el escribir/escribir","g r e l ə","","gərélə"]],
+"p":[
+["Սկսիր գրել։","Sksir grel.","Empieza a escribir.",[],"əsksír gərél"],
+["Շարունակիր աշխատել։","Šarunakir ašxatel.","Sigue trabajando.",[],"sharunakír ashjatél"],
+["Խոսելը հեշտ է։","Xoselə hešt ē.","Hablar es fácil.",[],"josélə hesht e"],
+["Գրելը հեշտ չէ։","Grelə hešt čʿē.","Escribir no es fácil.",[],"gərélə hesht chʰe"]],
+"g":["Un verbo con artículo","Para decir «hablar es fácil», el armenio le pone artículo al verbo: խոսելը, «el hablar».",[0,1,2,3]]},
+
+{"n":"Hoy y mañana",
+"w":[
+["այսօր","aysōr","hoy","a y s o r","","aysór"],
+["վաղը","vaġə","mañana","v a gh ə","","vághə"],
+["երեկ","erek","ayer","ye r e k","","yerék"],
+["հիմա","hima","ahora","h i m a","","himá"],
+["օր","ōr","día","o r","","or"],
+["գիշեր","gišer","noche","g i sh e r","","gishér"]],
+"f":[
+["շոգ","šog","calor","sh o g","","shog"],
+["կերա","kera","comí","k e r a","","kerá"],
+["արի","ari","ven","a r i","","arí"],
+["ցուրտ","cʿurt","frío (del tiempo)/frío","tsʰ u r t","","tsʰurt"]],
+"p":[
+["Այսօր շոգ է։","Aysōr šog ē.","Hoy hace calor.",[],"aysór shog e"],
+["Երեկ ես խնձոր կերա։","Erek es xnjor kera.","Ayer comí una manzana.",[],"yerék yes jəndzór kerá"],
+["Վաղը արի։","Vaġə ari.","Ven mañana.",[],"vághə arí"],
+["Այսօր ցուրտ է։","Aysōr cʿurt ē.","Hoy hace frío.",[],"aysór tsʰurt e"]],
+"g":["Frío de dos clases","ցուրտ es el frío del tiempo, y սառը, el de una cosa que tocas o bebes. Para «hace calor» el armenio dice «es calor».",[0,1,2,3]]},
+
+{"n":"La semana",
+"w":[
+["երկուշաբթի","erkušabtʿi","lunes","ye r k u sh a b tʰ i","","yerkushabtʰí"],
+["ուրբաթ","urbatʿ","viernes","u r b a tʰ","","urbátʰ"],
+["շաբաթ","šabatʿ","sábado/semana","sh a b a tʰ","","shabátʰ"],
+["կիրակի","kiraki","domingo","k i r a k i","","kirakí"],
+["ամիս","amis","mes","a m i s","","amís"],
+["տարի","tari","año","t a r i","","tarí"]],
+"f":[
+["անցավ","ancʿav","pasaron/pasó","a n tsʰ a v","","antsʰáv"],
+["մնաց","mnacʿ","quedó/queda","m n a tsʰ","","mənátsʰ"]],
+"p":[
+["Երկու շաբաթ անցավ։","Erku šabatʿ ancʿav.","Pasaron dos semanas.",[],"yerkú shabátʰ antsʰáv"],
+["Մնաց մեկ շաբաթ։","Mnacʿ mek šabatʿ.","Queda una semana.",[],"mənátsʰ mek shabátʰ"]],
+"g":["Contando desde el sábado","շաբաթ es «sábado» y también «semana». El lunes, երկուշաբթի, lleva dentro el dos, y el martes, երեքշաբթի, el tres: se cuentan los días desde el sábado.",[0,1]]},
+
+{"n":"Las estaciones",
+"w":[
+["գարուն","garun","primavera","g a r u n","","garún"],
+["ամառ","amaṙ","verano","a m a rr","","amárr"],
+["աշուն","ašun","otoño","a sh u n","","ashún"],
+["ձմեռ","jmeṙ","invierno","dz m e rr","","dzəmérr"],
+["քամի","kʿami","viento","kʰ a m i","","kʰamí"],
+["ժամ","žam","hora/horas","zh a m","","zham"]],
+"f":[
+["ժամը","žamə","la hora","zh a m ə","","zhámə"],
+["յոթն","yotʿn","las siete","y o tʰ n","","yotʰn"],
+["քամին","kʿamin","el viento","kʰ a m i n","","kʰamín"],
+["փչում","pʿčʿum","soplando/sopla","pʰ chʰ u m","","pʰəchʰúm"],
+["սպասեցինք","spasecʿinkʿ","esperamos","s p a s e tsʰ i n kʰ","","əspasetsʰínkʰ"]],
+"p":[
+["Ժամը յոթն է։","Žamə yotʿn ē.","Son las siete.",[],"zhámə yotʰn e"],
+["Քամին փչում է։","Kʿamin pʿčʿum ē.","El viento está soplando.",[],"kʰamín pʰəchʰúm e"],
+["Մենք սպասեցինք երեք ժամ։","Menkʿ spasecʿinkʿ erekʿ žam.","Nosotros esperamos tres horas.",[],"menkʰ əspasetsʰínkʰ yerékʰ zham"]],
+"g":["Agua en verano","En pleno verano se celebra Vardavar: todo el mundo se echa cubos de agua por la calle. La hora se dice «la hora siete es».",[0,1,2]]},
+
+{"n":"La ciudad",
+"w":[
+["քաղաք","kʿaġakʿ","ciudad","kʰ a gh a kʰ","","kʰaghákʰ"],
+["փողոց","pʿoġocʿ","calle","pʰ o gh o tsʰ","","pʰoghótsʰ"],
+["խանութ","xanutʿ","tienda","j a n u tʰ","","janútʰ"],
+["դպրոց","dprocʿ","escuela","d p r o tsʰ","","dəprótsʰ"],
+["շուկա","šuka","mercado","sh u k a","","shuká"],
+["ճանապարհ","č̣anaparh","camino","ch a n a p a r h","","chanapárh"]],
+"f":[
+["քաղաքում","kʿaġakʿum","en la ciudad","kʰ a gh a kʰ u m","","kʰaghakʰúm"],
+["խանութում","xanutʿum","en la tienda","j a n u tʰ u m","","janutʰúm"]],
+"p":[
+["Գնա՛ դպրոց։","Gna dprocʿ.","Ve a la escuela.",[],"gəná dəprótsʰ"],
+["Ես ապրում եմ քաղաքում։","Es aprum em kʿaġakʿum.","Yo vivo en la ciudad.",[],"yes aprúm em kʰaghakʰúm"],
+["Նա խանութում էր։","Na xanutʿum ēr.","Él estaba en la tienda.",[],"na janutʰúm er"]],
+"g":["Ciudad rosa","Ereván, la capital, tiene muchas casas de toba, una piedra volcánica de color rosado. En las escuelas de Armenia el ajedrez es asignatura obligatoria desde 2011.",[0,1,2]]},
+
+{"n":"Preguntas",
+"w":[
+["ինչ","inčʿ","qué","i n chʰ","","inchʰ"],
+["ով","ov","quién","o v","","ov"],
+["որտեղ","orteġ","dónde","vo r t e gh","","vortégh"],
+["երբ","erb","cuándo","ye r b","","yerb"],
+["ինչու","inčʿu","por qué","i n chʰ u","","inchʰú"],
+["ինչպես","inčʿpes","cómo","i n chʰ p e s","","inchʰpés"]],
+"f":[
+["սկսվում","sksvum","empezando/empieza","s k s v u m","","əsksvúm"],
+["ասաց","asacʿ","dijo","a s a tsʰ","","asátsʰ"],
+["մայրդ","mayrd","tu madre","m a y r d","","mayrəd"],
+["թեյս","tʿeys","mi té","tʰ e y s","","tʰeyəs"]],
+"p":[
+["Ինչո՞ւ հիմա։","Inčʿu hima.","¿Por qué ahora?",[],"inchʰú himá"],
+["Ե՞րբ է սկսվում։","Erb ē sksvum.","¿Cuándo empieza?",[],"yerb e əsksvúm"],
+["Ի՞նչ ասաց մայրդ։","Inčʿ asacʿ mayrd.","¿Qué dijo tu madre?",[],"inchʰ asátsʰ mayrəd"],
+["Որտե՞ղ է թեյս։","Orteġ ē tʿeys.","¿Dónde está mi té?",[],"vortégh e tʰeyəs"]],
+"g":["Casi todas empiezan igual","ինչ, qué; ինչու, por qué; ինչպես, cómo. Para preguntar cómo está alguien se dice ինչպե՞ս եք.",[0,1,2,3]]},
+
+{"n":"Libros",
+"w":[
+["գիրք","girkʿ","libro","g i r kʰ","","girkʰ"],
+["նամակ","namak","carta","n a m a k","","namák"],
+["բառ","baṙ","palabra","b a rr","","barr"],
+["լեզու","lezu","lengua","l e z u","","lezú"],
+["ուսուցիչ","usucʿičʿ","maestro","u s u tsʰ i chʰ","","usutsʰíchʰ"],
+["հարց","harcʿ","pregunta","h a r tsʰ","","hartsʰ"]],
+"f":[
+["բացիր","bacʿir","abre","b a tsʰ i r","","batsʰír"],
+["գիրքը","girkʿə","el libro (lo más normal)/el libro","g i r kʰ ə","","gírkʰə"],
+["վաճառեցի","vač̣aṙecʿi","vendí","v a ch a rr e tsʰ i","","vacharretsʰí"],
+["ստացա","stacʿa","recibí","s t a tsʰ a","","əstatsʰá"],
+["նամակդ","namakd","tu carta","n a m a k d","","namákəd"],
+["լեզուներ","lezuner","lenguas","l e z u n e r","","lezunér"],
+["գիտեք","gitekʿ","sabéis","g i t e kʰ","","gitékʰ"]],
+"p":[
+["Բացիր գիրքը։","Bacʿir girkʿə.","Abre el libro.",[],"batsʰír gírkʰə"],
+["Ես գիրք վաճառեցի։","Es girkʿ vač̣aṙecʿi.","Yo vendí un libro.",[],"yes girkʰ vacharretsʰí"],
+["Ես ստացա նամակդ։","Es stacʿa namakd.","Yo recibí tu carta.",[],"yes əstatsʰá namákəd"],
+["Ի՞նչ լեզուներ գիտեք։","Inčʿ lezuner gitekʿ.","¿Qué lenguas sabéis?",[],"inchʰ lezunér gitékʰ"]],
+"g":["La casa de los libros","El Matenadaran de Ereván guarda más de 20.000 manuscritos. «El libro» es գիրքը, y գիրքն si la palabra que sigue empieza por vocal.",[0,1,2,3]]},
+
+{"n":"El país",
+"w":[
+["երկիր","erkir","país","ye r k i r","","yerkír"],
+["գյուղ","gyuġ","pueblo","g y u gh","","gyugh"],
+["հայրենիք","hayrenikʿ","patria","h a y r e n i kʰ","","hayreníkʰ"],
+["Հայաստան","Hayastan","Armenia","h a y a s t a n","","hayastán"],
+["հայերեն","hayeren","armenio/lengua armenia","h a y e r e n","","hayerén"],
+["խաղաղություն","xaġaġutʿyun","paz","j a gh a gh u tʰ y u n","","jaghaghutʰyún"]],
+"f":[
+["սիրում","sirum","amando/amo/ama","s i r u m","","sirúm"],
+["երկիրս","erkirs","mi país","ye r k i r s","","yerkírəs"],
+["Ճապոնիան","Č̣aponian","Japón","ch a p o n i a n","","chaponián"],
+["հայերենը","hayerenə","el armenio","h a y e r e n ə","","hayerénə"],
+["հնդեվրոպական","hndevropakan","indoeuropea","h n d e v r o p a k a n","","həndevropakán"]],
+"p":[
+["Ես սիրում եմ երկիրս։","Es sirum em erkirs.","Yo amo mi país.",[],"yes sirúm em yerkírəs"],
+["Ճապոնիան գեղեցիկ երկիր է։","Č̣aponian geġecʿik erkir ē.","Japón es un país bonito.",[],"chaponián geghetsʰík yerkír e"],
+["Հայերենը հնդեվրոպական լեզու է։","Hayerenə hndevropakan lezu ē.","El armenio es una lengua indoeuropea.",[],"hayerénə həndevropakán lezú e"]],
+"g":["Una rama para ella sola","El armenio es pariente lejano del español, pero no tiene hermanas: es una rama entera de la familia. En armenio el país se llama Հայաստան, la tierra de los հայ.",[0,1,2]]},
+
+{"n":"La vida",
+"w":[
+["սեր","ser","amor","s e r","","ser"],
+["ուրախություն","uraxutʿyun","alegría","u r a j u tʰ y u n","","urajutʰyún"],
+["վախ","vax","miedo","v a j","","vaj"],
+["երազ","eraz","sueño","ye r a z","","yeráz"],
+["կյանք","kyankʿ","vida","k y a n kʰ","","kyankʰ"],
+["մահ","mah","muerte","m a h","","mah"]],
+"f":[
+["ջուրը","ǰurə","el agua","dy u r ə","","dyúrə"],
+["առանց","aṙancʿ","sin","a rr a n tsʰ","","arrántsʰ"],
+["խանդի","xandi","celos","j a n d i","","jandí"],
+["չկա","čʿka","no hay","chʰ k a","","chʰəká"]],
+"p":[
+["Ջուրը կյանք է։","J̌urə kyankʿ ē.","El agua es vida.",[],"dyúrə kyankʰ e"],
+["Սա երազ է։","Sa eraz ē.","Esto es un sueño.",[],"sa yeráz e"],
+["Առանց խանդի սեր չկա։","Aṙancʿ xandi ser čʿka.","Sin celos no hay amor.",[],"arrántsʰ jandí ser chʰəká"]],
+"g":["La fábrica de palabras","-ություն convierte una cualidad en un nombre: ուրախ, alegre; ուրախություն, alegría. Es como nuestro -dad. Ya la conocías de շնորհակալություն.",[0,1,2]]},
+
+{"n":"De viaje",
+"w":[
+["մեքենա","mekʿena","coche","m e kʰ e n a","","mekʰená"],
+["գնացք","gnacʿkʿ","tren","g n a tsʰ kʰ","","gənátsʰkʰ"],
+["ինքնաթիռ","inkʿnatʿiṙ","avión","i n kʰ n a tʰ i rr","","inkʰnatʰírr"],
+["տոմս","toms","billete","t o m s","","toms"],
+["փող","pʿoġ","dinero","pʰ o gh","","pʰogh"],
+["կամուրջ","kamurǰ","puente","k a m u r dy","","kamúrdy"]],
+"f":[
+["ունես","unes","tienes","u n e s","","unés"],
+["չունեմ","čʿunem","no tengo","chʰ u n e m","","chʰuném"],
+["ինձ","inj","me/a mí","i n dz","","indz"],
+["պետք","petkʿ","hace falta","p e t kʰ","","petkʰ"],
+["քնում","kʿnum","durmiendo/duerme","kʰ n u m","","kʰənúm"],
+["մեքենայում","mekʿenayum","en el coche","m e kʰ e n a y u m","","mekʰenayúm"]],
+"p":[
+["Տոմս ունե՞ս։","Toms unes.","¿Tienes un billete?",[],"toms unés"],
+["Ես մեքենա չունեմ։","Es mekʿena čʿunem.","Yo no tengo coche.",[],"yes mekʰená chʰuném"],
+["Ինձ փող է պետք։","Inj pʿoġ ē petkʿ.","Me hace falta dinero.",[],"indz pʰogh e petkʰ"],
+["Նա քնում է մեքենայում։","Na kʿnum ē mekʿenayum.","Ella duerme en el coche.",[],"na kʰənúm e mekʰenayúm"]],
+"g":["Dos armenios","Este curso enseña el oriental, el de Armenia. El occidental lo hablan los descendientes de quienes huyeron del Imperio otomano, sobre todo en Líbano, Francia y América. Se entienden, aunque cambian sonidos y verbos.",[0,1,2,3]]},
+
+{"n":"Música y pan",
+"w":[
+["երգ","erg","canción","ye r g","","yerg"],
+["պար","par","baile","p a r","","par"],
+["երաժշտություն","eražštutʿyun","música","ye r a zh sh t u tʰ y u n","","yerazhshtutʰyún"],
+["տոն","ton","fiesta","t o n","","ton"],
+["լավաշ","lavaš","lavash/pan fino","l a v a sh","Un pan muy fino, que se cuece en la pared del horno.","lavásh"],
+["դուդուկ","duduk","duduk/flauta","d u d u k","Una flauta de madera de albaricoquero.","dudúk"]],
+"f":[
+["երգում","ergum","cantando/canto/canta","ye r g u m","","yergúm"],
+["թռչունը","tʿṙčʿunə","el pájaro","tʰ rr chʰ u n ə","","tʰərrchʰúnə"]],
+"p":[
+["Ես երգում եմ։","Es ergum em.","Yo canto.",[],"yes yergúm em"],
+["Մայրս սիրում է երաժշտություն։","Mayrs sirum ē eražštutʿyun.","Mi madre ama la música.",[],"mayrəs sirúm e yerazhshtutʰyún"],
+["Սա երգ է։","Sa erg ē.","Esto es una canción.",[],"sa yerg e"],
+["Թռչունը երգում է։","Tʿṙčʿunə ergum ē.","El pájaro está cantando.",[],"tʰərrchʰúnə yergúm e"]],
+"g":["Duduk y lavash","El duduk es una flauta de madera de albaricoquero, de sonido muy triste. El lavash es un pan finísimo que se cuece pegado a la pared del horno. Los dos están en la lista de patrimonio de la Unesco.",[0,1,2,3]]}]}

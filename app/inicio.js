@@ -5,8 +5,8 @@ import {T,EN,enLengua} from './lengua.js';
 import {migrar,copia,traer,usar,general,ajustar,hechas} from './progreso.js';
 const NOMBRE='Niche Languages';
 let indice=[],todos=[],ctl; // todos: el registro entero, para el progreso; indice: los que hay en la lengua de la app
-// de entrada solo salen las lenguas vivas; el botón de la portada y el del mapa cambian a las muertas (historica)
-const vista={muertas:false},toca=I=>!!I.historica===vista.muertas;
+// de entrada solo salen las lenguas vivas; el botón de la portada y el del mapa cambian a las muertas (historica). Las inventadas (inventada) van aparte, con su botón, y no salen en el mapa
+const vista={muertas:false,inventadas:false},toca=I=>vista.inventadas?!!I.inventada:!I.inventada&&!!I.historica===vista.muertas;
 
 const bandera=I=>I.bandera?`<img class="ban" src="banderas/${I.bandera}.svg" alt="" width="64" height="48">`:`<span class="ban sin" aria-hidden="true">${I.codigo}</span>`;
 function tarjeta(I){
@@ -20,11 +20,11 @@ const ORDEN={recientes:l=>l.sort((a,b)=>fecha(b)-fecha(a)),hechas:l=>ORDEN.recie
 // buscador: por nombre en español o en la propia lengua, sin distinguir mayúsculas ni tildes
 const llano=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().trim();
 function lista(){const o=general().orden,k=Object.hasOwn(ORDEN,o)?o:'recientes',q=llano($('busca').value),hay=ORDEN[k]([...indice]).filter(I=>llano(I.nombre+' '+I.propio).includes(q)),suyas=hay.filter(toca),l=q&&!suyas.length?hay:suyas; // al buscar por nombre, si no está en este grupo se mira en el otro
- $('muertas').hidden=!indice.some(I=>I.historica);$('muertas').ariaPressed=String(vista.muertas);
+ $('muertas').hidden=!indice.some(I=>I.historica);$('muertas').ariaPressed=String(vista.muertas&&!vista.inventadas);$('inventadas').hidden=!indice.some(I=>I.inventada);$('inventadas').ariaPressed=String(vista.inventadas);
  $('orden').value=k;$('tarjetas').innerHTML=l.map(tarjeta).join('');$('nada').textContent=l.length?'':T`No hay ningún idioma que se llame «${$('busca').value.trim()}».`;return l}
 function inicio(){
  vestir();document.title=NOMBRE;$('home').hidden=$('play').hidden=true;$('inicio').hidden=false;$('ordenar').hidden=$('busca').hidden=indice.length<2;$('vermapa').hidden=!indice.some(I=>I.punto);$('busca').value='';lista();$('guardar').hidden=!copia(todos);$('parcial').textContent=EN&&indice.length<todos.length?T`Por ahora hay ${indice.length} de ${todos.length} cursos en inglés. Los demás están en español.`:''}
-function falla(e){vestir();$('mundo').hidden=$('creditos').hidden=$('ordenar').hidden=$('busca').hidden=$('vermapa').hidden=$('muertas').hidden=true;$('nada').textContent='';$('home').hidden=$('play').hidden=true;$('inicio').hidden=false;
+function falla(e){vestir();$('mundo').hidden=$('creditos').hidden=$('ordenar').hidden=$('busca').hidden=$('vermapa').hidden=$('muertas').hidden=$('inventadas').hidden=true;$('nada').textContent='';$('home').hidden=$('play').hidden=true;$('inicio').hidden=false;
  $('tarjetas').innerHTML=`<li class="aviso"><h2>${T`No se ha podido cargar`}</h2><p>${location.protocol==='file:'?T`La app no funciona abriendo el archivo directamente. Ejecuta «python -m http.server 8000» en su carpeta y abre http://localhost:8000.`:T`Comprueba la conexión y vuelve a intentarlo.`}</p><button class="seguir" data-otra>${T`Volver a intentarlo`}</button></li>`;console.error(e)}
 
 async function ruta(){
@@ -38,7 +38,8 @@ async function ruta(){
 $('inicio').addEventListener('click',e=>{if(e.target.closest('[data-otra]'))location.reload()});
 $('busca').addEventListener('input',lista);
 $('busca').addEventListener('keydown',e=>{if(e.key!=='Enter')return;const l=lista();if(l.length===1)location.hash=l[0].codigo});
-$('muertas').addEventListener('click',()=>{vista.muertas=!vista.muertas;$('busca').value='';lista()});
+$('inventadas').addEventListener('click',()=>{vista.inventadas=!vista.inventadas;$('busca').value='';lista()});
+$('muertas').addEventListener('click',()=>{vista.muertas=vista.inventadas||!vista.muertas;vista.inventadas=false;$('busca').value='';lista()});
 $('orden').addEventListener('change',e=>{ajustar({orden:e.target.value});lista()});
 // modo oscuro, y claro solo si se elige aquí. index.html lo pone antes de pintar nada
 const raiz=document.documentElement,claro=()=>raiz.dataset.theme==='light';

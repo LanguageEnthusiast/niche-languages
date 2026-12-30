@@ -1,0 +1,455 @@
+{
+"titulo": "Poemas de Georgia",
+"texto": "Tres poemas que en Georgia se saben de memoria. Están copiados de Wikisource. Toca un verso para ver la traducción y las palabras. Las palabras de los textos no salen en las lecciones.",
+"poemas": [
+{
+"a": "Akaki Tsereteli",
+"n": "Suliko: el principio",
+"d": "1895",
+"c": "Con música, es la canción georgiana más famosa del mundo. Suliko quiere decir «almita» y es también un nombre.",
+"v": [
+[
+"საყვარლის საფლავს ვეძებდი,",
+"saq'varlis saplavs vedzebdi,",
+"Buscaba la tumba de mi amor,",
+[
+[
+"საყვარლის",
+"saq'varlis",
+"del amado"
+],
+[
+"საფლავს",
+"saplavs",
+"la tumba"
+],
+[
+"ვეძებდი",
+"vedzebdi",
+"buscaba"
+]
+]
+],
+[
+"ვერ ვნახე… დაკარგულიყო!…",
+"ver vnakhe… dak'arguliq'o!…",
+"no pude encontrarla… ¡se había perdido!",
+[
+[
+"ვერ",
+"ver",
+"no pude"
+],
+[
+"ვნახე",
+"vnakhe",
+"vi, encontré"
+],
+[
+"დაკარგულიყო",
+"dak'arguliq'o",
+"se había perdido"
+]
+]
+],
+[
+"გულამოსკვნილი ვჩიოდი:",
+"gulamosk'vnili vchiodi:",
+"Con el corazón encogido me quejaba:",
+[
+[
+"გულამოსკვნილი",
+"gulamosk'vnili",
+"con el corazón encogido"
+],
+[
+"ვჩიოდი",
+"vchiodi",
+"me quejaba"
+]
+]
+],
+[
+"„სადა ხარ, ჩემო სულიკო?!“",
+"„sada khar, chemo sulik'o?!“",
+"«¿Dónde estás, mi Suliko?».",
+[
+[
+"სადა",
+"sada",
+"dónde"
+],
+[
+"ხარ",
+"khar",
+"estás"
+],
+[
+"ჩემო",
+"chemo",
+"mío"
+]
+]
+],
+[
+"ეკალში ვარდი შევნიშნე,",
+"ek'alshi vardi shevnishne,",
+"Entre espinas vi una rosa",
+[
+[
+"ეკალში",
+"ek'alshi",
+"entre espinas"
+],
+[
+"ვარდი",
+"vardi",
+"rosa"
+],
+[
+"შევნიშნე",
+"shevnishne",
+"noté, vi"
+]
+]
+],
+[
+"ობლად რომ ამოსულიყო;",
+"oblad rom amosuliq'o;",
+"que había brotado solitaria;",
+[
+[
+"ობლად",
+"oblad",
+"como huérfana"
+],
+[
+"რომ",
+"rom",
+"que"
+],
+[
+"ამოსულიყო",
+"amosuliq'o",
+"había brotado"
+]
+]
+],
+[
+"გულის ფანცქალით ვკითხავდი:",
+"gulis pantskalit vk'itkhavdi:",
+"con el corazón temblando le preguntaba:",
+[
+[
+"გულის",
+"gulis",
+"del corazón"
+],
+[
+"ფანცქალით",
+"pantskalit",
+"con temblor"
+],
+[
+"ვკითხავდი",
+"vk'itkhavdi",
+"preguntaba"
+]
+]
+],
+[
+"„შენ ხომ არა ხარ სულიკო?!“",
+"„shen khom ara khar sulik'o?!“",
+"«¿No serás tú Suliko?».",
+[
+[
+"შენ",
+"shen",
+"tú"
+],
+[
+"ხომ",
+"khom",
+"acaso"
+],
+[
+"არა",
+"ara",
+"no"
+]
+]
+]
+],
+"q": [
+[
+"¿Qué busca?",
+"La tumba de su amor",
+"Una casa",
+"A su madre"
+],
+[
+"¿Qué ve entre espinas?",
+"Una rosa",
+"Un pájaro",
+"Una estrella"
+],
+[
+"¿Qué le pregunta?",
+"Si es Suliko",
+"Qué hora es",
+"Dónde está el camino"
+]
+]
+},
+{
+"a": "Akaki Tsereteli",
+"n": "Suliko: el final",
+"d": "1895",
+"c": "Después de la rosa, pregunta a un ruiseñor y a una estrella. Suliko está en los tres.",
+"v": [
+[
+"ისევ გამეხსნა სიცოცხლე,",
+"isev gamekhsna sitsotskhle,",
+"Otra vez se me abrió la vida,",
+[
+[
+"ისევ",
+"isev",
+"otra vez"
+],
+[
+"გამეხსნა",
+"gamekhsna",
+"se me abrió"
+],
+[
+"სიცოცხლე",
+"sitsotskhle",
+"vida"
+]
+]
+],
+[
+"დღემდი რომ მწარედ კრულ იყო,",
+"dghemdi rom mts'ared k'rul iq'o,",
+"que hasta hoy estaba amargamente maldita;",
+[
+[
+"დღემდი",
+"dghemdi",
+"hasta hoy"
+],
+[
+"მწარედ",
+"mts'ared",
+"amargamente"
+],
+[
+"კრულ",
+"k'rul",
+"maldito"
+],
+[
+"იყო",
+"iq'o",
+"era"
+]
+]
+],
+[
+"ახლა კი ვიცი, სადაც ხარ,",
+"akhla k'i vitsi, sadats khar,",
+"ahora sí sé dónde estás:",
+[
+[
+"ახლა",
+"akhla",
+"ahora"
+],
+[
+"ვიცი",
+"vitsi",
+"sé"
+],
+[
+"სადაც",
+"sadats",
+"donde"
+]
+]
+],
+[
+"სამგან გაქვს ბინა, სულიკო!..",
+"samgan gakvs bina, sulik'o!..",
+"¡en tres sitios tienes casa, Suliko!",
+[
+[
+"სამგან",
+"samgan",
+"en tres sitios"
+],
+[
+"გაქვს",
+"gakvs",
+"tienes"
+],
+[
+"ბინა",
+"bina",
+"casa"
+]
+]
+]
+],
+"q": [
+[
+"¿En cuántos sitios vive Suliko?",
+"En tres",
+"En uno",
+"En siete"
+],
+[
+"¿Cómo está ahora quien canta?",
+"Vuelve a tener vida",
+"Está perdido",
+"Está enfadado"
+]
+]
+},
+{
+"a": "Akaki Tsereteli",
+"n": "Primavera",
+"d": "1881",
+"c": "La golondrina trae la noticia.",
+"v": [
+[
+"დღეს მერცხალი შემოფრინდა,",
+"dghes mertskhali shemoprinda,",
+"Hoy entró volando una golondrina,",
+[
+[
+"დღეს",
+"dghes",
+"hoy"
+],
+[
+"მერცხალი",
+"mertskhali",
+"golondrina"
+],
+[
+"შემოფრინდა",
+"shemoprinda",
+"entró volando"
+]
+]
+],
+[
+"ჭიკჭიკითა გადმომძახა:",
+"ch'ik'ch'ik'ita gadmomdzakha:",
+"gorjeando me gritó:",
+[
+[
+"ჭიკჭიკითა",
+"ch'ik'ch'ik'ita",
+"con gorjeos"
+],
+[
+"გადმომძახა",
+"gadmomdzakha",
+"me gritó"
+]
+]
+],
+[
+"„გაზაფხული! გაზაფხული!“",
+"„gazapkhuli! gazapkhuli!“",
+"«¡Primavera! ¡Primavera!».",
+[
+[
+"გაზაფხული",
+"gazapkhuli",
+"primavera"
+]
+]
+],
+[
+"თვალს იმედი დამესახა.",
+"tvals imedi damesakha.",
+"Ante mis ojos se dibujó la esperanza.",
+[
+[
+"თვალს",
+"tvals",
+"al ojo"
+],
+[
+"იმედი",
+"imedi",
+"esperanza"
+]
+]
+],
+[
+"მივდექ სარკმელს, გადვიხედე,",
+"mivdek sark'mels, gadvikhede,",
+"Me acerqué a la ventana, miré afuera:",
+[
+[
+"მივდექ",
+"mivdek",
+"me acerqué"
+],
+[
+"სარკმელს",
+"sark'mels",
+"a la ventana"
+],
+[
+"გადვიხედე",
+"gadvikhede",
+"miré afuera"
+]
+]
+],
+[
+"არემარე მესხვაფერა!",
+"aremare meskhvapera!",
+"¡todo alrededor me pareció distinto!",
+[
+[
+"არემარე",
+"aremare",
+"los alrededores"
+],
+[
+"მესხვაფერა",
+"meskhvapera",
+"me pareció distinto"
+]
+]
+]
+],
+"q": [
+[
+"¿Quién trae la noticia?",
+"Una golondrina",
+"Un lobo",
+"El viento"
+],
+[
+"¿Qué anuncia?",
+"La primavera",
+"La nieve",
+"Una fiesta"
+],
+[
+"¿Qué se le aparece ante los ojos?",
+"La esperanza",
+"El mar",
+"Un caballo"
+]
+]
+}
+]
+}

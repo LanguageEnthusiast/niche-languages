@@ -18,7 +18,7 @@ function fuentes(t){const i=t.search(/^## /m),cab=i<0?t:t.slice(0,i),resto=i<0?'
 
 // quién ha hecho el curso y si lo ha revisado alguien: revisado, en idiomas/indice.json, es el nombre de quien lo haya hecho
 export const aviso=I=>I.revisado&&!EN?T`Este curso lo ha escrito una inteligencia artificial, Claude, y lo ha revisado ${limpia(I.revisado)}.`
- :I.historica?T`Este curso lo ha escrito una inteligencia artificial, Claude, y no lo ha revisado ningún especialista. Puede tener errores.`:T`Este curso lo ha escrito una inteligencia artificial, Claude, y no lo ha revisado ningún hablante. Puede tener errores.`;
+ :I.historica||I.inventada?T`Este curso lo ha escrito una inteligencia artificial, Claude, y no lo ha revisado ningún especialista. Puede tener errores.`:T`Este curso lo ha escrito una inteligencia artificial, Claude, y no lo ha revisado ningún hablante. Puede tener errores.`;
 
 async function abre(d){const c=d.querySelector('.cuerpo');if(c.dataset.listo)return;c.dataset.listo='1';
  try{let t;if(EN)t=(await enCurso(d.dataset.codigo)).creditos;else{const r=await fetch(`idiomas/${d.dataset.codigo}/FUENTES.md`,{cache:'no-cache'});if(!r.ok)throw Error('No se encuentran las fuentes');t=await r.text()}

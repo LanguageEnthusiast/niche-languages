@@ -1,0 +1,670 @@
+{"niveles":[
+["At the foot of the Caucasus","Greetings, family, food, the house, animals and nature."],
+["Vines and towers","Colours, numbers, the body, describing, verbs and time."],
+["The supra","The city, asking, reading, the country, travelling and the feast."]],
+
+"lecciones":[
+{"n":"Hello",
+"w":[
+["hello","gah-MAHR-joh-bah","","g ah m ah r dy oh b ah"],
+["good morning","DEE-lah mshvee-DOH-bee-sah"],
+["thank you","MAH-dloh-bah","","m ah d l oh b ah"],
+["yes","kee","","k ee"],
+["no","AH-rah","","ah r ah"],
+["goodbye","NAHKH-vahm-dees","","n ah kh v ah m d ee s"]],
+"f":[
+["for everything","kveh-LAHPʰ-reestʰ-vees","","k v eh l ah pʰ r ee s tʰ v ee s"],
+["sometimes","KHAHN-dah-khahn","","kh ah n d ah kh ah n"]],
+"p":[
+["No, thank you.","AH-rah, MAH-dloh-bah."],
+["Thank you for everything.","MAH-dloh-bah kveh-LAHPʰ-reestʰ-vees."],
+["Yes, sometimes.","kee, KHAHN-dah-khahn."]],
+"g":["Victory","გამარჯობა, hello, comes from “victory”, and the answer is გაგიმარჯოს, “may you win”. დილა მშვიდობისა is “morning of peace”. Georgian has no capital letters."]},
+
+{"n":"I and you",
+"w":[
+["I","meh","","m eh"],
+["you","shen","","sh eh n"],
+["he/she","ees","","ee s"],
+["we","chʰven","","chʰ v eh n"],
+["you all/you (polite)/you","tʰkʰven","","tʰ kʰ v eh n"],
+["they","EE-see-nee","","ee s ee n ee"]],
+"f":[
+["want","GEEN-dah","","g ee n d ah"],
+["know","VEE-tsʰee","","v ee tsʰ ee"],
+["sing","VMGHEH-ree","","v m gh eh r ee"],
+["again","EE-sev","","ee s eh v"]],
+"p":[
+["You want.","shen GEEN-dah."],
+["Yes, I know.","kee, meh VEE-tsʰee."],
+["I sing.","meh VMGHEH-ree."],
+["You again?","EE-sev shen?"]],
+"g":["He, she, it","ის does for all three: Georgian has no gender, and no articles either. თქვენ is “you all” and also polite “you”."]},
+
+{"n":"People",
+"w":[
+["person","ah-dah-MEE-ah-nee","","ah d ah m ee ah n ee"],
+["man","KAH-tsʰee","","k ah tsʰ ee"],
+["woman","KʰAH-lee","","kʰ ah l ee"],
+["child","BAHVSH-vee","","b ah v sh v ee"],
+["friend","meh-GOH-bah-ree","","m eh g oh b ah r ee"],
+["name","SAH-kheh-lee","","s ah kh eh l ee"]],
+"f":[
+["friend (when calling)/friend","meh-GOH-bah-roh","","m eh g oh b ah r oh"],
+["I took/took","tsah-VEEK-vah-neh","","ts ah v ee k v ah n eh"],
+["my","CHʰEH-mee","","chʰ eh m ee"],
+["the name is/name is","sah-KHEH-lyah","","s ah kh eh l ee ah"],
+["James","JAYM-see","","dy eh ee m s ee"]],
+"p":[
+["Hello, friend!","gah-MAHR-joh-bah, meh-GOH-bah-roh!"],
+["I took the child.","BAHVSH-vee tsah-VEEK-vah-neh."],
+["My name is James.","CHʰEH-mee sah-KHEH-lyah JAYM-see."]],
+"g":["Everything ends in -ი","Nearly all nouns that would end in a consonant take an -ი here, even foreign ones: James is ჯეიმსი. When you call someone, the -ი turns into -ო."]},
+
+{"n":"The family",
+"w":[
+["mother/mum","DEH-dah","","d eh d ah"],
+["father/dad","MAH-mah","","m ah m ah"],
+["brother","dzmah","","dz m ah"],
+["sister/and","dah","","d ah"],
+["son","VAH-zhee","","v ah zh ee"],
+["daughter","kʰah-LEESH-vee-lee","","kʰ ah l ee sh v ee l ee"]],
+"f":[
+["you love/love/you like","GEEK-vahrs","","g ee k v ah r s"],
+["resembles","gahvs","","g ah v s"],
+["the father","MAH-mahs","","m ah m ah s"],
+["got tired","dah-EE-ghah-lah","","d ah ee gh ah l ah"],
+["is an engineer","een-zhee-NEH-ryah","","ee n zh ee n eh r ee ah"]],
+"p":[
+["And you?","dah shen?"],
+["Do you love mum?","GEEK-vahrs DEH-dah?"],
+["He resembles the father.","ees gahvs MAH-mahs."],
+["The mother got tired.","DEH-dah dah-EE-ghah-lah."],
+["My sister is an engineer.","CHʰEH-mee dah een-zhee-NEH-ryah."]],
+"g":["Mama is dad","Careful: მამა sounds like “mama” and is the father; the mother is დედა, “deda”. And და is both “sister” and the word “and”."]},
+
+{"n":"At the grandparents' house",
+"w":[
+["grandfather","BAH-bwah","","b ah b oo ah"],
+["grandmother","BEH-byah","","b eh b ee ah"],
+["family","OH-jah-khee","","oh dy ah kh ee"],
+["husband","KʰMAH-ree","","kʰ m ah r ee"],
+["neighbour","meh-ZOH-beh-lee","","m eh z oh b eh l ee"],
+["guest","STOO-mah-ree","","s t oo m ah r ee"]],
+"f":[
+["is a doctor","eh-KʰEE-myah","","eh kʰ ee m ee ah"]],
+"p":[
+["My neighbour is a doctor.","CHʰEH-mee meh-ZOH-beh-lee eh-KʰEE-myah."]],
+"g":["Is, in one letter","An -ა stuck on the end means “is”: ექიმი, doctor; ექიმია, is a doctor. You will see it in many sentences of the course."]},
+
+{"n":"Bread and cheese",
+"w":[
+["bread","POO-ree","","p oo r ee"],
+["water","TSKAH-lee","","ts k ah l ee"],
+["milk","rdzeh","","r dz eh"],
+["cheese","KVEH-lee","","k v eh l ee"],
+["meat","KHOR-tsʰee","","kh oh r tsʰ ee"],
+["salt","MAH-ree-lee","","m ah r ee l ee"]],
+"f":[
+["I have/have","mahkʰvs","","m ah kʰ v s"],
+["you have/have","gahkʰvs","","g ah kʰ v s"],
+["bread (when eating it)/bread","poors","","p oo r s"],
+["eat","vchahm","","v ch ah m"],
+["cheese (when eating it)/cheese","kvels","","k v eh l s"]],
+"p":[
+["I have bread.","POO-ree mahkʰvs."],
+["You have water.","TSKAH-lee gahkʰvs."],
+["I eat bread.","poors vchahm."],
+["I eat cheese.","kvels vchahm."]],
+"g":["The word changes","What you eat takes an -ს: პური is “bread”, and “I eat bread” is პურს ვჭამ. With “I have”, on the other hand, it stays as it is."]},
+
+{"n":"Wine and grapes",
+"w":[
+["tea","chʰy","","chʰ ah ee"],
+["coffee","KAH-vah","","k ah v ah"],
+["wine","GHVEE-noh","","gh v ee n oh"],
+["apple","VAH-shlee","","v ah sh l ee"],
+["grape","KOOR-dzeh-nee","","k oo r dz eh n ee"],
+["pomegranate","broh-TSEHW-lee","","b r oh ts eh oo l ee"]],
+"f":[
+["I want/want","MEEN-dah","","m ee n d ah"],
+["please","gtʰkhovtʰ","","g tʰ kh oh v tʰ"],
+["brought me","moh-MEE-tah-nah","","m oh m ee t ah n ah"]],
+"p":[
+["I want an apple.","VAH-shlee MEEN-dah."],
+["Tea, please.","chʰy, gtʰkhovtʰ."],
+["He brought me coffee.","KAH-vah moh-MEE-tah-nah."],
+["You have grapes.","KOOR-dzeh-nee gahkʰvs."]],
+"g":["Eight thousand years of wine","The oldest wine jars known were found in Georgia, from about 6000 BC. Wine is still made in ქვევრი, clay jars buried in the ground."]},
+
+{"n":"The house",
+"w":[
+["house","SAH-khlee","","s ah kh l ee"],
+["door","KAH-ree","","k ah r ee"],
+["window","PʰAHN-jah-rah","","pʰ ah n dy ah r ah"],
+["table","MAH-gee-dah","","m ah g ee d ah"],
+["chair","SKAH-mee","","s k ah m ee"],
+["bed","SAH-tsoh-lee","","s ah ts oh l ee"]],
+"f":[
+["this","es","","eh s"],
+["is a table","mah-GEE-dah","","m ah g ee d ah ah"],
+["is a chair","SKAH-myah","","s k ah m ee ah"],
+["is at home","SAHKHL-shyah","","s ah kh l sh ee ah"]],
+"p":[
+["I have a house.","SAH-khlee mahkʰvs."],
+["This is a table.","es mah-GEE-dah."],
+["This is a chair.","es SKAH-myah."],
+["Dad is at home.","MAH-mah SAHKHL-shyah."]],
+"g":["At home","-ში is “in”, and it goes on the end, in place of the -ი: სახლი, house; სახლში, in the house. Add an -ა, “is”, and you get სახლშია."]},
+
+{"n":"Animals at home",
+"w":[
+["dog","DZAHGH-lee","","dz ah gh l ee"],
+["cat","KAH-tah","","k ah t ah"],
+["horse","TSʰKHEH-nee","","tsʰ kh eh n ee"],
+["cow","DZROH-khah","","dz r oh kh ah"],
+["sheep","TSʰKHVAH-ree","","tsʰ kh v ah r ee"],
+["bird","CHʰEE-tee","","chʰ ee t ee"]],
+"f":[
+["have (a living thing)/have","mkahvs","","m k ah v s"],
+["on the chair","SKAHM-zeh","","s k ah m z eh"],
+["there is a cat/is a cat","KAH-tah","","k ah t ah ah"],
+["am","vahr","","v ah r"],
+["not (with a verb)/not","ahr","","ah r"]],
+"p":[
+["I have a cat.","KAH-tah mkahvs."],
+["There is a cat on the chair.","SKAHM-zeh KAH-tah."],
+["I am a cat.","meh KAH-tah vahr."],
+["I am not a dog.","ahr vahr DZAHGH-lee."]],
+"g":["Two ways of having","You have things with მაქვს, and people and animals with მყავს. Cars go with the animals. And -ზე, after the word, is “on”."]},
+
+{"n":"Wild animals",
+"w":[
+["fish","TʰEV-zee","","tʰ eh v z ee"],
+["wolf","MGEH-lee","","m g eh l ee"],
+["lion","LOH-mee","","l oh m ee"],
+["bear","DAHTʰ-vee","","d ah tʰ v ee"],
+["eagle","AHR-tsee-vee","","ah r ts ee v ee"],
+["camel","AHKʰ-leh-mee","","ah kʰ l eh m ee"]],
+"f":[
+["howls","ghmooys","","gh m oo ee s"],
+["roars","GHREE-ah-lebs","","gh r ee ah l eh b s"],
+["you like/like","MOG-tsons","","m oh g ts oh n s"]],
+"p":[
+["The wolf howls.","MGEH-lee ghmooys."],
+["The lion roars.","LOH-mee GHREE-ah-lebs."],
+["Do you like fish?","shen MOG-tsons TʰEV-zee?"]],
+"g":["The king with a wolf's head","King Vakhtang Gorgasali, of the 5th century, was called “wolf-head”. Legend says that he founded Tbilisi where his falcon fell into a hot spring."]},
+
+{"n":"The sky",
+"w":[
+["sun","mzeh","","m z eh"],
+["moon","MTʰVAH-reh","","m tʰ v ah r eh"],
+["star","VAHRSK-vlah-vee","","v ah r s k v l ah v ee"],
+["sky","tsʰah","","tsʰ ah"],
+["rain","TSVEE-mah","","ts v ee m ah"],
+["snow","TʰOH-vlee","","tʰ oh v l ee"]],
+"f":[
+["there was/was","EE-koh","","ee k oh"]],
+"p":[
+["There was sun.","mzeh EE-koh."]],
+"g":["Handfuls of consonants","ვარსკვლავი, star, has five in a row in the middle: rskvl. Say them without putting vowels in between. There are worse ones, like გვფრცქვნი, “you peel us”."]},
+
+{"n":"Mountains and rivers",
+"w":[
+["mountain","mtʰah","","m tʰ ah"],
+["river","MDEE-nah-reh","","m d ee n ah r eh"],
+["sea","zghvah","","z gh v ah"],
+["tree","kheh","","kh eh"],
+["flower","KVAH-vee-lee","","k v ah v ee l ee"],
+["stone","kʰvah","","kʰ v ah"]],
+"f":[
+["in the sea","ZGHVAH-shee","","z gh v ah sh ee"],
+["there are islands","koon-dzoo-LEH-byah","","k oo n dz oo l eh b ee ah"]],
+"p":[
+["There are islands in the sea.","ZGHVAH-shee koon-dzoo-LEH-byah."]],
+"g":["Between the sea and the peaks","Georgia goes from the Black Sea to the Caucasus. In Svaneti, below peaks of almost 5,200 metres, each family had its own stone tower for defence. The plural is made with -ები."]},
+
+{"n":"Colours",
+"w":[
+["red","TSEE-tʰeh-lee","","ts ee tʰ eh l ee"],
+["white","TʰETʰ-ree","","tʰ eh tʰ r ee"],
+["black","SHAH-vee","","sh ah v ee"],
+["green","MTSVAH-neh","","m ts v ah n eh"],
+["blue","LOOR-jee","","l oo r dy ee"],
+["yellow","KVEE-tʰeh-lee","","k v ee tʰ eh l ee"]],
+"f":[
+["is blue","LOOR-jyah","","l oo r dy ee ah"],
+["is green","MTSVAH-neh-ah","","m ts v ah n eh ah"],
+["is black","SHAH-vyah","","sh ah v ee ah"],
+["is yellow","kvee-TʰEH-lyah","","k v ee tʰ eh l ee ah"]],
+"p":[
+["The sea is blue.","zghvah LOOR-jyah."],
+["The tree is green.","kheh MTSVAH-neh-ah."],
+["The dog is black.","DZAHGH-lee SHAH-vyah."],
+["The cheese is yellow.","KVEH-lee kvee-TʰEH-lyah."]],
+"g":["Five crosses","The flag is white and red, with one big cross and four small ones. It was used in the Middle Ages, and has been the official flag since 2004."]},
+
+{"n":"From one to six",
+"w":[
+["one","ER-tʰee","","eh r tʰ ee"],
+["two","OH-ree","","oh r ee"],
+["three","SAH-mee","","s ah m ee"],
+["four","OTʰ-khee","","oh tʰ kh ee"],
+["five","KHOO-tʰee","","kh oo tʰ ee"],
+["six","EKʰV-see","","eh kʰ v s ee"]],
+"f":[
+["choose","ah-EER-chʰyeh","","ah ee r chʰ ee eh"],
+["bought","VEE-kee-deh","","v ee k ee d eh"]],
+"p":[
+["I have three dogs.","SAH-mee DZAHGH-lee mkahvs."],
+["Choose one.","ah-EER-chʰyeh ER-tʰee."],
+["I bought two loaves of bread.","OH-ree POO-ree VEE-kee-deh."]],
+"g":["Three dog","After a number, the noun stays singular: სამი ძაღლი is “three dog”. The number already says that there are several."]},
+
+{"n":"From seven to a thousand",
+"w":[
+["seven","SHVEE-dee","","sh v ee d ee"],
+["eight","rvah","","r v ah"],
+["nine","tsʰkhrah","","tsʰ kh r ah"],
+["ten","AH-tʰee","","ah tʰ ee"],
+["hundred","AH-see","","ah s ee"],
+["thousand","AH-tʰah-see","","ah tʰ ah s ee"]],
+"g":["Counting in twenties","Twenty is ოცი. Thirty is “twenty and ten”; forty, “two twenties”, ორმოცი; sixty, “three twenties”, სამოცი. French and Basque keep something similar."]},
+
+{"n":"The body",
+"w":[
+["head","TʰAH-vee","","tʰ ah v ee"],
+["eye","TʰVAH-lee","","tʰ v ah l ee"],
+["hand","KHEH-lee","","kh eh l ee"],
+["foot/leg","PʰEH-khee","","pʰ eh kh ee"],
+["heart","GOO-lee","","g oo l ee"],
+["mouth","PEE-ree","","p ee r ee"]],
+"f":[
+["left","MAHRTSʰ-kheh-nah","","m ah r tsʰ kh eh n ah"],
+["hurts","MTKEE-vah","","m t k ee v ah"]],
+"p":[
+["I have a heart.","GOO-lee mahkʰvs."],
+["My left foot hurts.","MAHRTSʰ-kheh-nah PʰEH-khee MTKEE-vah."]],
+"g":["Mouth, face and person","პირი is the mouth, and also the face and “person” in official papers. გული, the heart, appears in many words for feelings."]},
+
+{"n":"Big and small",
+"w":[
+["big","DEE-dee","","d ee d ee"],
+["small","PAH-tah-rah","","p ah t ah r ah"],
+["good","KAHR-gee","","k ah r g ee"],
+["bad","TSʰOO-dee","","tsʰ oo d ee"],
+["new","AH-khah-lee","","ah kh ah l ee"],
+["old","DZVEH-lee","","dz v eh l ee"]],
+"f":[
+["is small","pah-TAH-rah","","p ah t ah r ah ah"],
+["well/all right","KAHR-gahd","","k ah r g ah d"],
+["are","khahr","","kh ah r"],
+["my mother","deh-DAH-chʰeh-mee","","d eh d ah chʰ eh m ee"],
+["is well","kahr-GAH-dah","","k ah r g ah d ah ah"]],
+"p":[
+["The house is small.","SAH-khlee pah-TAH-rah."],
+["Are you well?","KAHR-gahd khahr?"],
+["My mother is well.","deh-DAH-chʰeh-mee kahr-GAH-dah."]],
+"g":["From good to well","-ად turns the adjective into an adverb, like our -ly: კარგი, good; კარგად, well. With family, “my” can be stuck on the end: დედაჩემი."]},
+
+{"n":"Beautiful and cold",
+"w":[
+["beautiful","LAH-mah-zee","","l ah m ah z ee"],
+["hot","TSʰKHEH-lee","","tsʰ kh eh l ee"],
+["cold","TSʰEE-vee","","tsʰ ee v ee"],
+["long","GRDZEH-lee","","g r dz eh l ee"],
+["easy","AHD-vee-lee","","ah d v ee l ee"],
+["difficult","RTʰOO-lee","","r tʰ oo l ee"]],
+"f":[
+["is cold","TSʰEE-vyah","","tsʰ ee v ee ah"],
+["girl","GOH-goh","","g oh g oh"],
+["is beautiful","lah-MAH-zyah","","l ah m ah z ee ah"]],
+"p":[
+["You are beautiful.","LAH-mah-zee khahr."],
+["The house is cold.","SAH-khlee TSʰEE-vyah."],
+["The girl is beautiful.","GOH-goh lah-MAH-zyah."]],
+"g":["You can't see the question","A yes-or-no question has the same words as the answer: only the voice changes, and the mark at the end."]},
+
+{"n":"Coming and going",
+"w":[
+["to go/going","TSAHS-vlah","","ts ah s v l ah"],
+["to come/coming","MOS-vlah","","m oh s v l ah"],
+["to eat/eating","CHAH-mah","","ch ah m ah"],
+["to drink/drinking","DAH-leh-vah","","d ah l eh v ah"],
+["to sleep/sleep","DZEE-lee","","dz ee l ee"],
+["to see/seeing","NAHKH-vah","","n ah kh v ah"]],
+"f":[
+["eat (now)/eat","CHAH-meh","","ch ah m eh"],
+["slowly","NEH-lah","","n eh l ah"]],
+"p":[
+["I want to go.","TSAHS-vlah MEEN-dah."],
+["I want to eat.","CHAH-mah MEEN-dah."],
+["I want to sleep.","DZEE-lee MEEN-dah."],
+["Eat slowly.","CHAH-meh NEH-lah."]],
+"g":["There is no infinitive","Georgian uses a noun: წასვლა is “the going”, and ძილი, “the sleep”. So “I want to sleep” is, word for word, “sleep I want”. “Goodbye”, ნახვამდის, is “until the seeing”."]},
+
+{"n":"Speaking and writing",
+"w":[
+["to speak/speaking","lah-PAH-rah-kee","","l ah p ah r ah k ee"],
+["to read/reading","KEETʰKH-vah","","k ee tʰ kh v ah"],
+["to write/writing","TSEH-rah","","ts eh r ah"],
+["to know/knowledge","TSʰOD-nah","","tsʰ oh d n ah"],
+["wish","SOOR-vee-lee","","s oo r v ee l ee"],
+["to work/working","moo-SHAH-oh-bah","","m oo sh ah oh b ah"]],
+"f":[
+["English","eeng-LEE-soo-rahd","","ee n g l ee s oo r ah d"],
+["speak","lah-PAH-rah-kob","","l ah p ah r ah k oh b"],
+["here","ahkʰ","","ah kʰ"],
+["work","MOO-shah-ob","","m oo sh ah oh b"]],
+"p":[
+["I want to speak.","MEEN-dah lah-PAH-rah-kee."],
+["Do you speak English?","eeng-LEE-soo-rahd lah-PAH-rah-kob?"],
+["Do you work here?","ahkʰ MOO-shah-ob?"]],
+"g":["Friendly or polite","With a -თ at the end of the verb you are being polite, or talking to several people: ლაპარაკობ, you speak, to a friend; ლაპარაკობთ, to the rest."]},
+
+{"n":"Today and tomorrow",
+"w":[
+["today","dghes","","d gh eh s"],
+["tomorrow","khvahl","","kh v ah l"],
+["yesterday","GOO-sheen","","g oo sh ee n"],
+["now","AH-khlah","","ah kh l ah"],
+["day","dgheh","","d gh eh"],
+["night","GHAH-meh","","gh ah m eh"]],
+"f":[
+["good night","GHAH-meh MSHVEE-doh-bees"],
+["it is raining/raining","tsveems","","ts v ee m s"],
+["free","tʰah-vee-SOO-pʰah-lee","","tʰ ah v ee s oo pʰ ah l ee"]],
+"p":[
+["Good night, mum.","GHAH-meh MSHVEE-doh-bees, DEH-dah."],
+["Is it raining now?","AH-khlah tsveems?"],
+["This was yesterday.","es EE-koh GOO-sheen."],
+["Tomorrow I am free.","khvahl tʰah-vee-SOO-pʰah-lee vahr."]],
+"g":["Night of peace","ღამე მშვიდობის is “night of peace”, the partner of good morning. Words with ღ and ხ rasp in the throat: დღეს, ახლა, ხვალ."]},
+
+{"n":"The week",
+"w":[
+["Monday","or-SHAH-bah-tʰee","","oh r sh ah b ah tʰ ee"],
+["Friday","pah-RAHS-keh-vee","","p ah r ah s k eh v ee"],
+["Saturday","SHAH-bah-tʰee","","sh ah b ah tʰ ee"],
+["Sunday/week","KVEE-rah","","k v ee r ah"],
+["month","tʰveh","","tʰ v eh"],
+["year","TSEH-lee","","ts eh l ee"]],
+"f":[
+["is Friday","pah-rahs-KEH-vyah","","p ah r ah s k eh v ee ah"],
+["is Monday","or-shah-BAH-tʰyah","","oh r sh ah b ah tʰ ee ah"]],
+"p":[
+["Today is Friday.","dghes pah-rahs-KEH-vyah."],
+["Tomorrow is Monday.","khvahl or-shah-BAH-tʰyah."]],
+"g":["Two, three, four","ორშაბათი, Monday, has two inside it, ორი; Tuesday, three; Wednesday, four, and Thursday, five. They are counted from Saturday, შაბათი."]},
+
+{"n":"The seasons",
+"w":[
+["spring","gah-ZAHPʰ-khoo-lee","","g ah z ah pʰ kh oo l ee"],
+["summer","ZAHPʰ-khoo-lee","","z ah pʰ kh oo l ee"],
+["autumn/fall","sheh-MOD-goh-mah","","sh eh m oh d g oh m ah"],
+["winter","ZAHM-tʰah-ree","","z ah m tʰ ah r ee"],
+["wind","KʰAH-ree","","kʰ ah r ee"],
+["hour/clock","SAH-tʰee","","s ah ah tʰ ee"]],
+"f":[
+["o'clock/it is the hour","SAH-tʰyah","","s ah ah tʰ ee ah"],
+["what (which)/which","ROH-meh-lee","","r oh m eh l ee"],
+["blows","kʰrees","","kʰ r ee s"]],
+"p":[
+["It is two o'clock.","OH-ree SAH-tʰyah."],
+["It is three o'clock.","SAH-mee SAH-tʰyah."],
+["What time is it?","ROH-meh-lee SAH-tʰyah?"],
+["The wind blows.","KʰAH-ree kʰrees."]],
+"g":["The time","“It is two o'clock” is “two hour is”. The word საათი is both “hour” and “clock”. In autumn comes the grape harvest, რთველი, with feasting and food."]},
+
+{"n":"The city",
+"w":[
+["city","KʰAH-lah-kʰee","","kʰ ah l ah kʰ ee"],
+["street","KʰOO-chʰah","","kʰ oo chʰ ah"],
+["shop","mah-GHAH-zyah","","m ah gh ah z ee ah"],
+["school","SKOH-lah","","s k oh l ah"],
+["market","BAH-zah-ree","","b ah z ah r ee"],
+["road","gzah","","g z ah"]],
+"f":[
+["I will go/will go","TSAH-vahl","","ts ah v ah l"],
+["to the city","KʰAH-lahkʰ-shee","","kʰ ah l ah kʰ sh ee"],
+["always","KOH-veltʰ-vees","","k oh v eh l tʰ v ee s"],
+["is at school","skoh-LAH-shyah","","s k oh l ah sh ee ah"]],
+"p":[
+["I will go to the city.","meh TSAH-vahl KʰAH-lahkʰ-shee."],
+["She is always at school.","KOH-veltʰ-vees skoh-LAH-shyah."]],
+"g":["The hot water of Tbilisi","The capital, თბილისი, owes its name to თბილი, “warm”, because of its hot springs. There are still baths with brick domes in the old town."]},
+
+{"n":"Questions",
+"w":[
+["what","rah","","r ah"],
+["who","veen","","v ee n"],
+["where","sahd","","s ah d"],
+["when","ROH-dees","","r oh d ee s"],
+["why","RAH-tom","","r ah t oh m"],
+["how","ROH-gor","","r oh g oh r"]],
+"f":[
+["where is","SAH-dah","","s ah d ah ah"],
+["how is/what is it like","roh-GOH-ryah","","r oh g oh r ee ah"],
+["your","SHEH-nee","","sh eh n ee"],
+["is driving/drives","MAHR-tʰahvs","","m ah r tʰ ah v s"]],
+"p":[
+["Why now?","RAH-tom AH-khlah?"],
+["Where is he?","SAH-dah ees?"],
+["How is your family?","roh-GOH-ryah SHEH-nee OH-jah-khee?"],
+["Who is driving?","veen MAHR-tʰahvs?"]],
+"g":["How are you?","You ask როგორ ხარ, “how are you”, and politely, როგორ ხართ. The answer is კარგად, well."]},
+
+{"n":"Books",
+"w":[
+["book","TSEEG-nee","","ts ee g n ee"],
+["letter","TSEH-ree-lee","","ts eh r ee l ee"],
+["word","SEETK-vah","","s ee t k v ah"],
+["language","EH-nah","","eh n ah"],
+["teacher","mahs-tsah-VLEH-beh-lee","","m ah s ts ah v l eh b eh l ee"],
+["question","SHEH-keetʰkh-vah","","sh eh k ee tʰ kh v ah"]],
+"f":[
+["is a teacher","mahs-tsah-vleh-BEH-lyah","","m ah s ts ah v l eh b eh l ee ah"],
+["book (when writing it)/book","tseegns","","ts ee g n s"],
+["writes/is writing","tsers","","ts eh r s"],
+["I wrote you/wrote you","dah-GEE-tseh-reh","","d ah g ee ts eh r eh"]],
+"p":[
+["I have a book.","TSEEG-nee mahkʰvs."],
+["He is a teacher.","ees mahs-tsah-vleh-BEH-lyah."],
+["He is writing a book.","tseegns tsers."],
+["I wrote you a letter.","TSEH-ree-lee dah-GEE-tseh-reh."]],
+"g":["The verb says it all","დაგიწერე, “I wrote to you”, holds both the writer and the reader: the -გ- is “to you”. A Georgian verb can name two people at once."]},
+
+{"n":"The country",
+"w":[
+["country","KʰVEH-kah-nah","","kʰ v eh k ah n ah"],
+["village","SOH-pʰeh-lee","","s oh pʰ eh l ee"],
+["homeland","SAHM-shoh-bloh","","s ah m sh oh b l oh"],
+["Georgia","sah-KʰAHRTʰ-veh-loh","","s ah kʰ ah r tʰ v eh l oh"],
+["Georgian","KʰAHR-tʰoo-lee","","kʰ ah r tʰ oo l ee"],
+["peace","MSHVEE-doh-bah","","m sh v ee d oh b ah"]],
+"f":[
+["in the village","SOH-pʰel-shee","","s oh pʰ eh l sh ee"],
+["there is a cow","DZROH-khah","","dz r oh kh ah ah"],
+["you know/know","EE-tsʰee","","ee tsʰ ee"],
+["Tbilisi","TʰBEE-lee-see","","tʰ b ee l ee s ee"],
+["of Georgia","sah-KʰAHRTʰ-veh-los","","s ah kʰ ah r tʰ v eh l oh s"],
+["is the capital","deh-dah-kʰah-LAH-kʰyah","","d eh d ah kʰ ah l ah kʰ ee ah"]],
+"p":[
+["There is a cow in the village.","SOH-pʰel-shee DZROH-khah."],
+["Do you know Georgian?","KʰAHR-tʰoo-lee EE-tsʰee?"],
+["Tbilisi is the capital of Georgia.","TʰBEE-lee-see sah-KʰAHRTʰ-veh-los deh-dah-kʰah-LAH-kʰyah."]],
+"g":["Mother city","“Capital” is დედაქალაქი, “mother city”. 14 April is the day of the Georgian language: on that day in 1978 thousands of people took to the streets so that it would stay the official one."]},
+
+{"n":"Life",
+"w":[
+["love","seek-VAH-roo-lee","","s ee k v ah r oo l ee"],
+["joy","see-KHAH-roo-lee","","s ee kh ah r oo l ee"],
+["fear","SHEE-shee","","sh ee sh ee"],
+["dream","SEEZ-mah-ree","","s ee z m ah r ee"],
+["life","SEE-tsʰotsʰ-khleh","","s ee tsʰ oh tsʰ kh l eh"],
+["death","SEEKV-dee-lee","","s ee k v d ee l ee"]],
+"f":[
+["is","AH-rees","","ah r ee s"],
+["rhythm","REET-mee","","r ee t m ee"]],
+"p":[
+["Love is rhythm.","seek-VAH-roo-lee AH-rees REET-mee."]],
+"g":["Love and Suliko","One of the best-known Georgian songs, “Suliko”, is about someone looking for the grave of their love. The words are by Akaki Tsereteli, and you will find them in the texts of the course."]},
+
+{"n":"Travelling",
+"w":[
+["car","MAHN-kʰah-nah","","m ah n kʰ ah n ah"],
+["train","mah-tah-REH-beh-lee","","m ah t ah r eh b eh l ee"],
+["plane","tʰveetʰmpʰ-REE-nah-vee","","tʰ v ee tʰ m pʰ r ee n ah v ee"],
+["ticket","BEE-leh-tʰee","","b ee l eh tʰ ee"],
+["money","PʰOO-lee","","pʰ oo l ee"],
+["bridge","KHEE-dee","","kh ee d ee"]],
+"f":[
+["is coming/comes","MOH-dees","","m oh d ee s"],
+["time","droh","","d r oh"],
+["is money","PʰOO-lyah","","pʰ oo l ee ah"],
+["we have/have","gvahkʰvs","","g v ah kʰ v s"]],
+"p":[
+["I have a big car.","DEE-dee MAHN-kʰah-nah mkahvs."],
+["The train is coming.","mah-tah-REH-beh-lee MOH-dees."],
+["Time is money.","droh PʰOO-lyah."],
+["We have no money.","ahr gvahkʰvs PʰOO-lee."]],
+"g":["The one that flies by itself","Aeroplane is თვითმფრინავი, “the one that flies by itself”. Notice მანქანა მყავს: you have a car as if it were alive."]},
+
+{"n":"The Georgian table",
+"w":[
+["song","SEEM-gheh-rah","","s ee m gh eh r ah"],
+["to dance/dancing","TSʰEK-vah","","tsʰ eh k v ah"],
+["music","MOO-see-kah","","m oo s ee k ah"],
+["holiday","dgheh-sahs-TSOW-lee","","d gh eh s ah s ts ah oo l ee"],
+["khachapuri","khah-CHAH-poo-ree","Bread filled with cheese.","kh ah ch ah p oo r ee"],
+["supra/feast","SOOPʰ-rah","The Georgian feast. The word means “tablecloth”.","s oo pʰ r ah"]],
+"f":[
+["is life","tsʰkhoh-VREH-bah","","tsʰ kh oh v r eh b ah ah"],
+["about you","SHEN-zeh","","sh eh n z eh"],
+["I wrote/wrote","DAHV-tseh-reh","","d ah v ts eh r eh"]],
+"p":[
+["Music is my life.","MOO-see-kah CHʰEH-mee tsʰkhoh-VREH-bah."],
+["Do you like dancing?","TSʰEK-vah GEEK-vahrs?"],
+["I wrote a song about you.","SHEN-zeh SEEM-gheh-rah DAHV-tseh-reh."]],
+"g":["Toasting and singing","At a feast, the თამადა leads the toasts, one after another. People sing in several voices: one of those songs, “Chakrulo”, has been travelling through space since 1977 on the record of the Voyager probes."]}],
+
+"poemas":{"titulo":"Poems from Georgia","texto":"Three poems that people in Georgia know by heart. They were copied from Wikisource. Tap a line to see the translation and the words. The words of the texts do not appear in the lessons.",
+"poemas":[
+{"n":"Suliko: the beginning",
+"c":"Set to music, it is the most famous Georgian song in the world. Suliko means “little soul” and is also a name.",
+"v":[
+["I was looking for my love's grave,","",[["of the beloved",""],["grave",""],["I was looking for",""]]],
+["I could not find it… it was lost!","",[["could not",""],["I saw, found",""],["it was lost",""]]],
+["With a heavy heart I lamented:","",[["with a heavy heart",""],["I lamented",""]]],
+["“Where are you, my Suliko?”","",[["where",""],["are you",""],["my",""]]],
+["Among thorns I noticed a rose","",[["among thorns",""],["rose",""],["I noticed",""]]],
+["that had grown up all alone;","",[["like an orphan",""],["that",""],["had come up",""]]],
+["with a trembling heart I asked it:","",[["of the heart",""],["with trembling",""],["I asked",""]]],
+["“Might you be Suliko?”","",[["you",""],["perhaps",""],["not",""]]]],
+"q":[
+["What is the singer looking for?","The grave of their love","A house","Their mother"],
+["What appears among thorns?","A rose","A bird","A star"],
+["What is the rose asked?","Whether it is Suliko","What time it is","Where the road is"]]},
+
+{"n":"Suliko: the end",
+"c":"After the rose, the singer asks a nightingale and a star. Suliko is in all three.",
+"v":[
+["Life has opened to me again,","",[["again",""],["opened to me",""],["life",""]]],
+["life that until today was bitterly cursed;","",[["until today",""],["bitterly",""],["cursed",""],["was",""]]],
+["now I know where you are:","",[["now",""],["I know",""],["where",""]]],
+["you have a home in three places, Suliko!","",[["in three places",""],["you have",""],["home",""]]]],
+"q":[
+["In how many places does Suliko live?","Three","One","Seven"],
+["How is the singer now?","Alive again","Lost","Angry"]]},
+
+{"n":"Spring",
+"c":"The swallow brings the news.",
+"v":[
+["Today a swallow flew in,","",[["today",""],["swallow",""],["flew in",""]]],
+["chirping, it called to me:","",[["with chirping",""],["called to me",""]]],
+["“Spring! Spring!”","",[["spring",""]]],
+["Before my eyes hope appeared.","",[["to the eye",""],["hope",""]]],
+["I went to the window and looked out:","",[["I went up",""],["to the window",""],["I looked out",""]]],
+["everything around me seemed different!","",[["the surroundings",""],["seemed different to me",""]]]],
+"q":[
+["Who brings the news?","A swallow","A wolf","The wind"],
+["What does it announce?","Spring","Snow","A feast"],
+["What appears before the poet's eyes?","Hope","The sea","A horse"]]}]},
+
+"alfabeto":{"texto":"Georgian is written in Mkhedruli, 33 rounded letters used only by Georgian and a few neighbouring languages. There are no capitals, and each letter always sounds the same: what you see is what you read. The hard part is the popping consonants, a p, t or k cut off sharply: you say them with the throat closed, and Georgian keeps them apart from the ones with a puff of breath, marked here with ʰ. Tap one to see its name and an example.",
+"letras":[
+["","ah",""],
+["","eh",""],
+["","ee",""],
+["","oh",""],
+["","oo",""],
+["","b",""],
+["","g","Always as in go."],
+["","d",""],
+["","pʰ","A p with a puff, as in pin."],
+["","kʰ","A k with a puff, as in kin."],
+["","tʰ","A t with a puff, as in top."],
+["","p","A popped p, with the throat closed."],
+["","k","A popped k."],
+["","t","A popped t."],
+["","q","A popped k, far back in the throat. The hardest one."],
+["","v",""],
+["","l",""],
+["","m",""],
+["","n",""],
+["","r","A quick tap, like the tt in American butter."],
+["","s",""],
+["","z",""],
+["","sh",""],
+["","zh","The s in pleasure. It is rare."],
+["","kh","The ch in Scottish loch."],
+["","gh","A g that rasps, like the French r."],
+["","h","It is rare."],
+["","tsʰ","A ts with a puff, as in cats."],
+["","dz","As in adze."],
+["","ts","A popped ts."],
+["","chʰ","A ch with a puff, as in church."],
+["jani","j","The j in jam."],
+["","ch","A popped ch."]],
+"grupos":[
+"There are five vowels, with one sound each.",
+"In threes: ბ ფ პ, b, pʰ and p; გ ქ კ, g, kʰ and k; დ თ ტ, d, tʰ and t. ყ has no partner.",
+"These are easy.",
+"The ones that hiss and the ones that rasp. ხ is the ch in loch.",
+"Two more families of three: ძ ც წ and ჯ ჩ ჭ."],
+"ejemplos":["magazine","air"],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Kartvelian",
+"Georgian-Zan",
+"Georgian"
+],
+"hablantes": "About 3.8 million",
+"detalle": "Nearly all live in Georgia, where it is the official language. Its only known relatives are three other languages of the Caucasus: Mingrelian, Laz and Svan. It has nothing to do with Russian, Turkish or Armenian.",
+"historia": [
+"The oldest inscriptions are from the 5th century. Georgian has had three alphabets: Asomtavruli, Nuskhuri and Mkhedruli, today's one, which appears around the 10th century.",
+"Around 1200, in the time of Queen Tamar, Shota Rustaveli wrote “The Knight in the Panther's Skin”, the great national poem.",
+"In 1978 the Soviet government tried to take away its status as official language, and the protests in Tbilisi stopped it. In 2016 Unesco recognised the living culture of its three alphabets."
+],
+"fuentes": [
+[
+"Wikipedia: Georgian language",
+"https://en.wikipedia.org/wiki/Georgian_language"
+],
+[
+"Wikipedia: Georgian scripts",
+"https://en.wikipedia.org/wiki/Georgian_scripts"
+],
+[
+"Wikipedia: Kartvelian languages",
+"https://en.wikipedia.org/wiki/Kartvelian_languages"
+]
+]
+},
+
+"arte":"Snow-capped Mount Kazbek with the Gergeti Trinity church; stone towers of Svaneti, a wine jar, a vine and a borjgali as the sun",
+
+"creditos":"# Sources of the Georgian course\n\nVariety: standard Georgian, that of Tbilisi.\n\nSentences: none is invented. They come from [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/), each with its number and author. The translations were written for the course from the Spanish or English ones on Tatoeba.\n\nWords: checked against the [English Wiktionary](https://en.wiktionary.org/wiki/Category:Georgian_lemmas).\n\nTexts: Akaki Tsereteli (1840-1915), in the public domain, copied from Georgian Wikisource: [“სულიკო”](https://ka.wikisource.org/wiki/სულიკო) and [“გაზაფხული”](https://ka.wikisource.org/wiki/გაზაფხული_(აკაკი_წერეთელი)). The translations were written for the course.\n\nScript: Mkhedruli, today's alphabet. The second line is Georgia's national transliteration, with an apostrophe on the popped consonants. The pronunciation was adapted from the Spanish version of the course. It is approximate: ʰ marks a puff of breath; kh is the ch in loch; gh rasps like the French r; p, t, k, ts, ch and q without ʰ are said with the throat closed.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them.\n\nFlag (`banderas/georgia.svg`): the official flag of Georgia, drawn for the app. Cover and border: drawn for the app, with the towers of Svaneti, the Gergeti church, a vine, a wine jar and a borjgali, the spinning sun.\n\n## Hello\n- არა, მადლობა. — No, thank you. ([Tatoeba 6365635](https://tatoeba.org/en/sentences/show/6365635), by Otto_Zadschaja)\n- მადლობა ყველაფრისთვის. — Thank you for everything. ([Tatoeba 3746952](https://tatoeba.org/en/sentences/show/3746952), by unknown author)\n- კი, ხანდახან. — Yes, sometimes. ([Tatoeba 8470737](https://tatoeba.org/en/sentences/show/8470737), by Natalie_71)\n\n## I and you\n- შენ გინდა. — You want. ([Tatoeba 2506572](https://tatoeba.org/en/sentences/show/2506572), by Jens_Odo)\n- კი, მე ვიცი. — Yes, I know. ([Tatoeba 8466399](https://tatoeba.org/en/sentences/show/8466399), by lovermann)\n- მე ვმღერი. — I sing. ([Tatoeba 2705601](https://tatoeba.org/en/sentences/show/2705601), by supuun)\n- ისევ შენ? — You again? ([Tatoeba 8470752](https://tatoeba.org/en/sentences/show/8470752), by Natalie_71)\n\n## People\n- გამარჯობა, მეგობარო! — Hello, friend! ([Tatoeba 8470706](https://tatoeba.org/en/sentences/show/8470706), by Natalie_71)\n- ბავშვი წავიყვანე. — I took the child. ([Tatoeba 3090846](https://tatoeba.org/en/sentences/show/3090846), by teto)\n- ჩემი სახელია ჯეიმსი. — My name is James. ([Tatoeba 10251983](https://tatoeba.org/en/sentences/show/10251983), by unknown author)\n\n## The family\n- და შენ? — And you? ([Tatoeba 6365600](https://tatoeba.org/en/sentences/show/6365600), by Otto_Zadschaja)\n- გიყვარს დედა? — Do you love mum? ([Tatoeba 3988465](https://tatoeba.org/en/sentences/show/3988465), by Balamax)\n- ის გავს მამას. — He resembles the father. ([Tatoeba 8467116](https://tatoeba.org/en/sentences/show/8467116), by Natalie_71)\n- დედა დაიღალა. — The mother got tired. ([Tatoeba 11135321](https://tatoeba.org/en/sentences/show/11135321), by janTuki)\n- ჩემი და ინჟინერია. — My sister is an engineer. ([Tatoeba 12044970](https://tatoeba.org/en/sentences/show/12044970), by enebi)\n\n## At the grandparents' house\n- ჩემი მეზობელი ექიმია. — My neighbour is a doctor. ([Tatoeba 10361996](https://tatoeba.org/en/sentences/show/10361996), by Natalie_71)\n\n## Bread and cheese\n- პური მაქვს. — I have bread. ([Tatoeba 3664258](https://tatoeba.org/en/sentences/show/3664258), by unknown author)\n- წყალი გაქვს. — You have water. ([Tatoeba 3664254](https://tatoeba.org/en/sentences/show/3664254), by unknown author)\n- პურს ვჭამ. — I eat bread. ([Tatoeba 3747198](https://tatoeba.org/en/sentences/show/3747198), by unknown author)\n- ყველს ვჭამ. — I eat cheese. ([Tatoeba 13939812](https://tatoeba.org/en/sentences/show/13939812), by teto)\n\n## Wine and grapes\n- ვაშლი მინდა. — I want an apple. ([Tatoeba 2782723](https://tatoeba.org/en/sentences/show/2782723), by teto)\n- ჩაი, გთხოვთ. — Tea, please. ([Tatoeba 8470728](https://tatoeba.org/en/sentences/show/8470728), by Natalie_71)\n- ყავა მომიტანა. — He brought me coffee. ([Tatoeba 3664249](https://tatoeba.org/en/sentences/show/3664249), by unknown author)\n- ყურძენი გაქვს. — You have grapes. ([Tatoeba 3872061](https://tatoeba.org/en/sentences/show/3872061), by turklehceleri)\n\n## The house\n- სახლი მაქვს. — I have a house. ([Tatoeba 2750923](https://tatoeba.org/en/sentences/show/2750923), by teto)\n- ეს მაგიდაა. — This is a table. ([Tatoeba 2504156](https://tatoeba.org/en/sentences/show/2504156), by Jens_Odo)\n- ეს სკამია. — This is a chair. ([Tatoeba 2504154](https://tatoeba.org/en/sentences/show/2504154), by Jens_Odo)\n- მამა სახლშია. — Dad is at home. ([Tatoeba 8090963](https://tatoeba.org/en/sentences/show/8090963), by lovermann)\n\n## Animals at home\n- კატა მყავს. — I have a cat. ([Tatoeba 2659079](https://tatoeba.org/en/sentences/show/2659079), by ntsereteli)\n- სკამზე კატაა. — There is a cat on the chair. ([Tatoeba 11248426](https://tatoeba.org/en/sentences/show/11248426), by janTuki)\n- მე კატა ვარ. — I am a cat. ([Tatoeba 8592748](https://tatoeba.org/en/sentences/show/8592748), by unknown author)\n- არ ვარ ძაღლი. — I am not a dog. ([Tatoeba 12422791](https://tatoeba.org/en/sentences/show/12422791), by Iye_Tete)\n\n## Wild animals\n- მგელი ღმუის. — The wolf howls. ([Tatoeba 6681602](https://tatoeba.org/en/sentences/show/6681602), by unknown author)\n- ლომი ღრიალებს. — The lion roars. ([Tatoeba 3163430](https://tatoeba.org/en/sentences/show/3163430), by teto)\n- შენ მოგწონს თევზი? — Do you like fish? ([Tatoeba 8470588](https://tatoeba.org/en/sentences/show/8470588), by Natalie_71)\n\n## The sky\n- მზე იყო. — There was sun. ([Tatoeba 3662963](https://tatoeba.org/en/sentences/show/3662963), by unknown author)\n\n## Mountains and rivers\n- ზღვაში კუნძულებია. — There are islands in the sea. ([Tatoeba 3670203](https://tatoeba.org/en/sentences/show/3670203), by Balamax)\n\n## Colours\n- ზღვა ლურჯია. — The sea is blue. ([Tatoeba 2311257](https://tatoeba.org/en/sentences/show/2311257), by kartuli)\n- ხე მწვანეა. — The tree is green. ([Tatoeba 2413002](https://tatoeba.org/en/sentences/show/2413002), by fjrjdk)\n- ძაღლი შავია. — The dog is black. ([Tatoeba 8463796](https://tatoeba.org/en/sentences/show/8463796), by Natalie_71)\n- ყველი ყვითელია. — The cheese is yellow. ([Tatoeba 2789151](https://tatoeba.org/en/sentences/show/2789151), by teto)\n\n## From one to six\n- სამი ძაღლი მყავს. — I have three dogs. ([Tatoeba 13685499](https://tatoeba.org/en/sentences/show/13685499), by ninefi)\n- აირჩიე ერთი. — Choose one. ([Tatoeba 8470774](https://tatoeba.org/en/sentences/show/8470774), by Natalie_71)\n- ორი პური ვიყიდე. — I bought two loaves of bread. ([Tatoeba 10463020](https://tatoeba.org/en/sentences/show/10463020), by koala)\n\n## The body\n- გული მაქვს. — I have a heart. ([Tatoeba 2659080](https://tatoeba.org/en/sentences/show/2659080), by teto)\n- მარცხენა ფეხი მტკივა. — My left foot hurts. ([Tatoeba 10253626](https://tatoeba.org/en/sentences/show/10253626), by unknown author)\n\n## Big and small\n- სახლი პატარაა. — The house is small. ([Tatoeba 2413028](https://tatoeba.org/en/sentences/show/2413028), by fjrjdk)\n- კარგად ხარ? — Are you well? ([Tatoeba 6365631](https://tatoeba.org/en/sentences/show/6365631), by Otto_Zadschaja)\n- დედაჩემი კარგადაა. — My mother is well. ([Tatoeba 10007173](https://tatoeba.org/en/sentences/show/10007173), by Natalie_71)\n\n## Beautiful and cold\n- ლამაზი ხარ. — You are beautiful. ([Tatoeba 2504507](https://tatoeba.org/en/sentences/show/2504507), by Jens_Odo)\n- სახლი ცივია. — The house is cold. ([Tatoeba 8465969](https://tatoeba.org/en/sentences/show/8465969), by lovermann)\n- გოგო ლამაზია. — The girl is beautiful. ([Tatoeba 2504049](https://tatoeba.org/en/sentences/show/2504049), by Jens_Odo)\n\n## Coming and going\n- წასვლა მინდა. — I want to go. ([Tatoeba 3335165](https://tatoeba.org/en/sentences/show/3335165), by biber)\n- ჭამა მინდა. — I want to eat. ([Tatoeba 3239194](https://tatoeba.org/en/sentences/show/3239194), by biber)\n- ძილი მინდა. — I want to sleep. ([Tatoeba 13939796](https://tatoeba.org/en/sentences/show/13939796), by teto)\n- ჭამე ნელა. — Eat slowly. ([Tatoeba 8470717](https://tatoeba.org/en/sentences/show/8470717), by Natalie_71)\n\n## Speaking and writing\n- მინდა ლაპარაკი. — I want to speak. ([Tatoeba 9086127](https://tatoeba.org/en/sentences/show/9086127), by unknown author)\n- ინგლისურად ლაპარაკობ? — Do you speak English? ([Tatoeba 3634167](https://tatoeba.org/en/sentences/show/3634167), by teto)\n- აქ მუშაობ? — Do you work here? ([Tatoeba 2922529](https://tatoeba.org/en/sentences/show/2922529), by teto)\n\n## Today and tomorrow\n- ღამე მშვიდობის, დედა. — Good night, mum. ([Tatoeba 8470778](https://tatoeba.org/en/sentences/show/8470778), by Natalie_71)\n- ახლა წვიმს? — Is it raining now? ([Tatoeba 8477655](https://tatoeba.org/en/sentences/show/8477655), by Natalie_71)\n- ეს იყო გუშინ. — This was yesterday. ([Tatoeba 10361994](https://tatoeba.org/en/sentences/show/10361994), by Natalie_71)\n- ხვალ თავისუფალი ვარ. — Tomorrow I am free. ([Tatoeba 13353838](https://tatoeba.org/en/sentences/show/13353838), by unknown author)\n\n## The week\n- დღეს პარასკევია. — Today is Friday. ([Tatoeba 11652066](https://tatoeba.org/en/sentences/show/11652066), by enebi)\n- ხვალ ორშაბათია. — Tomorrow is Monday. ([Tatoeba 13745974](https://tatoeba.org/en/sentences/show/13745974), by ninefi)\n\n## The seasons\n- ორი საათია. — It is two o'clock. ([Tatoeba 2750837](https://tatoeba.org/en/sentences/show/2750837), by teto)\n- სამი საათია. — It is three o'clock. ([Tatoeba 2750843](https://tatoeba.org/en/sentences/show/2750843), by teto)\n- რომელი საათია? — What time is it? ([Tatoeba 12163735](https://tatoeba.org/en/sentences/show/12163735), by Iye_Tete)\n- ქარი ქრის. — The wind blows. ([Tatoeba 13051256](https://tatoeba.org/en/sentences/show/13051256), by ntsereteli)\n\n## The city\n- მე წავალ ქალაქში. — I will go to the city. ([Tatoeba 11031763](https://tatoeba.org/en/sentences/show/11031763), by janTuki)\n- ყოველთვის სკოლაშია. — She is always at school. ([Tatoeba 4830995](https://tatoeba.org/en/sentences/show/4830995), by Tbilisshi)\n\n## Questions\n- რატომ ახლა? — Why now? ([Tatoeba 8464118](https://tatoeba.org/en/sentences/show/8464118), by lovermann)\n- სადაა ის? — Where is he? ([Tatoeba 8463863](https://tatoeba.org/en/sentences/show/8463863), by lovermann)\n- როგორია შენი ოჯახი? — How is your family? ([Tatoeba 12974549](https://tatoeba.org/en/sentences/show/12974549), by abiniz)\n- ვინ მართავს? — Who is driving? ([Tatoeba 11134128](https://tatoeba.org/en/sentences/show/11134128), by janTuki)\n\n## Books\n- წიგნი მაქვს. — I have a book. ([Tatoeba 2504494](https://tatoeba.org/en/sentences/show/2504494), by Jens_Odo)\n- ის მასწავლებელია. — He is a teacher. ([Tatoeba 3099458](https://tatoeba.org/en/sentences/show/3099458), by teto)\n- წიგნს წერს. — He is writing a book. ([Tatoeba 13166799](https://tatoeba.org/en/sentences/show/13166799), by frpzzd)\n- წერილი დაგიწერე. — I wrote you a letter. ([Tatoeba 6681588](https://tatoeba.org/en/sentences/show/6681588), by unknown author)\n\n## The country\n- სოფელში ძროხაა. — There is a cow in the village. ([Tatoeba 2789152](https://tatoeba.org/en/sentences/show/2789152), by teto)\n- ქართული იცი? — Do you know Georgian? ([Tatoeba 7750162](https://tatoeba.org/en/sentences/show/7750162), by SadeceTurkce)\n- თბილისი საქართველოს დედაქალაქია. — Tbilisi is the capital of Georgia. ([Tatoeba 11655061](https://tatoeba.org/en/sentences/show/11655061), by enebi)\n\n## Life\n- სიყვარული არის რიტმი. — Love is rhythm. ([Tatoeba 13051352](https://tatoeba.org/en/sentences/show/13051352), by ntsereteli)\n\n## Travelling\n- დიდი მანქანა მყავს. — I have a big car. ([Tatoeba 13858101](https://tatoeba.org/en/sentences/show/13858101), by ninefi)\n- მატარებელი მოდის. — The train is coming. ([Tatoeba 12140797](https://tatoeba.org/en/sentences/show/12140797), by enebi)\n- დრო ფულია. — Time is money. ([Tatoeba 8090995](https://tatoeba.org/en/sentences/show/8090995), by lovermann)\n- არ გვაქვს ფული. — We have no money. ([Tatoeba 10648391](https://tatoeba.org/en/sentences/show/10648391), by malafaya)\n\n## The Georgian table\n- მუსიკა ჩემი ცხოვრებაა. — Music is my life. ([Tatoeba 12389936](https://tatoeba.org/en/sentences/show/12389936), by Iye_Tete)\n- ცეკვა გიყვარს? — Do you like dancing? ([Tatoeba 13939757](https://tatoeba.org/en/sentences/show/13939757), by teto)\n- შენზე სიმღერა დავწერე. — I wrote a song about you. ([Tatoeba 11962477](https://tatoeba.org/en/sentences/show/11962477), by enebi)\n"}

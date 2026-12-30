@@ -1,0 +1,549 @@
+{"niveles":[
+["A0","Al pie del Cáucaso","Saludar, la familia, la mesa, la casa, los animales y la naturaleza.",[0,1,2,3,4,5,6,7,8,9,10,11]],
+["A1","Viñas y torres","Colores, números, el cuerpo, describir, los verbos y el tiempo.",[12,13,14,15,16,17,18,19,20,21,22]],
+["A2","La supra","La ciudad, preguntar, leer, el país, viajar y el banquete.",[23,24,25,26,27,28,29]]],
+"lecciones":[
+{"n":"Hola",
+"w":[
+["გამარჯობა","gamarjoba","hola","g a m a r dy o b a","","gamárdyoba"],
+["დილა მშვიდობისა","dila mshvidobisa","buenos días","","","díla mshvidóbisa"],
+["მადლობა","madloba","gracias","m a d l o b a","","mádloba"],
+["კი","k'i","sí","k i","","ki"],
+["არა","ara","no","a r a","","ára"],
+["ნახვამდის","nakhvamdis","adiós","n a j v a m d i s","","nájvamdis"]],
+"f":[
+["ყველაფრისთვის","q'velapristvis","por todo","q v e l a pʰ r i s tʰ v i s","","qvelápʰristʰvis"],
+["ხანდახან","khandakhan","a veces","j a n d a j a n","","jándajan"]],
+"p":[
+["არა, მადლობა.","ara, madloba.","No, gracias.",[],"ára, mádloba."],
+["მადლობა ყველაფრისთვის.","madloba q'velapristvis.","Gracias por todo.",[],"mádloba qvelápʰristʰvis."],
+["კი, ხანდახან.","k'i, khandakhan.","Sí, a veces.",[],"ki, jándajan."]],
+"g":["Victoria","გამარჯობა, hola, viene de «victoria», y se contesta გაგიმარჯოს, «que venzas». დილა მშვიდობისა es «mañana de paz». El georgiano no tiene mayúsculas.",[0,1,2]]},
+
+{"n":"Yo y tú",
+"w":[
+["მე","me","yo","m e","","me"],
+["შენ","shen","tú","sh e n","","shen"],
+["ის","is","él/ella","i s","","is"],
+["ჩვენ","chven","nosotros","chʰ v e n","","chʰven"],
+["თქვენ","tkven","vosotros/usted","tʰ kʰ v e n","","tʰkʰven"],
+["ისინი","isini","ellos","i s i n i","","ísini"]],
+"f":[
+["გინდა","ginda","quieres","g i n d a","","guínda"],
+["ვიცი","vitsi","sé/lo sé","v i tsʰ i","","vítsʰi"],
+["ვმღერი","vmgheri","canto","v m gh e r i","","vmghéri"],
+["ისევ","isev","otra vez","i s e v","","ísev"]],
+"p":[
+["შენ გინდა.","shen ginda.","Tú quieres.",[],"shen guínda."],
+["კი, მე ვიცი.","k'i, me vitsi.","Sí, yo lo sé.",[],"ki, me vítsʰi."],
+["მე ვმღერი.","me vmgheri.","Yo canto.",[],"me vmghéri."],
+["ისევ შენ?","isev shen?","¿Otra vez tú?",[],"ísev shen?"]],
+"g":["Él, ella, eso","ის vale para los tres: el georgiano no tiene género, ni artículos. თქვენ es «vosotros» y también «usted».",[0,1,2,3]]},
+
+{"n":"Personas",
+"w":[
+["ადამიანი","adamiani","persona","a d a m i a n i","","adamíani"],
+["კაცი","k'atsi","hombre","k a tsʰ i","","kátsʰi"],
+["ქალი","kali","mujer","kʰ a l i","","kʰáli"],
+["ბავშვი","bavshvi","niño","b a v sh v i","","bávshvi"],
+["მეგობარი","megobari","amigo","m e g o b a r i","","megóbari"],
+["სახელი","sakheli","nombre","s a j e l i","","sájeli"]],
+"f":[
+["მეგობარო","megobaro","amigo (al llamarlo)/amigo","m e g o b a r o","","megóbaro"],
+["წავიყვანე","ts'aviq'vane","me llevé","ts a v i q v a n e","","tsavíqvane"],
+["ჩემი","chemi","mi","chʰ e m i","","chʰémi"],
+["სახელია","sakhelia","es el nombre/es","s a j e l i a","","sajélia"],
+["ჯეიმსი","jeimsi","James","dy e i m s i","","dyéimsi"]],
+"p":[
+["გამარჯობა, მეგობარო!","gamarjoba, megobaro!","¡Hola, amigo!",[],"gamárdyoba, megóbaro!"],
+["ბავშვი წავიყვანე.","bavshvi ts'aviq'vane.","Me llevé al niño.",[],"bávshvi tsavíqvane."],
+["ჩემი სახელია ჯეიმსი.","chemi sakhelia jeimsi.","Mi nombre es James.",[],"chʰémi sajélia dyéimsi."]],
+"g":["Todo acaba en -ი","Casi todos los nombres que en otras lenguas acaban en consonante llevan aquí una -ი al final, hasta los extranjeros: James es ჯეიმსი. Para llamar a alguien, la -ი cambia a -ო.",[0,1,2]]},
+
+{"n":"La familia",
+"w":[
+["დედა","deda","madre/mamá","d e d a","","déda"],
+["მამა","mama","padre/papá","m a m a","","máma"],
+["ძმა","dzma","hermano","dz m a","","dzma"],
+["და","da","hermana/y","d a","","da"],
+["ვაჟი","vazhi","hijo","v a zh i","","vázhi"],
+["ქალიშვილი","kalishvili","hija","kʰ a l i sh v i l i","","kʰalíshvili"]],
+"f":[
+["გიყვარს","giq'vars","amas/te gusta","g i q v a r s","","guíqvars"],
+["გავს","gavs","se parece","g a v s","","gavs"],
+["მამას","mamas","al padre","m a m a s","","mámas"],
+["დაიღალა","daighala","se cansó","d a i gh a l a","","daíghala"],
+["ინჟინერია","inzhineria","es ingeniera","i n zh i n e r i a","","inzhinéria"]],
+"p":[
+["და შენ?","da shen?","¿Y tú?",[],"da shen?"],
+["გიყვარს დედა?","giq'vars deda?","¿Amas a mamá?",[],"guíqvars déda?"],
+["ის გავს მამას.","is gavs mamas.","Él se parece al padre.",[],"is gavs mámas."],
+["დედა დაიღალა.","deda daighala.","La madre se cansó.",[],"déda daíghala."],
+["ჩემი და ინჟინერია.","chemi da inzhineria.","Mi hermana es ingeniera.",[],"chʰémi da inzhinéria."]],
+"g":["Mamá es papá","Cuidado: მამა suena «mama» y es el padre; la madre es დედა, «deda». Y და es a la vez «hermana» y la palabra «y».",[0,1,2,3,4]]},
+
+{"n":"En casa de los abuelos",
+"w":[
+["ბაბუა","babua","abuelo","b a b u a","","bábua"],
+["ბებია","bebia","abuela","b e b i a","","bébia"],
+["ოჯახი","ojakhi","familia","o dy a j i","","ódyaji"],
+["ქმარი","kmari","marido","kʰ m a r i","","kʰmári"],
+["მეზობელი","mezobeli","vecino","m e z o b e l i","","mezóbeli"],
+["სტუმარი","st'umari","invitado","s t u m a r i","","stúmari"]],
+"f":[
+["ექიმია","ekimia","es médico","e kʰ i m i a","","ekʰímia"]],
+"p":[
+["ჩემი მეზობელი ექიმია.","chemi mezobeli ekimia.","Mi vecino es médico.",[],"chʰémi mezóbeli ekʰímia."]],
+"g":["Es, en una letra","Una -ა pegada al final quiere decir «es»: ექიმი, médico; ექიმია, es médico. La verás en muchas frases del curso.",[0]]},
+
+{"n":"Pan y queso",
+"w":[
+["პური","p'uri","pan","p u r i","","púri"],
+["წყალი","ts'q'ali","agua","ts q a l i","","tsqáli"],
+["რძე","rdze","leche","r dz e","","rdze"],
+["ყველი","q'veli","queso","q v e l i","","qvéli"],
+["ხორცი","khortsi","carne","j o r tsʰ i","","jórtsʰi"],
+["მარილი","marili","sal","m a r i l i","","márili"]],
+"f":[
+["მაქვს","makvs","tengo","m a kʰ v s","","makʰvs"],
+["გაქვს","gakvs","tienes","g a kʰ v s","","gakʰvs"],
+["პურს","p'urs","pan (al comerlo)/pan","p u r s","","purs"],
+["ვჭამ","vch'am","como","v ch a m","","vcham"],
+["ყველს","q'vels","queso (al comerlo)/queso","q v e l s","","qvels"]],
+"p":[
+["პური მაქვს.","p'uri makvs.","Tengo pan.",[],"púri makʰvs."],
+["წყალი გაქვს.","ts'q'ali gakvs.","Tienes agua.",[],"tsqáli gakʰvs."],
+["პურს ვჭამ.","p'urs vch'am.","Como pan.",[],"purs vcham."],
+["ყველს ვჭამ.","q'vels vch'am.","Como queso.",[],"qvels vcham."]],
+"g":["La palabra cambia","Lo que se come lleva una -ს: პური es «pan», y «como pan» es პურს ვჭამ. En cambio, con «tengo» se queda como está.",[0,1,2,3]]},
+
+{"n":"Vino y uvas",
+"w":[
+["ჩაი","chai","té","chʰ a i","","chʰái"],
+["ყავა","q'ava","café","q a v a","","qáva"],
+["ღვინო","ghvino","vino","gh v i n o","","ghvíno"],
+["ვაშლი","vashli","manzana","v a sh l i","","váshli"],
+["ყურძენი","q'urdzeni","uva","q u r dz e n i","","qúrdzeni"],
+["ბროწეული","brots'euli","granada","b r o ts e u l i","","brotséuli"]],
+"f":[
+["მინდა","minda","quiero","m i n d a","","mínda"],
+["გთხოვთ","gtkhovt","por favor","g tʰ j o v tʰ","","gtʰjovtʰ"],
+["მომიტანა","momit'ana","me trajo","m o m i t a n a","","momítana"]],
+"p":[
+["ვაშლი მინდა.","vashli minda.","Quiero una manzana.",[],"váshli mínda."],
+["ჩაი, გთხოვთ.","chai, gtkhovt.","Té, por favor.",[],"chʰái, gtʰjovtʰ."],
+["ყავა მომიტანა.","q'ava momit'ana.","Me trajo café.",[],"qáva momítana."],
+["ყურძენი გაქვს.","q'urdzeni gakvs.","Tienes uvas.",[],"qúrdzeni gakʰvs."]],
+"g":["Ocho mil años de vino","En Georgia se han encontrado las vasijas de vino más antiguas que se conocen, de unos 6000 años antes de Cristo. Todavía se hace en ქვევრი, tinajas de barro enterradas en el suelo.",[0,1,2,3]]},
+
+{"n":"La casa",
+"w":[
+["სახლი","sakhli","casa","s a j l i","","sájli"],
+["კარი","k'ari","puerta","k a r i","","kári"],
+["ფანჯარა","panjara","ventana","pʰ a n dy a r a","","pʰándyara"],
+["მაგიდა","magida","mesa","m a g i d a","","máguida"],
+["სკამი","sk'ami","silla","s k a m i","","skámi"],
+["საწოლი","sats'oli","cama","s a ts o l i","","sátsoli"]],
+"f":[
+["ეს","es","esto/este","e s","","es"],
+["მაგიდაა","magidaa","es una mesa","m a g i d a a","","maguídaa"],
+["სკამია","sk'amia","es una silla","s k a m i a","","skámia"],
+["სახლშია","sakhlshia","está en casa","s a j l sh i a","","sájlshia"]],
+"p":[
+["სახლი მაქვს.","sakhli makvs.","Tengo una casa.",[],"sájli makʰvs."],
+["ეს მაგიდაა.","es magidaa.","Esto es una mesa.",[],"es maguídaa."],
+["ეს სკამია.","es sk'amia.","Esto es una silla.",[],"es skámia."],
+["მამა სახლშია.","mama sakhlshia.","Papá está en casa.",[],"máma sájlshia."]],
+"g":["En casa","-ში es «en», y se pega detrás, en lugar de la -ი: სახლი, casa; სახლში, en casa. Si encima añades -ა, «está»: სახლშია.",[0,1,2,3]]},
+
+{"n":"Animales de casa",
+"w":[
+["ძაღლი","dzaghli","perro","dz a gh l i","","dzághli"],
+["კატა","k'at'a","gato","k a t a","","káta"],
+["ცხენი","tskheni","caballo","tsʰ j e n i","","tsʰjéni"],
+["ძროხა","dzrokha","vaca","dz r o j a","","dzrója"],
+["ცხვარი","tskhvari","oveja","tsʰ j v a r i","","tsʰjvári"],
+["ჩიტი","chit'i","pájaro","chʰ i t i","","chʰíti"]],
+"f":[
+["მყავს","mq'avs","tengo (un ser vivo)/tengo","m q a v s","","mqavs"],
+["სკამზე","sk'amze","en la silla/sobre la silla","s k a m z e","","skámze"],
+["კატაა","k'at'aa","hay un gato/es un gato","k a t a a","","kátaa"],
+["ვარ","var","soy/estoy","v a r","","var"],
+["არ","ar","no (con verbo)/no","a r","","ar"]],
+"p":[
+["კატა მყავს.","k'at'a mq'avs.","Tengo un gato.",[],"káta mqavs."],
+["სკამზე კატაა.","sk'amze k'at'aa.","En la silla hay un gato.",[],"skámze kátaa."],
+["მე კატა ვარ.","me k'at'a var.","Yo soy un gato.",[],"me káta var."],
+["არ ვარ ძაღლი.","ar var dzaghli.","No soy un perro.",[],"ar var dzághli."]],
+"g":["Dos maneras de tener","Las cosas se tienen con მაქვს, y las personas y los animales, con მყავს. Los coches van con los animales. Y -ზე, detrás de la palabra, es «sobre».",[0,1,2,3]]},
+
+{"n":"Animales salvajes",
+"w":[
+["თევზი","tevzi","pez/pescado","tʰ e v z i","","tʰévzi"],
+["მგელი","mgeli","lobo","m g e l i","","mguéli"],
+["ლომი","lomi","león","l o m i","","lómi"],
+["დათვი","datvi","oso","d a tʰ v i","","dátʰvi"],
+["არწივი","arts'ivi","águila","a r ts i v i","","ártsivi"],
+["აქლემი","aklemi","camello","a kʰ l e m i","","ákʰlemi"]],
+"f":[
+["ღმუის","ghmuis","aúlla","gh m u i s","","ghmúis"],
+["ღრიალებს","ghrialebs","ruge","gh r i a l e b s","","ghríalebs"],
+["მოგწონს","mogts'ons","te gusta","m o g ts o n s","","mógtsons"]],
+"p":[
+["მგელი ღმუის.","mgeli ghmuis.","El lobo aúlla.",[],"mguéli ghmúis."],
+["ლომი ღრიალებს.","lomi ghrialebs.","El león ruge.",[],"lómi ghríalebs."],
+["შენ მოგწონს თევზი?","shen mogts'ons tevzi?","¿Te gusta el pescado?",[],"shen mógtsons tʰévzi?"]],
+"g":["El rey con cabeza de lobo","Al rey Vajtang Gorgasali, del siglo V, lo llamaban «cabeza de lobo». Cuenta la leyenda que fundó Tiflis donde su halcón cayó en una fuente caliente.",[0,1,2]]},
+
+{"n":"El cielo",
+"w":[
+["მზე","mze","sol","m z e","","mze"],
+["მთვარე","mtvare","luna","m tʰ v a r e","","mtʰváre"],
+["ვარსკვლავი","varsk'vlavi","estrella","v a r s k v l a v i","","várskvlavi"],
+["ცა","tsa","cielo","tsʰ a","","tsʰa"],
+["წვიმა","ts'vima","lluvia","ts v i m a","","tsvíma"],
+["თოვლი","tovli","nieve","tʰ o v l i","","tʰóvli"]],
+"f":[
+["იყო","iq'o","había/era/fue","i q o","","íqo"]],
+"p":[
+["მზე იყო.","mze iq'o.","Había sol.",[],"mze íqo."]],
+"g":["Consonantes a puñados","ვარსკვლავი, estrella, lleva cuatro seguidas en medio: rskvl. Dilas sin meter vocales. Hay palabras aún peores, como გვფრცქვნი, «nos pelas».",[0]]},
+
+{"n":"Montañas y ríos",
+"w":[
+["მთა","mta","montaña","m tʰ a","","mtʰa"],
+["მდინარე","mdinare","río","m d i n a r e","","mdínare"],
+["ზღვა","zghva","mar","z gh v a","","zghva"],
+["ხე","khe","árbol","j e","","je"],
+["ყვავილი","q'vavili","flor","q v a v i l i","","qvávili"],
+["ქვა","kva","piedra","kʰ v a","","kʰva"]],
+"f":[
+["ზღვაში","zghvashi","en el mar","z gh v a sh i","","zghváshi"],
+["კუნძულებია","k'undzulebia","hay islas","k u n dz u l e b i a","","kundzulébia"]],
+"p":[
+["ზღვაში კუნძულებია.","zghvashi k'undzulebia.","En el mar hay islas.",[],"zghváshi kundzulébia."]],
+"g":["Entre el mar y las cumbres","Georgia va del mar Negro al Cáucaso. En Svaneti, a los pies de picos de casi 5.200 metros, cada familia tenía su torre de piedra para defenderse. El plural se hace con -ები.",[0]]},
+
+{"n":"Colores",
+"w":[
+["წითელი","ts'iteli","rojo","ts i tʰ e l i","","tsítʰeli"],
+["თეთრი","tetri","blanco","tʰ e tʰ r i","","tʰétʰri"],
+["შავი","shavi","negro","sh a v i","","shávi"],
+["მწვანე","mts'vane","verde","m ts v a n e","","mtsváne"],
+["ლურჯი","lurji","azul","l u r dy i","","lúrdyi"],
+["ყვითელი","q'viteli","amarillo","q v i tʰ e l i","","qvítʰeli"]],
+"f":[
+["ლურჯია","lurjia","es azul","l u r dy i a","","lúrdyia"],
+["მწვანეა","mts'vanea","es verde","m ts v a n e a","","mtsvánea"],
+["შავია","shavia","es negro","sh a v i a","","shávia"],
+["ყვითელია","q'vitelia","es amarillo","q v i tʰ e l i a","","qvitʰélia"]],
+"p":[
+["ზღვა ლურჯია.","zghva lurjia.","El mar es azul.",[],"zghva lúrdyia."],
+["ხე მწვანეა.","khe mts'vanea.","El árbol es verde.",[],"je mtsvánea."],
+["ძაღლი შავია.","dzaghli shavia.","El perro es negro.",[],"dzághli shávia."],
+["ყველი ყვითელია.","q'veli q'vitelia.","El queso es amarillo.",[],"qvéli qvitʰélia."]],
+"g":["Cinco cruces","La bandera es blanca y roja, con una cruz grande y cuatro pequeñas. Se usaba en la Edad Media, y es la oficial desde 2004.",[0,1,2,3]]},
+
+{"n":"Del uno al seis",
+"w":[
+["ერთი","erti","uno","e r tʰ i","","értʰi"],
+["ორი","ori","dos","o r i","","óri"],
+["სამი","sami","tres","s a m i","","sámi"],
+["ოთხი","otkhi","cuatro","o tʰ j i","","ótʰji"],
+["ხუთი","khuti","cinco","j u tʰ i","","jútʰi"],
+["ექვსი","ekvsi","seis","e kʰ v s i","","ékʰvsi"]],
+"f":[
+["აირჩიე","airchie","elige","a i r chʰ i e","","aírchʰie"],
+["ვიყიდე","viq'ide","compré","v i q i d e","","víqide"]],
+"p":[
+["სამი ძაღლი მყავს.","sami dzaghli mq'avs.","Tengo tres perros.",[],"sámi dzághli mqavs."],
+["აირჩიე ერთი.","airchie erti.","Elige uno.",[],"aírchʰie értʰi."],
+["ორი პური ვიყიდე.","ori p'uri viq'ide.","Compré dos panes.",[],"óri púri víqide."]],
+"g":["Tres perro","Detrás de un número, el nombre se queda en singular: სამი ძაღლი es «tres perro». El número ya dice que son varios.",[0,1,2]]},
+
+{"n":"Del siete al mil",
+"w":[
+["შვიდი","shvidi","siete","sh v i d i","","shvídi"],
+["რვა","rva","ocho","r v a","","rva"],
+["ცხრა","tskhra","nueve","tsʰ j r a","","tsʰjra"],
+["ათი","ati","diez","a tʰ i","","átʰi"],
+["ასი","asi","cien","a s i","","ási"],
+["ათასი","atasi","mil","a tʰ a s i","","átʰasi"]],
+"g":["Contar de veinte en veinte","Veinte es ოცი. Treinta es «veinte y diez»; cuarenta, «dos veintes», ორმოცი; sesenta, «tres veintes», სამოცი. En vasco y en francés queda algo parecido.",[]]},
+
+{"n":"El cuerpo",
+"w":[
+["თავი","tavi","cabeza","tʰ a v i","","tʰávi"],
+["თვალი","tvali","ojo","tʰ v a l i","","tʰváli"],
+["ხელი","kheli","mano","j e l i","","jéli"],
+["ფეხი","pekhi","pie/pierna","pʰ e j i","","pʰéji"],
+["გული","guli","corazón","g u l i","","gúli"],
+["პირი","p'iri","boca","p i r i","","píri"]],
+"f":[
+["მარცხენა","martskhena","izquierdo","m a r tsʰ j e n a","","mártsʰjena"],
+["მტკივა","mt'k'iva","me duele","m t k i v a","","mtkíva"]],
+"p":[
+["გული მაქვს.","guli makvs.","Tengo corazón.",[],"gúli makʰvs."],
+["მარცხენა ფეხი მტკივა.","martskhena pekhi mt'k'iva.","Me duele el pie izquierdo.",[],"mártsʰjena pʰéji mtkíva."]],
+"g":["Boca, cara y persona","პირი es la boca, y también la cara y «persona» en los papeles. გული, el corazón, sale en muchas palabras de sentimientos.",[0,1]]},
+
+{"n":"Grande y pequeño",
+"w":[
+["დიდი","didi","grande","d i d i","","dídi"],
+["პატარა","p'at'ara","pequeño","p a t a r a","","pátara"],
+["კარგი","k'argi","bueno","k a r g i","","kárgui"],
+["ცუდი","tsudi","malo","tsʰ u d i","","tsʰúdi"],
+["ახალი","akhali","nuevo","a j a l i","","ájali"],
+["ძველი","dzveli","viejo","dz v e l i","","dzvéli"]],
+"f":[
+["პატარაა","p'at'araa","es pequeña","p a t a r a a","","patáraa"],
+["კარგად","k'argad","bien","k a r g a d","","kárgad"],
+["ხარ","khar","estás/eres","j a r","","jar"],
+["დედაჩემი","dedachemi","mi madre","d e d a chʰ e m i","","dedáchʰemi"],
+["კარგადაა","k'argadaa","está bien","k a r g a d a a","","kargádaa"]],
+"p":[
+["სახლი პატარაა.","sakhli p'at'araa.","La casa es pequeña.",[],"sájli patáraa."],
+["კარგად ხარ?","k'argad khar?","¿Estás bien?",[],"kárgad jar?"],
+["დედაჩემი კარგადაა.","dedachemi k'argadaa.","Mi madre está bien.",[],"dedáchʰemi kargádaa."]],
+"g":["De bueno a bien","-ად convierte el adjetivo en adverbio, como nuestro -mente: კარგი, bueno; კარგად, bien. Con la familia, «mi» se puede pegar detrás: დედაჩემი.",[0,1,2]]},
+
+{"n":"Bonito y frío",
+"w":[
+["ლამაზი","lamazi","bonito","l a m a z i","","lámazi"],
+["ცხელი","tskheli","caliente","tsʰ j e l i","","tsʰjéli"],
+["ცივი","tsivi","frío","tsʰ i v i","","tsʰívi"],
+["გრძელი","grdzeli","largo","g r dz e l i","","grdzéli"],
+["ადვილი","advili","fácil","a d v i l i","","ádvili"],
+["რთული","rtuli","difícil","r tʰ u l i","","rtʰúli"]],
+"f":[
+["ცივია","tsivia","está fría","tsʰ i v i a","","tsʰívia"],
+["გოგო","gogo","chica","g o g o","","gógo"],
+["ლამაზია","lamazia","es bonita","l a m a z i a","","lamázia"]],
+"p":[
+["ლამაზი ხარ.","lamazi khar.","Eres bonita.",[],"lámazi jar."],
+["სახლი ცივია.","sakhli tsivia.","La casa está fría.",[],"sájli tsʰívia."],
+["გოგო ლამაზია.","gogo lamazia.","La chica es bonita.",[],"gógo lamázia."]],
+"g":["La pregunta no se nota","Una pregunta de sí o no lleva las mismas palabras que la respuesta: solo cambia la voz y el signo del final.",[0,1,2]]},
+
+{"n":"Ir y venir",
+"w":[
+["წასვლა","ts'asvla","ir/ida","ts a s v l a","","tsásvla"],
+["მოსვლა","mosvla","venir/venida","m o s v l a","","mósvla"],
+["ჭამა","ch'ama","comer/comida","ch a m a","","cháma"],
+["დალევა","daleva","beber","d a l e v a","","dáleva"],
+["ძილი","dzili","dormir/sueño","dz i l i","","dzíli"],
+["ნახვა","nakhva","ver","n a j v a","","nájva"]],
+"f":[
+["ჭამე","ch'ame","come","ch a m e","","cháme"],
+["ნელა","nela","despacio","n e l a","","néla"]],
+"p":[
+["წასვლა მინდა.","ts'asvla minda.","Quiero ir.",[],"tsásvla mínda."],
+["ჭამა მინდა.","ch'ama minda.","Quiero comer.",[],"cháma mínda."],
+["ძილი მინდა.","dzili minda.","Quiero dormir.",[],"dzíli mínda."],
+["ჭამე ნელა.","ch'ame nela.","Come despacio.",[],"cháme néla."]],
+"g":["No hay infinitivo","El georgiano usa un nombre: წასვლა es «la ida», y ძილი, «el sueño». Por eso «quiero dormir» es, palabra por palabra, «el sueño quiero». «Adiós», ნახვამდის, es «hasta la vista».",[0,1,2,3]]},
+
+{"n":"Hablar y escribir",
+"w":[
+["ლაპარაკი","lap'arak'i","hablar/habla","l a p a r a k i","","lapáraki"],
+["კითხვა","k'itkhva","leer/lectura","k i tʰ j v a","","kítʰjva"],
+["წერა","ts'era","escribir/escritura","ts e r a","","tséra"],
+["ცოდნა","tsodna","saber","tsʰ o d n a","","tsʰódna"],
+["სურვილი","survili","deseo","s u r v i l i","","súrvili"],
+["მუშაობა","mushaoba","trabajar/trabajo","m u sh a o b a","","musháoba"]],
+"f":[
+["ინგლისურად","inglisurad","en inglés/inglés","i n g l i s u r a d","","inglísurad"],
+["ლაპარაკობ","lap'arak'ob","hablas","l a p a r a k o b","","lapárakob"],
+["აქ","ak","aquí","a kʰ","","akʰ"],
+["მუშაობ","mushaob","trabajas","m u sh a o b","","múshaob"]],
+"p":[
+["მინდა ლაპარაკი.","minda lap'arak'i.","Quiero hablar.",[],"mínda lapáraki."],
+["ინგლისურად ლაპარაკობ?","inglisurad lap'arak'ob?","¿Hablas inglés?",[],"inglísurad lapárakob?"],
+["აქ მუშაობ?","ak mushaob?","¿Trabajas aquí?",[],"akʰ múshaob?"]],
+"g":["Tú o usted","Con una -თ al final del verbo hablas de usted, o a varios: ლაპარაკობ, hablas; ლაპარაკობთ, habla usted o habláis.",[0,1,2]]},
+
+{"n":"Hoy y mañana",
+"w":[
+["დღეს","dghes","hoy","d gh e s","","dghes"],
+["ხვალ","khval","mañana","j v a l","","jval"],
+["გუშინ","gushin","ayer","g u sh i n","","gúshin"],
+["ახლა","akhla","ahora","a j l a","","ájla"],
+["დღე","dghe","día","d gh e","","dghe"],
+["ღამე","ghame","noche","gh a m e","","gháme"]],
+"f":[
+["ღამე მშვიდობის","ghame mshvidobis","buenas noches","","","gháme mshvídobis"],
+["წვიმს","ts'vims","llueve","ts v i m s","","tsvims"],
+["თავისუფალი","tavisupali","libre","tʰ a v i s u pʰ a l i","","tʰavisúpʰali"]],
+"p":[
+["ღამე მშვიდობის, დედა.","ghame mshvidobis, deda.","Buenas noches, mamá.",[],"gháme mshvídobis, déda."],
+["ახლა წვიმს?","akhla ts'vims?","¿Ahora llueve?",[],"ájla tsvims?"],
+["ეს იყო გუშინ.","es iq'o gushin.","Esto fue ayer.",[],"es íqo gúshin."],
+["ხვალ თავისუფალი ვარ.","khval tavisupali var.","Mañana estoy libre.",[],"jval tʰavisúpʰali var."]],
+"g":["Noche de paz","ღამე მშვიდობის es «noche de paz», la pareja de los buenos días. Las palabras con ღ y ხ raspan en la garganta: დღეს, ახლა, ხვალ.",[0,1,2,3]]},
+
+{"n":"La semana",
+"w":[
+["ორშაბათი","orshabati","lunes","o r sh a b a tʰ i","","orshábatʰi"],
+["პარასკევი","p'arask'evi","viernes","p a r a s k e v i","","paráskevi"],
+["შაბათი","shabati","sábado","sh a b a tʰ i","","shábatʰi"],
+["კვირა","k'vira","domingo/semana","k v i r a","","kvíra"],
+["თვე","tve","mes","tʰ v e","","tʰve"],
+["წელი","ts'eli","año","ts e l i","","tséli"]],
+"f":[
+["პარასკევია","p'arask'evia","es viernes","p a r a s k e v i a","","paraskévia"],
+["ორშაბათია","orshabatia","es lunes","o r sh a b a tʰ i a","","orshabátʰia"]],
+"p":[
+["დღეს პარასკევია.","dghes p'arask'evia.","Hoy es viernes.",[],"dghes paraskévia."],
+["ხვალ ორშაბათია.","khval orshabatia.","Mañana es lunes.",[],"jval orshabátʰia."]],
+"g":["Dos, tres, cuatro","ორშაბათი, lunes, lleva dentro el dos, ორი; el martes, el tres; el miércoles, el cuatro, y el jueves, el cinco. Se cuentan desde el sábado, შაბათი.",[0,1]]},
+
+{"n":"Las estaciones",
+"w":[
+["გაზაფხული","gazapkhuli","primavera","g a z a pʰ j u l i","","gazápʰjuli"],
+["ზაფხული","zapkhuli","verano","z a pʰ j u l i","","zápʰjuli"],
+["შემოდგომა","shemodgoma","otoño","sh e m o d g o m a","","shemódgoma"],
+["ზამთარი","zamtari","invierno","z a m tʰ a r i","","zámtʰari"],
+["ქარი","kari","viento","kʰ a r i","","kʰári"],
+["საათი","saati","hora/reloj","s a a tʰ i","","sáatʰi"]],
+"f":[
+["საათია","saatia","son las/es la hora","s a a tʰ i a","","saátʰia"],
+["რომელი","romeli","qué (cuál)/cuál","r o m e l i","","rómeli"],
+["ქრის","kris","sopla","kʰ r i s","","kʰris"]],
+"p":[
+["ორი საათია.","ori saatia.","Son las dos.",[],"óri saátʰia."],
+["სამი საათია.","sami saatia.","Son las tres.",[],"sámi saátʰia."],
+["რომელი საათია?","romeli saatia?","¿Qué hora es?",[],"rómeli saátʰia?"],
+["ქარი ქრის.","kari kris.","El viento sopla.",[],"kʰári kʰris."]],
+"g":["La hora","«Son las dos» es «dos hora es». La palabra საათი es a la vez «hora» y «reloj». En otoño se hace la vendimia, რთველი, con fiesta y comida.",[0,1,2,3]]},
+
+{"n":"La ciudad",
+"w":[
+["ქალაქი","kalaki","ciudad","kʰ a l a kʰ i","","kʰálakʰi"],
+["ქუჩა","kucha","calle","kʰ u chʰ a","","kʰúchʰa"],
+["მაღაზია","maghazia","tienda","m a gh a z i a","","magházia"],
+["სკოლა","sk'ola","escuela","s k o l a","","skóla"],
+["ბაზარი","bazari","mercado","b a z a r i","","bázari"],
+["გზა","gza","camino","g z a","","gza"]],
+"f":[
+["წავალ","ts'aval","iré","ts a v a l","","tsával"],
+["ქალაქში","kalakshi","a la ciudad/en la ciudad","kʰ a l a kʰ sh i","","kʰálakʰshi"],
+["ყოველთვის","q'oveltvis","siempre","q o v e l tʰ v i s","","qóveltʰvis"],
+["სკოლაშია","sk'olashia","está en la escuela","s k o l a sh i a","","skoláshia"]],
+"p":[
+["მე წავალ ქალაქში.","me ts'aval kalakshi.","Yo iré a la ciudad.",[],"me tsával kʰálakʰshi."],
+["ყოველთვის სკოლაშია.","q'oveltvis sk'olashia.","Siempre está en la escuela.",[],"qóveltʰvis skoláshia."]],
+"g":["El agua caliente de Tiflis","La capital, თბილისი, debe su nombre a თბილი, «templado», por sus fuentes de agua caliente. Aún quedan baños con cúpulas de ladrillo en el barrio viejo.",[0,1]]},
+
+{"n":"Preguntas",
+"w":[
+["რა","ra","qué","r a","","ra"],
+["ვინ","vin","quién","v i n","","vin"],
+["სად","sad","dónde","s a d","","sad"],
+["როდის","rodis","cuándo","r o d i s","","ródis"],
+["რატომ","rat'om","por qué","r a t o m","","rátom"],
+["როგორ","rogor","cómo","r o g o r","","rógor"]],
+"f":[
+["სადაა","sadaa","dónde está","s a d a a","","sádaa"],
+["როგორია","rogoria","cómo es/cómo está","r o g o r i a","","rogória"],
+["შენი","sheni","tu","sh e n i","","shéni"],
+["მართავს","martavs","conduce","m a r tʰ a v s","","mártʰavs"]],
+"p":[
+["რატომ ახლა?","rat'om akhla?","¿Por qué ahora?",[],"rátom ájla?"],
+["სადაა ის?","sadaa is?","¿Dónde está él?",[],"sádaa is?"],
+["როგორია შენი ოჯახი?","rogoria sheni ojakhi?","¿Cómo es tu familia?",[],"rogória shéni ódyaji?"],
+["ვინ მართავს?","vin martavs?","¿Quién conduce?",[],"vin mártʰavs?"]],
+"g":["¿Cómo estás?","Se pregunta როგორ ხარ, «cómo eres», y de usted, როგორ ხართ. Se contesta კარგად, bien.",[0,1,2,3]]},
+
+{"n":"Libros",
+"w":[
+["წიგნი","ts'igni","libro","ts i g n i","","tsígni"],
+["წერილი","ts'erili","carta","ts e r i l i","","tsérili"],
+["სიტყვა","sit'q'va","palabra","s i t q v a","","sítqva"],
+["ენა","ena","lengua","e n a","","éna"],
+["მასწავლებელი","masts'avlebeli","maestro","m a s ts a v l e b e l i","","mastsavlébeli"],
+["შეკითხვა","shek'itkhva","pregunta","sh e k i tʰ j v a","","shékitʰjva"]],
+"f":[
+["მასწავლებელია","masts'avlebelia","es maestro","m a s ts a v l e b e l i a","","mastsavlebélia"],
+["წიგნს","ts'igns","libro (al escribirlo)/libro","ts i g n s","","tsigns"],
+["წერს","ts'ers","escribe","ts e r s","","tsers"],
+["დაგიწერე","dagits'ere","te escribí","d a g i ts e r e","","daguítsere"]],
+"p":[
+["წიგნი მაქვს.","ts'igni makvs.","Tengo un libro.",[],"tsígni makʰvs."],
+["ის მასწავლებელია.","is masts'avlebelia.","Él es maestro.",[],"is mastsavlebélia."],
+["წიგნს წერს.","ts'igns ts'ers.","Escribe un libro.",[],"tsigns tsers."],
+["წერილი დაგიწერე.","ts'erili dagits'ere.","Te escribí una carta.",[],"tsérili daguítsere."]],
+"g":["El verbo lo dice todo","დაგიწერე, «te escribí», lleva dentro a quién escribe y a quién: la -გ- es «a ti». Un verbo georgiano puede nombrar a dos personas a la vez.",[0,1,2,3]]},
+
+{"n":"El país",
+"w":[
+["ქვეყანა","kveq'ana","país","kʰ v e q a n a","","kʰvéqana"],
+["სოფელი","sopeli","pueblo","s o pʰ e l i","","sópʰeli"],
+["სამშობლო","samshoblo","patria","s a m sh o b l o","","sámshoblo"],
+["საქართველო","sakartvelo","Georgia","s a kʰ a r tʰ v e l o","","sakʰártʰvelo"],
+["ქართული","kartuli","georgiano/lengua georgiana","kʰ a r tʰ u l i","","kʰártʰuli"],
+["მშვიდობა","mshvidoba","paz","m sh v i d o b a","","mshvídoba"]],
+"f":[
+["სოფელში","sopelshi","en el pueblo","s o pʰ e l sh i","","sópʰelshi"],
+["ძროხაა","dzrokhaa","hay una vaca","dz r o j a a","","dzrójaa"],
+["იცი","itsi","sabes","i tsʰ i","","ítsʰi"],
+["თბილისი","tbilisi","Tiflis","tʰ b i l i s i","","tʰbílisi"],
+["საქართველოს","sakartvelos","de Georgia","s a kʰ a r tʰ v e l o s","","sakʰártʰvelos"],
+["დედაქალაქია","dedakalakia","es la capital","d e d a kʰ a l a kʰ i a","","dedakʰalákʰia"]],
+"p":[
+["სოფელში ძროხაა.","sopelshi dzrokhaa.","En el pueblo hay una vaca.",[],"sópʰelshi dzrójaa."],
+["ქართული იცი?","kartuli itsi?","¿Sabes georgiano?",[],"kʰártʰuli ítsʰi?"],
+["თბილისი საქართველოს დედაქალაქია.","tbilisi sakartvelos dedakalakia.","Tiflis es la capital de Georgia.",[],"tʰbílisi sakʰártʰvelos dedakʰalákʰia."]],
+"g":["Ciudad madre","«Capital» es დედაქალაქი, «ciudad madre». El 14 de abril es el día de la lengua georgiana: ese día de 1978 miles de personas salieron a la calle para que siguiera siendo la oficial.",[0,1,2]]},
+
+{"n":"La vida",
+"w":[
+["სიყვარული","siq'varuli","amor","s i q v a r u l i","","siqváruli"],
+["სიხარული","sikharuli","alegría","s i j a r u l i","","sijáruli"],
+["შიში","shishi","miedo","sh i sh i","","shíshi"],
+["სიზმარი","sizmari","sueño","s i z m a r i","","sízmari"],
+["სიცოცხლე","sitsotskhle","vida","s i tsʰ o tsʰ j l e","","sítsʰotsʰjle"],
+["სიკვდილი","sik'vdili","muerte","s i k v d i l i","","síkvdili"]],
+"f":[
+["არის","aris","es/está","a r i s","","áris"],
+["რიტმი","rit'mi","ritmo","r i t m i","","rítmi"]],
+"p":[
+["სიყვარული არის რიტმი.","siq'varuli aris rit'mi.","El amor es ritmo.",[],"siqváruli áris rítmi."]],
+"g":["Amor y Suliko","Una de las canciones georgianas más conocidas, «Suliko», habla de alguien que busca la tumba de su amor. La letra es de Akaki Tsereteli, y está en los textos del curso.",[0]]},
+
+{"n":"De viaje",
+"w":[
+["მანქანა","mankana","coche","m a n kʰ a n a","","mánkʰana"],
+["მატარებელი","mat'arebeli","tren","m a t a r e b e l i","","matarébeli"],
+["თვითმფრინავი","tvitmprinavi","avión","tʰ v i tʰ m pʰ r i n a v i","","tʰvitʰmpʰrínavi"],
+["ბილეთი","bileti","billete","b i l e tʰ i","","bíletʰi"],
+["ფული","puli","dinero","pʰ u l i","","pʰúli"],
+["ხიდი","khidi","puente","j i d i","","jídi"]],
+"f":[
+["მოდის","modis","viene","m o d i s","","módis"],
+["დრო","dro","tiempo","d r o","","dro"],
+["ფულია","pulia","es dinero","pʰ u l i a","","pʰúlia"],
+["გვაქვს","gvakvs","tenemos","g v a kʰ v s","","gvakʰvs"]],
+"p":[
+["დიდი მანქანა მყავს.","didi mankana mq'avs.","Tengo un coche grande.",[],"dídi mánkʰana mqavs."],
+["მატარებელი მოდის.","mat'arebeli modis.","El tren viene.",[],"matarébeli módis."],
+["დრო ფულია.","dro pulia.","El tiempo es dinero.",[],"dro pʰúlia."],
+["არ გვაქვს ფული.","ar gvakvs puli.","No tenemos dinero.",[],"ar gvakʰvs pʰúli."]],
+"g":["Lo que vuela solo","Avión es თვითმფრინავი, «el que vuela por sí mismo». Fíjate en მანქანა მყავს: el coche se tiene como si estuviera vivo.",[0,1,2,3]]},
+
+{"n":"La mesa georgiana",
+"w":[
+["სიმღერა","simghera","canción","s i m gh e r a","","símghera"],
+["ცეკვა","tsek'va","baile/bailar","tsʰ e k v a","","tsʰékva"],
+["მუსიკა","musik'a","música","m u s i k a","","músika"],
+["დღესასწაული","dghesasts'auli","fiesta","d gh e s a s ts a u l i","","dghesastsáuli"],
+["ხაჭაპური","khach'ap'uri","jachapuri","j a ch a p u r i","Pan relleno de queso.","jachápuri"],
+["სუფრა","supra","supra/banquete","s u pʰ r a","El banquete georgiano. La palabra quiere decir «mantel».","súpʰra"]],
+"f":[
+["ცხოვრებაა","tskhovrebaa","es la vida/es vida","tsʰ j o v r e b a a","","tsʰjovrébaa"],
+["შენზე","shenze","sobre ti","sh e n z e","","shénze"],
+["დავწერე","davts'ere","escribí","d a v ts e r e","","dávtsere"]],
+"p":[
+["მუსიკა ჩემი ცხოვრებაა.","musik'a chemi tskhovrebaa.","La música es mi vida.",[],"músika chʰémi tsʰjovrébaa."],
+["ცეკვა გიყვარს?","tsek'va giq'vars?","¿Te gusta bailar?",[],"tsʰékva guíqvars?"],
+["შენზე სიმღერა დავწერე.","shenze simghera davts'ere.","Escribí una canción sobre ti.",[],"shénze símghera dávtsere."]],
+"g":["Brindar y cantar","En un banquete, el თამადა dirige los brindis, uno detrás de otro. Se canta a varias voces: una de esas canciones, «Chakrulo», viaja por el espacio desde 1977 en el disco de las naves Voyager.",[0,1,2]]}]}
