@@ -1,0 +1,625 @@
+{"niveles":[
+["The villages of Djurdjura","Greetings, family, food, the house, animals and nature."],
+["The rider of Masinissa","Colours, numbers, the body, describing, verbs and time."],
+["Tafsut, the spring","The city, asking, reading, the country, travelling and music."]],
+
+"lecciones":[
+{"n":"Hello",
+"w":[
+["hello","ah-zool"],
+["good morning","sbahh lkheer"],
+["thank you","thah-neh-meerth"],
+["yes","eeh"],
+["no","ah-lah"],
+["goodbye","ahr thoo-fahth"]],
+"f":[
+["to you all","fel-ah-wen"],
+["oh","ah"],
+["girls","thoo-lahs"],
+["say","ee-nee-dh"]],
+"p":[
+["Hello to you all!","ah-zool fel-ah-wen!"],
+["Hello, girls.","ah-zool ah thoo-lahs."],
+["Say goodbye.","ee-nee-dh ahr thoo-fahth."]],
+"g":["One azul for everyone","azul is the Amazigh greeting, from Morocco to Libya. In front of the name of whoever you are calling you put an a: a tullas, “girls!”. The letter c always sounds sh, and x is the ch in loch."]},
+
+{"n":"I and you",
+"w":[
+["I","nek"],
+["you","kech"],
+["he","neh-tah"],
+["she","neh-tahth"],
+["we","nek-nee"],
+["they","nooth-nee"]],
+"f":[
+["is/and/am","dh"],
+["Kabyle (man)/Kabyle","ahk-by-lee"],
+["students","ee-nel-mah-dhen"]],
+"p":[
+["It is I!","dh nek!"],
+["It is she.","dh neh-tahth."],
+["I am Kabyle.","nek dh ahk-by-lee."],
+["We are students.","nek-nee dh ee-nel-mah-dhen."]],
+"g":["The letter that acts as a verb","A single d does for “am”, “are” and “is”. Between two things it means “and”. “You” changes if you are speaking to a woman: kečč to him, kemm to her."]},
+
+{"n":"People",
+"w":[
+["man","ahr-gahz"],
+["woman","thah-meh-tooth"],
+["boy","ahk-sheesh"],
+["girl","thahk-sheeshth"],
+["friend","ah-meh-dah-kel"],
+["name","ee-sem"]],
+"f":[
+["or","negh"],
+["I have/have","seegh"]],
+"p":[
+["I am a man.","nek dh ahr-gahz."],
+["I am a woman.","nek dh thah-meh-tooth."],
+["I have a girl.","seegh thahk-sheeshth."],
+["Is she a girl or a woman?","dh thahk-sheeshth negh dh thah-meh-tooth?"]],
+"g":["A t in front and a t behind","That is how the feminine is made: aqcic, boy; taqcict, girl. A single t sounds like the th in think, so taqcict begins with “tha”. Look at the words with a t on both sides: nearly all are feminine."]},
+
+{"n":"The family",
+"w":[
+["my mother/mother","yeh-mah"],
+["my father/father","bah-bah"],
+["my brother/brother","gmah"],
+["my sister/sister","welt-mah"],
+["my son/son","mee"],
+["my daughter/daughter","yeh-lee"]],
+"f":[
+["that one","wee-nah"],
+["has arrived","theh-wedh"],
+["of","n"]],
+"p":[
+["That one is my father.","wee-nah dh bah-bah."],
+["My mother has arrived.","theh-wedh yeh-mah."],
+["I have a daughter.","seegh yeh-lee."],
+["He is a friend of my brother.","dh ah-meh-dah-kel n gmah."]],
+"g":["My mother, without saying “my”","With family, the word on its own already means “my”: baba, my father. The others add something at the end: baba-k, your father; baba-s, his father. Brother and sister were, in origin, “mother's son” and “mother's daughter”."]},
+
+{"n":"At the grandparents' house",
+"w":[
+["grandfather","zheh-dee"],
+["grandmother","seh-tee"],
+["family","thah-wah-shoolt"],
+["people","meh-den"],
+["guest","ee-neb-gee"],
+["neighbour","ljahr"]],
+"f":[
+["your neighbour","ljahr-eek"],
+["do you have/have","theh-seedh"],
+["here","dhah"]],
+"p":[
+["I am your neighbour.","nek, dh ljahr-eek."],
+["Do you have a guest?","theh-seedh ee-neb-gee?"],
+["You are a guest here.","kech dh ee-neb-gee dhah."]],
+"g":["The village assembly","Each Kabyle village was governed by the tajmaɛt, the meeting of the men, which decided about fountains, paths and fines. It still exists in many. The ɛ is a squeeze at the back of the throat."]},
+
+{"n":"Bread and water",
+"w":[
+["bread","ahgh-room"],
+["water","ah-mahn"],
+["milk","ah-yef-kee"],
+["meat","ah-ksoom"],
+["salt","lmelh"],
+["couscous","seh-ksoo"]],
+"f":[
+["I eat/eat","theh-tegh"],
+["drinks","ee-thes"],
+["they bought/bought","oo-ghen-dh"],
+["only","kahn"],
+["I don't like/don't like","ker-hegh"]],
+"p":[
+["I eat meat.","theh-tegh ah-ksoom."],
+["He drinks milk.","ee-thes ah-yef-kee."],
+["They bought bread.","oo-ghen-dh ahgh-room."],
+["It is only water.","dh ah-mahn kahn."],
+["I don't like milk.","ker-hegh ah-yef-kee."]],
+"g":["Couscous is theirs","seksu has been the dish of the Amazigh for centuries. In 2020 Unesco recognised it for Algeria, Morocco, Tunisia and Mauritania together. aman, water, is always plural: “the waters”."]},
+
+{"n":"Olives and figs",
+"w":[
+["tea","lah-thy"],
+["coffee","lkah-hwah"],
+["oil","zeeth"],
+["apple","thah-theh-fahhth"],
+["olives","ah-zeh-moor"],
+["figs","thah-zahrth"]],
+"f":[
+["I made/made","heh-gahgh-dh"],
+["they like/like","hhem-lent"],
+["they ate/ate","chahn"]],
+"p":[
+["He drinks coffee.","ee-thes lkah-hwah."],
+["I made tea.","heh-gahgh-dh lah-thy."],
+["They like olives.","hhem-lent ah-zeh-moor."],
+["I eat an apple.","theh-tegh thah-theh-fahhth."],
+["They ate oil and figs.","chahn zeeth dh thah-zahrth."]],
+"g":["Oil from the mountain","Kabylia lives from its olive and fig trees. The flag has two olive branches. In “oil and figs”, d is no longer “is”, but “and”. Many words of the table, like zzit or lqahwa, come from Arabic."]},
+
+{"n":"The house",
+"w":[
+["house","ah-khahm"],
+["door","thah-woorth"],
+["window","tahk"],
+["table","tah-blah"],
+["chair","ah-ker-see"],
+["bed","oo-soo"]],
+"f":[
+["close","dheh-rreh"],
+["she went/went","throoh"],
+["to/with","s"],
+["this (feminine)/this","thah"],
+["big (feminine)/big","thah-mek-rahnt"],
+["come back","kel-dh"]],
+"p":[
+["Close the window!","dheh-rreh tahk!"],
+["She went to the house.","throoh s ah-khahm."],
+["This is a table.","thah dh tah-blah."],
+["It is a big door.","dh thah-woorth thah-mek-rahnt."],
+["Come back to the house.","kel-dh s ah-khahm."]],
+"g":["My house is your house","To welcome someone you say axxam d axxam-ik, “the house is your house”. The old houses, of stone and tiles, had walls painted by the women with geometric patterns."]},
+
+{"n":"Animals at home",
+"w":[
+["dog","ahk-zhoon"],
+["cat","ahm-sheesh"],
+["horse","ah-ehw-dhyoo"],
+["cow","thah-foo-nahsth"],
+["sheep","oo-lee"],
+["bird","ah-frookh"]],
+"f":[
+["he has/has","yeh-sah"],
+["eats/is eating","ee-thet"],
+["barks/is barking","ee-seh-glahf"],
+["we have","neh-sah"],
+["not (before a noun)/not","mah-chee"]],
+"p":[
+["He has a dog.","yeh-sah ahk-zhoon."],
+["The dog is barking.","ahk-zhoon ee-seh-glahf."],
+["The cat eats bread.","ahm-sheesh ee-thet ahgh-room."],
+["We have a cow.","neh-sah thah-foo-nahsth."],
+["It is not a cat. It is a dog.","mah-chee dh ahm-sheesh. dh ahk-zhoon."]],
+"g":["Riders without a saddle","More than two thousand years ago, the riders of Numidia were famous all over the Mediterranean. They rode without saddle or bridle, guiding the horse with a rope round its neck, and threw javelins at full gallop. They fought alongside Hannibal and also against him."]},
+
+{"n":"Wild animals",
+"w":[
+["fish","ah-slem"],
+["jackal","oo-shen"],
+["lion","ee-zem"],
+["boar","ee-lef"],
+["eagle","ee-gee-dher"],
+["elephant","ee-loo"]],
+"f":[
+["I saw/saw","wah-lahgh"],
+["animal","ah-gher-syoo"],
+["he killed/killed","yen-ghah"]],
+"p":[
+["I saw a jackal.","wah-lahgh oo-shen."],
+["The eagle is a bird.","ee-gee-dher dh ah-frookh."],
+["The lion is an animal.","ee-zem dh ah-gher-syoo."],
+["He killed a boar.","yen-ghah ee-lef."]],
+"g":["Lions and elephants","There were lions in the Atlas until the 20th century, and elephants until Roman times: Carthage and the Numidian kings used them for war. In the tales, the clever one is the jackal, uccen, like our fox."]},
+
+{"n":"The sky",
+"w":[
+["sun","ee-teezh"],
+["moon/month","ah-goor"],
+["star","ee-three"],
+["sky","ee-geh-nee"],
+["rain","ah-geh-foor"],
+["snow","ahdh-fel"]],
+"f":[
+["we need/need","neh-hwahj"],
+["he went up/went up","yoo-lee"]],
+"p":[
+["The sun is a star.","ee-teezh dh ee-three."],
+["We need rain.","neh-hwahj ah-geh-foor."],
+["Is it rain or snow?","dh ah-geh-foor negh dh ahdh-fel?"],
+["He went up to the moon.","yoo-lee s ah-goor."]],
+"g":["The bride of the rain","When it did not rain, children went from house to house with a ladle dressed as a bride, the betrothed of Anẓar. Anẓar was the ancient lord of the rain. The sun, iṭij, and the moon, aggur, are both masculine."]},
+
+{"n":"Mountains and rivers",
+"w":[
+["mountain","ah-dhrahr"],
+["river","ah-seef"],
+["sea","ee-lel"],
+["tree","ah-seh-kloo"],
+["flower","ah-zheh-jeeg"],
+["stone","ahz-roo"]],
+"f":[
+["we climbed/climbed","noo-lee"],
+["this/this one","wah"],
+["you cut/cut","thgez-medh"]],
+"p":[
+["We climbed to the mountain.","noo-lee s ah-dhrahr."],
+["Is this a river?","dh ah-seef wah?"],
+["You cut a tree.","thgez-medh ah-seh-kloo."]],
+"g":["Mountain of mountains","Kabylia is the Djurdjura range, written Ǧerǧer in Kabyle. Its summit, 2,308 metres high, is called Lalla Xliǧa. In winter it is covered in snow, less than fifty kilometres from the sea."]},
+
+{"n":"Colours",
+"w":[
+["red","ah-zeh-gahgh"],
+["white","ah-meh-lahl"],
+["black","ah-ber-kahn"],
+["green","ah-zeg-zow"],
+["blue","ah-nee-lee"],
+["yellow","ow-rahgh"]],
+"p":[
+["The snow is white.","ahdh-fel dh ah-meh-lahl."],
+["The sun is yellow.","ee-teezh dh ow-rahgh."],
+["I have a black cat.","seegh ahm-sheesh dh ah-ber-kahn."],
+["It is green, not yellow.","dh ah-zeg-zow, mah-chee dh ow-rahgh."]],
+"g":["The new blue","azegzaw was both the green of the grass and the blue of the sky. To tell them apart people now use anili, a learned word that comes from indigo."]},
+
+{"n":"From one to six",
+"w":[
+["one/a","yee-wen"],
+["two","seen"],
+["three","thlah-thah"],
+["four","reh-bah"],
+["five","khem-sah"],
+["six","seh-tah"]],
+"f":[
+["go (all of you)/go","rooh-heth"],
+["he broke/broke","yer-zah"],
+["do you all have/have","theh-sahm"]],
+"p":[
+["One, two, three, go!","yee-wen, seen, thlah-thah, rooh-heth!"],
+["He broke a window.","yer-zah yee-wen n tahk."],
+["Do you all have one?","theh-sahm yee-wen?"]],
+"g":["Only two are their own","yiwen and sin are Amazigh. From three on, people count with the Arabic numbers. The old ones, kraḍ, kkuẓ, semmus, have come back in books and schools."]},
+
+{"n":"From seven to a thousand",
+"w":[
+["seven","seh-bah"],
+["eight","thmah-nyah"],
+["nine/she has","theh-sah"],
+["ten","eh-shrah"],
+["hundred","meh-yah"],
+["thousand","ah-lef"]],
+"f":[
+["it is now/now it is","ah-tahn"],
+["cats","yem-shahsh"],
+["years","ee-seh-gah-sen"],
+["that/for","ee"]],
+"p":[
+["It is now seven o'clock.","ah-tahn dh seh-bah."],
+["She has a dog and six cats.","theh-sah ahk-zhoon dh seh-tah n yem-shahsh."],
+["Eight years she has.","thmah-nyah n ee-seh-gah-sen ee theh-sah."]],
+"g":["Nine or “she has”","tesɛa is written the same in both cases: the sentence tells them apart. With numbers an n, “of”, goes in the middle: setta n yemcac, “six of cats”."]},
+
+{"n":"The body",
+"w":[
+["head","ah-keh-rrwee"],
+["eyes","ah-len"],
+["hand","ah-foos"],
+["foot/leg","ah-dhahr"],
+["heart","ool"],
+["mouth","ee-mee"]],
+"f":[
+["he closed/closed","ee-ken"],
+["she opened/opened","thel-dee-dh"]],
+"p":[
+["I have a heart.","seegh ool."],
+["He closed his mouth.","ee-ken ee-mee."],
+["She opened her eyes.","thel-dee-dh ah-len."],
+["Hand in hand.","ah-foos s ah-foos."]],
+"g":["A very different eye","allen, eyes, looks nothing like its singular, tiṭ, eye. Like “go” and “went” in English, they come from different words. In the verb, t- in front is “she”, and i- or y-, “he”."]},
+
+{"n":"Big and small",
+"w":[
+["big","ah-mek-rahn"],
+["small","ah-mesh-tooh"],
+["is good/good","yeh-lhah"],
+["is bad/bad","dhee-ree"],
+["new","ahzh-dheedh"],
+["old","ahk-dheem"]],
+"f":[
+["the day","wahs"],
+["stealing","thoo-ker-dhah"],
+["God","reh-bee"],
+["I built/built","bneegh"]],
+"p":[
+["The day is good.","yeh-lhah wahs."],
+["It is a small dog.","dh ahk-zhoon ah-mesh-tooh."],
+["Stealing is bad.","dhee-ree thoo-ker-dhah."],
+["God is big.","ah-mek-rahn dh reh-bee."],
+["I built a new house.","bneegh ah-khahm dh ahzh-dheedh."]],
+"g":["Words that change their clothes","ass is “day”, but after the verb it becomes wass. This happens to nouns whenever they come after the verb or a preposition: abrid, road, turns into webrid."]},
+
+{"n":"Beautiful and cold",
+"w":[
+["is beautiful/beautiful","yesh-beh"],
+["is hot/hot","yeh-mah"],
+["is cold/cold","seh-medh"],
+["is long/long","gheh-zeef"],
+["is easy/easy","yeh-shel"],
+["is difficult/difficult","yehw-er"]],
+"f":[
+["the weather","lhhahl"],
+["the road","weh-breedh"],
+["my friend","ah-meh-dah-kel-yoo"],
+["understand","oof-hahm"]],
+"p":[
+["The weather is cold.","seh-medh lhhahl."],
+["The road is long.","gheh-zeef weh-breedh."],
+["My friend is beautiful.","ah-meh-dah-kel-yoo yesh-beh."],
+["It is difficult to understand.","yehw-er ee oof-hahm."]],
+"g":["Being cold is a verb","“To be beautiful” or “to be difficult” are said with a verb: yecbeḥ is “is beautiful”, all in one. And it often goes first: ɣezzif webrid, “long is the road”."]},
+
+{"n":"Coming and going",
+"w":[
+["go","rooh"],
+["come","ahs"],
+["eat","ech"],
+["drink","sehw"],
+["sleep","gen"],
+["look","wah-lee"]],
+"f":[
+["the girls","theeh-dhah-yeen"]],
+"p":[
+["Drink water.","sehw ah-mahn."],
+["Eat meat.","ech ah-ksoom."],
+["Look at the sky.","wah-lee s ee-geh-nee."],
+["Look at the girls.","wah-lee theeh-dhah-yeen."]],
+"g":["Verbs in the dictionary","In Kabyle you look a verb up by its order: ečč, “eat!”, is also the name of the verb “to eat”. To ask several people you add -t or -et: ruḥ, go; ruḥet, go, all of you."]},
+
+{"n":"Speaking and writing",
+"w":[
+["speak","meh-sly"],
+["read/to (a place)","gher"],
+["write","ah-roo"],
+["knows","yez-rah"],
+["wants","yeb-ghah"],
+["work","khdhem"]],
+"f":[
+["your name","ee-sem-eek"],
+["calm","lah-kel"],
+["read it","gher-eeth"],
+["something","krah"]],
+"p":[
+["Write your name.","ah-roo ee-sem-eek."],
+["Speak with calm.","meh-sly s lah-kel."],
+["Read it!","gher-eeth!"],
+["Write something.","ah-roo krah."]],
+"g":["Latin letters and Tifinagh","Kabyle is written mostly in Latin letters, following the rules set by Mouloud Mammeri. Tifinagh is used too, the heir of the letters carved in stone in the time of Masinissa. The ⵣ on the flag is one of them."]},
+
+{"n":"Today and tomorrow",
+"w":[
+["today","ahs-ah"],
+["tomorrow","ah-zeh-kah"],
+["yesterday","ee-dheh-lee"],
+["now","thoo-rah"],
+["day","ahs"],
+["night","eedh"]],
+"f":[
+["I remember/remember","shfeegh"],
+["this boy","ahk-sheesh-ah"]],
+"p":[
+["Go now.","rooh thoo-rah."],
+["Tomorrow is a day of sun.","ah-zeh-kah dh ee-teezh."],
+["Yesterday, today, tomorrow.","ee-dheh-lee, ahs-ah, ah-zeh-kah."],
+["This boy is my son.","ahk-sheesh-ah, dh mee."],
+["Now I remember.","thoo-rah shfeegh."]],
+"g":["An a to point with","After the noun, -a is “this”: aqcic-a, this boy. With ass, day, it makes “today”: ass-a, “this day”. For something further away it is -nni or -in: aqcic-nni, that boy."]},
+
+{"n":"The week",
+"w":[
+["Monday","leth-nah-yen"],
+["Friday","ljeh-mah"],
+["Saturday","sebth"],
+["Sunday","lhhed"],
+["week","doorth"],
+["year","ah-seh-gahs"]],
+"f":[
+["hard (difficult)/hard","yoo-ren"],
+["happy","ah-meh-gahz"]],
+"p":[
+["Today is Friday.","ahs-ah dh ljeh-mah."],
+["Monday is a hard day.","leth-nah-yen dh ahs yoo-ren."],
+["Happy year, my father.","ah-seh-gahs ah-meh-gahz ah bah-bah."]],
+"g":["A very long year","The Amazigh new year, Yennayer, is celebrated on 12 January, and since 2018 it has been a public holiday in Algeria. Its calendar starts 950 years before ours, in memory of Shoshenq, a pharaoh of Libyan origin."]},
+
+{"n":"The seasons",
+"w":[
+["spring","thahf-sooth"],
+["summer","ah-neb-dhoo"],
+["autumn/fall","leh-khreef"],
+["winter","sheh-thwah"],
+["wind","ah-dhoo"],
+["hour","sah-ah"]],
+"f":[
+["I like/like","hhem-legh"]],
+"p":[
+["Now it is summer.","dh ah-neb-dhoo thoo-rah."],
+["It is spring.","dh thahf-sooth."],
+["I like winter.","hhem-legh sheh-thwah."],
+["Winter has arrived.","theh-wedh sheh-thwah."],
+["Today is a day of wind.","ahs-ah dh ah-dhoo."]],
+"g":["Tafsut, the Spring","In March 1980 the government banned a lecture by Mammeri on Kabyle poetry, and people took to the streets. It was the Berber Spring, Tafsut Imaziɣen. It is remembered every 20 April."]},
+
+{"n":"The city",
+"w":[
+["city","thahm-deent"],
+["road","ah-breedh"],
+["shop","thah-hah-nooth"],
+["school","ah-gher-bahz"],
+["market","sook"],
+["fountain","thah-lah"]],
+"f":[
+["show","mel-dh"],
+["he bought/bought","yoogh"],
+["you know/know","thes-nedh"],
+["leave","ej"]],
+"p":[
+["Show the road.","mel-dh ah-breedh."],
+["He bought a shop.","yoogh thah-hah-nooth."],
+["You know the road.","kech thes-nedh ah-breedh."],
+["Leave the city.","ej thahm-deent."]],
+"g":["The pass of the gorse","The best-known city in Kabylia is Tizi Ouzou, Tizi Wezzu: tizi is a mountain pass, and uzzu, thorny gorse. The tala, the fountain, was the meeting place of the women."]},
+
+{"n":"Questions",
+"w":[
+["what","ah-shoo"],
+["who","ah-nwah"],
+["where","ahn-dah"],
+["when","mel-mee"],
+["why","eye-gher"],
+["how","ah-mek"]],
+"f":[
+["your brother","gmah-k"],
+["where are you","ahn-dah-k"],
+["do you know/know","thez-reedh"],
+["are you/are","theh-tee-leedh"],
+["did it end/ended","ee-fook"]],
+"p":[
+["What is it?","dh ah-shoo?"],
+["Who is your brother?","ah-nwah ee dh gmah-k?"],
+["Where are you now?","ahn-dah-k thoo-rah?"],
+["Do you know why?","thez-reedh eye-gher?"],
+["How are you?","ah-mek theh-tee-leedh?"],
+["When did it end?","mel-mee ee-fook?"]],
+"g":["You, in front and behind","“You” wraps around the verb: t- in front and -ḍ behind, teẓriḍ, you know; tettiliḍ, you are. The everyday greeting is amek i telliḍ, how are you?"]},
+
+{"n":"Books",
+"w":[
+["book","ah-dhlees"],
+["letter","thah-brahth"],
+["word","ah-wahl"],
+["language","thoo-thlighth"],
+["teacher","ah-sel-mahdh"],
+["question","ahs-thek-see"]],
+"f":[
+["this book","ah-dhlees-ah"],
+["choose","khtheer"],
+["that book","ah-dhlees-nee"],
+["he sent/sent","ee-sheh-yeh"]],
+"p":[
+["This book is for you.","ah-dhlees-ah ee kech."],
+["It is you that are the teacher.","dh kech ee dh ah-sel-mahdh."],
+["Do you all have a question?","theh-sahm ahs-thek-see?"],
+["Choose a word.","khtheer ah-wahl."],
+["That book is red.","ah-dhlees-nee dh ah-zeh-gahgh."],
+["He sent a letter to the house.","ee-sheh-yeh thah-brahth s ah-khahm."]],
+"g":["The wandering poet","Si Mohand (about 1848-1905) lost everything when the French burned his village and executed his father. He spent his life on foot, composing nine-line poems which, it is said, he swore never to repeat. People's memory kept them."]},
+
+{"n":"The country",
+"w":[
+["country/land","thah-moorth"],
+["village","thah-dahrth"],
+["Kabyles","lek-bah-yel"],
+["Kabyle language/Kabyle","thahk-by-leeth"],
+["Algeria/Algiers","leh-zah-yer"],
+["peace","thah-lweeth"]],
+"f":[
+["want","bghahn"],
+["from","seg"],
+["Igufaf","ee-goo-fahf","A village in Kabylia."]],
+"p":[
+["It is peace that people want.","dh thah-lweeth ee bghahn meh-den."],
+["I am from Algeria.","nek seg leh-zah-yer."],
+["Igufaf is the village of my father.","ee-goo-fahf dh thah-dahrth n bah-bah."]],
+"g":["The kingdom of Masinissa","In the 2nd century BC Masinissa united Numidia, from present-day Tunisia to the west of Algeria. Great stone tombs remain from that time, like the Medracen, with sixty columns. Tamazight has been an official language of Algeria since 2016."]},
+
+{"n":"Life",
+"w":[
+["love","thy-ree"],
+["joy","thoo-merth"],
+["fear","thoog-dhee"],
+["dream","thahr-geeth"],
+["life","thoo-dherth"],
+["death","thah-meh-tahnt"]],
+"f":[
+["is beautiful (feminine)/is beautiful","thesh-beh"],
+["the light","thah-fahth"],
+["I found/found","oo-feegh"],
+["madness","thee-sel-bee"],
+["is good (feminine)/is good","theh-lhah"]],
+"p":[
+["Life is beautiful.","thesh-beh thoo-dherth."],
+["The light is life.","thah-fahth, dh thoo-dherth."],
+["Love is madness.","thy-ree, dh thee-sel-bee."],
+["I found a dream.","oo-feegh thahr-geeth."],
+["Joy is good!","theh-lhah thoo-merth!"]],
+"g":["She is good","“Life”, “love” and “joy” are feminine, and the verb changes with them: yelha, he is good; telha, she is good. You only have to look at the first letter."]},
+
+{"n":"Travelling",
+"w":[
+["car","thah-keh-rroosth"],
+["train","thah-mah-sheent"],
+["plane","ah-sah-fahg"],
+["money","ee-dhree-men"],
+["world","ah-mah-dhahl"],
+["much/a lot","ah-tahs"]],
+"f":[
+["I work/work","khed-megh"],
+["I shared out/shared out","ferr-kegh"],
+["which is big","mek-ren"]],
+"p":[
+["It is very hot.","yeh-mah ah-tahs."],
+["I work a lot.","khed-megh ah-tahs."],
+["I shared out money.","ferr-kegh ee-dhree-men."],
+["It is a world which is big.","dh ah-mah-dhahl mek-ren."]],
+"g":["Kabylia in France","For more than a century many Kabyles have emigrated to France to work. Today perhaps a million live outside Algeria. Words like asafag, plane, from “to fly”, were created recently so as not to use the French ones."]},
+
+{"n":"Songs and poems",
+"w":[
+["song","theez-leeth"],
+["dance","shdheh"],
+["music","ah-zah-wahn"],
+["feast/wedding","thah-megh-rah"],
+["freedom","thee-leh-lee"],
+["poem","ah-seh-froo"]],
+"f":[
+["we know/know","neh-sen"],
+["this song","theez-leeth-ah"],
+["this poem","ah-seh-froo-ah"],
+["he wrote/wrote","yoo-rah"]],
+"p":[
+["Today is the feast of my sister.","ahs-ah dh thah-megh-rah n welt-mah."],
+["We know this song.","neh-sen theez-leeth-ah."],
+["I like this poem.","hhem-legh ah-seh-froo-ah."],
+["I like dance.","hhem-legh shdheh."],
+["He wrote a poem of love.","yoo-rah ah-seh-froo n thy-ree."]],
+"g":["A Vava Inouva","In the seventies the singer Idir set a winter tale to music, “A Vava Inouva”, and it travelled round the world. Lounès Matoub, another much-loved singer, sang all his life for the language and for freedom. He was killed in 1998."]}],
+
+"info":{
+"familia": [
+"Afroasiatic",
+"Berber or Amazigh",
+"Northern",
+"Kabyle"
+],
+"hablantes": "About 4 million",
+"detalle": "About three million in Algeria and one among emigrants, according to the most quoted estimates; others give more. There are no certain figures. It is spoken in Kabylia, the mountains east of Algiers, in the capital itself and among emigrants, above all in France. It is the Amazigh language with the most speakers in Algeria.",
+"historia": [
+"The Amazigh are the oldest people known in North Africa. In the 2nd century BC, Masinissa united the kingdom of Numidia, to which present-day Kabylia belonged. His subjects carved letters in stone, the Libyan script, from which Tifinagh comes.",
+"Almost all Kabyle literature was oral until recently. The wandering poet Si Mohand (about 1848-1905) is the best loved. The French burned his village and executed his father. In the 20th century Mouloud Mammeri set the way of writing it in Latin letters.",
+"In March 1980 the government banned a lecture by Mammeri on Kabyle poetry. The protests are called the Berber Spring, Tafsut Imaziɣen. In 2002 Tamazight became a national language of Algeria, and in 2016, an official one."
+],
+"fuentes": [
+[
+"Wikipedia: Kabyle language",
+"https://en.wikipedia.org/wiki/Kabyle_language"
+],
+[
+"Wikipedia: Berber Spring",
+"https://en.wikipedia.org/wiki/Berber_Spring"
+],
+[
+"Wikipedia: Numidia",
+"https://en.wikipedia.org/wiki/Numidia"
+],
+[
+"Wikipedia: Si Mohand",
+"https://fr.wikipedia.org/wiki/Si_Mohand"
+]
+]
+},
+
+"arte":"A Numidian rider on horseback, without saddle or bridle, with a javelin and a shield; behind, a royal Numidian mausoleum, an Atlas elephant, an olive tree and the snowy mountains of Djurdjura. Underneath, a band of Libyan letters",
+
+"creditos":"# Sources of the Kabyle course\n\nVariety: the Kabyle written by the authors on Tatoeba, nearly all from Kabylia. It differs from one district to another, and the same thing may have two names: one Amazigh and one from Arabic.\n\nSentences: none is invented. They come from [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/), each with its number and author. The translations start from those on Tatoeba, adjusted so that they use the same meanings as the cards.\n\nWords: chosen from memory and checked in translated Tatoeba sentences; some of them also in the [English Wiktionary](https://en.wiktionary.org/wiki/Category:Kabyle_lemmas).\n\nWriting: the Latin alphabet of Mouloud Mammeri, the one most used today for Kabyle. It can also be written in Tifinagh, like the Riffian course in this app.\n\nThe pronunciation was adapted from the Spanish version of the course. It is approximate: th is the th in think; dh, the th in this; gh, the French r; hh, a strong puff of breath; ʿ, a squeeze at the back of the throat. k and b are often said loosely, and the letters with a dot underneath, with a fuller mouth: that is not marked.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them.\n\nFlag (`banderas/cabilia.svg`): the flag of Kabylia chosen by the user of the app, drawn from an image of theirs and trimmed at the sides. It was adopted in 2015 by the movement that asks for the self-determination of Kabylia, and not all Kabyles use it. Cover and border: drawn for the app, inspired by the Numidia of Masinissa: a rider, a royal mausoleum, an Atlas elephant and Libyan letters.\n\n## Hello\n- Azul fell-awen! — Hello to you all! ([Tatoeba 8311778](https://tatoeba.org/en/sentences/show/8311778), by zaza70)\n- Azul a tullas. — Hello, girls. ([Tatoeba 9519607](https://tatoeba.org/en/sentences/show/9519607), by samir_t)\n- Ini-d ar tufat. — Say goodbye. ([Tatoeba 7187583](https://tatoeba.org/en/sentences/show/7187583), by Amazigh_Bedar)\n\n## I and you\n- D nekk! — It is I! ([Tatoeba 10539269](https://tatoeba.org/en/sentences/show/10539269), by samir_t)\n- D nettat. — It is she. ([Tatoeba 8347322](https://tatoeba.org/en/sentences/show/8347322), by ZiriSut)\n- Nekk d aqbayli. — I am Kabyle. ([Tatoeba 7064912](https://tatoeba.org/en/sentences/show/7064912), by Amazigh_Bedar)\n- Nekni d inelmaden. — We are students. ([Tatoeba 8322601](https://tatoeba.org/en/sentences/show/8322601), by HocineBenamer)\n\n## People\n- Nekk d argaz. — I am a man. ([Tatoeba 7987029](https://tatoeba.org/en/sentences/show/7987029), by samir_t)\n- Nekk d tameṭṭut. — I am a woman. ([Tatoeba 7233993](https://tatoeba.org/en/sentences/show/7233993), by Igider)\n- Sɛiɣ taqcict. — I have a girl. ([Tatoeba 10533812](https://tatoeba.org/en/sentences/show/10533812), by samir_t)\n- D taqcict neɣ d tameṭṭut? — Is she a girl or a woman? ([Tatoeba 10490783](https://tatoeba.org/en/sentences/show/10490783), by samir_t)\n\n## The family\n- Winna d baba. — That one is my father. ([Tatoeba 8585292](https://tatoeba.org/en/sentences/show/8585292), by samir_t)\n- Tewweḍ yemma. — My mother has arrived. ([Tatoeba 11596135](https://tatoeba.org/en/sentences/show/11596135), by samir_t)\n- Sɛiɣ yelli. — I have a daughter. ([Tatoeba 7340491](https://tatoeba.org/en/sentences/show/7340491), by Igider)\n- D ameddakel n gma. — He is a friend of my brother. ([Tatoeba 7522855](https://tatoeba.org/en/sentences/show/7522855), by Igider)\n\n## At the grandparents' house\n- Nekk, d lǧar-ik. — I am your neighbour. ([Tatoeba 8482966](https://tatoeba.org/en/sentences/show/8482966), by HocineBenamer)\n- Tesɛiḍ inebgi? — Do you have a guest? ([Tatoeba 12655690](https://tatoeba.org/en/sentences/show/12655690), by Rafik)\n- Kečč d inebgi da. — You are a guest here. ([Tatoeba 7366246](https://tatoeba.org/en/sentences/show/7366246), by Igider)\n\n## Bread and water\n- Tetteɣ aksum. — I eat meat. ([Tatoeba 7096154](https://tatoeba.org/en/sentences/show/7096154), by samir_t)\n- Itess ayefki. — He drinks milk. ([Tatoeba 8579394](https://tatoeba.org/en/sentences/show/8579394), by samir_t)\n- Uɣen-d aɣrum. — They bought bread. ([Tatoeba 7715390](https://tatoeba.org/en/sentences/show/7715390), by HocineBenamer)\n- D aman kan. — It is only water. ([Tatoeba 9126221](https://tatoeba.org/en/sentences/show/9126221), by samir_t)\n- Kerheɣ ayefki. — I don't like milk. ([Tatoeba 8339387](https://tatoeba.org/en/sentences/show/8339387), by HocineBenamer)\n\n## Olives and figs\n- Itess lqahwa. — He drinks coffee. ([Tatoeba 7547938](https://tatoeba.org/en/sentences/show/7547938), by Igider)\n- Heggaɣ-d latay. — I made tea. ([Tatoeba 8334639](https://tatoeba.org/en/sentences/show/8334639), by ZiriSut)\n- Ḥemmlent azemmur. — They like olives. ([Tatoeba 9201779](https://tatoeba.org/en/sentences/show/9201779), by Igider)\n- Tetteɣ tateffaḥt. — I eat an apple. ([Tatoeba 10066137](https://tatoeba.org/en/sentences/show/10066137), by Rafik)\n- Ččan zzit d tazart. — They ate oil and figs. ([Tatoeba 12911507](https://tatoeba.org/en/sentences/show/12911507), by Maksenatsaleh)\n\n## The house\n- Derreɛ ṭṭaq! — Close the window! ([Tatoeba 7204672](https://tatoeba.org/en/sentences/show/7204672), by Amazigh_Bedar)\n- Truḥ s axxam. — She went to the house. ([Tatoeba 7294968](https://tatoeba.org/en/sentences/show/7294968), by Fouroulou)\n- Ta d ṭṭabla. — This is a table. ([Tatoeba 9369271](https://tatoeba.org/en/sentences/show/9369271), by samir_t)\n- D tawwurt tameqqrant. — It is a big door. ([Tatoeba 11455072](https://tatoeba.org/en/sentences/show/11455072), by samir_t)\n- Qqel-d s axxam. — Come back to the house. ([Tatoeba 10777561](https://tatoeba.org/en/sentences/show/10777561), by madjidoumnia)\n\n## Animals at home\n- Yesɛa aqjun. — He has a dog. ([Tatoeba 7563768](https://tatoeba.org/en/sentences/show/7563768), by Igider)\n- Aqjun iseglaf. — The dog is barking. ([Tatoeba 8485961](https://tatoeba.org/en/sentences/show/8485961), by ZiriSut)\n- Amcic itett aɣrum. — The cat eats bread. ([Tatoeba 11033997](https://tatoeba.org/en/sentences/show/11033997), by samir_t)\n- Nesɛa tafunast. — We have a cow. ([Tatoeba 13135434](https://tatoeba.org/en/sentences/show/13135434), by Rafik)\n- Mačči d amcic. D aqjun. — It is not a cat. It is a dog. ([Tatoeba 9845099](https://tatoeba.org/en/sentences/show/9845099), by Rafik)\n\n## Wild animals\n- Walaɣ uccen. — I saw a jackal. ([Tatoeba 8705621](https://tatoeba.org/en/sentences/show/8705621), by Massi)\n- Igider d afrux. — The eagle is a bird. ([Tatoeba 9234674](https://tatoeba.org/en/sentences/show/9234674), by Igider)\n- Izem d aɣersiw. — The lion is an animal. ([Tatoeba 11219007](https://tatoeba.org/en/sentences/show/11219007), by Rafik)\n- Yenɣa ilef. — He killed a boar. ([Tatoeba 12117983](https://tatoeba.org/en/sentences/show/12117983), by Rafik)\n\n## The sky\n- Iṭij d itri. — The sun is a star. ([Tatoeba 8316202](https://tatoeba.org/en/sentences/show/8316202), by alemfarid)\n- Neḥwaǧ ageffur. — We need rain. ([Tatoeba 10068169](https://tatoeba.org/en/sentences/show/10068169), by Rafik)\n- D ageffur neɣ d adfel? — Is it rain or snow? ([Tatoeba 10492508](https://tatoeba.org/en/sentences/show/10492508), by Rafik)\n- Yuli s aggur. — He went up to the moon. ([Tatoeba 12598493](https://tatoeba.org/en/sentences/show/12598493), by TansaNtalsa)\n\n## Mountains and rivers\n- Nuli s adrar. — We climbed to the mountain. ([Tatoeba 11117743](https://tatoeba.org/en/sentences/show/11117743), by Igider)\n- D asif wa? — Is this a river? ([Tatoeba 11124645](https://tatoeba.org/en/sentences/show/11124645), by samir_t)\n- Tgezmeḍ aseklu. — You cut a tree. ([Tatoeba 7207158](https://tatoeba.org/en/sentences/show/7207158), by Igider)\n\n## Colours\n- Adfel d amellal. — The snow is white. ([Tatoeba 7500531](https://tatoeba.org/en/sentences/show/7500531), by AmarMecheri)\n- Iṭij d awraɣ. — The sun is yellow. ([Tatoeba 10369170](https://tatoeba.org/en/sentences/show/10369170), by Rafik)\n- Sɛiɣ amcic d aberkan. — I have a black cat. ([Tatoeba 7055598](https://tatoeba.org/en/sentences/show/7055598), by Mohkaroun)\n- D azegzaw, mačči d awraɣ. — It is green, not yellow. ([Tatoeba 12224912](https://tatoeba.org/en/sentences/show/12224912), by Rafik)\n\n## From one to six\n- Yiwen, sin, tlata, ruḥet! — One, two, three, go! ([Tatoeba 7219714](https://tatoeba.org/en/sentences/show/7219714), by phobosjr)\n- Yerẓa yiwen n ṭṭaq. — He broke a window. ([Tatoeba 10331691](https://tatoeba.org/en/sentences/show/10331691), by samir_t)\n- Tesɛam yiwen? — Do you all have one? ([Tatoeba 9549091](https://tatoeba.org/en/sentences/show/9549091), by samir_t)\n\n## From seven to a thousand\n- Attan d sebɛa. — It is now seven o'clock. ([Tatoeba 9628768](https://tatoeba.org/en/sentences/show/9628768), by Igider)\n- Tesɛa aqjun d setta n yemcac. — She has a dog and six cats. ([Tatoeba 9525674](https://tatoeba.org/en/sentences/show/9525674), by samir_t)\n- Tmanya n iseggasen i tesɛa. — Eight years she has. ([Tatoeba 9830716](https://tatoeba.org/en/sentences/show/9830716), by Rafik)\n\n## The body\n- Sɛiɣ ul. — I have a heart. ([Tatoeba 10890241](https://tatoeba.org/en/sentences/show/10890241), by madjidoumnia)\n- Iqqen imi. — He closed his mouth. ([Tatoeba 11436786](https://tatoeba.org/en/sentences/show/11436786), by Igider)\n- Teldi-d allen. — She opened her eyes. ([Tatoeba 9017365](https://tatoeba.org/en/sentences/show/9017365), by samir_t)\n- Afus s afus. — Hand in hand. ([Tatoeba 7124744](https://tatoeba.org/en/sentences/show/7124744), by alemfarid)\n\n## Big and small\n- Yelha wass. — The day is good. ([Tatoeba 11373340](https://tatoeba.org/en/sentences/show/11373340), by nnaser_uqemmum)\n- D aqjun amecṭuḥ. — It is a small dog. ([Tatoeba 7499964](https://tatoeba.org/en/sentences/show/7499964), by Igider)\n- Diri tukerḍa. — Stealing is bad. ([Tatoeba 10457220](https://tatoeba.org/en/sentences/show/10457220), by samir_t)\n- Ameqqran d Ṛebbi. — God is big. ([Tatoeba 11203546](https://tatoeba.org/en/sentences/show/11203546), by Igider)\n- Bniɣ axxam d ajdid. — I built a new house. ([Tatoeba 9736180](https://tatoeba.org/en/sentences/show/9736180), by samir_t)\n\n## Beautiful and cold\n- Semmeḍ lḥal. — The weather is cold. ([Tatoeba 14009031](https://tatoeba.org/en/sentences/show/14009031), by HocineBenamer)\n- Ɣezzif webrid. — The road is long. ([Tatoeba 7050549](https://tatoeba.org/en/sentences/show/7050549), by Amazigh_Bedar)\n- Ameddakel-iw yecbeḥ. — My friend is beautiful. ([Tatoeba 12400049](https://tatoeba.org/en/sentences/show/12400049), by Rafik)\n- Yewɛer i ufham. — It is difficult to understand. ([Tatoeba 9075107](https://tatoeba.org/en/sentences/show/9075107), by ZiriSut)\n\n## Coming and going\n- Sew aman. — Drink water. ([Tatoeba 7030122](https://tatoeba.org/en/sentences/show/7030122), by Marzuquccen)\n- Ečč aksum. — Eat meat. ([Tatoeba 9633669](https://tatoeba.org/en/sentences/show/9633669), by Igider)\n- Wali s igenni. — Look at the sky. ([Tatoeba 12595664](https://tatoeba.org/en/sentences/show/12595664), by TansaNtalsa)\n- Wali tiḥdayin. — Look at the girls. ([Tatoeba 6718522](https://tatoeba.org/en/sentences/show/6718522), by amazigh84)\n\n## Speaking and writing\n- Aru isem-ik. — Write your name. ([Tatoeba 7358444](https://tatoeba.org/en/sentences/show/7358444), by Amazigh_Bedar)\n- Mmeslay s laɛqel. — Speak with calm. ([Tatoeba 7269920](https://tatoeba.org/en/sentences/show/7269920), by Igider)\n- Ɣer-it! — Read it! ([Tatoeba 11989625](https://tatoeba.org/en/sentences/show/11989625), by Rafik)\n- Aru kra. — Write something. ([Tatoeba 7535829](https://tatoeba.org/en/sentences/show/7535829), by samir_t)\n\n## Today and tomorrow\n- Ruḥ tura. — Go now. ([Tatoeba 8331150](https://tatoeba.org/en/sentences/show/8331150), by samir_t)\n- Azekka d iṭij. — Tomorrow is a day of sun. ([Tatoeba 9307061](https://tatoeba.org/en/sentences/show/9307061), by Lkaysa)\n- Iḍelli, ass-a, azekka. — Yesterday, today, tomorrow. ([Tatoeba 9670016](https://tatoeba.org/en/sentences/show/9670016), by Iflis_Illel)\n- Aqcic-a, d mmi. — This boy is my son. ([Tatoeba 7754257](https://tatoeba.org/en/sentences/show/7754257), by K_hina)\n- Tura cfiɣ. — Now I remember. ([Tatoeba 7119045](https://tatoeba.org/en/sentences/show/7119045), by samir_t)\n\n## The week\n- Ass-a d lǧemɛa. — Today is Friday. ([Tatoeba 10518164](https://tatoeba.org/en/sentences/show/10518164), by Rafik)\n- Letnayen d ass yuɛren. — Monday is a hard day. ([Tatoeba 9210952](https://tatoeba.org/en/sentences/show/9210952), by samir_t)\n- Aseggas ameggaz a baba. — Happy year, my father. ([Tatoeba 11400569](https://tatoeba.org/en/sentences/show/11400569), by BrahimAzwawi)\n\n## The seasons\n- D anebdu tura. — Now it is summer. ([Tatoeba 9835601](https://tatoeba.org/en/sentences/show/9835601), by samir_t)\n- D tafsut. — It is spring. ([Tatoeba 7308763](https://tatoeba.org/en/sentences/show/7308763), by saidmuqrani)\n- Ḥemmleɣ ccetwa. — I like winter. ([Tatoeba 7204767](https://tatoeba.org/en/sentences/show/7204767), by Amazigh_Bedar)\n- Tewweḍ ccetwa. — Winter has arrived. ([Tatoeba 10492074](https://tatoeba.org/en/sentences/show/10492074), by samir_t)\n- Ass-a d aḍu. — Today is a day of wind. ([Tatoeba 11178602](https://tatoeba.org/en/sentences/show/11178602), by ZiraAtMeddur)\n\n## The city\n- Mmel-d abrid. — Show the road. ([Tatoeba 7536191](https://tatoeba.org/en/sentences/show/7536191), by Igider)\n- Yuɣ taḥanut. — He bought a shop. ([Tatoeba 10684811](https://tatoeba.org/en/sentences/show/10684811), by samir_t)\n- Kečč tessneḍ abrid. — You know the road. ([Tatoeba 11771804](https://tatoeba.org/en/sentences/show/11771804), by samir_t)\n- Eǧǧ tamdint. — Leave the city. ([Tatoeba 7257127](https://tatoeba.org/en/sentences/show/7257127), by Igider)\n\n## Questions\n- D acu? — What is it? ([Tatoeba 7040505](https://tatoeba.org/en/sentences/show/7040505), by ButterflyOfFire)\n- Anwa i d gma-k? — Who is your brother? ([Tatoeba 7350577](https://tatoeba.org/en/sentences/show/7350577), by Igider)\n- Anda-k tura? — Where are you now? ([Tatoeba 10314387](https://tatoeba.org/en/sentences/show/10314387), by samir_t)\n- Teẓriḍ ayɣer? — Do you know why? ([Tatoeba 9205271](https://tatoeba.org/en/sentences/show/9205271), by Rafik)\n- Amek tettiliḍ? — How are you? ([Tatoeba 7367043](https://tatoeba.org/en/sentences/show/7367043), by BahaMansoub)\n- Melmi ifukk? — When did it end? ([Tatoeba 10699999](https://tatoeba.org/en/sentences/show/10699999), by samir_t)\n\n## Books\n- Adlis-a i kečč. — This book is for you. ([Tatoeba 9268281](https://tatoeba.org/en/sentences/show/9268281), by samir_t)\n- D kečč i d aselmad. — It is you that are the teacher. ([Tatoeba 7455148](https://tatoeba.org/en/sentences/show/7455148), by Selyan)\n- Tesɛam asteqsi? — Do you all have a question? ([Tatoeba 8334610](https://tatoeba.org/en/sentences/show/8334610), by ZiriSut)\n- Xtir awal. — Choose a word. ([Tatoeba 10708232](https://tatoeba.org/en/sentences/show/10708232), by samir_t)\n- Adlis-nni d azeggaɣ. — That book is red. ([Tatoeba 8534920](https://tatoeba.org/en/sentences/show/8534920), by samir_t)\n- Iceyyeɛ tabrat s axxam. — He sent a letter to the house. ([Tatoeba 9549250](https://tatoeba.org/en/sentences/show/9549250), by samir_t)\n\n## The country\n- D talwit i bɣan medden. — It is peace that people want. ([Tatoeba 10234804](https://tatoeba.org/en/sentences/show/10234804), by samir_t)\n- Nekk seg Lezzayer. — I am from Algeria. ([Tatoeba 13371431](https://tatoeba.org/en/sentences/show/13371431), by Igider)\n- Igufaf d taddart n baba. — Igufaf is the village of my father. ([Tatoeba 9040280](https://tatoeba.org/en/sentences/show/9040280), by Igider)\n\n## Life\n- Tecbeḥ tudert. — Life is beautiful. ([Tatoeba 7128191](https://tatoeba.org/en/sentences/show/7128191), by samir_t)\n- Tafat, d tudert. — The light is life. ([Tatoeba 11281599](https://tatoeba.org/en/sentences/show/11281599), by samir_t)\n- Tayri, d tisselbi. — Love is madness. ([Tatoeba 12236874](https://tatoeba.org/en/sentences/show/12236874), by samir_t)\n- Ufiɣ targit. — I found a dream. ([Tatoeba 9432901](https://tatoeba.org/en/sentences/show/9432901), by samir_t)\n- Telha tumert! — Joy is good! ([Tatoeba 8969690](https://tatoeba.org/en/sentences/show/8969690), by AmarMecheri)\n\n## Travelling\n- Yeḥma aṭas. — It is very hot. ([Tatoeba 8362068](https://tatoeba.org/en/sentences/show/8362068), by ZiriSut)\n- Xeddmeɣ aṭas. — I work a lot. ([Tatoeba 10097550](https://tatoeba.org/en/sentences/show/10097550), by samir_t)\n- Ferrqeɣ idrimen. — I shared out money. ([Tatoeba 9078114](https://tatoeba.org/en/sentences/show/9078114), by Igider)\n- D amaḍal meqqren. — It is a world which is big. ([Tatoeba 10292684](https://tatoeba.org/en/sentences/show/10292684), by samir_t)\n\n## Songs and poems\n- Ass-a d tameɣra n weltma. — Today is the feast of my sister. ([Tatoeba 9367095](https://tatoeba.org/en/sentences/show/9367095), by Igider)\n- Nessen tizlit-a. — We know this song. ([Tatoeba 8435339](https://tatoeba.org/en/sentences/show/8435339), by samir_t)\n- Ḥemmleɣ asefru-a. — I like this poem. ([Tatoeba 12078330](https://tatoeba.org/en/sentences/show/12078330), by Rafik)\n- Ḥemmleɣ ccḍeḥ. — I like dance. ([Tatoeba 10197115](https://tatoeba.org/en/sentences/show/10197115), by Rafik)\n- Yura asefru n tayri. — He wrote a poem of love. ([Tatoeba 11350008](https://tatoeba.org/en/sentences/show/11350008), by Igider)\n"}

@@ -57,4 +57,6 @@
 "hy":{"nombre":"Armenian","donde":"Armenia and the southern Caucasus, with communities in Russia, Iran, Lebanon, France and the Americas"},
 "ka":{"nombre":"Georgian","donde":"Georgia, between the Black Sea and the Caucasus, with communities in Turkey, Iran, Russia and Azerbaijan"},
 "tk":{"nombre":"Turkmen","donde":"Turkmenistan, the north of Afghanistan and the northeast of Iran"},
-"ady":{"nombre":"Circassian (Adyghe)","donde":"Adygea and the Black Sea coast, in the Russian Caucasus, and above all Turkey, Jordan, Syria and Israel"}}
+"ady":{"nombre":"Circassian (Adyghe)","donde":"Adygea and the Black Sea coast, in the Russian Caucasus, and above all Turkey, Jordan, Syria and Israel"},
+"kab":{"nombre":"Kabyle","donde":"Kabylia, in the mountains of northern Algeria, east of Algiers, and among emigrants, above all in France"},
+"ine":{"nombre":"Proto-Indo-European","donde":"the steppes north of the Black and Caspian Seas, according to the most accepted hypothesis"}}

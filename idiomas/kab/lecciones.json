@@ -1,0 +1,586 @@
+{"niveles":[
+["A0","Las aldeas de Yuryura","Saludar, la familia, la mesa, la casa, los animales y la naturaleza.",[0,1,2,3,4,5,6,7,8,9,10,11]],
+["A1","El jinete de Masinisa","Colores, números, el cuerpo, describir, los verbos y el tiempo.",[12,13,14,15,16,17,18,19,20,21,22]],
+["A2","Tafsut, la primavera","La ciudad, preguntar, leer, el país, viajar y la música.",[23,24,25,26,27,28,29]]],
+"lecciones":[
+{"n":"Hola",
+"w":[
+["azul","azul","hola","",""],
+["ṣbaḥ lxir","sbahh ljir","buenos días","",""],
+["tanemmirt","thanemirth","gracias","",""],
+["ih","ih","sí","",""],
+["ala","ala","no","",""],
+["ar tufat","ar thufath","adiós","",""]],
+"f":[
+["fell-awen","fel-awen","a vosotros","",""],
+["a","a","oh","",""],
+["tullas","thulas","chicas","",""],
+["ini-d","ini-dh","di","",""]],
+"p":[
+["Azul fell-awen!","azul fel-awen!","¡Hola a vosotros!",[]],
+["Azul a tullas.","azul a thulas.","Hola, chicas.",[]],
+["Ini-d ar tufat.","ini-dh ar thufath.","Di adiós.",[]]],
+"g":["Un azul para todos","azul es el saludo amazigh, de Marruecos a Libia. No tiene que ver con el color. Delante del nombre de a quien llamas se pone una a: a tullas, «¡chicas!». La c siempre suena sh, y la x, como nuestra j.",[0,1,2]]},
+
+{"n":"Yo y tú",
+"w":[
+["nekk","nek","yo","",""],
+["kečč","kech","tú","",""],
+["netta","neta","él","",""],
+["nettat","netath","ella","",""],
+["nekni","nekni","nosotros","",""],
+["nutni","nuthni","ellos","",""]],
+"f":[
+["d","dh","es/y/soy","",""],
+["aqbayli","aqbaili","cabilio (hombre)/cabilio","",""],
+["inelmaden","inelmadhen","alumnos","",""]],
+"p":[
+["D nekk!","dh nek!","¡Soy yo!",[]],
+["D nettat.","dh netath.","Es ella.",[]],
+["Nekk d aqbayli.","nek dh aqbaili.","Yo soy cabilio.",[]],
+["Nekni d inelmaden.","nekni dh inelmadhen.","Nosotros somos alumnos.",[]]],
+"g":["La letra que hace de verbo","Una sola d vale por «soy», «eres» o «es». Y entre dos cosas quiere decir «y». «Tú» cambia si hablas con una mujer: kečč a él, kemm a ella.",[0,1,2,3]]},
+
+{"n":"Personas",
+"w":[
+["argaz","argaz","hombre","",""],
+["tameṭṭut","thametuth","mujer","",""],
+["aqcic","aqshish","niño","",""],
+["taqcict","thaqshishth","niña","",""],
+["ameddakel","amedakel","amigo","",""],
+["isem","isem","nombre","",""]],
+"f":[
+["neɣ","negh","o","",""],
+["sɛiɣ","sʿigh","tengo","",""]],
+"p":[
+["Nekk d argaz.","nek dh argaz.","Yo soy un hombre.",[]],
+["Nekk d tameṭṭut.","nek dh thametuth.","Yo soy una mujer.",[]],
+["Sɛiɣ taqcict.","sʿigh thaqshishth.","Tengo una niña.",[]],
+["D taqcict neɣ d tameṭṭut?","dh thaqshishth negh dh thametuth?","¿Es una niña o una mujer?",[]]],
+"g":["T delante y t detrás","Así se hace el femenino: aqcic, niño; taqcict, niña. La t suelta suena como la z de España, y por eso taqcict empieza por «tha». Fíjate en las palabras con t a los dos lados: casi todas son femeninas.",[0,1,2,3]]},
+
+{"n":"La familia",
+"w":[
+["yemma","yema","mi madre/madre","",""],
+["baba","baba","mi padre/padre","",""],
+["gma","gma","mi hermano/hermano","",""],
+["weltma","weltma","mi hermana/hermana","",""],
+["mmi","mi","mi hijo/hijo","",""],
+["yelli","yeli","mi hija/hija","",""]],
+"f":[
+["winna","wina","aquel","",""],
+["tewweḍ","thewedh","ha llegado","",""],
+["n","n","de","",""]],
+"p":[
+["Winna d baba.","wina dh baba.","Aquel es mi padre.",[]],
+["Tewweḍ yemma.","thewedh yema.","Ha llegado mi madre.",[]],
+["Sɛiɣ yelli.","sʿigh yeli.","Tengo una hija.",[]],
+["D ameddakel n gma.","dh amedakel n gma.","Es amigo de mi hermano.",[]]],
+"g":["Mi madre, sin decir «mi»","Con la familia, la palabra sola ya es «mi»: baba, mi padre. Los demás añaden algo detrás: baba-k, tu padre; baba-s, su padre. Hermano y hermana son, en su origen, «hijo de madre» e «hija de madre».",[0,1,2,3]]},
+
+{"n":"En casa de los abuelos",
+"w":[
+["jeddi","zhedi","abuelo","",""],
+["setti","seti","abuela","",""],
+["tawacult","thawashult","familia","",""],
+["medden","meden","gente","",""],
+["inebgi","inebgui","invitado","",""],
+["lǧar","ldyar","vecino","",""]],
+"f":[
+["lǧar-ik","ldyar-ik","tu vecino","",""],
+["tesɛiḍ","thesʿidh","tienes","",""],
+["da","dha","aquí","",""]],
+"p":[
+["Nekk, d lǧar-ik.","nek, dh ldyar-ik.","Yo soy tu vecino.",[]],
+["Tesɛiḍ inebgi?","thesʿidh inebgui?","¿Tienes un invitado?",[]],
+["Kečč d inebgi da.","kech dh inebgui dha.","Tú eres un invitado aquí.",[]]],
+"g":["La asamblea del pueblo","Cada pueblo cabilio se gobernaba con la tajmaɛt, la reunión de los hombres, que decidía sobre las fuentes, los caminos y las multas. Todavía existe en muchos. La ɛ es un apretón en el fondo de la garganta.",[0,1,2]]},
+
+{"n":"Pan y agua",
+"w":[
+["aɣrum","aghrum","pan","",""],
+["aman","aman","agua","",""],
+["ayefki","ayefki","leche","",""],
+["aksum","aksum","carne","",""],
+["lmelḥ","lmelhh","sal","",""],
+["seksu","seksu","cuscús","",""]],
+"f":[
+["tetteɣ","thetegh","como","",""],
+["itess","ithes","bebe (él)/bebe","",""],
+["uɣen-d","ughen-dh","compraron","",""],
+["kan","kan","solo","",""],
+["kerheɣ","kerhegh","no me gusta","",""]],
+"p":[
+["Tetteɣ aksum.","thetegh aksum.","Como carne.",[]],
+["Itess ayefki.","ithes ayefki.","Él bebe leche.",[]],
+["Uɣen-d aɣrum.","ughen-dh aghrum.","Compraron pan.",[]],
+["D aman kan.","dh aman kan.","Es solo agua.",[]],
+["Kerheɣ ayefki.","kerhegh ayefki.","No me gusta la leche.",[]]],
+"g":["El cuscús es suyo","seksu es el plato de los amazighes desde hace siglos. En 2020 la Unesco lo reconoció a la vez para Argelia, Marruecos, Túnez y Mauritania. aman, agua, es siempre plural: «las aguas».",[0,1,2,3,4]]},
+
+{"n":"Aceitunas e higos",
+"w":[
+["latay","lathai","té","",""],
+["lqahwa","lqahwa","café","",""],
+["zzit","zith","aceite","",""],
+["tateffaḥt","thathefahhth","manzana","",""],
+["azemmur","azemur","aceitunas","",""],
+["tazart","thazarth","higos","",""]],
+"f":[
+["heggaɣ-d","hegagh-dh","preparé","",""],
+["ḥemmlent","hhemlent","les gustan","",""],
+["ččan","chan","comieron","",""]],
+"p":[
+["Itess lqahwa.","ithes lqahwa.","Él bebe café.",[]],
+["Heggaɣ-d latay.","hegagh-dh lathai.","Preparé té.",[]],
+["Ḥemmlent azemmur.","hhemlent azemur.","Les gustan las aceitunas.",[]],
+["Tetteɣ tateffaḥt.","thetegh thathefahhth.","Como una manzana.",[]],
+["Ččan zzit d tazart.","chan zith dh thazarth.","Comieron aceite e higos.",[]]],
+"g":["Aceite de la montaña","Cabilia vive de sus olivos y sus higueras. La bandera lleva dos ramas de olivo. En «aceite e higos», la d ya no es «es», sino «y». Muchas palabras de la mesa, como zzit o lqahwa, vienen del árabe.",[0,1,2,3,4]]},
+
+{"n":"La casa",
+"w":[
+["axxam","ajam","casa","",""],
+["tawwurt","thawurth","puerta","",""],
+["ṭṭaq","taq","ventana","",""],
+["ṭṭabla","tabla","mesa","",""],
+["akersi","akersi","silla","",""],
+["usu","usu","cama","",""]],
+"f":[
+["derreɛ","dherreʿ","cierra","",""],
+["truḥ","thruhh","ella se fue/se fue","",""],
+["s","s","a/con","",""],
+["ta","tha","esta","",""],
+["tameqqrant","thameqrant","grande (ella)/grande","",""],
+["qqel-d","qel-dh","vuelve","",""]],
+"p":[
+["Derreɛ ṭṭaq!","dherreʿ taq!","¡Cierra la ventana!",[]],
+["Truḥ s axxam.","thruhh s ajam.","Ella se fue a casa.",[]],
+["Ta d ṭṭabla.","tha dh tabla.","Esta es una mesa.",[]],
+["D tawwurt tameqqrant.","dh thawurth thameqrant.","Es una puerta grande.",[]],
+["Qqel-d s axxam.","qel-dh s ajam.","Vuelve a casa.",[]]],
+"g":["Aquí mi casa es tu casa","Para dar la bienvenida se dice axxam d axxam-ik, «la casa es tu casa». Las casas antiguas, de piedra y teja, tenían las paredes pintadas por las mujeres con dibujos geométricos.",[0,1,2,3,4]]},
+
+{"n":"Animales de casa",
+"w":[
+["aqjun","aqzhun","perro","",""],
+["amcic","amshish","gato","",""],
+["aɛewdiw","aʿeudhiu","caballo","",""],
+["tafunast","thafunasth","vaca","",""],
+["ulli","uli","ovejas","",""],
+["afrux","afruj","pájaro","",""]],
+"f":[
+["yesɛa","yesʿa","él tiene/tiene","",""],
+["itett","ithet","come (él)/come","",""],
+["iseglaf","iseglaf","ladra","",""],
+["nesɛa","nesʿa","tenemos","",""],
+["mačči","machi","no (delante de un nombre)/no","",""]],
+"p":[
+["Yesɛa aqjun.","yesʿa aqzhun.","Él tiene un perro.",[]],
+["Aqjun iseglaf.","aqzhun iseglaf.","El perro ladra.",[]],
+["Amcic itett aɣrum.","amshish ithet aghrum.","El gato come pan.",[]],
+["Nesɛa tafunast.","nesʿa thafunasth.","Tenemos una vaca.",[]],
+["Mačči d amcic. D aqjun.","machi dh amshish. dh aqzhun.","No es un gato. Es un perro.",[]]],
+"g":["Los jinetes sin silla","Hace más de dos mil años, los jinetes de Numidia eran famosos en todo el Mediterráneo. Montaban sin silla ni riendas, guiando al caballo con una cuerda al cuello, y lanzaban jabalinas al galope. Lucharon con Aníbal y también contra él.",[0,1,2,3,4]]},
+
+{"n":"Animales salvajes",
+"w":[
+["aslem","aslem","pez","",""],
+["uccen","ushen","chacal","",""],
+["izem","izem","león","",""],
+["ilef","ilef","jabalí","",""],
+["igider","iguidher","águila","",""],
+["ilu","ilu","elefante","",""]],
+"f":[
+["walaɣ","walagh","vi","",""],
+["aɣersiw","aghersiu","animal","",""],
+["yenɣa","yengha","mató","",""]],
+"p":[
+["Walaɣ uccen.","walagh ushen.","Vi un chacal.",[]],
+["Igider d afrux.","iguidher dh afruj.","El águila es un pájaro.",[]],
+["Izem d aɣersiw.","izem dh aghersiu.","El león es un animal.",[]],
+["Yenɣa ilef.","yengha ilef.","Mató un jabalí.",[]]],
+"g":["Leones y elefantes","En el Atlas hubo leones hasta el siglo XX, y elefantes hasta tiempos de Roma: con ellos hacían la guerra Cartago y los reyes númidas. En los cuentos, el listo es el chacal, uccen, como aquí el zorro.",[0,1,2,3]]},
+
+{"n":"El cielo",
+"w":[
+["iṭij","itizh","sol","",""],
+["aggur","agur","luna/mes","",""],
+["itri","ithri","estrella","",""],
+["igenni","igueni","cielo","",""],
+["ageffur","aguefur","lluvia","",""],
+["adfel","adhfel","nieve","",""]],
+"f":[
+["neḥwaǧ","nehhwady","necesitamos","",""],
+["yuli","yuli","subió","",""]],
+"p":[
+["Iṭij d itri.","itizh dh ithri.","El sol es una estrella.",[]],
+["Neḥwaǧ ageffur.","nehhwady aguefur.","Necesitamos lluvia.",[]],
+["D ageffur neɣ d adfel?","dh aguefur negh dh adhfel?","¿Es lluvia o nieve?",[]],
+["Yuli s aggur.","yuli s agur.","Subió a la luna.",[]]],
+"g":["La novia de la lluvia","Cuando no llovía, los niños iban de casa en casa con un cucharón vestido de novia, Anẓar o «la prometida de la lluvia». Anẓar era el antiguo señor de la lluvia. El sol, iṭij, y la luna, aggur, son los dos masculinos.",[0,1,2,3]]},
+
+{"n":"Montañas y ríos",
+"w":[
+["adrar","adhrar","montaña","",""],
+["asif","asif","río","",""],
+["ilel","ilel","mar","",""],
+["aseklu","aseklu","árbol","",""],
+["ajeǧǧig","azhedyig","flor","",""],
+["azru","azru","piedra","",""]],
+"f":[
+["nuli","nuli","subimos","",""],
+["wa","wa","esto/este","",""],
+["tgezmeḍ","thguezmedh","cortaste","",""]],
+"p":[
+["Nuli s adrar.","nuli s adhrar.","Subimos a la montaña.",[]],
+["D asif wa?","dh asif wa?","¿Esto es un río?",[]],
+["Tgezmeḍ aseklu.","thguezmedh aseklu.","Cortaste un árbol.",[]]],
+"g":["Montaña de montañas","Cabilia es la sierra de Yuryura, que en cabilio se escribe Ǧerǧer. Su cima, a 2.308 metros, se llama Lalla Xliǧa. En invierno se cubre de nieve, a menos de cincuenta kilómetros del mar.",[0,1,2]]},
+
+{"n":"Colores",
+"w":[
+["azeggaɣ","azegagh","rojo","",""],
+["amellal","amelal","blanco","",""],
+["aberkan","aberkan","negro","",""],
+["azegzaw","azegzau","verde","",""],
+["anili","anili","azul","",""],
+["awraɣ","auragh","amarillo","",""]],
+"p":[
+["Adfel d amellal.","adhfel dh amelal.","La nieve es blanca.",[]],
+["Iṭij d awraɣ.","itizh dh auragh.","El sol es amarillo.",[]],
+["Sɛiɣ amcic d aberkan.","sʿigh amshish dh aberkan.","Tengo un gato negro.",[]],
+["D azegzaw, mačči d awraɣ.","dh azegzau, machi dh auragh.","Es verde, no amarillo.",[]]],
+"g":["El azul nuevo","azegzaw era a la vez el verde de la hierba y el azul del cielo. Para distinguirlos se usa ahora anili, una palabra culta que viene del índigo.",[]]},
+
+{"n":"Del uno al seis",
+"w":[
+["yiwen","yiwen","uno/un","",""],
+["sin","sin","dos","",""],
+["tlata","thlatha","tres","",""],
+["rebɛa","rebʿa","cuatro","",""],
+["xemsa","jemsa","cinco","",""],
+["setta","seta","seis","",""]],
+"f":[
+["ruḥet","ruhheth","id","",""],
+["yerẓa","yerza","rompió","",""],
+["tesɛam","thesʿam","tenéis","",""]],
+"p":[
+["Yiwen, sin, tlata, ruḥet!","yiwen, sin, thlatha, ruhheth!","Uno, dos, tres, ¡id!",[]],
+["Yerẓa yiwen n ṭṭaq.","yerza yiwen n taq.","Rompió una ventana.",[]],
+["Tesɛam yiwen?","thesʿam yiwen?","¿Tenéis uno?",[]]],
+"g":["Solo dos son propios","yiwen y sin son amazighes. Desde el tres se cuenta con los números del árabe. Los antiguos, kraḍ, kkuẓ, semmus, han vuelto en los libros y en las escuelas.",[0,1,2]]},
+
+{"n":"Del siete al mil",
+"w":[
+["sebɛa","sebʿa","siete","",""],
+["tmanya","thmanya","ocho","",""],
+["tesɛa","thesʿa","nueve/ella tiene","",""],
+["ɛecra","ʿeshra","diez","",""],
+["meyya","meya","cien","",""],
+["alef","alef","mil","",""]],
+"f":[
+["attan","atan","ya son","",""],
+["yemcac","yemshash","gatos","",""],
+["iseggasen","isegasen","años","",""],
+["i","i","que/para","",""]],
+"p":[
+["Attan d sebɛa.","atan dh sebʿa.","Ya son las siete.",[]],
+["Tesɛa aqjun d setta n yemcac.","thesʿa aqzhun dh seta n yemshash.","Ella tiene un perro y seis gatos.",[]],
+["Tmanya n iseggasen i tesɛa.","thmanya n isegasen i thesʿa.","Ocho años tiene.",[]]],
+"g":["Nueve o «ella tiene»","tesɛa se escribe igual en los dos casos: se distinguen por la frase. Con los números va una n en medio, «de»: setta n yemcac, «seis de gatos».",[0,1,2]]},
+
+{"n":"El cuerpo",
+"w":[
+["aqerruy","aqerrui","cabeza","",""],
+["allen","alen","ojos","",""],
+["afus","afus","mano","",""],
+["aḍar","adhar","pie/pierna","",""],
+["ul","ul","corazón","",""],
+["imi","imi","boca","",""]],
+"f":[
+["iqqen","iqen","cerró","",""],
+["teldi-d","theldi-dh","ella abrió/abrió","",""]],
+"p":[
+["Sɛiɣ ul.","sʿigh ul.","Tengo un corazón.",[]],
+["Iqqen imi.","iqen imi.","Cerró la boca.",[]],
+["Teldi-d allen.","theldi-dh alen.","Ella abrió los ojos.",[]],
+["Afus s afus.","afus s afus.","Mano a mano.",[]]],
+"g":["Un ojo muy distinto","allen, ojos, no se parece nada a su singular, tiṭ, ojo. Como «voy» y «fui» en español, vienen de palabras diferentes. En el verbo, t- delante es «ella», e i- o y-, «él».",[0,1,2,3]]},
+
+{"n":"Grande y pequeño",
+"w":[
+["ameqqran","ameqran","grande","",""],
+["amecṭuḥ","ameshtuhh","pequeño","",""],
+["yelha","yelha","es bueno","",""],
+["diri","dhiri","es malo","",""],
+["ajdid","azhdhidh","nuevo","",""],
+["aqdim","aqdhim","viejo","",""]],
+"f":[
+["wass","was","el día","",""],
+["tukerḍa","thukerdha","robar","",""],
+["Ṛebbi","rebi","Dios","",""],
+["bniɣ","bnigh","construí","",""]],
+"p":[
+["Yelha wass.","yelha was.","El día es bueno.",[]],
+["D aqjun amecṭuḥ.","dh aqzhun ameshtuhh.","Es un perro pequeño.",[]],
+["Diri tukerḍa.","dhiri thukerdha.","Robar es malo.",[]],
+["Ameqqran d Ṛebbi.","ameqran dh rebi.","Dios es grande.",[]],
+["Bniɣ axxam d ajdid.","bnigh ajam dh azhdhidh.","Construí una casa nueva.",[]]],
+"g":["Palabras que cambian de traje","ass es «día», pero detrás del verbo se convierte en wass. A los nombres les pasa siempre que van detrás del verbo o de una preposición: abrid, camino, se vuelve webrid.",[0,1,2,3,4]]},
+
+{"n":"Bonito y frío",
+"w":[
+["yecbeḥ","yeshbehh","es bonito","",""],
+["yeḥma","yehhma","está caliente","",""],
+["semmeḍ","semedh","está frío/frío","",""],
+["ɣezzif","ghezif","es largo/largo","",""],
+["yeshel","yeshel","es fácil","",""],
+["yewɛer","yeuʿer","es difícil","",""]],
+"f":[
+["lḥal","lhhal","el tiempo","",""],
+["webrid","webridh","el camino","",""],
+["ameddakel-iw","amedakel-iu","mi amigo","",""],
+["ufham","ufham","entender","",""]],
+"p":[
+["Semmeḍ lḥal.","semedh lhhal.","El tiempo está frío.",[]],
+["Ɣezzif webrid.","ghezif webridh.","El camino es largo.",[]],
+["Ameddakel-iw yecbeḥ.","amedakel-iu yeshbehh.","Mi amigo es bonito.",[]],
+["Yewɛer i ufham.","yeuʿer i ufham.","Es difícil para entender.",[]]],
+"g":["Ser frío es un verbo","«Ser bonito» o «ser difícil» se dicen con un verbo: yecbeḥ es «es bonito», todo junto. Y suele ir delante: ɣezzif webrid, «largo es el camino».",[0,1,2,3]]},
+
+{"n":"Ir y venir",
+"w":[
+["ruḥ","ruhh","ve/vete","",""],
+["as","as","ven","",""],
+["ečč","ech","come (tú)/come","",""],
+["sew","seu","bebe (tú)/bebe","",""],
+["gen","guen","duerme","",""],
+["wali","wali","mira","",""]],
+"f":[
+["tiḥdayin","thihhdhayin","las chicas","",""]],
+"p":[
+["Sew aman.","seu aman.","Bebe agua.",[]],
+["Ečč aksum.","ech aksum.","Come carne.",[]],
+["Wali s igenni.","wali s igueni.","Mira al cielo.",[]],
+["Wali tiḥdayin.","wali thihhdhayin.","Mira a las chicas.",[]]],
+"g":["Los verbos en el diccionario","En cabilio el verbo se busca por la orden: ečč, «come», es también el nombre del verbo «comer». Para pedirlo a varios se añade -t o -et: ruḥ, ve; ruḥet, id.",[0,1,2,3]]},
+
+{"n":"Hablar y escribir",
+"w":[
+["mmeslay","meslai","habla","",""],
+["ɣer","gher","lee/a","",""],
+["aru","aru","escribe","",""],
+["yeẓra","yezra","sabe","",""],
+["yebɣa","yebgha","quiere","",""],
+["xdem","jdhem","trabaja","",""]],
+"f":[
+["isem-ik","isem-ik","tu nombre","",""],
+["laɛqel","laʿqel","calma","",""],
+["ɣer-it","gher-ith","léelo","",""],
+["kra","kra","algo","",""]],
+"p":[
+["Aru isem-ik.","aru isem-ik.","Escribe tu nombre.",[]],
+["Mmeslay s laɛqel.","meslai s laʿqel.","Habla con calma.",[]],
+["Ɣer-it!","gher-ith!","¡Léelo!",[]],
+["Aru kra.","aru kra.","Escribe algo.",[]]],
+"g":["Letras latinas y tifinagh","El cabilio se escribe sobre todo con letras latinas, según las normas que fijó Mouloud Mammeri. También se usa el tifinagh, heredero de las letras que se grababan en piedra en tiempos de Masinisa. La ⵣ de la bandera es la suya.",[0,1,2,3]]},
+
+{"n":"Hoy y mañana",
+"w":[
+["ass-a","as-a","hoy","",""],
+["azekka","azeka","mañana","",""],
+["iḍelli","idheli","ayer","",""],
+["tura","thura","ahora","",""],
+["ass","as","día","",""],
+["iḍ","idh","noche","",""]],
+"f":[
+["cfiɣ","shfigh","me acuerdo","",""],
+["aqcic-a","aqshish-a","este niño","",""]],
+"p":[
+["Ruḥ tura.","ruhh thura.","Vete ahora.",[]],
+["Azekka d iṭij.","azeka dh itizh.","Mañana es día de sol.",[]],
+["Iḍelli, ass-a, azekka.","idheli, as-a, azeka.","Ayer, hoy, mañana.",[]],
+["Aqcic-a, d mmi.","aqshish-a, dh mi.","Este niño es mi hijo.",[]],
+["Tura cfiɣ.","thura shfigh.","Ahora me acuerdo.",[]]],
+"g":["Una a para señalar","Detrás del nombre, -a es «este»: aqcic-a, este niño. Con ass, día, hace «hoy»: ass-a, «este día». El de lejos es -nni o -in: aqcic-nni, ese niño.",[0,1,2,3,4]]},
+
+{"n":"La semana",
+"w":[
+["letnayen","lethnayen","lunes","",""],
+["lǧemɛa","ldyemʿa","viernes","",""],
+["ssebt","sebth","sábado","",""],
+["lḥedd","lhhed","domingo","",""],
+["dduṛt","durth","semana","",""],
+["aseggas","asegas","año","",""]],
+"f":[
+["yuɛren","yuʿren","difícil","",""],
+["ameggaz","amegaz","feliz","",""]],
+"p":[
+["Ass-a d lǧemɛa.","as-a dh ldyemʿa.","Hoy es viernes.",[]],
+["Letnayen d ass yuɛren.","lethnayen dh as yuʿren.","El lunes es un día difícil.",[]],
+["Aseggas ameggaz a baba.","asegas amegaz a baba.","Feliz año, papá.",[]]],
+"g":["Un año muy largo","El año nuevo amazigh, Yennayer, se celebra el 12 de enero, y desde 2018 es fiesta oficial en Argelia. Su calendario empieza 950 años antes que el nuestro, en recuerdo de Sesonquis, un faraón de origen libio.",[0,1,2]]},
+
+{"n":"Las estaciones",
+"w":[
+["tafsut","thafsuth","primavera","",""],
+["anebdu","anebdhu","verano","",""],
+["lexrif","lejrif","otoño","",""],
+["ccetwa","shethwa","invierno","",""],
+["aḍu","adhu","viento","",""],
+["ssaɛa","saʿa","hora","",""]],
+"f":[
+["ḥemmleɣ","hhemlegh","me gusta","",""]],
+"p":[
+["D anebdu tura.","dh anebdhu thura.","Ahora es verano.",[]],
+["D tafsut.","dh thafsuth.","Es primavera.",[]],
+["Ḥemmleɣ ccetwa.","hhemlegh shethwa.","Me gusta el invierno.",[]],
+["Tewweḍ ccetwa.","thewedh shethwa.","Ha llegado el invierno.",[]],
+["Ass-a d aḍu.","as-a dh adhu.","Hoy es día de viento.",[]]],
+"g":["Tafsut, la Primavera","En marzo de 1980 el gobierno prohibió una conferencia de Mammeri sobre poesía cabilia, y la gente salió a la calle. Fue la Primavera Bereber, Tafsut Imaziɣen. Cada 20 de abril se recuerda.",[0,1,2,3,4]]},
+
+{"n":"La ciudad",
+"w":[
+["tamdint","thamdint","ciudad","",""],
+["abrid","abridh","camino","",""],
+["taḥanut","thahhanuth","tienda","",""],
+["aɣerbaz","agherbaz","escuela","",""],
+["ssuq","suq","mercado","",""],
+["tala","thala","fuente","",""]],
+"f":[
+["mmel-d","mel-dh","muestra","",""],
+["yuɣ","yugh","compró","",""],
+["tessneḍ","thesnedh","te sabes","",""],
+["eǧǧ","edy","deja","",""]],
+"p":[
+["Mmel-d abrid.","mel-dh abridh.","Muestra el camino.",[]],
+["Yuɣ taḥanut.","yugh thahhanuth.","Compró una tienda.",[]],
+["Kečč tessneḍ abrid.","kech thesnedh abridh.","Tú te sabes el camino.",[]],
+["Eǧǧ tamdint.","edy thamdint.","Deja la ciudad.",[]]],
+"g":["El col de las retamas","La ciudad más conocida de Cabilia es Tizi Uzu, Tizi Wezzu: tizi es un paso de montaña, y uzzu, la retama espinosa. La tala, la fuente, era el lugar de reunión de las mujeres.",[0,1,2,3]]},
+
+{"n":"Preguntas",
+"w":[
+["acu","ashu","qué","",""],
+["anwa","anwa","quién","",""],
+["anda","anda","dónde","",""],
+["melmi","melmi","cuándo","",""],
+["ayɣer","aigher","por qué","",""],
+["amek","amek","cómo","",""]],
+"f":[
+["gma-k","gma-k","tu hermano","",""],
+["anda-k","anda-k","dónde estás","",""],
+["teẓriḍ","thezridh","sabes","",""],
+["tettiliḍ","thetilidh","estás","",""],
+["ifukk","ifuk","se acabó","",""]],
+"p":[
+["D acu?","dh ashu?","¿Qué es?",[]],
+["Anwa i d gma-k?","anwa i dh gma-k?","¿Quién es tu hermano?",[]],
+["Anda-k tura?","anda-k thura?","¿Dónde estás ahora?",[]],
+["Teẓriḍ ayɣer?","thezridh aigher?","¿Sabes por qué?",[]],
+["Amek tettiliḍ?","amek thetilidh?","¿Cómo estás?",[]],
+["Melmi ifukk?","melmi ifuk?","¿Cuándo se acabó?",[]]],
+"g":["Tú, por delante y por detrás","El «tú» abraza al verbo: t- delante y -ḍ detrás, teẓriḍ, sabes; tettiliḍ, estás. El saludo de cada día es amek i telliḍ, ¿cómo estás?",[0,1,2,3,4,5]]},
+
+{"n":"Libros",
+"w":[
+["adlis","adhlis","libro","",""],
+["tabrat","thabrath","carta","",""],
+["awal","awal","palabra","",""],
+["tutlayt","thuthlaith","lengua","",""],
+["aselmad","aselmadh","maestro","",""],
+["asteqsi","astheqsi","pregunta","",""]],
+"f":[
+["adlis-a","adhlis-a","este libro","",""],
+["xtir","jthir","elige","",""],
+["adlis-nni","adhlis-ni","ese libro","",""],
+["iceyyeɛ","isheyeʿ","envió","",""]],
+"p":[
+["Adlis-a i kečč.","adhlis-a i kech.","Este libro es para ti.",[]],
+["D kečč i d aselmad.","dh kech i dh aselmadh.","Eres tú el maestro.",[]],
+["Tesɛam asteqsi?","thesʿam astheqsi?","¿Tenéis una pregunta?",[]],
+["Xtir awal.","jthir awal.","Elige una palabra.",[]],
+["Adlis-nni d azeggaɣ.","adhlis-ni dh azegagh.","Ese libro es rojo.",[]],
+["Iceyyeɛ tabrat s axxam.","isheyeʿ thabrath s ajam.","Envió una carta a casa.",[]]],
+"g":["El poeta errante","Si Mohand (hacia 1848-1905) lo perdió todo cuando los franceses quemaron su pueblo y ejecutaron a su padre. Pasó la vida a pie, componiendo poemas de nueve versos que, según se cuenta, juró no repetir nunca. Los guardó la memoria de la gente.",[0,1,2,3,4,5]]},
+
+{"n":"El país",
+"w":[
+["tamurt","thamurth","país/tierra","",""],
+["taddart","thadarth","pueblo","",""],
+["Leqbayel","leqbayel","cabilios","",""],
+["taqbaylit","thaqbailith","lengua cabilia/cabilio","",""],
+["Lezzayer","lezayer","Argelia/Argel","",""],
+["talwit","thalwith","paz","",""]],
+"f":[
+["bɣan","bghan","quiere (la gente)/quieren","",""],
+["seg","seg","de (un sitio)/de","",""],
+["Igufaf","igufaf","Igufaf","","Un pueblo de Cabilia."]],
+"p":[
+["D talwit i bɣan medden.","dh thalwith i bghan meden.","Es paz lo que quiere la gente.",[]],
+["Nekk seg Lezzayer.","nek seg lezayer.","Yo soy de Argelia.",[]],
+["Igufaf d taddart n baba.","igufaf dh thadarth n baba.","Igufaf es el pueblo de mi padre.",[]]],
+"g":["El reino de Masinisa","En el siglo II antes de Cristo, Masinisa unió Numidia, desde el actual Túnez hasta el oeste de Argelia. De esa época quedan grandes tumbas de piedra, como el Medracén, con sesenta columnas. El tamazight es oficial en Argelia desde 2016.",[0,1,2]]},
+
+{"n":"La vida",
+"w":[
+["tayri","thairi","amor","",""],
+["tumert","thumerth","alegría","",""],
+["tugdi","thugdhi","miedo","",""],
+["targit","tharguith","sueño","",""],
+["tudert","thudherth","vida","",""],
+["tamettant","thametant","muerte","",""]],
+"f":[
+["tecbeḥ","theshbehh","es bonita","",""],
+["tafat","thafath","la luz","",""],
+["ufiɣ","ufigh","encontré","",""],
+["tisselbi","thiselbi","locura","",""],
+["telha","thelha","es buena","",""]],
+"p":[
+["Tecbeḥ tudert.","theshbehh thudherth.","La vida es bonita.",[]],
+["Tafat, d tudert.","thafath, dh thudherth.","La luz es vida.",[]],
+["Tayri, d tisselbi.","thairi, dh thiselbi.","El amor es locura.",[]],
+["Ufiɣ targit.","ufigh tharguith.","Encontré un sueño.",[]],
+["Telha tumert!","thelha thumerth!","¡La alegría es buena!",[]]],
+"g":["Ella es buena","«Vida», «amor» y «alegría» son femeninas, y el verbo cambia con ellas: yelha, él es bueno; telha, ella es buena. Basta con mirar la primera letra.",[0,1,2,3,4]]},
+
+{"n":"De viaje",
+"w":[
+["takerrust","thakerrusth","coche","",""],
+["tamacint","thamashint","tren","",""],
+["asafag","asafag","avión","",""],
+["idrimen","idhrimen","dinero","",""],
+["amaḍal","amadhal","mundo","",""],
+["aṭas","atas","mucho","",""]],
+"f":[
+["xeddmeɣ","jedmegh","trabajo","",""],
+["ferrqeɣ","ferrqegh","repartí","",""],
+["meqqren","meqren","que es grande","",""]],
+"p":[
+["Yeḥma aṭas.","yehhma atas.","Está muy caliente.",[]],
+["Xeddmeɣ aṭas.","jedmegh atas.","Trabajo mucho.",[]],
+["Ferrqeɣ idrimen.","ferrqegh idhrimen.","Repartí dinero.",[]],
+["D amaḍal meqqren.","dh amadhal meqren.","Es un mundo que es grande.",[]]],
+"g":["Cabilia en Francia","Desde hace más de un siglo, muchos cabilios emigran a Francia para trabajar. Hoy quizá un millón viva fuera de Argelia. Palabras como asafag, avión, de «volar», se han creado hace poco para no usar las francesas.",[0,1,2,3]]},
+
+{"n":"Canciones y poemas",
+"w":[
+["tizlit","thizlith","canción","",""],
+["ccḍeḥ","shdhehh","baile","",""],
+["aẓawan","azawan","música","",""],
+["tameɣra","thameghra","fiesta","",""],
+["tilelli","thileli","libertad","",""],
+["asefru","asefru","poema","",""]],
+"f":[
+["nessen","nesen","conocemos","",""],
+["tizlit-a","thizlith-a","esta canción","",""],
+["asefru-a","asefru-a","este poema","",""],
+["yura","yura","escribió","",""]],
+"p":[
+["Ass-a d tameɣra n weltma.","as-a dh thameghra n weltma.","Hoy es la fiesta de mi hermana.",[]],
+["Nessen tizlit-a.","nesen thizlith-a.","Conocemos esta canción.",[]],
+["Ḥemmleɣ asefru-a.","hhemlegh asefru-a.","Me gusta este poema.",[]],
+["Ḥemmleɣ ccḍeḥ.","hhemlegh shdhehh.","Me gusta el baile.",[]],
+["Yura asefru n tayri.","yura asefru n thairi.","Escribió un poema de amor.",[]]],
+"g":["A Vava Inouva","En los años setenta el cantante Idir puso música a un cuento de invierno, «A Vava Inuva», y dio la vuelta al mundo. Lounès Matoub, otro cantante muy querido, cantó toda su vida por la lengua y la libertad. Lo mataron en 1998.",[0,1,2,3,4]]}]}

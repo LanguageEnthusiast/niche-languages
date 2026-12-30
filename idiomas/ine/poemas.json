@@ -1,0 +1,25 @@
+{"titulo":"La fábula de Schleicher",
+"texto":"En 1868 el lingüista alemán August Schleicher se atrevió a escribir un cuento entero en protoindoeuropeo. Esta es su versión, ya en dominio público. Se parece mucho al sánscrito, porque entonces se creía que era la hija más fiel. Hoy se reconstruye de otra manera, como en las lecciones: compara avis con h₂ówis. Toca un verso para ver la traducción y las palabras.",
+
+"poemas":[
+{"a":"August Schleicher",
+"n":"La oveja y los caballos",
+"d":"1868",
+"c":"El primer texto escrito en una lengua reconstruida.",
+"v":[
+["Avis, jasmin varnā na ā ast,","awis, yasmin warnaa na aa ast,","Una oveja que no tenía lana",[["avis","awis","oveja"],["jasmin","yasmin","en la que"],["varnā","warnaa","lana"],["na","na","no"],["ast","ast","era"]]],
+["dadarka akvams,","dadarka akwams,","vio unos caballos:",[["dadarka","dadarka","vio"],["akvams","akwams","caballos"]]],
+["tam, vāgham garum vaghantam,","tam, waagham garum waghantam,","uno llevaba un carro pesado;",[["vāgham","waagham","carro"],["garum","garum","pesado"],["vaghantam","waghantam","llevando"]]],
+["tam, bhāram magham,","tam, bhaaram magham,","otro, una gran carga,",[["bhāram","bhaaram","carga"],["magham","magham","grande"]]],
+["tam, manum āku bharantam.","tam, manum aaku bharantam.","y otro, deprisa, a un hombre.",[["manum","manum","a un hombre"],["āku","aaku","deprisa"],["bharantam","bharantam","llevando"]]],
+["Avis akvabhjams ā vavakat:","awis akwabəhyams aa wawakat:","La oveja dijo a los caballos:",[["akvabhjams","akwabəhyams","a los caballos"],["vavakat","wawakat","dijo"]]],
+["„kard aghnutai mai vidanti manum akvams agantam.“","kard agəhnutai mai widanti manum akwams agantam.","«Se me encoge el corazón al ver al hombre guiar caballos».",[["kard","kard","corazón"],["aghnutai","agəhnutai","se encoge"],["mai","mai","a mí"],["vidanti","widanti","viendo"],["agantam","agantam","guiando"]]],
+["Akvāsas ā vavakant:","akwaasas aa wawakant:","Los caballos dijeron:",[["akvāsas","akwaasas","caballos"],["vavakant","wawakant","dijeron"]]],
+["„krudhi avai, kard aghnutai vividvant-svas:","krudhi awai, kard agəhnutai wiwidwantswas:","«Oye, oveja, a nosotros se nos encoge al ver esto:",[["krudhi","krudhi","oye"],["avai","awai","oveja"]]],
+["manus patis varnām avisāms karnauti svabhjam gharmam vastram","manus patis warnaam awisaams karnauti swabəhyam gharmam wastram","el hombre, el señor, se hace con la lana de las ovejas un vestido caliente,",[["patis","patis","señor"],["avisāms","awisaams","de las ovejas"],["karnauti","karnauti","hace"],["svabhjam","swabəhyam","para sí"],["gharmam","gharmam","caliente"],["vastram","wastram","vestido"]]],
+["avibhjams ka varnā na asti.“","awibəhyams ka warnaa na asti.","y las ovejas no tienen lana».",[["avibhjams","awibəhyams","para las ovejas"],["ka","ka","y"],["asti","asti","es"]]],
+["Tat kukruvants avis agram ā bhugat.","tat kukruwants awis agram aa bhugat.","Al oír esto, la oveja huyó al campo.",[["tat","tat","esto"],["kukruvants","kukruwants","habiendo oído"],["agram","agram","al campo"],["bhugat","bhugat","huyó"]]]],
+"q":[
+["¿Qué le falta a la oveja?","La lana","El dueño","La hierba"],
+["¿Por qué le dan pena los caballos?","Porque el hombre los guía","Porque tienen hambre","Porque están solos"],
+["¿Qué le contestan los caballos?","Que el hombre se hace ropa con su lana","Que se vaya","Que cante"]]}]}

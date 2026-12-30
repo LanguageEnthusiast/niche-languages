@@ -18,7 +18,7 @@ function tarjeta(I){
 const fecha=I=>general().fechas?.[I.codigo]||(I.codigo===general().ultimo?2:hechas(I)?1:0);
 const ORDEN={recientes:l=>l.sort((a,b)=>fecha(b)-fecha(a)),hechas:l=>ORDEN.recientes(l).sort((a,b)=>hechas(b)-hechas(a)),nuevos:l=>l.reverse()};
 // buscador: por nombre en español o en la propia lengua, sin distinguir mayúsculas ni tildes
-const llano=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().trim();
+const llano=s=>s.normalize('NFD').replace(/[\p{M}\u00ad]/gu,'').toLowerCase().trim();
 function lista(){const o=general().orden,k=Object.hasOwn(ORDEN,o)?o:'recientes',q=llano($('busca').value),hay=ORDEN[k]([...indice]).filter(I=>llano(I.nombre+' '+I.propio).includes(q)),suyas=hay.filter(toca),l=q&&!suyas.length?hay:suyas; // al buscar por nombre, si no está en este grupo se mira en el otro
  $('muertas').hidden=!indice.some(I=>I.historica);$('muertas').ariaPressed=String(vista.muertas&&!vista.inventadas);$('inventadas').hidden=!indice.some(I=>I.inventada);$('inventadas').ariaPressed=String(vista.inventadas);
  $('orden').value=k;$('tarjetas').innerHTML=l.map(tarjeta).join('');$('nada').textContent=l.length?'':T`No hay ningún idioma que se llame «${$('busca').value.trim()}».`;return l}
