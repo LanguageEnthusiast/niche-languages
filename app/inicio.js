@@ -2,7 +2,7 @@
 import {$,json,abrir,vestir} from './motor.js';
 import {creditos,aviso} from './creditos.js';
 import {T,EN,enLengua} from './lengua.js';
-import {migrar,copia,traer,usar,general,ajustar,hechas} from './progreso.js';
+import {migrar,copia,traer,usar,general,ajustar,hechas,racha} from './progreso.js';
 const NOMBRE='Niche Languages';
 let indice=[],todos=[],ctl; // todos: el registro entero, para el progreso; indice: los que hay en la lengua de la app
 // de entrada solo salen las lenguas vivas; el botón de la portada y el del mapa cambian a las muertas (historica). Las inventadas (inventada) van aparte, con su botón, y no salen en el mapa
@@ -23,7 +23,7 @@ function lista(){const o=general().orden,k=Object.hasOwn(ORDEN,o)?o:'recientes',
  $('muertas').hidden=!indice.some(I=>I.historica);$('muertas').ariaPressed=String(vista.muertas&&!vista.inventadas);$('inventadas').hidden=!indice.some(I=>I.inventada);$('inventadas').ariaPressed=String(vista.inventadas);
  $('orden').value=k;$('tarjetas').innerHTML=l.map(tarjeta).join('');$('nada').textContent=l.length?'':T`No hay ningún idioma que se llame «${$('busca').value.trim()}».`;return l}
 function inicio(){
- vestir();document.title=NOMBRE;$('home').hidden=$('play').hidden=true;$('inicio').hidden=false;$('ordenar').hidden=$('busca').hidden=indice.length<2;$('vermapa').hidden=!indice.some(I=>I.punto);$('busca').value='';lista();$('guardar').hidden=!copia(todos);$('parcial').textContent=EN&&indice.length<todos.length?T`Por ahora hay ${indice.length} de ${todos.length} cursos en inglés. Los demás están en español.`:''}
+ vestir();document.title=NOMBRE;$('home').hidden=$('play').hidden=true;$('inicio').hidden=false;$('ordenar').hidden=$('busca').hidden=indice.length<2;$('vermapa').hidden=!indice.some(I=>I.punto);$('busca').value='';lista();const d=racha();$('racha').textContent=!d?'':d===1?T`Racha: 1 día`:T`Racha: ${d} días seguidos`;$('guardar').hidden=!copia(todos);$('parcial').textContent=EN&&indice.length<todos.length?T`Por ahora hay ${indice.length} de ${todos.length} cursos en inglés. Los demás están en español.`:''}
 function falla(e){vestir();$('mundo').hidden=$('creditos').hidden=$('ordenar').hidden=$('busca').hidden=$('vermapa').hidden=$('muertas').hidden=$('inventadas').hidden=true;$('nada').textContent='';$('home').hidden=$('play').hidden=true;$('inicio').hidden=false;
  $('tarjetas').innerHTML=`<li class="aviso"><h2>${T`No se ha podido cargar`}</h2><p>${location.protocol==='file:'?T`La app no funciona abriendo el archivo directamente. Ejecuta «python -m http.server 8000» en su carpeta y abre http://localhost:8000.`:T`Comprueba la conexión y vuelve a intentarlo.`}</p><button class="seguir" data-otra>${T`Volver a intentarlo`}</button></li>`;console.error(e)}
 

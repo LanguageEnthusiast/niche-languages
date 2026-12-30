@@ -1,5 +1,5 @@
 // Motor de los cursos, igual para todos los idiomas. Aquí no va nada de ninguno: lo suyo está en idiomas/<codigo>/ (formato en CLAUDE.md)
-import {leer,guardar} from './progreso.js';
+import {leer,guardar,hoy} from './progreso.js';
 import {T,EN,enCurso,enLecciones,enPoemas,enLecturas,enAlfabeto} from './lengua.js';
 export const $=i=>document.getElementById(i);
 const pide=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('No se encuentra '+u);return r});
@@ -203,7 +203,7 @@ function finish(){
   $('stage').innerHTML=`<div class="end"><h2>${RD[n].n}</h2><div class="n">${pc} %</div><p>${T`${S.ok} de ${S.n} preguntas bien a la primera.`}</p><div class="acts">${n<RD.length-1?`<button class="go" data-r="${n+1}">${T`Siguiente: ${RD[n+1].n}`}</button>`:''}<button class="alt" data-r="${n}">${T`Volver a leerlo`}</button><button class="alt" data-home="lect">${T`Ver las lecturas`}</button></div></div>`;return}
  if(S.f!=null){const pc=Math.round(S.ok/S.n*100),f=S.f;if(!S.fin){D.abc[f]=Math.max(D.abc[f]||0,pc);save()}S.fin=1;foot('','','');const nx=f<TODAS-1?f+1:TODAS;
   $('stage').innerHTML=`<div class="end"><h2>${T`Práctica terminada`}</h2><div class="n">${pc} %</div><p>${T`${S.ok} de ${S.n} ejercicios bien a la primera.`}</p>${S.bl.length?`<p>${RO.r}:</p><div class="rep">${S.bl.map(i=>`<span>${F(AB[i][0])} ${AB[i][1]}, ${AB[i][2]}</span>`).join('')}</div>`:''}<div class="acts"><button class="go" data-a="${nx}">${nx===TODAS?T`Practicar las ${AB.length}`:T`Siguiente grupo`}</button>${f<TODAS?`<button class="alt" data-a="${f}">${T`Repetir grupo`}</button>`:''}<button class="alt" data-home="abc">${RO.v}</button></div></div>`;return}
- const pc=Math.round(S.ok/S.n*100),u=S.u;if(u!==R&&!S.fin){D.best[u]=Math.max(D.best[u]||0,pc);save()}S.fin=1;
+ const pc=Math.round(S.ok/S.n*100),u=S.u;if(!S.fin){if(u!==R){D.best[u]=Math.max(D.best[u]||0,pc);save()}hoy()}S.fin=1;
  foot('','','');const nx=u!==R&&RK[u]<ORD.length-1?ORD[RK[u]+1]:R;
  $('stage').innerHTML=`<div class="end"><h2>${u===R?T`Repaso terminado`:T`Lección terminada`}</h2><div class="n">${pc} %</div><p>${T`${S.ok} de ${S.n} ejercicios bien a la primera.`}</p>${S.bad.length?`<p>${T`Conviene que repases:`}</p><div class="rep">${S.bad.map(i=>`<span>${F(W[i].pal)} ${co(W[i].tr,main(W[i]))}</span>`).join('')}</div>`:''}<div class="acts"><button class="go" data-u="${nx}">${nx===R?T`Repaso mixto`:T`Siguiente: ${U[nx].n}`}</button>${u!==R?`<button class="alt" data-u="${u}">${T`Repetir lección`}</button>`:''}<button class="alt" data-home="1">${T`Ver lecciones`}</button></div></div>`}
 
