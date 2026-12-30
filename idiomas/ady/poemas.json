@@ -1,0 +1,416 @@
+{
+"titulo": "Refranes circasianos",
+"texto": "Durante siglos los circasianos no escribieron su lengua: lo que había que recordar se guardaba en refranes y cantares. Estos son tradicionales, y están copiados del Wikcionario en inglés. Toca uno para ver la traducción y las palabras. Las palabras de los textos no salen en las lecciones.",
+"poemas": [
+{
+"a": "Refranes tradicionales",
+"n": "El invitado y el vecino",
+"d": "tradición oral",
+"c": "La hospitalidad es lo primero en la costumbre circasiana.",
+"v": [
+[
+"Адыгэм ыхьакӏэр пытапӏэ ис",
+"Adəgem əḥaḳer pətaṗe jis",
+"El invitado de un circasiano está dentro de una fortaleza.",
+[
+[
+"адыгэм",
+"adəgem",
+"del circasiano"
+],
+[
+"ыхьакӏэр",
+"əḥaḳer",
+"su invitado"
+],
+[
+"пытапӏэ",
+"pətaṗe",
+"fortaleza"
+],
+[
+"ис",
+"jis",
+"está dentro"
+]
+]
+],
+[
+"Адыгэмэ анахь тхьамыкӏэри бысым",
+"Adəgeme anaḥ tḥaməḳeri bəsəm",
+"Hasta el más pobre de los circasianos es anfitrión.",
+[
+[
+"адыгэмэ",
+"adəgeme",
+"de los circasianos"
+],
+[
+"анахь",
+"anaḥ",
+"el más"
+],
+[
+"тхьамыкӏэри",
+"tḥaməḳeri",
+"también el pobre"
+],
+[
+"бысым",
+"bəsəm",
+"anfitrión"
+]
+]
+],
+[
+"Гъунэгъу шӏур осэнчъэ",
+"Ġuneġu ṣ̌ur wesenč̂e",
+"Un buen vecino no tiene precio.",
+[
+[
+"гъунэгъу",
+"ġuneġu",
+"vecino"
+],
+[
+"шӏур",
+"ṣ̌ur",
+"bueno"
+],
+[
+"осэнчъэ",
+"wesenč̂e",
+"sin precio"
+]
+]
+],
+[
+"Еблагъэр зибэм ибын мэлакӏэрэп",
+"Jeblaġer zibem jibən melaḳerep",
+"A quien tiene muchos invitados no le pasan hambre los hijos.",
+[
+[
+"еблагъэр",
+"jeblaġer",
+"el invitado"
+],
+[
+"зибэм",
+"zibem",
+"de quien tiene muchos"
+],
+[
+"ибын",
+"jibən",
+"sus hijos"
+],
+[
+"мэлакӏэрэп",
+"melaḳerep",
+"no pasan hambre"
+]
+]
+]
+],
+"q": [
+[
+"¿Dónde está el invitado de un circasiano?",
+"En una fortaleza",
+"En el mercado",
+"En la montaña"
+],
+[
+"¿Quién puede ser anfitrión?",
+"Hasta el más pobre",
+"Solo el rico",
+"Solo el mayor"
+],
+[
+"¿Qué se dice de un buen vecino?",
+"Que no tiene precio",
+"Que habla poco",
+"Que tiene caballos"
+]
+]
+},
+{
+"a": "Refranes tradicionales",
+"n": "La verdad y la lengua",
+"d": "tradición oral",
+"c": "Sobre hablar, callar y pensar.",
+"v": [
+[
+"Пцӏы ӏэшӏу нахьи шъыпкъэ дыдж",
+"Pc̣ə ʔeṣ̌u naḥi ŝəpqe dəǯ",
+"Mejor una verdad amarga que una mentira dulce.",
+[
+[
+"пцӏы",
+"pc̣ə",
+"mentira"
+],
+[
+"ӏэшӏу",
+"ʔeṣ̌u",
+"dulce"
+],
+[
+"нахьи",
+"naḥi",
+"mejor que"
+],
+[
+"шъыпкъэ",
+"ŝəpqe",
+"verdad"
+],
+[
+"дыдж",
+"dəǯ",
+"amargo"
+]
+]
+],
+[
+"Баӏо нахьи бзако",
+"Baʔo naḥi bzako",
+"Mejor mudo que charlatán.",
+[
+[
+"баӏо",
+"baʔo",
+"charlatán"
+],
+[
+"нахьи",
+"naḥi",
+"mejor que"
+],
+[
+"бзако",
+"bzako",
+"mudo"
+]
+]
+],
+[
+"Жэ ӏущ бзэ ӏущ",
+"Že ʔuś bze ʔuś",
+"Boca sabia, lengua sabia.",
+[
+[
+"жэ",
+"že",
+"boca"
+],
+[
+"ӏущ",
+"ʔuś",
+"sabio"
+],
+[
+"бзэ",
+"bze",
+"lengua"
+]
+]
+],
+[
+"Емыгупшысэу еджэрэр мыгъэтӏкӏушъу шхагъэм фэд",
+"Jeməgupšəsew jeǯerer məġeṭḳuŝu šxaġem fed",
+"Quien lee sin pensar es como quien come y no lo digiere.",
+[
+[
+"емыгупшысэу",
+"jeməgupšəsew",
+"sin pensar"
+],
+[
+"еджэрэр",
+"jeǯerer",
+"el que lee"
+],
+[
+"шхагъэм",
+"šxaġem",
+"lo comido"
+],
+[
+"фэд",
+"fed",
+"como"
+]
+]
+]
+],
+"q": [
+[
+"¿Qué es mejor que una mentira dulce?",
+"Una verdad amarga",
+"Un silencio largo",
+"Una canción"
+],
+[
+"¿Qué es mejor que ser charlatán?",
+"Ser mudo",
+"Ser rico",
+"Ser alto"
+],
+[
+"¿Con qué se compara leer sin pensar?",
+"Con comer sin digerir",
+"Con dormir sin soñar",
+"Con montar sin caballo"
+]
+]
+},
+{
+"a": "Refranes tradicionales",
+"n": "El juicio y la fuerza",
+"d": "tradición oral",
+"c": "Sobre los mayores, los jóvenes y la vida.",
+"v": [
+[
+"Нахьыжъ акъыл, нахьыкӏэ кӏуачӏ",
+"Naḥəž̂ aqəl, naḥəḳe ḳ°ač̣",
+"Del mayor, el juicio; del joven, la fuerza.",
+[
+[
+"нахьыжъ",
+"naḥəž̂",
+"el mayor"
+],
+[
+"акъыл",
+"aqəl",
+"juicio"
+],
+[
+"нахьыкӏэ",
+"naḥəḳe",
+"el más joven"
+],
+[
+"кӏуачӏ",
+"ḳ°ač̣",
+"fuerza"
+]
+]
+],
+[
+"Акъыл зимыӏэр тхьамыкӏ",
+"Aqəl ziməʔer tḥaməḳ",
+"Pobre es quien no tiene juicio.",
+[
+[
+"акъыл",
+"aqəl",
+"juicio"
+],
+[
+"зимыӏэр",
+"ziməʔer",
+"quien no tiene"
+],
+[
+"тхьамыкӏ",
+"tḥaməḳ",
+"pobre"
+]
+]
+],
+[
+"Дзыо нэкӏ зандэу уцурэп",
+"Ʒəwe neḳ zandew wəcurep",
+"Un saco vacío no se tiene derecho.",
+[
+[
+"дзыо",
+"ʒəwe",
+"saco"
+],
+[
+"нэкӏ",
+"neḳ",
+"vacío"
+],
+[
+"зандэу",
+"zandew",
+"derecho"
+],
+[
+"уцурэп",
+"wəcurep",
+"no se pone de pie"
+]
+]
+],
+[
+"Машӏо щымыӏэу ӏугъо щыӏэщтэп",
+"Maṣ̌o śəməʔew ʔuġo śəʔeśtep",
+"Donde no hay fuego no habrá humo.",
+[
+[
+"машӏо",
+"maṣ̌o",
+"fuego"
+],
+[
+"щымыӏэу",
+"śəməʔew",
+"sin haber"
+],
+[
+"ӏугъо",
+"ʔuġo",
+"humo"
+],
+[
+"щыӏэщтэп",
+"śəʔeśtep",
+"no habrá"
+]
+]
+],
+[
+"Зэкъоныр мыгъуагъэ",
+"Zeqonər məġ°aġe",
+"La soledad es una desgracia.",
+[
+[
+"зэкъоныр",
+"zeqonər",
+"la soledad"
+],
+[
+"мыгъуагъэ",
+"məġ°aġe",
+"desgracia"
+]
+]
+]
+],
+"q": [
+[
+"¿Qué tiene el joven?",
+"La fuerza",
+"El juicio",
+"El dinero"
+],
+[
+"¿Quién es pobre?",
+"Quien no tiene juicio",
+"Quien no tiene caballo",
+"Quien no tiene casa"
+],
+[
+"¿Qué no se tiene derecho?",
+"Un saco vacío",
+"Un árbol viejo",
+"Un puente"
+]
+]
+}
+]
+}

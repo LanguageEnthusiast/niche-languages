@@ -1,0 +1,600 @@
+{"niveles":[
+["A0","El jinete de la montaña","Saludar, la familia, la mesa, la casa, los animales y la naturaleza.",[0,1,2,3,4,5,6,7,8,9,10,11]],
+["A1","Doce estrellas","Colores, números, el cuerpo, describir, los verbos y el tiempo.",[12,13,14,15,16,17,18,19,20,21,22]],
+["A2","Adyghe jabze","La ciudad, preguntar, leer, el país, viajar y las costumbres.",[23,24,25,26,27,28,29]]],
+"lecciones":[
+{"n":"Hola",
+"w":[
+["къеблагъ","qeblaġ","bienvenido","q e b l a gh","","qeblágh"],
+["уимафэ шӏу","wimafe ṣ̌u","buenos días","","","wimáfe shʼu"],
+["тхьауегъэпсэу","tḥaweġepsew","gracias","t h a w e gh e p s e u","","thaweghepséu"],
+["ары","arə","sí","a r ə","","árə"],
+["хьау","ḥaw","no","h a u","","hau"],
+["хъяркӏэ","x̌jarḳe","adiós","j ya r chʼ e","","jyárchʼe"]],
+"f":[
+["уипчэдыжь","wipčedəź","tu mañana","w i p ch e d ə zh","","wipchedə́zh"],
+["уипчыхьэ","wipčəḥe","tu tarde","w i p ch ə h e","","wipchə́he"],
+["шӏу","ṣ̌u","sea buena/bueno","shʼ u","","shʼu"]],
+"p":[
+["Уипчэдыжь шӏу.","Wipčedəź ṣ̌u.","Que tu mañana sea buena.",[],"wipchedə́zh shʼu."],
+["Уипчыхьэ шӏу.","Wipčəḥe ṣ̌u.","Que tu tarde sea buena.",[],"wipchə́he shʼu."]],
+"g":["Cincuenta consonantes y un palito","El circasiano es famoso por tener más de cincuenta consonantes y solo tres vocales. El palito ӏ marca un golpe de garganta. Los saludos son deseos: уимафэ шӏу es «que tu día sea bueno».",[0,1]]},
+
+{"n":"Yo y tú",
+"w":[
+["сэ","se","yo/me","s e","","se"],
+["о","we","tú","wo","","wo"],
+["ар","ar","él/ella/eso","a r","","ar"],
+["тэ","te","nosotros","t e","","te"],
+["шъо","ŝo","vosotros/usted","sh o","","sho"],
+["ахэр","axer","ellos","a j e r","","ajér"]],
+"f":[
+["мэзэщы","meześə","se aburre","m e z e sh ə","","mezéshə"],
+["усикӏас","wəsiḳas","me gustas","wə s i chʼ a s","","wəsichʼás"],
+["тфае","tfaje","queremos","t f a ye","","tfáye"],
+["сэшӏэ","seṣ̌e","sé","s e shʼ e","","séshʼe"]],
+"p":[
+["Ар мэзэщы","Ar meześə","Él se aburre.",[],"ar mezéshə"],
+["Сэ усикӏас","Se wəsiḳas","Tú me gustas a mí.",[],"se wəsichʼás"],
+["Тэ тфае","Te tfaje","Nosotros queremos.",[],"te tfáye"],
+["Сэшӏэ ар","Seṣ̌e ar","Yo sé eso.",[],"séshʼe ar"]],
+"g":["Todo dentro del verbo","El verbo dice quién hace y a quién: у-си-кӏас es «tú, a mí, gustas». Por eso los pronombres se pueden quitar. ар vale para él, ella y eso: no hay género.",[0,1,2,3]]},
+
+{"n":"Personas",
+"w":[
+["цӏыф","c̣əf","persona","tsʼ ə f","","tsʼəf"],
+["лӏы","ł̣ə","hombre/marido","lhʼ ə","","lhʼə"],
+["бзылъфыгъэ","bzəłfəġe","mujer","b z ə lh f ə gh e","","bzəlhfə́ghe"],
+["кӏалэ","ḳale","chico","chʼ a l e","","chʼále"],
+["пшъашъэ","pŝaŝe","chica","p sh a sh e","","psháshe"],
+["ныбджэгъу","nəbǯeġu","amigo","n ə b dy e gh u","","nəbdyéghu"]],
+"f":[
+["лӏыр","ł̣ər","el hombre","lhʼ ə r","","lhʼər"],
+["бае","baje","rico","b a ye","","báye"],
+["мыр","mər","este/esto","m ə r","","mər"],
+["синыбджэгъу","sinəbǯeġu","mi amigo","s i n ə b dy e gh u","","sinəbdyéghu"],
+["кӏалэр","ḳaler","el chico","chʼ a l e r","","chʼalér"],
+["макӏо","maḳo","va","m a kʼ o","","mákʼo"]],
+"p":[
+["Лӏыр бае","Ł̣ər baje","El hombre es rico.",[],"lhʼər báye"],
+["Мыр синыбджэгъу","Mər sinəbǯeġu","Este es mi amigo.",[],"mər sinəbdyéghu"],
+["Кӏалэр макӏо","Ḳaler maḳo","El chico va.",[],"chʼalér mákʼo"]],
+"g":["El, detrás; mi, delante","Una -р al final es «el» o «la»: кӏалэ, chico; кӏалэр, el chico. «Mi» es си- y «tu» es уи-, delante. Para «es» no hace falta verbo.",[0,1,2]]},
+
+{"n":"La familia",
+"w":[
+["ны","nə","madre","n ə","","nə"],
+["ты","tə","padre","t ə","","tə"],
+["шы","šə","hermano/caballo","sh ə","Se escribe igual que «caballo».","shə"],
+["шыпхъу","šəpx̌u","hermana","sh ə p j u","","shə́pju"],
+["къо","qo","hijo","q o","","qo"],
+["пхъу","px̌u","hija","p j u","","pju"]],
+"f":[
+["уипхъуа","wipx̌°a","es tu hija","w i p jw a","","wipjwá"],
+["сиянэ","sijane","mi madre","s i ya n e","","siyáne"],
+["мэгуӏэ","meguʔe","se preocupa","m e g u ʼ e","","megúʼe"],
+["сишы","sišə","mi hermano","s i sh ə","","síshə"],
+["гущыӏэрые","guśəʔerəje","hablador","g u sh ə ʼ e r ə ye","","gushəʼerə́ye"]],
+"p":[
+["Мыр уипхъуа?","Mər wipx̌°a?","¿Esta es tu hija?",[],"mər wipjwá?"],
+["Сиянэ мэгуӏэ","Sijane meguʔe","Mi madre se preocupa.",[],"siyáne megúʼe"],
+["Сишы гущыӏэрые","Sišə guśəʔerəje","Mi hermano es hablador.",[],"síshə gushəʼerə́ye"]],
+"g":["La pregunta, en una letra","Para preguntar se añade -а al final: уипхъу, tu hija; уипхъуа, ¿es tu hija? Hermana, шыпхъу, lleva dentro шы, hermano, y пхъу, hija.",[0,1,2]]},
+
+{"n":"En casa de los abuelos",
+"w":[
+["тэтэжъ","tetež̂","abuelo","t e t e zh","","tetézh"],
+["нэнэжъ","nenež̂","abuela","n e n e zh","","nenézh"],
+["унагъо","wənaġo","familia","wə n a gh o","","wənágho"],
+["сабый","sabəj","niño","s a b ə y","","sabə́y"],
+["гъунэгъу","ġuneġu","vecino","gh u n e gh u","","ghunéghu"],
+["хьакӏэ","ḥaḳe","invitado","h a chʼ e","","háchʼe"]],
+"f":[
+["адыгэм","adəgem","al circasiano/el circasiano","a d ə g e m","","adəguém"],
+["икӏас","jiḳas","le gusta","yi chʼ a s","","yichʼás"],
+["гъунэгъур","ġuneġur","el vecino","gh u n e gh u r","","ghuneghúr"],
+["гъунэгъум","ġuneġum","del vecino","gh u n e gh u m","","ghuneghúm"],
+["ыухъумакӏу","əwx̌umaḳu","protector","u j u m a kʼ u","","ujumákʼu"],
+["ным","nəm","de la madre","n ə m","","nəm"],
+["ылъэгу","əłegu","la planta del pie","ə lh e g u","","əlhégu"],
+["джэнэтыр","ǯenetər","el paraíso","dy e n e t ə r","","dyenetə́r"],
+["чӏэт","č̣et","está bajo","chʼ e t","","chʼet"]],
+"p":[
+["Адыгэм хьакӏэ икӏас","Adəgem ḥaḳe jiḳas","Al circasiano le gusta el invitado.",[],"adəguém háchʼe yichʼás"],
+["Гъунэгъур гъунэгъум ыухъумакӏу","Ġuneġur ġuneġum əwx̌umaḳu","El vecino es el protector del vecino.",[],"ghuneghúr ghuneghúm ujumákʼu"],
+["Ным ылъэгу джэнэтыр чӏэт","Nəm əłegu ǯenetər č̣et","El paraíso está bajo la planta del pie de la madre.",[],"nəm əlhégu dyenetə́r chʼet"]],
+"g":["Casa para invitados","Son tres refranes. En las casas circasianas había un edificio aparte, la хьакӏэщ, siempre listo para quien llegara. Al invitado no se le preguntaba durante tres días a qué venía.",[0,1,2]]},
+
+{"n":"Pan y sal",
+"w":[
+["хьалыгъу","ḥaləġu","pan","h a l ə gh u","","halə́ghu"],
+["псы","psə","agua","p s ə","","psə"],
+["щэ","śe","leche","sh e","","she"],
+["къуае","q°aje","queso","qw a ye","","qwáye"],
+["лы","lə","carne","l ə","","lə"],
+["щыгъу","śəġu","sal","sh ə gh u","","shə́ghu"]],
+"f":[
+["къэхь","qeḥ","trae","q e h","","qeh"],
+["гъэуцу","ġewcu","pon","gh e u ts u","","ghéutsu"]],
+"p":[
+["Псы къэхь","Psə qeḥ","Trae agua.",[],"psə qeh"],
+["Псы гъэуцу","Psə ġewcu","Pon agua.",[],"psə ghéutsu"]],
+"g":["El queso circasiano","Es blanco, suave y a veces ahumado, y se vende en toda Turquía como «queso circasiano». Las órdenes son la forma más corta del verbo.",[0,1]]},
+
+{"n":"Té y manzanas",
+"w":[
+["щай","śaj","té","sh a y","","shay"],
+["мыӏэрыс","məʔerəs","manzana","m ə ʼ e r ə s","","məʼerə́s"],
+["къужъы","quž̂ə","pera","q u zh ə","","qúzhə"],
+["чэрэз","čerez","cereza","ch e r e z","","cheréz"],
+["шъоу","ŝow","miel","sh o u","","shou"],
+["санэ","sane","vino","s a n e","","sáne"]],
+"f":[
+["сешъо","seŝo","bebo","s e sh o","","sésho"],
+["кӏалэм","ḳalem","el chico (que hace algo)/el chico","chʼ a l e m","","chʼalém"],
+["мыӏэрысхэр","məʔerəsxer","las manzanas","m ə ʼ e r ə s j e r","","məʼerəsjér"],
+["къегъоих","qeġojix","recoge","q e gh o yi j","","qeghoyíj"]],
+"p":[
+["Сэ щай сешъо","Se śaj seŝo","Yo bebo té.",[],"se shay sésho"],
+["Кӏалэм мыӏэрысхэр къегъоих","Ḳalem məʔerəsxer qeġojix","El chico recoge las manzanas.",[],"chʼalém məʼerəsjér qeghoyíj"]],
+"g":["Dos maneras de decir «el»","кӏалэр es «el chico» que va o duerme. Cuando le hace algo a otra cosa, es кӏалэм. A esto se le llama ergativo, y también lo tiene el euskera. El plural es -хэр.",[0,1]]},
+
+{"n":"La casa",
+"w":[
+["унэ","wəne","casa","wə n e","","wə́ne"],
+["пчъэ","pč̂e","puerta","p ch e","","pche"],
+["шъхьангъупчъэ","ŝḥanġupč̂e","ventana","sh h a n gh u p ch e","","shhanghúpche"],
+["ӏанэ","ʔane","mesa","ʼ a n e","","ʼáne"],
+["пхъэнтӏэкӏу","px̌enṭeḳu","silla","p j e n tʼ e kʼ u","","pjentʼékʼu"],
+["пӏэкӏор","ṗeḳor","cama","pʼ e kʼ o r","","pʼekʼór"]],
+"f":[
+["унэм","wənem","de la casa","wə n e m","","wəném"],
+["къикӏ","qiḳ","sal fuera","q i chʼ","","qichʼ"],
+["пчъэр","pč̂er","la puerta","p ch e r","","pcher"],
+["егъэтыгъ","jeġetəġ","está cerrada","ye gh e t ə gh","","yeghetə́gh"],
+["гъэкъэбз","ġeqebz","limpia","gh e q e b z","","gheqébz"],
+["унэр","wəner","la casa","wə n e r","","wənér"],
+["къэгъот","qeġot","encuentra","q e gh o t","","qeghót"],
+["сиӏанэ","siʔane","mi mesa","s i ʼ a n e","","siʼáne"]],
+"p":[
+["Унэм къикӏ","Wənem qiḳ","Sal fuera de la casa.",[],"wəném qichʼ"],
+["Пчъэр егъэтыгъ","Pč̂er jeġetəġ","La puerta está cerrada.",[],"pcher yeghetə́gh"],
+["Гъэкъэбз унэр","Ġeqebz wəner","Limpia la casa.",[],"gheqébz wənér"],
+["Къэгъот сиӏанэ","Qeġot siʔane","Encuentra mi mesa.",[],"qeghót siʼáne"]],
+"g":["La mesa con patas","ӏанэ era una mesita redonda de tres patas que se llevaba ya servida a cada invitado. Las casas viejas eran de ramas trenzadas y barro, con tejado de paja.",[0,1,2,3]]},
+
+{"n":"Animales de casa",
+"w":[
+["хьэ","ḥe","perro","h e","","he"],
+["чэтыу","četəw","gato","ch e t u","","chétu"],
+["чэмы","čemə","vaca","ch e m ə","","chémə"],
+["мэлы","melə","oveja","m e l ə","","mélə"],
+["бзыу","bzəw","pájaro","b z u","","bzu"],
+["тхьакӏумкӏыхь","tḥaḳumḳəḥ","conejo/liebre","t h a kʼ u m chʼ ə h","","thakʼumchʼə́h"]],
+"f":[
+["хьэр","ḥer","el perro","h e r","","her"],
+["мэгъуагъо","meġ°aġo","ladra","m e ghw a gh o","","meghwágho"],
+["чэтыур","četəwr","el gato","ch e t u r","","chetúr"],
+["мэпӏастхъэ","meṗastx̌e","araña","m e pʼ a s t j e","","mepʼástje"]],
+"p":[
+["Хьэр мэгъуагъо","Ḥer meġ°aġo","El perro ladra.",[],"her meghwágho"],
+["Чэтыур мэпӏастхъэ","Četəwr meṗastx̌e","El gato araña.",[],"chetúr mepʼástje"]],
+"g":["El de las orejas largas","тхьакӏумкӏыхь, conejo, es «oreja larga»: тхьакӏумэ, oreja, y кӏыхьэ, largo. Los caballos circasianos son la raza cabardina, fuerte y segura en la montaña.",[0,1]]},
+
+{"n":"Animales salvajes",
+"w":[
+["пцэжъые","pcež̂əje","pez","p ts e zh ə ye","","ptsezhə́ye"],
+["тыгъужъ","təġuž̂","lobo","t ə gh u zh","","təghúzh"],
+["аслъан","asłan","león","a s lh a n","","aslhán"],
+["мышъэ","məŝe","oso","m ə sh e","","mə́she"],
+["бгъэжъ","bġež̂","águila","b gh e zh","","bghezh"],
+["баджэ","baǯe","zorro","b a dy e","","bádye"]],
+"f":[
+["мышъэр","məŝer","el oso","m ə sh e r","","məshér"],
+["мэгъогы","meġogə","ruge","m e gh o g ə","","meghógə"]],
+"p":[
+["Мышъэр мэгъогы","Məŝer meġogə","El oso ruge.",[],"məshér meghógə"]],
+"g":["El Cáucaso salvaje","En sus bosques viven osos, lobos y el tur, una cabra de grandes cuernos. En el parque del Cáucaso volvió a criarse el bisonte europeo. Muchos verbos en presente empiezan por мэ-.",[0]]},
+
+{"n":"El cielo",
+"w":[
+["тыгъэ","təġe","sol","t ə gh e","","tə́ghe"],
+["мазэ","maze","luna/mes","m a z e","","máze"],
+["жъуагъо","ž̂°aġo","estrella","zhw a gh o","","zhwágho"],
+["уашъо","waŝo","cielo","w a sh o","","wásho"],
+["ощхы","weśxə","lluvia","wo sh j ə","","wóshjə"],
+["осы","wesə","nieve","wo s ə","","wósə"]],
+"f":[
+["жъуагъор","ž̂°aġor","la estrella","zhw a gh o r","","zhwaghór"],
+["мэлыды","melədə","brilla","m e l ə d ə","","melə́də"],
+["ощхыр","weśxər","la lluvia","wo sh j ə r","","woshjə́r"],
+["зэпыугъ","zepəwġ","ha parado","z e p u gh","","zepúgh"]],
+"p":[
+["Жъуагъор мэлыды","Ž̂°aġor melədə","La estrella brilla.",[],"zhwaghór melə́də"],
+["Ощхыр зэпыугъ","Weśxər zepəwġ","La lluvia ha parado.",[],"woshjə́r zepúgh"]],
+"g":["Doce estrellas","La bandera lleva doce estrellas, una por cada provincia de la antigua Circasia: nueve forman un arco. Debajo hay tres flechas cruzadas. El pasado acaba en -гъ.",[0,1]]},
+
+{"n":"Montañas y ríos",
+"w":[
+["къушъхьэ","quŝḥe","montaña","q u sh h e","","qúshhe"],
+["псыхъо","psəx̌o","río","p s ə j o","","psə́jo"],
+["хы","xə","mar/seis","j ə","","jə"],
+["чъыгы","č̂əgə","árbol","ch ə g ə","","chə́gə"],
+["къэгъагъэ","qeġaġe","flor","q e gh a gh e","","qeghághe"],
+["мыжъо","məž̂o","piedra","m ə zh o","","mə́zho"]],
+"f":[
+["мэгъагъэ","meġaġe","florece","m e gh a gh e","","meghághe"],
+["мыжъор","məž̂or","la piedra","m ə zh o r","","məzhór"],
+["пытэ","pəte","dura/fuerte","p ə t e","","pə́te"],
+["чъыгыр","č̂əgər","el árbol","ch ə g ə r","","chəgə́r"],
+["пызы","pəzə","está lleno de fruta","p ə z ə","","pə́zə"]],
+"p":[
+["Къэгъагъэ мэгъагъэ","Qeġaġe meġaġe","La flor florece.",[],"qeghághe meghághe"],
+["Мыжъор пытэ","Məž̂or pəte","La piedra es dura.",[],"məzhór pə́te"],
+["Чъыгыр пызы","Č̂əgər pəzə","El árbol está lleno de fruta.",[],"chəgə́r pə́zə"]],
+"g":["La montaña feliz","El Elbrús, de 5.642 metros, se llama Ӏуашъхьэмафэ. En los montes hay cientos de dólmenes de hace más de cuatro mil años, casas de piedra con un agujero redondo.",[0,1,2]]},
+
+{"n":"Colores",
+"w":[
+["плъыжьы","płəźə","rojo","p lh ə zh ə","","plhə́zhə"],
+["фыжьы","fəźə","blanco","f ə zh ə","","fə́zhə"],
+["шӏуцӏэ","ṣ̌uc̣e","negro","shʼ u tsʼ e","","shʼútsʼe"],
+["къашхъо","qašx̌o","verde","q a sh j o","","qáshjo"],
+["шхъуантӏэ","šx̌°anṭe","azul","sh jw a n tʼ e","","shjwántʼe"],
+["гъожьы","ġoźə","amarillo","gh o zh ə","","ghózhə"]],
+"f":[
+["уашъор","waŝor","el cielo","w a sh o r","","washór"],
+["осыр","wesər","la nieve","wo s ə r","","wosə́r"],
+["тыгъэр","təġer","el sol","t ə gh e r","","təghér"],
+["уцыр","wəcər","la hierba","wə ts ə r","","wətsə́r"],
+["плъыжьым","płəźəm","roja","p lh ə zh ə m","","plhəzhə́m"],
+["еплъ","jepł","mira","ye p lh","","yeplh"]],
+"p":[
+["Уашъор шхъуантӏэ","Waŝor šx̌°anṭe","El cielo es azul.",[],"washór shjwántʼe"],
+["Осыр фыжьы","Wesər fəźə","La nieve es blanca.",[],"wosə́r fə́zhə"],
+["Тыгъэр гъожьы","Təġer ġoźə","El sol es amarillo.",[],"təghér ghózhə"],
+["Уцыр къашхъо","Wəcər qašx̌o","La hierba es verde.",[],"wətsə́r qáshjo"],
+["Унэ плъыжьым еплъ","Wəne płəźəm jepł","Mira la casa roja.",[],"wə́ne plhəzhə́m yeplh"]],
+"g":["¿Verde o azul?","Los dos nombres se cruzan según el pueblo: en cabardiano, щхъуантӏэ es verde. Aquí van como en las frases: el cielo, шхъуантӏэ, y la hierba, къашхъо. El adjetivo va detrás del nombre.",[0,1,2,3,4]]},
+
+{"n":"Del uno al seis",
+"w":[
+["зы","zə","uno/un","z ə","","zə"],
+["тӏу","ṭu","dos","tʼ u","","tʼu"],
+["щы","śə","tres","sh ə","","shə"],
+["плӏы","pł̣ə","cuatro","p lhʼ ə","","plhʼə"],
+["тфы","tfə","cinco","t f ə","","tfə"],
+["хы","xə","seis/mar","j ə","","jə"]],
+"f":[
+["нэбгырищы","nebgəriśə","tres personas","n e b g ə r i sh ə","","nebgəríshə"],
+["ашӏэрэр","aṣ̌erer","lo que saben","a shʼ e r e r","","ashʼerér"],
+["шъэфэп","ŝefep","no es un secreto","sh e f e p","","shefép"]],
+"p":[
+["Нэбгырищы ашӏэрэр шъэфэп","Nebgəriśə aṣ̌erer ŝefep","Lo que saben tres personas no es un secreto.",[],"nebgəríshə ashʼerér shefép"]],
+"g":["Seis y mar","хы es a la vez «seis» y «mar». El número se pega detrás de lo que cuentas: нэбгыр-и-щы, tres personas. Y -эп al final es «no».",[0]]},
+
+{"n":"Del siete al mil",
+"w":[
+["блы","blə","siete","b l ə","","blə"],
+["и","ji","ocho","yi","","yi"],
+["бгъу","bġu","nueve","b gh u","","bghu"],
+["пшӏы","pṣ̌ə","diez","p shʼ ə","","pshʼə"],
+["шъэ","ŝe","cien","sh e","","she"],
+["мин","min","mil","m i n","","min"]],
+"f":[
+["синыбжь","sinəbź","mi edad","s i n ə b zh","","sinə́bzh"],
+["пцӏишъэ","pc̣iŝe","cien mentiras","p tsʼ i sh e","","ptsʼíshe"],
+["нахьи","naḥi","mejor que","n a h i","","náhi"],
+["шъыпкъэ","ŝəpqe","verdad","sh ə p q e","","shə́pqe"]],
+"p":[
+["Синыбжь сэ бгъу","Sinəbź se bġu","Mi edad es nueve.",[],"sinə́bzh se bghu"],
+["Пцӏишъэ нахьи зы шъыпкъэ","Pc̣iŝe naḥi zə ŝəpqe","Una verdad es mejor que cien mentiras.",[],"ptsʼíshe náhi zə shə́pqe"]],
+"g":["Ocho es una letra","«Ocho» es и, que suena yi. En el refrán, пцӏы, mentira, y шъэ, cien, se han fundido en una palabra. мин, mil, viene del turco.",[0,1]]},
+
+{"n":"El cuerpo",
+"w":[
+["шъхьэ","ŝḥe","cabeza","sh h e","","shhe"],
+["нэ","ne","ojo","n e","","ne"],
+["ӏэ","ʔe","mano","ʼ e","","ʼe"],
+["лъакъо","łaqo","pie/pierna","lh a q o","","lháqo"],
+["гу","gu","corazón","g u","","gu"],
+["жэ","že","boca","zh e","","zhe"]],
+"f":[
+["сыгу","səgu","mi corazón","s ə g u","","sə́gu"],
+["къео","qewe","late","q e wo","","qéwo"],
+["жэр","žer","la boca","zh e r","","zher"],
+["гъэкӏабзэ","ġeḳabze","ten limpia","gh e chʼ a b z e","","ghechʼábze"],
+["бзэр","bzer","la lengua","b z e r","","bzer"],
+["гъэӏасэ","ġeʔase","doma","gh e ʼ a s e","","gheʼáse"],
+["пцӏы","pc̣ə","mentiras/mentira","p tsʼ ə","","ptsʼə"],
+["умыусы","wəməwsə","no digas","wə m u s ə","","wəmúsə"]],
+"p":[
+["Сыгу къео","Səgu qewe","Mi corazón late.",[],"sə́gu qéwo"],
+["Жэр гъэкӏабзэ, бзэр гъэӏасэ, пцӏы умыусы","Žer ġeḳabze, bzer ġeʔase, pc̣ə wəməwsə","Ten limpia la boca, doma la lengua, no digas mentiras.",[],"zher ghechʼábze, bzer gheʼáse, ptsʼə wəmúsə"]],
+"g":["Palabras de una letra","Muchas palabras básicas son una consonante y una vocal: гу, corazón; нэ, ojo; ӏэ, mano. Con ellas se hacen las demás. Una -мы- dentro del verbo es «no» en las órdenes.",[0,1]]},
+
+{"n":"Grande y pequeño",
+"w":[
+["ины","jinə","grande","yi n ə","","yínə"],
+["цӏыкӏу","c̣əḳu","pequeño","tsʼ ə kʼ u","","tsʼə́kʼu"],
+["дэгъу","deġu","bueno","d e gh u","","déghu"],
+["дэй","dej","malo","d e y","","dey"],
+["кӏэ","ḳe","nuevo","chʼ e","","chʼe"],
+["жъы","ž̂ə","viejo","zh ə","","zhə"]],
+"f":[
+["макӏэу","maḳew","poco","m a chʼ e u","","machʼéu"],
+["ӏо","ʔo","di","ʼ o","","ʼo"],
+["бэу","bew","mucho","b e u","","beu"],
+["шӏэ","ṣ̌e","haz","shʼ e","","shʼe"],
+["дэгъум","deġum","lo bueno","d e gh u m","","deghúm"],
+["мыгъор","məġor","a la desgracia/la desgracia","m ə gh o r","","məghór"],
+["еукӏы","jewḳə","vence/mata","ye u chʼ ə","","yéuchʼə"]],
+"p":[
+["Кӏалэр цӏыкӏу","Ḳaler c̣əḳu","El chico es pequeño.",[],"chʼalér tsʼə́kʼu"],
+["Макӏэу ӏо, бэу шӏэ","Maḳew ʔo, bew ṣ̌e","Di poco, haz mucho.",[],"machʼéu ʼo, beu shʼe"],
+["Дэгъум мыгъор еукӏы","Deġum məġor jewḳə","Lo bueno vence a la desgracia.",[],"deghúm məghór yéuchʼə"]],
+"g":["Viejo y querido","жъы, viejo, se pega a otras palabras: тэтэжъ, abuelo, y нэнэжъ, abuela, lo llevan. Aquí no suena mal: hacerse mayor es ganar respeto.",[0,1,2]]},
+
+{"n":"Bonito y frío",
+"w":[
+["дахэ","daxe","bonito","d a j e","","dáje"],
+["фабэ","fabe","caliente","f a b e","","fábe"],
+["чъыӏэ","č̂əʔe","frío","ch ə ʼ e","","chə́ʼe"],
+["кӏыхьэ","ḳəḥe","largo","chʼ ə h e","","chʼə́he"],
+["псынкӏэ","psənḳe","fácil/rápido","p s ə n chʼ e","","psə́nchʼe"],
+["къины","qinə","difícil","q i n ə","","qínə"]],
+"f":[
+["фабэм","fabem","el calor","f a b e m","","fabém"],
+["сеукӏы","sewḳə","me mata","s e u chʼ ə","","séuchʼə"],
+["нымыцыбзэр","nəməcəbzer","la lengua alemana","n ə m ə ts ə b z e r","","nəmətsəbzér"],
+["къин","qin","difícil (forma corta)/difícil","q i n","","qin"]],
+"p":[
+["Кӏалэр дахэ","Ḳaler daxe","El chico es bonito.",[],"chʼalér dáje"],
+["Фабэм сеукӏы","Fabem sewḳə","El calor me mata.",[],"fabém séuchʼə"],
+["Нымыцыбзэр къин","Nəməcəbzer qin","La lengua alemana es difícil.",[],"nəmətsəbzér qin"]],
+"g":["Lengua de mudos","нымыц, alemán, viene del ruso, donde los alemanes eran «los mudos», los que no saben hablar. -бзэ es «lengua»: адыгабзэ, lengua circasiana.",[0,1,2]]},
+
+{"n":"Ir y venir",
+"w":[
+["кӏон","ḳon","ir","kʼ o n","","kʼon"],
+["къэкӏожьын","qeḳoźən","volver","q e kʼ o zh ə n","","qekʼozhə́n"],
+["шхэн","šxen","comer","sh j e n","","shjen"],
+["ешъон","jeŝon","beber","ye sh o n","","yeshón"],
+["чъыен","č̂əjen","dormir","ch ə ye n","","chəyén"],
+["лъэгъун","łeġun","ver","lh e gh u n","","lheghún"]],
+"f":[
+["машхэ","mašxe","come","m a sh j e","","máshje"],
+["къэкӏожьы","qeḳoźə","vuelve","q e kʼ o zh ə","","qekʼózhə"],
+["сычъые","səč̂əje","que yo duerma/dormir","s ə ch ə ye","","səchə́ye"],
+["сшӏоигъу","sṣ̌ojiġu","quiero","s shʼ o yi gh u","","sshʼoyíghu"],
+["сыкӏон","səḳon","que yo vaya","s ə kʼ o n","","səkʼón"],
+["фай","faj","hace falta","f a y","","fay"]],
+"p":[
+["Кӏалэр машхэ","Ḳaler mašxe","El chico come.",[],"chʼalér máshje"],
+["Кӏалэр къэкӏожьы","Ḳaler qeḳoźə","El chico vuelve.",[],"chʼalér qekʼózhə"],
+["Сэ сычъые сшӏоигъу","Se səč̂əje sṣ̌ojiġu","Yo quiero dormir.",[],"se səchə́ye sshʼoyíghu"],
+["Сыкӏон фай","Səḳon faj","Hace falta que yo vaya.",[],"səkʼón fay"]],
+"g":["Hacia aquí y de vuelta","къэ- delante de un verbo es «hacia aquí», y -жьы- detrás es «de vuelta»: кӏон, ir; къэкӏожьын, volver aquí. El infinitivo acaba en -н.",[0,1,2,3]]},
+
+{"n":"Hablar y escribir",
+"w":[
+["гущыӏэн","guśəʔen","hablar","g u sh ə ʼ e n","","gushəʼén"],
+["еджэн","jeǯen","leer/estudiar","ye dy e n","","yedyén"],
+["тхэн","txen","escribir","t j e n","","tjen"],
+["шӏэн","ṣ̌en","saber/hacer","shʼ e n","","shʼen"],
+["фэен","fejen","querer","f e ye n","","feyén"],
+["лэжьэн","leźen","trabajar","l e zh e n","","lezhén"]],
+"f":[
+["матхэ","matxe","escribe","m a t j e","","mátje"],
+["мэгущыӏэ","meguśəʔe","habla","m e g u sh ə ʼ e","","megushə́ʼe"],
+["джэгунэу","ǯegunew","jugar","dy e g u n e u","","dyegunéu"],
+["фаеп","fajep","no quiere","f a ye p","","fayép"]],
+"p":[
+["Кӏалэр матхэ","Ḳaler matxe","El chico escribe.",[],"chʼalér mátje"],
+["Кӏалэр мэгущыӏэ","Ḳaler meguśəʔe","El chico habla.",[],"chʼalér megushə́ʼe"],
+["Кӏалэр джэгунэу фаеп","Ḳaler ǯegunew fajep","El chico no quiere jugar.",[],"chʼalér dyegunéu fayép"]],
+"g":["Escribir en circasiano","Durante siglos no se escribió. Se probó con letras árabes y latinas, y en 1938 se adoptó el cirílico. En Israel, en el pueblo de Kfar Kama, los niños circasianos lo aprenden en la escuela.",[0,1,2]]},
+
+{"n":"Hoy y mañana",
+"w":[
+["непэ","nepe","hoy","n e p e","","népe"],
+["неущы","newśə","mañana","n e u sh ə","","néushə"],
+["тыгъуасэ","təġ°ase","ayer","t ə ghw a s e","","təghwáse"],
+["джы","ǯə","ahora","dy ə","","dyə"],
+["мафэ","mafe","día","m a f e","","máfe"],
+["чэщы","čeśə","noche","ch e sh ə","","chéshə"]],
+"f":[
+["жъоркъ","ž̂orq","hace calor","zh o r q","","zhorq"],
+["синыбжьыт","sinəbźət","mi edad será","s i n ə b zh ə t","","sinəbzhə́t"],
+["уичэщ","wičeś","tu noche","w i ch e sh","","wichésh"],
+["кӏо","ḳo","ve","kʼ o","","kʼo"],
+["сыкъэкӏошъунэп","səqeḳoŝunep","no puedo venir","s ə q e kʼ o sh u n e p","","səqekʼoshunép"]],
+"p":[
+["Непэ жъоркъ","Nepe ž̂orq","Hoy hace calor.",[],"népe zhorq"],
+["Неущы пшӏы синыбжьыт","Newśə pṣ̌ə sinəbźət","Mañana mi edad será diez.",[],"néushə pshʼə sinəbzhə́t"],
+["Уичэщ шӏу.","Wičeś ṣ̌u.","Que tu noche sea buena.",[],"wichésh shʼu."],
+["Джы кӏо","Ǯə ḳo","Ahora ve.",[],"dyə kʼo"],
+["Джы сыкъэкӏошъунэп.","Ǯə səqeḳoŝunep.","Ahora no puedo venir.",[],"dyə səqekʼoshunép."]],
+"g":["Una frase en una palabra","сы-къэ-кӏо-шъу-н-эп: yo, hacia aquí, ir, poder, futuro, no. Seis piezas y una sola palabra. El circasiano es de las lenguas que más cosas meten en el verbo.",[0,1,2,3,4]]},
+
+{"n":"La semana",
+"w":[
+["блыпэ","bləpe","lunes","b l ə p e","","blə́pe"],
+["бэрэскэшху","bereskešxu","viernes","b e r e s k e sh j u","","bereskéshju"],
+["шэмбэт","šembet","sábado","sh e m b e t","","shembét"],
+["тхьаумаф","tḥawmaf","domingo","t h a u m a f","","thaumáf"],
+["тхьэмафэ","tḥemafe","semana","t h e m a f e","","themáfe"],
+["илъэс","jiłes","año","yi lh e s","","yilhés"]],
+"g":["El día de Dios","тхьаумаф, domingo, y тхьэмафэ, semana, llevan тхьэ, dios, y мафэ, día. бэрэскэшху, viernes, es «el gran ayuno»: queda de cuando los circasianos eran cristianos. Hoy la mayoría son musulmanes.",[]]},
+
+{"n":"Las estaciones",
+"w":[
+["гъатхэ","ġatxe","primavera","gh a t j e","","ghátje"],
+["гъэмафэ","ġemafe","verano","gh e m a f e","","ghemáfe"],
+["бжыхьэ","bžəḥe","otoño","b zh ə h e","","bzhə́he"],
+["кӏымафэ","ḳəmafe","invierno","chʼ ə m a f e","","chʼəmáfe"],
+["жьыбгъэ","źəbġe","viento","zh ə b gh e","","zhə́bghe"],
+["сыхьат","səḥat","hora/reloj","s ə h a t","","səhát"]],
+"f":[
+["сыхьатыр","səḥatər","la hora","s ə h a t ə r","","səhatə́r"],
+["хъугъэ","x̌uġe","ha llegado a","j u gh e","","júghe"],
+["тхьапш","tḥapš","cuánto/qué","t h a p sh","","thapsh"],
+["кӏымафэм","ḳəmafem","en invierno","chʼ ə m a f e m","","chʼəmafém"],
+["ос","wes","nieve (forma corta)/nieve","wo s","","wos"],
+["къесы","qesə","cae","q e s ə","","qésə"]],
+"p":[
+["Сыхьатыр щы хъугъэ","Səḥatər śə x̌uġe","La hora ha llegado a tres.",[],"səhatə́r shə júghe"],
+["Тхьапш сыхьатыр?","Tḥapš səḥatər?","¿Qué hora es?",[],"thapsh səhatə́r?"],
+["Кӏымафэм ос къесы","Ḳəmafem wes qesə","En invierno cae nieve.",[],"chʼəmafém wos qésə"]],
+"g":["Son las tres","«Son las tres» se dice «la hora se ha hecho tres». гъэмафэ y кӏымафэ, verano e invierno, llevan otra vez мафэ, día. Sochi, en la costa, fue tierra circasiana.",[0,1,2]]},
+
+{"n":"La ciudad",
+"w":[
+["къалэ","qale","ciudad","q a l e","","qále"],
+["урам","wəram","calle","wə r a m","","wərám"],
+["тучан","tučan","tienda","t u ch a n","","tuchán"],
+["еджапӏэ","jeǯaṗe","escuela","ye dy a pʼ e","","yedyápʼe"],
+["бэдзэр","beʒer","mercado","b e dz e r","","bedzér"],
+["гъогу","ġogu","camino","gh o g u","","ghógu"]],
+"f":[
+["тучанэм","tučanem","a la tienda","t u ch a n e m","","tuchaném"],
+["еджапӏэм","jeǯaṗem","a la escuela","ye dy a pʼ e m","","yedyapʼém"],
+["сэкӏо","seḳo","voy","s e kʼ o","","sékʼo"],
+["къалэм","qalem","a la ciudad","q a l e m","","qalém"],
+["унэсыгъа","wənesəġa","has llegado","wə n e s ə gh a","","wənesəghá"]],
+"p":[
+["Тучанэм кӏо","Tučanem ḳo","Ve a la tienda.",[],"tuchaném kʼo"],
+["Сэ еджапӏэм сэкӏо.","Se jeǯaṗem seḳo.","Yo voy a la escuela.",[],"se yedyapʼém sékʼo."],
+["Кӏалэр еджапӏэм макӏо","Ḳaler jeǯaṗem maḳo","El chico va a la escuela.",[],"chʼalér yedyapʼém mákʼo"],
+["Къалэм унэсыгъа?","Qalem wənesəġa?","¿Has llegado a la ciudad?",[],"qalém wənesəghá?"]],
+"g":["El sitio de estudiar","-пӏэ es «sitio»: еджэн, estudiar; еджапӏэ, escuela. La capital de Adiguea es Maikop, Мыекъуапэ: en el nombre está мые, el manzano silvestre.",[0,1,2,3]]},
+
+{"n":"Preguntas",
+"w":[
+["сыд","səd","qué/cuál","s ə d","","səd"],
+["хэт","xet","quién","j e t","","jet"],
+["тыдэ","təde","dónde/adónde","t ə d e","","tə́de"],
+["сыдигъо","sədiġo","cuándo","s ə d i gh o","","sədígho"],
+["сыда","səda","por qué","s ə d a","","sə́da"],
+["сыдэу","sədew","cómo","s ə d e u","","sədéu"]],
+"f":[
+["ущыт","wəśət","estás","wə sh ə t","","wəshə́t"],
+["уицӏэ","wic̣e","tu nombre","w i tsʼ e","","wítsʼe"],
+["бэдзэрыр","beʒerər","el mercado","b e dz e r ə r","","bedzerə́r"],
+["щыӏ","śəʔ","está/hay","sh ə ʼ","","shəʼ"],
+["такӏо","taḳo","vamos","t a kʼ o","","tákʼo"],
+["укъэкӏуагъэ","wəqeḳ°aġe","has venido","wə q e kʼw a gh e","","wəqekʼwághe"]],
+"p":[
+["Сыдэу ущыт?","Sədew wəśət?","¿Cómo estás?",[],"sədéu wəshə́t?"],
+["Сыд о уицӏэ?","Səd we wic̣e?","¿Cuál es tu nombre?",[],"səd wo wítsʼe?"],
+["Бэдзэрыр тыдэ щыӏ?","Beʒerər təde śəʔ?","¿Dónde está el mercado?",[],"bedzerə́r tə́de shəʼ?"],
+["Тыдэ такӏо?","Təde taḳo?","¿Adónde vamos?",[],"tə́de tákʼo?"],
+["Сыда укъэкӏуагъэ?","Səda wəqeḳ°aġe?","¿Por qué has venido?",[],"sədá wəqekʼwághe?"]],
+"g":["Yo, tú, nosotros","Las personas van al principio del verbo: сэкӏо, voy; макӏо, va; такӏо, vamos. у- es «tú»: ущыт, estás. Casi todas las preguntas empiezan por сыд.",[0,1,2,3,4]]},
+
+{"n":"Libros",
+"w":[
+["тхылъ","txəł","libro","t j ə lh","","tjəlh"],
+["тхыгъэ","txəġe","escrito/carta","t j ə gh e","","tjə́ghe"],
+["гущыӏэ","guśəʔe","palabra","g u sh ə ʼ e","","gushə́ʼe"],
+["бзэ","bze","lengua","b z e","","bze"],
+["кӏэлэегъадж","ḳelejeġaǯ","maestro","chʼ e l e ye gh a dy","","chʼeleyeghády"],
+["упчӏэ","wəpč̣e","pregunta","wə p chʼ e","","wə́pchʼe"]],
+"f":[
+["тхы","txə","escribe (tú)/escribe","t j ə","","tjə"],
+["тхылъым","txəłəm","el libro","t j ə lh ə m","","tjəlhə́m"],
+["еджэ","jeǯe","lee","ye dy e","","yédye"],
+["седжэ","seǯe","leo","s e dy e","","sédye"],
+["ныдэлъфыбзэрэ","nədełfəbzere","la lengua materna","n ə d e lh f ə b z e r e","","nədelhfəbzére"],
+["шъоурэ","ŝowre","la miel","sh o u r e","","shóure"],
+["зэфэдэ","zefede","son iguales","z e f e d e","","zeféde"]],
+"p":[
+["Тхылъ тхы","Txəł txə","Escribe tú un libro.",[],"tjəlh tjə"],
+["Кӏалэр тхылъым еджэ","Ḳaler txəłəm jeǯe","El chico lee el libro.",[],"chʼalér tjəlhə́m yédye"],
+["Тхылъым седжэ","Txəłəm seǯe","Yo leo el libro.",[],"tjəlhə́m sédye"],
+["Ныдэлъфыбзэрэ шъоурэ зэфэдэ","Nədełfəbzere ŝowre zefede","La lengua materna y la miel son iguales.",[],"nədelhfəbzére shóure zeféde"]],
+"g":["Y… y…","«Y» se dice poniendo -рэ detrás de cada cosa: ныдэлъфыбзэрэ шъоурэ. El maestro, кӏэлэегъадж, es «el que hace leer a los chicos».",[0,1,2,3]]},
+
+{"n":"El país",
+"w":[
+["хэгъэгу","xeġegu","país","j e gh e g u","","jeghégu"],
+["къуаджэ","q°aǯe","pueblo","qw a dy e","","qwádye"],
+["хэку","xeku","patria/tierra","j e k u","","jéku"],
+["адыгэ","adəge","circasiano","a d ə g e","","adə́gue"],
+["адыгабзэ","adəgabze","lengua circasiana/circasiano","a d ə g a b z e","","adəgábze"],
+["мамыр","mamər","tranquilo/paz","m a m ə r","","mamə́r"]],
+"f":[
+["адыгэр","adəger","el circasiano","a d ə g e r","","adəguér"],
+["сыдигъокӏи","sədiġoḳi","siempre","s ə d i gh o chʼ i","","sədighóchʼi"],
+["уихэку","wixeku","tu patria","w i j e k u","","wijéku"],
+["лъэшмэ","łešme","si es fuerte","lh e sh m e","","lhéshme"],
+["ори","weri","tú también","wo r i","","wóri"],
+["улъэш","wəłeš","eres fuerte","wə lh e sh","","wəlhésh"]],
+"p":[
+["Адыгэр сыдигъокӏи адыгэ","Adəger sədiġoḳi adəge","El circasiano siempre es circasiano.",[],"adəguér sədighóchʼi adə́gue"],
+["Уихэку лъэшмэ ори улъэш","Wixeku łešme weri wəłeš","Si tu patria es fuerte, tú también eres fuerte.",[],"wijéku lhéshme wóri wəlhésh"]],
+"g":["Un pueblo repartido","En 1864, tras un siglo de guerra, Rusia expulsó a casi todos los circasianos y murieron cientos de miles. Hoy la mayoría vive en Turquía, Siria, Jordania e Israel. El 21 de mayo es el día de duelo.",[0,1]]},
+
+{"n":"La vida",
+"w":[
+["шӏулъэгъун","ṣ̌ułeġun","amor","shʼ u lh e gh u n","","shʼulheghún"],
+["гушӏуагъо","guṣ̌°aġo","alegría","g u shʼw a gh o","","gushʼwágho"],
+["насып","nasəp","suerte/felicidad","n a s ə p","","nasə́p"],
+["пкӏыхьапӏ","pḳəḥaṗ","sueño","p chʼ ə h a pʼ","","pchʼəhápʼ"],
+["псэ","pse","alma/vida","p s e","","pse"],
+["дунае","dunaje","mundo","d u n a ye","","dunáye"]],
+"f":[
+["псэм","psem","del alma","p s e m","","psem"],
+["ипэ","jipe","antes","yi p e","","yípe"],
+["напэ","nape","honor/cara","n a p e","","nápe"],
+["дунаир","dunajir","el mundo","d u n a yi r","","dunayír"],
+["цӏыфым","c̣əfəm","para una persona","tsʼ ə f ə m","","tsʼəfə́m"],
+["фыхахырэп","fəxaxərep","no está hecho","f ə j a j ə r e p","","fəjajərép"]],
+"p":[
+["Псэм ипэ напэ","Psem jipe nape","El honor va antes del alma.",[],"psem yípe nápe"],
+["Дунаир зы цӏыфым фыхахырэп","Dunajir zə c̣əfəm fəxaxərep","El mundo no está hecho para una persona.",[],"dunayír zə tsʼəfə́m fəjajərép"]],
+"g":["La cara y el honor","напэ es «cara» y también «honor». Perder la cara, para los circasianos, era peor que perder la vida: eso dice el primer refrán.",[0,1]]},
+
+{"n":"De viaje",
+"w":[
+["машинэ","mašine","coche","m a sh i n e","","mashíne"],
+["мэшӏоку","meṣ̌oku","tren","m e shʼ o k u","","meshʼóku"],
+["къухьэлъат","quḥełat","avión","q u h e lh a t","","quhelhát"],
+["ахъщэ","ax̌śe","dinero","a j sh e","","ájshe"],
+["лъэмыдж","łeməǯ","puente","lh e m ə dy","","lhemə́dy"],
+["къухьэ","quḥe","barco","q u h e","","qúhe"]],
+"f":[
+["егъажь","jeġaź","arranca","ye gh a zh","","yegházh"],
+["машинэр","mašiner","el coche","m a sh i n e r","","mashinér"],
+["сэкъат","seqat","está roto","s e q a t","","seqát"],
+["ахъщэр","ax̌śer","el dinero","a j sh e r","","ajshér"],
+["нэшъуми","neŝumi","hasta el ciego","n e sh u m i","","neshúmi"],
+["шӏоу","ṣ̌ow","bien","shʼ o u","","shʼou"],
+["елъэгъу","jełeġu","ve (con los ojos)/ve","ye lh e gh u","","yelhéghu"]],
+"p":[
+["Ахъщэ къэхь","Ax̌śe qeḥ","Trae dinero.",[],"ájshe qeh"],
+["Егъажь машинэр","Jeġaź mašiner","Arranca el coche.",[],"yegházh mashinér"],
+["Машинэр сэкъат","Mašiner seqat","El coche está roto.",[],"mashinér seqát"],
+["Ахъщэр нэшъуми шӏоу елъэгъу","Ax̌śer neŝumi ṣ̌ow jełeġu","Hasta el ciego ve bien el dinero.",[],"ajshér neshúmi shʼou yelhéghu"]],
+"g":["Carro de fuego","мэшӏоку, tren, es «carro de fuego»: машӏо, fuego, y ку, carro. Y къухьэлъат, avión, es «barco que vuela».",[0,1,2,3]]},
+
+{"n":"Canciones y costumbres",
+"w":[
+["орэд","wered","canción","wo r e d","","woréd"],
+["къашъо","qaŝo","baile/baila","q a sh o","","qásho"],
+["пщынэ","pśəne","acordeón","p sh ə n e","","pshə́ne"],
+["джэгу","ǯegu","fiesta/juego","dy e g u","","dyégu"],
+["хабзэ","xabze","costumbre","j a b z e","","jábze"],
+["лӏыхъужъ","ł̣əx̌už̂","héroe","lhʼ ə j u zh","","lhʼəjúzh"]],
+"f":[
+["мэджэгу","meǯegu","juega","m e dy e g u","","medyégu"],
+["дахэу","daxew","de forma bonita","d a j e u","","dajéu"],
+["къуаджэм","q°aǯem","a un pueblo","qw a dy e m","","qwadyém"],
+["укӏомэ","wəḳome","si vas","wə kʼ o m e","","wəkʼóme"],
+["хабзэм","xabzem","la costumbre","j a b z e m","","jabzém"],
+["рикӏу","riḳu","sigue","r i kʼ u","","ríkʼu"]],
+"p":[
+["Кӏалэр мэджэгу","Ḳaler meǯegu","El chico juega.",[],"chʼalér medyégu"],
+["Кӏалэр дахэу къашъо","Ḳaler daxew qaŝo","El chico baila de forma bonita.",[],"chʼalér dajéu qásho"],
+["Къуаджэм укӏомэ къуаджэ хабзэм рикӏу","Q°aǯem wəḳome q°aǯe xabzem riḳu","Si vas a un pueblo, sigue la costumbre del pueblo.",[],"qwadyém wəkʼóme qwádye jabzém ríkʼu"]],
+"g":["El código de los adigués","Адыгэ хабзэ es el conjunto de normas no escritas de los circasianos: respeto a los mayores, hospitalidad y valor. En el джэгу se baila por parejas sin tocarse. Las leyendas de los nartos, héroes gigantes, se cantaban en esas reuniones.",[0,1,2]]}]}

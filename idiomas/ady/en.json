@@ -1,0 +1,735 @@
+{"niveles":[
+["The rider of the mountain","Greetings, family, food, the house, animals and nature."],
+["Twelve stars","Colours, numbers, the body, describing, verbs and time."],
+["Adyghe khabze","The city, asking, reading, the country, travelling and customs."]],
+
+"lecciones":[
+{"n":"Hello",
+"w":[
+["welcome","qeh-BLAHGH","","q eh b l ah gh"],
+["good day","wee-MAH-feh shʼoo"],
+["thank you","thah-weh-ghep-SEHW","","t h ah w eh gh eh p s eh oo"],
+["yes","AH-ruh","","ah r uh"],
+["no","how","","h ah oo"],
+["goodbye","KHYAHR-chʼeh","","kh yah r chʼ eh"]],
+"f":[
+["your morning","weep-cheh-DUHZH","","w ee p ch eh d uh zh"],
+["your evening","weep-CHUH-heh","","w ee p ch uh h eh"],
+["may it be good/good","shʼoo","","shʼ oo"]],
+"p":[
+["May your morning be good.","weep-cheh-DUHZH shʼoo."],
+["May your evening be good.","weep-CHUH-heh shʼoo."]],
+"g":["Fifty consonants and a little stick","Circassian is famous for having more than fifty consonants and only three vowels. The little stick ӏ marks a catch in the throat. Greetings are wishes: уимафэ шӏу is “may your day be good”."]},
+
+{"n":"I and you",
+"w":[
+["I/me","seh","","s eh"],
+["you","woh","","woh"],
+["he/she/that","ahr","","ah r"],
+["we","teh","","t eh"],
+["you all/you (polite)/you","shoh","","sh oh"],
+["they","ah-KHER","","ah kh eh r"]],
+"f":[
+["is bored","meh-ZEH-shuh","","m eh z eh sh uh"],
+["I like you/like you","wuh-see-CHʼAHS","","wuh s ee chʼ ah s"],
+["want","TFAH-yeh","","t f ah yeh"],
+["know","SEH-shʼeh","","s eh shʼ eh"]],
+"p":[
+["He is bored.","ahr meh-ZEH-shuh"],
+["I like you.","seh wuh-see-CHʼAHS"],
+["We want.","teh TFAH-yeh"],
+["I know that.","SEH-shʼeh ahr"]],
+"g":["Everything inside the verb","The verb says who does it and to whom: у-си-кӏас is “you, to me, dear”. That is why pronouns can be left out. ар is he, she and that: there is no gender."]},
+
+{"n":"People",
+"w":[
+["person","tsʼuhf","","tsʼ uh f"],
+["man/husband","lhʼuh","","lhʼ uh"],
+["woman","bzuhlh-FUH-gheh","","b z uh lh f uh gh eh"],
+["boy","CHʼAH-leh","","chʼ ah l eh"],
+["girl","PSHAH-sheh","","p sh ah sh eh"],
+["friend","nuhb-JEH-ghoo","","n uh b dy eh gh oo"]],
+"f":[
+["the man","lhʼuhr","","lhʼ uh r"],
+["rich","BAH-yeh","","b ah yeh"],
+["this","muhr","","m uh r"],
+["my friend","see-nuhb-JEH-ghoo","","s ee n uh b dy eh gh oo"],
+["the boy","chʼah-LER","","chʼ ah l eh r"],
+["goes/is going","MAH-kʼoh","","m ah kʼ oh"]],
+"p":[
+["The man is rich.","lhʼuhr BAH-yeh"],
+["This is my friend.","muhr see-nuhb-JEH-ghoo"],
+["The boy is going.","chʼah-LER MAH-kʼoh"]],
+"g":["The, after; my, before","An -р at the end is “the”: кӏалэ, boy; кӏалэр, the boy. “My” is си- and “your” is уи-, in front. No verb is needed for “is”."]},
+
+{"n":"The family",
+"w":[
+["mother","nuh","","n uh"],
+["father","tuh","","t uh"],
+["brother/horse","shuh","It is written just like “horse”.","sh uh"],
+["sister","SHUHP-khoo","","sh uh p kh oo"],
+["son","qoh","","q oh"],
+["daughter","pkhoo","","p kh oo"]],
+"f":[
+["is it your daughter/your daughter","weep-KHWAH","","w ee p khw ah"],
+["my mother","see-YAH-neh","","s ee yah n eh"],
+["worries","meh-GOO-ʼeh","","m eh g oo ʼ eh"],
+["my brother","SEE-shuh","","s ee sh uh"],
+["talkative","goo-shuh-ʼeh-RUH-yeh","","g oo sh uh ʼ eh r uh yeh"]],
+"p":[
+["Is this your daughter?","muhr weep-KHWAH?"],
+["My mother worries.","see-YAH-neh meh-GOO-ʼeh"],
+["My brother is talkative.","SEE-shuh goo-shuh-ʼeh-RUH-yeh"]],
+"g":["A question in one letter","To ask, you add -а at the end: уипхъу, your daughter; уипхъуа, is it your daughter? Sister, шыпхъу, holds шы, brother, and пхъу, daughter."]},
+
+{"n":"At the grandparents' house",
+"w":[
+["grandfather","teh-TEZH","","t eh t eh zh"],
+["grandmother","neh-NEZH","","n eh n eh zh"],
+["family","wuh-NAH-ghoh","","wuh n ah gh oh"],
+["child","sah-BUHY","","s ah b uh y"],
+["neighbour","ghoo-NEH-ghoo","","gh oo n eh gh oo"],
+["guest","HAH-chʼeh","","h ah chʼ eh"]],
+"f":[
+["a Circassian (who does something)/a Circassian","ah-duh-GEM","","ah d uh g eh m"],
+["loves/likes","yee-CHʼAHS","","yee chʼ ah s"],
+["the neighbour","ghoo-neh-GHOOR","","gh oo n eh gh oo r"],
+["of the neighbour","ghoo-neh-GHOOM","","gh oo n eh gh oo m"],
+["protector","oo-khoo-MAH-kʼoo","","oo kh oo m ah kʼ oo"],
+["of the mother","nuhm","","n uh m"],
+["the sole of the foot","uh-LHEH-goo","","uh lh eh g oo"],
+["paradise","jeh-neh-TUHR","","dy eh n eh t uh r"],
+["is under","chʼet","","chʼ eh t"]],
+"p":[
+["A Circassian loves a guest.","ah-duh-GEM HAH-chʼeh yee-CHʼAHS"],
+["The neighbour is the protector of the neighbour.","ghoo-neh-GHOOR ghoo-neh-GHOOM oo-khoo-MAH-kʼoo"],
+["Paradise is under the sole of the foot of the mother.","nuhm uh-LHEH-goo jeh-neh-TUHR chʼet"]],
+"g":["A house for guests","These are three proverbs. Circassian homes had a separate building, the хьакӏэщ, always ready for whoever arrived. For three days guests were not asked why they had come."]},
+
+{"n":"Bread and salt",
+"w":[
+["bread","hah-LUH-ghoo","","h ah l uh gh oo"],
+["water","psuh","","p s uh"],
+["milk","sheh","","sh eh"],
+["cheese","QWAH-yeh","","qw ah yeh"],
+["meat","luh","","l uh"],
+["salt","SHUH-ghoo","","sh uh gh oo"]],
+"f":[
+["bring","qeh","","q eh h"],
+["put","GHEHW-tsoo","","gh eh oo ts oo"]],
+"p":[
+["Bring water.","psuh qeh"],
+["Put water.","psuh GHEHW-tsoo"]],
+"g":["Circassian cheese","It is white, mild and sometimes smoked, and it is sold all over Turkey as “Circassian cheese”. Orders are the shortest form of the verb."]},
+
+{"n":"Tea and apples",
+"w":[
+["tea","shy","","sh ah y"],
+["apple","muh-ʼeh-RUHS","","m uh ʼ eh r uh s"],
+["pear","QOO-zhuh","","q oo zh uh"],
+["cherry","cheh-REZ","","ch eh r eh z"],
+["honey","shoh","","sh oh oo"],
+["wine","SAH-neh","","s ah n eh"]],
+"f":[
+["drink","SEH-shoh","","s eh sh oh"],
+["the boy (who does something)/the boy","chʼah-LEM","","chʼ ah l eh m"],
+["the apples","muh-ʼeh-ruhs-KHER","","m uh ʼ eh r uh s kh eh r"],
+["gathers","qeh-ghoh-YEEKH","","q eh gh oh yee kh"]],
+"p":[
+["I drink tea.","seh shy SEH-shoh"],
+["The boy gathers the apples.","chʼah-LEM muh-ʼeh-ruhs-KHER qeh-ghoh-YEEKH"]],
+"g":["Two ways to say “the”","кӏалэр is “the boy” who goes or sleeps. When he does something to something else, he is кӏалэм. This is called the ergative, and Basque has it too. The plural is -хэр."]},
+
+{"n":"The house",
+"w":[
+["house","WUH-neh","","wuh n eh"],
+["door","pcheh","","p ch eh"],
+["window","shhahn-GHOOP-cheh","","sh h ah n gh oo p ch eh"],
+["table","ʼAH-neh","","ʼ ah n eh"],
+["chair","pkhen-TʼEH-kʼoo","","p kh eh n tʼ eh kʼ oo"],
+["bed","pʼeh-KʼOR","","pʼ eh kʼ oh r"]],
+"f":[
+["from the house","wuh-NEM","","wuh n eh m"],
+["come out","qeechʼ","","q ee chʼ"],
+["the door","pcher","","p ch eh r"],
+["is locked","yeh-gheh-TUHGH","","yeh gh eh t uh gh"],
+["clean","gheh-QEBZ","","gh eh q eh b z"],
+["the house","wuh-NER","","wuh n eh r"],
+["find","qeh-GHOT","","q eh gh oh t"],
+["my table","see-ʼAH-neh","","s ee ʼ ah n eh"]],
+"p":[
+["Come out from the house.","wuh-NEM qeechʼ"],
+["The door is locked.","pcher yeh-gheh-TUHGH"],
+["Clean the house.","gheh-QEBZ wuh-NER"],
+["Find my table.","qeh-GHOT see-ʼAH-neh"]],
+"g":["The table with legs","The ӏанэ was a little round table with three legs, brought in already laid for each guest. Old houses were made of woven branches and clay, with a thatched roof."]},
+
+{"n":"Animals at home",
+"w":[
+["dog","heh","","h eh"],
+["cat","CHEH-too","","ch eh t oo"],
+["cow","CHEH-muh","","ch eh m uh"],
+["sheep","MEH-luh","","m eh l uh"],
+["bird","bzoo","","b z oo"],
+["rabbit/hare","thah-kʼoom-CHʼUH","","t h ah kʼ oo m chʼ uh h"]],
+"f":[
+["the dog","her","","h eh r"],
+["barks/is barking","meh-GHWAH-ghoh","","m eh ghw ah gh oh"],
+["the cat","cheh-TOOR","","ch eh t oo r"],
+["scratches/is scratching","meh-PʼAHST-kheh","","m eh pʼ ah s t kh eh"]],
+"p":[
+["The dog is barking.","her meh-GHWAH-ghoh"],
+["The cat is scratching.","cheh-TOOR meh-PʼAHST-kheh"]],
+"g":["The one with long ears","тхьакӏумкӏыхь, rabbit, is “long ear”: тхьакӏумэ, ear, and кӏыхьэ, long. The Circassians' horses are the Kabarda breed, strong and sure-footed in the mountains."]},
+
+{"n":"Wild animals",
+"w":[
+["fish","ptseh-ZHUH-yeh","","p ts eh zh uh yeh"],
+["wolf","tuh-GHOOZH","","t uh gh oo zh"],
+["lion","ahs-LHAHN","","ah s lh ah n"],
+["bear","MUH-sheh","","m uh sh eh"],
+["eagle","bghezh","","b gh eh zh"],
+["fox","BAH-jeh","","b ah dy eh"]],
+"f":[
+["the bear","muh-SHER","","m uh sh eh r"],
+["roars","meh-GHOH-guh","","m eh gh oh g uh"]],
+"p":[
+["The bear roars.","muh-SHER meh-GHOH-guh"]],
+"g":["The wild Caucasus","Bears, wolves and the tur, a goat with great horns, live in its forests. In the Caucasus nature reserve the European bison was bred again. Many verbs in the present begin with мэ-."]},
+
+{"n":"The sky",
+"w":[
+["sun","TUH-gheh","","t uh gh eh"],
+["moon/month","MAH-zeh","","m ah z eh"],
+["star","ZHWAH-ghoh","","zhw ah gh oh"],
+["sky","WAH-shoh","","w ah sh oh"],
+["rain","WOSH-khuh","","woh sh kh uh"],
+["snow","WOH-suh","","woh s uh"]],
+"f":[
+["the star","zhwah-GHOR","","zhw ah gh oh r"],
+["shines/is shining","meh-LUH-duh","","m eh l uh d uh"],
+["the rain","wosh-KHUHR","","woh sh kh uh r"],
+["has stopped","zeh-POOGH","","z eh p oo gh"]],
+"p":[
+["The star is shining.","zhwah-GHOR meh-LUH-duh"],
+["The rain has stopped.","wosh-KHUHR zeh-POOGH"]],
+"g":["Twelve stars","The flag has twelve stars, one for each province of old Circassia: nine form an arc. Below them are three crossed arrows. The past ends in -гъ."]},
+
+{"n":"Mountains and rivers",
+"w":[
+["mountain","QOOSH-heh","","q oo sh h eh"],
+["river","PSUH-khoh","","p s uh kh oh"],
+["sea/six","khuh","","kh uh"],
+["tree","CHUH-guh","","ch uh g uh"],
+["flower","qeh-GHAH-gheh","","q eh gh ah gh eh"],
+["stone","MUH-zhoh","","m uh zh oh"]],
+"f":[
+["blooms","meh-GHAH-gheh","","m eh gh ah gh eh"],
+["the stone","muh-ZHOR","","m uh zh oh r"],
+["hard/strong","PUH-teh","","p uh t eh"],
+["the tree","chuh-GUHR","","ch uh g uh r"],
+["is full of fruit","PUH-zuh","","p uh z uh"]],
+"p":[
+["The flower blooms.","qeh-GHAH-gheh meh-GHAH-gheh"],
+["The stone is hard.","muh-ZHOR PUH-teh"],
+["The tree is full of fruit.","chuh-GUHR PUH-zuh"]],
+"g":["The mountain of happiness","Mount Elbrus, 5,642 metres high, is called Ӏуашъхьэмафэ. In the mountains there are hundreds of dolmens more than four thousand years old, stone houses with a round hole."]},
+
+{"n":"Colours",
+"w":[
+["red","PLHUH-zhuh","","p lh uh zh uh"],
+["white","FUH-zhuh","","f uh zh uh"],
+["black","SHʼOO-tsʼeh","","shʼ oo tsʼ eh"],
+["green","QAHSH-khoh","","q ah sh kh oh"],
+["blue","SHKHWAHN-tʼeh","","sh khw ah n tʼ eh"],
+["yellow","GHOH-zhuh","","gh oh zh uh"]],
+"f":[
+["the sky","wah-SHOR","","w ah sh oh r"],
+["the snow","woh-SUHR","","woh s uh r"],
+["the sun","tuh-GHER","","t uh gh eh r"],
+["the grass","wuh-TSUHR","","wuh ts uh r"],
+["red (after a noun)/red","plhuh-ZHUHM","","p lh uh zh uh m"],
+["look at","yeplh","","yeh p lh"]],
+"p":[
+["The sky is blue.","wah-SHOR SHKHWAHN-tʼeh"],
+["The snow is white.","woh-SUHR FUH-zhuh"],
+["The sun is yellow.","tuh-GHER GHOH-zhuh"],
+["The grass is green.","wuh-TSUHR QAHSH-khoh"],
+["Look at the red house.","WUH-neh plhuh-ZHUHM yeplh"]],
+"g":["Green or blue?","The two names swap from one people to the next: in Kabardian, щхъуантӏэ is green. Here they are as in the sentences: the sky, шхъуантӏэ, and the grass, къашхъо. The adjective goes after the noun."]},
+
+{"n":"From one to six",
+"w":[
+["one/a","zuh","","z uh"],
+["two","tʼoo","","tʼ oo"],
+["three","shuh","","sh uh"],
+["four","plhʼuh","","p lhʼ uh"],
+["five","tfuh","","t f uh"],
+["six/sea","khuh","","kh uh"]],
+"f":[
+["three people","neb-guh-REE-shuh","","n eh b g uh r ee sh uh"],
+["what they know","ah-shʼeh-RER","","ah shʼ eh r eh r"],
+["is not a secret","sheh-FEP","","sh eh f eh p"]],
+"p":[
+["What three people know is not a secret.","neb-guh-REE-shuh ah-shʼeh-RER sheh-FEP"]],
+"g":["Six and sea","хы is both “six” and “sea”. The number is stuck behind what you count: нэбгыр-и-щы, three people. And -эп at the end is “not”."]},
+
+{"n":"From seven to a thousand",
+"w":[
+["seven","bluh","","b l uh"],
+["eight","yee","","yee"],
+["nine","bghoo","","b gh oo"],
+["ten","pshʼuh","","p shʼ uh"],
+["hundred","sheh","","sh eh"],
+["thousand","meen","","m ee n"]],
+"f":[
+["my age","see-NUHBZH","","s ee n uh b zh"],
+["a hundred lies","PTSʼEE-sheh","","p tsʼ ee sh eh"],
+["better than","NAH-hee","","n ah h ee"],
+["truth","SHUHP-qeh","","sh uh p q eh"]],
+"p":[
+["My age is nine.","see-NUHBZH seh bghoo"],
+["One truth is better than a hundred lies.","PTSʼEE-sheh NAH-hee zuh SHUHP-qeh"]],
+"g":["Eight is a letter","“Eight” is и, which sounds yi. In the proverb, пцӏы, lie, and шъэ, hundred, have melted into one word. мин, thousand, comes from Turkish."]},
+
+{"n":"The body",
+"w":[
+["head","shheh","","sh h eh"],
+["eye","neh","","n eh"],
+["hand","ʼeh","","ʼ eh"],
+["foot/leg","LHAH-qoh","","lh ah q oh"],
+["heart","goo","","g oo"],
+["mouth","zheh","","zh eh"]],
+"f":[
+["my heart","SUH-goo","","s uh g oo"],
+["beats/is beating","QEH-woh","","q eh woh"],
+["the mouth","zher","","zh eh r"],
+["keep clean","gheh-CHʼAHB-zeh","","gh eh chʼ ah b z eh"],
+["the tongue","bzer","","b z eh r"],
+["tame","gheh-ʼAH-seh","","gh eh ʼ ah s eh"],
+["lies/lie","ptsʼuh","","p tsʼ uh"],
+["don't tell","wuh-MOO-suh","","wuh m oo s uh"]],
+"p":[
+["My heart is beating.","SUH-goo QEH-woh"],
+["Keep clean the mouth, tame the tongue, don't tell lies.","zher gheh-CHʼAHB-zeh, bzer gheh-ʼAH-seh, ptsʼuh wuh-MOO-suh"]],
+"g":["Words of one letter","Many basic words are one consonant and one vowel: гу, heart; нэ, eye; ӏэ, hand. The rest are built from them. A -мы- inside the verb is “don't” in orders."]},
+
+{"n":"Big and small",
+"w":[
+["big","YEE-nuh","","yee n uh"],
+["small","TSʼUH-kʼoo","","tsʼ uh kʼ oo"],
+["good","DEH-ghoo","","d eh gh oo"],
+["bad","day","","d eh y"],
+["new","chʼeh","","chʼ eh"],
+["old","zhuh","","zh uh"]],
+"f":[
+["little (not much)/little","mah-CHʼEHW","","m ah chʼ eh oo"],
+["say","ʼoh","","ʼ oh"],
+["much/a lot","behw","","b eh oo"],
+["do","shʼeh","","shʼ eh"],
+["the good","deh-GHOOM","","d eh gh oo m"],
+["misfortune","muh-GHOR","","m uh gh oh r"],
+["overcomes/kills","YEHW-chʼuh","","yeh oo chʼ uh"]],
+"p":[
+["The boy is small.","chʼah-LER TSʼUH-kʼoo"],
+["Say little, do much.","mah-CHʼEHW ʼoh, behw shʼeh"],
+["The good overcomes misfortune.","deh-GHOOM muh-GHOR YEHW-chʼuh"]],
+"g":["Old and dear","жъы, old, is stuck onto other words: тэтэжъ, grandfather, and нэнэжъ, grandmother, both have it. It is no insult here: growing older means earning respect."]},
+
+{"n":"Beautiful and cold",
+"w":[
+["beautiful","DAH-kheh","","d ah kh eh"],
+["warm/hot","FAH-beh","","f ah b eh"],
+["cold","CHUH-ʼeh","","ch uh ʼ eh"],
+["long","CHʼUH-heh","","chʼ uh h eh"],
+["easy/quick","PSUHN-chʼeh","","p s uh n chʼ eh"],
+["difficult","QEE-nuh","","q ee n uh"]],
+"f":[
+["the heat","fah-BEM","","f ah b eh m"],
+["is killing me/kills me","SEHW-chʼuh","","s eh oo chʼ uh"],
+["the German language","nuh-muh-tsuhb-ZER","","n uh m uh ts uh b z eh r"],
+["difficult (short form)/difficult","qeen","","q ee n"]],
+"p":[
+["The boy is beautiful.","chʼah-LER DAH-kheh"],
+["The heat is killing me.","fah-BEM SEHW-chʼuh"],
+["The German language is difficult.","nuh-muh-tsuhb-ZER qeen"]],
+"g":["The language of the mute","нымыц, German, comes from Russian, where the Germans were “the mute ones”, those who can't speak. -бзэ is “language”: адыгабзэ, Circassian language."]},
+
+{"n":"Coming and going",
+"w":[
+["to go","kʼon","","kʼ oh n"],
+["to return","qeh-kʼoh-ZHUHN","","q eh kʼ oh zh uh n"],
+["to eat","shkhen","","sh kh eh n"],
+["to drink","yeh-SHON","","yeh sh oh n"],
+["to sleep","chuh-YEN","","ch uh yeh n"],
+["to see","lheh-GHOON","","lh eh gh oo n"]],
+"f":[
+["eats/is eating","MAHSH-kheh","","m ah sh kh eh"],
+["is returning/returns","qeh-KʼOH-zhuh","","q eh kʼ oh zh uh"],
+["that I sleep/sleep","suh-CHUH-yeh","","s uh ch uh yeh"],
+["want (a wish)/want","sshʼoh-YEE-ghoo","","s shʼ oh yee gh oo"],
+["that I go/go","suh-KʼON","","s uh kʼ oh n"],
+["must","fy","","f ah y"]],
+"p":[
+["The boy is eating.","chʼah-LER MAHSH-kheh"],
+["The boy is returning.","chʼah-LER qeh-KʼOH-zhuh"],
+["I want to sleep.","seh suh-CHUH-yeh sshʼoh-YEE-ghoo"],
+["I must go.","suh-KʼON fy"]],
+"g":["Towards here and back","къэ- before a verb is “towards here”, and -жьы- after it is “back”: кӏон, to go; къэкӏожьын, to come back. The infinitive ends in -н."]},
+
+{"n":"Speaking and writing",
+"w":[
+["to speak","goo-shuh-ʼEN","","g oo sh uh ʼ eh n"],
+["to read/to study","yeh-JEN","","yeh dy eh n"],
+["to write","tkhen","","t kh eh n"],
+["to know/to do","shʼen","","shʼ eh n"],
+["to want","feh-YEN","","f eh yeh n"],
+["to work","leh-ZHEN","","l eh zh eh n"]],
+"f":[
+["writes/is writing","MAHT-kheh","","m ah t kh eh"],
+["speaks/is speaking","meh-goo-SHUH-ʼeh","","m eh g oo sh uh ʼ eh"],
+["to play","jeh-goo-NEHW","","dy eh g oo n eh oo"],
+["doesn't want","fah-YEP","","f ah yeh p"]],
+"p":[
+["The boy is writing.","chʼah-LER MAHT-kheh"],
+["The boy is speaking.","chʼah-LER meh-goo-SHUH-ʼeh"],
+["The boy doesn't want to play.","chʼah-LER jeh-goo-NEHW fah-YEP"]],
+"g":["Writing in Circassian","For centuries it was not written. Arabic and Latin letters were tried, and in 1938 Cyrillic was adopted. In Israel, in the village of Kfar Kama, Circassian children learn it at school."]},
+
+{"n":"Today and tomorrow",
+"w":[
+["today","NEH-peh","","n eh p eh"],
+["tomorrow","NEHW-shuh","","n eh oo sh uh"],
+["yesterday","tuh-GHWAH-seh","","t uh ghw ah s eh"],
+["now","juh","","dy uh"],
+["day","MAH-feh","","m ah f eh"],
+["night","CHEH-shuh","","ch eh sh uh"]],
+"f":[
+["it is hot/hot","zhorq","","zh oh r q"],
+["my age will be","see-nuhb-ZHUHT","","s ee n uh b zh uh t"],
+["your night","wee-CHESH","","w ee ch eh sh"],
+["go","kʼoh","","kʼ oh"],
+["I can't come/can't come","suh-qeh-kʼoh-shoo-NEP","","s uh q eh kʼ oh sh oo n eh p"]],
+"p":[
+["Today it is hot.","NEH-peh zhorq"],
+["Tomorrow my age will be ten.","NEHW-shuh pshʼuh see-nuhb-ZHUHT"],
+["May your night be good.","wee-CHESH shʼoo."],
+["Now go.","juh kʼoh"],
+["Now I can't come.","juh suh-qeh-kʼoh-shoo-NEP."]],
+"g":["A sentence in one word","сы-къэ-кӏо-шъу-н-эп: I, towards here, go, can, future, not. Six pieces and a single word. Circassian is one of the languages that pack the most into the verb."]},
+
+{"n":"The week",
+"w":[
+["Monday","BLUH-peh","","b l uh p eh"],
+["Friday","beh-res-KESH-khoo","","b eh r eh s k eh sh kh oo"],
+["Saturday","shem-BET","","sh eh m b eh t"],
+["Sunday","thow-MAHF","","t h ah oo m ah f"],
+["week","theh-MAH-feh","","t h eh m ah f eh"],
+["year","yee-LHES","","yee lh eh s"]],
+"g":["God's day","тхьаумаф, Sunday, and тхьэмафэ, week, hold тхьэ, god, and мафэ, day. бэрэскэшху, Friday, is “the great fast”: it is left over from when the Circassians were Christians. Today most are Muslims."]},
+
+{"n":"The seasons",
+"w":[
+["spring","GHAHT-kheh","","gh ah t kh eh"],
+["summer","gheh-MAH-feh","","gh eh m ah f eh"],
+["autumn/fall","BZHUH-heh","","b zh uh h eh"],
+["winter","chʼuh-MAH-feh","","chʼ uh m ah f eh"],
+["wind","ZHUHB-gheh","","zh uh b gh eh"],
+["hour/clock","suh-HAHT","","s uh h ah t"]],
+"f":[
+["the hour","suh-hah-TUHR","","s uh h ah t uh r"],
+["has come to","KHOO-gheh","","kh oo gh eh"],
+["how much/what","thahpsh","","t h ah p sh"],
+["in winter","chʼuh-mah-FEM","","chʼ uh m ah f eh m"],
+["snow (short form)/snow","wos","","woh s"],
+["falls","QEH-suh","","q eh s uh"]],
+"p":[
+["The hour has come to three.","suh-hah-TUHR shuh KHOO-gheh"],
+["What hour is it?","thahpsh suh-hah-TUHR?"],
+["In winter snow falls.","chʼuh-mah-FEM wos QEH-suh"]],
+"g":["It is three o'clock","For “it is three o'clock” you say “the hour has become three”. гъэмафэ and кӏымафэ, summer and winter, again hold мафэ, day. Sochi, on the coast, was Circassian land."]},
+
+{"n":"The city",
+"w":[
+["city","QAH-leh","","q ah l eh"],
+["street","wuh-RAHM","","wuh r ah m"],
+["shop","too-CHAHN","","t oo ch ah n"],
+["school","yeh-JAH-pʼeh","","yeh dy ah pʼ eh"],
+["market","beh-DZER","","b eh dz eh r"],
+["road","GHOH-goo","","gh oh g oo"]],
+"f":[
+["to the shop","too-chah-NEM","","t oo ch ah n eh m"],
+["to school","yeh-jah-PʼEM","","yeh dy ah pʼ eh m"],
+["I go/go","SEH-kʼoh","","s eh kʼ oh"],
+["to the city","qah-LEM","","q ah l eh m"],
+["have you arrived/arrived","wuh-neh-suh-GHAH","","wuh n eh s uh gh ah"]],
+"p":[
+["Go to the shop.","too-chah-NEM kʼoh"],
+["I go to school.","seh yeh-jah-PʼEM SEH-kʼoh."],
+["The boy is going to school.","chʼah-LER yeh-jah-PʼEM MAH-kʼoh"],
+["Have you arrived to the city?","qah-LEM wuh-neh-suh-GHAH?"]],
+"g":["The place for studying","-пӏэ is “place”: еджэн, to study; еджапӏэ, school. The capital of Adygea is Maykop, Мыекъуапэ: the name holds мые, the wild apple tree."]},
+
+{"n":"Questions",
+"w":[
+["what","suhd","","s uh d"],
+["who","khet","","kh eh t"],
+["where","TUH-deh","","t uh d eh"],
+["when","suh-DEE-ghoh","","s uh d ee gh oh"],
+["why","SUH-dah","","s uh d ah"],
+["how","suh-DEHW","","s uh d eh oo"]],
+"f":[
+["are you/are","wuh-SHUHT","","wuh sh uh t"],
+["your name","WEE-tsʼeh","","w ee tsʼ eh"],
+["the market","beh-dzeh-RUHR","","b eh dz eh r uh r"],
+["there is/is","shuhʼ","","sh uh ʼ"],
+["are we going/we go","TAH-kʼoh","","t ah kʼ oh"],
+["did you come/came","wuh-qeh-KʼWAH-gheh","","wuh q eh kʼw ah gh eh"]],
+"p":[
+["How are you?","suh-DEHW wuh-SHUHT?"],
+["What is your name?","suhd woh WEE-tsʼeh?"],
+["Where is the market?","beh-dzeh-RUHR TUH-deh shuhʼ?"],
+["Where are we going?","TUH-deh TAH-kʼoh?"],
+["Why did you come?","suh-DAH wuh-qeh-KʼWAH-gheh?"]],
+"g":["I, you, we","The person goes at the start of the verb: сэкӏо, I go; макӏо, goes; такӏо, we go. у- is “you”: ущыт, you are. Several question words begin with сыд."]},
+
+{"n":"Books",
+"w":[
+["book","tkhuhlh","","t kh uh lh"],
+["writing/letter","TKHUH-gheh","","t kh uh gh eh"],
+["word","goo-SHUH-ʼeh","","g oo sh uh ʼ eh"],
+["language/tongue","bzeh","","b z eh"],
+["teacher","chʼeh-leh-yeh-GHAHJ","","chʼ eh l eh yeh gh ah dy"],
+["question","WUHP-chʼeh","","wuh p chʼ eh"]],
+"f":[
+["write","tkhuh","","t kh uh"],
+["the book","tkhuh-LHUHM","","t kh uh lh uh m"],
+["reads/is reading","YEH-jeh","","yeh dy eh"],
+["I read/read","SEH-jeh","","s eh dy eh"],
+["the mother tongue","nuh-delh-fuhb-ZEH-reh","","n uh d eh lh f uh b z eh r eh"],
+["honey (with “and”)/honey","SHOH-reh","","sh oh oo r eh"],
+["are equal","zeh-FEH-deh","","z eh f eh d eh"]],
+"p":[
+["Write a book.","tkhuhlh tkhuh"],
+["The boy is reading the book.","chʼah-LER tkhuh-LHUHM YEH-jeh"],
+["I read the book.","tkhuh-LHUHM SEH-jeh"],
+["The mother tongue and honey are equal.","nuh-delh-fuhb-ZEH-reh SHOH-reh zeh-FEH-deh"]],
+"g":["And… and…","“And” is said by putting -рэ after each thing: ныдэлъфыбзэрэ шъоурэ. The teacher, кӏэлэегъадж, is “the one who makes boys read”."]},
+
+{"n":"The country",
+"w":[
+["country","kheh-GHEH-goo","","kh eh gh eh g oo"],
+["village","QWAH-jeh","","qw ah dy eh"],
+["homeland/land","KHEH-koo","","kh eh k oo"],
+["Circassian","ah-DUH-geh","","ah d uh g eh"],
+["Circassian language/Circassian","ah-duh-GAHB-zeh","","ah d uh g ah b z eh"],
+["peaceful/peace","mah-MUHR","","m ah m uh r"]],
+"f":[
+["the Circassian","ah-duh-GER","","ah d uh g eh r"],
+["always","suh-dee-GHOH-chʼee","","s uh d ee gh oh chʼ ee"],
+["your homeland","wee-KHEH-koo","","w ee kh eh k oo"],
+["if it is strong","LHESH-meh","","lh eh sh m eh"],
+["you too","WOH-ree","","woh r ee"],
+["you are strong","wuh-LHESH","","wuh lh eh sh"]],
+"p":[
+["The Circassian is always Circassian.","ah-duh-GER suh-dee-GHOH-chʼee ah-DUH-geh"],
+["If your homeland is strong, you too are strong.","wee-KHEH-koo LHESH-meh WOH-ree wuh-LHESH"]],
+"g":["A scattered people","In 1864, after a century of war, Russia expelled almost all the Circassians, and hundreds of thousands died. Today most live in Turkey, Syria, Jordan and Israel. 21 May is the day of mourning."]},
+
+{"n":"Life",
+"w":[
+["love","shʼoo-lheh-GHOON","","shʼ oo lh eh gh oo n"],
+["joy","goo-SHʼWAH-ghoh","","g oo shʼw ah gh oh"],
+["luck/happiness","nah-SUHP","","n ah s uh p"],
+["dream","pchʼuh-HAHPʼ","","p chʼ uh h ah pʼ"],
+["soul/life","pseh","","p s eh"],
+["world","doo-NAH-yeh","","d oo n ah yeh"]],
+"f":[
+["of the soul","psem","","p s eh m"],
+["before","YEE-peh","","yee p eh"],
+["honour/face","NAH-peh","","n ah p eh"],
+["the world","doo-nah-YEER","","d oo n ah yee r"],
+["for one person","tsʼuh-FUHM","","tsʼ uh f uh m"],
+["is not made","fuh-khah-khuh-REP","","f uh kh ah kh uh r eh p"]],
+"p":[
+["Honour is before the soul.","psem YEE-peh NAH-peh"],
+["The world is not made for one person.","doo-nah-YEER zuh tsʼuh-FUHM fuh-khah-khuh-REP"]],
+"g":["Face and honour","напэ is “face” and also “honour”. For the Circassians, losing face was worse than losing one's life: that is what the first proverb says."]},
+
+{"n":"Travelling",
+"w":[
+["car","mah-SHEE-neh","","m ah sh ee n eh"],
+["train","meh-SHʼOH-koo","","m eh shʼ oh k oo"],
+["plane","qoo-heh-LHAHT","","q oo h eh lh ah t"],
+["money","AHKH-sheh","","ah kh sh eh"],
+["bridge","lheh-MUHJ","","lh eh m uh dy"],
+["ship","QOO-heh","","q oo h eh"]],
+"f":[
+["start","yeh-GHAHZH","","yeh gh ah zh"],
+["the car","mah-shee-NER","","m ah sh ee n eh r"],
+["is broken","seh-QAHT","","s eh q ah t"],
+["money (the one we know)/the money","ahkh-SHER","","ah kh sh eh r"],
+["even the blind","neh-SHOO-mee","","n eh sh oo m ee"],
+["well","shʼoh","","shʼ oh oo"],
+["sees","yeh-LHEH-ghoo","","yeh lh eh gh oo"]],
+"p":[
+["Bring money.","AHKH-sheh qeh"],
+["Start the car.","yeh-GHAHZH mah-shee-NER"],
+["The car is broken.","mah-shee-NER seh-QAHT"],
+["Even the blind sees money well.","ahkh-SHER neh-SHOO-mee shʼoh yeh-LHEH-ghoo"]],
+"g":["A cart of fire","мэшӏоку, train, is “cart of fire”: машӏо, fire, and ку, cart. And къухьэлъат, plane, is “flying ship”."]},
+
+{"n":"Songs and customs",
+"w":[
+["song","woh-RED","","woh r eh d"],
+["dance/dances","QAH-shoh","","q ah sh oh"],
+["accordion","PSHUH-neh","","p sh uh n eh"],
+["feast/game","JEH-goo","","dy eh g oo"],
+["custom","KHAHB-zeh","","kh ah b z eh"],
+["hero","lhʼuh-KHOOZH","","lhʼ uh kh oo zh"]],
+"f":[
+["plays/is playing","meh-JEH-goo","","m eh dy eh g oo"],
+["beautifully","dah-KHEHW","","d ah kh eh oo"],
+["to a village","qwah-JEM","","qw ah dy eh m"],
+["if you go","wuh-KʼOH-meh","","wuh kʼ oh m eh"],
+["the custom","khahb-ZEM","","kh ah b z eh m"],
+["follow","REE-kʼoo","","r ee kʼ oo"]],
+"p":[
+["The boy is playing.","chʼah-LER meh-JEH-goo"],
+["The boy dances beautifully.","chʼah-LER dah-KHEHW QAH-shoh"],
+["If you go to a village, follow the custom of the village.","qwah-JEM wuh-KʼOH-meh QWAH-jeh khahb-ZEM REE-kʼoo"]],
+"g":["The code of the Adyghe","Адыгэ хабзэ is the Circassians' unwritten set of rules: respect for elders, hospitality and courage. At a джэгу people dance in pairs without touching. The legends of the Narts, giant heroes, were sung at these gatherings."]}],
+
+"poemas":{"titulo":"Circassian proverbs","texto":"For centuries the Circassians did not write their language: what had to be remembered was kept in proverbs and songs. These are traditional, and were copied from the English Wiktionary. Tap one to see the translation and the words. The words of the texts do not appear in the lessons.",
+"poemas":[
+{"a":"Traditional proverbs",
+"n":"The guest and the neighbour",
+"d":"oral tradition",
+"c":"Hospitality comes first in Circassian custom.",
+"v":[
+["A Circassian's guest is inside a fortress.","",[["of the Circassian",""],["their guest",""],["fortress",""],["is inside",""]]],
+["Even the poorest of the Circassians is a host.","",[["of the Circassians",""],["the most",""],["also the poor one",""],["host",""]]],
+["A good neighbour is priceless.","",[["neighbour",""],["good",""],["priceless",""]]],
+["The children of someone with many guests never go hungry.","",[["the guest",""],["of who has many",""],["their children",""],["do not go hungry",""]]]],
+"q":[
+["Where is a Circassian's guest?","In a fortress","At the market","On the mountain"],
+["Who can be a host?","Even the poorest","Only the rich","Only the eldest"],
+["What is said of a good neighbour?","That they are priceless","That they speak little","That they have horses"]]},
+
+{"a":"Traditional proverbs",
+"n":"Truth and the tongue",
+"d":"oral tradition",
+"c":"About speaking, keeping quiet and thinking.",
+"v":[
+["Better a bitter truth than a sweet lie.","",[["lie",""],["sweet",""],["better than",""],["truth",""],["bitter",""]]],
+["Better mute than a chatterbox.","",[["chatterbox",""],["better than",""],["mute",""]]],
+["Wise mouth, wise tongue.","",[["mouth",""],["wise",""],["tongue",""]]],
+["Who reads without thinking is like who eats without digesting.","",[["without thinking",""],["the one who reads",""],["what was eaten",""],["like",""]]]],
+"q":[
+["What is better than a sweet lie?","A bitter truth","A long silence","A song"],
+["What is better than being a chatterbox?","Being mute","Being rich","Being tall"],
+["What is reading without thinking compared to?","Eating without digesting","Sleeping without dreaming","Riding without a horse"]]},
+
+{"a":"Traditional proverbs",
+"n":"Sense and strength",
+"d":"oral tradition",
+"c":"About the old, the young and life.",
+"v":[
+["From the elder, sense; from the young, strength.","",[["the elder",""],["sense",""],["the younger",""],["strength",""]]],
+["Poor is the one who has no sense.","",[["sense",""],["who does not have",""],["poor",""]]],
+["An empty sack does not stand upright.","",[["sack",""],["empty",""],["upright",""],["does not stand",""]]],
+["Where there is no fire there will be no smoke.","",[["fire",""],["without there being",""],["smoke",""],["there will not be",""]]],
+["Loneliness is a misfortune.","",[["loneliness",""],["misfortune",""]]]],
+"q":[
+["What does the young one have?","Strength","Sense","Money"],
+["Who is poor?","Who has no sense","Who has no horse","Who has no house"],
+["What does not stand upright?","An empty sack","An old tree","A bridge"]]}]},
+
+"alfabeto":{"texto":"Adyghe has been written in Russian letters since 1938. As it has more than fifty consonants, many are made by joining two letters: ъ and ь change the letter before them, and the little stick ӏ, the palochka, marks a catch in the throat. Here is a list of the most common ones. A у after a consonant and before a vowel is said by rounding the lips: гу is gw. The ʼ in the guide is that catch in the throat. Tap one to see how it sounds and an example.",
+"letras":[
+["","ah","Long and clear."],
+["","eh","Short, between the a in cat and the e in bet. It is the most common."],
+["","uh","Very short, like the a in about. At the end it is hardly heard."],
+["","oh","At the start of a word it sounds wo."],
+["","oo","At the start of a word it sounds wuh; before a vowel, w."],
+["","ee","At the start of a word it sounds yee."],
+["","eh","At the start of a word it sounds yeh."],
+["","b",""],
+["","d",""],
+["","g","Always as in go."],
+["","p",""],
+["","t",""],
+["","k","It is rare on its own."],
+["","m",""],
+["","n",""],
+["","r","A quick tap."],
+["","l",""],
+["","f",""],
+["","pʼ","A popped p."],
+["","tʼ","A popped t."],
+["","chʼ","A popped ch. Before у or о it is a popped k."],
+["","tsʼ","A popped ts."],
+["","shʼ","A popped sh. Extremely rare in the world."],
+["","ʼ","Just the pop: a catch in the throat, as in uh-oh."],
+["","kh","The ch in Scottish loch."],
+["","kh","A deeper kh."],
+["","h","A strong puff from the throat."],
+["","gh","A g that rasps, like the French r."],
+["","q","A k made far back."],
+["","lh","A blown l, without voice: put your tongue on l and blow. It is the Welsh ll."],
+["","lhʼ","The same, popped."],
+["","s",""],
+["","z",""],
+["","sh",""],
+["","sh","A harder sh, with the tongue back."],
+["","sh","A softer sh."],
+["","zh","The s in pleasure."],
+["","zh","The same, harder."],
+["","zh","The same, softer."],
+["","ts","As in cats."],
+["","dz","As in adze."],
+["","ch",""],
+["","ch","A harder ch."],
+["jeh","j","The j in jam."]],
+"grupos":[
+"There are really three vowels: э, ы and а. The others have a y or a w inside them.",
+"These sound the way they look to a Russian: р is r, н is n and п is p.",
+"The ones with the stick: said by cutting off the air in the throat, with a pop.",
+"The ones from the back of the throat and the two blown l's, the most typical sound of Circassian.",
+"Three sh and three zh: plain, hard with ъ, and soft with ь or as щ.",
+"The last ones. With this you can read almost everything."],
+"ejemplos":["sack"],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Northwest Caucasian",
+"Circassian",
+"Adyghe, or West Circassian"
+],
+"hablantes": "About 600,000",
+"detalle": "Most live in Turkey, Jordan, Syria and Israel, descended from those expelled in the 19th century. In Russia it is official, alongside Russian, in the republic of Adygea. East Circassian, or Kabardian, is so close that many see them as a single language: both peoples call themselves Adyghe.",
+"historia": [
+"The Circassians have lived since ancient times in the northwest of the Caucasus, between the Black Sea and the mountains. Their language is not related to Russian or Turkish: its only certain relatives are Abkhaz, Abaza and Ubykh, which has already died out.",
+"In the 19th century they resisted the Russian conquest for a hundred years. In 1864 those who were left were massacred or expelled to the Ottoman Empire. Several countries and many historians call it genocide, and it is remembered every 21 May.",
+"The two literary languages, Adyghe and Kabardian, were set apart in the 1920s. They were first written in Arabic and Latin letters, and since 1938, in Cyrillic."
+],
+"fuentes": [
+[
+"Wikipedia: Adyghe language",
+"https://en.wikipedia.org/wiki/Adyghe_language"
+],
+[
+"Wikipedia: Circassian genocide",
+"https://en.wikipedia.org/wiki/Circassian_genocide"
+],
+[
+"Wikipedia: Flag of Adygea",
+"https://en.wikipedia.org/wiki/Flag_of_Adygea"
+]
+]
+},
+
+"arte":"The two snowy peaks of Mount Elbrus; in front, a Circassian rider with a felt cloak and a white fur hat, a stone dolmen, a thatched house, an eagle and a border of gold embroidery",
+
+"creditos":"# Sources of the Circassian course\n\nVariety: Adyghe, or West Circassian, in the spelling of Adygea. It is not Kabardian, or East Circassian, which is very similar but spelled differently. It was chosen because it has far more open sources.\n\nSentences: none is invented. Most are examples and traditional proverbs from the [English Wiktionary](https://en.wiktionary.org/wiki/Category:West_Circassian_lemmas), under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), the work of its contributors; a few come from [Tatoeba](https://tatoeba.org), under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). Each one links to its page. Capitals, punctuation and the letter ӏ have been made regular. The translations were written for the course, sometimes closer to the letter than the original ones. Some examples may have dialect features.\n\nWords: all the words of the lessons are, with their meaning, in the [English Wiktionary](https://en.wiktionary.org/wiki/Category:West_Circassian_lemmas), except the greetings of the first one, which come from Tatoeba.\n\nTexts: traditional proverbs, from the same place.\n\nScript: Adyghe Cyrillic. The second line is our own letter-by-letter transliteration, similar to the one scholars use. The pronunciation was adapted from the Spanish version of the course. It is very approximate: Circassian has more than fifty consonants, and several different ones are written the same here. ʼ is a catch in the throat; lh, a blown l; kh, the ch in loch; gh, a g that rasps; w after a consonant, rounded lips.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them.\n\nFlag (`banderas/circasia.svg`): the Circassian flag, which is also the official one of Adygea, drawn for the app: twelve stars and three arrows in gold on green. Cover and border: drawn for the app, with Mount Elbrus, a rider with a felt cloak and a fur hat, a dolmen and gold embroidery.\n\n## Hello\n- Уипчэдыжь шӏу. — May your morning be good. ([Tatoeba 5648723](https://tatoeba.org/en/sentences/show/5648723), by canerj)\n- Уипчыхьэ шӏу. — May your evening be good. ([Tatoeba 5648726](https://tatoeba.org/en/sentences/show/5648726), by canerj)\n\n## I and you\n- Ар мэзэщы — He is bored. (example of [зэщын](https://en.wiktionary.org/wiki/%D0%B7%D1%8D%D1%89%D1%8B%D0%BD) in the English Wiktionary)\n- Сэ усикӏас — I like you. (example of [кӏэсэн](https://en.wiktionary.org/wiki/%D0%BA%D3%8F%D1%8D%D1%81%D1%8D%D0%BD) in the English Wiktionary)\n- Тэ тфае — We want. (example of [фэен](https://en.wiktionary.org/wiki/%D1%84%D1%8D%D0%B5%D0%BD) in the English Wiktionary)\n- Сэшӏэ ар — I know that. (example of [шӏэн](https://en.wiktionary.org/wiki/%D1%88%D3%8F%D1%8D%D0%BD) in the English Wiktionary)\n\n## People\n- Лӏыр бае — The man is rich. (example of [бае](https://en.wiktionary.org/wiki/%D0%B1%D0%B0%D0%B5) in the English Wiktionary)\n- Мыр синыбджэгъу — This is my friend. (example of [ныбджэгъу](https://en.wiktionary.org/wiki/%D0%BD%D1%8B%D0%B1%D0%B4%D0%B6%D1%8D%D0%B3%D1%8A%D1%83) in the English Wiktionary)\n- Кӏалэр макӏо — The boy is going. (example of [кӏалэ](https://en.wiktionary.org/wiki/%D0%BA%D3%8F%D0%B0%D0%BB%D1%8D) in the English Wiktionary)\n\n## The family\n- Мыр уипхъуа? — Is this your daughter? ([Tatoeba 5648710](https://tatoeba.org/en/sentences/show/5648710), by canerj)\n- Сиянэ мэгуӏэ — My mother worries. (example of [гуӏэн](https://en.wiktionary.org/wiki/%D0%B3%D1%83%D3%8F%D1%8D%D0%BD) in the English Wiktionary)\n- Сишы гущыӏэрые — My brother is talkative. (example of [гущыӏэрые](https://en.wiktionary.org/wiki/%D0%B3%D1%83%D1%89%D1%8B%D3%8F%D1%8D%D1%80%D1%8B%D0%B5) in the English Wiktionary)\n\n## At the grandparents' house\n- Адыгэм хьакӏэ икӏас — A Circassian loves a guest. (proverb, [Адыгэм хьакӏэ икӏас](https://en.wiktionary.org/wiki/%D0%90%D0%B4%D1%8B%D0%B3%D1%8D%D0%BC_%D1%85%D1%8C%D0%B0%D0%BA%D3%8F%D1%8D_%D0%B8%D0%BA%D3%8F%D0%B0%D1%81) in the English Wiktionary)\n- Гъунэгъур гъунэгъум ыухъумакӏу — The neighbour is the protector of the neighbour. (proverb, [Гъунэгъур гъунэгъум ыухъумакӏу](https://en.wiktionary.org/wiki/%D0%93%D1%8A%D1%83%D0%BD%D1%8D%D0%B3%D1%8A%D1%83%D1%80_%D0%B3%D1%8A%D1%83%D0%BD%D1%8D%D0%B3%D1%8A%D1%83%D0%BC_%D1%8B%D1%83%D1%85%D1%8A%D1%83%D0%BC%D0%B0%D0%BA%D3%8F%D1%83) in the English Wiktionary)\n- Ным ылъэгу джэнэтыр чӏэт — Paradise is under the sole of the foot of the mother. (proverb, [Ным ылъэгу джэнэтыр чӏэт](https://en.wiktionary.org/wiki/%D0%9D%D1%8B%D0%BC_%D1%8B%D0%BB%D1%8A%D1%8D%D0%B3%D1%83_%D0%B4%D0%B6%D1%8D%D0%BD%D1%8D%D1%82%D1%8B%D1%80_%D1%87%D3%8F%D1%8D%D1%82) in the English Wiktionary)\n\n## Bread and salt\n- Псы къэхь — Bring water. (example of [къэхьын](https://en.wiktionary.org/wiki/%D0%BA%D1%8A%D1%8D%D1%85%D1%8C%D1%8B%D0%BD) in the English Wiktionary)\n- Псы гъэуцу — Put water. (example of [гъэуцун](https://en.wiktionary.org/wiki/%D0%B3%D1%8A%D1%8D%D1%83%D1%86%D1%83%D0%BD) in the English Wiktionary)\n\n## Tea and apples\n- Сэ щай сешъо — I drink tea. (example of [ешъон](https://en.wiktionary.org/wiki/%D0%B5%D1%88%D1%8A%D0%BE%D0%BD) in the English Wiktionary)\n- Кӏалэм мыӏэрысхэр къегъоих — The boy gathers the apples. (example of [къегъоин](https://en.wiktionary.org/wiki/%D0%BA%D1%8A%D0%B5%D0%B3%D1%8A%D0%BE%D0%B8%D0%BD) in the English Wiktionary)\n\n## The house\n- Унэм къикӏ — Come out from the house. (example of [къикӏын](https://en.wiktionary.org/wiki/%D0%BA%D1%8A%D0%B8%D0%BA%D3%8F%D1%8B%D0%BD) in the English Wiktionary)\n- Пчъэр егъэтыгъ — The door is locked. (example of [егъэтын](https://en.wiktionary.org/wiki/%D0%B5%D0%B3%D1%8A%D1%8D%D1%82%D1%8B%D0%BD) in the English Wiktionary)\n- Гъэкъэбз унэр — Clean the house. (example of [гъэкъэбзэн](https://en.wiktionary.org/wiki/%D0%B3%D1%8A%D1%8D%D0%BA%D1%8A%D1%8D%D0%B1%D0%B7%D1%8D%D0%BD) in the English Wiktionary)\n- Къэгъот сиӏанэ — Find my table. (example of [гъотын](https://en.wiktionary.org/wiki/%D0%B3%D1%8A%D0%BE%D1%82%D1%8B%D0%BD) in the English Wiktionary)\n\n## Animals at home\n- Хьэр мэгъуагъо — The dog is barking. (example of [гъогъон](https://en.wiktionary.org/wiki/%D0%B3%D1%8A%D0%BE%D0%B3%D1%8A%D0%BE%D0%BD) in the English Wiktionary)\n- Чэтыур мэпӏастхъэ — The cat is scratching. (example of [пӏэстхъэн](https://en.wiktionary.org/wiki/%D0%BF%D3%8F%D1%8D%D1%81%D1%82%D1%85%D1%8A%D1%8D%D0%BD) in the English Wiktionary)\n\n## Wild animals\n- Мышъэр мэгъогы — The bear roars. (example of [гъогын](https://en.wiktionary.org/wiki/%D0%B3%D1%8A%D0%BE%D0%B3%D1%8B%D0%BD) in the English Wiktionary)\n\n## The sky\n- Жъуагъор мэлыды — The star is shining. (example of [лыдын](https://en.wiktionary.org/wiki/%D0%BB%D1%8B%D0%B4%D1%8B%D0%BD) in the English Wiktionary)\n- Ощхыр зэпыугъ — The rain has stopped. (example of [зэпыун](https://en.wiktionary.org/wiki/%D0%B7%D1%8D%D0%BF%D1%8B%D1%83%D0%BD) in the English Wiktionary)\n\n## Mountains and rivers\n- Къэгъагъэ мэгъагъэ — The flower blooms. (example of [гъэгъэн](https://en.wiktionary.org/wiki/%D0%B3%D1%8A%D1%8D%D0%B3%D1%8A%D1%8D%D0%BD) in the English Wiktionary)\n- Мыжъор пытэ — The stone is hard. (example of [пытэ](https://en.wiktionary.org/wiki/%D0%BF%D1%8B%D1%82%D1%8D) in the English Wiktionary)\n- Чъыгыр пызы — The tree is full of fruit. (example of [пызы](https://en.wiktionary.org/wiki/%D0%BF%D1%8B%D0%B7%D1%8B) in the English Wiktionary)\n\n## Colours\n- Уашъор шхъуантӏэ — The sky is blue. (example of [шхъуантӏэ](https://en.wiktionary.org/wiki/%D1%88%D1%85%D1%8A%D1%83%D0%B0%D0%BD%D1%82%D3%8F%D1%8D) in the English Wiktionary)\n- Осыр фыжьы — The snow is white. (example of [фыжьы](https://en.wiktionary.org/wiki/%D1%84%D1%8B%D0%B6%D1%8C%D1%8B) in the English Wiktionary)\n- Тыгъэр гъожьы — The sun is yellow. (example of [гъожьы](https://en.wiktionary.org/wiki/%D0%B3%D1%8A%D0%BE%D0%B6%D1%8C%D1%8B) in the English Wiktionary)\n- Уцыр къашхъо — The grass is green. (example of [къашхъо](https://en.wiktionary.org/wiki/%D0%BA%D1%8A%D0%B0%D1%88%D1%85%D1%8A%D0%BE) in the English Wiktionary)\n- Унэ плъыжьым еплъ — Look at the red house. (example of [плъэн](https://en.wiktionary.org/wiki/%D0%BF%D0%BB%D1%8A%D1%8D%D0%BD) in the English Wiktionary)\n\n## From one to six\n- Нэбгырищы ашӏэрэр шъэфэп — What three people know is not a secret. (proverb, [Нэбгырищы ашӏэрэр шъэфэп](https://en.wiktionary.org/wiki/%D0%9D%D1%8D%D0%B1%D0%B3%D1%8B%D1%80%D0%B8%D1%89%D1%8B_%D0%B0%D1%88%D3%8F%D1%8D%D1%80%D1%8D%D1%80_%D1%88%D1%8A%D1%8D%D1%84%D1%8D%D0%BF) in the English Wiktionary)\n\n## From seven to a thousand\n- Синыбжь сэ бгъу — My age is nine. (example of [ныбжь](https://en.wiktionary.org/wiki/%D0%BD%D1%8B%D0%B1%D0%B6%D1%8C) in the English Wiktionary)\n- Пцӏишъэ нахьи зы шъыпкъэ — One truth is better than a hundred lies. (proverb, [Пцӏишъэ нахьи зы шъыпкъэ](https://en.wiktionary.org/wiki/%D0%9F%D1%86%D3%8F%D0%B8%D1%88%D1%8A%D1%8D_%D0%BD%D0%B0%D1%85%D1%8C%D0%B8_%D0%B7%D1%8B_%D1%88%D1%8A%D1%8B%D0%BF%D0%BA%D1%8A%D1%8D) in the English Wiktionary)\n\n## The body\n- Сыгу къео — My heart is beating. (example of [гу къеон](https://en.wiktionary.org/wiki/%D0%B3%D1%83_%D0%BA%D1%8A%D0%B5%D0%BE%D0%BD) in the English Wiktionary)\n- Жэр гъэкӏабзэ, бзэр гъэӏасэ, пцӏы умыусы — Keep clean the mouth, tame the tongue, don't tell lies. (proverb, [Жэр гъэкӏабзэ, бзэр гъэӏасэ, пцӏы умыусы](https://en.wiktionary.org/wiki/%D0%96%D1%8D%D1%80_%D0%B3%D1%8A%D1%8D%D0%BA%D3%8F%D0%B0%D0%B1%D0%B7%D1%8D%2C_%D0%B1%D0%B7%D1%8D%D1%80_%D0%B3%D1%8A%D1%8D%D3%8F%D0%B0%D1%81%D1%8D%2C_%D0%BF%D1%86%D3%8F%D1%8B_%D1%83%D0%BC%D1%8B%D1%83%D1%81%D1%8B) in the English Wiktionary)\n\n## Big and small\n- Кӏалэр цӏыкӏу — The boy is small. (example of [цӏыкӏу](https://en.wiktionary.org/wiki/%D1%86%D3%8F%D1%8B%D0%BA%D3%8F%D1%83) in the English Wiktionary)\n- Макӏэу ӏо, бэу шӏэ — Say little, do much. (proverb, [Макӏэу ӏо, бэу шӏэ](https://en.wiktionary.org/wiki/%D0%9C%D0%B0%D0%BA%D3%8F%D1%8D%D1%83_%D3%8F%D0%BE%2C_%D0%B1%D1%8D%D1%83_%D1%88%D3%8F%D1%8D) in the English Wiktionary)\n- Дэгъум мыгъор еукӏы — The good overcomes misfortune. (proverb, [Дэгъум мыгъор еукӏы](https://en.wiktionary.org/wiki/%D0%94%D1%8D%D0%B3%D1%8A%D1%83%D0%BC_%D0%BC%D1%8B%D0%B3%D1%8A%D0%BE%D1%80_%D0%B5%D1%83%D0%BA%D3%8F%D1%8B) in the English Wiktionary)\n\n## Beautiful and cold\n- Кӏалэр дахэ — The boy is beautiful. (example of [дахэ](https://en.wiktionary.org/wiki/%D0%B4%D0%B0%D1%85%D1%8D) in the English Wiktionary)\n- Фабэм сеукӏы — The heat is killing me. (example of [фабэ](https://en.wiktionary.org/wiki/%D1%84%D0%B0%D0%B1%D1%8D) in the English Wiktionary)\n- Нымыцыбзэр къин — The German language is difficult. (example of [Нымыцыбзэ](https://en.wiktionary.org/wiki/%D0%9D%D1%8B%D0%BC%D1%8B%D1%86%D1%8B%D0%B1%D0%B7%D1%8D) in the English Wiktionary)\n\n## Coming and going\n- Кӏалэр машхэ — The boy is eating. (example of [шхэн](https://en.wiktionary.org/wiki/%D1%88%D1%85%D1%8D%D0%BD) in the English Wiktionary)\n- Кӏалэр къэкӏожьы — The boy is returning. (example of [къэкӏожьын](https://en.wiktionary.org/wiki/%D0%BA%D1%8A%D1%8D%D0%BA%D3%8F%D0%BE%D0%B6%D1%8C%D1%8B%D0%BD) in the English Wiktionary)\n- Сэ сычъые сшӏоигъу — I want to sleep. (example of [чъыен](https://en.wiktionary.org/wiki/%D1%87%D1%8A%D1%8B%D0%B5%D0%BD) in the English Wiktionary)\n- Сыкӏон фай — I must go. (example of [фае](https://en.wiktionary.org/wiki/%D1%84%D0%B0%D0%B5) in the English Wiktionary)\n\n## Speaking and writing\n- Кӏалэр матхэ — The boy is writing. (example of [тхэн](https://en.wiktionary.org/wiki/%D1%82%D1%85%D1%8D%D0%BD) in the English Wiktionary)\n- Кӏалэр мэгущыӏэ — The boy is speaking. (example of [гущыӏэн](https://en.wiktionary.org/wiki/%D0%B3%D1%83%D1%89%D1%8B%D3%8F%D1%8D%D0%BD) in the English Wiktionary)\n- Кӏалэр джэгунэу фаеп — The boy doesn't want to play. (example of [джэгун](https://en.wiktionary.org/wiki/%D0%B4%D0%B6%D1%8D%D0%B3%D1%83%D0%BD) in the English Wiktionary)\n\n## Today and tomorrow\n- Непэ жъоркъ — Today it is hot. (example of [жъоркъ](https://en.wiktionary.org/wiki/%D0%B6%D1%8A%D0%BE%D1%80%D0%BA%D1%8A) in the English Wiktionary)\n- Неущы пшӏы синыбжьыт — Tomorrow my age will be ten. (example of [неущы](https://en.wiktionary.org/wiki/%D0%BD%D0%B5%D1%83%D1%89%D1%8B) in the English Wiktionary)\n- Уичэщ шӏу. — May your night be good. ([Tatoeba 5648727](https://tatoeba.org/en/sentences/show/5648727), by canerj)\n- Джы кӏо — Now go. (example of [джы](https://en.wiktionary.org/wiki/%D0%B4%D0%B6%D1%8B) in the English Wiktionary)\n- Джы сыкъэкӏошъунэп. — Now I can't come. ([Tatoeba 5648738](https://tatoeba.org/en/sentences/show/5648738), by canerj)\n\n## The seasons\n- Сыхьатыр щы хъугъэ — The hour has come to three. (example of [сыхьат](https://en.wiktionary.org/wiki/%D1%81%D1%8B%D1%85%D1%8C%D0%B0%D1%82) in the English Wiktionary)\n- Тхьапш сыхьатыр? — What hour is it? (example of [сыхьат](https://en.wiktionary.org/wiki/%D1%81%D1%8B%D1%85%D1%8C%D0%B0%D1%82) in the English Wiktionary)\n- Кӏымафэм ос къесы — In winter snow falls. (example of [къесын](https://en.wiktionary.org/wiki/%D0%BA%D1%8A%D0%B5%D1%81%D1%8B%D0%BD) in the English Wiktionary)\n\n## The city\n- Тучанэм кӏо — Go to the shop. (example of [тучан](https://en.wiktionary.org/wiki/%D1%82%D1%83%D1%87%D0%B0%D0%BD) in the English Wiktionary)\n- Сэ еджапӏэм сэкӏо. — I go to school. ([Tatoeba 5648604](https://tatoeba.org/en/sentences/show/5648604), by canerj)\n- Кӏалэр еджапӏэм макӏо — The boy is going to school. (example of [еджапӏэ](https://en.wiktionary.org/wiki/%D0%B5%D0%B4%D0%B6%D0%B0%D0%BF%D3%8F%D1%8D) in the English Wiktionary)\n- Къалэм унэсыгъа? — Have you arrived to the city? (example of [нэсын](https://en.wiktionary.org/wiki/%D0%BD%D1%8D%D1%81%D1%8B%D0%BD) in the English Wiktionary)\n\n## Questions\n- Сыдэу ущыт? — How are you? ([Tatoeba 5648692](https://tatoeba.org/en/sentences/show/5648692), by canerj)\n- Сыд о уицӏэ? — What is your name? (example of [сыд](https://en.wiktionary.org/wiki/%D1%81%D1%8B%D0%B4) in the English Wiktionary)\n- Бэдзэрыр тыдэ щыӏ? — Where is the market? (example of [бэдзэр](https://en.wiktionary.org/wiki/%D0%B1%D1%8D%D0%B4%D0%B7%D1%8D%D1%80) in the English Wiktionary)\n- Тыдэ такӏо? — Where are we going? (example of [тыдэ](https://en.wiktionary.org/wiki/%D1%82%D1%8B%D0%B4%D1%8D) in the English Wiktionary)\n- Сыда укъэкӏуагъэ? — Why did you come? (example of [сыда](https://en.wiktionary.org/wiki/%D1%81%D1%8B%D0%B4%D0%B0) in the English Wiktionary)\n\n## Books\n- Тхылъ тхы — Write a book. (example of [тхын](https://en.wiktionary.org/wiki/%D1%82%D1%85%D1%8B%D0%BD) in the English Wiktionary)\n- Кӏалэр тхылъым еджэ — The boy is reading the book. (example of [еджэн](https://en.wiktionary.org/wiki/%D0%B5%D0%B4%D0%B6%D1%8D%D0%BD) in the English Wiktionary)\n- Тхылъым седжэ — I read the book. (example of [тхылъ](https://en.wiktionary.org/wiki/%D1%82%D1%85%D1%8B%D0%BB%D1%8A) in the English Wiktionary)\n- Ныдэлъфыбзэрэ шъоурэ зэфэдэ — The mother tongue and honey are equal. (proverb, [Ныдэлъфыбзэрэ шъоурэ зэфэдэ](https://en.wiktionary.org/wiki/%D0%9D%D1%8B%D0%B4%D1%8D%D0%BB%D1%8A%D1%84%D1%8B%D0%B1%D0%B7%D1%8D%D1%80%D1%8D_%D1%88%D1%8A%D0%BE%D1%83%D1%80%D1%8D_%D0%B7%D1%8D%D1%84%D1%8D%D0%B4%D1%8D) in the English Wiktionary)\n\n## The country\n- Адыгэр сыдигъокӏи адыгэ — The Circassian is always Circassian. (proverb, [Адыгэр сыдигъокӏи Адыгэ](https://en.wiktionary.org/wiki/%D0%90%D0%B4%D1%8B%D0%B3%D1%8D%D1%80_%D1%81%D1%8B%D0%B4%D0%B8%D0%B3%D1%8A%D0%BE%D0%BA%D3%8F%D0%B8_%D0%90%D0%B4%D1%8B%D0%B3%D1%8D) in the English Wiktionary)\n- Уихэку лъэшмэ ори улъэш — If your homeland is strong, you too are strong. (proverb, [Уихэку лъэшмэ ори улъэш](https://en.wiktionary.org/wiki/%D0%A3%D0%B8%D1%85%D1%8D%D0%BA%D1%83_%D0%BB%D1%8A%D1%8D%D1%88%D0%BC%D1%8D_%D0%BE%D1%80%D0%B8_%D1%83%D0%BB%D1%8A%D1%8D%D1%88) in the English Wiktionary)\n\n## Life\n- Псэм ипэ напэ — Honour is before the soul. (proverb, [псэм ипэ напэ](https://en.wiktionary.org/wiki/%D0%BF%D1%81%D1%8D%D0%BC_%D0%B8%D0%BF%D1%8D_%D0%BD%D0%B0%D0%BF%D1%8D) in the English Wiktionary)\n- Дунаир зы цӏыфым фыхахырэп — The world is not made for one person. (proverb, [Дунаир зы цӏыфым фыхахырэп](https://en.wiktionary.org/wiki/%D0%94%D1%83%D0%BD%D0%B0%D0%B8%D1%80_%D0%B7%D1%8B_%D1%86%D3%8F%D1%8B%D1%84%D1%8B%D0%BC_%D1%84%D1%8B%D1%85%D0%B0%D1%85%D1%8B%D1%80%D1%8D%D0%BF) in the English Wiktionary)\n\n## Travelling\n- Ахъщэ къэхь — Bring money. (example of [ахъщэ](https://en.wiktionary.org/wiki/%D0%B0%D1%85%D1%8A%D1%89%D1%8D) in the English Wiktionary)\n- Егъажь машинэр — Start the car. (example of [егъэжьэн](https://en.wiktionary.org/wiki/%D0%B5%D0%B3%D1%8A%D1%8D%D0%B6%D1%8C%D1%8D%D0%BD) in the English Wiktionary)\n- Машинэр сэкъат — The car is broken. (example of [сэкъат](https://en.wiktionary.org/wiki/%D1%81%D1%8D%D0%BA%D1%8A%D0%B0%D1%82) in the English Wiktionary)\n- Ахъщэр нэшъуми шӏоу елъэгъу — Even the blind sees money well. (proverb, [Ахъщэр нэшъуми шӏоу елъэгъу](https://en.wiktionary.org/wiki/%D0%90%D1%85%D1%8A%D1%89%D1%8D%D1%80_%D0%BD%D1%8D%D1%88%D1%8A%D1%83%D0%BC%D0%B8_%D1%88%D3%8F%D0%BE%D1%83_%D0%B5%D0%BB%D1%8A%D1%8D%D0%B3%D1%8A%D1%83) in the English Wiktionary)\n\n## Songs and customs\n- Кӏалэр мэджэгу — The boy is playing. (example of [джэгун](https://en.wiktionary.org/wiki/%D0%B4%D0%B6%D1%8D%D0%B3%D1%83%D0%BD) in the English Wiktionary)\n- Кӏалэр дахэу къашъо — The boy dances beautifully. (example of [къэшъон](https://en.wiktionary.org/wiki/%D0%BA%D1%8A%D1%8D%D1%88%D1%8A%D0%BE%D0%BD) in the English Wiktionary)\n- Къуаджэм укӏомэ къуаджэ хабзэм рикӏу — If you go to a village, follow the custom of the village. (proverb, [Къуаджэм укӏомэ къуаджэ хабзэм рикӏу](https://en.wiktionary.org/wiki/%D0%9A%D1%8A%D1%83%D0%B0%D0%B4%D0%B6%D1%8D%D0%BC_%D1%83%D0%BA%D3%8F%D0%BE%D0%BC%D1%8D_%D0%BA%D1%8A%D1%83%D0%B0%D0%B4%D0%B6%D1%8D_%D1%85%D0%B0%D0%B1%D0%B7%D1%8D%D0%BC_%D1%80%D0%B8%D0%BA%D3%8F%D1%83) in the English Wiktionary)\n"}

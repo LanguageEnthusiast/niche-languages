@@ -1,3 +1,4 @@
+circasia.svg está dibujada para la app con el diseño de la bandera circasiana, que es la de Adiguea.
 turkmenistan.svg está dibujada para la app, con una versión simplificada de los cinco göl de la bandera de Turkmenistán.
 georgia.svg está dibujada para la app con el diseño oficial de la bandera de Georgia.
 armenia.svg está dibujada para la app con los colores oficiales de la bandera de Armenia.
