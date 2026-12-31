@@ -1,0 +1,331 @@
+{
+"titulo": "Mi tierra natal",
+"texto": "Dos estrofas del poema más querido de Mongolia, que los niños se aprenden de memoria. Lo escribió Dashdorjiin Natsagdorj hacia 1933. Toca una línea para ver la traducción y las palabras. Las palabras de los textos no salen en las lecciones.",
+"poemas": [
+{
+"a": "D. Natsagdorj (1906-1937)",
+"n": "Las montañas",
+"d": "hacia 1933",
+"c": "El poeta recorre el país de norte a sur. Cada estrofa acaba con el mismo estribillo.",
+"v": [
+[
+"Хэнтий Хангай Соёны өндөр сайхан нуруунууд",
+"Khentii Khangai Soyony öndör saikhan nuruunuud",
+"Las altas y hermosas sierras de Khentii, Khangai y los Sayanes,",
+[
+[
+"өндөр",
+"öndör",
+"alto"
+],
+[
+"сайхан",
+"saikhan",
+"hermoso"
+],
+[
+"нуруунууд",
+"nuruunuud",
+"sierras"
+]
+]
+],
+[
+"Хойд зүгийн чимэг болсон ой хөвч уулнууд",
+"Khoid zügiin chimeg bolson oi khövch uulnuud",
+"montes de bosque y taiga, adorno de las tierras del norte,",
+[
+[
+"хойд зүгийн",
+"khoid zügiin",
+"del norte"
+],
+[
+"чимэг",
+"chimeg",
+"adorno"
+],
+[
+"ой",
+"oi",
+"bosque"
+],
+[
+"уулнууд",
+"uulnuud",
+"montañas"
+]
+]
+],
+[
+"Мэнэн Шарга Номины өөргөн их говиуд",
+"Menen Sharga Nominy öörgön ikh goviud",
+"los grandes y anchos desiertos de Menen, Sharga y Nomin,",
+[
+[
+"өөргөн",
+"öörgön",
+"ancho"
+],
+[
+"их",
+"ikh",
+"grande"
+],
+[
+"говиуд",
+"goviud",
+"desiertos"
+]
+]
+],
+[
+"Өмнө зүгийн манлай болсон элсэн манхан далайнууд",
+"Ömnö zügiin manlai bolson elsen mankhan dalainuud",
+"mares de dunas de arena, gala de las tierras del sur:",
+[
+[
+"өмнө зүгийн",
+"ömnö zügiin",
+"del sur"
+],
+[
+"элсэн",
+"elsen",
+"de arena"
+],
+[
+"манхан",
+"mankhan",
+"dunas"
+],
+[
+"далайнууд",
+"dalainuud",
+"mares"
+]
+]
+],
+[
+"Энэ бол миний төрсөн нутаг",
+"Ene bol minii törsön nutag",
+"esta es la tierra donde nací,",
+[
+[
+"энэ",
+"ene",
+"esta"
+],
+[
+"миний",
+"minii",
+"mi"
+],
+[
+"төрсөн",
+"törsön",
+"donde nací"
+],
+[
+"нутаг",
+"nutag",
+"tierra natal"
+]
+]
+],
+[
+"Монголын сайхан орон.",
+"Mongolyn saikhan oron.",
+"el hermoso país de los mongoles.",
+[
+[
+"Монголын",
+"Mongolyn",
+"de los mongoles"
+],
+[
+"орон",
+"oron",
+"país"
+]
+]
+]
+],
+"q": [
+[
+"¿Qué hay en el norte?",
+"Bosques y montes",
+"Dunas",
+"Mares de agua"
+],
+[
+"¿Qué son los «mares» del sur?",
+"Dunas de arena",
+"Lagos",
+"Nubes"
+],
+[
+"¿Qué dice el estribillo?",
+"Que es su tierra natal",
+"Que se quiere ir",
+"Que hace frío"
+]
+]
+},
+{
+"a": "D. Natsagdorj (1906-1937)",
+"n": "La tierra de los caballos",
+"d": "hacia 1933",
+"c": "Más adelante, el poeta recuerda la estepa por la que galopaba de niño.",
+"v": [
+[
+"Хангай говийн хооронд Халхын уудам нутаг",
+"Khangai goviin khoorond Khalkhyn uudam nutag",
+"Entre los montes y el desierto, la inmensa tierra de los jaljas,",
+[
+[
+"говийн",
+"goviin",
+"del desierto"
+],
+[
+"хооронд",
+"khoorond",
+"entre"
+],
+[
+"уудам",
+"uudam",
+"inmenso"
+]
+]
+],
+[
+"Хар бага наснаас хөдлөн гулд давхисан газар",
+"Khar baga nasnaas khödlön guld davkhisan gazar",
+"el lugar por donde he galopado de punta a punta desde muy pequeño,",
+[
+[
+"бага наснаас",
+"baga nasnaas",
+"desde pequeño"
+],
+[
+"давхисан",
+"davkhisan",
+"galopado"
+],
+[
+"газар",
+"gazar",
+"lugar"
+]
+]
+],
+[
+"Гөрөөс араатан авласан урт урт шилнүүд",
+"Göröös araatan avlasan urt urt shilnüüd",
+"las largas, largas lomas donde se cazan antílopes y fieras,",
+[
+[
+"гөрөөс",
+"göröös",
+"antílope"
+],
+[
+"араатан",
+"araatan",
+"fiera"
+],
+[
+"авласан",
+"avlasan",
+"cazado"
+],
+[
+"урт",
+"urt",
+"largo"
+]
+]
+],
+[
+"Хүлэг морин уралдсан хөндий сайхан хоолойнууд",
+"Khüleg morin uraldsan khöndii saikhan khooloinuud",
+"los valles hermosos donde corren los mejores caballos:",
+[
+[
+"хүлэг морин",
+"khüleg morin",
+"caballo excelente"
+],
+[
+"уралдсан",
+"uraldsan",
+"que corrieron"
+],
+[
+"хөндий",
+"khöndii",
+"valle"
+]
+]
+],
+[
+"Энэ бол миний төрсөн нутаг",
+"Ene bol minii törsön nutag",
+"esta es la tierra donde nací,",
+[
+[
+"төрсөн",
+"törsön",
+"donde nací"
+],
+[
+"нутаг",
+"nutag",
+"tierra natal"
+]
+]
+],
+[
+"Монголын сайхан орон.",
+"Mongolyn saikhan oron.",
+"el hermoso país de los mongoles.",
+[
+[
+"сайхан",
+"saikhan",
+"hermoso"
+],
+[
+"орон",
+"oron",
+"país"
+]
+]
+]
+],
+"q": [
+[
+"¿Desde cuándo galopa por allí?",
+"Desde muy pequeño",
+"Desde ayer",
+"Nunca"
+],
+[
+"¿Qué se caza en las lomas?",
+"Antílopes y fieras",
+"Peces",
+"Camellos"
+],
+[
+"¿Qué corre por los valles?",
+"Los caballos",
+"El tren",
+"Los ríos"
+]
+]
+}
+]
+}

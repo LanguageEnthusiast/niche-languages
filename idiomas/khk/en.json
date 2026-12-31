@@ -1,0 +1,957 @@
+{"niveles":[
+["Salty tea","Greetings, family, the ger, food, numbers, animals and the sky."],
+["The steppe","Asking, the body, verbs, the days, nomadic life, the Naadam and the city."],
+["The eternal sky","Finding your way, feelings, music, the country, history and proverbs."]],
+
+"lecciones":[
+{"n":"Hello",
+"w":[
+["good/well","sighng","","s eye · ng"],
+["what","yoo","","yoo ·"],
+["thank you","bah-yahr-lah-LAH","","b ah yah r l ah l ah ·"],
+["yes","teem","","t ee · m"],
+["no","oo-GOOY","","oo g wee ·"],
+["goodbye/happy","bah-yahr-TY","","b ah yah r t eye ·"]],
+"f":[
+["? (particle)","oo","It goes at the end to ask a question.","oo ·"],
+["is/there is","BY-nah","","b eye · n ah"],
+["then (particle)/then","dah","","d ah ·"]],
+"p":[
+["Hello! What is there, then?","sighng oo! yoo BY-nah dah?"],
+["No, thank you.","oo-GOOY, bah-yahr-lah-LAH."]],
+"g":["Good?","“Hello” is Сайн уу?, “good?”, and the answer is сайн, “good”. Even if everything hurts, you first say that all is well. Instead of raising the voice to ask, they add уу at the end."]},
+
+{"n":"I and you",
+"w":[
+["I","bee","","b ee"],
+["you","chee","","ch ee"],
+["he/she/that","ter","","t eh r"],
+["we","beed","","b ee d"],
+["you (polite)","tah","","t ah"],
+["they","ted","","t eh d"]],
+"f":[
+["who","kheng","","kh eh ng"],
+["? (after what, who)","beh","It is used instead of уу when there is already a question word.","b eh"],
+["here","end","","eh n d"]],
+"p":[
+["Who are you?","chee kheng beh?"],
+["He is here!","ter end BY-nah!"],
+["We are here.","beed end BY-nah."]],
+"g":["чи and та","Older people are always addressed as та, even if they are only a year older. тэр does for he, she and that: Mongolian has no gender, neither in pronouns nor in nouns."]},
+
+{"n":"People",
+"w":[
+["person","khoong","","kh oo ng"],
+["man","eh-reg-TAY","","eh r eh g t ay ·"],
+["woman","eh-meg-TAY","","eh m eh g t ay ·"],
+["child","KHOO-khed","","kh oo · kh eh d"],
+["friend","nighdz","","n eye · dz"],
+["teacher","bahgsh","","b ah g sh"]],
+"f":[
+["this","EH-neh","","eh n eh"],
+["my","mee-NEE","","m ee n ee ·"]],
+"p":[
+["This person is my friend.","EH-neh khoong mee-NEE nighdz."],
+["He is a good teacher.","ter sighng bahgsh."]],
+"g":["No verb “to be”","“He is a good teacher” is “he good teacher”: the verb “to be” is left out. The adjective goes in front and never changes."]},
+
+{"n":"The family",
+"w":[
+["father","ahv","","ah · v"],
+["mother","aydj","","ay · dy"],
+["older brother","ahkh","","ah kh"],
+["older sister","egch","","eh g ch"],
+["younger brother","doo","","d oo ·"],
+["grandfather","ö-VÖ","","ö v ö ·"]],
+"f":[
+["our","mah-NY","","m ah n eye ·"],
+["is (marks the topic)/is","bol","","b oh l"]],
+"p":[
+["That person is my younger brother.","ter khoong mee-NEE doo."],
+["Our older brother is a teacher.","mah-NY ahkh bol bahgsh."]],
+"g":["Age comes first","There is no word for plain “brother”: you have to know whether he is older or younger. дүү does for both the younger brother and the younger sister. A stranger who is a little older can also be called ах."]},
+
+{"n":"What is your name",
+"w":[
+["name","ner","","n eh r"],
+["language","khel","","kh eh l"],
+["Mongolian","MON-gol","","m oh n g oh l"],
+["Russian","OH-ros","","oh r oh s"],
+["Chinese","KHYAH-tahd","","kh yah t ah d"],
+["English","AHNG-lee","","ah n g l ee"]],
+"f":[
+["your","chee-NEE","","ch ee n ee ·"],
+["name (accusative)/name","neh-REEG","","n eh r ee · g"],
+["is called","LEE-lee","","l ee l ee"],
+["Lili","GEH-deg","","g eh d eh g"],
+["Bat","baht","","b ah t"]],
+"p":[
+["What is your name?","chee-NEE ner kheng beh?"],
+["My name is Lili.","mee-NEE neh-REEG LEE-lee GEH-deg."],
+["Bat is a Mongolian person.","baht bol MON-gol khoong."]],
+"g":["One name, not two","Mongols go by a single name, and put their father's before it. The old surname, that of the clan, was banned in the twenties. In the nineties it came back, and a great many people chose Genghis Khan's: Borjigin."]},
+
+{"n":"Big and small",
+"w":[
+["big","tom","","t oh m"],
+["small","DJEE-djeeg","","dy ee dy ee g"],
+["new","SHEE-neh","","sh ee n eh"],
+["old (things)/old","KHOO-cheeng","","kh oo · ch ee ng"],
+["long","oort","","oo r t"],
+["tall","ÖN-dör","","ö n d ö r"]],
+"f":[
+["book","nom","","n oh m"],
+["is (for sure)/is","yoom","","yoo m"]],
+"p":[
+["This book is big.","EH-neh nom tom yoom."],
+["This is a new book.","EH-neh bol SHEE-neh nom."]],
+"g":["Easy stress","The strong syllable is nearly always the first, unless there is a double vowel further on. The vowels of the other syllables are said very weakly, and sometimes are not heard at all."]},
+
+{"n":"The ger",
+"w":[
+["home/ger","ger","","g eh r"],
+["door","KHAHL-gah","","kh ah · l g ah"],
+["window","tsonkh","","ts oh n kh"],
+["bed","or","","oh r"],
+["table","shee-RAY","","sh ee r ay ·"],
+["chair","SAHN-dahl","","s ah n d ah l"]],
+"f":[
+["food","khohl","","kh oh · l"],
+["table (before another word)/table","shee-RAYNG","","sh ee r ay · ng"],
+["on top of","dayr","","d ay · r"]],
+"p":[
+["My home is your home.","mee-NEE ger bol chee-NEE ger."],
+["The food is on top of the table.","khohl shee-RAYNG dayr BY-nah."]],
+"g":["The round house","Outsiders call it a yurt, but in Mongolian it is a гэр, which means home. It is made of felt and wood, and goes up in a couple of hours. The door always faces south, and it is rude to step on the threshold as you go in."]},
+
+{"n":"Salty tea",
+"w":[
+["tea","tsy","","ts eye ·"],
+["milk","soo","","s oo ·"],
+["meat","mahkh","","m ah kh"],
+["bread","tahlkh","","t ah l kh"],
+["water","oos","","oo s"],
+["salt","dahvs","","d ah v s"]],
+"f":[
+["drink","OO-dahg","","oo · d ah g"],
+["to you","chahmd","","ch ah m d"],
+["do not eat","ee-dekh-GOOY","","ee d eh kh g wee ·"]],
+"p":[
+["I drink tea.","bee tsy OO-dahg."],
+["Do you have water?","chahmd oos BY-nah oo?"],
+["I do not eat meat.","bee mahkh ee-dekh-GOOY."]],
+"g":["“To you water is”","There is no verb “to have”: you say “to you water is”. Tea is drunk with milk and salt, and it is the first thing you are given when you enter a home. -гүй stuck on the end is “not” or “without”."]},
+
+{"n":"Food",
+"w":[
+["apple","AH-leem","","ah l ee m"],
+["rice","boo-DAH","","b oo d ah ·"],
+["potato","töms","","t ö m s"],
+["fish","DZAH-gahs","","dz ah g ah s"],
+["egg","ÖN-dög","","ö n d ö g"],
+["fermented mare's milk","EYE-rahg","","eye · r ah g"]],
+"f":[
+["to me","NAH-dahd","","n ah d ah d"],
+["gave","ÖG-söng","","ö g s ö ng"],
+["is not","beesh","","b ee sh"]],
+"p":[
+["I have an apple.","NAH-dahd AH-leem BY-nah."],
+["He gave me an apple.","ter NAH-dahd AH-leem ÖG-söng."],
+["This is not a fish.","EH-neh bol DZAH-gahs beesh."]],
+"g":["The verb closes the sentence","“He to me apple gave”: the verb always goes at the end. айраг is mare's milk churned thousands of times in a leather bag. It is fizzy, slightly alcoholic, and the drink of the summer."]},
+
+{"n":"From one to six",
+"w":[
+["one","neg","","n eh g"],
+["two","KHOH-yor","","kh oh yoh r"],
+["three","GOO-rahv","","g oo r ah v"],
+["four","DÖ-röv","","d ö r ö v"],
+["five","tahv","","t ah v"],
+["six","dzoor-GAH","","dz oo r g ah ·"]],
+"f":[
+["yes (keenly)/yes","TEE-may","","t ee · m ay ·"],
+["cup","AH-yah-gah","","ah yah g ah"],
+["coffee","KOH-fyeh","","k oh f yeh"],
+["give (please)/give","ö-GÖ-ray","","ö g ö · r ay ·"]],
+"p":[
+["Yes, two.","TEE-may, KHOH-yor."],
+["Please give me one cup of coffee.","NAH-dahd neg AH-yah-gah KOH-fyeh ö-GÖ-ray."]],
+"g":["Asking kindly","The ending -өөрэй or -аарай turns an order into a request: өг is “give”, and өгөөрэй, “please give”. The vowel changes to match the others in the word."]},
+
+{"n":"From seven to a hundred",
+"w":[
+["seven","doh-LOH","","d oh l oh ·"],
+["eight","nighm","","n eye · m"],
+["nine","yes","","yeh s"],
+["ten","AH-rahv","","ah r ah v"],
+["twenty","khor","","kh oh r"],
+["hundred","dzoo","","dz oo ·"]],
+"f":[
+["with ten","ahr-vahn-TY","","ah r v ah n t eye ·"],
+["will be/may","BOL-noh","","b oh l n oh"],
+["his/her","TOO-nee","","t oo · n ee ·"],
+["age","nahs","","n ah s"],
+["how much","khed","","kh eh d"],
+["? (after a vowel)","veh","It is the same particle as бэ.","v eh"]],
+"p":[
+["You will be ten years old.","chee ahr-vahn-TY BOL-noh."],
+["How much is his age?","TOO-nee nahs khed veh?"]],
+"g":["The years of a life","“You will be ten” is “you will become with ten”. -тай or -тэй means “with”, and it does for nearly everything that in English is “to have”. Age and life are the same word: нас."]},
+
+{"n":"The five animals",
+"w":[
+["horse","mor","","m oh r"],
+["sheep","khon","","kh oh n"],
+["goat","yah-MAH","","yah m ah ·"],
+["cow","OO-kher","","oo kh eh r"],
+["camel","teh-MAY","","t eh m ay ·"],
+["dog","noh-KHOY","","n oh kh oy ·"]],
+"f":[
+["saw","KHAHR-sahng","","kh ah r s ah ng"]],
+"p":[
+["This dog is big.","EH-neh noh-KHOY bol tom."],
+["I saw a dog.","bee noh-KHOY KHAHR-sahng."]],
+"g":["The five snouts","Horse, sheep, goat, cow and camel are “the five snouts”, the herder's animals. In Mongolia there are some twenty head of livestock per person. As you come up to a home you shout “hold the dog!”."]},
+
+{"n":"Wild animals",
+"w":[
+["wolf","CHOH-noh","","ch oh n oh"],
+["bear","BAHV-gy","","b ah · v g eye ·"],
+["fox","OO-neg","","oo n eh g"],
+["cat","moor","","m oo · r"],
+["bird","shoo-VOO","","sh oo v oo ·"],
+["eagle","BOOR-ged","","b oo r g eh d"]],
+"f":[
+["under","dohr","","d oh · r"],
+["nor/also","ch","","ch"]],
+"p":[
+["The cat is under the table.","moor shee-RAYNG dohr BY-nah."],
+["Neither fish nor bird.","DZAH-gahs ch beesh, shoo-VOO ch beesh."]],
+"g":["Hunting with an eagle","In the west, the Kazakhs hunt foxes on horseback with an eagle on their arm. The wolf is respected: seeing one brings good luck, and according to legend a blue wolf is the ancestor of the Mongols."]},
+
+{"n":"The sky",
+"w":[
+["sky","TEN-ger","","t eh n g eh r"],
+["sun","nahr","","n ah r"],
+["moon/month","sahr","","s ah r"],
+["star","od","","oh d"],
+["wind","SAHL-khee","","s ah l kh ee"],
+["rain","boh-ROH","","b oh r oh ·"]],
+"f":[
+["falling/entering","ordj","","oh r dy"],
+["moon (accusative)/moon","sah-REEG","","s ah r ee g"],
+["does not own","eh-dzemsh-deg-GOOY","","eh dz eh m sh d eh g g wee ·"],
+["what (a)/what kind of","YAH-mahr","","yah m ah r"],
+["strong","khooch-TAY","","kh oo ch t ay ·"]],
+"p":[
+["Rain is falling.","boh-ROH ordj BY-nah."],
+["Nobody owns the moon.","kheng ch sah-REEG eh-dzemsh-deg-GOOY."],
+["What a strong wind!","YAH-mahr khooch-TAY SAHL-khee veh!"]],
+"g":["The eternal sky","Тэнгэр was also the god of the Mongols: the eternal blue sky. People still greet the sky by sprinkling milk with a spoon. There are more than 250 days of sunshine a year, and rain is a good sign."]},
+
+{"n":"Cold and heat",
+"w":[
+["cold","KHOOY-teng","","kh wee · t eh ng"],
+["hot","khah-LOONG","","kh ah l oo · ng"],
+["snow","tsahs","","ts ah s"],
+["ice","mös","","m ö s"],
+["winter","Ö-völ","","ö v ö l"],
+["summer","dzoong","","dz oo ng"]],
+"f":[
+["to snow (dative)/snow","TSAH-sahnd","","ts ah s ah n d"],
+["likes/like","door-TY","","d oo r t eye ·"]],
+"p":[
+["It is cold.","KHOOY-teng BY-nah."],
+["How hot it is!","YAH-mahr khah-LOONG yoom beh!"],
+["I like snow.","bee TSAH-sahnd door-TY."]],
+"g":["The coldest capital","Ulaanbaatar is the coldest capital in the world, with nights of minus forty. Winter is counted in nine sets of nine days. In the third, they say, the horns of the three-year-old ox freeze."]},
+
+{"n":"The land",
+"w":[
+["mountain","ool","","oo · l"],
+["river","gol","","g oh l"],
+["lake","noor","","n oo · r"],
+["tree","mod","","m oh d"],
+["stone","choo-LOO","","ch oo l oo ·"],
+["steppe","tahl","","t ah l"]],
+"f":[
+["of the tree","mod-NEE","","m oh d n ee"],
+["sat down","SOO-djay","","s oo · dy ay ·"],
+["in the water","OO-sahnd","","oo s ah n d"],
+["lives","AHM-dahr-dahg","","ah m d ah r d ah g"]],
+"p":[
+["They sat down under the tree.","ted mod-NEE dohr SOO-djay."],
+["Fish live in the water.","DZAH-gahs OO-sahnd AHM-dahr-dahg."]],
+"g":["Heaps of stones","On mountain passes there are heaps of stones with blue scarves, the овоо. The traveller walks round three times in the direction of the sun and adds a stone, so that the spirit of the place will let them through."]},
+
+{"n":"Colours",
+"w":[
+["red","oo-LAHNG","","oo l ah · ng"],
+["white","tsah-GAHNG","","ts ah g ah · ng"],
+["black/look","khahr","","kh ah r"],
+["blue","khökh","","kh ö kh"],
+["green","noh-GOHNG","","n oh g oh · ng"],
+["yellow","shahr","","sh ah r"]],
+"f":[
+["colour (dative)/colour","ÖN-gönd","","ö n g ö n d"],
+["let me take/I will have","AH-vyah","","ah v yah"]],
+"p":[
+["The sun is red.","nahr oo-LAHNG BY-nah."],
+["I like the green colour.","bee noh-GOHNG ÖN-gönd door-TY."],
+["I will have white bread.","tsah-GAHNG tahlkh AH-vyah."]],
+"g":["The white month","White is the colour of milk and of everything good. New Year is called Цагаан сар, “the white month”, and everybody puts on new clothes and visits their elders. Blue is the colour of the sky."]},
+
+{"n":"Questions",
+"w":[
+["where","KHAH-nah","","kh ah · n ah"],
+["when","kheh-DZAY","","kh eh dz ay ·"],
+["why","YAH-gahd","","yah · g ah · d"],
+["how","yahdj","","yah · dy"],
+["which","ahl","","ah l"],
+["how many","KHEH-deng","","kh eh d eh ng"]],
+"f":[
+["city","khot","","kh oh t"],
+["came","EER-seng","","ee r s eh ng"],
+["so/that","gedj","","g eh dy"]],
+"p":[
+["Where is the book?","nom KHAH-nah BY-nah?"],
+["Which city is this?","EH-neh ahl khot veh?"],
+["When did you come here?","chee end kheh-DZAY EER-seng beh?"],
+["So why me?","YAH-gahd bee gedj?"]],
+"g":["The strong x","х sounds like the ch in loch: хаана is “khaan”. A final н sounds ng, as in sing; but if a vowel follows it, even one that is not heard, it is an ordinary n."]},
+
+{"n":"The body",
+"w":[
+["head","tol-GOY","","t oh l g oy ·"],
+["eye","nood","","n oo d"],
+["ear","cheekh","","ch ee kh"],
+["mouth","ahm","","ah m"],
+["hand/arm","gahr","","g ah r"],
+["foot/leg","khöl","","kh ö l"]],
+"f":[
+["light blue","TSEN-kher","","ts eh n kh eh r"],
+["my own hands","gah-RAH","","g ah r ah ·"],
+["washed","oo-GAH-sahng","","oo g ah · s ah ng"]],
+"p":[
+["My eyes are light blue.","mee-NEE nood TSEN-kher."],
+["I washed my own hands.","bee gah-RAH oo-GAH-sahng."],
+["His legs are long.","TOO-nee khöl oort."]],
+"g":["My own, with one vowel","гар is hand, and гараа, “my own hand”: a long vowel at the end says that the thing belongs to the one doing the action. To give or take something people use the right hand, or both."]},
+
+{"n":"Inside the body",
+"w":[
+["heart","dzoorkh","","dz oo r kh"],
+["tooth","shood","","sh oo d"],
+["finger","khoo-ROO","","kh oo r oo ·"],
+["hair","oos","","oo s"],
+["blood","tsoos","","ts oo s"],
+["bone","yahs","","yah s"]],
+"f":[
+["hurting","ÖV-dödj","","ö v d ö dy"],
+["my own hair (dative)/my own hair","oo-sen-DAY","","oo s eh n d ay ·"],
+["do not like","door-GOOY","","d oo r g wee ·"]],
+"p":[
+["Where does it hurt?","KHAH-nah ÖV-dödj BY-nah veh?"],
+["I do not like my own hair.","bee oo-sen-DAY door-GOOY."]],
+"g":["u or ü?","ү sounds like the oo in moon, with the lips very close together; у, a little more open, on the way to o. Mixing them up changes the word. In one word а, о and у go together, or э, ө and ү do, but they do not mix."]},
+
+{"n":"Eating and sleeping",
+"w":[
+["to eat","EE-dekh","","ee d eh kh"],
+["to drink","ookh","","oo · kh"],
+["to sleep","OON-tahkh","","oo n t ah kh"],
+["to go","YAH-vahkh","","yah v ah kh"],
+["to come","EE-rekh","","ee r eh kh"],
+["to sit/to live","sookh","","s oo · kh"]],
+"f":[
+["? (with э, ө, ү)","oo","It is уу, adapted to the vowels of the word before it.","oo ·"],
+["sleeping/sleep","OON-tahdj","","oo n t ah dy"],
+["cannot","chah-dahkh-GOOY","","ch ah d ah kh g wee ·"],
+["sitting/sit","soodj","","s oo · dy"],
+["now","oh-DOH","","oh d oh ·"],
+["have to","yos-TOY","","yoh s t oy ·"]],
+"p":[
+["Are you coming?","chee EE-rekh oo?"],
+["I cannot sleep.","bee OON-tahdj chah-dahkh-GOOY BY-nah."],
+["You may sit here.","chee end soodj BOL-noh."],
+["I have to go now.","bee oh-DOH YAH-vahkh yos-TOY."]],
+"g":["Vowels in two teams","а, о and у are on one team; э, ө and ү, on the other. Endings adapt: that is why the question is уу after явах and үү after ирэх. Linguists call it vowel harmony."]},
+
+{"n":"Speaking",
+"w":[
+["to look/to see","KHAH-rahkh","","kh ah r ah kh"],
+["to hear","SON-sokh","","s oh n s oh kh"],
+["to speak","YAH-reekh","","yah r ee kh"],
+["to say","KHEH-lekh","","kh eh l eh kh"],
+["to know","MEH-dekh","","m eh d eh kh"],
+["to ask","ah-SOOKH","","ah s oo · kh"]],
+"f":[
+["knows","MED-deg","","m eh d d eh g"],
+["in English","ahng-LEE-ahr","","ah n g l yah · r"],
+["speaks","YAHR-dahg","","yah r d ah g"],
+["the girl (accusative)/the girl","oh-khee-NEEG","","oh kh ee n ee g"],
+["know","MED-neh","","m eh d n eh"]],
+"p":[
+["Who knows?","kheng MED-deg veh?"],
+["Do you speak English?","tah ahng-LEE-ahr YAHR-dahg oo?"],
+["I know this girl.","bee EH-neh oh-khee-NEEG MED-neh."]],
+"g":["-даг, the usual thing","-даг or -дэг is for what is done always or by habit: ярьдаг, “speaks”. -на or -нэ is for right now or for what is going to happen. Verbs do not change with the person doing it."]},
+
+{"n":"Doing",
+"w":[
+["to do","kheekh","","kh ee · kh"],
+["to take/to buy","AH-vahkh","","ah v ah kh"],
+["to give","Ö-gökh","","ö g ö kh"],
+["to find","OH-lokh","","oh l oh kh"],
+["to help","TOO-slahkh","","t oo s l ah kh"],
+["to work","AH-djee-lyahkh","","ah dy ee l l ah kh"]],
+"f":[
+["doing","kheedj","","kh ee · dy"],
+["being","BY-gah","","b eye · g ah ·"],
+["to you (polite)","tahnd","","t ah n d"]],
+"p":[
+["What are you doing?","chee yoo kheedj BY-gah yoom beh?"],
+["Shall I help you?","bee tahnd TOO-slahkh oo?"],
+["I gave you a book.","bee chahmd nom ÖG-söng."]],
+"g":["Pieces that hook on","хий is the root of doing: хийх, to do; хийж, doing; хийсэн, did; хийхгүй, will not do. Mongolian hooks pieces on behind, one for each idea, and has hardly any irregular verbs."]},
+
+{"n":"Reading and singing",
+"w":[
+["to read","OON-sheekh","","oo n sh ee kh"],
+["to write","BEE-cheekh","","b ee ch ee kh"],
+["to learn","SOO-rahkh","","s oo r ah kh"],
+["to sing","DOO-lahkh","","d oo · l ah kh"],
+["to dance","BOO-djee-glekh","","b oo dy ee g l eh kh"],
+["to play","TOH-glokh","","t oh g l oh kh"]],
+"f":[
+["reading","OON-sheedj","","oo n sh ee dy"],
+["will learn/learns","SOOR-nah","","s oo r n ah"]],
+"p":[
+["Is he reading a book?","ter nom OON-sheedj BY-nah oo?"],
+["I like to sing.","bee DOO-lahkh door-TY."],
+["He learns the Mongolian language.","ter MON-gol khel SOOR-nah."]],
+"g":["The long songs","The уртын дуу, the “long song”, stretches each syllable so far that four minutes are enough for ten words. It was sung on horseback, and the voice rises and falls like the hills."]},
+
+{"n":"The school",
+"w":[
+["school","soor-GOOL","","s oo r g oo · l"],
+["student","oh-YOO-tahng","","oh yoo · t ah ng"],
+["word","oog","","oo g"],
+["writing/script","BEE-cheeg","","b ee ch ee g"],
+["paper","tsahs","","ts ah · s"],
+["pencil","khah-rahn-DAH","","kh ah r ah n d ah ·"]],
+"f":[
+["very","mahsh","","m ah sh"],
+["difficult","kheh-TSOO","","kh eh ts oo ·"]],
+"p":[
+["There is a pencil here.","end khah-rahn-DAH BY-nah."],
+["He is a good student.","ter sighng oh-YOO-tahng."],
+["This is a very difficult language.","EH-neh bol mahsh kheh-TSOO khel."]],
+"g":["Russian letters","Mongolian has been written in Cyrillic since the forties, with two letters added: ө and ү. In the Chinese region of Inner Mongolia they still use the vertical script, and Mongolia is bringing it back for official documents."]},
+
+{"n":"The day",
+"w":[
+["day","Ö-dör","","ö d ö r"],
+["night","SHÖ-nö","","sh ö n ö"],
+["morning","ö-GLÖ","","ö g l ö ·"],
+["evening","oh-ROY","","oh r oy ·"],
+["today","ö-NÖ-dör","","ö n ö · d ö r"],
+["tomorrow","mahr-GAHSH","","m ah r g ah · sh"]],
+"f":[
+["of the evening","oh-ROYNG","","oh r oy · ng"],
+["greeting","mend","","m eh n d"],
+["another","ör","","ö · r"]],
+"p":[
+["Good evening.","oh-ROYNG mend."],
+["Tomorrow is another day.","mahr-GAHSH bol ör Ö-dör."],
+["Today rain is falling.","ö-NÖ-dör boh-ROH ordj BY-nah."]],
+"g":["мэнд, health","Оройн мэнд is “health of the evening”, and өглөөний мэнд, “health of the morning”. Herders have better greetings: “is your livestock fattening well?” in autumn, or “are you wintering well?”."]},
+
+{"n":"The week",
+"w":[
+["Monday","dah-VAH","","d ah v ah ·"],
+["Tuesday","MYAHG-mahr","","m yah g m ah r"],
+["Wednesday","LKHAHG-vah","","l kh ah g v ah"],
+["Thursday","POO-rev","","p oo r eh v"],
+["Friday","BAH-sahng","","b ah · s ah ng"],
+["Saturday","BYAHM-bah","","b yah m b ah"]],
+"f":[
+["day of the week/planet","GAH-reeg","","g ah r ee g"],
+["Sunday","nyahm","","n yah m"]],
+"p":[
+["Today is Monday.","ö-NÖ-dör dah-VAH GAH-reeg."]],
+"g":["Days from Tibet","The names come from Tibetan, which arrived with Buddhism, and they are those of the heavenly bodies: Даваа, the Moon; Мягмар, Mars. They are also people's names: many are called after the day they were born."]},
+
+{"n":"Time",
+"w":[
+["hour/time","tsahg","","ts ah g"],
+["year","djeel","","dy ee l"],
+["week","doh-LOH KHOH-nog"],
+["yesterday","Ö-cheeg-dör","","ö ch ee g d ö r"],
+["soon","oo-dahkh-GOOY","","oo d ah kh g wee ·"],
+["always","OOR-geldj","","oo r g eh l dy"]],
+"f":[
+["five (before a noun)/five","TAH-vahng","","t ah v ah ng"],
+["at the hour","tsahgt","","ts ah g t"],
+["go/leaves","YAHV-nah","","yah v n ah"],
+["in Tokyo","toh-KEE-od","","t oh k yoh · d"],
+["was","BY-sahng","","b eye · s ah ng"],
+["next/after","dah-RAH","","d ah r ah ·"],
+["until","KHOOR-tel","","kh oo r t eh l"]],
+"p":[
+["I go at five o'clock.","TAH-vahng tsahgt YAHV-nah."],
+["Yesterday I was in Tokyo.","Ö-cheeg-dör bee toh-KEE-od BY-sahng."],
+["Until next year!","dah-RAH djeel KHOOR-tel!"]],
+"g":["Seven nights","A week is долоо хоног, “seven overnight stays”: time was measured in nights on the road. Each year has its animal, from the rat to the pig, and everybody knows their own."]},
+
+{"n":"Nomadic life",
+"w":[
+["spring","KHAH-vahr","","kh ah v ah r"],
+["autumn","NAH-mahr","","n ah m ah r"],
+["to move house/to move","nookh","","n oo · kh"],
+["homeland","NOO-tahg","","n oo t ah g"],
+["herder","MAHL-cheeng","","m ah l ch ee ng"],
+["livestock","mahl","","m ah l"]],
+"f":[
+["country/state","ools","","oo l s"],
+["arriving/becoming","boldj","","b oh l dy"]],
+"p":[
+["My homeland is Mongolia.","mee-NEE NOO-tahg MON-gol ools."],
+["Spring is arriving.","KHAH-vahr boldj BY-nah."]],
+"g":["Moving with the house","About one Mongol in four lives from herding and moves several times a year. The whole house fits in a lorry or on a few camels, and today it has a solar panel and a satellite dish."]},
+
+{"n":"The Naadam",
+"w":[
+["games","NAH-dahm","","n ah · d ah m"],
+["wrestling/wrestler","bökh","","b ö kh"],
+["arrow","soom","","s oo m"],
+["bow","noom","","n oo m"],
+["hero","BAH-tahr","","b ah · t ah r"],
+["fast","KHOOR-dahng","","kh oo r d ah ng"]],
+"f":[
+["also","bahs","","b ah s"],
+["team","bahg","","b ah g"],
+["won","YAHL-sahng","","yah l s ah ng"]],
+"p":[
+["He is tall and also strong.","ter ÖN-dör bahs khooch-TAY."],
+["My team won.","mee-NEE bahg YAHL-sahng."]],
+"g":["The three games","Every July the Наадам is held: wrestling, archery and horse races of up to thirty kilometres, with child jockeys. The winning wrestler dances like an eagle in flight. Ulaanbaatar means “red hero”."]},
+
+{"n":"Clothes",
+"w":[
+["Mongolian robe","dayl","","d ay · l"],
+["hat","mahl-GY","","m ah l g eye ·"],
+["boot","GOO-tahl","","g oo t ah l"],
+["trousers","ömd","","ö m d"],
+["belt/sash","boos","","b oo s"],
+["shirt","tsahmts","","ts ah m ts"]],
+"p":[
+["This is an old hat.","EH-neh bol KHOO-cheeng mahl-GY."],
+["How much is this shirt?","EH-neh tsahmts khed veh?"]],
+"g":["A pocket at the waist","The дээл is a long robe that crosses over and is tied with a sash. What is left above the sash serves as a pocket. A hat is never thrown on the ground or stepped on, and is not swapped with anyone."]},
+
+{"n":"The city",
+"w":[
+["shop","del-GOOR","","d eh l g oo · r"],
+["market","dzahkh","","dz ah kh"],
+["street","GOO-dahmdj","","g oo d ah m dy"],
+["hospital","EM-neh-leg","","eh m n eh l eh g"],
+["road","dzahm","","dz ah m"],
+["bridge","goor","","g oo · r"]],
+"p":[
+["I have to go to the city.","bee khot YAH-vahkh yos-TOY."],
+["The road is long.","dzahm bol oort."],
+["I have to go to the hospital.","bee EM-neh-leg YAH-vahkh yos-TOY."]],
+"g":["Half a nation in one city","Almost half of all Mongolians live in Ulaanbaatar, many of them in districts of gers, each with its fence and its stove. The rest of the country is among the emptiest in the world: two people per square kilometre."]},
+
+{"n":"Money",
+"w":[
+["money/silver","MÖN-gö","","m ö n g ö"],
+["price","OO-neh","","oo n eh"],
+["expensive","oo-neh-TAY","","oo n eh t ay ·"],
+["cheap","khyahmd","","kh yah m d"],
+["tugrik","TÖ-grög","","t ö g r ö g"],
+["to sell","DZAH-rahkh","","dz ah r ah kh"]],
+"f":[
+["too","kheh-ter-KHEE","","kh eh t eh r kh ee ·"],
+["trading","KHOO-dahl-dahdj","","kh oo d ah l d ah dy"],
+["took/bought","AHV-sahng","","ah v s ah ng"]],
+"p":[
+["This is too expensive!","EH-neh kheh-ter-KHEE oo-neh-TAY yoom!"],
+["Do you have money?","chahmd MÖN-gö BY-nah oo?"],
+["I bought a book.","bee nom KHOO-dahl-dahdj AHV-sahng."]],
+"g":["Round","төгрөг, the currency, means “round”. мөнгө is money and also silver. The big notes carry the face of Genghis Khan."]},
+
+{"n":"Travelling",
+"w":[
+["car","MAH-sheeng","","m ah sh ee ng"],
+["aeroplane/boat","ON-gots","","oh n g oh ts"],
+["train","gahlt TEH-reg"],
+["bicycle/wheel","doo-GOOY","","d oo g wee ·"],
+["to travel","AH-yah-lahkh","","ah yah l ah kh"],
+["hotel/stop","BOO-dahl","","b oo · d ah l"]],
+"f":[
+["riding/ride","OO-nahdj","","oo n ah dy"]],
+"p":[
+["I have a car.","NAH-dahd MAH-sheeng BY-nah."],
+["He cannot ride a bicycle.","ter doo-GOOY OO-nahdj chah-dahkh-GOOY."],
+["He likes to travel.","ter AH-yah-lahkh door-TY."]],
+"g":["Fire cart","галт тэрэг, the train, is “fire cart”. The Trans-Mongolian crosses the country from Russia to China. At the border the carriages are lifted up and their wheels changed, because in China the track is narrower."]},
+
+{"n":"Right and left",
+"w":[
+["right/west","bah-ROONG","","b ah r oo · ng"],
+["left/east","dzoong","","dz oo · ng"],
+["front/south","oord","","oo r d"],
+["back/north","khoyt","","kh oy · t"],
+["inside","DOH-tor","","d oh t oh r"],
+["outside","GAHD-nah","","g ah d n ah"]],
+"f":[
+["that way","TEE-shay","","t ee · sh ay ·"],
+["straight on","chee-GAY-ray","","ch ee g ay · r ay ·"],
+["go (please)","yah-VAH-ry","","yah v ah · r eye ·"]],
+"p":[
+["Look that way.","TEE-shay khahr."],
+["Please go straight on.","chee-GAY-ray yah-VAH-ry."]],
+"g":["Your back to the north","As the door of the ger faces south, “front” is also south, “right” is west and “left”, east. Inside, the west side is for the men and the guests, and the east side, for the women."]},
+
+{"n":"What they are like",
+"w":[
+["young","dzah-LOO","","dz ah l oo ·"],
+["old (people)/elderly","KHÖG-sheeng","","kh ö g sh ee ng"],
+["clever","oo-KHAHN-ty","","oo kh ah · n t eye ·"],
+["pretty","KHÖR-khöng","","kh ö · r kh ö ng"],
+["beautiful/nice","SY-khahng","","s eye · kh ah ng"],
+["bad","moo","","m oo ·"]],
+"f":[
+["man (male)/male","er","","eh r"],
+["sat","soov","","s oo · v"],
+["dine (please)","khoh-LYOH-roy","","kh oh · l l oh · r oy ·"]],
+"p":[
+["You are pretty.","chee KHÖR-khöng."],
+["The elderly man sat.","KHÖG-sheeng er soov."],
+["Enjoy your meal!","SY-khahng khoh-LYOH-roy!"]],
+"g":["Dine beautifully","“Enjoy your meal” is “dine beautifully”. сайхан is one of the most used words: it does for a song, a landscape, a dream or a journey. ухаантай is “with mind”."]},
+
+{"n":"Feelings",
+"w":[
+["love","khighr","","kh eye · r"],
+["to be hungry","ÖL-sökh","","ö l s ö kh"],
+["to cry","OOY-lahkh","","wee · l ah kh"],
+["to laugh","ee-NAYKH","","ee n ay · kh"],
+["to be afraid","eyekh","","eye · kh"],
+["to miss/to remember","SAH-nahkh","","s ah n ah kh"]],
+"f":[
+["much/a lot","eekh","","ee kh"],
+["being hungry","ÖL-södj","","ö l s ö dy"],
+["do not (in orders)","boo","","b oo ·"],
+["be afraid","eye","","eye ·"],
+["love (with love)","KHIGHR-ty","","kh eye · r t eye ·"]],
+"p":[
+["I am very, very hungry.","bee mahsh eekh ÖL-södj BY-nah."],
+["Do not be afraid.","boo eye."],
+["I love you very much.","bee chahmd mahsh eekh KHIGHR-ty."],
+["What is love?","khighr gedj yoo veh?"]],
+"g":["With love to you","“I love you” is “I to you with love”: -тай again, “with”. It is not said often: parents smell their children's heads instead of kissing them. To say “do not” there are two words, бүү and битгий."]},
+
+{"n":"Please",
+"w":[
+["welcome","tahv-TY MOH-reel"],
+["sorry","oo-CHLAH-ry","","oo · ch l ah · r eye ·"],
+["it's all right/fine","dzoo-GAYR","","dz oo g ay · r"],
+["to wait","khoo-LAYKH","","kh oo l ay · kh"],
+["to believe/to trust","EET-gekh","","ee t g eh kh"],
+["to become/to be possible","BOH-lokh","","b oh l oh kh"]],
+"f":[
+["wait (will wait)/wait","khoo-LAY-neh","","kh oo l ay · n eh"],
+["all","bookh","","b oo kh"],
+["thing/things","dzweel","","dz wee · l"],
+["me","nah-MIGHG","","n ah m eye · g"],
+["really","oo-neh-KHAYR","","oo n eh kh ay · r"]],
+"p":[
+["Please wait here.","end khoo-LAY-neh oo."],
+["All things will be fine.","bookh dzweel SY-khahng BOL-noh."],
+["I am really sorry!","nah-MIGHG oo-neh-KHAYR oo-CHLAH-ry!"]],
+"g":["Ride in comfort","“Welcome” is тавтай морил, “ride in comfortably”: морил comes from морь, horse. To ask for something politely you ask a question, with үү: “will you wait?”."]},
+
+{"n":"Music",
+"w":[
+["music","KHÖG-djeem","","kh ö g dy ee m"],
+["song","doo","","d oo ·"],
+["horse-head fiddle","MOH-reeng khoor"],
+["throat singing","KHÖ-mee","","kh ö · m ee ·"],
+["tale","OOL-ger","","oo l g eh r"],
+["singer","DOO-cheeng","","d oo · ch ee ng"]],
+"f":[
+["listen to","SONS-dog","","s oh n s d oh g"],
+["song (accusative)","doog","","d oo · g"]],
+"p":[
+["I listen to music.","bee KHÖG-djeem SONS-dog."],
+["This is my song.","EH-neh bol mee-NEE doo."],
+["We know this song.","beed EH-neh doog MED-neh."]],
+"g":["The horse fiddle","The морин хуур has two horsehair strings and a carved horse's head. They say a herder made it from the bones and mane of his dead horse. In хөөмий, a single singer produces two notes at once."]},
+
+{"n":"Trades",
+"w":[
+["work","AH-djeel","","ah dy ee l"],
+["doctor","emch","","eh m ch"],
+["driver","djoh-LOHCH","","dy oh l oh · ch"],
+["cook","toh-GOHCH","","t oh g oh · ch"],
+["boss","DAHR-gah","","d ah r g ah"],
+["soldier","TSEH-reg","","ts eh r eh g"]],
+"f":[
+["from here","en-DAYS","","eh n d ay · s"],
+["far","khol","","kh oh l"]],
+"p":[
+["Work is work.","AH-djeel bol AH-djeel."],
+["Is he a doctor?","ter emch oo?"],
+["His work is not far from here.","TOO-nee AH-djeel en-DAYS khol beesh."]],
+"g":["-ч, the one who does it","-ч turns a thing into a trade: тогоо is a pot, and тогооч, a cook; жолоо, the reins, and жолооч, a driver. Today's cars are still steered by the reins."]},
+
+{"n":"The country",
+"w":[
+["Ulaanbaatar","oo-lahn-BAH-tahr","","oo l ah · n b ah · t ah r"],
+["capital","NEE-slel","","n ee · s l eh l"],
+["desert","gov","","g oh v"],
+["border","kheel","","kh ee l"],
+["people (the nation)/people","ahrd","","ah r d"],
+["village","TOS-gong","","t oh s g oh ng"]],
+"f":[
+["from Mongolia","mon-goh-LOHS","","m oh n g oh l oh · s"],
+["were born/was born","TÖR-söng","","t ö r s ö ng"],
+["in Mongolia","MON-gold","","m oh n g oh l d"],
+["going","OH-cheedj","","oh ch ee dy"],
+["tried/have seen","OODZ-seng","","oo dz s eh ng"]],
+"p":[
+["I come from Mongolia.","bee mon-goh-LOHS EER-seng."],
+["Where were you born?","chee KHAH-nah TÖR-söng beh?"],
+["Have you ever been to Mongolia?","chee MON-gold OH-cheedj OODZ-seng oo?"]],
+"g":["Gobi means gobi","говь is a desert of stones and shrubs, and outsiders turned it into a name. It was there, in 1923, that the first nests of eggs recognised as dinosaur eggs were found."]},
+
+{"n":"History",
+"w":[
+["khan/king","khahng","","kh ah · ng"],
+["queen","KHAH-tahng","","kh ah t ah ng"],
+["owner/lord","EH-dzeng","","eh dz eh ng"],
+["history/story","tookh","","t oo · kh"],
+["war","dighng","","d eye · ng"],
+["strength","khooch","","kh oo ch"]],
+"f":[
+["war (dative)","dighnd","","d eye · n d"],
+["let me tell","YAH-ryah","","yah r yah"]],
+"p":[
+["Let me tell you one story.","bee chahmd neg tookh YAH-ryah."],
+["But who likes war?","kheng dighnd door-TY gedj?"]],
+"g":["Чингис хаан","In Mongolian his name is Чингис хаан, and he is the father of the nation. During the seventy years of communist rule he could hardly be mentioned. Today the airport is named after him, and he has a forty-metre statue on horseback."]},
+
+{"n":"Fire and grass",
+"w":[
+["fire","gahl","","g ah l"],
+["place/land","GAH-dzahr","","g ah dz ah r"],
+["grass","övs","","ö v s"],
+["flower","TSEH-tseg","","ts eh ts eh g"],
+["forest","oy","","oy ·"],
+["cloud","ool","","oo · l"]],
+"f":[
+["in the forest","oyd","","oy · d"],
+["my own way","dzah-MAH","","dz ah m ah ·"],
+["have lost","ahld-chee-KHLAH","","ah l d ch ee kh l ah ·"]],
+"p":[
+["I have lost my own way in the forest.","bee oyd dzah-MAH ahld-chee-KHLAH."]],
+"g":["The fire of the home","The fire is in the middle of the ger, and it is sacred: nobody throws rubbish or water on it, or points a knife or their feet at it. On the treeless steppe people burn dried dung."]},
+
+{"n":"News",
+"w":[
+["telephone/thread","OO-tahs","","oo t ah s"],
+["television","DZOO-rahgt","","dz oo r ah g t"],
+["newspaper/something new","SOH-neeng","","s oh n ee ng"],
+["news","meh-DAY","","m eh d ay ·"],
+["electricity","tog","","t oh g"],
+["light","GEH-rel","","g eh r eh l"]],
+"p":[
+["What good news is there?","SOH-neeng SY-khahng yoo BY-nah veh?"],
+["He is reading the newspaper.","ter SOH-neeng OON-sheedj BY-nah."]],
+"g":["What's new?","сонин is something interesting or new, and also the newspaper. When two herders meet, they ask сонин сайхан юу байна вэ? And the answer is тайван, “peace”, even if there is plenty to tell: that comes afterwards."]},
+
+{"n":"Truth and lies",
+"w":[
+["truth","OO-neng","","oo n eh ng"],
+["lie","KHOO-dahl","","kh oo d ah l"],
+["correct/right","dzöv","","dz ö v"],
+["wrong/fault","boo-ROO","","b oo r oo ·"],
+["freedom","erkh chö-LÖ"],
+["life","AHM-drahl","","ah m d r ah l"]],
+"f":[
+["single/only one","gahnts","","g ah n ts"],
+["only (particle)/only","l","","l"],
+["exists","BY-dahg","","b eye · d ah g"]],
+"p":[
+["You are right.","chee-NEE dzöv."],
+["It is my fault.","mee-NEE boo-ROO."],
+["There is only one truth.","gahnts l OO-neng BY-dahg."]],
+"g":["Your right","“You are right” is “your right”, and “it is my fault”, “my wrong”. Two words are enough. The oldest newspaper in the country is called Үнэн, “The Truth”."]},
+
+{"n":"Sayings",
+"w":[
+["desire/wish","KHOO-sel","","kh oo s eh l"],
+["way/method","AHR-gah","","ah r g ah"],
+["wisdom/mind","oo-KHAHNG","","oo kh ah · ng"],
+["luck","ahdz","","ah dz"],
+["dream","mö-RÖ-döl","","m ö r ö · d ö l"],
+["husband/companion","NÖ-khör","","n ö kh ö r"]],
+"f":[
+["if there is","BY-vahl","","b eye · v ah l"],
+["there is (exists)","bee","","b ee ·"],
+["every","boor","","b oo r"],
+["mistake","ahl-DAH","","ah l d ah ·"],
+["makes","GAHR-gah-dahg","","g ah r g ah d ah g"]],
+"p":[
+["If there is a wish, there is a way.","KHOO-sel BY-vahl AHR-gah bee."],
+["Every person makes mistakes.","khoong boor ahl-DAH GAHR-gah-dahg."]],
+"g":["Where there's a will","Mongols love proverbs, and also triads: “three white things of the world”, “three empty ones”. For example, the three white things are the tooth of the one who grows, the hair of the one who ages and the bones of the one who dies."]},
+
+{"n":"The letters",
+"w":[
+["letter","OO-seg","","oo s eh g"],
+["vertical","boh-SOH","","b oh s oh ·"],
+["poem","SHOO-leg","","sh oo l eh g"],
+["meaning","OOT-gah","","oo t g ah"],
+["page","KHOO-dahs","","kh oo · d ah s"],
+["to call","DOO-dahkh","","d oo · d ah kh"]],
+"f":[
+["with meaning","oot-gah-TY","","oo t g ah t eye ·"]],
+"p":[
+["What meaning does this have?","EH-neh YAH-mahr oot-gah-TY veh?"]],
+"g":["From top to bottom","The old script is called босоо бичиг, “vertical script”. It was brought around 1204 by a Uyghur scribe whom Genghis Khan took prisoner. It is read from top to bottom, and the lines run from left to right."]},
+
+{"n":"See you",
+"w":[
+["to meet","OOL-dzahkh","","oo · l dz ah kh"],
+["to return home","KHAH-reekh","","kh ah r ee kh"],
+["to forget","MAHR-tahkh","","m ah r t ah kh"],
+["again","DAH-kheeng","","d ah kh ee ng"],
+["together","khahmt","","kh ah m t"],
+["success","AHM-djeelt","","ah m dy ee l t"]],
+"f":[
+["let's meet","OOL-dzah-yah","","oo · l dz ah yah"],
+["home (to one's own)/to home","ger-TAY","","g eh r t ay ·"],
+["let's return","khahrts-GAH-yah","","kh ah r ts g ah · yah"],
+["us","beed-NEEG","","b ee d n ee · g"],
+["please do not","beet-GEE","","b ee t g ee ·"],
+["forget","mahr-TAH-ry","","m ah r t ah · r eye ·"]],
+"p":[
+["Let's meet later.","dah-RAH OOL-dzah-yah."],
+["Let's return home.","ger-TAY khahrts-GAH-yah."],
+["Please do not forget us!","beed-NEEG beet-GEE mahr-TAH-ry!"]],
+"g":["Milk for the road","When someone sets off, their mother sprinkles milk towards their tracks so that the road will be white. You do not look back. баяртай, “goodbye”, is also “with joy”."]}],
+
+"poemas":{"titulo":"My homeland","texto":"Two stanzas of the best-loved poem in Mongolia, which children learn by heart. Dashdorjiin Natsagdorj wrote it around 1933. Tap a line to see the translation and the words. The words of the texts do not appear in the lessons.",
+"poemas":[
+{"a":"D. Natsagdorj (1906-1937)",
+"n":"The mountains",
+"d":"around 1933",
+"c":"The poet travels across the country from north to south. Each stanza ends with the same refrain.",
+"v":[
+["The high and beautiful ranges of Khentii, Khangai and the Sayan,","",[["high",""],["beautiful",""],["ranges",""]]],
+["mountains of forest and taiga, the ornament of the northern lands,","",[["of the north",""],["ornament",""],["forest",""],["mountains",""]]],
+["the great wide deserts of Menen, Sharga and Nomin,","",[["wide",""],["great",""],["deserts",""]]],
+["seas of sand dunes, the pride of the southern lands:","",[["of the south",""],["of sand",""],["dunes",""],["seas",""]]],
+["this is the land where I was born,","",[["this",""],["my",""],["where I was born",""],["homeland",""]]],
+["the beautiful country of the Mongols.","",[["of the Mongols",""],["country",""]]]],
+"q":[
+["What is there in the north?","Forests and mountains","Dunes","Seas of water"],
+["What are the “seas” of the south?","Sand dunes","Lakes","Clouds"],
+["What does the refrain say?","That it is his homeland","That he wants to leave","That it is cold"]]},
+
+{"a":"D. Natsagdorj (1906-1937)",
+"n":"The land of horses",
+"d":"around 1933",
+"c":"Further on, the poet remembers the steppe he galloped across as a child.",
+"v":[
+["Between the mountains and the desert, the vast land of the Khalkhas,","",[["of the desert",""],["between",""],["vast",""]]],
+["the place I have galloped across from end to end since I was very small,","",[["since childhood",""],["galloped",""],["place",""]]],
+["the long, long ridges where antelopes and wild beasts are hunted,","",[["antelope",""],["wild beast",""],["hunted",""],["long",""]]],
+["the beautiful valleys where the finest horses race:","",[["fine horse",""],["that raced",""],["valley",""]]],
+["this is the land where I was born,","",[["where I was born",""],["homeland",""]]],
+["the beautiful country of the Mongols.","",[["beautiful",""],["country",""]]]],
+"q":[
+["Since when has he galloped there?","Since he was very small","Since yesterday","Never"],
+["What is hunted on the ridges?","Antelopes and wild beasts","Fish","Camels"],
+["What races through the valleys?","The horses","The train","The rivers"]]}]},
+
+"alfabeto":{"texto":"Mongolian has been written in Russian letters since the forties. They are the thirty-three of Russian plus two more, ө and ү. Nearly everything is read as it is written. When a vowel is doubled, it lasts longer: ус is water, and уус, “drink”. к, п, ф and щ appear almost only in words from other languages. Tap a letter to see how it sounds and an example.",
+"letras":[
+["","ah","Clear."],
+["","e","The e in bet."],
+["","ee",""],
+["","o","Very open."],
+["","oo","More open than in moon, on the way to o."],
+["","ö","Between o and e: the mouth for o and the tongue for e."],
+["","oo","The oo in moon, with the lips very close together."],
+["","b",""],
+["","v","Loose, almost a w."],
+["","g","At the back of the throat with а, о and у."],
+["","d",""],
+["","l","Blown out at the sides of the tongue: it sounds almost like “hl”."],
+["","m",""],
+["","n","At the end of a word it sounds ng."],
+["","r","Rolled."],
+["","s",""],
+["","t","With a little puff of air."],
+["","kh","The ch in loch."],
+["","j","As in jam."],
+["","dz","A d and a z together."],
+["","ts",""],
+["","ch",""],
+["","sh",""],
+["","i","It goes after another vowel: ай, ой, эй. After и it makes it long."],
+["","ya",""],
+["","ye",""],
+["","yo",""],
+["","yu",""],
+["","ee","A long ee. It appears only in endings."],
+["","","It has no sound: it softens the consonant before it."],
+["","k","Only in words from abroad."],
+["","p",""],
+["","f","Only in words from abroad. Many people say p."]],
+"grupos":[
+"The vowels. а, о and у go in some words, and э, ө and ү, in others: they do not mix. и gets on well with all of them.",
+"These sound as they should, although their shape is misleading: в is v, н is n, р is r and с is s.",
+"The strong sounds. ч and ц have a puff of air; ж and з do not.",
+"The ones that begin with y, and the ones that change another letter. In ямаа and юу the vowel is lengthened.",
+"The ones brought by foreign words."],
+"ejemplos":["have to","of the tree","coffee","what","Thursday"],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Mongolic",
+"Central Mongolic",
+"Khalkha Mongolian"
+],
+"hablantes": "About 5 million",
+"detalle": "It is the official language of Mongolia, where nearly all its three and a half million inhabitants speak it. More Mongols live in Inner Mongolia, in China, than in Mongolia itself, but many of them now speak only Chinese, and since 2020 Mongolian has lost nearly all its place in the schools. Its closest relatives are Buryat, in Russia, and Kalmyk, in Europe.",
+"historia": [
+"In 1206 Temüjin united the tribes of the steppe and took the name of Genghis Khan. Until then the Mongols had not been writing. They adopted the letters of the Uyghurs, and with them he and his grandsons governed the largest land empire there has ever been.",
+"The empire broke into pieces, and from the 17th to the 20th centuries Mongolia depended on the China of the Manchus. In 1921, with Soviet help, it became independent. In the forties it exchanged its vertical script for Russian letters.",
+"Since 1990 it has been a democracy. Khalkha, the speech of the centre, is the basis of the common language, and it is the one in this course. The vertical script has returned to the schools, and the state wants to use it alongside Cyrillic."
+],
+"fuentes": [
+[
+"Wikipedia: Mongolian language",
+"https://en.wikipedia.org/wiki/Mongolian_language"
+],
+[
+"Wikipedia: Khalkha Mongolian",
+"https://en.wikipedia.org/wiki/Khalkha_Mongolian"
+],
+[
+"Wikipedia: Mongolian script",
+"https://en.wikipedia.org/wiki/Mongolian_script"
+]
+]
+},
+
+"arte":"Summer on the Mongolian steppe: a white ger with a red door, a musician with a horse-head fiddle, a rider with a lasso pole, a camel, sheep and a goat, a cairn with blue scarves and the snowy mountains",
+
+"creditos":"# Sources of the Mongolian course\n\nVariety: Khalkha, the official language of Mongolia, in Cyrillic.\n\nSentences: none is invented. Most are from [Tatoeba](https://tatoeba.org), under a [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/) licence, and the rest are examples from the [English Wiktionary](https://en.wiktionary.org/wiki/Category:Mongolian_lemmas), under a [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) licence. Each one links to its page. Nearly all those from Tatoeba were written by the same contributor, and some are translations that keep very close to the English: the most natural ones have been chosen. Only capital letters and punctuation have been evened out.\n\nThe translations were written for the course, and sometimes keep closer to the letter than those of the sources.\n\nWords: checked in the [English Wiktionary](https://en.wiktionary.org/wiki/Category:Mongolian_lemmas). Some twenty-five very common ones, such as нүүх, зөв or the days of the week, have no entry of their own and are from memory.\n\nText: “Миний нутаг”, by Dashdorjiin Natsagdorj (1906-1937), in the public domain, copied from the [multilingual Wikisource](https://wikisource.org/wiki/%D0%9C%D0%B8%D0%BD%D0%B8%D0%B9_%D0%BD%D1%83%D1%82%D0%B0%D0%B3). Two of its stanzas have been used.\n\nWriting: Mongolian Cyrillic. The second line is a letter-by-letter transliteration: ө is ö; ү, ü; х, kh; ж, j; з, z. The pronunciation was adapted from the Spanish version of the course. It follows the general rules and is approximate. Mongolian swallows many vowels in speech, and the guide does not show it.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them.\n\nFlag (`banderas/mongolia.svg`): the official flag of Mongolia, drawn for the app, with the golden soyombo. Cover and border: drawn for the app, with a ger, a morin khuur player, a rider with a lasso pole, the five animals and the mountains.\n\n## Hello\n- Сайн уу! Юу байна даа? — Hello! What is there, then? ([Tatoeba 9812152](https://tatoeba.org/en/sentences/show/9812152), by Alkrasnov)\n- Үгүй, баярлалаа. — No, thank you. ([Tatoeba 9757656](https://tatoeba.org/en/sentences/show/9757656), by Alkrasnov)\n\n## I and you\n- Чи хэн бэ? — Who are you? ([Tatoeba 9757552](https://tatoeba.org/en/sentences/show/9757552), by Alkrasnov)\n- Тэр энд байна! — He is here! ([Tatoeba 9757560](https://tatoeba.org/en/sentences/show/9757560), by Alkrasnov)\n- Бид энд байна. — We are here. ([Tatoeba 9757623](https://tatoeba.org/en/sentences/show/9757623), by Alkrasnov)\n\n## People\n- Энэ хүн миний найз. — This person is my friend. (example from [найз](https://en.wiktionary.org/wiki/%D0%BD%D0%B0%D0%B9%D0%B7) on Wiktionary)\n- Тэр сайн багш. — He is a good teacher. (example from [багш](https://en.wiktionary.org/wiki/%D0%B1%D0%B0%D0%B3%D1%88) on Wiktionary)\n\n## The family\n- Тэр хүн миний дүү. — That person is my younger brother. (example from [дүү](https://en.wiktionary.org/wiki/%D0%B4%D2%AF%D2%AF) on Wiktionary)\n- Манай ах бол багш. — Our older brother is a teacher. ([Tatoeba 9757750](https://tatoeba.org/en/sentences/show/9757750), by Alkrasnov)\n\n## What is your name\n- Чиний нэр хэн бэ? — What is your name? ([Tatoeba 9757788](https://tatoeba.org/en/sentences/show/9757788), by Alkrasnov)\n- Миний нэрийг Лили гэдэг. — My name is Lili. ([Tatoeba 14103227](https://tatoeba.org/en/sentences/show/14103227), by opalandwoof)\n- Бат бол монгол хүн. — Bat is a Mongolian person. (example from [бол](https://en.wiktionary.org/wiki/%D0%B1%D0%BE%D0%BB) on Wiktionary)\n\n## Big and small\n- Энэ ном том юм. — This book is big. ([Tatoeba 9758090](https://tatoeba.org/en/sentences/show/9758090), by Alkrasnov)\n- Энэ бол шинэ ном. — This is a new book. ([Tatoeba 9784365](https://tatoeba.org/en/sentences/show/9784365), by Alkrasnov)\n\n## The ger\n- Миний гэр бол чиний гэр. — My home is your home. ([Tatoeba 9784221](https://tatoeba.org/en/sentences/show/9784221), by Alkrasnov)\n- Хоол ширээн дээр байна. — The food is on top of the table. ([Tatoeba 9784428](https://tatoeba.org/en/sentences/show/9784428), by Alkrasnov)\n\n## Salty tea\n- Би цай уудаг. — I drink tea. (example from [уух](https://en.wiktionary.org/wiki/%D1%83%D1%83%D1%85) on Wiktionary)\n- Чамд ус байна уу? — Do you have water? ([Tatoeba 9760841](https://tatoeba.org/en/sentences/show/9760841), by Alkrasnov)\n- Би мах идэхгүй. — I do not eat meat. ([Tatoeba 11062141](https://tatoeba.org/en/sentences/show/11062141), by janTuki)\n\n## Food\n- Надад алим байна. — I have an apple. ([Tatoeba 9758121](https://tatoeba.org/en/sentences/show/9758121), by Alkrasnov)\n- Тэр надад алим өгсөн. — He gave me an apple. ([Tatoeba 9758131](https://tatoeba.org/en/sentences/show/9758131), by Alkrasnov)\n- Энэ бол загас биш. — This is not a fish. ([Tatoeba 9784454](https://tatoeba.org/en/sentences/show/9784454), by Alkrasnov)\n\n## From one to six\n- Тиймээ, хоёр. — Yes, two. ([Tatoeba 9757789](https://tatoeba.org/en/sentences/show/9757789), by Alkrasnov)\n- Надад нэг аяга кофе өгөөрэй. — Please give me one cup of coffee. (example from [-аарай](https://en.wiktionary.org/wiki/-%D0%B0%D0%B0%D1%80%D0%B0%D0%B9) on Wiktionary)\n\n## From seven to a hundred\n- Чи арвантай болно. — You will be ten years old. (example from [-тай](https://en.wiktionary.org/wiki/-%D1%82%D0%B0%D0%B9) on Wiktionary)\n- Түүний нас хэд вэ? — How much is his age? ([Tatoeba 9757575](https://tatoeba.org/en/sentences/show/9757575), by Alkrasnov)\n\n## The five animals\n- Энэ нохой бол том. — This dog is big. ([Tatoeba 9760993](https://tatoeba.org/en/sentences/show/9760993), by Alkrasnov)\n- Би нохой харсан. — I saw a dog. ([Tatoeba 9758057](https://tatoeba.org/en/sentences/show/9758057), by Alkrasnov)\n\n## Wild animals\n- Муур ширээн доор байна. — The cat is under the table. ([Tatoeba 9856436](https://tatoeba.org/en/sentences/show/9856436), by Alkrasnov)\n- Загас ч биш, шувуу ч биш. — Neither fish nor bird. ([Tatoeba 9809242](https://tatoeba.org/en/sentences/show/9809242), by Alkrasnov)\n\n## The sky\n- Бороо орж байна. — Rain is falling. ([Tatoeba 8967743](https://tatoeba.org/en/sentences/show/8967743), by SirCourgette)\n- Хэн ч сарыг эзэмшдэггүй. — Nobody owns the moon. ([Tatoeba 9784289](https://tatoeba.org/en/sentences/show/9784289), by Alkrasnov)\n- Ямар хүчтэй салхи вэ! — What a strong wind! ([Tatoeba 9809215](https://tatoeba.org/en/sentences/show/9809215), by Alkrasnov)\n\n## Cold and heat\n- Хүйтэн байна. — It is cold. ([Tatoeba 9784096](https://tatoeba.org/en/sentences/show/9784096), by Alkrasnov)\n- Ямар халуун юм бэ! — How hot it is! ([Tatoeba 9809392](https://tatoeba.org/en/sentences/show/9809392), by Alkrasnov)\n- Би цасанд дуртай. — I like snow. ([Tatoeba 9757796](https://tatoeba.org/en/sentences/show/9757796), by Alkrasnov)\n\n## The land\n- Тэд модны доор суужээ. — They sat down under the tree. ([Tatoeba 9856342](https://tatoeba.org/en/sentences/show/9856342), by Alkrasnov)\n- Загас усанд амьдардаг. — Fish live in the water. ([Tatoeba 9828688](https://tatoeba.org/en/sentences/show/9828688), by Alkrasnov)\n\n## Colours\n- Нар улаан байна. — The sun is red. ([Tatoeba 9812058](https://tatoeba.org/en/sentences/show/9812058), by Alkrasnov)\n- Би ногоон өнгөнд дуртай. — I like the green colour. ([Tatoeba 9757489](https://tatoeba.org/en/sentences/show/9757489), by Alkrasnov)\n- Цагаан талх авъя. — I will have white bread. ([Tatoeba 9814881](https://tatoeba.org/en/sentences/show/9814881), by Alkrasnov)\n\n## Questions\n- Ном хаана байна? — Where is the book? ([Tatoeba 9760945](https://tatoeba.org/en/sentences/show/9760945), by Alkrasnov)\n- Энэ аль хот вэ? — Which city is this? ([Tatoeba 9757771](https://tatoeba.org/en/sentences/show/9757771), by Alkrasnov)\n- Чи энд хэзээ ирсэн бэ? — When did you come here? ([Tatoeba 9757407](https://tatoeba.org/en/sentences/show/9757407), by Alkrasnov)\n- Яагаад би гэж? — So why me? ([Tatoeba 9757572](https://tatoeba.org/en/sentences/show/9757572), by Alkrasnov)\n\n## The body\n- Миний нүд цэнхэр. — My eyes are light blue. ([Tatoeba 9815018](https://tatoeba.org/en/sentences/show/9815018), by Alkrasnov)\n- Би гараа угаасан. — I washed my own hands. (example from [гараа](https://en.wiktionary.org/wiki/%D0%B3%D0%B0%D1%80%D0%B0%D0%B0) on Wiktionary)\n- Түүний хөл урт. — His legs are long. ([Tatoeba 9856466](https://tatoeba.org/en/sentences/show/9856466), by Alkrasnov)\n\n## Inside the body\n- Хаана өвдөж байна вэ? — Where does it hurt? ([Tatoeba 9761025](https://tatoeba.org/en/sentences/show/9761025), by Alkrasnov)\n- Би үсэндээ дургүй. — I do not like my own hair. ([Tatoeba 9760953](https://tatoeba.org/en/sentences/show/9760953), by Alkrasnov)\n\n## Eating and sleeping\n- Чи ирэх үү? — Are you coming? ([Tatoeba 9784321](https://tatoeba.org/en/sentences/show/9784321), by Alkrasnov)\n- Би унтаж чадахгүй байна. — I cannot sleep. ([Tatoeba 9758018](https://tatoeba.org/en/sentences/show/9758018), by Alkrasnov)\n- Чи энд сууж болно. — You may sit here. ([Tatoeba 9812035](https://tatoeba.org/en/sentences/show/9812035), by Alkrasnov)\n- Би одоо явах ёстой. — I have to go now. ([Tatoeba 9784319](https://tatoeba.org/en/sentences/show/9784319), by Alkrasnov)\n\n## Speaking\n- Хэн мэддэг вэ? — Who knows? ([Tatoeba 9757599](https://tatoeba.org/en/sentences/show/9757599), by Alkrasnov)\n- Та англиар ярьдаг уу? — Do you speak English? ([Tatoeba 9812189](https://tatoeba.org/en/sentences/show/9812189), by Alkrasnov)\n- Би энэ охиныг мэднэ. — I know this girl. ([Tatoeba 9812150](https://tatoeba.org/en/sentences/show/9812150), by Alkrasnov)\n\n## Doing\n- Чи юу хийж байгаа юм бэ? — What are you doing? ([Tatoeba 9784208](https://tatoeba.org/en/sentences/show/9784208), by Alkrasnov)\n- Би танд туслах уу? — Shall I help you? ([Tatoeba 9784113](https://tatoeba.org/en/sentences/show/9784113), by Alkrasnov)\n- Би чамд ном өгсөн. — I gave you a book. ([Tatoeba 9758087](https://tatoeba.org/en/sentences/show/9758087), by Alkrasnov)\n\n## Reading and singing\n- Тэр ном уншиж байна уу? — Is he reading a book? ([Tatoeba 9809219](https://tatoeba.org/en/sentences/show/9809219), by Alkrasnov)\n- Би дуулах дуртай. — I like to sing. ([Tatoeba 9784281](https://tatoeba.org/en/sentences/show/9784281), by Alkrasnov)\n- Тэр монгол хэл сурна. — He learns the Mongolian language. (example from [сурах](https://en.wiktionary.org/wiki/%D1%81%D1%83%D1%80%D0%B0%D1%85) on Wiktionary)\n\n## The school\n- Энд харандаа байна. — There is a pencil here. (example from [байна](https://en.wiktionary.org/wiki/%D0%B1%D0%B0%D0%B9%D0%BD%D0%B0) on Wiktionary)\n- Тэр сайн оюутан. — He is a good student. (example from [оюутан](https://en.wiktionary.org/wiki/%D0%BE%D1%8E%D1%83%D1%82%D0%B0%D0%BD) on Wiktionary)\n- Энэ бол маш хэцүү хэл. — This is a very difficult language. ([Tatoeba 9814920](https://tatoeba.org/en/sentences/show/9814920), by Alkrasnov)\n\n## The day\n- Оройн мэнд. — Good evening. ([Tatoeba 8173673](https://tatoeba.org/en/sentences/show/8173673), by kaisbe)\n- Маргааш бол өөр өдөр. — Tomorrow is another day. ([Tatoeba 9757757](https://tatoeba.org/en/sentences/show/9757757), by Alkrasnov)\n- Өнөөдөр бороо орж байна. — Today rain is falling. ([Tatoeba 8954196](https://tatoeba.org/en/sentences/show/8954196), by Balamax)\n\n## The week\n- Өнөөдөр Даваа гариг. — Today is Monday. ([Tatoeba 9812122](https://tatoeba.org/en/sentences/show/9812122), by Alkrasnov)\n\n## Time\n- Таван цагт явна. — I go at five o'clock. (example from [-т](https://en.wiktionary.org/wiki/-%D1%82) on Wiktionary)\n- Өчигдөр би Токиод байсан. — Yesterday I was in Tokyo. ([Tatoeba 9757816](https://tatoeba.org/en/sentences/show/9757816), by Alkrasnov)\n- Дараа жил хүртэл! — Until next year! ([Tatoeba 9757706](https://tatoeba.org/en/sentences/show/9757706), by Alkrasnov)\n\n## Nomadic life\n- Миний нутаг Монгол улс. — My homeland is Mongolia. (example from [нутаг](https://en.wiktionary.org/wiki/%D0%BD%D1%83%D1%82%D0%B0%D0%B3) on Wiktionary)\n- Хавар болж байна. — Spring is arriving. ([Tatoeba 9814901](https://tatoeba.org/en/sentences/show/9814901), by Alkrasnov)\n\n## The Naadam\n- Тэр өндөр бас хүчтэй. — He is tall and also strong. ([Tatoeba 9809247](https://tatoeba.org/en/sentences/show/9809247), by Alkrasnov)\n- Миний баг ялсан. — My team won. (example from [баг](https://en.wiktionary.org/wiki/%D0%B1%D0%B0%D0%B3) on Wiktionary)\n\n## Clothes\n- Энэ бол хуучин малгай. — This is an old hat. ([Tatoeba 9856223](https://tatoeba.org/en/sentences/show/9856223), by Alkrasnov)\n- Энэ цамц хэд вэ? — How much is this shirt? (example from [хэд](https://en.wiktionary.org/wiki/%D1%85%D1%8D%D0%B4) on Wiktionary)\n\n## The city\n- Би хот явах ёстой. — I have to go to the city. ([Tatoeba 9814957](https://tatoeba.org/en/sentences/show/9814957), by Alkrasnov)\n- Зам бол урт. — The road is long. ([Tatoeba 9856140](https://tatoeba.org/en/sentences/show/9856140), by Alkrasnov)\n- Би эмнэлэг явах ёстой. — I have to go to the hospital. ([Tatoeba 9760930](https://tatoeba.org/en/sentences/show/9760930), by Alkrasnov)\n\n## Money\n- Энэ хэтэрхий үнэтэй юм! — This is too expensive! ([Tatoeba 8632629](https://tatoeba.org/en/sentences/show/8632629), by Julien_PDC)\n- Чамд мөнгө байна уу? — Do you have money? ([Tatoeba 9757583](https://tatoeba.org/en/sentences/show/9757583), by Alkrasnov)\n- Би ном худалдаж авсан. — I bought a book. ([Tatoeba 9757672](https://tatoeba.org/en/sentences/show/9757672), by Alkrasnov)\n\n## Travelling\n- Надад машин байна. — I have a car. (example from [машин](https://en.wiktionary.org/wiki/%D0%BC%D0%B0%D1%88%D0%B8%D0%BD) on Wiktionary)\n- Тэр дугуй унаж чадахгүй. — He cannot ride a bicycle. (example from [чадах](https://en.wiktionary.org/wiki/%D1%87%D0%B0%D0%B4%D0%B0%D1%85) on Wiktionary)\n- Тэр аялах дуртай. — He likes to travel. ([Tatoeba 9812062](https://tatoeba.org/en/sentences/show/9812062), by Alkrasnov)\n\n## Right and left\n- Тийшээ хар. — Look that way. ([Tatoeba 9784448](https://tatoeba.org/en/sentences/show/9784448), by Alkrasnov)\n- Чигээрээ яваарай. — Please go straight on. ([Tatoeba 9784440](https://tatoeba.org/en/sentences/show/9784440), by Alkrasnov)\n\n## What they are like\n- Чи хөөрхөн. — You are pretty. ([Tatoeba 9757456](https://tatoeba.org/en/sentences/show/9757456), by Alkrasnov)\n- Хөгшин эр суув. — The elderly man sat. ([Tatoeba 9815012](https://tatoeba.org/en/sentences/show/9815012), by Alkrasnov)\n- Сайхан хооллоорой! — Enjoy your meal! (example from [сайхан](https://en.wiktionary.org/wiki/%D1%81%D0%B0%D0%B9%D1%85%D0%B0%D0%BD) on Wiktionary)\n\n## Feelings\n- Би маш их өлсөж байна. — I am very, very hungry. ([Tatoeba 9784092](https://tatoeba.org/en/sentences/show/9784092), by Alkrasnov)\n- Бүү ай. — Do not be afraid. ([Tatoeba 9828686](https://tatoeba.org/en/sentences/show/9828686), by Alkrasnov)\n- Би чамд маш их хайртай. — I love you very much. ([Tatoeba 9784312](https://tatoeba.org/en/sentences/show/9784312), by Alkrasnov)\n- Хайр гэж юу вэ? — What is love? ([Tatoeba 9812059](https://tatoeba.org/en/sentences/show/9812059), by Alkrasnov)\n\n## Please\n- Энд хүлээнэ үү. — Please wait here. (example from [үү](https://en.wiktionary.org/wiki/%D2%AF%D2%AF) on Wiktionary)\n- Бүх зүйл сайхан болно. — All things will be fine. ([Tatoeba 9758098](https://tatoeba.org/en/sentences/show/9758098), by Alkrasnov)\n- Намайг үнэхээр уучлаарай! — I am really sorry! ([Tatoeba 9758033](https://tatoeba.org/en/sentences/show/9758033), by Alkrasnov)\n\n## Music\n- Би хөгжим сонсдог. — I listen to music. ([Tatoeba 9828699](https://tatoeba.org/en/sentences/show/9828699), by Alkrasnov)\n- Энэ бол миний дуу. — This is my song. ([Tatoeba 9856076](https://tatoeba.org/en/sentences/show/9856076), by Alkrasnov)\n- Бид энэ дууг мэднэ. — We know this song. ([Tatoeba 9809303](https://tatoeba.org/en/sentences/show/9809303), by Alkrasnov)\n\n## Trades\n- Ажил бол ажил. — Work is work. ([Tatoeba 9784310](https://tatoeba.org/en/sentences/show/9784310), by Alkrasnov)\n- Тэр эмч үү? — Is he a doctor? ([Tatoeba 9757828](https://tatoeba.org/en/sentences/show/9757828), by Alkrasnov)\n- Түүний ажил эндээс хол биш. — His work is not far from here. (example from [ажил](https://en.wiktionary.org/wiki/%D0%B0%D0%B6%D0%B8%D0%BB) on Wiktionary)\n\n## The country\n- Би Монголоос ирсэн. — I come from Mongolia. ([Tatoeba 13151213](https://tatoeba.org/en/sentences/show/13151213), by atitarev)\n- Чи хаана төрсөн бэ? — Where were you born? ([Tatoeba 9809292](https://tatoeba.org/en/sentences/show/9809292), by Alkrasnov)\n- Чи Монголд очиж үзсэн үү? — Have you ever been to Mongolia? (example from [очих](https://en.wiktionary.org/wiki/%D0%BE%D1%87%D0%B8%D1%85) on Wiktionary)\n\n## History\n- Би чамд нэг түүх яръя. — Let me tell you one story. ([Tatoeba 9856252](https://tatoeba.org/en/sentences/show/9856252), by Alkrasnov)\n- Хэн дайнд дуртай гэж? — But who likes war? ([Tatoeba 9856154](https://tatoeba.org/en/sentences/show/9856154), by Alkrasnov)\n\n## Fire and grass\n- Би ойд замаа алдчихлаа. — I have lost my own way in the forest. ([Tatoeba 9856290](https://tatoeba.org/en/sentences/show/9856290), by Alkrasnov)\n\n## News\n- Сонин сайхан юу байна вэ? — What good news is there? (example from [сайхан](https://en.wiktionary.org/wiki/%D1%81%D0%B0%D0%B9%D1%85%D0%B0%D0%BD) on Wiktionary)\n- Тэр сонин уншиж байна. — He is reading the newspaper. ([Tatoeba 9812133](https://tatoeba.org/en/sentences/show/9812133), by Alkrasnov)\n\n## Truth and lies\n- Чиний зөв. — You are right. ([Tatoeba 9784277](https://tatoeba.org/en/sentences/show/9784277), by Alkrasnov)\n- Миний буруу. — It is my fault. ([Tatoeba 9784387](https://tatoeba.org/en/sentences/show/9784387), by Alkrasnov)\n- Ганц л үнэн байдаг. — There is only one truth. ([Tatoeba 9758081](https://tatoeba.org/en/sentences/show/9758081), by Alkrasnov)\n\n## Sayings\n- Хүсэл байвал арга бий. — If there is a wish, there is a way. ([Tatoeba 9826533](https://tatoeba.org/en/sentences/show/9826533), by Alkrasnov)\n- Хүн бүр алдаа гаргадаг. — Every person makes mistakes. ([Tatoeba 9784194](https://tatoeba.org/en/sentences/show/9784194), by Alkrasnov)\n\n## The letters\n- Энэ ямар утгатай вэ? — What meaning does this have? ([Tatoeba 9784247](https://tatoeba.org/en/sentences/show/9784247), by Alkrasnov)\n\n## See you\n- Дараа уулзая. — Let's meet later. ([Tatoeba 9856116](https://tatoeba.org/en/sentences/show/9856116), by Alkrasnov)\n- Гэртээ харьцгаая. — Let's return home. ([Tatoeba 9812102](https://tatoeba.org/en/sentences/show/9812102), by Alkrasnov)\n- Биднийг битгий мартаарай! — Please do not forget us! ([Tatoeba 9784162](https://tatoeba.org/en/sentences/show/9784162), by Alkrasnov)\n"}

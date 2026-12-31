@@ -7,10 +7,10 @@
 "w":[
 ["hāl","ᚻᚪᛚ","sano/salud","j aa l","","jaal"],
 ["þanc","ᚦᚪᚾᚳ","gracias/agradecimiento","z a n k","","zank"],
-["ġēa","ᛄᛠ","sí","y éa","","yéa"],
+["ġēa","ᛄᛠ","sí","y éa ·","","yéa"],
 ["nese","ᚾᛖᛋᛖ","no (respuesta)/no","n e s e","","nése"],
 ["þū","ᚦᚢ","tú","z uu","","zuu"],
-["lēof","ᛚᛖᚩᚠ","querido señor/querido","l é o f","","léof"]],
+["lēof","ᛚᛖᚩᚠ","querido señor/querido","l éo · f","","léof"]],
 "f":[
 ["wæs","ᚹᚫᛋ","sé (saludo)/era/estuve","","","wes"],
 ["Hrōþgār","ᚻᚱᚩᚦᚷᚪᚱ","Hrothgar","","","jróozgaar"]],
@@ -23,7 +23,7 @@
 "w":[
 ["iċ","ᛁᚳ","yo","i ch","","ich"],
 ["hē","ᚻᛖ","él","j ee","","jee"],
-["hēo","ᚻᛖᚩ","ella","j é o","","jéo"],
+["hēo","ᚻᛖᚩ","ella","j éo ·","","jéo"],
 ["hit","ᚻᛁᛏ","ello/eso","j i t","","jit"],
 ["wē","ᚹᛖ","nosotros","w ee","","wee"],
 ["ġē","ᚷᛖ","vosotros","y ee","","yee"]],
@@ -44,7 +44,7 @@
 ["fæder","ᚠᚫᛞᛖᚱ","padre","f e d e r","","féder"],
 ["mōdor","ᛗᚩᛞᚩᚱ","madre","m oo d o r","","móodor"],
 ["brōþor","ᛒᚱᚩᚦᚩᚱ","hermano","b r oo d o r","","bróodor"],
-["sweostor","ᛋᚹᛖᚩᛋᛏᚩᚱ","hermana","s w é o s t o r","","swéostor"],
+["sweostor","ᛋᚹᛖᚩᛋᛏᚩᚱ","hermana","s w éo · s t o r","","swéostor"],
 ["sunu","ᛋᚢᚾᚢ","hijo","s u n u","","súnu"],
 ["dohtor","ᛞᚩᚻᛏᚩᚱ","hija","d o j t o r","","dójtor"]],
 "f":[
@@ -57,12 +57,12 @@
 
 {"n":"La gente",
 "w":[
-["mann","ᛗᚪᚾᚾ","hombre/persona","m a n n","","man"],
+["mann","ᛗᚪᚾᚾ","hombre/persona","m a n ·","","man"],
 ["wīf","ᚹᛁᚠ","mujer/esposa","w ii f","","wiif"],
 ["ċild","ᚳᛁᛚᛞ","niño","ch i l d","","child"],
 ["cnapa","ᚳᚾᚪᛈᚪ","chico/criado","k n a p a","","knápa"],
-["frēond","ᚠᚱᛖᚩᚾᛞ","amigo","f r é o n d","","fréond"],
-["fēond","ᚠᛖᚩᚾᛞ","enemigo","f é o n d","","féond"]],
+["frēond","ᚠᚱᛖᚩᚾᛞ","amigo","f r éo · n d","","fréond"],
+["fēond","ᚠᛖᚩᚾᛞ","enemigo","f éo · n d","","féond"]],
 "f":[
 ["lufiaþ","ᛚᚢᚠᛁᚪᚦ","amad","","","lúviaz"],
 ["ēowre","ᛖᚩᚹᚱᛖ","vuestros/vuestras","","","éowre"],
@@ -76,8 +76,8 @@
 ["hūs","ᚻᚢᛋ","casa","j uu s","","juus"],
 ["hām","ᚻᚪᛗ","hogar","j aa m","","jaam"],
 ["duru","ᛞᚢᚱᚢ","puerta","d u r u","","dúru"],
-["ēagþȳrel","ᛠᚷᚦᚣᚱᛖᛚ","ventana","éa g z üü r e l","","éagzüürel"],
-["bedd","ᛒᛖᛞᛞ","cama","b e d d","","bed"],
+["ēagþȳrel","ᛠᚷᚦᚣᚱᛖᛚ","ventana","éa · g z üü r e l","","éagzüürel"],
+["bedd","ᛒᛖᛞᛞ","cama","b e d ·","","bed"],
 ["hrōf","ᚻᚱᚩᚠ","techo","j r oo f","","jroof"]],
 "f":[
 ["þæt","ᚦᚫᛏ","el (neutro)/la/eso/que","","","zet"],
@@ -94,7 +94,7 @@
 ["hlāf","ᚻᛚᚪᚠ","pan","j l aa f","","jlaaf"],
 ["wæter","ᚹᚫᛏᛖᚱ","agua","w e t e r","","wéter"],
 ["mete","ᛗᛖᛏᛖ","comida","m e t e","","méte"],
-["ealu","ᛠᛚᚢ","cerveza","éa l u","","éalu"],
+["ealu","ᛠᛚᚢ","cerveza","éa · l u","","éalu"],
 ["wīn","ᚹᛁᚾ","vino","w ii n","","wiin"],
 ["ċȳse","ᚳᚣᛋᛖ","queso","ch üü s e","","chǘüse"]],
 "f":[
@@ -114,10 +114,10 @@
 "w":[
 ["butere","ᛒᚢᛏᛖᚱᛖ","mantequilla","b u t e r e","","bútere"],
 ["ǣġ","ᚫᚷ","huevo","ee y","","eey"],
-["fisċ","ᚠᛁᛋᚳ","pescado","f i s h","","fish"],
-["sealt","ᛋᛠᛚᛏ","sal","s éa l t","","séalt"],
+["fisċ","ᚠᛁᛋᚳ","pescado","f i sh ·","","fish"],
+["sealt","ᛋᛠᛚᛏ","sal","s éa · l t","","séalt"],
 ["wyrt","ᚹᚣᚱᛏ","hierba/verdura","w ü r t","","würt"],
-["bēan","ᛒᛠᚾ","judía","b éa n","","béan"]],
+["bēan","ᛒᛠᚾ","judía","b éa · n","","béan"]],
 "f":[
 ["māre","ᛗᚪᚱᛖ","más","","","máare"],
 ["ytst","ᚣᛏᛋᛏ","comes","","","ütst"],
@@ -133,10 +133,10 @@
 
 {"n":"El reino",
 "w":[
-["cyning","ᚳᚣᚾᛁᛝ","rey","k ü n i ng","","kǘning"],
+["cyning","ᚳᚣᚾᛁᛝ","rey","k ü n i ng ·","","kǘning"],
 ["cwēn","ᚳᚹᛖᚾ","reina","k w ee n","","kween"],
 ["hlāford","ᚻᛚᚪᚠᚩᚱᛞ","señor (amo)/señor","j l aa v o r d","","jláavord"],
-["eorl","ᛖᚩᚱᛚ","conde/guerrero","é o r l","","éorl"],
+["eorl","ᛖᚩᚱᛚ","conde/guerrero","éo · r l","","éorl"],
 ["þeġn","ᚦᛖᚷᚾ","vasallo","z e y n","","zeyn"],
 ["land","ᛚᚪᚾᛞ","tierra/país","l a n d","","land"]],
 "f":[
@@ -152,10 +152,10 @@
 "w":[
 ["ān","ᚪᚾ","uno/un","aa n","","aan"],
 ["twēġen","ᛏᚹᛖᚷᛖᚾ","dos","t w ee y e n","","twéeyen"],
-["þrīe","ᚦᚱᛁᛖ","tres","z r í e","","zríe"],
-["fēower","ᚠᛖᚩᚹᛖᚱ","cuatro","f é o w e r","","féower"],
+["þrīe","ᚦᚱᛁᛖ","tres","z r íe ·","","zríe"],
+["fēower","ᚠᛖᚩᚹᛖᚱ","cuatro","f éo · w e r","","féower"],
 ["fīf","ᚠᛁᚠ","cinco","f ii f","","fiif"],
-["siex","ᛋᛁᛖᛉ","seis","s í e ks","","síeks"]],
+["siex","ᛋᛁᛖᛉ","seis","s íe · ks","","síeks"]],
 "f":[
 ["þā","ᚦᚪ","entonces/los/cuando","","","zaa"],
 ["cōmon","ᚳᚩᛗᚩᚾ","vinieron","","","kóomon"],
@@ -167,11 +167,11 @@
 
 {"n":"Del siete al doce",
 "w":[
-["seofon","ᛋᛖᚩᚠᚩᚾ","siete","s é o v o n","","séovon"],
-["eahta","ᛠᚻᛏᚪ","ocho","éa j t a","","éajta"],
+["seofon","ᛋᛖᚩᚠᚩᚾ","siete","s éo · v o n","","séovon"],
+["eahta","ᛠᚻᛏᚪ","ocho","éa · j t a","","éajta"],
 ["nigon","ᚾᛁᚷᚩᚾ","nueve","n i g o n","","nígon"],
-["tīen","ᛏᛁᛖᚾ","diez","t í e n","","tíen"],
-["endleofan","ᛖᚾᛞᛚᛖᚩᚠᚪᚾ","once","e n d l é o v a n","","éndleovan"],
+["tīen","ᛏᛁᛖᚾ","diez","t íe · n","","tíen"],
+["endleofan","ᛖᚾᛞᛚᛖᚩᚠᚪᚾ","once","e n d l éo · v a n","","éndleovan"],
 ["twelf","ᛏᚹᛖᛚᚠ","doce","t w e l f","","twelf"]],
 "f":[
 ["hū","ᚻᚢ","cómo/cuán","","","juu"],
@@ -186,10 +186,10 @@
 {"n":"Animales de la granja",
 "w":[
 ["hund","ᚻᚢᚾᛞ","perro/cien","j u n d","","jund"],
-["catt","ᚳᚪᛏᛏ","gato","k a t t","","kat"],
+["catt","ᚳᚪᛏᛏ","gato","k a t ·","","kat"],
 ["hors","ᚻᚩᚱᛋ","caballo","j o r s","","jors"],
 ["cū","ᚳᚢ","vaca","k uu","","kuu"],
-["sċēap","ᛋᚳᛠᛈ","oveja","s h éa p","","shéap"],
+["sċēap","ᛋᚳᛠᛈ","oveja","sh · éa · p","","shéap"],
 ["oxa","ᚩᛉᚪ","buey","o ks a","","óksa"]],
 "f":[
 ["drīfe","ᛞᚱᛁᚠᛖ","llevo","","","dríive"],
@@ -206,7 +206,7 @@
 ["twentiġ","ᛏᚹᛖᚾᛏᛁᚷ","veinte","t w e n t i ·","","twénti"],
 ["þrītiġ","ᚦᚱᛁᛏᛁᚷ","treinta","z r ii t i ·","","zríiti"],
 ["fīftiġ","ᚠᛁᚠᛏᛁᚷ","cincuenta","f ii f t i ·","","fíifti"],
-["siextiġ","ᛋᛁᛖᛉᛏᛁᚷ","sesenta","s í e ks t i ·","","síeksti"],
+["siextiġ","ᛋᛁᛖᛉᛏᛁᚷ","sesenta","s íe · ks t i ·","","síeksti"],
 ["þūsend","ᚦᚢᛋᛖᚾᛞ","mil","z uu s e n d","","zúusend"],
 ["winter","ᚹᛁᚾᛏᛖᚱ","invierno/año","w i n t e r","","wínter"]],
 "f":[
@@ -222,8 +222,8 @@
 "w":[
 ["gōd","ᚷᚩᛞ","bueno/bien","g oo d","","good"],
 ["yfel","ᚣᚠᛖᛚ","malo/mal","ü v e l","","ǘvel"],
-["eald","ᛠᛚᛞ","viejo","éa l d","","éald"],
-["ġeong","ᛄᛖᚩᛝ","joven","y é o ng","","yéong"],
+["eald","ᛠᛚᛞ","viejo","éa · l d","","éald"],
+["ġeong","ᛄᛖᚩᛝ","joven","y éo · ng ·","","yéong"],
 ["nīwe","ᚾᛁᚹᛖ","nuevo","n ii w e","","níiwe"],
 ["wīs","ᚹᛁᛋ","sabio","w ii s","","wiis"]],
 "f":[
@@ -240,10 +240,10 @@
 "w":[
 ["miċel","ᛗᛁᚳᛖᛚ","grande/mucho","m i ch e l","","míchel"],
 ["lȳtel","ᛚᚣᛏᛖᛚ","pequeño","l üü t e l","","lǘütel"],
-["lang","ᛚᚪᛝ","largo","l a ng","","lang"],
-["sċort","ᛋᚳᚩᚱᛏ","corto","s h o r t","","short"],
+["lang","ᛚᚪᛝ","largo","l a ng ·","","lang"],
+["sċort","ᛋᚳᚩᚱᛏ","corto","sh · o r t","","short"],
 ["brād","ᛒᚱᚪᛞ","ancho","b r aa d","","braad"],
-["nearu","ᚾᛠᚱᚢ","estrecho","n éa r u","","néaru"]],
+["nearu","ᚾᛠᚱᚢ","estrecho","n éa · r u","","néaru"]],
 "f":[
 ["Breten","ᛒᚱᛖᛏᛖᚾ","Bretaña","","","bréten"],
 ["īeġland","ᛁᛖᚷᛚᚪᚾᛞ","isla","","","íeyland"],
@@ -257,7 +257,7 @@
 "w":[
 ["wulf","ᚹᚢᛚᚠ","lobo","w u l f","","wulf"],
 ["bera","ᛒᛖᚱᚪ","oso","b e r a","","béra"],
-["heorot","ᚻᛖᚩᚱᚩᛏ","ciervo","j é o r o t","","jéorot"],
+["heorot","ᚻᛖᚩᚱᚩᛏ","ciervo","j éo · r o t","","jéorot"],
 ["bār","ᛒᚪᚱ","jabalí","b aa r","","baar"],
 ["hara","ᚻᚪᚱᚪ","liebre","j a r a","","jára"],
 ["fox","ᚠᚩᛉ","zorro","f o ks","","foks"]],
@@ -273,7 +273,7 @@
 {"n":"Pájaros",
 "w":[
 ["fugol","ᚠᚢᚷᚩᛚ","pájaro","f u g o l","","fúgol"],
-["earn","ᛠᚱᚾ","águila","éa r n","","éarn"],
+["earn","ᛠᚱᚾ","águila","éa · r n","","éarn"],
 ["hafoc","ᚻᚪᚠᚩᚳ","halcón","j a v o k","","jávok"],
 ["hræfn","ᚻᚱᚫᚠᚾ","cuervo","j r e v n","","jrevn"],
 ["swan","ᛋᚹᚪᚾ","cisne","s w a n","","swan"],
@@ -294,9 +294,9 @@
 {"n":"El bosque",
 "w":[
 ["wudu","ᚹᚢᛞᚢ","bosque/madera","w u d u","","wúdu"],
-["trēow","ᛏᚱᛖᚩᚹ","árbol","t r é o w","","tréow"],
+["trēow","ᛏᚱᛖᚩᚹ","árbol","t r éo · w","","tréow"],
 ["stān","ᛋᛏᚪᚾ","piedra","s t aa n","","staan"],
-["ēa","ᛠ","río","éa","","éa"],
+["ēa","ᛠ","río","éa ·","","éa"],
 ["feld","ᚠᛖᛚᛞ","campo","f e l d","","feld"],
 ["dūn","ᛞᚢᚾ","colina","d uu n","","duun"]],
 "f":[
@@ -310,10 +310,10 @@
 
 {"n":"El cielo",
 "w":[
-["sunne","ᛋᚢᚾᚾᛖ","sol","s u n n e","","súne"],
+["sunne","ᛋᚢᚾᚾᛖ","sol","s u n · e","","súne"],
 ["mōna","ᛗᚩᚾᚪ","luna","m oo n a","","móona"],
-["steorra","ᛋᛏᛖᚩᚱᚱᚪ","estrella","s t é o r r a","","stéora"],
-["heofon","ᚻᛖᚩᚠᚩᚾ","cielo","j é o v o n","","jéovon"],
+["steorra","ᛋᛏᛖᚩᚱᚱᚪ","estrella","s t éo · r · a","","stéora"],
+["heofon","ᚻᛖᚩᚠᚩᚾ","cielo","j éo · v o n","","jéovon"],
 ["wind","ᚹᛁᚾᛞ","viento","w i n d","","wind"],
 ["reġn","ᚱᛖᚷᚾ","lluvia","r e y n","","reyn"]],
 "f":[
@@ -333,7 +333,7 @@
 ["fȳr","ᚠᚣᚱ","fuego","f üü r","","füür"],
 ["īs","ᛁᛋ","hielo","ii s","","iis"],
 ["snāw","ᛋᚾᚪᚹ","nieve","s n aa w","","snaaw"],
-["ċeald","ᚳᛠᛚᛞ","frío","ch éa l d","","chéald"],
+["ċeald","ᚳᛠᛚᛞ","frío","ch éa · l d","","chéald"],
 ["hāt","ᚻᚪᛏ","caliente","j aa t","","jaat"],
 ["sumor","ᛋᚢᛗᚩᚱ","verano","s u m o r","","súmor"]],
 "f":[
@@ -383,12 +383,12 @@
 
 {"n":"La cabeza",
 "w":[
-["hēafod","ᚻᛠᚠᚩᛞ","cabeza","j éa v o d","","jéavod"],
-["ēage","ᛠᚷᛖ","ojo","éa g e","","éague"],
-["ēare","ᛠᚱᛖ","oreja","éa r e","","éare"],
+["hēafod","ᚻᛠᚠᚩᛞ","cabeza","j éa · v o d","","jéavod"],
+["ēage","ᛠᚷᛖ","ojo","éa · g e","","éague"],
+["ēare","ᛠᚱᛖ","oreja","éa · r e","","éare"],
 ["mūþ","ᛗᚢᚦ","boca","m uu z","","muuz"],
 ["tōþ","ᛏᚩᚦ","diente","t oo z","","tooz"],
-["feax","ᚠᛠᛉ","pelo","f éa ks","","féaks"]],
+["feax","ᚠᛠᛉ","pelo","f éa · ks","","féaks"]],
 "f":[
 ["ēadigu","ᛠᛞᛁᚷᚢ","dichosos (neutro)/dichosos","","","éadigu"],
 ["sind","ᛋᛁᚾᛞ","son/sois","","","sind"],
@@ -403,10 +403,10 @@
 
 {"n":"El cuerpo",
 "w":[
-["heorte","ᚻᛖᚩᚱᛏᛖ","corazón","j é o r t e","","jéorte"],
+["heorte","ᚻᛖᚩᚱᛏᛖ","corazón","j éo · r t e","","jéorte"],
 ["hand","ᚻᚪᚾᛞ","mano","j a n d","","jand"],
 ["fōt","ᚠᚩᛏ","pie","f oo t","","foot"],
-["finger","ᚠᛁᛝᛖᚱ","dedo","f i ng e r","","fínguer"],
+["finger","ᚠᛁᛝᛖᚱ","dedo","f i ng · e r","","fínguer"],
 ["blōd","ᛒᛚᚩᛞ","sangre","b l oo d","","blood"],
 ["bān","ᛒᚪᚾ","hueso","b aa n","","baan"]],
 "f":[
@@ -421,7 +421,7 @@
 "w":[
 ["hwā","ᚻᚹᚪ","quién","j w aa","","jwaa"],
 ["hwǣr","ᚻᚹᚫᚱ","dónde","j w ee r","","jweer"],
-["hwonne","ᚻᚹᚩᚾᚾᛖ","cuándo","j w o n n e","","jwóne"],
+["hwonne","ᚻᚹᚩᚾᚾᛖ","cuándo","j w o n · e","","jwóne"],
 ["forhwȳ","ᚠᚩᚱᚻᚹᚣ","por qué","f o r j w üü","","forjwǘü"],
 ["hwelċ","ᚻᚹᛖᛚᚳ","cuál/qué","j w e l ch","","jwelch"],
 ["hwanon","ᚻᚹᚪᚾᚩᚾ","de dónde","j w a n o n","","jwánon"]],
@@ -440,11 +440,11 @@
 
 {"n":"Los colores",
 "w":[
-["rēad","ᚱᛠᛞ","rojo","r éa d","","réad"],
+["rēad","ᚱᛠᛞ","rojo","r éa · d","","réad"],
 ["hwīt","ᚻᚹᛁᛏ","blanco","j w ii t","","jwiit"],
 ["blæc","ᛒᛚᚫᚳ","negro","b l e k","","blek"],
 ["grēne","ᚷᚱᛖᚾᛖ","verde/verdes","g r ee n e","","gréene"],
-["ġeolu","ᛄᛖᚩᛚᚢ","amarillo","y é o l u","","yéolu"],
+["ġeolu","ᛄᛖᚩᛚᚢ","amarillo","y éo · l u","","yéolu"],
 ["hǣwen","ᚻᚫᚹᛖᚾ","azul","j ee w e n","","jéewen"]],
 "f":[
 ["etaþ","ᛖᛏᚪᚦ","coméis/comen","","","étaz"],
@@ -456,10 +456,10 @@
 
 {"n":"El labrador",
 "w":[
-["yrþling","ᚣᚱᚦᛚᛁᛝ","labrador","ü r d l i ng","","ǘrdling"],
+["yrþling","ᚣᚱᚦᛚᛁᛝ","labrador","ü r d l i ng ·","","ǘrdling"],
 ["æcer","ᚫᚳᛖᚱ","campo de labor","e k e r","","éker"],
 ["sulh","ᛋᚢᛚᚻ","arado","s u l j","","sulj"],
-["weorc","ᚹᛖᚩᚱᚳ","trabajo/obra","w é o r k","","wéork"],
+["weorc","ᚹᛖᚩᚱᚳ","trabajo/obra","w éo · r k","","wéork"],
 ["hwǣte","ᚻᚹᚫᛏᛖ","trigo","j w ee t e","","jwéete"],
 ["bern","ᛒᛖᚱᚾ","granero","b e r n","","bern"]],
 "f":[
@@ -477,10 +477,10 @@
 
 {"n":"El invierno del labrador",
 "w":[
-["ġedeorf","ᚷᛖᛞᛖᚩᚱᚠ","fatiga/esfuerzo","y e d é o r f","","yedéorf"],
-["frēoh","ᚠᚱᛖᚩᚻ","libre","f r é o j","","fréoj"],
-["þēow","ᚦᛖᚩᚹ","siervo","z é o w","","zéow"],
-["hungor","ᚻᚢᛝᚩᚱ","hambre","j u ng o r","","júngor"],
+["ġedeorf","ᚷᛖᛞᛖᚩᚱᚠ","fatiga/esfuerzo","y e d éo · r f","","yedéorf"],
+["frēoh","ᚠᚱᛖᚩᚻ","libre","f r éo · j","","fréoj"],
+["þēow","ᚦᛖᚩᚹ","siervo","z éo · w","","zéow"],
+["hungor","ᚻᚢᛝᚩᚱ","hambre","j u ng · o r","","júngor"],
 ["sorg","ᛋᚩᚱᚷ","pena","s o r g","","sorg"],
 ["slǣp","ᛋᛚᚫᛈ","sueño","s l ee p","","sleep"]],
 "f":[
@@ -498,11 +498,11 @@
 {"n":"El pescador",
 "w":[
 ["sǣ","ᛋᚫ","mar","s ee","","see"],
-["sċip","ᛋᚳᛁᛈ","barco","s h i p","","ship"],
-["nett","ᚾᛖᛏᛏ","red","n e t t","","net"],
+["sċip","ᛋᚳᛁᛈ","barco","sh · i p","","ship"],
+["nett","ᚾᛖᛏᛏ","red","n e t ·","","net"],
 ["hwæl","ᚻᚹᚫᛚ","ballena","j w e l","","jwel"],
 ["ǣl","ᚫᛚ","anguila","ee l","","eel"],
-["leax","ᛚᛠᛉ","salmón","l éa ks","","léaks"]],
+["leax","ᛚᛠᛉ","salmón","l éa · ks","","léaks"]],
 "f":[
 ["fiscast","ᚠᛁᛋᚳᚪᛋᛏ","pescas","","","fískast"],
 ["hwīlum","ᚻᚹᛁᛚᚢᛗ","a veces","","","jwíilum"],
@@ -524,10 +524,10 @@
 "w":[
 ["smiþ","ᛋᛗᛁᚦ","herrero","s m i z","","smiz"],
 ["bæcere","ᛒᚫᚳᛖᚱᛖ","panadero","b e k e r e","","békere"],
-["hierde","ᚻᛁᛖᚱᛞᛖ","pastor","j í e r d e","","jíerde"],
-["mangere","ᛗᚪᛝᛖᚱᛖ","mercader","m a ng e r e","","mánguere"],
-["sċōwyrhta","ᛋᚳᚩᚹᚣᚱᚻᛏᚪ","zapatero","s h oo w ü r j t a","","shóowürjta"],
-["trēowwyrhta","ᛏᚱᛖᚩᚹᚹᚣᚱᚻᛏᚪ","carpintero","t r é o w w ü r j t a","","tréowwürjta"]],
+["hierde","ᚻᛁᛖᚱᛞᛖ","pastor","j íe · r d e","","jíerde"],
+["mangere","ᛗᚪᛝᛖᚱᛖ","mercader","m a ng · e r e","","mánguere"],
+["sċōwyrhta","ᛋᚳᚩᚹᚣᚱᚻᛏᚪ","zapatero","sh · oo w ü r j t a","","shóowürjta"],
+["trēowwyrhta","ᛏᚱᛖᚩᚹᚹᚣᚱᚻᛏᚪ","carpintero","t r éo · w w ü r j t a","","tréowwürjta"]],
 "f":[
 ["ǣniġ","ᚫᚾᛁᚷ","alguna/alguno","","","éeni"],
 ["þing","ᚦᛁᛝ","cosa/cosas","","","zing"],
@@ -541,9 +541,9 @@
 {"n":"El mercader",
 "w":[
 ["gold","ᚷᚩᛚᛞ","oro","g o l d","","gold"],
-["seolfor","ᛋᛖᚩᛚᚠᚩᚱ","plata","s é o l v o r","","séolvor"],
-["ġimm","ᚷᛁᛗᛗ","joya","y i m m","","yim"],
-["seolc","ᛋᛖᚩᛚᚳ","seda","s é o l k","","séolk"],
+["seolfor","ᛋᛖᚩᛚᚠᚩᚱ","plata","s éo · l v o r","","séolvor"],
+["ġimm","ᚷᛁᛗᛗ","joya","y i m ·","","yim"],
+["seolc","ᛋᛖᚩᛚᚳ","seda","s éo · l k","","séolk"],
 ["glæs","ᚷᛚᚫᛋ","vidrio","g l e s","","gles"],
 ["tin","ᛏᛁᚾ","estaño","t i n","","tin"]],
 "f":[
@@ -584,12 +584,12 @@
 
 {"n":"Ver y oír",
 "w":[
-["sēon","ᛋᛖᚩᚾ","ver","s é o n","","séon"],
-["hīeran","ᚻᛁᛖᚱᚪᚾ","oír","j í e r a n","","jíeran"],
+["sēon","ᛋᛖᚩᚾ","ver","s éo · n","","séon"],
+["hīeran","ᚻᛁᛖᚱᚪᚾ","oír","j íe · r a n","","jíeran"],
 ["sprecan","ᛋᛈᚱᛖᚳᚪᚾ","hablar","s p r e k a n","","sprékan"],
-["seċġan","ᛋᛖᚳᚷᚪᚾ","decir","s e d y a n","","sédyan"],
+["seċġan","ᛋᛖᚳᚷᚪᚾ","decir","s e dy · a n","","sédyan"],
 ["āscian","ᚪᛋᚳᛁᚪᚾ","preguntar","aa s k i a n","","áaskian"],
-["singan","ᛋᛁᛝᚪᚾ","cantar","s i ng a n","","síngan"]],
+["singan","ᛋᛁᛝᚪᚾ","cantar","s i ng · a n","","síngan"]],
 "f":[
 ["sē","ᛋᛖ","quien/aquel","","","see"],
 ["ēaran","ᛠᚱᚪᚾ","oídos","","","éaran"],
@@ -603,12 +603,12 @@
 
 {"n":"Dar y tomar",
 "w":[
-["sellan","ᛋᛖᛚᛚᚪᚾ","dar","s e l l a n","","sélan"],
+["sellan","ᛋᛖᛚᛚᚪᚾ","dar","s e l · a n","","sélan"],
 ["niman","ᚾᛁᛗᚪᚾ","tomar","n i m a n","","níman"],
-["byċġan","ᛒᚣᚳᚷᚪᚾ","comprar","b ü d y a n","","bǘdyan"],
+["byċġan","ᛒᚣᚳᚷᚪᚾ","comprar","b ü dy · a n","","bǘdyan"],
 ["sēċan","ᛋᛖᚳᚪᚾ","buscar","s ee ch a n","","séechan"],
 ["findan","ᚠᛁᚾᛞᚪᚾ","encontrar","f i n d a n","","fíndan"],
-["healdan","ᚻᛠᛚᛞᚪᚾ","guardar/sostener","j éa l d a n","","jéaldan"]],
+["healdan","ᚻᛠᛚᛞᚪᚾ","guardar/sostener","j éa · l d a n","","jéaldan"]],
 "f":[
 ["syle","ᛋᚣᛚᛖ","da (dar)/dame","","","sǘle"],
 ["mē","ᛗᛖ","me/a mí","","","mee"],
@@ -623,12 +623,12 @@
 
 {"n":"Aprender",
 "w":[
-["leornian","ᛚᛖᚩᚱᚾᛁᚪᚾ","aprender","l é o r n i a n","","léornian"],
+["leornian","ᛚᛖᚩᚱᚾᛁᚪᚾ","aprender","l éo · r n i a n","","léornian"],
 ["þenċan","ᚦᛖᚾᚳᚪᚾ","pensar","z e n ch a n","","zénchan"],
 ["witan","ᚹᛁᛏᚪᚾ","saber","w i t a n","","wítan"],
 ["lufian","ᛚᚢᚠᛁᚪᚾ","amar","l u v i a n","","lúvian"],
 ["wyrċan","ᚹᚣᚱᚳᚪᚾ","hacer/fabricar","w ü r ch a n","","wǘrchan"],
-["willan","ᚹᛁᛚᛚᚪᚾ","querer","w i l l a n","","wílan"]],
+["willan","ᚹᛁᛚᛚᚪᚾ","querer","w i l · a n","","wílan"]],
 "f":[
 ["ġeornlīċe","ᛄᛖᚩᚱᚾᛚᛁᚳᛖ","con ganas","","","yéornliiche"],
 ["leorniġe","ᛚᛖᚩᚱᚾᛁᚷᛖ","aprendéis","","","léorniye"],
@@ -644,11 +644,11 @@
 {"n":"La escuela",
 "w":[
 ["bōc","ᛒᚩᚳ","libro","b oo k","","book"],
-["lārēow","ᛚᚪᚱᛖᚩᚹ","maestro","l aa r é o w","","láareow"],
+["lārēow","ᛚᚪᚱᛖᚩᚹ","maestro","l aa r éo · w","","láareow"],
 ["stæf","ᛋᛏᚫᚠ","letra/bastón","s t e f","","stef"],
 ["word","ᚹᚩᚱᛞ","palabra","w o r d","","word"],
 ["lār","ᛚᚪᚱ","enseñanza","l aa r","","laar"],
-["leornere","ᛚᛖᚩᚱᚾᛖᚱᛖ","alumno","l é o r n e r e","","léornere"]],
+["leornere","ᛚᛖᚩᚱᚾᛖᚱᛖ","alumno","l éo · r n e r e","","léornere"]],
 "f":[
 ["willaþ","ᚹᛁᛚᛚᚪᚦ","queremos","","","wílaz"],
 ["wīse","ᚹᛁᛋᛖ","sabios","","","wíise"]],
@@ -660,10 +660,10 @@
 {"n":"Las lenguas",
 "w":[
 ["sprǣċ","ᛋᛈᚱᚫᚳ","lengua/habla","s p r ee ch","","spreech"],
-["Englisċ","ᛖᛝᛚᛁᛋᚳ","inglés","e ng l i s h","","énglish"],
+["Englisċ","ᛖᛝᛚᛁᛋᚳ","inglés","e ng · l i sh ·","","énglish"],
 ["Lǣden","ᛚᚫᛞᛖᚾ","latín","l ee d e n","","léeden"],
 ["nama","ᚾᚪᛗᚪ","nombre","n a m a","","náma"],
-["tunge","ᛏᚢᛝᛖ","lengua (de la boca)","t u ng e","","túngue"],
+["tunge","ᛏᚢᛝᛖ","lengua (de la boca)","t u ng · e","","túngue"],
 ["folc","ᚠᚩᛚᚳ","pueblo/gente","f o l k","","folk"]],
 "f":[
 ["hēr","ᚻᛖᚱ","aquí","","","jeer"],
@@ -679,12 +679,12 @@
 
 {"n":"Los pueblos",
 "w":[
-["Engle","ᛖᛝᛚᛖ","anglos","e ng l e","","éngle"],
-["Seaxe","ᛋᛠᛉᛖ","sajones","s éa ks e","","séakse"],
+["Engle","ᛖᛝᛚᛖ","anglos","e ng · l e","","éngle"],
+["Seaxe","ᛋᛠᛉᛖ","sajones","s éa · ks e","","séakse"],
 ["Īotan","ᛁᚩᛏᚪᚾ","jutos","ii o t a n","","íiotan"],
-["Brettas","ᛒᚱᛖᛏᛏᚪᛋ","britanos","b r e t t a s","","brétas"],
+["Brettas","ᛒᚱᛖᛏᛏᚪᛋ","britanos","b r e t · a s","","brétas"],
 ["Dene","ᛞᛖᚾᛖ","daneses","d e n e","","déne"],
-["Wēalas","ᚹᛠᛚᚪᛋ","galeses","w éa l a s","","wéalas"]],
+["Wēalas","ᚹᛠᛚᚪᛋ","galeses","w éa · l a s","","wéalas"]],
 "f":[
 ["Īotum","ᛁᚩᛏᚢᛗ","los jutos","","","íiotum"],
 ["Cantware","ᚳᚪᚾᛏᚹᚪᚱᛖ","gente de Kent","","","kántware"]],
@@ -695,11 +695,11 @@
 {"n":"El camino",
 "w":[
 ["weġ","ᚹᛖᚷ","camino","w e y","","wey"],
-["bryċġ","ᛒᚱᚣᚳᚷ","puente","b r ü d y","","brüdy"],
+["bryċġ","ᛒᚱᚣᚳᚷ","puente","b r ü dy ·","","brüdy"],
 ["strǣt","ᛋᛏᚱᚫᛏ","calle/calzada","s t r ee t","","street"],
 ["sīþ","ᛋᛁᚦ","viaje","s ii z","","siiz"],
 ["tūn","ᛏᚢᚾ","aldea","t uu n","","tuun"],
-["ġeat","ᛄᛠᛏ","portón","y éa t","","yéat"]],
+["ġeat","ᛄᛠᛏ","portón","y éa · t","","yéat"]],
 "f":[
 ["swīþe","ᛋᚹᛁᚦᛖ","muy","","","swíide"],
 ["sticol","ᛋᛏᛁᚳᚩᛚ","áspero","","","stíkol"]],
@@ -711,9 +711,9 @@
 "w":[
 ["ūp","ᚢᛈ","arriba","uu p","","uup"],
 ["niþer","ᚾᛁᚦᛖᚱ","abajo","n i d e r","","níder"],
-["inn","ᛁᚾᚾ","adentro","i n n","","in"],
+["inn","ᛁᚾᚾ","adentro","i n ·","","in"],
 ["ūt","ᚢᛏ","afuera","uu t","","uut"],
-["ēast","ᛠᛋᛏ","este (oriente)/al este","éa s t","","éast"],
+["ēast","ᛠᛋᛏ","este (oriente)/al este","éa · s t","","éast"],
 ["west","ᚹᛖᛋᛏ","oeste/al oeste","w e s t","","west"]],
 "f":[
 ["sċufon","ᛋᚳᚢᚠᚩᚾ","empujaron","","","shúvon"],
@@ -727,7 +727,7 @@
 
 {"n":"El año",
 "w":[
-["ġēar","ᛄᛠᚱ","año (del calendario)/año","y éa r","","yéar"],
+["ġēar","ᛄᛠᚱ","año (del calendario)/año","y éa · r","","yéar"],
 ["mōnaþ","ᛗᚩᚾᚪᚦ","mes","m oo n a z","","móonaz"],
 ["wucu","ᚹᚢᚳᚢ","semana","w u k u","","wúku"],
 ["tīd","ᛏᛁᛞ","hora/tiempo","t ii d","","tiid"],
@@ -745,8 +745,8 @@
 
 {"n":"La ropa",
 "w":[
-["sċrūd","ᛋᚳᚱᚢᛞ","ropa","s h r uu d","","shruud"],
-["sċōh","ᛋᚳᚩᚻ","zapato","s h oo j","","shooj"],
+["sċrūd","ᛋᚳᚱᚢᛞ","ropa","sh · r uu d","","shruud"],
+["sċōh","ᛋᚳᚩᚻ","zapato","sh · oo j","","shooj"],
 ["hæt","ᚻᚫᛏ","sombrero","j e t","","jet"],
 ["mentel","ᛗᛖᚾᛏᛖᛚ","manto","m e n t e l","","méntel"],
 ["glōf","ᚷᛚᚩᚠ","guante","g l oo f","","gloof"],
@@ -763,8 +763,8 @@
 "w":[
 ["blīþe","ᛒᛚᛁᚦᛖ","alegre","b l ii d e","","blíide"],
 ["sāriġ","ᛋᚪᚱᛁᚷ","triste","s aa r i ·","","sáari"],
-["earm","ᛠᚱᛗ","pobre/brazo","éa r m","","éarm"],
-["hungriġ","ᚻᚢᛝᚱᛁᚷ","hambriento","j u ng r i ·","","júngri"],
+["earm","ᛠᚱᛗ","pobre/brazo","éa · r m","","éarm"],
+["hungriġ","ᚻᚢᛝᚱᛁᚷ","hambriento","j u ng · r i ·","","júngri"],
 ["þurstiġ","ᚦᚢᚱᛋᛏᛁᚷ","sediento","z u r s t i ·","","zúrsti"],
 ["wēriġ","ᚹᛖᚱᛁᚷ","cansado","w ee r i ·","","wéeri"]],
 "f":[
@@ -779,7 +779,7 @@
 ["nǣfre","ᚾᚫᚠᚱᛖ","nunca","n ee v r e","","néevre"],
 ["oft","ᚩᚠᛏ","a menudo","o f t","","oft"],
 ["nū","ᚾᚢ","ahora","n uu","","nuu"],
-["þonne","ᚦᚩᚾᚾᛖ","entonces (luego)/cuando/que","z o n n e","","zóne"],
+["þonne","ᚦᚩᚾᚾᛖ","entonces (luego)/cuando/que","z o n · e","","zóne"],
 ["sōna","ᛋᚩᚾᚪ","enseguida","s oo n a","","sóona"]],
 "f":[
 ["ġeendaþ","ᚷᛖᛖᚾᛞᚪᚦ","acaba","","","yeéndaz"],
@@ -794,10 +794,10 @@
 "w":[
 ["ċiriċe","ᚳᛁᚱᛁᚳᛖ","iglesia","ch i r i ch e","","chíriche"],
 ["munuc","ᛗᚢᚾᚢᚳ","monje","m u n u k","","múnuk"],
-["prēost","ᛈᚱᛖᚩᛋᛏ","sacerdote","p r é o s t","","préost"],
-["enġel","ᛖᛝᛖᛚ","ángel","e ndy e l","","éndyel"],
+["prēost","ᛈᚱᛖᚩᛋᛏ","sacerdote","p r éo · s t","","préost"],
+["enġel","ᛖᛝᛖᛚ","ángel","e ndy · e l","","éndyel"],
 ["bed","ᛒᛖᛞ","oración","b e d","","bed"],
-["bisċop","ᛒᛁᛋᚳᚩᛈ","obispo","b i s h o p","","bíshop"]],
+["bisċop","ᛒᛁᛋᚳᚩᛈ","obispo","b i sh · o p","","bíshop"]],
 "f":[
 ["ūre","ᚢᚱᛖ","nuestro","","","úure"],
 ["heofonum","ᚻᛖᚩᚠᚩᚾᚢᛗ","los cielos","","","jéovonum"],
@@ -810,11 +810,11 @@
 {"n":"El casco y la espada",
 "w":[
 ["helm","ᚻᛖᛚᛗ","casco","j e l m","","jelm"],
-["sweord","ᛋᚹᛖᚩᚱᛞ","espada","s w é o r d","","swéord"],
-["sċield","ᛋᚳᛁᛖᛚᛞ","escudo","s h í e l d","","shíeld"],
+["sweord","ᛋᚹᛖᚩᚱᛞ","espada","s w éo · r d","","swéord"],
+["sċield","ᛋᚳᛁᛖᛚᛞ","escudo","sh · íe · l d","","shíeld"],
 ["spere","ᛋᛈᛖᚱᛖ","lanza","s p e r e","","spére"],
 ["byrne","ᛒᚣᚱᚾᛖ","cota de malla","b ü r n e","","bǘrne"],
-["seax","ᛋᛠᛉ","cuchillo","s éa ks","","séaks"]],
+["seax","ᛋᛠᛉ","cuchillo","s éa · ks","","séaks"]],
 "f":[
 ["cōm","ᚳᚩᛗ","vine/vino","","","koom"],
 ["sibbe","ᛋᛁᛒᛒᛖ","paz","","","síbe"],
@@ -831,10 +831,10 @@
 {"n":"La guerra",
 "w":[
 ["here","ᚻᛖᚱᛖ","ejército (enemigo)/ejército","j e r e","","jére"],
-["fierd","ᚠᛁᛖᚱᛞ","ejército (del reino)","f í e r d","","fíerd"],
+["fierd","ᚠᛁᛖᚱᛞ","ejército (del reino)","f íe · r d","","fíerd"],
 ["siġe","ᛋᛁᚷᛖ","victoria","s i y e","","síye"],
-["sibb","ᛋᛁᛒᛒ","paz (tiempo de paz)/paz","s i b b","","sib"],
-["dēaþ","ᛞᛠᚦ","muerte","d éa z","","déaz"],
+["sibb","ᛋᛁᛒᛒ","paz (tiempo de paz)/paz","s i b ·","","sib"],
+["dēaþ","ᛞᛠᚦ","muerte","d éa · z","","déaz"],
 ["līf","ᛚᛁᚠ","vida","l ii f","","liif"]],
 "f":[
 ["fuhton","ᚠᚢᚻᛏᚩᚾ","lucharon","","","fújton"],
@@ -849,11 +849,11 @@
 
 {"n":"Los daneses",
 "w":[
-["wīcing","ᚹᛁᚳᛁᛝ","vikingo/pirata","w ii k i ng","","wíiking"],
+["wīcing","ᚹᛁᚳᛁᛝ","vikingo/pirata","w ii k i ng ·","","wíiking"],
 ["flota","ᚠᛚᚩᛏᚪ","flota","f l o t a","","flóta"],
 ["strand","ᛋᛏᚱᚪᚾᛞ","playa","s t r a n d","","strand"],
 ["stefn","ᛋᛏᛖᚠᚾ","voz/proa","s t e v n","","stevn"],
-["stēor","ᛋᛏᛖᚩᚱ","timón","s t é o r","","stéor"],
+["stēor","ᛋᛏᛖᚩᚱ","timón","s t éo · r","","stéor"],
 ["flōd","ᚠᛚᚩᛞ","marea/inundación","f l oo d","","flood"]],
 "f":[
 ["wǣron","ᚹᚫᚱᚩᚾ","fueron/eran","","","wéeron"],
@@ -868,12 +868,12 @@
 
 {"n":"La sala",
 "w":[
-["heall","ᚻᛠᛚᛚ","sala","j éa l l","","jéal"],
+["heall","ᚻᛠᛚᛚ","sala","j éa · l ·","","jéal"],
 ["medu","ᛗᛖᛞᚢ","hidromiel","m e d u","","médu"],
-["bēor","ᛒᛖᚩᚱ","licor","b é o r","","béor"],
-["hearpe","ᚻᛠᚱᛈᛖ","arpa","j éa r p e","","jéarpe"],
-["lēoþ","ᛚᛖᚩᚦ","poema","l é o z","","léoz"],
-["sċop","ᛋᚳᚩᛈ","poeta","s h o p","","shop"]],
+["bēor","ᛒᛖᚩᚱ","licor","b éo · r","","béor"],
+["hearpe","ᚻᛠᚱᛈᛖ","arpa","j éa · r p e","","jéarpe"],
+["lēoþ","ᛚᛖᚩᚦ","poema","l éo · z","","léoz"],
+["sċop","ᛋᚳᚩᛈ","poeta","sh · o p","","shop"]],
 "f":[
 ["hearpan","ᚻᛠᚱᛈᚪᚾ","del arpa","","","jéarpan"],
 ["swēġ","ᛋᚹᛖᚷ","música/sonido","","","sweey"],
@@ -888,9 +888,9 @@
 "w":[
 ["draca","ᛞᚱᚪᚳᚪ","dragón","d r a k a","","dráka"],
 ["hord","ᚻᚩᚱᛞ","tesoro (escondido)","j o r d","","jord"],
-["beorg","ᛒᛖᚩᚱᚷ","túmulo/monte","b é o r g","","béorg"],
+["beorg","ᛒᛖᚩᚱᚷ","túmulo/monte","b éo · r g","","béorg"],
 ["ent","ᛖᚾᛏ","gigante","e n t","","ent"],
-["ielf","ᛁᛖᛚᚠ","elfo","í e l f","","íelf"],
+["ielf","ᛁᛖᛚᚠ","elfo","íe · l f","","íelf"],
 ["wyrm","ᚹᚣᚱᛗ","serpiente/gusano","w ü r m","","würm"]],
 "f":[
 ["hlǣwe","ᚻᛚᚫᚹᛖ","túmulo (dativo)","","","jléewe"],
@@ -905,11 +905,11 @@
 
 {"n":"Los anillos",
 "w":[
-["hring","ᚻᚱᛁᛝ","anillo","j r i ng","","jring"],
-["bēag","ᛒᛠᚷ","brazalete/aro","b éa g","","béag"],
+["hring","ᚻᚱᛁᛝ","anillo","j r i ng ·","","jring"],
+["bēag","ᛒᛠᚷ","brazalete/aro","b éa · g","","béag"],
 ["māþum","ᛗᚪᚦᚢᛗ","objeto precioso","m aa d u m","","máadum"],
-["ġiefu","ᚷᛁᛖᚠᚢ","regalo","y í e v u","","yíevu"],
-["feoh","ᚠᛖᚩᚻ","riqueza/ganado","f é o j","","féoj"],
+["ġiefu","ᚷᛁᛖᚠᚢ","regalo","y íe · v u","","yíevu"],
+["feoh","ᚠᛖᚩᚻ","riqueza/ganado","f éo · j","","féoj"],
 ["rūn","ᚱᚢᚾ","secreto/runa","r uu n","","ruun"]],
 "f":[
 ["healle","ᚻᛠᛚᛚᛖ","sala (dativo)","","","jéale"],
@@ -929,9 +929,9 @@
 ["wyrd","ᚹᚣᚱᛞ","destino","w ü r d","","würd"],
 ["mōd","ᛗᚩᛞ","ánimo/mente","m oo d","","mood"],
 ["lof","ᛚᚩᚠ","fama","l o f","","lof"],
-["ellen","ᛖᛚᛚᛖᚾ","valor","e l l e n","","élen"],
+["ellen","ᛖᛚᛚᛖᚾ","valor","e l · e n","","élen"],
 ["hæleþ","ᚻᚫᛚᛖᚦ","héroe","j e l e z","","jélez"],
-["middanġeard","ᛗᛁᛞᛞᚪᚾᚷᛠᚱᛞ","mundo","m i d d a n y éa r d","","mídanyeard"]],
+["middanġeard","ᛗᛁᛞᛞᚪᚾᚷᛠᚱᛞ","mundo","m i d · a n y éa · r d","","mídanyeard"]],
 "f":[
 ["ā","ᚪ","siempre (eternamente)","","","aa"],
 ["hīo","ᚻᛁᚩ","ella (otra forma)","","","jíio"],

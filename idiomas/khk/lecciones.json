@@ -1,0 +1,845 @@
+{"niveles":[
+["A0","Té con sal","Saludar, la familia, la yurta, la comida, los números, los animales y el cielo.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16]],
+["A1","La estepa","Preguntar, el cuerpo, los verbos, los días, la vida nómada, el Naadam y la ciudad.",[17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33]],
+["A2","El cielo eterno","Orientarse, los sentimientos, la música, el país, la historia y los refranes.",[34,35,36,37,38,39,40,41,42,43,44,45,46,47]]],
+"lecciones":[
+{"n":"Hola",
+"w":[
+["сайн","sain","bueno/bien","s ai · ng","","saing"],
+["юу","yuu","qué","yuu ·","","yuu"],
+["баярлалаа","bayarlalaa","gracias","b a ya r l a l aa ·","","bayarlaláa"],
+["тийм","tiim","sí","t ii · m","","tiim"],
+["үгүй","ügüi","no","u g ui ·","","ugúi"],
+["баяртай","bayartai","adiós/contento","b a ya r t ai ·","","bayartái"]],
+"f":[
+["уу","uu","¿? (partícula)","uu ·","Se pone al final para preguntar.","uu"],
+["байна","baina","está/hay/es","b ai · n a","","báina"],
+["даа","daa","pues (partícula)/pues","d aa ·","","daa"]],
+"p":[
+["Сайн уу! Юу байна даа?","Sain uu! Yuu baina daa?","¡Hola! ¿Qué hay?",[],"saing uu! yuu báina daa?"],
+["Үгүй, баярлалаа.","Ügüi, bayarlalaa.","No, gracias.",[],"ugúi, bayarlaláa."]],
+"g":["¿Bien?","«Hola» es Сайн уу?, «¿bien?», y se contesta сайн, «bien». Aunque te duela todo, primero se dice que bien. En vez de cambiar el tono, para preguntar se añade уу al final.",[0,1]]},
+
+{"n":"Yo y tú",
+"w":[
+["би","bi","yo","b i","","bi"],
+["чи","chi","tú","ch i","","chi"],
+["тэр","ter","él/ella/ese","t e r","","ter"],
+["бид","bid","nosotros","b i d","","bid"],
+["та","ta","usted","t a","","ta"],
+["тэд","ted","ellos","t e d","","ted"]],
+"f":[
+["хэн","khen","quién","j e ng","","jeng"],
+["бэ","be","¿? (tras qué, quién)","b e","Se usa en vez de уу si ya hay una palabra de pregunta.","be"],
+["энд","end","aquí","e n d","","end"]],
+"p":[
+["Чи хэн бэ?","Chi khen be?","¿Quién eres tú?",[],"chi jeng be?"],
+["Тэр энд байна!","Ter end baina!","¡Él está aquí!",[],"ter end báina!"],
+["Бид энд байна.","Bid end baina.","Nosotros estamos aquí.",[],"bid end báina."]],
+"g":["чи y та","A los mayores se les habla siempre de та, aunque solo te lleven un año. тэр sirve para él, para ella y para ese: el mongol no tiene género, ni en los pronombres ni en los nombres.",[0,1,2]]},
+
+{"n":"La gente",
+"w":[
+["хүн","khün","persona","j u ng","","jung"],
+["эрэгтэй","eregtei","hombre","e r e g t ee ·","","eregtée"],
+["эмэгтэй","emegtei","mujer","e m e g t ee ·","","emegtée"],
+["хүүхэд","khüükhed","niño","j uu · j e d","","júujed"],
+["найз","naiz","amigo","n ai · dz","","naidz"],
+["багш","bagsh","maestro","b a g sh","","bagsh"]],
+"f":[
+["энэ","ene","este/esta","e n e","","éne"],
+["миний","minii","mi","m i n ii ·","","miníi"]],
+"p":[
+["Энэ хүн миний найз.","Ene khün minii naiz.","Esta persona es mi amigo.",[],"éne jung miníi naidz."],
+["Тэр сайн багш.","Ter sain bagsh.","Él es un buen maestro.",[],"ter saing bagsh."]],
+"g":["Sin verbo «ser»","«Él es un buen maestro» es «él buen maestro»: el verbo «ser» se calla. El adjetivo va delante y no cambia nunca.",[0,1]]},
+
+{"n":"La familia",
+"w":[
+["аав","aav","padre","aa · v","","aav"],
+["ээж","eej","madre","ee · dy","","eedy"],
+["ах","akh","hermano mayor","a j","","aj"],
+["эгч","egch","hermana mayor","e g ch","","egch"],
+["дүү","düü","hermano menor","d uu ·","","duu"],
+["өвөө","övöö","abuelo","ö v öö ·","","övö́ö"]],
+"f":[
+["манай","manai","nuestro/nuestra","m a n ai ·","","manái"],
+["бол","bol","es (marca el tema)/es","b o l","","bol"]],
+"p":[
+["Тэр хүн миний дүү.","Ter khün minii düü.","Esa persona es mi hermano menor.",[],"ter jung miníi duu."],
+["Манай ах бол багш.","Manai akh bol bagsh.","Nuestro hermano mayor es maestro.",[],"manái aj bol bagsh."]],
+"g":["Primero, la edad","No hay una palabra para «hermano» a secas: hay que saber si es mayor o menor. дүү vale para el hermano y la hermana menores. A un desconocido algo mayor también se le puede llamar ах.",[0,1]]},
+
+{"n":"Cómo te llamas",
+"w":[
+["нэр","ner","nombre","n e r","","ner"],
+["хэл","khel","lengua","j e l","","jel"],
+["монгол","mongol","mongol","m o n g o l","","móngol"],
+["орос","oros","ruso","o r o s","","óros"],
+["хятад","khyatad","chino","j ya t a d","","jyátad"],
+["англи","angli","inglés","a n g l i","","ángli"]],
+"f":[
+["чиний","chinii","tu","ch i n ii ·","","chiníi"],
+["нэрийг","neriig","nombre (acusativo)/nombre","n e r ii · g","","neríig"],
+["Лили","Lili","Lili","l i l i","","líli"],
+["гэдэг","gedeg","se llama","g e d e g","","guédeg"],
+["Бат","Bat","Bat","b a t","","bat"]],
+"p":[
+["Чиний нэр хэн бэ?","Chinii ner khen be?","¿Cuál es tu nombre?",[],"chiníi ner jeng be?"],
+["Миний нэрийг Лили гэдэг.","Minii neriig Lili gedeg.","Mi nombre es Lili.",[],"miníi neríig líli guédeg."],
+["Бат бол монгол хүн.","Bat bol mongol khün.","Bat es una persona mongola.",[],"bat bol móngol jung."]],
+"g":["Un nombre, no dos","Los mongoles se llaman por un solo nombre, y delante ponen el de su padre. El apellido antiguo, el del clan, se prohibió en los años veinte. En los noventa volvió, y muchísimos eligieron el de Gengis Kan: Borjigin.",[0,1,2]]},
+
+{"n":"Grande y pequeño",
+"w":[
+["том","tom","grande","t o m","","tom"],
+["жижиг","jijig","pequeño","dy i dy i g","","dyídyig"],
+["шинэ","shine","nuevo","sh i n e","","shíne"],
+["хуучин","khuuchin","viejo (cosas)/viejo","j uu · ch i ng","","júuching"],
+["урт","urt","largo","u r t","","urt"],
+["өндөр","öndör","alto","ö n d ö r","","ö́ndör"]],
+"f":[
+["ном","nom","libro","n o m","","nom"],
+["юм","yum","es (seguro)/es","yu m","","yum"]],
+"p":[
+["Энэ ном том юм.","Ene nom tom yum.","Este libro es grande.",[],"éne nom tom yum."],
+["Энэ бол шинэ ном.","Ene bol shine nom.","Este es un libro nuevo.",[],"éne bol shíne nom."]],
+"g":["Un acento muy fácil","Casi siempre la sílaba fuerte es la primera, salvo que haya más adelante una vocal doble. Las vocales de las demás sílabas se dicen muy flojas, y a veces ni se oyen.",[0,1]]},
+
+{"n":"La yurta",
+"w":[
+["гэр","ger","casa/yurta","g e r","","guer"],
+["хаалга","khaalga","puerta","j aa · l g a","","jáalga"],
+["цонх","tsonkh","ventana","ts o n j","","tsonj"],
+["ор","or","cama","o r","","or"],
+["ширээ","shiree","mesa","sh i r ee ·","","shirée"],
+["сандал","sandal","silla","s a n d a l","","sándal"]],
+"f":[
+["хоол","khool","comida","j oo · l","","jool"],
+["ширээн","shireen","mesa (ante otra palabra)/mesa","sh i r ee · ng","","shiréeng"],
+["дээр","deer","encima de","d ee · r","","deer"]],
+"p":[
+["Миний гэр бол чиний гэр.","Minii ger bol chinii ger.","Mi casa es tu casa.",[],"miníi guer bol chiníi guer."],
+["Хоол ширээн дээр байна.","Khool shireen deer baina.","La comida está encima de la mesa.",[],"jool shiréeng deer báina."]],
+"g":["La casa redonda","Fuera la llaman yurta, pero en mongol es гэр, que quiere decir casa. Es de fieltro y madera, y se monta en un par de horas. La puerta mira siempre al sur, y está feo pisar el umbral al entrar.",[0,1]]},
+
+{"n":"Té con sal",
+"w":[
+["цай","tsai","té","ts ai ·","","tsai"],
+["сүү","süü","leche","s uu ·","","suu"],
+["мах","makh","carne","m a j","","maj"],
+["талх","talkh","pan","t a l j","","talj"],
+["ус","us","agua","u s","","us"],
+["давс","davs","sal","d a v s","","davs"]],
+"f":[
+["уудаг","uudag","bebo/bebe","uu · d a g","","úudag"],
+["чамд","chamd","a ti","ch a m d","","chamd"],
+["идэхгүй","idekhgüi","no como","i d e j g ui ·","","idejgúi"]],
+"p":[
+["Би цай уудаг.","Bi tsai uudag.","Yo bebo té.",[],"bi tsai úudag."],
+["Чамд ус байна уу?","Chamd us baina uu?","¿Tienes agua?",[],"chamd us báina uu?"],
+["Би мах идэхгүй.","Bi makh idekhgüi.","Yo no como carne.",[],"bi maj idejgúi."]],
+"g":["«A ti agua hay»","No existe el verbo «tener»: se dice «a ti agua hay». El té se toma con leche y sal, y es lo primero que te dan al entrar en una casa. -гүй pegado al final es «no» o «sin».",[0,1,2]]},
+
+{"n":"La comida",
+"w":[
+["алим","alim","manzana","a l i m","","álim"],
+["будаа","budaa","arroz","b u d aa ·","","budáa"],
+["төмс","töms","patata","t ö m s","","töms"],
+["загас","zagas","pez","dz a g a s","","dzágas"],
+["өндөг","öndög","huevo","ö n d ö g","","ö́ndög"],
+["айраг","airag","leche de yegua fermentada","ai · r a g","","áirag"]],
+"f":[
+["надад","nadad","a mí","n a d a d","","nádad"],
+["өгсөн","ögsön","dio/di","ö g s ö ng","","ö́gsöng"],
+["биш","bish","no es","b i sh","","bish"]],
+"p":[
+["Надад алим байна.","Nadad alim baina.","Yo tengo una manzana.",[],"nádad álim báina."],
+["Тэр надад алим өгсөн.","Ter nadad alim ögsön.","Él me dio una manzana.",[],"ter nádad álim ö́gsöng."],
+["Энэ бол загас биш.","Ene bol zagas bish.","Este no es un pez.",[],"éne bol dzágas bish."]],
+"g":["El verbo cierra la frase","«Él a mí manzana dio»: el verbo va siempre al final. El айраг es leche de yegua batida miles de veces en un odre de cuero. Tiene burbujas, algo de alcohol y es la bebida del verano.",[0,1,2]]},
+
+{"n":"Del uno al seis",
+"w":[
+["нэг","neg","uno","n e g","","neg"],
+["хоёр","khoyor","dos","j o yo r","","jóyor"],
+["гурав","gurav","tres","g u r a v","","gúrav"],
+["дөрөв","döröv","cuatro","d ö r ö v","","dö́röv"],
+["тав","tav","cinco","t a v","","tav"],
+["зургаа","zurgaa","seis","dz u r g aa ·","","dzurgáa"]],
+"f":[
+["тиймээ","tiimee","sí (con ganas)/sí","t ii · m ee ·","","tíimee"],
+["аяга","ayaga","taza","a ya g a","","áyaga"],
+["кофе","kofye","café","k o f ye","","kófye"],
+["өгөөрэй","ögöörei","dame (por favor)/da","ö g öö · r ee ·","","ögö́öree"]],
+"p":[
+["Тиймээ, хоёр.","Tiimee, khoyor.","Sí, dos.",[],"tíimee, jóyor."],
+["Надад нэг аяга кофе өгөөрэй.","Nadad neg ayaga kofye ögöörei.","Dame una taza de café, por favor.",[],"nádad neg áyaga kófye ögö́öree."]],
+"g":["Pedir con cariño","La terminación -өөрэй o -аарай convierte la orden en un ruego: өг es «da», y өгөөрэй, «dame, por favor». La vocal cambia para parecerse a las otras de la palabra.",[0,1]]},
+
+{"n":"Del siete al cien",
+"w":[
+["долоо","doloo","siete","d o l oo ·","","dolóo"],
+["найм","naim","ocho","n ai · m","","naim"],
+["ес","yes","nueve","ye s","","yes"],
+["арав","arav","diez","a r a v","","árav"],
+["хорь","khori","veinte","j o r","","jor"],
+["зуу","zuu","cien","dz uu ·","","dzuu"]],
+"f":[
+["арвантай","arvantai","con diez","a r v a n t ai ·","","arvantái"],
+["болно","bolno","será/se puede","b o l n o","","bólno"],
+["түүний","tüünii","su","t uu · n ii ·","","túunii"],
+["нас","nas","edad","n a s","","nas"],
+["хэд","khed","cuánto","j e d","","jed"],
+["вэ","ve","¿? (tras vocal)","v e","Es la misma partícula que бэ.","ve"]],
+"p":[
+["Чи арвантай болно.","Chi arvantai bolno.","Tú tendrás diez años.",[],"chi arvantái bólno."],
+["Түүний нас хэд вэ?","Tüünii nas khed ve?","¿Cuál es su edad?",[],"túunii nas jed ve?"]],
+"g":["Los años de la vida","«Tendrás diez años» es «te harás con diez». -тай o -тэй quiere decir «con», y sirve para casi todo lo que en español es «tener». La edad y la vida son la misma palabra: нас.",[0,1]]},
+
+{"n":"Los cinco animales",
+"w":[
+["морь","mori","caballo","m o r","","mor"],
+["хонь","khoni","oveja","j o n","","jon"],
+["ямаа","yamaa","cabra","ya m aa ·","","yamáa"],
+["үхэр","ükher","vaca","u j e r","","újer"],
+["тэмээ","temee","camello","t e m ee ·","","temée"],
+["нохой","nokhoi","perro","n o j oi ·","","nojói"]],
+"f":[
+["харсан","kharsan","vi/vio","j a r s a ng","","jársang"]],
+"p":[
+["Энэ нохой бол том.","Ene nokhoi bol tom.","Este perro es grande.",[],"éne nojói bol tom."],
+["Би нохой харсан.","Bi nokhoi kharsan.","Yo vi un perro.",[],"bi nojói jársang."]],
+"g":["Los cinco hocicos","Caballo, oveja, cabra, vaca y camello son «los cinco hocicos», los animales del pastor. En Mongolia hay unas veinte cabezas de ganado por persona. Al acercarse a una casa se grita «¡sujeta al perro!».",[0,1]]},
+
+{"n":"Animales salvajes",
+"w":[
+["чоно","chono","lobo","ch o n o","","chóno"],
+["баавгай","baavgai","oso","b aa · v g ai ·","","báavgai"],
+["үнэг","üneg","zorro","u n e g","","úneg"],
+["муур","muur","gato","m uu · r","","muur"],
+["шувуу","shuvuu","pájaro","sh u v uu ·","","shuvúu"],
+["бүргэд","bürged","águila","b u r g e d","","búrgued"]],
+"f":[
+["доор","door","debajo de","d oo · r","","door"],
+["ч","ch","ni/también","ch","","ch"]],
+"p":[
+["Муур ширээн доор байна.","Muur shireen door baina.","El gato está debajo de la mesa.",[],"muur shiréeng door báina."],
+["Загас ч биш, шувуу ч биш.","Zagas ch bish, shuvuu ch bish.","Ni pez ni pájaro.",[],"dzágas ch bish, shuvúu ch bish."]],
+"g":["Cazar con águila","En el oeste, los kazajos cazan zorros a caballo, con un águila en el brazo. El lobo se respeta: ver uno trae buena suerte, y según la leyenda un lobo azul es el antepasado de los mongoles.",[0,1]]},
+
+{"n":"El cielo",
+"w":[
+["тэнгэр","tenger","cielo","t e n g e r","","ténguer"],
+["нар","nar","sol","n a r","","nar"],
+["сар","sar","luna/mes","s a r","","sar"],
+["од","od","estrella","o d","","od"],
+["салхи","salkhi","viento","s a l j i","","sálji"],
+["бороо","boroo","lluvia","b o r oo ·","","boróo"]],
+"f":[
+["орж","orj","cayendo/entrando","o r dy","","ordy"],
+["сарыг","saryg","luna (acusativo)/luna","s a r ii g","","saríig"],
+["эзэмшдэггүй","ezemshdeggüi","no posee","e dz e m sh d e g g ui ·","","edzemshdeggúi"],
+["ямар","yamar","qué (clase de)/qué","ya m a r","","yámar"],
+["хүчтэй","khüchtei","fuerte","j u ch t ee ·","","juchtée"]],
+"p":[
+["Бороо орж байна.","Boroo orj baina.","Está cayendo la lluvia.",[],"boróo ordy báina."],
+["Хэн ч сарыг эзэмшдэггүй.","Khen ch saryg ezemshdeggüi.","Nadie posee la luna.",[],"jeng ch saríig edzemshdeggúi."],
+["Ямар хүчтэй салхи вэ!","Yamar khüchtei salkhi ve!","¡Qué viento tan fuerte!",[],"yámar juchtée sálji ve!"]],
+"g":["El cielo eterno","Тэнгэр era también el dios de los mongoles: el cielo azul eterno. Todavía se saluda al cielo salpicando leche con una cuchara. Hay más de 250 días de sol al año, y la lluvia es buena señal.",[0,1,2]]},
+
+{"n":"Frío y calor",
+"w":[
+["хүйтэн","khüiten","frío","j ui · t e ng","","júiteng"],
+["халуун","khaluun","caliente/calor","j a l uu · ng","","jalúung"],
+["цас","tsas","nieve","ts a s","","tsas"],
+["мөс","mös","hielo","m ö s","","mös"],
+["өвөл","övöl","invierno","ö v ö l","","ö́völ"],
+["зун","zun","verano","dz u ng","","dzung"]],
+"f":[
+["цасанд","tsasand","a la nieve","ts a s a n d","","tsásand"],
+["дуртай","durtai","me gusta/le gusta","d u r t ai ·","","durtái"]],
+"p":[
+["Хүйтэн байна.","Khüiten baina.","Hace frío.",[],"júiteng báina."],
+["Ямар халуун юм бэ!","Yamar khaluun yum be!","¡Qué calor hace!",[],"yámar jalúung yum be!"],
+["Би цасанд дуртай.","Bi tsasand durtai.","A mí me gusta la nieve.",[],"bi tsásand durtái."]],
+"g":["La capital más fría","Ulán Bator es la capital más fría del mundo, con noches de cuarenta bajo cero. El invierno se cuenta en nueve tandas de nueve días. En la tercera, dicen, se le congelan los cuernos al buey de tres años.",[0,1,2]]},
+
+{"n":"La tierra",
+"w":[
+["уул","uul","montaña","uu · l","","uul"],
+["гол","gol","río","g o l","","gol"],
+["нуур","nuur","lago","n uu · r","","nuur"],
+["мод","mod","árbol","m o d","","mod"],
+["чулуу","chuluu","piedra","ch u l uu ·","","chulúu"],
+["тал","tal","estepa","t a l","","tal"]],
+"f":[
+["модны","modny","del árbol","m o d n ii","","modníi"],
+["суужээ","suujee","se sentaron","s uu · dy ee ·","","súudyee"],
+["усанд","usand","en el agua","u s a n d","","úsand"],
+["амьдардаг","amidardag","vive","a m d a r d a g","","ámdardag"]],
+"p":[
+["Тэд модны доор суужээ.","Ted modny door suujee.","Ellos se sentaron debajo del árbol.",[],"ted modníi door súudyee."],
+["Загас усанд амьдардаг.","Zagas usand amidardag.","El pez vive en el agua.",[],"dzágas úsand ámdardag."]],
+"g":["Montones de piedras","En los puertos de montaña hay montones de piedras con telas azules, los овоо. El viajero da tres vueltas en el sentido del sol y añade una piedra, para que el espíritu del lugar lo deje pasar.",[0,1]]},
+
+{"n":"Los colores",
+"w":[
+["улаан","ulaan","rojo","u l aa · ng","","uláang"],
+["цагаан","tsagaan","blanco","ts a g aa · ng","","tsagáang"],
+["хар","khar","negro/mira","j a r","","jar"],
+["хөх","khökh","azul","j ö j","","jöj"],
+["ногоон","nogoon","verde","n o g oo · ng","","nogóong"],
+["шар","shar","amarillo","sh a r","","shar"]],
+"f":[
+["өнгөнд","öngönd","al color","ö n g ö n d","","ö́ngönd"],
+["авъя","avya","voy a coger/quiero","a v ya","","ávya"]],
+"p":[
+["Нар улаан байна.","Nar ulaan baina.","El sol está rojo.",[],"nar uláang báina."],
+["Би ногоон өнгөнд дуртай.","Bi nogoon öngönd durtai.","A mí me gusta el color verde.",[],"bi nogóong ö́ngönd durtái."],
+["Цагаан талх авъя.","Tsagaan talkh avya.","Quiero pan blanco.",[],"tsagáang talj ávya."]],
+"g":["El mes blanco","El blanco es el color de la leche y de lo bueno. El Año Nuevo se llama Цагаан сар, «el mes blanco», y todos estrenan ropa y visitan a los mayores. El azul es el del cielo.",[0,1,2]]},
+
+{"n":"Preguntas",
+"w":[
+["хаана","khaana","dónde","j aa · n a","","jáana"],
+["хэзээ","khezee","cuándo","j e dz ee ·","","jedzée"],
+["яагаад","yaagaad","por qué","yaa · g aa · d","","yáagaad"],
+["яаж","yaaj","cómo","yaa · dy","","yaady"],
+["аль","ali","cuál","a l","","al"],
+["хэдэн","kheden","cuántos","j e d e ng","","jédeng"]],
+"f":[
+["хот","khot","ciudad","j o t","","jot"],
+["ирсэн","irsen","vino/viniste","i r s e ng","","írseng"],
+["гэж","gej","así que/que","g e dy","","guedy"]],
+"p":[
+["Ном хаана байна?","Nom khaana baina?","¿Dónde está el libro?",[],"nom jáana báina?"],
+["Энэ аль хот вэ?","Ene ali khot ve?","¿Cuál es esta ciudad?",[],"éne al jot ve?"],
+["Чи энд хэзээ ирсэн бэ?","Chi end khezee irsen be?","¿Cuándo viniste aquí?",[],"chi end jedzée írseng be?"],
+["Яагаад би гэж?","Yaagaad bi gej?","¿Por qué yo?",[],"yáagaad bi guedy?"]],
+"g":["La x fuerte","La х suena como nuestra j: хаана es «jáan». La н del final suena como en «pan» dicho en gallego o en andaluz, con la boca abierta; pero si detrás lleva una vocal, aunque no se oiga, es una n normal.",[0,1,2,3]]},
+
+{"n":"El cuerpo",
+"w":[
+["толгой","tolgoi","cabeza","t o l g oi ·","","tolgói"],
+["нүд","nüd","ojo","n u d","","nud"],
+["чих","chikh","oreja","ch i j","","chij"],
+["ам","am","boca","a m","","am"],
+["гар","gar","mano","g a r","","gar"],
+["хөл","khöl","pie/pierna","j ö l","","jöl"]],
+"f":[
+["цэнхэр","tsenkher","azul claro","ts e n j e r","","tsénjer"],
+["гараа","garaa","mis manos","g a r aa ·","","garáa"],
+["угаасан","ugaasan","lavé","u g aa · s a ng","","ugáasang"]],
+"p":[
+["Миний нүд цэнхэр.","Minii nüd tsenkher.","Mis ojos son azul claro.",[],"miníi nud tsénjer."],
+["Би гараа угаасан.","Bi garaa ugaasan.","Yo me lavé las manos.",[],"bi garáa ugáasang."],
+["Түүний хөл урт.","Tüünii khöl urt.","Sus piernas son largas.",[],"túunii jöl urt."]],
+"g":["Lo mío, con una vocal","гар es mano, y гараа, «mi propia mano»: una vocal larga al final dice que la cosa es del que hace la acción. Al dar o recibir algo se usa la mano derecha, o las dos.",[0,1,2]]},
+
+{"n":"Por dentro",
+"w":[
+["зүрх","zürkh","corazón","dz u r j","","dzurj"],
+["шүд","shüd","diente","sh u d","","shud"],
+["хуруу","khuruu","dedo","j u r uu ·","","jurúu"],
+["үс","üs","pelo","u s","","us"],
+["цус","tsus","sangre","ts u s","","tsus"],
+["яс","yas","hueso","ya s","","yas"]],
+"f":[
+["өвдөж","övdöj","doliendo","ö v d ö dy","","ö́vdödy"],
+["үсэндээ","üsendee","a mi pelo","u s e n d ee ·","","usendée"],
+["дургүй","durgüi","no me gusta","d u r g ui ·","","durgúi"]],
+"p":[
+["Хаана өвдөж байна вэ?","Khaana övdöj baina ve?","¿Dónde te duele?",[],"jáana ö́vdödy báina ve?"],
+["Би үсэндээ дургүй.","Bi üsendee durgüi.","A mí no me gusta mi pelo.",[],"bi usendée durgúi."]],
+"g":["¿u o ü?","ү suena como la u de «luna», con los labios muy juntos; у, un poco más abierta, camino de la o. Confundirlas cambia la palabra. En una palabra van a, o y у juntas, o э, ө y ү juntas, pero no se mezclan.",[0,1]]},
+
+{"n":"Comer y dormir",
+"w":[
+["идэх","idekh","comer","i d e j","","ídej"],
+["уух","uukh","beber","uu · j","","uuj"],
+["унтах","untakh","dormir","u n t a j","","úntaj"],
+["явах","yavakh","ir","ya v a j","","yávaj"],
+["ирэх","irekh","venir","i r e j","","írej"],
+["суух","suukh","sentarse/vivir","s uu · j","","suuj"]],
+"f":[
+["үү","üü","¿? (con э, ө, ү)","uu ·","Es уу, adaptada a las vocales de la palabra de delante.","uu"],
+["унтаж","untaj","durmiendo/dormir","u n t a dy","","úntady"],
+["чадахгүй","chadakhgüi","no puedo","ch a d a j g ui ·","","chadajgúi"],
+["сууж","suuj","sentado/sentarse","s uu · dy","","suudy"],
+["одоо","odoo","ahora","o d oo ·","","odóo"],
+["ёстой","yostoi","tengo que","yo s t oi ·","","yostói"]],
+"p":[
+["Чи ирэх үү?","Chi irekh üü?","¿Tú vienes?",[],"chi írej uu?"],
+["Би унтаж чадахгүй байна.","Bi untaj chadakhgüi baina.","Yo no puedo dormir.",[],"bi úntady chadajgúi báina."],
+["Чи энд сууж болно.","Chi end suuj bolno.","Tú puedes sentarte aquí.",[],"chi end suudy bólno."],
+["Би одоо явах ёстой.","Bi odoo yavakh yostoi.","Yo tengo que irme ahora.",[],"bi odóo yávaj yostói."]],
+"g":["Vocales en dos equipos","а, о y у son de un equipo; э, ө y ү, del otro. Las terminaciones se adaptan: por eso la pregunta es уу tras явах y үү tras ирэх. Los lingüistas lo llaman armonía vocálica.",[0,1,2,3]]},
+
+{"n":"Hablar",
+"w":[
+["харах","kharakh","mirar/ver","j a r a j","","járaj"],
+["сонсох","sonsokh","oír","s o n s o j","","sónsoj"],
+["ярих","yarikh","hablar","ya r i j","","yárij"],
+["хэлэх","khelekh","decir","j e l e j","","jélej"],
+["мэдэх","medekh","saber","m e d e j","","médej"],
+["асуух","asuukh","preguntar","a s uu · j","","asúuj"]],
+"f":[
+["мэддэг","meddeg","sabe","m e d d e g","","méddeg"],
+["англиар","angliar","en inglés","a n g l ia · r","","anglíar"],
+["ярьдаг","yaridag","habla","ya r d a g","","yárdag"],
+["охиныг","okhinyg","a la chica","o j i n ii g","","ojiníig"],
+["мэднэ","medne","conozco","m e d n e","","médne"]],
+"p":[
+["Хэн мэддэг вэ?","Khen meddeg ve?","¿Quién sabe?",[],"jeng méddeg ve?"],
+["Та англиар ярьдаг уу?","Ta angliar yaridag uu?","¿Habla usted inglés?",[],"ta anglíar yárdag uu?"],
+["Би энэ охиныг мэднэ.","Bi ene okhinyg medne.","Yo conozco a esta chica.",[],"bi éne ojiníig médne."]],
+"g":["-даг, lo de siempre","-даг o -дэг es para lo que se hace siempre o por costumbre: ярьдаг, «habla». -на o -нэ es para lo de ahora mismo o lo que va a pasar. Los verbos no cambian según quién lo haga.",[0,1,2]]},
+
+{"n":"Hacer",
+"w":[
+["хийх","khiikh","hacer","j ii · j","","jiij"],
+["авах","avakh","coger/comprar","a v a j","","ávaj"],
+["өгөх","ögökh","dar","ö g ö j","","ö́göj"],
+["олох","olokh","encontrar","o l o j","","óloj"],
+["туслах","tuslakh","ayudar","t u s l a j","","túslaj"],
+["ажиллах","ajillakh","trabajar","a dy i l l a j","","ádyillaj"]],
+"f":[
+["хийж","khiij","haciendo","j ii · dy","","jiidy"],
+["байгаа","baigaa","estando/estás","b ai · g aa ·","","báigaa"],
+["танд","tand","a usted","t a n d","","tand"]],
+"p":[
+["Чи юу хийж байгаа юм бэ?","Chi yuu khiij baigaa yum be?","¿Qué estás haciendo tú?",[],"chi yuu jiidy báigaa yum be?"],
+["Би танд туслах уу?","Bi tand tuslakh uu?","¿Le ayudo a usted?",[],"bi tand túslaj uu?"],
+["Би чамд ном өгсөн.","Bi chamd nom ögsön.","Yo te di un libro.",[],"bi chamd nom ö́gsöng."]],
+"g":["Piezas que se enganchan","хий es la raíz de hacer: хийх, hacer; хийж, haciendo; хийсэн, hizo; хийхгүй, no hará. El mongol va pegando piezas detrás, una por cada idea, y casi no tiene verbos irregulares.",[0,1,2]]},
+
+{"n":"Leer y cantar",
+"w":[
+["унших","unshikh","leer","u n sh i j","","únshij"],
+["бичих","bichikh","escribir","b i ch i j","","bíchij"],
+["сурах","surakh","aprender","s u r a j","","súraj"],
+["дуулах","duulakh","cantar","d uu · l a j","","dúulaj"],
+["бүжиглэх","büjiglekh","bailar","b u dy i g l e j","","búdyiglej"],
+["тоглох","toglokh","jugar/tocar","t o g l o j","","tógloj"]],
+"f":[
+["уншиж","unshij","leyendo","u n sh i dy","","únshidy"],
+["сурна","surna","aprenderá/aprende","s u r n a","","súrna"]],
+"p":[
+["Тэр ном уншиж байна уу?","Ter nom unshij baina uu?","¿Está él leyendo un libro?",[],"ter nom únshidy báina uu?"],
+["Би дуулах дуртай.","Bi duulakh durtai.","A mí me gusta cantar.",[],"bi dúulaj durtái."],
+["Тэр монгол хэл сурна.","Ter mongol khel surna.","Él aprende la lengua mongola.",[],"ter móngol jel súrna."]],
+"g":["Las largas canciones","El уртын дуу, el «canto largo», estira tanto cada sílaba que cuatro minutos dan para diez palabras. Se cantaba a caballo, y la voz sube y baja como las colinas.",[0,1,2]]},
+
+{"n":"La escuela",
+"w":[
+["сургууль","surguuli","escuela","s u r g uu · l","","surgúul"],
+["оюутан","oyuutan","estudiante","o yuu · t a ng","","oyúutang"],
+["үг","üg","palabra","u g","","ug"],
+["бичиг","bichig","escritura","b i ch i g","","bíchig"],
+["цаас","tsaas","papel","ts aa · s","","tsaas"],
+["харандаа","kharandaa","lápiz","j a r a n d aa ·","","jarandáa"]],
+"f":[
+["маш","mash","muy","m a sh","","mash"],
+["хэцүү","khetsüü","difícil","j e ts uu ·","","jetsúu"]],
+"p":[
+["Энд харандаа байна.","End kharandaa baina.","Aquí hay un lápiz.",[],"end jarandáa báina."],
+["Тэр сайн оюутан.","Ter sain oyuutan.","Él es un buen estudiante.",[],"ter saing oyúutang."],
+["Энэ бол маш хэцүү хэл.","Ene bol mash khetsüü khel.","Esta es una lengua muy difícil.",[],"éne bol mash jetsúu jel."]],
+"g":["Letras rusas","El mongol se escribe en cirílico desde los años cuarenta, con dos letras añadidas: ө y ү. En la región china de Mongolia Interior siguen con la escritura vertical, y Mongolia la está recuperando para los documentos oficiales.",[0,1,2]]},
+
+{"n":"El día",
+"w":[
+["өдөр","ödör","día","ö d ö r","","ö́dör"],
+["шөнө","shönö","noche","sh ö n ö","","shö́nö"],
+["өглөө","öglöö","mañana (del día)/mañana","ö g l öö ·","","öglö́ö"],
+["орой","oroi","tarde","o r oi ·","","orói"],
+["өнөөдөр","önöödör","hoy","ö n öö · d ö r","","önö́ödör"],
+["маргааш","margaash","mañana (el día siguiente)","m a r g aa · sh","","margáash"]],
+"f":[
+["оройн","oroin","de la tarde","o r oi · ng","","oróing"],
+["мэнд","mend","saludo","m e n d","","mend"],
+["өөр","öör","otro","öö · r","","öör"]],
+"p":[
+["Оройн мэнд.","Oroin mend.","Buenas tardes.",[],"oróing mend."],
+["Маргааш бол өөр өдөр.","Margaash bol öör ödör.","Mañana es otro día.",[],"margáash bol öör ö́dör."],
+["Өнөөдөр бороо орж байна.","Önöödör boroo orj baina.","Hoy está cayendo la lluvia.",[],"önö́ödör boróo ordy báina."]],
+"g":["мэнд, salud","Оройн мэнд es «salud de la tarde», y өглөөний мэнд, «salud de la mañana». Los pastores tienen saludos mejores: «¿engorda bien tu ganado?» en otoño, o «¿pasas bien el invierno?».",[0,1,2]]},
+
+{"n":"La semana",
+"w":[
+["Даваа","Davaa","lunes","d a v aa ·","","daváa"],
+["Мягмар","Myagmar","martes","m ya g m a r","","myágmar"],
+["Лхагва","Lkhagva","miércoles","l j a g v a","","ljágva"],
+["Пүрэв","Pürev","jueves","p u r e v","","púrev"],
+["Баасан","Baasan","viernes","b aa · s a ng","","báasang"],
+["Бямба","Byamba","sábado","b ya m b a","","byámba"]],
+"f":[
+["гариг","garig","día de la semana/planeta","g a r i g","","gárig"],
+["Ням","Nyam","domingo","n ya m","","nyam"]],
+"p":[
+["Өнөөдөр Даваа гариг.","Önöödör Davaa garig.","Hoy es lunes.",[],"önö́ödör daváa gárig."]],
+"g":["Días del Tíbet","Los nombres vienen del tibetano, que llegó con el budismo, y son los de los astros: Даваа, la Luna; Мягмар, Marte. También son nombres de persona: mucha gente se llama como el día en que nació.",[0]]},
+
+{"n":"El tiempo",
+"w":[
+["цаг","tsag","hora/tiempo","ts a g","","tsag"],
+["жил","jil","año","dy i l","","dyil"],
+["долоо хоног","doloo khonog","semana","","","dolóo jónog"],
+["өчигдөр","öchigdör","ayer","ö ch i g d ö r","","ö́chigdör"],
+["удахгүй","udakhgüi","pronto","u d a j g ui ·","","udajgúi"],
+["үргэлж","ürgelj","siempre","u r g e l dy","","úrgueldy"]],
+"f":[
+["таван","tavan","cinco (ante nombre)/cinco","t a v a ng","","távang"],
+["цагт","tsagt","a la hora","ts a g t","","tsagt"],
+["явна","yavna","me voy/va","ya v n a","","yávna"],
+["Токиод","Tokiod","en Tokio","t o k io · d","","tokíod"],
+["байсан","baisan","estaba/estuve","b ai · s a ng","","báisang"],
+["дараа","daraa","siguiente/después","d a r aa ·","","daráa"],
+["хүртэл","khürtel","hasta","j u r t e l","","júrtel"]],
+"p":[
+["Таван цагт явна.","Tavan tsagt yavna.","Me voy a las cinco.",[],"távang tsagt yávna."],
+["Өчигдөр би Токиод байсан.","Öchigdör bi Tokiod baisan.","Ayer yo estuve en Tokio.",[],"ö́chigdör bi tokíod báisang."],
+["Дараа жил хүртэл!","Daraa jil khürtel!","¡Hasta el año siguiente!",[],"daráa dyil júrtel!"]],
+"g":["Siete noches","La semana es долоо хоног, «siete pernoctas»: el tiempo se medía por las noches de camino. Cada año tiene su animal, del ratón al cerdo, y todos saben el suyo.",[0,1,2]]},
+
+{"n":"La vida nómada",
+"w":[
+["хавар","khavar","primavera","j a v a r","","jávar"],
+["намар","namar","otoño","n a m a r","","námar"],
+["нүүх","nüükh","mudarse","n uu · j","","nuuj"],
+["нутаг","nutag","tierra natal","n u t a g","","nútag"],
+["малчин","malchin","pastor","m a l ch i ng","","málching"],
+["мал","mal","ganado","m a l","","mal"]],
+"f":[
+["улс","uls","país/Estado","u l s","","uls"],
+["болж","bolj","llegando/haciéndose","b o l dy","","boldy"]],
+"p":[
+["Миний нутаг Монгол улс.","Minii nutag Mongol uls.","Mi tierra natal es Mongolia.",[],"miníi nútag móngol uls."],
+["Хавар болж байна.","Khavar bolj baina.","Está llegando la primavera.",[],"jávar boldy báina."]],
+"g":["Mudarse con la casa","Más o menos uno de cada cuatro mongoles vive del pastoreo y se muda varias veces al año. La casa entera cabe en un camión o en unos camellos, y hoy lleva placa solar y antena.",[0,1]]},
+
+{"n":"El Naadam",
+"w":[
+["наадам","naadam","juegos","n aa · d a m","","náadam"],
+["бөх","bökh","lucha/luchador","b ö j","","böj"],
+["сум","sum","flecha","s u m","","sum"],
+["нум","num","arco","n u m","","num"],
+["баатар","baatar","héroe","b aa · t a r","","báatar"],
+["хурдан","khurdan","rápido","j u r d a ng","","júrdang"]],
+"f":[
+["бас","bas","también/y","b a s","","bas"],
+["баг","bag","equipo","b a g","","bag"],
+["ялсан","yalsan","ganó","ya l s a ng","","yálsang"]],
+"p":[
+["Тэр өндөр бас хүчтэй.","Ter öndör bas khüchtei.","Él es alto y también fuerte.",[],"ter ö́ndör bas juchtée."],
+["Миний баг ялсан.","Minii bag yalsan.","Mi equipo ganó.",[],"miníi bag yálsang."]],
+"g":["Los tres juegos","Cada julio se celebra el Наадам: lucha, tiro con arco y carreras de caballos de hasta treinta kilómetros, con jinetes niños. El luchador que gana baila imitando el vuelo del águila. Ulán Bator significa «héroe rojo».",[0,1]]},
+
+{"n":"La ropa",
+"w":[
+["дээл","deel","abrigo mongol","d ee · l","","deel"],
+["малгай","malgai","gorro","m a l g ai ·","","malgái"],
+["гутал","gutal","bota","g u t a l","","gútal"],
+["өмд","ömd","pantalón","ö m d","","ömd"],
+["бүс","büs","cinturón","b u s","","bus"],
+["цамц","tsamts","camisa","ts a m ts","","tsamts"]],
+"p":[
+["Энэ бол хуучин малгай.","Ene bol khuuchin malgai.","Este es un gorro viejo.",[],"éne bol júuching malgái."],
+["Энэ цамц хэд вэ?","Ene tsamts khed ve?","¿Cuánto cuesta esta camisa?",[],"éne tsamts jed ve?"]],
+"g":["Bolsillo de cintura","El дээл es una túnica larga que se cruza y se ata con una faja. Lo que queda por encima de la faja hace de bolsillo. El gorro no se tira al suelo ni se pisa, y no se cambia con otra persona.",[]]},
+
+{"n":"La ciudad",
+"w":[
+["дэлгүүр","delgüür","tienda","d e l g uu · r","","delgúur"],
+["зах","zakh","mercado","dz a j","","dzaj"],
+["гудамж","gudamj","calle","g u d a m dy","","gúdamdy"],
+["эмнэлэг","emneleg","hospital","e m n e l e g","","émneleg"],
+["зам","zam","camino","dz a m","","dzam"],
+["гүүр","güür","puente","g uu · r","","guur"]],
+"p":[
+["Би хот явах ёстой.","Bi khot yavakh yostoi.","Yo tengo que ir a la ciudad.",[],"bi jot yávaj yostói."],
+["Зам бол урт.","Zam bol urt.","El camino es largo.",[],"dzam bol urt."],
+["Би эмнэлэг явах ёстой.","Bi emneleg yavakh yostoi.","Yo tengo que ir al hospital.",[],"bi émneleg yávaj yostói."]],
+"g":["Media nación en una ciudad","Casi la mitad de los mongoles vive en Ulán Bator, y muchos lo hacen en barrios de yurtas, con su valla y su estufa. El resto del país es de los más vacíos del mundo: dos personas por kilómetro cuadrado.",[]]},
+
+{"n":"El dinero",
+"w":[
+["мөнгө","möngö","dinero/plata","m ö n g ö","","mö́ngö"],
+["үнэ","üne","precio","u n e","","úne"],
+["үнэтэй","ünetei","caro","u n e t ee ·","","unetée"],
+["хямд","khyamd","barato","j ya m d","","jyamd"],
+["төгрөг","tögrög","tugrik","t ö g r ö g","","tö́grög"],
+["зарах","zarakh","vender","dz a r a j","","dzáraj"]],
+"f":[
+["хэтэрхий","kheterkhii","demasiado","j e t e r j ii ·","","jeterjíi"],
+["худалдаж","khudaldaj","comerciando","j u d a l d a dy","","júdaldady"],
+["авсан","avsan","cogí/compré","a v s a ng","","ávsang"]],
+"p":[
+["Энэ хэтэрхий үнэтэй юм!","Ene kheterkhii ünetei yum!","¡Este es demasiado caro!",[],"éne jeterjíi unetée yum!"],
+["Чамд мөнгө байна уу?","Chamd möngö baina uu?","¿Tienes dinero?",[],"chamd mö́ngö báina uu?"],
+["Би ном худалдаж авсан.","Bi nom khudaldaj avsan.","Yo compré un libro.",[],"bi nom júdaldady ávsang."]],
+"g":["Redondo","төгрөг, la moneda, quiere decir «redondo». мөнгө es dinero y también plata, igual que en muchos países de América. Los billetes grandes llevan la cara de Gengis Kan.",[0,1,2]]},
+
+{"n":"De viaje",
+"w":[
+["машин","mashin","coche","m a sh i ng","","máshing"],
+["онгоц","ongots","avión/barco","o n g o ts","","óngots"],
+["галт тэрэг","galt tereg","tren","","","galt téreg"],
+["дугуй","dugui","bicicleta/rueda","d u g ui ·","","dugúi"],
+["аялах","ayalakh","viajar","a ya l a j","","áyalaj"],
+["буудал","buudal","parada/hotel","b uu · d a l","","búudal"]],
+"f":[
+["унаж","unaj","montando/montar","u n a dy","","únady"]],
+"p":[
+["Надад машин байна.","Nadad mashin baina.","Yo tengo un coche.",[],"nádad máshing báina."],
+["Тэр дугуй унаж чадахгүй.","Ter dugui unaj chadakhgüi.","Él no puede montar en bicicleta.",[],"ter dugúi únady chadajgúi."],
+["Тэр аялах дуртай.","Ter ayalakh durtai.","A él le gusta viajar.",[],"ter áyalaj durtái."]],
+"g":["Carro con fuego","галт тэрэг, el tren, es «carro con fuego». El Transmongoliano cruza el país de Rusia a China. En la frontera levantan los vagones y les cambian las ruedas, porque en China la vía es más estrecha.",[0,1,2]]},
+
+{"n":"Derecha e izquierda",
+"w":[
+["баруун","baruun","derecha/oeste","b a r uu · ng","","barúung"],
+["зүүн","züün","izquierda/este","dz uu · ng","","dzuung"],
+["урд","urd","delante/sur","u r d","","urd"],
+["хойт","khoit","detrás/norte","j oi · t","","joit"],
+["дотор","dotor","dentro","d o t o r","","dótor"],
+["гадна","gadna","fuera","g a d n a","","gádna"]],
+"f":[
+["тийшээ","tiishee","hacia allá","t ii · sh ee ·","","tíishee"],
+["чигээрээ","chigeeree","todo recto","ch i g ee · r ee ·","","chiguéeree"],
+["яваарай","yavaarai","ve/siga","ya v aa · r ai ·","","yaváarai"]],
+"p":[
+["Тийшээ хар.","Tiishee khar.","Mira hacia allá.",[],"tíishee jar."],
+["Чигээрээ яваарай.","Chigeeree yavaarai.","Sigue todo recto.",[],"chiguéeree yaváarai."]],
+"g":["De espaldas al norte","Como la puerta de la yurta mira al sur, «delante» es también el sur, «derecha» es el oeste e «izquierda», el este. Dentro, el lado oeste es el de los hombres y los invitados, y el este, el de las mujeres.",[0,1]]},
+
+{"n":"Cómo es",
+"w":[
+["залуу","zaluu","joven","dz a l uu ·","","dzalúu"],
+["хөгшин","khögshin","anciano","j ö g sh i ng","","jö́gshing"],
+["ухаантай","ukhaantai","listo","u j aa · n t ai ·","","ujáantai"],
+["хөөрхөн","khöörkhön","bonito","j öö · r j ö ng","","jö́örjöng"],
+["сайхан","saikhan","hermoso/bueno","s ai · j a ng","","sáijang"],
+["муу","muu","malo","m uu ·","","muu"]],
+"f":[
+["эр","er","hombre (varón)/hombre","e r","","er"],
+["суув","suuv","se sentó","s uu · v","","suuv"],
+["хооллоорой","khoollooroi","come (por favor)","j oo · l l oo · r oi ·","","joollóoroi"]],
+"p":[
+["Чи хөөрхөн.","Chi khöörkhön.","Tú eres bonita.",[],"chi jö́örjöng."],
+["Хөгшин эр суув.","Khögshin er suuv.","El hombre anciano se sentó.",[],"jö́gshing er suuv."],
+["Сайхан хооллоорой!","Saikhan khoollooroi!","¡Buen provecho!",[],"sáijang joollóoroi!"]],
+"g":["Come bonito","«Buen provecho» es «come hermosamente». сайхан es una de las palabras más usadas: vale para una canción, un paisaje, un sueño o un viaje. ухаантай es «con mente».",[0,1,2]]},
+
+{"n":"Los sentimientos",
+"w":[
+["хайр","khair","amor","j ai · r","","jair"],
+["өлсөх","ölsökh","tener hambre","ö l s ö j","","ö́lsöj"],
+["уйлах","uilakh","llorar","ui · l a j","","úilaj"],
+["инээх","ineekh","reír","i n ee · j","","inéej"],
+["айх","aikh","tener miedo","ai · j","","aij"],
+["санах","sanakh","echar de menos/recordar","s a n a j","","sánaj"]],
+"f":[
+["их","ikh","mucho","i j","","ij"],
+["өлсөж","ölsöj","teniendo hambre","ö l s ö dy","","ö́lsödy"],
+["бүү","büü","no (en órdenes)/no","b uu ·","","buu"],
+["ай","ai","ten miedo","ai ·","","ai"],
+["хайртай","khairtai","quiero (con amor)","j ai · r t ai ·","","jáirtai"]],
+"p":[
+["Би маш их өлсөж байна.","Bi mash ikh ölsöj baina.","Yo tengo muchísima hambre.",[],"bi mash ij ö́lsödy báina."],
+["Бүү ай.","Büü ai.","No tengas miedo.",[],"buu ai."],
+["Би чамд маш их хайртай.","Bi chamd mash ikh khairtai.","Yo te quiero muchísimo.",[],"bi chamd mash ij jáirtai."],
+["Хайр гэж юу вэ?","Khair gej yuu ve?","¿Qué es el amor?",[],"jair guedy yuu ve?"]],
+"g":["Con amor a ti","«Te quiero» es «yo a ti con amor»: otra vez -тай, «con». Se dice poco: los padres huelen la cabeza de sus hijos en vez de darles besos. Para decir «no» en una orden hay dos palabras, бүү y битгий.",[0,1,2,3]]},
+
+{"n":"Por favor",
+"w":[
+["тавтай морил","tavtai moril","bienvenido","","","tavtái móril"],
+["уучлаарай","uuchlaarai","perdón/perdona","uu · ch l aa · r ai ·","","uuchláarai"],
+["зүгээр","zügeer","no pasa nada/bien","dz u g ee · r","","dzuguéer"],
+["хүлээх","khüleekh","esperar","j u l ee · j","","juléej"],
+["итгэх","itgekh","creer/confiar","i t g e j","","ítguej"],
+["болох","bolokh","llegar a ser/poderse","b o l o j","","bóloj"]],
+"f":[
+["хүлээнэ","khüleene","espere","j u l ee · n e","","juléene"],
+["бүх","bükh","todo/todas","b u j","","buj"],
+["зүйл","züil","cosa/cosas","dz ui · l","","dzuil"],
+["намайг","namaig","a mí (acusativo)/me","n a m ai · g","","namáig"],
+["үнэхээр","ünekheer","de verdad","u n e j ee · r","","unejéer"]],
+"p":[
+["Энд хүлээнэ үү.","End khüleene üü.","Espere aquí, por favor.",[],"end juléene uu."],
+["Бүх зүйл сайхан болно.","Bükh züil saikhan bolno.","Todas las cosas irán bien.",[],"buj dzuil sáijang bólno."],
+["Намайг үнэхээр уучлаарай!","Namaig ünekheer uuchlaarai!","¡De verdad, perdóname!",[],"namáig unejéer uuchláarai!"]],
+"g":["Cabalga cómodo","«Bienvenido» es тавтай морил, «ven a caballo cómodamente»: морил viene de морь, caballo. Para pedir algo con educación se hace una pregunta, con үү: «¿esperará?».",[0,1,2]]},
+
+{"n":"La música",
+"w":[
+["хөгжим","khögjim","música","j ö g dy i m","","jö́gdyim"],
+["дуу","duu","canción","d uu ·","","duu"],
+["морин хуур","morin khuur","violín de cabeza de caballo","","","móring juur"],
+["хөөмий","khöömii","canto de garganta","j öö · m ii ·","","jö́ömii"],
+["үлгэр","ülger","cuento","u l g e r","","úlguer"],
+["дуучин","duuchin","cantante","d uu · ch i ng","","dúuching"]],
+"f":[
+["сонсдог","sonsdog","oigo/escucho","s o n s d o g","","sónsdog"],
+["дууг","duug","canción (acusativo)","d uu · g","","duug"]],
+"p":[
+["Би хөгжим сонсдог.","Bi khögjim sonsdog.","Yo escucho música.",[],"bi jö́gdyim sónsdog."],
+["Энэ бол миний дуу.","Ene bol minii duu.","Esta es mi canción.",[],"éne bol miníi duu."],
+["Бид энэ дууг мэднэ.","Bid ene duug medne.","Nosotros conocemos esta canción.",[],"bid éne duug médne."]],
+"g":["El violín del caballo","El морин хуур tiene dos cuerdas de crin y una cabeza de caballo tallada. Cuentan que un pastor lo hizo con los huesos y la crin de su caballo muerto. En el хөөмий, un solo cantante hace dos notas a la vez.",[0,1,2]]},
+
+{"n":"Los oficios",
+"w":[
+["ажил","ajil","trabajo","a dy i l","","ádyil"],
+["эмч","emch","médico","e m ch","","emch"],
+["жолооч","jolooch","conductor","dy o l oo · ch","","dyolóoch"],
+["тогооч","togooch","cocinero","t o g oo · ch","","togóoch"],
+["дарга","darga","jefe","d a r g a","","dárga"],
+["цэрэг","tsereg","soldado","ts e r e g","","tséreg"]],
+"f":[
+["эндээс","endees","de aquí","e n d ee · s","","endées"],
+["хол","khol","lejos","j o l","","jol"]],
+"p":[
+["Ажил бол ажил.","Ajil bol ajil.","El trabajo es el trabajo.",[],"ádyil bol ádyil."],
+["Тэр эмч үү?","Ter emch üü?","¿Él es médico?",[],"ter emch uu?"],
+["Түүний ажил эндээс хол биш.","Tüünii ajil endees khol bish.","Su trabajo no está lejos de aquí.",[],"túunii ádyil endées jol bish."]],
+"g":["-ч, el que lo hace","-ч convierte una cosa en un oficio: тогоо es olla, y тогооч, cocinero; жолоо, las riendas, y жолооч, conductor. Los coches de hoy todavía se llevan de las riendas.",[0,1,2]]},
+
+{"n":"El país",
+"w":[
+["Улаанбаатар","Ulaanbaatar","Ulán Bator","u l aa · n b aa · t a r","","ulaanbáatar"],
+["нийслэл","niislel","capital","n ii · s l e l","","níislel"],
+["говь","govi","desierto","g o v","","gov"],
+["хил","khil","frontera","j i l","","jil"],
+["ард","ard","pueblo (la gente)/pueblo","a r d","","ard"],
+["тосгон","tosgon","pueblo (el lugar)/aldea","t o s g o ng","","tósgong"]],
+"f":[
+["Монголоос","Mongoloos","de Mongolia","m o n g o l oo · s","","mongolóos"],
+["төрсөн","törsön","naciste/nací","t ö r s ö ng","","tö́rsöng"],
+["Монголд","Mongold","en Mongolia","m o n g o l d","","móngold"],
+["очиж","ochij","yendo","o ch i dy","","óchidy"],
+["үзсэн","üzsen","probaste/viste","u dz s e ng","","údzseng"]],
+"p":[
+["Би Монголоос ирсэн.","Bi Mongoloos irsen.","Yo vengo de Mongolia.",[],"bi mongolóos írseng."],
+["Чи хаана төрсөн бэ?","Chi khaana törsön be?","¿Dónde naciste tú?",[],"chi jáana tö́rsöng be?"],
+["Чи Монголд очиж үзсэн үү?","Chi Mongold ochij üzsen üü?","¿Has ido tú alguna vez a Mongolia?",[],"chi móngold óchidy údzseng uu?"]],
+"g":["Gobi quiere decir gobi","говь es un desierto de piedras y matas, y los de fuera lo convirtieron en nombre propio. Allí se encontraron en 1923 los primeros nidos con huevos de dinosaurio que se reconocieron como tales.",[0,1,2]]},
+
+{"n":"La historia",
+"w":[
+["хаан","khaan","kan/rey","j aa · ng","","jaang"],
+["хатан","khatan","reina","j a t a ng","","játang"],
+["эзэн","ezen","dueño/señor","e dz e ng","","édzeng"],
+["түүх","tüükh","historia","t uu · j","","tuuj"],
+["дайн","dain","guerra","d ai · ng","","daing"],
+["хүч","khüch","fuerza","j u ch","","juch"]],
+"f":[
+["дайнд","daind","a la guerra","d ai · n d","","daind"],
+["яръя","yarya","voy a contar","ya r ya","","yárya"]],
+"p":[
+["Би чамд нэг түүх яръя.","Bi chamd neg tüükh yarya.","Yo te voy a contar una historia.",[],"bi chamd neg tuuj yárya."],
+["Хэн дайнд дуртай гэж?","Khen daind durtai gej?","¿Pero a quién le gusta la guerra?",[],"jeng daind durtái guedy?"]],
+"g":["Чингис хаан","En mongol se llama Чингис хаан, y es el padre de la nación. Durante los setenta años de gobierno comunista casi no se podía nombrar. Hoy lleva su nombre el aeropuerto, y tiene una estatua a caballo de cuarenta metros.",[0,1]]},
+
+{"n":"Fuego y hierba",
+"w":[
+["гал","gal","fuego","g a l","","gal"],
+["газар","gazar","lugar/tierra","g a dz a r","","gádzar"],
+["өвс","övs","hierba","ö v s","","övs"],
+["цэцэг","tsetseg","flor","ts e ts e g","","tsétseg"],
+["ой","oi","bosque","oi ·","","oi"],
+["үүл","üül","nube","uu · l","","uul"]],
+"f":[
+["ойд","oid","en el bosque","oi · d","","oid"],
+["замаа","zamaa","mi camino","dz a m aa ·","","dzamáa"],
+["алдчихлаа","aldchikhlaa","he perdido","a l d ch i j l aa ·","","aldchijláa"]],
+"p":[
+["Би ойд замаа алдчихлаа.","Bi oid zamaa aldchikhlaa.","Yo he perdido mi camino en el bosque.",[],"bi oid dzamáa aldchijláa."]],
+"g":["El fuego de la casa","El fuego está en el centro de la yurta, y es sagrado: no se le echa basura ni agua, ni se apunta hacia él con un cuchillo o con los pies. En la estepa sin árboles se quema estiércol seco.",[0]]},
+
+{"n":"Noticias",
+"w":[
+["утас","utas","teléfono/hilo","u t a s","","útas"],
+["зурагт","zuragt","televisión","dz u r a g t","","dzúragt"],
+["сонин","sonin","periódico/novedad","s o n i ng","","sóning"],
+["мэдээ","medee","noticia","m e d ee ·","","medée"],
+["тог","tog","electricidad","t o g","","tog"],
+["гэрэл","gerel","luz","g e r e l","","guérel"]],
+"p":[
+["Сонин сайхан юу байна вэ?","Sonin saikhan yuu baina ve?","¿Qué novedad buena hay?",[],"sóning sáijang yuu báina ve?"],
+["Тэр сонин уншиж байна.","Ter sonin unshij baina.","Él está leyendo el periódico.",[],"ter sóning únshidy báina."]],
+"g":["¿Qué hay de nuevo?","сонин es algo interesante o nuevo, y también el periódico. Cuando se encuentran dos pastores, preguntan ¿сонин сайхан юу байна вэ? Y se contesta тайван, «paz», aunque haya mil novedades: esas se cuentan después.",[]]},
+
+{"n":"Verdad y mentira",
+"w":[
+["үнэн","ünen","verdad","u n e ng","","úneng"],
+["худал","khudal","mentira","j u d a l","","júdal"],
+["зөв","zöv","correcto","dz ö v","","dzöv"],
+["буруу","buruu","equivocado/culpa","b u r uu ·","","burúu"],
+["эрх чөлөө","erkh chölöö","libertad","","","erj chölö́ö"],
+["амьдрал","amidral","vida","a m d r a l","","ámdral"]],
+"f":[
+["ганц","gants","único/una sola","g a n ts","","gants"],
+["л","l","solo (partícula)/solo","l","","l"],
+["байдаг","baidag","hay (siempre)/existe","b ai · d a g","","báidag"]],
+"p":[
+["Чиний зөв.","Chinii zöv.","Tienes razón.",[],"chiníi dzöv."],
+["Миний буруу.","Minii buruu.","Es culpa mía.",[],"miníi burúu."],
+["Ганц л үнэн байдаг.","Gants l ünen baidag.","Solo hay una verdad.",[],"gants l úneng báidag."]],
+"g":["Tu correcto","«Tienes razón» es «tu correcto», y «es culpa mía», «mi equivocado». Con dos palabras basta. El periódico más antiguo del país se llama Үнэн, «La Verdad».",[0,1,2]]},
+
+{"n":"Refranes",
+"w":[
+["хүсэл","khüsel","deseo","j u s e l","","júsel"],
+["арга","arga","manera","a r g a","","árga"],
+["ухаан","ukhaan","mente/sabiduría","u j aa · ng","","ujáang"],
+["аз","az","suerte","a dz","","adz"],
+["мөрөөдөл","möröödöl","sueño (ilusión)/sueño","m ö r öö · d ö l","","mörö́ödöl"],
+["нөхөр","nökhör","marido/compañero","n ö j ö r","","nö́jör"]],
+"f":[
+["байвал","baival","si hay","b ai · v a l","","báival"],
+["бий","bii","hay (existe)/hay","b ii ·","","bii"],
+["бүр","bür","cada","b u r","","bur"],
+["алдаа","aldaa","error","a l d aa ·","","aldáa"],
+["гаргадаг","gargadag","comete","g a r g a d a g","","gárgadag"]],
+"p":[
+["Хүсэл байвал арга бий.","Khüsel baival arga bii.","Si hay deseo, hay manera.",[],"júsel báival árga bii."],
+["Хүн бүр алдаа гаргадаг.","Khün bür aldaa gargadag.","Cada persona comete errores.",[],"jung bur aldáa gárgadag."]],
+"g":["Querer es poder","Los mongoles adoran los refranes, y también los triples: «tres blancos del mundo», «tres vacíos». Un ejemplo: tres cosas blancas son el diente del que crece, el pelo del que envejece y los huesos del que muere.",[0,1]]},
+
+{"n":"Las letras",
+"w":[
+["үсэг","üseg","letra","u s e g","","úseg"],
+["босоо","bosoo","vertical","b o s oo ·","","bosóo"],
+["шүлэг","shüleg","poema","sh u l e g","","shúleg"],
+["утга","utga","significado","u t g a","","útga"],
+["хуудас","khuudas","página","j uu · d a s","","júudas"],
+["дуудах","duudakh","llamar","d uu · d a j","","dúudaj"]],
+"f":[
+["утгатай","utgatai","con significado","u t g a t ai ·","","utgatái"]],
+"p":[
+["Энэ ямар утгатай вэ?","Ene yamar utgatai ve?","¿Qué significado tiene este?",[],"éne yámar utgatái ve?"]],
+"g":["De arriba abajo","La escritura antigua se llama босоо бичиг, «escritura vertical». La trajo hacia 1204 un escriba uigur al que Gengis Kan hizo prisionero. Se lee de arriba abajo, y las líneas van de izquierda a derecha.",[0]]},
+
+{"n":"Hasta la vista",
+"w":[
+["уулзах","uulzakh","encontrarse","uu · l dz a j","","úuldzaj"],
+["харих","kharikh","volver a casa","j a r i j","","járij"],
+["мартах","martakh","olvidar","m a r t a j","","mártaj"],
+["дахин","dakhin","otra vez","d a j i ng","","dájing"],
+["хамт","khamt","juntos","j a m t","","jamt"],
+["амжилт","amjilt","éxito","a m dy i l t","","ámdyilt"]],
+"f":[
+["уулзая","uulzaya","nos vemos","uu · l dz a ya","","úuldzaya"],
+["гэртээ","gertee","a casa","g e r t ee ·","","guertée"],
+["харьцгаая","kharitsgaaya","volvamos","j a r ts g aa · ya","","jartsgáaya"],
+["биднийг","bidniig","a nosotros","b i d n ii · g","","bidníig"],
+["битгий","bitgii","no (por favor, no)/no","b i t g ii ·","","bitguíi"],
+["мартаарай","martaarai","olvides","m a r t aa · r ai ·","","martáarai"]],
+"p":[
+["Дараа уулзая.","Daraa uulzaya.","Nos vemos después.",[],"daráa úuldzaya."],
+["Гэртээ харьцгаая.","Gertee kharitsgaaya.","Volvamos a casa.",[],"guertée jartsgáaya."],
+["Биднийг битгий мартаарай!","Bidniig bitgii martaarai!","¡No nos olvides!",[],"bidníig bitguíi martáarai!"]],
+"g":["Leche para el camino","Cuando alguien se va de viaje, la madre salpica leche hacia sus huellas para que el camino sea blanco. No se mira atrás. баяртай, «adiós», es también «con alegría».",[0,1,2]]}]}

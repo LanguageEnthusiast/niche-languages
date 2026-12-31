@@ -62,4 +62,6 @@
 "ine":{"nombre":"Proto-Indo-European","donde":"the steppes north of the Black and Caspian Seas, according to the most accepted hypothesis"},
 "grk-ita":{"nombre":"Griko","donde":"a few villages of Salento, in Apulia, the heel of Italy: Calimera, Martano, Corigliano, Sternatia and their neighbours"},
 "ovd":{"nombre":"Elfdalian","donde":"the valley of Älvdalen, in the region of Dalarna, in central Sweden"},
-"ang":{"nombre":"Old English","donde":"England and southern Scotland, in the Anglo-Saxon kingdoms"}}
+"ang":{"nombre":"Old English","donde":"England and southern Scotland, in the Anglo-Saxon kingdoms"},
+"khk":{"nombre":"Mongolian","donde":"Mongolia and Inner Mongolia, in China"},
+"xng":{"nombre":"Genghis Khan's Mongolian","donde":"the Mongol Empire, from Korea to Hungary, with its centre on the rivers Onon and Kerulen"}}

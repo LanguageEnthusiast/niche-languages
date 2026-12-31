@@ -1,0 +1,49 @@
+{"titulo":"La Historia secreta de los mongoles",
+"texto":"Tres pasajes del libro que los mongoles escribieron sobre Gengis Kan poco después de su muerte: el origen, las flechas y el sueño del halcón. Toca una línea para ver la traducción y las palabras. Las palabras de los textos no salen en las lecciones.",
+
+"poemas":[
+{"a":"Historia secreta, § 1",
+"n":"El lobo y la cierva",
+"d":"siglo XIII",
+"c":"Las primeras líneas del libro. El Tengis es un lago o un mar que nadie ha sabido situar.",
+"v":[
+["Čingis Qaγan-u huǰa'ur de'ere tengeri-eče ǰaya'atu töregsen börte čino aǰu'u.","chinguis kagan-u judya-ur de-ere tengueri-eche dyaya-atu töregsen börte chino adyu-u.","El origen de Gengis Kan era un lobo azul grisáceo, nacido con un destino de arriba, del cielo.",[["huǰa'ur","judya-ur","origen"],["ǰaya'atu","dyaya-atu","con destino"],["börte","börte","azul grisáceo"],["čino","chino","lobo"]]],
+["Gergei in-ü γo'ai maral aǰi'ai. Tengis ketülǰü irebe.","guerguei in-ü go-ai maral adyi-ai. tenguis ketüldyü irebe.","Su esposa era una cierva clara. Vinieron cruzando el Tengis.",[["gergei","guerguei","esposa"],["maral","maral","cierva"],["ketülǰü","ketüldyü","cruzando"],["irebe","irebe","vino"]]],
+["Onan müren-ü teri'ün-e Burqan-Qaldun-a nutuγlaǰu","onan müren-ü teri-ün-e burkan-kaldun-a nutugladyu","Acamparon en el nacimiento del río Onon, en el monte Burkhan Khaldun,",[["müren-ü","müren-ü","del río"],["teri'ün-e","teri-ün-e","en la cabeza"],["nutuγlaǰu","nutugladyu","acampando"]]],
+["töregsen Batačiγan aǰu'u.","töregsen batachigan adyu-u.","y allí nació Batachigan.",[["töregsen","töregsen","nacido"]]]],
+"q":[
+["¿De dónde venía el destino del lobo?","Del cielo","Del mar","De un sueño"],
+["¿Con quién se casó el lobo?","Con una cierva","Con una loba","Con una princesa"],
+["¿Dónde acamparon?","En el nacimiento del Onon","En el desierto","En una ciudad"]]},
+
+{"a":"Historia secreta, §§ 19 y 22",
+"n":"Las cinco flechas",
+"d":"siglo XIII",
+"c":"Alan la Bella habla a sus hijos, que se pelean. La misma historia la contaba ya Esopo, con varas.",
+"v":[
+["Qabur nigen üdür ede tabun kö'üd-yen ǰergelen sa'ulǰu","kabur niguen üdür ede tabun kö-üd-yen dyerguelen sa-uldyu","Un día de primavera sentó en fila a estos cinco hijos suyos",[["qabur","kabur","primavera"],["ǰergelen","dyerguelen","en fila"],["sa'ulǰu","sa-uldyu","haciendo sentar"]]],
+["niǰi'ed müsüd quγuludqun ke'eǰü ögbe.","nidyi-ed müsüd kuguludkun ke-edyü ögbe.","y les dio una flecha a cada uno, diciendo: «Rompedlas».",[["niǰi'ed","nidyi-ed","una a cada uno"],["müsüd","müsüd","astas de flecha"],["quγuludqun","kuguludkun","rompedlas"],["ögbe","ögbe","dio"]]],
+["Ta tabun kö'üd min-u γaγča ke'eli-eče törebe.","ta tabun kö-üd min-u gagcha ke-eli-eche törebe.","«Vosotros, mis cinco hijos, nacisteis de un solo vientre.",[["γaγča","gagcha","único"],["ke'eli-eče","ke-eli-eche","del vientre"]]],
+["Γaγča γaγča bolu'asu tere niǰi'ed müsüd metü ken-e ber kilbar-a quγugdaqun ta.","gagcha gagcha bolu-asu tere nidyi-ed müsüd metü ken-e ber kilbar-a kugugdakun ta.","Si estáis solos, cualquiera os romperá fácilmente, como a esas flechas sueltas.",[["metü","metü","como"],["kilbar-a","kilbar-a","fácilmente"],["quγugdaqun","kugugdakun","seréis rotos"]]],
+["Tere čuγtai müsüd metü qamtu nigen eyeten bolu'asu","tere chugtai müsüd metü kamtu niguen eyeten bolu-asu","Si estáis juntos y de acuerdo, como aquellas flechas atadas,",[["čuγtai","chugtai","atadas en haz"],["qamtu","kamtu","juntos"],["eyeten","eyeten","de acuerdo"]]],
+["ken-e-ber kilbar-a yakin bolqun ta.","ken-e-ber kilbar-a yakin bolkun ta.","¿cómo va a poder nadie fácilmente con vosotros?».",[["yakin","yakin","cómo"]]]],
+"q":[
+["¿Qué les dio a sus hijos?","Una flecha a cada uno","Un caballo","Un arco"],
+["¿Qué pasa con las flechas atadas?","Que no se rompen","Que vuelan más","Que se pierden"],
+["¿Qué les pide?","Que estén unidos","Que se casen","Que se vayan"]]},
+
+{"a":"Historia secreta, §§ 62 y 63",
+"n":"El sueño del halcón",
+"d":"siglo XIII",
+"c":"Dei Sechen, el padre de Börte, le cuenta a Yesügei por qué lo estaba esperando.",
+"v":[
+["Ene kö'ün čin-u nidün-dür-yen γaltu ni'ur-tur-yan geretü kö'ün bi.","ene kö-ün chin-u nidün-dür-yen galtu ni-ur-tur-yan gueretü kö-ün bi.","«Este hijo tuyo tiene fuego en los ojos y luz en el rostro.",[["γaltu","galtu","con fuego"],["geretü","gueretü","con luz"]]],
+["Yesügei quda bi ene süni ǰe'üdün ǰe'üdülebe.","yesüguei kuda bi ene süni dye-üdün dye-üdülebe.","Consuegro Yesügei, esta noche yo he soñado un sueño.",[["quda","kuda","consuegro"],["süni","süni","noche"],["ǰe'üdülebe","dye-üdülebe","soñé"]]],
+["Bi čaγan šinqor naran sara qoyar-i adqun nisčü ireǰü","bi chagan shinkor naran sara koyar-i adkun nischü iredyü","Un halcón blanco vino volando con el sol y la luna en las garras",[["čaγan","chagan","blanco"],["šinqor","shinkor","halcón gerifalte"],["adqun","adkun","agarrando"],["nisčü","nischü","volando"]]],
+["γar de'ere min-u tu'uba.","gar de-ere min-u tu-uba.","y se posó en mi mano.",[["γar de'ere","gar de-ere","sobre la mano"],["tu'uba","tu-uba","se posó"]]],
+["Je'üdün sain ǰe'üdülebe. Ya'un ǰe'üdün aqu ta!","je-üdün sain dye-üdülebe. ya-un dye-üdün aku ta!","He soñado un buen sueño. ¡Qué sueño erais vosotros!",[["sain","sain","bueno"],["ya'un","ya-un","qué"]]],
+["Kiyad irgen-ü sülder ireǰü ǰa'aγaγsan aǰu'u.","kiyad irguen-ü sülder iredyü dya-agagsan adyu-u.","Era el espíritu de los kiyad, que venía a avisar».",[["irgen-ü","irguen-ü","del pueblo"],["sülder","sülder","espíritu protector"],["ǰa'aγaγsan","dya-agagsan","avisado"]]]],
+"q":[
+["¿Qué llevaba el halcón?","El sol y la luna","Una flecha","Una carta"],
+["¿Dónde se posó?","En su mano","En la tienda","En un árbol"],
+["¿Qué entiende Dei Sechen?","Que el sueño anunciaba a Temüjin","Que va a nevar","Que ha perdido el halcón"]]}]}

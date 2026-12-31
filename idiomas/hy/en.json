@@ -8,14 +8,14 @@
 "w":[
 ["hello","bah-REV","","b ah r ev"],
 ["good morning","bah-REE lwees"],
-["thank you","uhsh-nor-hah-kah-loo-TʰYOON","","sh n oh r h ah k ah l oo tʰ y oo n"],
+["thank you","uhsh-nor-hah-kah-loo-TʰYOON","","sh n oh r h ah k ah l oo · tʰ y oo · n"],
 ["yes","ah-YOH","","ah y oh"],
 ["no","vochʰ","","voh chʰ"],
-["goodbye","tsʰuh-teh-soo-TʰYOON","","tsʰ t eh s oo tʰ y oo n"]],
+["goodbye","tsʰuh-teh-soo-TʰYOON","","tsʰ t eh s oo · tʰ y oo · n"]],
 "f":[
 ["kind","bah-REE","","b ah r ee"],
 ["be","yeh-GHEER","","yeh gh ee r"],
-["patience","hahm-beh-roo-TʰYAHN","","h ah m b eh r oo tʰ y ah n"],
+["patience","hahm-beh-roo-TʰYAHN","","h ah m b eh r oo · tʰ y ah n"],
 ["for","hah-MAHR","","h ah m ah r"]],
 "p":[
 ["Be kind.","bah-REE yeh-GHEER"],
@@ -25,10 +25,10 @@
 {"n":"I and you",
 "w":[
 ["I/are","yes","","yeh s"],
-["you","doo","","d oo"],
+["you","doo","","d oo ·"],
 ["he/she","nah","","n ah"],
 ["we","menkʰ","","m eh n kʰ"],
-["you all/you (polite)/you","dookʰ","","d oo kʰ"],
+["you all/you (polite)/you","dookʰ","","d oo · kʰ"],
 ["they","nuh-RAHNKʰ","","n r ah n kʰ"]],
 "f":[
 ["don't know","chʰuh-gee-TEM","","chʰ g ee t eh m"],
@@ -47,14 +47,14 @@
 ["woman","keen","","k ee n"],
 ["child","yeh-reh-KHAH","","yeh r eh kh ah"],
 ["friend","uhn-KER","","uh n k eh r"],
-["name","ah-NOON","","ah n oo n"]],
+["name","ah-NOON","","ah n oo · n"]],
 "f":[
 ["am","em","","eh m"],
 ["the man","tuh-ghah-MAHR-duh","","t gh ah m ah r d uh"],
 ["young","yeh-ree-tah-SAHRD","","yeh r ee t ah s ah r d"],
 ["was","er","","eh r"],
-["have","oo-NEN","","oo n eh n"],
-["twelve","tahs-ner-KOO","","t ah s n eh r k oo"]],
+["have","oo-NEN","","oo · n eh n"],
+["twelve","tahs-ner-KOO","","t ah s n eh r k oo ·"]],
 "p":[
 ["I am a woman.","yes keen em"],
 ["The man was young.","tuh-ghah-MAHR-duh yeh-ree-tah-SAHRD er"],
@@ -66,17 +66,17 @@
 ["mother","mighr","","m ah y r"],
 ["father","highr","","h ah y r"],
 ["brother","yegh-BIGHR","","yeh gh b ah y r"],
-["sister","kʰweer","","kʰ oo y r"],
+["sister","kʰweer","","kʰ oo · y r"],
 ["son","vor-DEE","","voh r d ee"],
-["daughter","doostr","","d oo s t r"]],
+["daughter","doostr","","d oo · s t r"]],
 "f":[
 ["my mum","my-REE-kuhs","","m ah y r ee k s"],
 ["at home","tahn","","t ah n n"],
 ["is","eh","","eh"],
-["I have/have","oo-NEM","","oo n eh m"],
-["sisters","kʰwee-RER","","kʰ oo y r eh r"],
+["I have/have","oo-NEM","","oo · n eh m"],
+["sisters","kʰwee-RER","","kʰ oo · y r eh r"],
 ["the brother","yegh-BY-ruh","","yeh gh b ah y r uh"],
-["writing/writes","guh-ROOM","","g r oo m"]],
+["writing/writes","guh-ROOM","","g r oo · m"]],
 "p":[
 ["My mum is at home.","my-REE-kuhs tahn eh"],
 ["I have sisters.","yes oo-NEM kʰwee-RER"],
@@ -88,13 +88,13 @@
 ["grandfather","pah-PEEK","","p ah p ee k"],
 ["grandmother","tah-TEEK","","t ah t ee k"],
 ["family","uhn-tah-NEEKʰ","","uh n t ah n ee kʰ"],
-["husband","ah-moo-SEEN","","ah m oo s ee n"],
+["husband","ah-moo-SEEN","","ah m oo · s ee n"],
 ["neighbour","hah-reh-VAHN","","h ah r ev ah n"],
-["guest","hyoor","","h y oo r"]],
+["guest","hyoor","","h y oo · r"]],
 "f":[
 ["come on/come","yeh-KEKʰ","","yeh k eh kʰ"],
 ["let's go back","veh-rah-dahrr-NAHNKʰ","","v eh r ah d ah rr n ah n kʰ"],
-["hotel","hyoo-rah-NOTSʰ","","h y oo r ah n oh tsʰ"]],
+["hotel","hyoo-rah-NOTSʰ","","h y oo · r ah n oh tsʰ"]],
 "p":[
 ["Come on, let's go back to the hotel.","yeh-KEKʰ veh-rah-dahrr-NAHNKʰ hyoo-rah-NOTSʰ"]],
 "g":["A place for guests","From հյուր, guest, comes հյուրանոց, hotel: -անոց is “the place for”. Armenian makes a great many words this way, by joining pieces together."]},
@@ -102,7 +102,7 @@
 {"n":"Bread and salt",
 "w":[
 ["bread","hahtsʰ","","h ah tsʰ"],
-["water","joor","","dy oo r"],
+["water","joor","","dy oo · r"],
 ["milk","kahtʰ","","k ah tʰ"],
 ["cheese","pah-NEER","","p ah n ee r"],
 ["meat","mees","","m ee s"],
@@ -110,8 +110,8 @@
 "f":[
 ["didn't buy","chʰuhg-NETSʰ","","chʰ g n eh tsʰ"],
 ["add","ah-veh-lahtsʰ-REKʰ","","ah v eh l ah tsʰ r eh kʰ"],
-["eating/eat","oo-TOOM","","oo t oo m"],
-["in the well","juhr-hoh-ROOM","","dy r h oh r oo m"],
+["eating/eat","oo-TOOM","","oo · t oo · m"],
+["in the well","juhr-hoh-ROOM","","dy r h oh r oo · m"],
 ["there was no","chʰuh-KAHR","","chʰ k ah r"]],
 "p":[
 ["He didn't buy bread.","nah hahtsʰ chʰuhg-NETSʰ"],
@@ -123,18 +123,18 @@
 {"n":"Wine and pomegranates",
 "w":[
 ["tea","tʰay","","tʰ eh y"],
-["coffee","soorch","","s oo r ch"],
+["coffee","soorch","","s oo · r ch"],
 ["wine","gee-NEE","","g ee n ee"],
 ["apple","khuhn-DZOR","","kh n dz oh r"],
 ["grape","khah-GHOGH","","kh ah gh oh gh"],
-["pomegranate","noorr","","n oo rr"]],
+["pomegranate","noorr","","n oo · rr"]],
 "f":[
 ["that","dah","","d ah"],
-["drinking/drinks","khuh-MOOM","","kh m oo m"],
+["drinking/drinks","khuh-MOOM","","kh m oo · m"],
 ["not (with a verb)/not","chʰee","","chʰ ee"],
 ["drew","nuh-kah-RETSʰ","","n k ah r eh tsʰ"],
 ["the grapes","khah-GHOH-ghuh","","kh ah gh oh gh uh"],
-["sour","tʰuh-TʰOO","","tʰ tʰ oo"]],
+["sour","tʰuh-TʰOO","","tʰ tʰ oo ·"]],
 "p":[
 ["Is that coffee?","dah soorch eh"],
 ["He drew an apple.","nah khuhn-DZOR nuh-kah-RETSʰ"],
@@ -144,9 +144,9 @@
 
 {"n":"The house",
 "w":[
-["house","toon","","t oo n"],
-["door","doorr","","d oo rr"],
-["window","pah-too-HAHN","","p ah t oo h ah n"],
+["house","toon","","t oo · n"],
+["door","doorr","","d oo · rr"],
+["window","pah-too-HAHN","","p ah t oo · h ah n"],
 ["table","seh-GHAHN","","s eh gh ah n"],
 ["chair","ah-TʰORR","","ah tʰ oh rr"],
 ["bed","mah-chah-KAHL","","m ah h ch ah k ah l"]],
@@ -155,7 +155,7 @@
 ["this","sah","","s ah"],
 ["is not","chʰeh","","chʰ eh"],
 ["opened","bah-TSʰETSʰ","","b ah tsʰ eh tsʰ"],
-["the door","DOO-rruh","","d oo rr uh"]],
+["the door","DOO-rruh","","d oo · rr uh"]],
 "p":[
 ["Go home.","guh-NAH toon"],
 ["This is not a table.","sah seh-GHAHN chʰeh"],
@@ -165,18 +165,18 @@
 
 {"n":"Animals at home",
 "w":[
-["dog","shoon","","sh oo n"],
-["cat","kah-TOO","","k ah t oo"],
+["dog","shoon","","sh oo · n"],
+["cat","kah-TOO","","k ah t oo ·"],
 ["horse","dzee","","dz ee"],
 ["cow","kov","","k oh v"],
 ["sheep","vochʰ-KHAHR","","voh chʰ kh ah r"],
-["bird","tʰuhrr-CHʰOON","","tʰ rr chʰ oo n"]],
+["bird","tʰuhrr-CHʰOON","","tʰ rr chʰ oo · n"]],
 "f":[
-["my cat","kah-TOOS","","k ah t oo s"],
-["my dog","shoo-nuhs","","sh oo n s"],
+["my cat","kah-TOOS","","k ah t oo · s"],
+["my dog","shoo-nuhs","","sh oo · n s"],
 ["ran away","pʰah-KHAHV","","pʰ ah kh ah v"],
-["the birds","tʰuhrr-chʰoo-NEH-ruh","","tʰ rr chʰ oo n n eh r uh"],
-["flying","tʰuhrr-CHʰOOM","","tʰ rr chʰ oo m"],
+["the birds","tʰuhrr-chʰoo-NEH-ruh","","tʰ rr chʰ oo · n n eh r uh"],
+["flying","tʰuhrr-CHʰOOM","","tʰ rr chʰ oo · m"],
 ["are (they)/are","en","","eh n"]],
 "p":[
 ["My cat is hungry.","kah-TOOS soh-VAHTS eh"],
@@ -186,19 +186,19 @@
 
 {"n":"Wild animals",
 "w":[
-["fish","dzook","","dz oo k"],
+["fish","dzook","","dz oo · k"],
 ["wolf","gighl","","g ah y l"],
-["lion","ah-RRYOOTS","","ah rr y oo ts"],
+["lion","ah-RRYOOTS","","ah rr y oo · ts"],
 ["bear","ahrj","","ah r dy"],
 ["eagle","ahr-TSEEV","","ah r ts ee v"],
-["camel","ooght","","oo gh t"]],
+["camel","ooght","","oo · gh t"]],
 "f":[
-["the lion","ah-RRYOO-tsuh","","ah rr y oo ts uh"],
+["the lion","ah-RRYOO-tsuh","","ah rr y oo · ts uh"],
 ["animal","ken-dah-NEE","","k eh n d ah n ee"],
 ["here","eyes-TEGH","","ah y s t eh gh"],
-["lives/living","ah-PROOM","","ah p r oo m"],
+["lives/living","ah-PROOM","","ah p r oo · m"],
 ["the bear","AHR-juh","","ah r dy uh"],
-["growling","muhrrn-CHʰOOM","","m rr n chʰ oo m"]],
+["growling","muhrrn-CHʰOOM","","m rr n chʰ oo · m"]],
 "p":[
 ["The lion is an animal.","ah-RRYOO-tsuh ken-dah-NEE eh"],
 ["A bear lives here.","eyes-TEGH ah-PROOM eh ahrj"],
@@ -208,17 +208,17 @@
 {"n":"The sky",
 "w":[
 ["sun","ah-REV","","ah r ev"],
-["moon","loo-SEEN","","l oo s ee n"],
+["moon","loo-SEEN","","l oo · s ee n"],
 ["star","ahstgh","","ah s t gh"],
 ["sky","yer-KEENKʰ","","yeh r k ee n kʰ"],
 ["rain","ahndz-REV","","ah n dz r ev"],
-["snow","dzyoon","","dz y oo n"]],
+["snow","dzyoon","","dz y oo · n"]],
 "f":[
-["the moon","loo-SEE-nuh","","l oo s ee n uh"],
+["the moon","loo-SEE-nuh","","l oo · s ee n uh"],
 ["atmosphere","muhtʰ-noh-LORT","","m tʰ n oh l oh r t"],
-["doesn't have","chʰoo-NEE","","chʰ oo n ee"],
-["hating/hate","ah-TOOM","","ah t oo m"],
-["the snow","DZYOO-nuh","","dz y oo n uh"]],
+["doesn't have","chʰoo-NEE","","chʰ oo · n ee"],
+["hating/hate","ah-TOOM","","ah t oo · m"],
+["the snow","DZYOO-nuh","","dz y oo · n uh"]],
 "p":[
 ["The moon doesn't have an atmosphere.","loo-SEE-nuh muhtʰ-noh-LORT chʰoo-NEE"],
 ["I hate the snow.","ah-TOOM em DZYOO-nuh"]],
@@ -236,8 +236,8 @@
 ["the tree","TSAH-rruh","","ts ah rr uh"],
 ["fell down/fell","uhn-KAHV","","uh n k ah v"],
 ["plant","tuhn-KEKʰ","","t n k eh kʰ"],
-["swimming/swims","loh-GHOOM","","l oh gh oo m"],
-["in the river","geh-TOOM","","g eh t oo m"],
+["swimming/swims","loh-GHOOM","","l oh gh oo · m"],
+["in the river","geh-TOOM","","g eh t oo · m"],
 ["the flowers","tsah-gheek-NEH-ruh","","ts ah gh ee k n eh r uh"],
 ["withered","chʰoh-rah-TSʰAHN","","chʰ oh r ah tsʰ ah n"]],
 "p":[
@@ -253,14 +253,14 @@
 ["white","uhs-pee-TAHK","","s p ee t ah k"],
 ["black","sev","","s ev"],
 ["green","kah-NAHCHʰ","","k ah n ah chʰ"],
-["blue","kah-POOYT","","k ah p oo y t"],
+["blue","kah-POOYT","","k ah p oo · y t"],
 ["yellow","deh-GHEEN","","d eh gh ee n"]],
 "f":[
 ["this (with a noun)/this","eyes","","ah y s"],
 ["the apple","khuhn-DZOH-ruh","","kh n dz oh r uh"],
 ["the apples","khuhn-dzor-NEH-ruh","","kh n dz oh r n eh r uh"],
-["the blue one","kah-POOYTN","","k ah p oo y t n"],
-["want/wanting","oo-ZOOM","","oo z oo m"]],
+["the blue one","kah-POOYTN","","k ah p oo · y t n"],
+["want/wanting","oo-ZOOM","","oo · z oo · m"]],
 "p":[
 ["This apple is red.","eyes khuhn-DZOH-ruh kahr-MEER eh"],
 ["The bear is black.","AHR-juh sev eh"],
@@ -271,13 +271,13 @@
 {"n":"From one to six",
 "w":[
 ["one","mek","","m eh k"],
-["two","yer-KOO","","yeh r k oo"],
+["two","yer-KOO","","yeh r k oo ·"],
 ["three","yeh-REKʰ","","yeh r eh kʰ"],
 ["four","chʰors","","chʰ oh r s"],
 ["five","heeng","","h ee n g"],
 ["six","vetsʰ","","v eh tsʰ"]],
 "f":[
-["has","oo-NEE","","oo n ee"],
+["has","oo-NEE","","oo · n ee"],
 ["the book","geerkʰn","","g ee r kʰ n"],
 ["costs","ahr-ZHEH","","ah r zh eh"],
 ["dollars/dollar","doh-LAHR","","d oh l ah r"],
@@ -292,10 +292,10 @@
 {"n":"From seven to a thousand",
 "w":[
 ["seven","yotʰ","","y oh tʰ"],
-["eight","ootʰ","","oo tʰ"],
+["eight","ootʰ","","oo · tʰ"],
 ["nine","EE-nuh","","ee n uh"],
 ["ten","TAH-suh","","t ah s uh"],
-["hundred","hah-RYOOR","","h ah r y oo r"],
+["hundred","hah-RYOOR","","h ah r y oo · r"],
 ["thousand","hah-ZAHR","","h ah z ah r"]],
 "f":[
 ["minutes/minute","rroh-PEH","","rr oh p eh"],
@@ -306,7 +306,7 @@
 
 {"n":"The body",
 "w":[
-["head","guh-LOOKH","","g l oo kh"],
+["head","guh-LOOKH","","g l oo · kh"],
 ["eye","ahchʰkʰ","","ah chʰ kʰ"],
 ["hand","dzerrkʰ","","dz eh rr kʰ"],
 ["foot/leg","votkʰ","","voh t kʰ"],
@@ -316,7 +316,7 @@
 ["close","pʰah-KEKʰ","","pʰ ah k eh kʰ"],
 ["your eyes/the eyes","ahchʰ-KʰEH-ruh","","ah chʰ kʰ eh r uh"],
 ["my leg","vot-kʰuhs","","voh t kʰ s"],
-["hurts","tsʰah-VOOM","","tsʰ ah v oo m"],
+["hurts","tsʰah-VOOM","","tsʰ ah v oo · m"],
 ["open (to several)/open","bah-TSʰEKʰ","","b ah tsʰ eh kʰ"],
 ["your mouth/the mouth","beh-RAH-nuh","","b eh r ah n uh"]],
 "p":[
@@ -365,7 +365,7 @@
 "w":[
 ["to go","guh-NAHL","","g n ah l"],
 ["to come","gahl","","g ah l"],
-["to eat","oo-TEL","","oo t eh l"],
+["to eat","oo-TEL","","oo · t eh l"],
 ["to drink","khuh-MEL","","kh m eh l"],
 ["to sleep","kʰuh-NEL","","kʰ n eh l"],
 ["to see","tes-NEL","","t eh s n eh l"]],
@@ -386,11 +386,11 @@
 ["to read","kahr-DAHL","","k ah r d ah l"],
 ["to write","guh-REL","","g r eh l"],
 ["to know","ee-mah-NAHL","","ee m ah n ah l"],
-["to want","oo-ZEL","","oo z eh l"],
+["to want","oo-ZEL","","oo · z eh l"],
 ["to work","ahsh-khah-TEL","","ah sh kh ah t eh l"]],
 "f":[
 ["start","uhs-KSEER","","s k s ee r"],
-["keep/continue","shah-roo-nah-KEER","","sh ah r oo n ah k ee r"],
+["keep/continue","shah-roo-nah-KEER","","sh ah r oo · n ah k ee r"],
 ["speaking","khoh-SEH-luh","","kh oh s eh l uh"],
 ["writing (the act)/writing","guh-REH-luh","","g r eh l uh"]],
 "p":[
@@ -412,7 +412,7 @@
 ["hot (weather)/hot","shog","","sh oh g"],
 ["ate","keh-RAH","","k eh r ah"],
 ["come (to one person)/come","ah-REE","","ah r ee"],
-["cold (weather)/cold","tsʰoort","","tsʰ oo r t"]],
+["cold (weather)/cold","tsʰoort","","tsʰ oo · r t"]],
 "p":[
 ["Today it is hot.","eye-SOR shog eh"],
 ["Yesterday I ate an apple.","yeh-REK yes khuhn-DZOR keh-RAH"],
@@ -422,8 +422,8 @@
 
 {"n":"The week",
 "w":[
-["Monday","yer-koo-shahb-TʰEE","","yeh r k oo sh ah b tʰ ee"],
-["Friday","oor-BAHTʰ","","oo r b ah tʰ"],
+["Monday","yer-koo-shahb-TʰEE","","yeh r k oo · sh ah b tʰ ee"],
+["Friday","oor-BAHTʰ","","oo · r b ah tʰ"],
 ["Saturday/week","shah-BAHTʰ","","sh ah b ah tʰ"],
 ["Sunday","kee-rah-KEE","","k ee r ah k ee"],
 ["month","ah-MEES","","ah m ee s"],
@@ -438,9 +438,9 @@
 
 {"n":"The seasons",
 "w":[
-["spring","gah-ROON","","g ah r oo n"],
+["spring","gah-ROON","","g ah r oo · n"],
 ["summer","ah-MAHRR","","ah m ah rr"],
-["autumn/fall","ah-SHOON","","ah sh oo n"],
+["autumn/fall","ah-SHOON","","ah sh oo · n"],
 ["winter","dzuh-MERR","","dz m eh rr"],
 ["wind","kʰah-MEE","","kʰ ah m ee"],
 ["hour/hours","zhahm","","zh ah m"]],
@@ -448,7 +448,7 @@
 ["the hour","ZHAH-muh","","zh ah m uh"],
 ["seven o'clock","yotʰn","","y oh tʰ n"],
 ["the wind","kʰah-MEEN","","kʰ ah m ee n"],
-["blowing","pʰuh-CHʰOOM","","pʰ chʰ oo m"],
+["blowing","pʰuh-CHʰOOM","","pʰ chʰ oo · m"],
 ["we waited/waited","uhs-pah-seh-TSʰEENKʰ","","s p ah s eh tsʰ ee n kʰ"]],
 "p":[
 ["It is seven o'clock.","ZHAH-muh yotʰn eh"],
@@ -460,13 +460,13 @@
 "w":[
 ["city","kʰah-GHAHKʰ","","kʰ ah gh ah kʰ"],
 ["street","pʰoh-GHOTSʰ","","pʰ oh gh oh tsʰ"],
-["shop","khah-NOOTʰ","","kh ah n oo tʰ"],
+["shop","khah-NOOTʰ","","kh ah n oo · tʰ"],
 ["school","duh-PROTSʰ","","d p r oh tsʰ"],
-["market","shoo-KAH","","sh oo k ah"],
+["market","shoo-KAH","","sh oo · k ah"],
 ["road","chah-nah-PAHRH","","ch ah n ah p ah r h"]],
 "f":[
-["in the city","kʰah-ghah-KʰOOM","","kʰ ah gh ah kʰ oo m"],
-["in the shop","khah-noo-TʰOOM","","kh ah n oo tʰ oo m"]],
+["in the city","kʰah-ghah-KʰOOM","","kʰ ah gh ah kʰ oo · m"],
+["in the shop","khah-noo-TʰOOM","","kh ah n oo · tʰ oo · m"]],
 "p":[
 ["Go to school.","guh-NAH duh-PROTSʰ"],
 ["I live in the city.","yes ah-PROOM em kʰah-ghah-KʰOOM"],
@@ -479,10 +479,10 @@
 ["who","ov","","oh v"],
 ["where","vor-TEGH","","voh r t eh gh"],
 ["when","yerb","","yeh r b"],
-["why","een-CHʰOO","","ee n chʰ oo"],
+["why","een-CHʰOO","","ee n chʰ oo ·"],
 ["how","eenchʰ-PES","","ee n chʰ p eh s"]],
 "f":[
-["starts/starting","uhsks-VOOM","","s k s v oo m"],
+["starts/starting","uhsks-VOOM","","s k s v oo · m"],
 ["said","ah-SAHTSʰ","","ah s ah tsʰ"],
 ["your mother","my-ruhd","","m ah y r d"],
 ["my tea","tʰeh-yuhs","","tʰ eh y s"]],
@@ -498,8 +498,8 @@
 ["book","geerkʰ","","g ee r kʰ"],
 ["letter","nah-MAHK","","n ah m ah k"],
 ["word","bahrr","","b ah rr"],
-["language","leh-ZOO","","l eh z oo"],
-["teacher","oo-soo-TSʰEECHʰ","","oo s oo tsʰ ee chʰ"],
+["language","leh-ZOO","","l eh z oo ·"],
+["teacher","oo-soo-TSʰEECHʰ","","oo · s oo · tsʰ ee chʰ"],
 ["question","hahrtsʰ","","h ah r tsʰ"]],
 "f":[
 ["open (to one person)/open","bah-TSʰEER","","b ah tsʰ ee r"],
@@ -507,7 +507,7 @@
 ["sold","vah-chah-rreh-TSʰEE","","v ah ch ah rr eh tsʰ ee"],
 ["received","uhs-tah-TSʰAH","","s t ah tsʰ ah"],
 ["your letter","nah-MAH-kuhd","","n ah m ah k d"],
-["languages","leh-zoo-NER","","l eh z oo n eh r"],
+["languages","leh-zoo-NER","","l eh z oo · n eh r"],
 ["know","gee-TEKʰ","","g ee t eh kʰ"]],
 "p":[
 ["Open the book.","bah-TSʰEER GEER-kʰuh"],
@@ -519,13 +519,13 @@
 {"n":"The country",
 "w":[
 ["country","yer-KEER","","yeh r k ee r"],
-["village","gyoogh","","g y oo gh"],
+["village","gyoogh","","g y oo · gh"],
 ["homeland","hy-reh-NEEKʰ","","h ah y r eh n ee kʰ"],
 ["Armenia","hah-yahs-TAHN","","h ah y ah s t ah n"],
 ["Armenian","hah-yeh-REN","","h ah y eh r eh n"],
-["peace","khah-ghah-ghoo-TʰYOON","","kh ah gh ah gh oo tʰ y oo n"]],
+["peace","khah-ghah-ghoo-TʰYOON","","kh ah gh ah gh oo · tʰ y oo · n"]],
 "f":[
-["loving/love/loves","see-ROOM","","s ee r oo m"],
+["loving/love/loves","see-ROOM","","s ee r oo · m"],
 ["my country","yer-KEE-ruhs","","yeh r k ee r s"],
 ["Japan","chah-poh-NYAHN","","ch ah p oh n ee ah n"],
 ["the Armenian language/Armenian","hah-yeh-REH-nuh","","h ah y eh r eh n uh"],
@@ -539,13 +539,13 @@
 {"n":"Life",
 "w":[
 ["love","ser","","s eh r"],
-["joy","oo-rah-khoo-TʰYOON","","oo r ah kh oo tʰ y oo n"],
+["joy","oo-rah-khoo-TʰYOON","","oo · r ah kh oo · tʰ y oo · n"],
 ["fear","vahkh","","v ah kh"],
 ["dream","yeh-RAHZ","","yeh r ah z"],
 ["life","kyahnkʰ","","k y ah n kʰ"],
 ["death","mah","","m ah h"]],
 "f":[
-["the water","JOO-ruh","","dy oo r uh"],
+["the water","JOO-ruh","","dy oo · r uh"],
 ["without","ah-RRAHNTSʰ","","ah rr ah n tsʰ"],
 ["jealousy","khahn-DEE","","kh ah n d ee"],
 ["there is no","chʰuh-KAH","","chʰ k ah"]],
@@ -562,14 +562,14 @@
 ["plane","eenkʰ-nah-TʰEERR","","ee n kʰ n ah tʰ ee rr"],
 ["ticket","toms","","t oh m s"],
 ["money","pʰogh","","pʰ oh gh"],
-["bridge","kah-MOORJ","","k ah m oo r dy"]],
+["bridge","kah-MOORJ","","k ah m oo · r dy"]],
 "f":[
-["have (you)/have","oo-NES","","oo n eh s"],
-["don't have","chʰoo-NEM","","chʰ oo n eh m"],
+["have (you)/have","oo-NES","","oo · n eh s"],
+["don't have","chʰoo-NEM","","chʰ oo · n eh m"],
 ["me/to me","eendz","","ee n dz"],
 ["needed/need","petkʰ","","p eh t kʰ"],
-["sleeping/sleeps","kʰuh-NOOM","","kʰ n oo m"],
-["in the car","meh-kʰeh-nah-YOOM","","m eh kʰ eh n ah y oo m"]],
+["sleeping/sleeps","kʰuh-NOOM","","kʰ n oo · m"],
+["in the car","meh-kʰeh-nah-YOOM","","m eh kʰ eh n ah y oo · m"]],
 "p":[
 ["Do you have a ticket?","toms oo-NES"],
 ["I don't have a car.","yes meh-kʰeh-NAH chʰoo-NEM"],
@@ -581,13 +581,13 @@
 "w":[
 ["song","yerg","","yeh r g"],
 ["dance","pahr","","p ah r"],
-["music","yeh-rahzhsh-too-TʰYOON","","yeh r ah zh sh t oo tʰ y oo n"],
+["music","yeh-rahzhsh-too-TʰYOON","","yeh r ah zh sh t oo · tʰ y oo · n"],
 ["holiday","ton","","t oh n"],
 ["lavash/flatbread","lah-VAHSH","A very thin bread, baked on the wall of the oven.","l ah v ah sh"],
-["duduk/flute","doo-DOOK","A flute made of apricot wood.","d oo d oo k"]],
+["duduk/flute","doo-DOOK","A flute made of apricot wood.","d oo · d oo · k"]],
 "f":[
-["singing/sings","yer-GOOM","","yeh r g oo m"],
-["the bird","tʰuhrr-CHʰOO-nuh","","tʰ rr chʰ oo n uh"]],
+["singing/sings","yer-GOOM","","yeh r g oo · m"],
+["the bird","tʰuhrr-CHʰOO-nuh","","tʰ rr chʰ oo · n uh"]],
 "p":[
 ["I am singing.","yes yer-GOOM em"],
 ["My mother loves music.","my-ruhs see-ROOM eh yeh-rahzhsh-too-TʰYOON"],

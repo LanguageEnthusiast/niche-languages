@@ -7,14 +7,14 @@
 "w":[
 ["բարև","barev","hola","b a r ev","","barév"],
 ["բարի լույս","bari luys","buenos días","","","barí luys"],
-["շնորհակալություն","šnorhakalutʿyun","gracias","sh n o r h a k a l u tʰ y u n","","əshnorhakalutʰyún"],
+["շնորհակալություն","šnorhakalutʿyun","gracias","sh n o r h a k a l u · tʰ y u · n","","əshnorhakalutʰyún"],
 ["այո","ayo","sí","a y o","","ayó"],
 ["ոչ","očʿ","no","vo chʰ","","vochʰ"],
-["ցտեսություն","cʿtesutʿyun","adiós","tsʰ t e s u tʰ y u n","","tsʰətesutʰyún"]],
+["ցտեսություն","cʿtesutʿyun","adiós","tsʰ t e s u · tʰ y u · n","","tsʰətesutʰyún"]],
 "f":[
 ["բարի","bari","amable","b a r i","","barí"],
 ["եղիր","eġir","sé","ye gh i r","","yeghír"],
-["համբերության","hamberutʿyan","paciencia","h a m b e r u tʰ y a n","","hamberutʰyán"],
+["համբերության","hamberutʿyan","paciencia","h a m b e r u · tʰ y a n","","hamberutʰyán"],
 ["համար","hamar","por/para","h a m a r","","hamár"]],
 "p":[
 ["Բարի եղիր։","Bari eġir.","Sé amable.",[],"barí yeghír"],
@@ -24,10 +24,10 @@
 {"n":"Yo y tú",
 "w":[
 ["ես","es","yo/eres/estás","ye s","","yes"],
-["դու","du","tú","d u","","du"],
+["դու","du","tú","d u ·","","du"],
 ["նա","na","él/ella","n a","","na"],
 ["մենք","menkʿ","nosotros","m e n kʰ","","menkʰ"],
-["դուք","dukʿ","vosotros/usted","d u kʰ","","dukʰ"],
+["դուք","dukʿ","vosotros/usted","d u · kʰ","","dukʰ"],
 ["նրանք","nrankʿ","ellos","n r a n kʰ","","nəránkʰ"]],
 "f":[
 ["չգիտեմ","čʿgitem","no sé","chʰ g i t e m","","chʰəgitém"],
@@ -46,14 +46,14 @@
 ["կին","kin","mujer","k i n","","kin"],
 ["երեխա","erexa","niño","ye r e j a","","yerejá"],
 ["ընկեր","ənker","amigo","ə n k e r","","ənkér"],
-["անուն","anun","nombre","a n u n","","anún"]],
+["անուն","anun","nombre","a n u · n","","anún"]],
 "f":[
 ["եմ","em","soy/estoy","e m","","em"],
 ["տղամարդը","tġamardə","el hombre","t gh a m a r d ə","","təghamárdə"],
 ["երիտասարդ","eritasard","joven","ye r i t a s a r d","","yeritasárd"],
 ["էր","ēr","era/estaba","e r","","er"],
-["ունեն","unen","tienen","u n e n","","unén"],
-["տասներկու","tasnerku","doce","t a s n e r k u","","tasnerkú"]],
+["ունեն","unen","tienen","u · n e n","","unén"],
+["տասներկու","tasnerku","doce","t a s n e r k u ·","","tasnerkú"]],
 "p":[
 ["Ես կին եմ։","Es kin em.","Yo soy una mujer.",[],"yes kin em"],
 ["Տղամարդը երիտասարդ էր։","Tġamardə eritasard ēr.","El hombre era joven.",[],"təghamárdə yeritasárd er"],
@@ -65,17 +65,17 @@
 ["մայր","mayr","madre","m a y r","","mayr"],
 ["հայր","hayr","padre","h a y r","","hayr"],
 ["եղբայր","eġbayr","hermano","ye gh b a y r","","yeghbáyr"],
-["քույր","kʿuyr","hermana","kʰ u y r","","kʰuyr"],
+["քույր","kʿuyr","hermana","kʰ u · y r","","kʰuyr"],
 ["որդի","ordi","hijo","vo r d i","","vordí"],
-["դուստր","dustr","hija","d u s t r","","dustr"]],
+["դուստր","dustr","hija","d u · s t r","","dustr"]],
 "f":[
 ["մայրիկս","mayriks","mi mamá","m a y r i k s","","mayríkəs"],
 ["տանն","tann","en casa","t a n n","","tann"],
 ["է","ē","es/está","e","","e"],
-["ունեմ","unem","tengo","u n e m","","uném"],
-["քույրեր","kʿuyrer","hermanas","kʰ u y r e r","","kʰuyrér"],
+["ունեմ","unem","tengo","u · n e m","","uném"],
+["քույրեր","kʿuyrer","hermanas","kʰ u · y r e r","","kʰuyrér"],
 ["եղբայրը","eġbayrə","el hermano","ye gh b a y r ə","","yeghbáyrə"],
-["գրում","grum","escribiendo/escribe","g r u m","","gərúm"]],
+["գրում","grum","escribiendo/escribe","g r u · m","","gərúm"]],
 "p":[
 ["Մայրիկս տանն է։","Mayriks tann ē.","Mi mamá está en casa.",[],"mayríkəs tann e"],
 ["Ես ունեմ քույրեր։","Es unem kʿuyrer.","Yo tengo hermanas.",[],"yes uném kʰuyrér"],
@@ -87,13 +87,13 @@
 ["պապիկ","papik","abuelo","p a p i k","","papík"],
 ["տատիկ","tatik","abuela","t a t i k","","tatík"],
 ["ընտանիք","əntanikʿ","familia","ə n t a n i kʰ","","əntaníkʰ"],
-["ամուսին","amusin","marido","a m u s i n","","amusín"],
+["ամուսին","amusin","marido","a m u · s i n","","amusín"],
 ["հարևան","harevan","vecino","h a r ev a n","","hareván"],
-["հյուր","hyur","invitado","h y u r","","hyur"]],
+["հյուր","hyur","invitado","h y u · r","","hyur"]],
 "f":[
 ["եկեք","ekekʿ","venid/venga","ye k e kʰ","","yekékʰ"],
 ["վերադառնանք","veradaṙnankʿ","volvamos","v e r a d a rr n a n kʰ","","veradarrnánkʰ"],
-["հյուրանոց","hyuranocʿ","hotel","h y u r a n o tsʰ","","hyuranótsʰ"]],
+["հյուրանոց","hyuranocʿ","hotel","h y u · r a n o tsʰ","","hyuranótsʰ"]],
 "p":[
 ["Եկեք վերադառնանք հյուրանոց։","Ekekʿ veradaṙnankʿ hyuranocʿ.","Venga, volvamos al hotel.",[],"yekékʰ veradarrnánkʰ hyuranótsʰ"]],
 "g":["Un sitio para invitados","De հյուր, invitado, sale հյուրանոց, hotel: -անոց es «el sitio de». El armenio forma muchísimas palabras así, pegando piezas.",[0]]},
@@ -101,7 +101,7 @@
 {"n":"Pan y sal",
 "w":[
 ["հաց","hacʿ","pan","h a tsʰ","","hatsʰ"],
-["ջուր","ǰur","agua","dy u r","","dyur"],
+["ջուր","ǰur","agua","dy u · r","","dyur"],
 ["կաթ","katʿ","leche","k a tʰ","","katʰ"],
 ["պանիր","panir","queso","p a n i r","","panír"],
 ["միս","mis","carne","m i s","","mis"],
@@ -109,8 +109,8 @@
 "f":[
 ["չգնեց","čʿgnecʿ","no compró","chʰ g n e tsʰ","","chʰəgnétsʰ"],
 ["ավելացրեք","avelacʿrekʿ","añadid","a v e l a tsʰ r e kʰ","","avelatsʰrékʰ"],
-["ուտում","utum","comiendo/comes/come","u t u m","","utúm"],
-["ջրհորում","ǰrhorum","en el pozo","dy r h o r u m","","dyərhorúm"],
+["ուտում","utum","comiendo/comes/come","u · t u · m","","utúm"],
+["ջրհորում","ǰrhorum","en el pozo","dy r h o r u · m","","dyərhorúm"],
 ["չկար","čʿkar","no había","chʰ k a r","","chʰəkár"]],
 "p":[
 ["Նա հաց չգնեց։","Na hacʿ čʿgnecʿ.","Él no compró pan.",[],"na hatsʰ chʰəgnétsʰ"],
@@ -122,18 +122,18 @@
 {"n":"Vino y granadas",
 "w":[
 ["թեյ","tʿey","té","tʰ e y","","tʰey"],
-["սուրճ","surč̣","café","s u r ch","","surch"],
+["սուրճ","surč̣","café","s u · r ch","","surch"],
 ["գինի","gini","vino","g i n i","","giní"],
 ["խնձոր","xnjor","manzana","j n dz o r","","jəndzór"],
 ["խաղող","xaġoġ","uva","j a gh o gh","","jaghógh"],
-["նուռ","nuṙ","granada","n u rr","","nurr"]],
+["նուռ","nuṙ","granada","n u · rr","","nurr"]],
 "f":[
 ["դա","da","eso","d a","","da"],
-["խմում","xmum","bebiendo/bebe","j m u m","","jəmúm"],
+["խմում","xmum","bebiendo/bebe","j m u · m","","jəmúm"],
 ["չի","čʿi","no (con verbo)/no","chʰ i","","chʰi"],
 ["նկարեց","nkarecʿ","dibujó","n k a r e tsʰ","","nəkarétsʰ"],
 ["խաղողը","xaġoġə","la uva","j a gh o gh ə","","jaghóghə"],
-["թթու","tʿtʿu","ácida/agria","tʰ tʰ u","","tʰətʰú"]],
+["թթու","tʿtʿu","ácida/agria","tʰ tʰ u ·","","tʰətʰú"]],
 "p":[
 ["Դա սու՞րճ է։","Da surč̣ ē.","¿Eso es café?",[],"da surch e"],
 ["Նա խնձոր նկարեց։","Na xnjor nkarecʿ.","Él dibujó una manzana.",[],"na jəndzór nəkarétsʰ"],
@@ -143,9 +143,9 @@
 
 {"n":"La casa",
 "w":[
-["տուն","tun","casa","t u n","","tun"],
-["դուռ","duṙ","puerta","d u rr","","durr"],
-["պատուհան","patuhan","ventana","p a t u h a n","","patuhán"],
+["տուն","tun","casa","t u · n","","tun"],
+["դուռ","duṙ","puerta","d u · rr","","durr"],
+["պատուհան","patuhan","ventana","p a t u · h a n","","patuhán"],
 ["սեղան","seġan","mesa","s e gh a n","","seghán"],
 ["աթոռ","atʿoṙ","silla","a tʰ o rr","","atʰórr"],
 ["մահճակալ","mahč̣akal","cama","m a h ch a k a l","","mahchakál"]],
@@ -154,7 +154,7 @@
 ["սա","sa","esto","s a","","sa"],
 ["չէ","čʿē","no es/no está","chʰ e","","chʰe"],
 ["բացեց","bacʿecʿ","abrió","b a tsʰ e tsʰ","","batsʰétsʰ"],
-["դուռը","duṙə","la puerta","d u rr ə","","dúrrə"]],
+["դուռը","duṙə","la puerta","d u · rr ə","","dúrrə"]],
 "p":[
 ["Գնա՛ տուն։","Gna tun.","Ve a casa.",[],"gəná tun"],
 ["Սա սեղան չէ։","Sa seġan čʿē.","Esto no es una mesa.",[],"sa seghán chʰe"],
@@ -164,18 +164,18 @@
 
 {"n":"Animales de casa",
 "w":[
-["շուն","šun","perro","sh u n","","shun"],
-["կատու","katu","gato","k a t u","","katú"],
+["շուն","šun","perro","sh u · n","","shun"],
+["կատու","katu","gato","k a t u ·","","katú"],
 ["ձի","ji","caballo","dz i","","dzi"],
 ["կով","kov","vaca","k o v","","kov"],
 ["ոչխար","očʿxar","oveja","vo chʰ j a r","","vochʰjár"],
-["թռչուն","tʿṙčʿun","pájaro","tʰ rr chʰ u n","","tʰərrchʰún"]],
+["թռչուն","tʿṙčʿun","pájaro","tʰ rr chʰ u · n","","tʰərrchʰún"]],
 "f":[
-["կատուս","katus","mi gato","k a t u s","","katús"],
-["շունս","šuns","mi perro","sh u n s","","shunəs"],
+["կատուս","katus","mi gato","k a t u · s","","katús"],
+["շունս","šuns","mi perro","sh u · n s","","shunəs"],
 ["փախավ","pʿaxav","se escapó","pʰ a j a v","","pʰajáv"],
-["թռչունները","tʿṙčʿunnerə","los pájaros","tʰ rr chʰ u n n e r ə","","tʰərrchʰunnérə"],
-["թռչում","tʿṙčʿum","volando/vuelan","tʰ rr chʰ u m","","tʰərrchʰúm"],
+["թռչունները","tʿṙčʿunnerə","los pájaros","tʰ rr chʰ u · n n e r ə","","tʰərrchʰunnérə"],
+["թռչում","tʿṙčʿum","volando/vuelan","tʰ rr chʰ u · m","","tʰərrchʰúm"],
 ["են","en","son/están","e n","","en"]],
 "p":[
 ["Կատուս սոված է։","Katus sovac ē.","Mi gato está hambriento.",[],"katús sováts e"],
@@ -185,19 +185,19 @@
 
 {"n":"Animales salvajes",
 "w":[
-["ձուկ","juk","pez/pescado","dz u k","","dzuk"],
+["ձուկ","juk","pez/pescado","dz u · k","","dzuk"],
 ["գայլ","gayl","lobo","g a y l","","gayl"],
-["առյուծ","aṙyuc","león","a rr y u ts","","arryúts"],
+["առյուծ","aṙyuc","león","a rr y u · ts","","arryúts"],
 ["արջ","arǰ","oso","a r dy","","ardy"],
 ["արծիվ","arciv","águila","a r ts i v","","artsív"],
-["ուղտ","uġt","camello","u gh t","","ught"]],
+["ուղտ","uġt","camello","u · gh t","","ught"]],
 "f":[
-["առյուծը","aṙyucə","el león","a rr y u ts ə","","arryútsə"],
+["առյուծը","aṙyucə","el león","a rr y u · ts ə","","arryútsə"],
 ["կենդանի","kendani","animal","k e n d a n i","","kendaní"],
 ["այստեղ","aysteġ","aquí","a y s t e gh","","aystégh"],
-["ապրում","aprum","viviendo/vive","a p r u m","","aprúm"],
+["ապրում","aprum","viviendo/vive","a p r u · m","","aprúm"],
 ["արջը","arǰə","el oso","a r dy ə","","árdyə"],
-["մռնչում","mṙnčʿum","gruñendo/gruñe","m rr n chʰ u m","","mərrnchʰúm"]],
+["մռնչում","mṙnčʿum","gruñendo/gruñe","m rr n chʰ u · m","","mərrnchʰúm"]],
 "p":[
 ["Առյուծը կենդանի է։","Aṙyucə kendani ē.","El león es un animal.",[],"arryútsə kendaní e"],
 ["Այստեղ ապրում է արջ։","Aysteġ aprum ē arǰ.","Aquí vive un oso.",[],"aystégh aprúm e ardy"],
@@ -207,17 +207,17 @@
 {"n":"El cielo",
 "w":[
 ["արև","arev","sol","a r ev","","arév"],
-["լուսին","lusin","luna","l u s i n","","lusín"],
+["լուսին","lusin","luna","l u · s i n","","lusín"],
 ["աստղ","astġ","estrella","a s t gh","","astgh"],
 ["երկինք","erkinkʿ","cielo","ye r k i n kʰ","","yerkínkʰ"],
 ["անձրև","anjrev","lluvia","a n dz r ev","","andzrév"],
-["ձյուն","jyun","nieve","dz y u n","","dzyun"]],
+["ձյուն","jyun","nieve","dz y u · n","","dzyun"]],
 "f":[
-["լուսինը","lusinə","la luna","l u s i n ə","","lusínə"],
+["լուսինը","lusinə","la luna","l u · s i n ə","","lusínə"],
 ["մթնոլորտ","mtʿnolort","atmósfera","m tʰ n o l o r t","","mətʰnolórt"],
-["չունի","čʿuni","no tiene","chʰ u n i","","chʰuní"],
-["ատում","atum","odiando/odio","a t u m","","atúm"],
-["ձյունը","jyunə","la nieve","dz y u n ə","","dzyúnə"]],
+["չունի","čʿuni","no tiene","chʰ u · n i","","chʰuní"],
+["ատում","atum","odiando/odio","a t u · m","","atúm"],
+["ձյունը","jyunə","la nieve","dz y u · n ə","","dzyúnə"]],
 "p":[
 ["Լուսինը մթնոլորտ չունի։","Lusinə mtʿnolort čʿuni.","La luna no tiene atmósfera.",[],"lusínə mətʰnolórt chʰuní"],
 ["Ատում եմ ձյունը։","Atum em jyunə.","Odio la nieve.",[],"atúm em dzyúnə"]],
@@ -235,8 +235,8 @@
 ["ծառը","caṙə","el árbol","ts a rr ə","","tsárrə"],
 ["ընկավ","ənkav","se cayó","ə n k a v","","ənkáv"],
 ["տնկեք","tnkekʿ","plantad","t n k e kʰ","","tənkékʰ"],
-["լողում","loġum","nadando/nada","l o gh u m","","loghúm"],
-["գետում","getum","en el río","g e t u m","","getúm"],
+["լողում","loġum","nadando/nada","l o gh u · m","","loghúm"],
+["գետում","getum","en el río","g e t u · m","","getúm"],
 ["ծաղիկները","caġiknerə","las flores","ts a gh i k n e r ə","","tsaghiknérə"],
 ["չորացան","čʿoracʿan","se secaron","chʰ o r a tsʰ a n","","chʰoratsʰán"]],
 "p":[
@@ -252,14 +252,14 @@
 ["սպիտակ","spitak","blanco","s p i t a k","","əspiták"],
 ["սև","sev","negro","s ev","","sev"],
 ["կանաչ","kanačʿ","verde","k a n a chʰ","","kanáchʰ"],
-["կապույտ","kapuyt","azul","k a p u y t","","kapúyt"],
+["կապույտ","kapuyt","azul","k a p u · y t","","kapúyt"],
 ["դեղին","deġin","amarillo","d e gh i n","","deghín"]],
 "f":[
 ["այս","ays","esta/este","a y s","","ays"],
 ["խնձորը","xnjorə","la manzana","j n dz o r ə","","jəndzórə"],
 ["խնձորները","xnjornerə","las manzanas","j n dz o r n e r ə","","jəndzornérə"],
-["կապույտն","kapuytn","el azul","k a p u y t n","","kapúytn"],
-["ուզում","uzum","queriendo/quiero/quería","u z u m","","uzúm"]],
+["կապույտն","kapuytn","el azul","k a p u · y t n","","kapúytn"],
+["ուզում","uzum","queriendo/quiero/quería","u · z u · m","","uzúm"]],
 "p":[
 ["Այս խնձորը կարմիր է։","Ays xnjorə karmir ē.","Esta manzana es roja.",[],"ays jəndzórə karmír e"],
 ["Արջը սև է։","Arǰə sev ē.","El oso es negro.",[],"árdyə sev e"],
@@ -270,13 +270,13 @@
 {"n":"Del uno al seis",
 "w":[
 ["մեկ","mek","uno","m e k","","mek"],
-["երկու","erku","dos","ye r k u","","yerkú"],
+["երկու","erku","dos","ye r k u ·","","yerkú"],
 ["երեք","erekʿ","tres","ye r e kʰ","","yerékʰ"],
 ["չորս","čʿors","cuatro","chʰ o r s","","chʰors"],
 ["հինգ","hing","cinco","h i n g","","hing"],
 ["վեց","vecʿ","seis","v e tsʰ","","vetsʰ"]],
 "f":[
-["ունի","uni","tiene","u n i","","uní"],
+["ունի","uni","tiene","u · n i","","uní"],
 ["գիրքն","girkʿn","el libro","g i r kʰ n","","girkʰn"],
 ["արժե","arže","cuesta","a r zh e","","arzhé"],
 ["դոլար","dolar","dólares/dólar","d o l a r","","dolár"],
@@ -291,10 +291,10 @@
 {"n":"Del siete al mil",
 "w":[
 ["յոթ","yotʿ","siete","y o tʰ","","yotʰ"],
-["ութ","utʿ","ocho","u tʰ","","utʰ"],
+["ութ","utʿ","ocho","u · tʰ","","utʰ"],
 ["ինը","inə","nueve","i n ə","","ínə"],
 ["տասը","tasə","diez","t a s ə","","tásə"],
-["հարյուր","haryur","cien","h a r y u r","","haryúr"],
+["հարյուր","haryur","cien","h a r y u · r","","haryúr"],
 ["հազար","hazar","mil","h a z a r","","hazár"]],
 "f":[
 ["րոպե","rope","minutos/minuto","rr o p e","","rropé"],
@@ -305,7 +305,7 @@
 
 {"n":"El cuerpo",
 "w":[
-["գլուխ","glux","cabeza","g l u j","","gəlúj"],
+["գլուխ","glux","cabeza","g l u · j","","gəlúj"],
 ["աչք","ačʿkʿ","ojo","a chʰ kʰ","","achʰkʰ"],
 ["ձեռք","jeṙkʿ","mano","dz e rr kʰ","","dzerrkʰ"],
 ["ոտք","otkʿ","pie/pierna","vo t kʰ","","votkʰ"],
@@ -315,7 +315,7 @@
 ["փակեք","pʿakekʿ","cerrad","pʰ a k e kʰ","","pʰakékʰ"],
 ["աչքերը","ačʿkʿerə","los ojos","a chʰ kʰ e r ə","","achʰkʰérə"],
 ["ոտքս","otkʿs","mi pierna/la pierna","vo t kʰ s","","votkʰəs"],
-["ցավում","cʿavum","doliendo/duele","tsʰ a v u m","","tsʰavúm"],
+["ցավում","cʿavum","doliendo/duele","tsʰ a v u · m","","tsʰavúm"],
 ["բացեք","bacʿekʿ","abrid","b a tsʰ e kʰ","","batsʰékʰ"],
 ["բերանը","beranə","la boca","b e r a n ə","","beránə"]],
 "p":[
@@ -364,7 +364,7 @@
 "w":[
 ["գնալ","gnal","ir","g n a l","","gənál"],
 ["գալ","gal","venir","g a l","","gal"],
-["ուտել","utel","comer","u t e l","","utél"],
+["ուտել","utel","comer","u · t e l","","utél"],
 ["խմել","xmel","beber","j m e l","","jəmél"],
 ["քնել","kʿnel","dormir","kʰ n e l","","kʰənél"],
 ["տեսնել","tesnel","ver","t e s n e l","","tesnél"]],
@@ -385,11 +385,11 @@
 ["կարդալ","kardal","leer","k a r d a l","","kardál"],
 ["գրել","grel","escribir","g r e l","","gərél"],
 ["իմանալ","imanal","saber","i m a n a l","","imanál"],
-["ուզել","uzel","querer","u z e l","","uzél"],
+["ուզել","uzel","querer","u · z e l","","uzél"],
 ["աշխատել","ašxatel","trabajar","a sh j a t e l","","ashjatél"]],
 "f":[
 ["սկսիր","sksir","empieza a/empieza","s k s i r","","əsksír"],
-["շարունակիր","šarunakir","sigue","sh a r u n a k i r","","sharunakír"],
+["շարունակիր","šarunakir","sigue","sh a r u · n a k i r","","sharunakír"],
 ["խոսելը","xoselə","el hablar/hablar","j o s e l ə","","josélə"],
 ["գրելը","grelə","el escribir/escribir","g r e l ə","","gərélə"]],
 "p":[
@@ -411,7 +411,7 @@
 ["շոգ","šog","calor","sh o g","","shog"],
 ["կերա","kera","comí","k e r a","","kerá"],
 ["արի","ari","ven","a r i","","arí"],
-["ցուրտ","cʿurt","frío (del tiempo)/frío","tsʰ u r t","","tsʰurt"]],
+["ցուրտ","cʿurt","frío (del tiempo)/frío","tsʰ u · r t","","tsʰurt"]],
 "p":[
 ["Այսօր շոգ է։","Aysōr šog ē.","Hoy hace calor.",[],"aysór shog e"],
 ["Երեկ ես խնձոր կերա։","Erek es xnjor kera.","Ayer comí una manzana.",[],"yerék yes jəndzór kerá"],
@@ -421,8 +421,8 @@
 
 {"n":"La semana",
 "w":[
-["երկուշաբթի","erkušabtʿi","lunes","ye r k u sh a b tʰ i","","yerkushabtʰí"],
-["ուրբաթ","urbatʿ","viernes","u r b a tʰ","","urbátʰ"],
+["երկուշաբթի","erkušabtʿi","lunes","ye r k u · sh a b tʰ i","","yerkushabtʰí"],
+["ուրբաթ","urbatʿ","viernes","u · r b a tʰ","","urbátʰ"],
 ["շաբաթ","šabatʿ","sábado/semana","sh a b a tʰ","","shabátʰ"],
 ["կիրակի","kiraki","domingo","k i r a k i","","kirakí"],
 ["ամիս","amis","mes","a m i s","","amís"],
@@ -437,9 +437,9 @@
 
 {"n":"Las estaciones",
 "w":[
-["գարուն","garun","primavera","g a r u n","","garún"],
+["գարուն","garun","primavera","g a r u · n","","garún"],
 ["ամառ","amaṙ","verano","a m a rr","","amárr"],
-["աշուն","ašun","otoño","a sh u n","","ashún"],
+["աշուն","ašun","otoño","a sh u · n","","ashún"],
 ["ձմեռ","jmeṙ","invierno","dz m e rr","","dzəmérr"],
 ["քամի","kʿami","viento","kʰ a m i","","kʰamí"],
 ["ժամ","žam","hora/horas","zh a m","","zham"]],
@@ -447,7 +447,7 @@
 ["ժամը","žamə","la hora","zh a m ə","","zhámə"],
 ["յոթն","yotʿn","las siete","y o tʰ n","","yotʰn"],
 ["քամին","kʿamin","el viento","kʰ a m i n","","kʰamín"],
-["փչում","pʿčʿum","soplando/sopla","pʰ chʰ u m","","pʰəchʰúm"],
+["փչում","pʿčʿum","soplando/sopla","pʰ chʰ u · m","","pʰəchʰúm"],
 ["սպասեցինք","spasecʿinkʿ","esperamos","s p a s e tsʰ i n kʰ","","əspasetsʰínkʰ"]],
 "p":[
 ["Ժամը յոթն է։","Žamə yotʿn ē.","Son las siete.",[],"zhámə yotʰn e"],
@@ -459,13 +459,13 @@
 "w":[
 ["քաղաք","kʿaġakʿ","ciudad","kʰ a gh a kʰ","","kʰaghákʰ"],
 ["փողոց","pʿoġocʿ","calle","pʰ o gh o tsʰ","","pʰoghótsʰ"],
-["խանութ","xanutʿ","tienda","j a n u tʰ","","janútʰ"],
+["խանութ","xanutʿ","tienda","j a n u · tʰ","","janútʰ"],
 ["դպրոց","dprocʿ","escuela","d p r o tsʰ","","dəprótsʰ"],
-["շուկա","šuka","mercado","sh u k a","","shuká"],
+["շուկա","šuka","mercado","sh u · k a","","shuká"],
 ["ճանապարհ","č̣anaparh","camino","ch a n a p a r h","","chanapárh"]],
 "f":[
-["քաղաքում","kʿaġakʿum","en la ciudad","kʰ a gh a kʰ u m","","kʰaghakʰúm"],
-["խանութում","xanutʿum","en la tienda","j a n u tʰ u m","","janutʰúm"]],
+["քաղաքում","kʿaġakʿum","en la ciudad","kʰ a gh a kʰ u · m","","kʰaghakʰúm"],
+["խանութում","xanutʿum","en la tienda","j a n u · tʰ u · m","","janutʰúm"]],
 "p":[
 ["Գնա՛ դպրոց։","Gna dprocʿ.","Ve a la escuela.",[],"gəná dəprótsʰ"],
 ["Ես ապրում եմ քաղաքում։","Es aprum em kʿaġakʿum.","Yo vivo en la ciudad.",[],"yes aprúm em kʰaghakʰúm"],
@@ -478,10 +478,10 @@
 ["ով","ov","quién","o v","","ov"],
 ["որտեղ","orteġ","dónde","vo r t e gh","","vortégh"],
 ["երբ","erb","cuándo","ye r b","","yerb"],
-["ինչու","inčʿu","por qué","i n chʰ u","","inchʰú"],
+["ինչու","inčʿu","por qué","i n chʰ u ·","","inchʰú"],
 ["ինչպես","inčʿpes","cómo","i n chʰ p e s","","inchʰpés"]],
 "f":[
-["սկսվում","sksvum","empezando/empieza","s k s v u m","","əsksvúm"],
+["սկսվում","sksvum","empezando/empieza","s k s v u · m","","əsksvúm"],
 ["ասաց","asacʿ","dijo","a s a tsʰ","","asátsʰ"],
 ["մայրդ","mayrd","tu madre","m a y r d","","mayrəd"],
 ["թեյս","tʿeys","mi té","tʰ e y s","","tʰeyəs"]],
@@ -497,8 +497,8 @@
 ["գիրք","girkʿ","libro","g i r kʰ","","girkʰ"],
 ["նամակ","namak","carta","n a m a k","","namák"],
 ["բառ","baṙ","palabra","b a rr","","barr"],
-["լեզու","lezu","lengua","l e z u","","lezú"],
-["ուսուցիչ","usucʿičʿ","maestro","u s u tsʰ i chʰ","","usutsʰíchʰ"],
+["լեզու","lezu","lengua","l e z u ·","","lezú"],
+["ուսուցիչ","usucʿičʿ","maestro","u · s u · tsʰ i chʰ","","usutsʰíchʰ"],
 ["հարց","harcʿ","pregunta","h a r tsʰ","","hartsʰ"]],
 "f":[
 ["բացիր","bacʿir","abre","b a tsʰ i r","","batsʰír"],
@@ -506,7 +506,7 @@
 ["վաճառեցի","vač̣aṙecʿi","vendí","v a ch a rr e tsʰ i","","vacharretsʰí"],
 ["ստացա","stacʿa","recibí","s t a tsʰ a","","əstatsʰá"],
 ["նամակդ","namakd","tu carta","n a m a k d","","namákəd"],
-["լեզուներ","lezuner","lenguas","l e z u n e r","","lezunér"],
+["լեզուներ","lezuner","lenguas","l e z u · n e r","","lezunér"],
 ["գիտեք","gitekʿ","sabéis","g i t e kʰ","","gitékʰ"]],
 "p":[
 ["Բացիր գիրքը։","Bacʿir girkʿə.","Abre el libro.",[],"batsʰír gírkʰə"],
@@ -518,13 +518,13 @@
 {"n":"El país",
 "w":[
 ["երկիր","erkir","país","ye r k i r","","yerkír"],
-["գյուղ","gyuġ","pueblo","g y u gh","","gyugh"],
+["գյուղ","gyuġ","pueblo","g y u · gh","","gyugh"],
 ["հայրենիք","hayrenikʿ","patria","h a y r e n i kʰ","","hayreníkʰ"],
 ["Հայաստան","Hayastan","Armenia","h a y a s t a n","","hayastán"],
 ["հայերեն","hayeren","armenio/lengua armenia","h a y e r e n","","hayerén"],
-["խաղաղություն","xaġaġutʿyun","paz","j a gh a gh u tʰ y u n","","jaghaghutʰyún"]],
+["խաղաղություն","xaġaġutʿyun","paz","j a gh a gh u · tʰ y u · n","","jaghaghutʰyún"]],
 "f":[
-["սիրում","sirum","amando/amo/ama","s i r u m","","sirúm"],
+["սիրում","sirum","amando/amo/ama","s i r u · m","","sirúm"],
 ["երկիրս","erkirs","mi país","ye r k i r s","","yerkírəs"],
 ["Ճապոնիան","Č̣aponian","Japón","ch a p o n i a n","","chaponián"],
 ["հայերենը","hayerenə","el armenio","h a y e r e n ə","","hayerénə"],
@@ -538,13 +538,13 @@
 {"n":"La vida",
 "w":[
 ["սեր","ser","amor","s e r","","ser"],
-["ուրախություն","uraxutʿyun","alegría","u r a j u tʰ y u n","","urajutʰyún"],
+["ուրախություն","uraxutʿyun","alegría","u · r a j u · tʰ y u · n","","urajutʰyún"],
 ["վախ","vax","miedo","v a j","","vaj"],
 ["երազ","eraz","sueño","ye r a z","","yeráz"],
 ["կյանք","kyankʿ","vida","k y a n kʰ","","kyankʰ"],
 ["մահ","mah","muerte","m a h","","mah"]],
 "f":[
-["ջուրը","ǰurə","el agua","dy u r ə","","dyúrə"],
+["ջուրը","ǰurə","el agua","dy u · r ə","","dyúrə"],
 ["առանց","aṙancʿ","sin","a rr a n tsʰ","","arrántsʰ"],
 ["խանդի","xandi","celos","j a n d i","","jandí"],
 ["չկա","čʿka","no hay","chʰ k a","","chʰəká"]],
@@ -561,14 +561,14 @@
 ["ինքնաթիռ","inkʿnatʿiṙ","avión","i n kʰ n a tʰ i rr","","inkʰnatʰírr"],
 ["տոմս","toms","billete","t o m s","","toms"],
 ["փող","pʿoġ","dinero","pʰ o gh","","pʰogh"],
-["կամուրջ","kamurǰ","puente","k a m u r dy","","kamúrdy"]],
+["կամուրջ","kamurǰ","puente","k a m u · r dy","","kamúrdy"]],
 "f":[
-["ունես","unes","tienes","u n e s","","unés"],
-["չունեմ","čʿunem","no tengo","chʰ u n e m","","chʰuném"],
+["ունես","unes","tienes","u · n e s","","unés"],
+["չունեմ","čʿunem","no tengo","chʰ u · n e m","","chʰuném"],
 ["ինձ","inj","me/a mí","i n dz","","indz"],
 ["պետք","petkʿ","hace falta","p e t kʰ","","petkʰ"],
-["քնում","kʿnum","durmiendo/duerme","kʰ n u m","","kʰənúm"],
-["մեքենայում","mekʿenayum","en el coche","m e kʰ e n a y u m","","mekʰenayúm"]],
+["քնում","kʿnum","durmiendo/duerme","kʰ n u · m","","kʰənúm"],
+["մեքենայում","mekʿenayum","en el coche","m e kʰ e n a y u · m","","mekʰenayúm"]],
 "p":[
 ["Տոմս ունե՞ս։","Toms unes.","¿Tienes un billete?",[],"toms unés"],
 ["Ես մեքենա չունեմ։","Es mekʿena čʿunem.","Yo no tengo coche.",[],"yes mekʰená chʰuném"],
@@ -580,13 +580,13 @@
 "w":[
 ["երգ","erg","canción","ye r g","","yerg"],
 ["պար","par","baile","p a r","","par"],
-["երաժշտություն","eražštutʿyun","música","ye r a zh sh t u tʰ y u n","","yerazhshtutʰyún"],
+["երաժշտություն","eražštutʿyun","música","ye r a zh sh t u · tʰ y u · n","","yerazhshtutʰyún"],
 ["տոն","ton","fiesta","t o n","","ton"],
 ["լավաշ","lavaš","lavash/pan fino","l a v a sh","Un pan muy fino, que se cuece en la pared del horno.","lavásh"],
-["դուդուկ","duduk","duduk/flauta","d u d u k","Una flauta de madera de albaricoquero.","dudúk"]],
+["դուդուկ","duduk","duduk/flauta","d u · d u · k","Una flauta de madera de albaricoquero.","dudúk"]],
 "f":[
-["երգում","ergum","cantando/canto/canta","ye r g u m","","yergúm"],
-["թռչունը","tʿṙčʿunə","el pájaro","tʰ rr chʰ u n ə","","tʰərrchʰúnə"]],
+["երգում","ergum","cantando/canto/canta","ye r g u · m","","yergúm"],
+["թռչունը","tʿṙčʿunə","el pájaro","tʰ rr chʰ u · n ə","","tʰərrchʰúnə"]],
 "p":[
 ["Ես երգում եմ։","Es ergum em.","Yo canto.",[],"yes yergúm em"],
 ["Մայրս սիրում է երաժշտություն։","Mayrs sirum ē eražštutʿyun.","Mi madre ama la música.",[],"mayrəs sirúm e yerazhshtutʰyún"],

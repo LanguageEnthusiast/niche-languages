@@ -1,0 +1,574 @@
+{"niveles":[
+["The blue wolf","You and I, the family, numbers, animals, the home, the sky and colours."],
+["Horse archers","Weapons, the body, time, riding, knowing, giving and friendship."],
+["The eternal sky","The five arrows, the realm, the road, the guard and what does not last."]],
+
+"lecciones":[
+{"n":"I and you",
+"w":[
+["I/am (there is)","bee","In the book, in Chinese characters: 必."],
+["you","chee","In the book, in Chinese characters: 赤."],
+["you all","tah","In the book, in Chinese characters: 塔."],
+["we","bee-dah","In the book, in Chinese characters: 必荅."],
+["who","ken","In the book, in Chinese characters: 虔."],
+["what","yah-oon","In the book, in Chinese characters: 牙溫."]],
+"f":[
+["dream","djeh-ü-dün"],
+["is there/have","ah-koo"],
+["to you","chee-mah-door"],
+["will go with","nö-kö-cheh-sü"]],
+"p":[
+["I will go with you.","bee chee-mah-door nö-kö-cheh-sü."],
+["What dream do you all have?","yah-oon djeh-ü-dün ah-koo tah?"]],
+"g":["A friend for the road","Temüjin has had eight horses stolen and goes out to look for them. He meets a boy milking a mare, Bo'orchu, who tells him this and goes off with him without a word at home. He was his best friend all his life."]},
+
+{"n":"People",
+"w":[
+["person","kü-ün","In the book, in Chinese characters: 古溫."],
+["man","eh-reh","In the book, in Chinese characters: 額列."],
+["woman","eh-meh","In the book, in Chinese characters: 額篾."],
+["son","kö-ün","In the book, in Chinese characters: 可溫."],
+["daughter/girl","ö-keen","In the book, in Chinese characters: 斡勤."],
+["companion/friend","nö-kör","In the book, in Chinese characters: 那可兒."]],
+"f":[
+["my","meen-oo"],
+["small","ü-chü-ü-gen"],
+["is/there is","bee-yü"]],
+"p":[
+["My daughter is small.","ö-keen meen-oo ü-chü-ü-gen bee-yü."]],
+"g":["A ten-year-old girl","Börte's father says it when Yesügei arrives with his nine-year-old son to find him a wife. The girl was ten. The possessive goes behind: ökin min-u, “daughter my”."]},
+
+{"n":"From one to six",
+"w":[
+["one/a","nee-gen","In the book, in Chinese characters: 你刊."],
+["two","koh-yahr","In the book, in Chinese characters: 豁牙兒."],
+["three","goor-bahn","In the book, in Chinese characters: 忽兒班."],
+["four","dör-ben","In the book, in Chinese characters: 朶兒邊."],
+["five","tah-boon","In the book, in Chinese characters: 塔奔."],
+["six","djeer-goh-ahn","In the book, in Chinese characters: 只兒豁安."]],
+"f":[
+["was born/were born","tö-reh-beh"],
+["those","teh-deh"],
+["Merkits","mer-keed"],
+["was (past)/were","ah-djoo-oo"]],
+"p":[
+["A son was born.","nee-gen kö-ün tö-reh-beh."],
+["Those were the three Merkits.","teh-deh goor-bahn mer-keed ah-djoo-oo."]],
+"g":["Three tribes in the night","The Merkits attacked at dawn and carried off Börte, newly married. Temüjin got her back with the help of two allies. γ is a deep g, made in the throat."]},
+
+{"n":"From seven to ten thousand",
+"w":[
+["seven","doh-loh-ahn","In the book, in Chinese characters: 朶羅安."],
+["eight","ny-mahn","In the book, in Chinese characters: 乃蠻."],
+["nine","yeh-sün","In the book, in Chinese characters: 也孫."],
+["ten","khahr-bahn","In the book, in Chinese characters: 哈兒班."],
+["thousand","meen-gahn","In the book, in Chinese characters: 敏罕."],
+["ten thousand","tü-men","In the book, in Chinese characters: 土綿."]],
+"f":[
+["Temüjin (object)","teh-mü-djeen-ee"],
+["years old","nah-soo-too"],
+["when he was","bü-kü-ee-dür"],
+["Jochi-Qasar","khü-chee-kah-sahr"],
+["was","bü-leh-eh"]],
+"p":[
+["When Temüjin was nine years old, Jochi-Qasar was seven.","teh-mü-djeen-ee yeh-sün nah-soo-too bü-kü-ee-dür khü-chee-kah-sahr doh-loh-ahn nah-soo-too bü-leh-eh."]],
+"g":["An army in tens","The army went by tens: ten men, a hundred, a thousand and ten thousand, a tümen. Nobody could change groups. If one of the ten fled, all of them answered for it."]},
+
+{"n":"The family",
+"w":[
+["father","eh-chee-geh","In the book, in Chinese characters: 額赤格."],
+["mother","eh-keh","In the book, in Chinese characters: 額客."],
+["older brother","ah-kah","In the book, in Chinese characters: 阿合."],
+["younger brother","deh-ü","In the book, in Chinese characters: 迭兀."],
+["wife","ger-gay","In the book, in Chinese characters: 格兒該."],
+["ancestor/grandfather","eh-bü-geh","In the book, in Chinese characters: 額不格."]],
+"f":[
+["Hö'elün","khö-eh-lün"],
+["raised them","teh-djee-yeh-beh"]],
+"p":[
+["Mother Hö'elün raised them.","khö-eh-lün eh-keh teh-djee-yeh-beh."]],
+"g":["Roots and plums","When Yesügei was poisoned, the clan abandoned his widow and the children. Hö'elün tied on her hat and brought them up on wild plums, onions and roots. The book admires her more than anyone."]},
+
+{"n":"The blue wolf",
+"w":[
+["wolf","chee-noh","In the book, in Chinese characters: 赤那."],
+["doe","mah-rahl","In the book, in Chinese characters: 馬闌勒."],
+["dog","noh-gy","In the book, in Chinese characters: 那孩."],
+["horse","moh-ree","In the book, in Chinese characters: 秣驪."],
+["ox","khü-ker","In the book, in Chinese characters: 忽客兒."],
+["sheep","koh-neen","In the book, in Chinese characters: 豁紉."]],
+"f":[
+["Genghis","cheen-gees"],
+["of the Khan","kah-gahn-oo"],
+["origin","khoo-djah-oor"],
+["above","deh-eh-reh"],
+["from heaven","ten-geh-ree-eh-cheh"],
+["destined","djah-yah-ah-too"],
+["born","tö-reg-sen"],
+["blue-grey","bör-teh"],
+["his","een-ü"],
+["fair","goh-eye"],
+["was (long ago)","ah-djee-eye"]],
+"p":[
+["The origin of Genghis Khan was a blue-grey wolf born destined from heaven above.","cheen-gees kah-gahn-oo khoo-djah-oor deh-eh-reh ten-geh-ree-eh-cheh djah-yah-ah-too tö-reg-sen bör-teh chee-noh ah-djoo-oo."],
+["His wife was a fair doe.","ger-gay een-ü goh-eye mah-rahl ah-djee-eye."]],
+"g":["The first sentence","This is how “The Secret History of the Mongols” begins. Somebody at court wrote it soon after Genghis Khan died, in 1227. It is the first book in Mongolian, and nearly all the sentences in this course are from it."]},
+
+{"n":"The home",
+"w":[
+["tent/home","ger","In the book, in Chinese characters: 格兒."],
+["door","eh-ü-den","In the book, in Chinese characters: 額䦍闐."],
+["fire","gahl","In the book, in Chinese characters: 合勒."],
+["cart","ter-gen","In the book, in Chinese characters: 帖兒堅."],
+["palace","or-doh","In the book, in Chinese characters: 斡兒朶."],
+["seat","sah-oo-reen","In the book, in Chinese characters: 撒兀鄰."]],
+"f":[
+["of Naqu-Bayan","nah-koo-bah-yahn-oo"],
+["to the home","ger-tür"],
+["arrived","kür-beh"]],
+"p":[
+["They arrived at the home of Naqu-Bayan.","nah-koo-bah-yahn-oo ger-tür kür-beh."]],
+"g":["Hordes","ordo was the khan's palace of tents. “Horde” comes from it, and so does the name of Urdu, the language “of the camp”. The great tents travelled on carts pulled by oxen."]},
+
+{"n":"Heaven and earth",
+"w":[
+["heaven/sky","ten-geh-ree","In the book, in Chinese characters: 騰格理."],
+["sun","nah-rahn","In the book, in Chinese characters: 納闌."],
+["moon","sah-rah","In the book, in Chinese characters: 撒剌."],
+["star","khoh-doon"],
+["water","oo-soon","In the book, in Chinese characters: 兀孫."],
+["the Earth","ö-tö-gen","In the book, in Chinese characters: 斡脫堅."]],
+"f":[
+["setting","sheen-geh-djü"],
+["went","od-bah"],
+["only (emphasis)/only","kü"],
+["protected","ee-geh-eh-beh"],
+["surely","djeh"]],
+"p":[
+["The sun, setting, went.","nah-rahn sheen-geh-djü od-bah."],
+["Only heaven protected, surely.","ten-geh-ree kü ee-geh-eh-beh djeh."]],
+"g":["The eternal sky","The Mongols did not pray in temples. They believed in the eternal Sky, and thought it had given the world to their khan. Whoever won a battle said that Heaven had helped him."]},
+
+{"n":"Rivers and mountains",
+"w":[
+["mountain","ah-oo-lah","In the book, in Chinese characters: 阿屼剌."],
+["river","mü-ren","In the book, in Chinese characters: 沐漣."],
+["lake","nah-oor","In the book, in Chinese characters: 納浯兒."],
+["tree/wood","moh-doon","In the book, in Chinese characters: 抹敦."],
+["land/place","gah-djahr","In the book, in Chinese characters: 合札兒."],
+["many","oh-lon","In the book, in Chinese characters: 斡欒."]],
+"f":[
+["wide","ah-wee"],
+["rivers","mü-red"],
+["waters","oo-sood"]],
+"p":[
+["Mother Earth is wide.","ö-tö-gen eh-keh ah-wee bee."],
+["The rivers and waters are many.","mü-red oo-sood oh-lon bee."]],
+"g":["Room for everyone","Genghis Khan says it to two sons who hate each other: you need not live together, the world is big. -d makes the plural: müren, river; müred, rivers."]},
+
+{"n":"Colours",
+"w":[
+["black","kah-rah","In the book, in Chinese characters: 合剌."],
+["white","chah-gah-ahn","In the book, in Chinese characters: 察(合)安."],
+["blue","kö-kö","In the book, in Chinese characters: 闊闊."],
+["red","khoo-lah-ahn","In the book, in Chinese characters: 忽剌安."],
+["yellow","shee-rah","In the book, in Chinese characters: 失剌."],
+["gold/golden","ahl-tahn","In the book, in Chinese characters: 阿勒壇."]],
+"f":[
+["my swift one","koor-doon-yahn"],
+["rode/mounted","oo-noo-bah"],
+["lattice tent","ter-meh"],
+["raising","bos-gah-djoo"],
+["holds a feast","koo-reem-lah-mwee"]],
+"p":[
+["I rode my black swift one.","kah-rah koor-doon-yahn oo-noo-bah bee."],
+["Raising a golden tent, he holds a feast.","ahl-tahn ter-meh bos-gah-djoo koo-reem-lah-mwee."]],
+"g":["The Golden Horde","Gold was the khan's colour. His descendants were called “the golden family”, and the Mongol kingdom in Russia, the Golden Horde. q is a very deep k."]},
+
+{"n":"The archer",
+"w":[
+["bow","noo-moo","In the book, in Chinese characters: 弩木."],
+["arrow","soo-moo","In the book, in Chinese characters: 速木."],
+["quiver","kor","In the book, in Chinese characters: 豁兒."],
+["sword","ül-dü","In the book, in Chinese characters: 兀勒都."],
+["spear","djee-dah","In the book, in Chinese characters: 只荅."],
+["armour","koo-yahg","In the book, in Chinese characters: 忽牙黑."]],
+"f":[
+["with a hilt","on-gee-too"],
+["my sword","ül-dü-beh-en"],
+["took","bah-ree-bah"],
+["hard","kah-tahn"],
+["my spear","djee-dah-bahn"],
+["laced","khü-deh-sü-tü"],
+["my armour","koo-yahg-yahn"],
+["put on","eh-müs-beh"]],
+"p":[
+["I put on my laced armour.","khü-deh-sü-tü koo-yahg-yahn eh-müs-beh bee."],
+["I took my sword with a hilt.","on-gee-too ül-dü-beh-en bah-ree-bah bee."],
+["I took my hard spear.","kah-tahn djee-dah-bahn bah-ree-bah bee."]],
+"g":["Shooting at a gallop","A Mongol archer shot from horseback, at a gallop and even looking backwards, just when no hoof was touching the ground. He carried two or three bows of horn and wood, sixty arrows, and had several horses."]},
+
+{"n":"War",
+"w":[
+["army","cheh-reeg","In the book, in Chinese characters: 扯里克."],
+["enemy/war","dighn","In the book, in Chinese characters: 荅因."],
+["hero","bah-ah-toor","In the book, in Chinese characters: 把阿都兒."],
+["wrestler","bö-kö","In the book, in Chinese characters: 孛可."],
+["sentry","kah-rah-ool","In the book, in Chinese characters: 合剌兀勒."],
+["servant","boh-ol","In the book, in Chinese characters: 孛斡勒."]],
+"f":[
+["their horses","ahg-tahns-yahn"],
+["driving","khül-deh-ed"],
+["coming","ee-reh-djü"]],
+"p":[
+["Driving their horses and coming, the enemy arrived.","ahg-tahns-yahn khül-deh-ed ee-reh-djü dighn kür-beh."]],
+"g":["Five fires each","One night, with few men and thin horses, he ordered every soldier to light five fires. The enemy saw more fires than stars and hesitated. Against the Naimans, that trick won time and the battle."]},
+
+{"n":"The body",
+"w":[
+["hand","gahr","In the book, in Chinese characters: 合兒."],
+["eye","nee-dün","In the book, in Chinese characters: 你敦."],
+["face","chee-ry","In the book, in Chinese characters: 赤來."],
+["mouth","ah-mahn","In the book, in Chinese characters: 阿蠻."],
+["blood","chee-soon","In the book, in Chinese characters: 赤孫."],
+["head","teh-ree-ün","In the book, in Chinese characters: 帖里溫."]],
+"f":[
+["this","eh-neh"],
+["your","cheen-oo"],
+["in his eyes","nee-dün-dür-yen"],
+["with fire","gahl-too"],
+["in his countenance","nee-oor-toor-yahn"],
+["with light","geh-reh-tü"]],
+"p":[
+["This son of your own is a son with fire in his eyes and with light in his countenance.","eh-neh kö-ün cheen-oo nee-dün-dür-yen gahl-too nee-oor-toor-yahn geh-reh-tü kö-ün bee."]],
+"g":["Fire in his eyes","Börte's father says it the first time he sees Temüjin, aged nine. That night he had dreamt that a white falcon brought him the sun and the moon and settled on his hand."]},
+
+{"n":"Asking",
+"w":[
+["speech/language","keh-leh","In the book, in Chinese characters: 客列."],
+["word","ü-geh","In the book, in Chinese characters: 兀格."],
+["how","ker","In the book, in Chinese characters: 客兒."],
+["where","kah-ah","In the book, in Chinese characters: (合)阿."],
+["why","yah-keen","In the book, in Chinese characters: 也勤."],
+["name","neh-reh","In the book, in Chinese characters: 捏列."]],
+"f":[
+["came","ee-reh-beh"],
+["abandon","teb-chee-kü"]],
+"p":[
+["Why came you?","yah-keen ee-reh-beh chee?"],
+["How abandon it?","ker teb-chee-kü?"]],
+"g":["No marks","The Mongolian of those days had no question marks and no full stops: we have put them here to help. č sounds ch; š, sh; and ǰ, like the j in jam."]},
+
+{"n":"Time",
+"w":[
+["day","ü-dür","In the book, in Chinese characters: 兀都兒."],
+["night","sü-nee","In the book, in Chinese characters: 雪你."],
+["morning","mah-nah-gahr","In the book, in Chinese characters: 馬納合兒."],
+["year","khon","In the book, in Chinese characters: 桓."],
+["moment/time","chahg","In the book, in Chinese characters: 察黑."],
+["now","eh-dö-eh","In the book, in Chinese characters: 額朶額."]],
+"f":[
+["of coming","ee-reh-kü"],
+["became/has come","bol-bah"],
+["also","ber"],
+["grew old","ö-töl-beh"]],
+"p":[
+["Now the moment of coming has come.","eh-dö-eh ee-reh-kü chahg bol-bah."],
+["I also grew old now.","bee ber eh-dö-eh ö-töl-beh."]],
+"g":["The old khan","“I also grew old” is said by Ong Khan, who had been like a father to Temüjin. He offers to make him his son, so as to have two. Years later his real son, out of jealousy, set them against each other."]},
+
+{"n":"The seasons",
+"w":[
+["spring","kah-boor","In the book, in Chinese characters: 合卜兒."],
+["summer","djoon"],
+["autumn","nah-moor","In the book, in Chinese characters: 納木兒."],
+["winter","ü-bül","In the book, in Chinese characters: 兀不勒."],
+["year (of the cycle)","djeel","In the book, in Chinese characters: 眞勒."],
+["rat","koo-loo-gah-nah","In the book, in Chinese characters: 忽𪖌合納."]],
+"f":[
+["Khan (great khan)/Khan","kah-gahn"],
+["Jin","kee-tahd"],
+["against the people","eer-gen-dür"],
+["rode out","moh-ree-lah-bah"]],
+"p":[
+["It became spring.","kah-boor bol-bah."],
+["Genghis Khan, in the year of the sheep, rode out against the Jin people.","cheen-gees kah-gahn koh-neen djeel kee-tahd eer-gen-dür moh-ree-lah-bah."]],
+"g":["The year of the sheep","It is 1211: the conquest of northern China begins. Years were named after animals, and the book ends by saying that it was finished in the seventh month of a year of the rat."]},
+
+{"n":"Riding",
+"w":[
+["to come","ee-reh-kü","In the book, in Chinese characters: 亦列古."],
+["to go","od-koo","In the book, in Chinese characters: 斡惕忽."],
+["to walk","yah-boo-koo","In the book, in Chinese characters: 迓步忽."],
+["to sit","sah-oo-koo"],
+["to mount","oo-noo-koo"],
+["to ride out","moh-ree-lah-koo","In the book, in Chinese characters: 秣驪剌忽."]],
+"f":[
+["Qasar","kah-sahr"],
+["raft","sahl"],
+["tying","khoo-yah-djoo"],
+["let us enter","oh-roh-yah"]],
+"p":[
+["Mother Hö'elün mounted a horse.","khö-eh-lün eh-keh nee-gen moh-ree oo-noo-bah."],
+["Qasar mounted a horse.","kah-sahr nee-gen moh-ree oo-noo-bah."],
+["Tying a raft, let us enter.","sahl khoo-yah-djoo oh-roh-yah."]],
+"g":["One horse short","They had nine horses. The book names those who mount one by one, and says that the ninth was kept as a spare and that there was none for Börte. That is why she was caught. Nobody hides it."]},
+
+{"n":"Seeing and knowing",
+"w":[
+["to see","ü-djeh-kü","In the book, in Chinese characters: 兀者古."],
+["to hear","soh-nos-koo"],
+["to say","ü-gü-leh-kü","In the book, in Chinese characters: 嗚詁列古."],
+["to know/to rule","meh-deh-kü","In the book, in Chinese characters: 篾迭古."],
+["to think","sed-kee-kü","In the book, in Chinese characters: 薛惕乞古."],
+["to understand","oo-kah-koo"]],
+"f":[
+["Cha'adai","chah-ah-dy"],
+["let him decide","meh-deh-tü-gay"]],
+"p":[
+["Let Cha'adai, the older brother, decide.","chah-ah-dy ah-kah meh-deh-tü-gay."]],
+"g":["To know is to rule","medekü is to know, and also to govern: the one who knows decides. Ögödei says it, already great khan; he always consulted his older brother. -tügei means “let it be done”."]},
+
+{"n":"Giving and taking",
+"w":[
+["to give","ög-kü"],
+["to take","ahb-koo","In the book, in Chinese characters: 阿(卜)忽."],
+["to send","ee-leh-kü","In the book, in Chinese characters: 亦列古."],
+["to grasp","bah-ree-koo","In the book, in Chinese characters: 把里忽."],
+["to kill","ah-lah-koo","In the book, in Chinese characters: 阿剌忽."],
+["to find","ol-koo"]],
+"f":[
+["Temüjin","teh-mü-djeen"],
+["me","nah-mah-yee"],
+["not (with a verb)/not","ü-lü"]],
+"p":[
+["Temüjin will not kill me.","teh-mü-djeen nah-mah-yee ü-lü ah-lah-koo."]],
+"g":["A very calm prisoner","It is said by Tarqutai, the chief who had held Temüjin prisoner as a boy, when his servants are taking him, bound, to hand him over. The servants let him go, and Genghis Khan rewards them for not betraying their lord."]},
+
+{"n":"Friendship",
+"w":[
+["sworn brother","ahn-dah","In the book, in Chinese characters: 安達."],
+["heart (the mind)/mind","sed-keel","In the book, in Chinese characters: 薛惕乞勒."],
+["favour/revenge","khah-chee","In the book, in Chinese characters: 哈赤."],
+["help","too-sah","In the book, in Chinese characters: 土撒."],
+["truth","ü-nen","In the book, in Chinese characters: 兀年."],
+["good","sighn","In the book, in Chinese characters: 撒因."]],
+"f":[
+["besides a shadow","seh-ü-der-eh-cheh"],
+["other","boo-soo"],
+["there is no","ü-gay"],
+["besides a tail","seh-ül-eh-cheh"],
+["whip","chee-choo-ah"]],
+"p":[
+["Besides a shadow there is no other friend, besides a tail there is no other whip.","seh-ü-der-eh-cheh boo-soo nö-kör ü-gay, seh-ül-eh-cheh boo-soo chee-choo-ah ü-gay."]],
+"g":["Our shadow","Their mother shouts it at her sons when they fight: we are alone, and you kill each other? The anda swore brotherhood with gifts. Temüjin and Jamuqa did so as children, and as grown men they went to war."]},
+
+{"n":"What it is like",
+"w":[
+["big","yeh-keh","In the book, in Chinese characters: 也客."],
+["bad","mah-wee","In the book, in Chinese characters: 卯危."],
+["swift","koor-doon","In the book, in Chinese characters: 古兒敦."],
+["tall","ün-dür","In the book, in Chinese characters: 溫都兒."],
+["heavy","kün-dü","In the book, in Chinese characters: 坤都."],
+["early","er-teh","In the book, in Chinese characters: 額兒帖."]],
+"f":[
+["of Qali'udar","kah-lee-oo-dahr-oon"],
+["horse (other form)","moh-reen"]],
+"p":[
+["The horse of Qali'udar was swift.","kah-lee-oo-dahr-oon moh-reen koor-doon ah-djoo-oo."]],
+"g":["A messenger in a hurry","Qali'udar chased a messenger of Ong Khan who was fleeing, and cut him off because his horse was faster. The Mongol post, the yam, had stations every thirty or forty kilometres, and a rider could cover more than two hundred a day."]},
+
+{"n":"The five arrows",
+"w":[
+["together","kahm-too","In the book, in Chinese characters: (含)禿."],
+["single/only","gahg-chah","In the book, in Chinese characters: 合黑察."],
+["all","bü-gü-deh","In the book, in Chinese characters: 不古迭."],
+["agreement","eh-yeh","In the book, in Chinese characters: 額耶."],
+["strength","kü-chü","In the book, in Chinese characters: 古出."],
+["descendants","oo-roog","In the book, in Chinese characters: 兀魯黑."]],
+"f":[
+["sons","kö-üd"],
+["from a womb","keh-eh-lee-eh-cheh"],
+["of one mind","eh-yeh-ten"],
+["if you are","boh-loo-ah-soo"],
+["before whom","ken-eh"],
+["easily","keel-bahr-ah"],
+["will you fall","bol-koon"]],
+"p":[
+["You all, my five sons, were born from a single womb.","tah tah-boon kö-üd meen-oo gahg-chah keh-eh-lee-eh-cheh tö-reh-beh."],
+["If you are together, of one mind, how will you easily fall before anyone?","kahm-too nee-gen eh-yeh-ten boh-loo-ah-soo, ken-eh-ber keel-bahr-ah yah-keen bol-koon tah?"]],
+"g":["One yes, five no","Alan the Fair gives an arrow to each of her sons: they break it. Then she ties five together, and none of them can. Genghis Khan descends from her youngest son, Bodonchar."]},
+
+{"n":"The realm",
+"w":[
+["khan (king)/king","kahn","In the book, in Chinese characters: 罕."],
+["queen","kah-toon","In the book, in Chinese characters: 合屯."],
+["lord","noh-yahn","In the book, in Chinese characters: 那顏."],
+["people/state","oo-loos","In the book, in Chinese characters: 兀魯思."],
+["decree","djahr-leeg","In the book, in Chinese characters: 札兒里黑."],
+["law","djah-sahg","In the book, in Chinese characters: 札撒黑."]],
+"f":[
+["the Khan (object)","kah-gahn-ee"],
+["they made","bol-gah-bah"]],
+"p":[
+["They made Genghis Khan king.","cheen-gees kah-gahn-ee kahn bol-gah-bah."]],
+"g":["Temüjin, the blacksmith","Temüjin comes from temür, iron. In 1206 a great assembly recognised him as lord of “all who live in felt tents” and gave him the name Chinggis. Nobody knows for sure what it means."]},
+
+{"n":"Food",
+"w":[
+["food","ee-deh-en","In the book, in Chinese characters: 亦咥延."],
+["curds","tah-rahg","In the book, in Chinese characters: 塔剌黑."],
+["fermented mare's milk","eh-süg","In the book, in Chinese characters: 額速克."],
+["bowl","ah-yah-gah","In the book, in Chinese characters: 阿牙合."],
+["wine","dah-rah-soon"],
+["banquet","koo-reem","In the book, in Chinese characters: 忽林."]],
+"f":[
+["am thirsty","oon-dah-ah-soo-moo"]],
+"p":[
+["I am thirsty.","oon-dah-ah-soo-moo bee."]],
+"g":["Jelme's curds","Genghis Khan woke up wounded by an arrow in the neck and said “I am thirsty”. Jelme, who had been sucking out the blood all night, slipped naked into the enemy camp and came back with a bucket of curds."]},
+
+{"n":"The road",
+"w":[
+["road/track","mör","In the book, in Chinese characters: 抹兒."],
+["direction","djüg","In the book, in Chinese characters: 竹克."],
+["right/west","bah-rah-oon","In the book, in Chinese characters: 巴剌溫."],
+["left/east","djeh-ün","In the book, in Chinese characters: 沼溫."],
+["front/south","eh-mü-neh","In the book, in Chinese characters: 額木捏."],
+["behind/after","koy-nah","In the book, in Chinese characters: 豁亦納."]],
+"f":[
+["Kerulen","keh-lü-ren"],
+["downstream","khoo-roo-oo"],
+["searching","eh-reen"]],
+"p":[
+["He went searching, down the river Kerulen.","keh-lü-ren mü-ren khoo-roo-oo eh-reen od-bah."]],
+"g":["Looking for Börte","Temüjin rides down the Kerulen to find the girl he had been promised to as a child. His father had died and he was poor, but her father kept his word."]},
+
+{"n":"The guard",
+"w":[
+["cook","bah-oor-chee","In the book, in Chinese characters: 保兀兒赤."],
+["guard archers","kor-cheen","In the book, in Chinese characters: 豁兒臣."],
+["groom","ahg-tah-chee","In the book, in Chinese characters: 阿黑𩥑赤."],
+["messenger","el-cheen","In the book, in Chinese characters: 額勒臣."],
+["night guard","keb-teh-ül","In the book, in Chinese characters: 客卜帖兀勒."],
+["writing","bee-cheeg","In the book, in Chinese characters: 必赤克."]],
+"f":[
+["of the night guard","keb-teh-ül-ün"],
+["number","toh-ah"],
+["do not (in orders)/do not","boo"],
+["let them ask","ah-sahg-too-gy"]],
+"p":[
+["Do not let them ask the number of the night guard.","keb-teh-ül-ün toh-ah boo ah-sahg-too-gy."]],
+"g":["My happy guard","Nobody could know how many they were, or walk past the tent at night: they were arrested, even if they were generals. There were ten thousand, nearly all the sons of chiefs, and so the khan had the fathers well tied."]},
+
+{"n":"Emotions",
+"w":[
+["to be born","tö-reh-kü","In the book, in Chinese characters: 脫列古."],
+["to die","ü-kü-kü","In the book, in Chinese characters: 兀窟古."],
+["to cry","wee-lah-koo"],
+["to be afraid","ah-yoo-koo"],
+["to be glad","bah-yahs-koo"],
+["to be angry","kee-leeng-lah-koo"]],
+"f":[
+["son (other form)/son","kö-ü"],
+["of dogs","noh-gy-ah-chah"],
+["easily frightened","soh-chee-dah-oo"],
+["then","teh-ün-dür"],
+["crying","wee-lah-ahd"],
+["going out","gahr-choo"],
+["went away","yor-chee-bah"]],
+"p":[
+["My son was easily frightened of dogs.","kö-ü meen-oo noh-gy-ah-chah soh-chee-dah-oo bü-leh-eh."],
+["Then Temüjin, crying, going out, went away.","teh-ün-dür teh-mü-djeen wee-lah-ahd gahr-choo yor-chee-bah."]],
+"g":["He was afraid of dogs","On leaving Temüjin at his father-in-law's home, his father asks: “do not let the dogs frighten him”. An official book would have kept quiet about it. This one is called “secret” because it was only for the family."]},
+
+{"n":"What is eternal",
+"w":[
+["eternal","mün-keh","In the book, in Chinese characters: 蒙客."],
+["life/breath","ah-meen","In the book, in Chinese characters: 阿民."],
+["camp","noo-toog","In the book, in Chinese characters: 嫩禿黑."],
+["secret","nyoo-chah"],
+["body","beh-yeh","In the book, in Chinese characters: 別耶."],
+["guardian spirit","sül-der","In the book, in Chinese characters: 速勒迭兒."]],
+"f":[
+["all (emphasis)/all","eh-leh"],
+["for living beings","ah-mee-tahn-door"]],
+"p":[
+["For living beings, for all that is born, there is nothing eternal.","tö-reg-sen eh-leh ah-mee-tahn-door mün-keh ü-gay ah-djoo-oo."]],
+"g":["Nothing is eternal","Queen Yesüi says it when Genghis Khan is getting ready for another war: you are mortal, tell us who will follow you. Nobody had dared. He died in 1227, and his tomb has still not been found."]}],
+
+"poemas":{"titulo":"The Secret History of the Mongols","texto":"Three passages from the book the Mongols wrote about Genghis Khan soon after his death: the origin, the arrows and the dream of the falcon. Tap a line to see the translation and the words. The words of the texts do not appear in the lessons.",
+"poemas":[
+{"a":"Secret History, § 1",
+"n":"The wolf and the doe",
+"d":"13th century",
+"c":"The first lines of the book. The Tengis is a lake or a sea that nobody has been able to place.",
+"v":[
+["The origin of Genghis Khan was a blue-grey wolf, born with a destiny from heaven above.","cheen-gees kah-gahn-oo khoo-djah-oor deh-eh-reh ten-geh-ree-eh-cheh djah-yah-ah-too tö-reg-sen bör-teh chee-noh ah-djoo-oo.",[["origin","khoo-djah-oor"],["with a destiny","djah-yah-ah-too"],["blue-grey","bör-teh"],["wolf","chee-noh"]]],
+["His wife was a fair doe. They came crossing the Tengis.","ger-gay een-ü goh-eye mah-rahl ah-djee-eye. ten-gees keh-tül-djü ee-reh-beh.",[["wife","ger-gay"],["doe","mah-rahl"],["crossing","keh-tül-djü"],["came","ee-reh-beh"]]],
+["They camped at the source of the river Onon, on Mount Burkhan Khaldun,","oh-nahn mü-ren-ü teh-ree-ün-eh boor-kahn-kahl-doon-ah noo-too-glah-djoo",[["of the river","mü-ren-ü"],["at the head","teh-ree-ün-eh"],["camping","noo-too-glah-djoo"]]],
+["and there Batachigan was born.","tö-reg-sen bah-tah-chee-gahn ah-djoo-oo.",[["born","tö-reg-sen"]]]],
+"q":[
+["Where did the wolf's destiny come from?","From heaven","From the sea","From a dream"],
+["Whom did the wolf marry?","A doe","A she-wolf","A princess"],
+["Where did they camp?","At the source of the Onon","In the desert","In a city"]]},
+
+{"a":"Secret History, §§ 19 and 22",
+"n":"The five arrows",
+"d":"13th century",
+"c":"Alan the Fair speaks to her sons, who are quarrelling. Aesop already told the same story, with sticks.",
+"v":[
+["One spring day she sat these five sons of hers in a row","kah-boor nee-gen ü-dür eh-deh tah-boon kö-üd-yen djer-geh-len sah-ool-djoo",[["spring","kah-boor"],["in a row","djer-geh-len"],["making sit","sah-ool-djoo"]]],
+["and gave each of them an arrow, saying: “Break them”.","nee-djee-ed mü-süd koo-goo-lood-koon keh-eh-djü ög-beh.",[["one each","nee-djee-ed"],["arrow shafts","mü-süd"],["break them","koo-goo-lood-koon"],["gave","ög-beh"]]],
+["“You, my five sons, were born from a single womb.","tah tah-boon kö-üd meen-oo gahg-chah keh-eh-lee-eh-cheh tö-reh-beh.",[["single","gahg-chah"],["from a womb","keh-eh-lee-eh-cheh"]]],
+["If you are alone, anyone will easily break you, like those loose arrows.","gahg-chah gahg-chah boh-loo-ah-soo teh-reh nee-djee-ed mü-süd meh-tü ken-eh ber keel-bahr-ah koo-goog-dah-koon tah.",[["like","meh-tü"],["easily","keel-bahr-ah"],["will be broken","koo-goog-dah-koon"]]],
+["If you are together and of one mind, like those bound arrows,","teh-reh choog-ty mü-süd meh-tü kahm-too nee-gen eh-yeh-ten boh-loo-ah-soo",[["bound in a bundle","choog-ty"],["together","kahm-too"],["of one mind","eh-yeh-ten"]]],
+["how will anyone easily get the better of you?”","ken-eh-ber keel-bahr-ah yah-keen bol-koon tah.",[["how","yah-keen"]]]],
+"q":[
+["What did she give her sons?","An arrow each","A horse","A bow"],
+["What happens with the bound arrows?","They do not break","They fly further","They get lost"],
+["What does she ask of them?","To stay united","To marry","To leave"]]},
+
+{"a":"Secret History, §§ 62 and 63",
+"n":"The dream of the falcon",
+"d":"13th century",
+"c":"Dei Sechen, Börte's father, tells Yesügei why he was expecting him.",
+"v":[
+["“This son of yours has fire in his eyes and light in his face.","eh-neh kö-ün cheen-oo nee-dün-dür-yen gahl-too nee-oor-toor-yahn geh-reh-tü kö-ün bee.",[["with fire","gahl-too"],["with light","geh-reh-tü"]]],
+["Father-in-law Yesügei, last night I dreamt a dream.","yeh-sü-gay koo-dah bee eh-neh sü-nee djeh-ü-dün djeh-ü-dü-leh-beh.",[["son's father-in-law","koo-dah"],["night","sü-nee"],["dreamt","djeh-ü-dü-leh-beh"]]],
+["A white falcon came flying with the sun and the moon in its claws","bee chah-gahn sheen-kor nah-rahn sah-rah koh-yahr-ee ahd-koon nees-chü ee-reh-djü",[["white","chah-gahn"],["gyrfalcon","sheen-kor"],["grasping","ahd-koon"],["flying","nees-chü"]]],
+["and settled on my hand.","gahr deh-eh-reh meen-oo too-oo-bah.",[["on the hand","gahr deh-eh-reh"],["settled","too-oo-bah"]]],
+["I dreamt a good dream. What a dream you were!","kheh-ü-dün sighn djeh-ü-dü-leh-beh. yah-oon djeh-ü-dün ah-koo tah!",[["good","sighn"],["what","yah-oon"]]],
+["It was the spirit of the Kiyad, coming to tell me.”","kee-yahd eer-gen-ü sül-der ee-reh-djü djah-ah-gahg-sahn ah-djoo-oo.",[["of the people","eer-gen-ü"],["guardian spirit","sül-der"],["told","djah-ah-gahg-sahn"]]]],
+"q":[
+["What was the falcon carrying?","The sun and the moon","An arrow","A letter"],
+["Where did it settle?","On his hand","On the tent","In a tree"],
+["What does Dei Sechen understand?","That the dream announced Temüjin","That it will snow","That he has lost his falcon"]]}]},
+
+"info":{
+"familia": [
+"Mongolic",
+"Middle Mongol"
+],
+"hablantes": "Nobody since the 16th century",
+"detalle": "It was spoken between the 13th and the 16th centuries, all over the Mongol Empire, from Korea to Hungary. It did not die: from it come today's Mongolian, which is also in this app, Buryat, Kalmyk and other small languages of China and Afghanistan. A Mongol of today recognises many of the words, but cannot read the “Secret History” without help.",
+"historia": [
+"Around 1204 Genghis Khan ordered Mongolian to be written in the letters of the Uyghurs. Soon after his death, in 1227, somebody at court told his life in “The Secret History of the Mongols”, with its battles, its fears and its mistakes.",
+"The original was lost. A school for interpreters saved it: in the 14th century, in China, they wrote it down sound by sound in Chinese characters, so that the pupils could learn Mongolian, with the meaning of each word beside it.",
+"Europe did not know of it until the 19th century, and working out how those characters sounded took decades. The Japanese scholar Shiratori Kurakichi published one of the first complete transcriptions, and it is the one this course uses."
+],
+"fuentes": [
+[
+"Wikipedia: Middle Mongol",
+"https://en.wikipedia.org/wiki/Middle_Mongol"
+],
+[
+"Wikipedia: The Secret History of the Mongols",
+"https://en.wikipedia.org/wiki/The_Secret_History_of_the_Mongols"
+]
+]
+},
+
+"arte":"Three horse archers gallop across the steppe at sunset drawing their bows, under a shower of arrows; behind them, the white nine-tailed banner of Genghis Khan, his great tent mounted on a cart and the army on the horizon",
+
+"creditos":"# Sources of the Middle Mongol course\n\nVariety: the Mongolian of the 13th century, that of “The Secret History of the Mongols”.\n\nSentences and texts: no sentence is invented. All of them are from that book, whole or a piece of a longer one. They have been copied from the transcription by Shiratori Kurakichi (1865-1942), 音訳蒙文元朝秘史, published in 1942 and in the public domain, on the [Japanese Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2). The number after each sentence gives the chapter, the leaf and the line.\n\nChanges: the signs scholars use today have been put in: ǰ for ž, y for j, and an apostrophe where Shiratori wrote a dotted g or γ, which were no longer heard. The question and exclamation marks were added by the course. In the text of the arrows and in that of the dream a few words have been removed to shorten them.\n\nThe translations were written for the course, word by word with the Chinese gloss that accompanies the text. In some passages scholars do not agree.\n\nWords: all of them are in the book. Verbs are given in -qu or -kü, which is how dictionaries quote them; unuqu, uqaqu, olqu, ayuqu, bayasqu and kilinglaqu have been formed from other forms of the same verb. niuča, “secret”, is from the title. The note on each word shows how it was written in Chinese characters.\n\nWriting: the original was in Uyghur letters, from top to bottom, and was lost. The course is in Latin letters. q and γ are a very deep k and g; the apostrophe separates two vowels.\n\nThe pronunciation was adapted from the Spanish version of the course. It is approximate. Nobody knows for certain which syllable was the strong one, so it is not marked.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course.\n\nFlag (`banderas/tug.svg`): drawn and invented for the app. Genghis Khan's banner was a white tug of nine horse tails, and no flag of his has survived. The blue background is the eternal sky. Cover and border: drawn for the app, with horse archers, the khan's camp and his banner. The look was requested by the person who commissioned the course.\n\n## I and you\n- Bi čima-dur nököčesü. — I will go with you. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 2, leaf 29, line9)\n- Ya'un ǰe'üdün aqu ta? — What dream do you all have? (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 1, leaf 44, line2)\n\n## People\n- Ökin min-u üčü'ügen biyü. — My daughter is small. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 1, leaf 45, line8)\n\n## From one to six\n- Nigen kö'ün törebe. — A son was born. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 1, leaf 25, line9)\n- Tede γurban Merkid aǰu'u. — Those were the three Merkits. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 2, leaf 48, line6)\n\n## From seven to ten thousand\n- Temüǰin-i yesün nasutu büküi-dür Jüči-Qasar dolo'an nasutu büle'e. — When Temüjin was nine years old, Jochi-Qasar was seven. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 1, leaf 41, line6)\n\n## The family\n- Hö'elün eke teǰiyebe. — Mother Hö'elün raised them. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 3, leaf 33, line2)\n\n## The blue wolf\n- Čingis Qaγan-u huǰa'ur de'ere tengeri-eče ǰaya'atu töregsen börte čino aǰu'u. — The origin of Genghis Khan was a blue-grey wolf born destined from heaven above. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 1, leaf 1, line2)\n- Gergei in-ü γo'ai maral aǰi'ai. — His wife was a fair doe. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 1, leaf 1, line4)\n\n## The home\n- Naqu-Bayan-u ger-tür kürbe. — They arrived at the home of Naqu-Bayan. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 2, leaf 34, line7)\n\n## Heaven and earth\n- Naran šingeǰü odba. — The sun, setting, went. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 2, leaf 32, line7)\n- Tengeri kü ige'ebe ǰe. — Only heaven protected, surely. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 4, leaf 40, line4)\n\n## Rivers and mountains\n- Ötögen eke a'ui bi. — Mother Earth is wide. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 11, leaf 30, line2)\n- Müred usud olon bi. — The rivers and waters are many. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 11, leaf 30, line2)\n\n## Colours\n- Qara qurdun-yan unuba bi. — I rode my black swift one. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 3, leaf 7, line9)\n- Altan terme bosγaǰu qurimlamui. — Raising a golden tent, he holds a feast. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 6, leaf 50, line6)\n\n## The archer\n- Hüdesütü quyag-yan emüsbe bi. — I put on my laced armour. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 3, leaf 8, line5)\n- Ongitu üldü-be'en bariba bi. — I took my sword with a hilt. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 3, leaf 8, line6)\n- Qatan ǰida-ban bariba bi. — I took my hard spear. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 3, leaf 7, line10)\n\n## War\n- Aγtans-yan hülde'ed ireǰü dain kürbe. — Driving their horses and coming, the enemy arrived. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 6, leaf 2, line4)\n\n## The body\n- Ene kö'ün čin-u nidün-dür-yen γaltu ni'ur-tur-yan geretü kö'ün bi. — This son of your own is a son with fire in his eyes and with light in his countenance. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 1, leaf 43, line1)\n\n## Asking\n- Yakin irebe či? — Why came you? (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 2, leaf 23, line2)\n- Ker tebčikü? — How abandon it? (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 5, leaf 44, line2)\n\n## Time\n- Edö'e irekü čaγ bolba. — Now the moment of coming has come. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 1, leaf 19, line8)\n- Bi ber edö'e ötölbe. — I also grew old now. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 5, leaf 36, line2)\n\n## The seasons\n- Qabur bolba. — It became spring. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 5, leaf 46, line8)\n- Čingis Qaγan qonin ǰil Kitad irgen-dür morilaba. — Genghis Khan, in the year of the sheep, rode out against the Jin people. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 11, leaf 1, line2)\n\n## Riding\n- Hö'elün eke nigen mori unuba. — Mother Hö'elün mounted a horse. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 2, leaf 43, line5)\n- Qasar nigen mori unuba. — Qasar mounted a horse. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 2, leaf 43, line5)\n- Sal huyaǰu oroya. — Tying a raft, let us enter. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 3, leaf 6, line4)\n\n## Seeing and knowing\n- Ča'adai aqa medetügei. — Let Cha'adai, the older brother, decide. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 12, leaf 32, line10)\n\n## Giving and taking\n- Temüǰin nama-yi ülü alaqu. — Temüjin will not kill me. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 5, leaf 3, line8)\n\n## Friendship\n- Se'üder-eče busu nökör ügei, se'ül-eče busu čiču'a ügei. — Besides a shadow there is no other friend, besides a tail there is no other whip. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 2, leaf 8, line4)\n\n## What it is like\n- Qali'udar-un morin qurdun aǰu'u. — The horse of Qali'udar was swift. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 6, leaf 48, line9)\n\n## The five arrows\n- Ta tabun kö'üd min-u γaγča ke'eli-eče törebe. — You all, my five sons, were born from a single womb. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 1, leaf 14, line2)\n- Qamtu nigen eyeten bolu'asu, ken-e-ber kilbar-a yakin bolqun ta? — If you are together, of one mind, how will you easily fall before anyone? (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 1, leaf 14, line5)\n\n## The realm\n- Čingis Qaγan-i qān bolγaba. — They made Genghis Khan king. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 3, leaf 50, line2)\n\n## Food\n- Unda'asumu bi. — I am thirsty. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 4, leaf 39, line5)\n\n## The road\n- Kelüren müren huru'u erin odba. — He went searching, down the river Kerulen. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 2, leaf 36, line8)\n\n## The guard\n- Kebte'ül-ün to'a bu asaγtuγai. — Do not let them ask the number of the night guard. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 9, leaf 48, line6)\n\n## Emotions\n- Kö'ü min-u noγai-ača sočida'u büle'e. — My son was easily frightened of dogs. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 1, leaf 47, line1)\n- Te'ün-dür Temüǰin uila'ad γarču yorčiba. — Then Temüjin, crying, going out, went away. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 2, leaf 4, line8)\n\n## What is eternal\n- Töregsen ele amitan-dur münke ügei aǰu'u. — For living beings, for all that is born, there is nothing eternal. (*Secret History of the Mongols*, Shiratori's transcription, on [Wikisource](https://ja.wikisource.org/wiki/%E9%9F%B3%E8%A8%B3%E8%92%99%E6%96%87%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2), chapter 11, leaf 20, line10)\n"}

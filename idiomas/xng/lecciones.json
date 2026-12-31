@@ -1,0 +1,497 @@
+{"niveles":[
+["A0","El lobo azul","Tú y yo, la familia, los números, los animales, la casa, el cielo y los colores.",[0,1,2,3,4,5,6,7,8,9]],
+["A1","Arqueros a caballo","Las armas, el cuerpo, el tiempo, montar, saber, dar y la amistad.",[10,11,12,13,14,15,16,17,18,19]],
+["A2","El cielo eterno","Las cinco flechas, el reino, el camino, la guardia y lo que no dura.",[20,21,22,23,24,25,26,27]]],
+"lecciones":[
+{"n":"Yo y tú",
+"w":[
+["bi","bi","yo/es (hay)","","En el libro, con caracteres chinos: 必."],
+["či","chi","tú","","En el libro, con caracteres chinos: 赤."],
+["ta","ta","vosotros","","En el libro, con caracteres chinos: 塔."],
+["bida","bida","nosotros","","En el libro, con caracteres chinos: 必荅."],
+["ken","ken","quién","","En el libro, con caracteres chinos: 虔."],
+["ya'un","ya-un","qué","","En el libro, con caracteres chinos: 牙溫."]],
+"f":[
+["ǰe'üdün","dye-üdün","sueño","",""],
+["aqu","aku","hay/tenéis","",""],
+["čima-dur","chima-dur","a ti","",""],
+["nököčesü","nököchesü","voy a acompañar","",""]],
+"p":[
+["Bi čima-dur nököčesü.","bi chima-dur nököchesü.","Yo te voy a acompañar.",[]],
+["Ya'un ǰe'üdün aqu ta?","ya-un dye-üdün aku ta?","¿Qué sueño tenéis vosotros?",[]]],
+"g":["Un amigo de camino","A Temüjin le han robado ocho caballos y sale a buscarlos. Se cruza con un muchacho que ordeña una yegua, Bo'orchu, que le dice esto y se va con él sin avisar en casa. Fue su mejor amigo toda la vida.",[0,1]]},
+
+{"n":"La gente",
+"w":[
+["kü'ün","kü-ün","persona","","En el libro, con caracteres chinos: 古溫."],
+["ere","ere","hombre","","En el libro, con caracteres chinos: 額列."],
+["eme","eme","mujer","","En el libro, con caracteres chinos: 額篾."],
+["kö'ün","kö-ün","hijo","","En el libro, con caracteres chinos: 可溫."],
+["ökin","ökin","hija/chica","","En el libro, con caracteres chinos: 斡勤."],
+["nökör","nökör","compañero/amigo","","En el libro, con caracteres chinos: 那可兒."]],
+"f":[
+["min-u","min-u","mi/mío","",""],
+["üčü'ügen","üchü-üguen","pequeña","",""],
+["biyü","biyü","es/hay","",""]],
+"p":[
+["Ökin min-u üčü'ügen biyü.","ökin min-u üchü-üguen biyü.","Mi hija es pequeña.",[]]],
+"g":["Una niña de diez años","Lo dice el padre de Börte cuando Yesügei llega con su hijo de nueve años a buscarle esposa. La niña tenía diez. El posesivo va detrás: ökin min-u, «hija mía».",[0]]},
+
+{"n":"Del uno al seis",
+"w":[
+["nigen","niguen","uno/un","","En el libro, con caracteres chinos: 你刊."],
+["qoyar","koyar","dos","","En el libro, con caracteres chinos: 豁牙兒."],
+["γurban","gurban","tres","","En el libro, con caracteres chinos: 忽兒班."],
+["dörben","dörben","cuatro","","En el libro, con caracteres chinos: 朶兒邊."],
+["tabun","tabun","cinco","","En el libro, con caracteres chinos: 塔奔."],
+["ǰirγo'an","dyirgo-an","seis","","En el libro, con caracteres chinos: 只兒豁安."]],
+"f":[
+["törebe","törebe","nació/nacisteis","",""],
+["tede","tede","aquellos","",""],
+["Merkid","merkid","merkitas","",""],
+["aǰu'u","adyu-u","era/eran","",""]],
+"p":[
+["Nigen kö'ün törebe.","niguen kö-ün törebe.","Nació un hijo.",[]],
+["Tede γurban Merkid aǰu'u.","tede gurban merkid adyu-u.","Aquellos eran los tres merkitas.",[]]],
+"g":["Tres tribus en la noche","Los merkitas atacaron al amanecer y se llevaron a Börte, recién casada. Temüjin la recuperó con la ayuda de dos aliados. La γ es una g honda, hecha con la garganta.",[0,1]]},
+
+{"n":"Del siete al diez mil",
+"w":[
+["dolo'an","dolo-an","siete","","En el libro, con caracteres chinos: 朶羅安."],
+["naiman","naiman","ocho","","En el libro, con caracteres chinos: 乃蠻."],
+["yesün","yesün","nueve","","En el libro, con caracteres chinos: 也孫."],
+["harban","jarban","diez","","En el libro, con caracteres chinos: 哈兒班."],
+["minγan","mingan","mil","","En el libro, con caracteres chinos: 敏罕."],
+["tümen","tümen","diez mil","","En el libro, con caracteres chinos: 土綿."]],
+"f":[
+["Temüǰin-i","temüdyin-i","Temüjin (objeto)","",""],
+["nasutu","nasutu","de edad/años","",""],
+["büküi-dür","büküi-dür","cuando era","",""],
+["Jüči-Qasar","jüchi-kasar","Jochi-Qasar","",""],
+["büle'e","büle-e","tenía/era","",""]],
+"p":[
+["Temüǰin-i yesün nasutu büküi-dür Jüči-Qasar dolo'an nasutu büle'e.","temüdyin-i yesün nasutu büküi-dür jüchi-kasar dolo-an nasutu büle-e.","Cuando Temüjin era de nueve años, Jochi-Qasar tenía siete.",[]]],
+"g":["Un ejército en decenas","El ejército iba por decenas: diez hombres, cien, mil y diez mil, un tümen. Nadie podía cambiarse de su grupo. Si uno de los diez huía, respondían todos.",[0]]},
+
+{"n":"La familia",
+"w":[
+["ečige","echigue","padre","","En el libro, con caracteres chinos: 額赤格."],
+["eke","eke","madre","","En el libro, con caracteres chinos: 額客."],
+["aqa","aka","hermano mayor","","En el libro, con caracteres chinos: 阿合."],
+["de'ü","de-ü","hermano menor","","En el libro, con caracteres chinos: 迭兀."],
+["gergei","guerguei","esposa","","En el libro, con caracteres chinos: 格兒該."],
+["ebüge","ebügue","antepasado/abuelo","","En el libro, con caracteres chinos: 額不格."]],
+"f":[
+["Hö'elün","jö-elün","Hö'elün","",""],
+["teǰiyebe","tedyiyebe","crio","",""]],
+"p":[
+["Hö'elün eke teǰiyebe.","jö-elün eke tedyiyebe.","La madre Hö'elün los crio.",[]]],
+"g":["Raíces y ciruelas","Cuando envenenaron a Yesügei, el clan abandonó a su viuda con los niños. Hö'elün se ató el gorro y los sacó adelante con ciruelas silvestres, cebollas y raíces. El libro la admira más que a nadie.",[0]]},
+
+{"n":"El lobo azul",
+"w":[
+["čino","chino","lobo","","En el libro, con caracteres chinos: 赤那."],
+["maral","maral","cierva","","En el libro, con caracteres chinos: 馬闌勒."],
+["noγai","nogai","perro","","En el libro, con caracteres chinos: 那孩."],
+["mori","mori","caballo","","En el libro, con caracteres chinos: 秣驪."],
+["hüker","jüker","buey","","En el libro, con caracteres chinos: 忽客兒."],
+["qonin","konin","oveja","","En el libro, con caracteres chinos: 豁紉."]],
+"f":[
+["Čingis","chinguis","Gengis","",""],
+["Qaγan-u","kagan-u","del kan","",""],
+["huǰa'ur","judya-ur","origen","",""],
+["de'ere","de-ere","arriba","",""],
+["tengeri-eče","tengueri-eche","del cielo","",""],
+["ǰaya'atu","dyaya-atu","destinado","",""],
+["töregsen","töregsen","nacido","",""],
+["börte","börte","azul grisáceo","",""],
+["in-ü","in-ü","su/de él","",""],
+["γo'ai","go-ai","clara","",""],
+["aǰi'ai","adyi-ai","fue","",""]],
+"p":[
+["Čingis Qaγan-u huǰa'ur de'ere tengeri-eče ǰaya'atu töregsen börte čino aǰu'u.","chinguis kagan-u judya-ur de-ere tengueri-eche dyaya-atu töregsen börte chino adyu-u.","El origen de Gengis Kan era un lobo azul grisáceo nacido con un destino de arriba, del cielo.",[]],
+["Gergei in-ü γo'ai maral aǰi'ai.","guerguei in-ü go-ai maral adyi-ai.","Su esposa fue una cierva clara.",[]]],
+"g":["La primera frase","Así empieza la «Historia secreta de los mongoles», escrita por alguien de la corte poco después de morir Gengis Kan, en 1227. Es el primer libro en mongol, y casi todas las frases de este curso son suyas.",[0,1]]},
+
+{"n":"La casa",
+"w":[
+["ger","guer","tienda/casa","","En el libro, con caracteres chinos: 格兒."],
+["e'üden","e-üden","puerta","","En el libro, con caracteres chinos: 額䦍闐."],
+["γal","gal","fuego","","En el libro, con caracteres chinos: 合勒."],
+["tergen","terguen","carro","","En el libro, con caracteres chinos: 帖兒堅."],
+["ordo","ordo","palacio","","En el libro, con caracteres chinos: 斡兒朶."],
+["sa'urin","sa-urin","asiento","","En el libro, con caracteres chinos: 撒兀鄰."]],
+"f":[
+["Naqu-Bayan-u","naku-bayan-u","de Naqu-Bayan","",""],
+["ger-tür","guer-tür","a la casa","",""],
+["kürbe","kürbe","llegó/llegaron","",""]],
+"p":[
+["Naqu-Bayan-u ger-tür kürbe.","naku-bayan-u guer-tür kürbe.","Llegaron a la casa de Naqu-Bayan.",[]]],
+"g":["El que tiene ordas","ordo era el palacio de tiendas del kan. De ahí viene «horda», y también el nombre del urdu, la lengua «del campamento». Las tiendas grandes viajaban montadas sobre carros tirados por bueyes.",[0]]},
+
+{"n":"El cielo y la tierra",
+"w":[
+["tengeri","tengueri","cielo","","En el libro, con caracteres chinos: 騰格理."],
+["naran","naran","sol","","En el libro, con caracteres chinos: 納闌."],
+["sara","sara","luna","","En el libro, con caracteres chinos: 撒剌."],
+["hodun","jodun","estrella","",""],
+["usun","usun","agua","","En el libro, con caracteres chinos: 兀孫."],
+["ötögen","ötöguen","la Tierra","","En el libro, con caracteres chinos: 斡脫堅."]],
+"f":[
+["šingeǰü","shinguedyü","poniéndose","",""],
+["odba","odba","se fue","",""],
+["kü","kü","solo (énfasis)/solo","",""],
+["ige'ebe","igue-ebe","protegió","",""],
+["ǰe","dye","seguro (partícula)/seguro","",""]],
+"p":[
+["Naran šingeǰü odba.","naran shinguedyü odba.","El sol, poniéndose, se fue.",[]],
+["Tengeri kü ige'ebe ǰe.","tengueri kü igue-ebe dye.","Solo el cielo protegió, seguro.",[]]],
+"g":["El cielo eterno","Los mongoles no rezaban en templos. Creían en el Cielo eterno, y pensaban que él había dado el mundo a su kan. Quien ganaba una batalla decía que lo había ayudado el Cielo.",[0,1]]},
+
+{"n":"Ríos y montañas",
+"w":[
+["a'ula","a-ula","montaña","","En el libro, con caracteres chinos: 阿屼剌."],
+["müren","müren","río","","En el libro, con caracteres chinos: 沐漣."],
+["na'ur","na-ur","lago","","En el libro, con caracteres chinos: 納浯兒."],
+["modun","modun","árbol/madera","","En el libro, con caracteres chinos: 抹敦."],
+["γaǰar","gadyar","tierra (lugar)/lugar","","En el libro, con caracteres chinos: 合札兒."],
+["olon","olon","muchos","","En el libro, con caracteres chinos: 斡欒."]],
+"f":[
+["a'ui","a-ui","ancha","",""],
+["müred","müred","ríos","",""],
+["usud","usud","aguas","",""]],
+"p":[
+["Ötögen eke a'ui bi.","ötöguen eke a-ui bi.","La madre Tierra es ancha.",[]],
+["Müred usud olon bi.","müred usud olon bi.","Los ríos y las aguas son muchos.",[]]],
+"g":["Hay sitio para todos","Lo dice Gengis Kan a dos hijos que se odian: no hace falta que viváis juntos, el mundo es grande. -d hace el plural: müren, río; müred, ríos.",[0,1]]},
+
+{"n":"Los colores",
+"w":[
+["qara","kara","negro","","En el libro, con caracteres chinos: 合剌."],
+["čaγa'an","chaga-an","blanco","","En el libro, con caracteres chinos: 察(合)安."],
+["kökö","kökö","azul","","En el libro, con caracteres chinos: 闊闊."],
+["hula'an","jula-an","rojo","","En el libro, con caracteres chinos: 忽剌安."],
+["šira","shira","amarillo","","En el libro, con caracteres chinos: 失剌."],
+["altan","altan","oro/dorada","","En el libro, con caracteres chinos: 阿勒壇."]],
+"f":[
+["qurdun-yan","kurdun-yan","mi veloz","",""],
+["unuba","unuba","monté/montó","",""],
+["terme","terme","tienda de reja","",""],
+["bosγaǰu","bosgadyu","levantando","",""],
+["qurimlamui","kurimlamui","celebra un banquete","",""]],
+"p":[
+["Qara qurdun-yan unuba bi.","kara kurdun-yan unuba bi.","Yo monté mi veloz negro.",[]],
+["Altan terme bosγaǰu qurimlamui.","altan terme bosgadyu kurimlamui.","Levantando una tienda dorada, celebra un banquete.",[]]],
+"g":["La Horda de Oro","El oro era el color del kan. A sus descendientes los llamaron «la familia dorada», y al reino mongol de Rusia, la Horda de Oro. La q es una k muy honda.",[0,1]]},
+
+{"n":"El arquero",
+"w":[
+["numu","numu","arco","","En el libro, con caracteres chinos: 弩木."],
+["sumu","sumu","flecha","","En el libro, con caracteres chinos: 速木."],
+["qor","kor","carcaj","","En el libro, con caracteres chinos: 豁兒."],
+["üldü","üldü","espada","","En el libro, con caracteres chinos: 兀勒都."],
+["ǰida","dyida","lanza","","En el libro, con caracteres chinos: 只荅."],
+["quyaγ","kuyag","armadura","","En el libro, con caracteres chinos: 忽牙黑."]],
+"f":[
+["ongitu","onguitu","con empuñadura","",""],
+["üldü-be'en","üldü-be-en","mi espada","",""],
+["bariba","bariba","cogí","",""],
+["qatan","katan","dura","",""],
+["ǰida-ban","dyida-ban","mi lanza","",""],
+["hüdesütü","jüdesütü","de correas","",""],
+["quyag-yan","kuyag-yan","mi armadura","",""],
+["emüsbe","emüsbe","me puse","",""]],
+"p":[
+["Hüdesütü quyag-yan emüsbe bi.","jüdesütü kuyag-yan emüsbe bi.","Yo me puse mi armadura de correas.",[]],
+["Ongitu üldü-be'en bariba bi.","onguitu üldü-be-en bariba bi.","Yo cogí mi espada con empuñadura.",[]],
+["Qatan ǰida-ban bariba bi.","katan dyida-ban bariba bi.","Yo cogí mi dura lanza.",[]]],
+"g":["Disparar al galope","Un arquero mongol disparaba a caballo, al galope y hasta mirando hacia atrás, justo cuando los cascos no tocaban el suelo. Llevaba dos o tres arcos de cuerno y madera, sesenta flechas y varios caballos.",[0,1,2]]},
+
+{"n":"La guerra",
+"w":[
+["čerig","cherig","ejército","","En el libro, con caracteres chinos: 扯里克."],
+["dain","dain","enemigo/guerra","","En el libro, con caracteres chinos: 荅因."],
+["ba'atur","ba-atur","héroe","","En el libro, con caracteres chinos: 把阿都兒."],
+["bökö","bökö","luchador","","En el libro, con caracteres chinos: 孛可."],
+["qara'ul","kara-ul","centinela","","En el libro, con caracteres chinos: 合剌兀勒."],
+["bo'ol","bo-ol","siervo","","En el libro, con caracteres chinos: 孛斡勒."]],
+"f":[
+["aγtans-yan","agtans-yan","sus caballos","",""],
+["hülde'ed","jülde-ed","arreando","",""],
+["ireǰü","iredyü","viniendo","",""]],
+"p":[
+["Aγtans-yan hülde'ed ireǰü dain kürbe.","agtans-yan jülde-ed iredyü dain kürbe.","Arreando sus caballos y viniendo, llegó el enemigo.",[]]],
+"g":["Cinco hogueras cada uno","Una noche, con pocos hombres y los caballos flacos, mandó que cada soldado encendiera cinco hogueras. El enemigo vio más fuegos que estrellas y dudó. Contra los naimanos, ese truco ganó tiempo y la batalla.",[0]]},
+
+{"n":"El cuerpo",
+"w":[
+["γar","gar","mano","","En el libro, con caracteres chinos: 合兒."],
+["nidün","nidün","ojo","","En el libro, con caracteres chinos: 你敦."],
+["čirai","chirai","cara","","En el libro, con caracteres chinos: 赤來."],
+["aman","aman","boca","","En el libro, con caracteres chinos: 阿蠻."],
+["čisun","chisun","sangre","","En el libro, con caracteres chinos: 赤孫."],
+["teri'ün","teri-ün","cabeza","","En el libro, con caracteres chinos: 帖里溫."]],
+"f":[
+["ene","ene","este","",""],
+["čin-u","chin-u","tu/tuyo","",""],
+["nidün-dür-yen","nidün-dür-yen","en sus ojos","",""],
+["γaltu","galtu","con fuego","",""],
+["ni'ur-tur-yan","ni-ur-tur-yan","en su rostro","",""],
+["geretü","gueretü","con luz","",""]],
+"p":[
+["Ene kö'ün čin-u nidün-dür-yen γaltu ni'ur-tur-yan geretü kö'ün bi.","ene kö-ün chin-u nidün-dür-yen galtu ni-ur-tur-yan gueretü kö-ün bi.","Este hijo tuyo es un hijo con fuego en sus ojos y con luz en su rostro.",[]]],
+"g":["Fuego en los ojos","Lo dice el padre de Börte la primera vez que ve a Temüjin, con nueve años. Esa noche había soñado que un halcón blanco le traía el sol y la luna y se le posaba en la mano.",[0]]},
+
+{"n":"Preguntar",
+"w":[
+["kele","kele","habla/lengua","","En el libro, con caracteres chinos: 客列."],
+["üge","ügue","palabra","","En el libro, con caracteres chinos: 兀格."],
+["ker","ker","cómo","","En el libro, con caracteres chinos: 客兒."],
+["qa'a","ka-a","dónde","","En el libro, con caracteres chinos: (合)阿."],
+["yakin","yakin","por qué/cómo","","En el libro, con caracteres chinos: 也勤."],
+["nere","nere","nombre","","En el libro, con caracteres chinos: 捏列."]],
+"f":[
+["irebe","irebe","viniste/vino","",""],
+["tebčikü","tebchikü","abandonar","",""]],
+"p":[
+["Yakin irebe či?","yakin irebe chi?","¿Por qué viniste tú?",[]],
+["Ker tebčikü?","ker tebchikü?","¿Cómo abandonarlo?",[]]],
+"g":["Sin signos","El mongol de entonces no usaba signos de interrogación, ni puntos: los hemos puesto aquí para ayudar. La č suena ch; la š, sh; y la ǰ, como la y de «cónyuge».",[0,1]]},
+
+{"n":"El tiempo",
+"w":[
+["üdür","üdür","día","","En el libro, con caracteres chinos: 兀都兒."],
+["süni","süni","noche","","En el libro, con caracteres chinos: 雪你."],
+["manaγar","managar","mañana (del día)/mañana","","En el libro, con caracteres chinos: 馬納合兒."],
+["hon","jon","año","","En el libro, con caracteres chinos: 桓."],
+["čaγ","chag","momento/tiempo","","En el libro, con caracteres chinos: 察黑."],
+["edö'e","edö-e","ahora","","En el libro, con caracteres chinos: 額朶額."]],
+"f":[
+["irekü","irekü","de venir","",""],
+["bolba","bolba","se hizo/llegó","",""],
+["ber","ber","también","",""],
+["ötölbe","ötölbe","envejecí","",""]],
+"p":[
+["Edö'e irekü čaγ bolba.","edö-e irekü chag bolba.","Ahora llegó el momento de venir.",[]],
+["Bi ber edö'e ötölbe.","bi ber edö-e ötölbe.","Yo también envejecí ahora.",[]]],
+"g":["El viejo kan","«Yo también envejecí» lo dice Ong Kan, que había sido como un padre para Temüjin. Le propone hacerlo hijo suyo, para tener dos. Años después, celoso, su verdadero hijo los enfrentó.",[0,1]]},
+
+{"n":"Las estaciones",
+"w":[
+["qabur","kabur","primavera","","En el libro, con caracteres chinos: 合卜兒."],
+["ǰun","dyun","verano","",""],
+["namur","namur","otoño","","En el libro, con caracteres chinos: 納木兒."],
+["übül","übül","invierno","","En el libro, con caracteres chinos: 兀不勒."],
+["ǰil","dyil","año (del ciclo)","","En el libro, con caracteres chinos: 眞勒."],
+["quluγana","kulugana","ratón","","En el libro, con caracteres chinos: 忽𪖌合納."]],
+"f":[
+["Qaγan","kagan","kan (gran kan)/kan","",""],
+["Kitad","kitad","jin","",""],
+["irgen-dür","irguen-dür","contra el pueblo","",""],
+["morilaba","morilaba","salió a caballo","",""]],
+"p":[
+["Qabur bolba.","kabur bolba.","Se hizo primavera.",[]],
+["Čingis Qaγan qonin ǰil Kitad irgen-dür morilaba.","chinguis kagan konin dyil kitad irguen-dür morilaba.","Gengis Kan, el año de la oveja, salió a caballo contra el pueblo jin.",[]]],
+"g":["El año de la oveja","Es 1211: empieza la conquista del norte de China. Los años llevaban nombre de animal, y el libro acaba diciendo que se terminó de escribir en el séptimo mes de un año del ratón.",[0,1]]},
+
+{"n":"Ir a caballo",
+"w":[
+["irekü","irekü","venir","","En el libro, con caracteres chinos: 亦列古."],
+["odqu","odku","ir","","En el libro, con caracteres chinos: 斡惕忽."],
+["yabuqu","yabuku","andar","","En el libro, con caracteres chinos: 迓步忽."],
+["sa'uqu","sa-uku","sentarse","",""],
+["unuqu","unuku","montar","",""],
+["morilaqu","morilaku","salir a caballo","","En el libro, con caracteres chinos: 秣驪剌忽."]],
+"f":[
+["Qasar","kasar","Qasar","",""],
+["sal","sal","balsa","",""],
+["huyaǰu","juyadyu","atando","",""],
+["oroya","oroya","entremos","",""]],
+"p":[
+["Hö'elün eke nigen mori unuba.","jö-elün eke niguen mori unuba.","La madre Hö'elün montó un caballo.",[]],
+["Qasar nigen mori unuba.","kasar niguen mori unuba.","Qasar montó un caballo.",[]],
+["Sal huyaǰu oroya.","sal juyadyu oroya.","Atando una balsa, entremos.",[]]],
+"g":["Faltaba un caballo","Tenían nueve caballos. El libro nombra uno por uno a los que montan, y dice que el noveno quedó de repuesto y que no hubo ninguno para Börte. Por eso la atraparon. Nadie lo disimula.",[0,1,2]]},
+
+{"n":"Ver y saber",
+"w":[
+["üǰekü","üdyekü","ver","","En el libro, con caracteres chinos: 兀者古."],
+["sonosqu","sonosku","oír","",""],
+["ügülekü","ügülekü","decir","","En el libro, con caracteres chinos: 嗚詁列古."],
+["medekü","medekü","saber/mandar","","En el libro, con caracteres chinos: 篾迭古."],
+["sedkikü","sedkikü","pensar","","En el libro, con caracteres chinos: 薛惕乞古."],
+["uqaqu","ukaku","comprender","",""]],
+"f":[
+["Ča'adai","cha-adai","Cha'adai","",""],
+["medetügei","medetüguei","que decida","",""]],
+"p":[
+["Ča'adai aqa medetügei.","cha-adai aka medetüguei.","Que decida Cha'adai, el hermano mayor.",[]]],
+"g":["Saber es mandar","medekü es saber, y también gobernar: quien sabe, decide. Lo dice Ögödei, ya gran kan, que consultaba siempre a su hermano mayor. -tügei quiere decir «que se haga».",[0]]},
+
+{"n":"Dar y tomar",
+"w":[
+["ögkü","ögkü","dar","",""],
+["abqu","abku","tomar","","En el libro, con caracteres chinos: 阿(卜)忽."],
+["ilekü","ilekü","enviar","","En el libro, con caracteres chinos: 亦列古."],
+["bariqu","bariku","agarrar","","En el libro, con caracteres chinos: 把里忽."],
+["alaqu","alaku","matar","","En el libro, con caracteres chinos: 阿剌忽."],
+["olqu","olku","encontrar","",""]],
+"f":[
+["Temüǰin","temüdyin","Temüjin","",""],
+["nama-yi","nama-yi","a mí","",""],
+["ülü","ülü","no (con verbo)/no","",""]],
+"p":[
+["Temüǰin nama-yi ülü alaqu.","temüdyin nama-yi ülü alaku.","Temüjin no me va a matar.",[]]],
+"g":["Un prisionero muy tranquilo","Lo dice Tarqutai, el jefe que había tenido preso a Temüjin de niño, cuando sus criados lo llevan atado para entregarlo. Los criados lo sueltan, y Gengis Kan los premia por no haber traicionado a su señor.",[0]]},
+
+{"n":"La amistad",
+"w":[
+["anda","anda","hermano jurado","","En el libro, con caracteres chinos: 安達."],
+["sedkil","sedkil","corazón (la mente)/mente","","En el libro, con caracteres chinos: 薛惕乞勒."],
+["hači","jachi","favor/venganza","","En el libro, con caracteres chinos: 哈赤."],
+["tusa","tusa","ayuda","","En el libro, con caracteres chinos: 土撒."],
+["ünen","ünen","verdad","","En el libro, con caracteres chinos: 兀年."],
+["sain","sain","bueno","","En el libro, con caracteres chinos: 撒因."]],
+"f":[
+["se'üder-eče","se-üder-eche","aparte de la sombra","",""],
+["busu","busu","otro","",""],
+["ügei","üguei","no hay","",""],
+["se'ül-eče","se-ül-eche","aparte de la cola","",""],
+["čiču'a","chichu-a","látigo","",""]],
+"p":[
+["Se'üder-eče busu nökör ügei, se'ül-eče busu čiču'a ügei.","se-üder-eche busu nökör üguei, se-ül-eche busu chichu-a üguei.","Aparte de la sombra no hay otro amigo, aparte de la cola no hay otro látigo.",[]]],
+"g":["Nuestra sombra","La madre se lo grita a sus hijos cuando se pelean: estamos solos, ¿y vosotros os matáis? Los anda se juraban hermandad con regalos. Temüjin y Jamuqa lo hicieron de niños, y de mayores se hicieron la guerra.",[0]]},
+
+{"n":"Cómo es",
+"w":[
+["yeke","yeke","grande","","En el libro, con caracteres chinos: 也客."],
+["ma'ui","ma-ui","malo","","En el libro, con caracteres chinos: 卯危."],
+["qurdun","kurdun","veloz","","En el libro, con caracteres chinos: 古兒敦."],
+["ündür","ündür","alto","","En el libro, con caracteres chinos: 溫都兒."],
+["kündü","kündü","pesado","","En el libro, con caracteres chinos: 坤都."],
+["erte","erte","temprano","","En el libro, con caracteres chinos: 額兒帖."]],
+"f":[
+["Qali'udar-un","kali-udar-un","de Qali'udar","",""],
+["morin","morin","caballo (otra forma)","",""]],
+"p":[
+["Qali'udar-un morin qurdun aǰu'u.","kali-udar-un morin kurdun adyu-u.","El caballo de Qali'udar era veloz.",[]]],
+"g":["Un mensajero con prisa","Qali'udar persiguió a un mensajero de Ong Kan que huía, y le cerró el paso porque su caballo corría más. El correo mongol, el yam, tenía postas cada treinta o cuarenta kilómetros, y un jinete podía hacer más de doscientos al día.",[0]]},
+
+{"n":"Las cinco flechas",
+"w":[
+["qamtu","kamtu","juntos","","En el libro, con caracteres chinos: (含)禿."],
+["γaγča","gagcha","único/solo","","En el libro, con caracteres chinos: 合黑察."],
+["bügüde","bügüde","todos","","En el libro, con caracteres chinos: 不古迭."],
+["eye","eye","acuerdo","","En el libro, con caracteres chinos: 額耶."],
+["küčü","küchü","fuerza","","En el libro, con caracteres chinos: 古出."],
+["uruγ","urug","descendencia","","En el libro, con caracteres chinos: 兀魯黑."]],
+"f":[
+["kö'üd","kö-üd","hijos","",""],
+["ke'eli-eče","ke-eli-eche","del vientre","",""],
+["eyeten","eyeten","de acuerdo","",""],
+["bolu'asu","bolu-asu","si sois","",""],
+["ken-e","ken-e","ante quien","",""],
+["kilbar-a","kilbar-a","fácilmente","",""],
+["bolqun","bolkun","caeréis","",""]],
+"p":[
+["Ta tabun kö'üd min-u γaγča ke'eli-eče törebe.","ta tabun kö-üd min-u gagcha ke-eli-eche törebe.","Vosotros, mis cinco hijos, nacisteis de un único vientre.",[]],
+["Qamtu nigen eyeten bolu'asu, ken-e-ber kilbar-a yakin bolqun ta?","kamtu niguen eyeten bolu-asu, ken-e-ber kilbar-a yakin bolkun ta?","Si sois todos juntos de un acuerdo, ¿cómo caeréis fácilmente ante quien sea?",[]]],
+"g":["Una sí, cinco no","Alan la Bella da una flecha a cada uno de sus hijos: la rompen. Luego ata cinco juntas, y ninguno puede. De su hijo pequeño, Bodonchar, desciende Gengis Kan.",[0,1]]},
+
+{"n":"El reino",
+"w":[
+["qān","kaan","kan (rey)/rey","","En el libro, con caracteres chinos: 罕."],
+["qatun","katun","reina","","En el libro, con caracteres chinos: 合屯."],
+["noyan","noyan","señor","","En el libro, con caracteres chinos: 那顏."],
+["ulus","ulus","pueblo/Estado","","En el libro, con caracteres chinos: 兀魯思."],
+["ǰarliγ","dyarlig","decreto","","En el libro, con caracteres chinos: 札兒里黑."],
+["ǰasaγ","dyasag","ley","","En el libro, con caracteres chinos: 札撒黑."]],
+"f":[
+["Qaγan-i","kagan-i","al kan","",""],
+["bolγaba","bolgaba","hicieron","",""]],
+"p":[
+["Čingis Qaγan-i qān bolγaba.","chinguis kagan-i kaan bolgaba.","A Gengis Kan lo hicieron rey.",[]]],
+"g":["Temüjin, el herrero","Temüjin viene de temür, hierro. En 1206, una gran asamblea lo reconoció como señor de «todos los que viven en tiendas de fieltro» y le dio el nombre de Chinggis. Nadie sabe seguro qué quiere decir.",[0]]},
+
+{"n":"La comida",
+"w":[
+["ide'en","ide-en","comida","","En el libro, con caracteres chinos: 亦咥延."],
+["taraγ","tarag","cuajada","","En el libro, con caracteres chinos: 塔剌黑."],
+["esüg","esüg","leche de yegua fermentada","","En el libro, con caracteres chinos: 額速克."],
+["ayaγa","ayaga","cuenco","","En el libro, con caracteres chinos: 阿牙合."],
+["darasun","darasun","vino","",""],
+["qurim","kurim","banquete","","En el libro, con caracteres chinos: 忽林."]],
+"f":[
+["unda'asumu","unda-asumu","tengo sed","",""]],
+"p":[
+["Unda'asumu bi.","unda-asumu bi.","Yo tengo sed.",[]]],
+"g":["La cuajada de Jelme","Gengis Kan despertó herido de una flecha en el cuello y dijo «tengo sed». Jelme, que le había chupado la sangre toda la noche, se coló desnudo en el campamento enemigo y volvió con un cubo de cuajada.",[0]]},
+
+{"n":"El camino",
+"w":[
+["mör","mör","camino/huella","","En el libro, con caracteres chinos: 抹兒."],
+["ǰüg","dyüg","dirección","","En el libro, con caracteres chinos: 竹克."],
+["bara'un","bara-un","derecha/oeste","","En el libro, con caracteres chinos: 巴剌溫."],
+["ǰe'ün","dye-ün","izquierda/este","","En el libro, con caracteres chinos: 沼溫."],
+["emüne","emüne","delante/sur","","En el libro, con caracteres chinos: 額木捏."],
+["qoina","koina","detrás/después","","En el libro, con caracteres chinos: 豁亦納."]],
+"f":[
+["Kelüren","kelüren","Kerulén","",""],
+["huru'u","juru-u","río abajo","",""],
+["erin","erin","buscando","",""]],
+"p":[
+["Kelüren müren huru'u erin odba.","kelüren müren juru-u erin odba.","Se fue buscando, río Kerulén abajo.",[]]],
+"g":["A buscar a Börte","Temüjin baja por el Kerulén para encontrar a la chica con la que lo habían prometido de niño. Su padre había muerto y él era pobre, pero el padre de ella cumplió su palabra.",[0]]},
+
+{"n":"La guardia",
+"w":[
+["ba'urči","ba-urchi","cocinero","","En el libro, con caracteres chinos: 保兀兒赤."],
+["qorčin","korchin","arqueros de guardia","","En el libro, con caracteres chinos: 豁兒臣."],
+["aγtači","agtachi","caballerizo","","En el libro, con caracteres chinos: 阿黑𩥑赤."],
+["elčin","elchin","mensajero","","En el libro, con caracteres chinos: 額勒臣."],
+["kebte'ül","kebte-ül","guardia de noche","","En el libro, con caracteres chinos: 客卜帖兀勒."],
+["bičig","bichig","escritura","","En el libro, con caracteres chinos: 必赤克."]],
+"f":[
+["kebte'ül-ün","kebte-ül-ün","de la guardia de noche","",""],
+["to'a","to-a","número","",""],
+["bu","bu","no (en órdenes)/no","",""],
+["asaγtuγai","asagtugai","que pregunten","",""]],
+"p":[
+["Kebte'ül-ün to'a bu asaγtuγai.","kebte-ül-ün to-a bu asagtugai.","Que no pregunten el número de la guardia de noche.",[]]],
+"g":["Mi guardia feliz","Nadie podía saber cuántos eran, ni pasar por delante de la tienda de noche: lo arrestaban, aunque fuera un general. Eran diez mil, casi todos hijos de jefes, y así el kan tenía a los padres bien atados.",[0]]},
+
+{"n":"Las emociones",
+"w":[
+["törekü","törekü","nacer","","En el libro, con caracteres chinos: 脫列古."],
+["ükükü","ükükü","morir","","En el libro, con caracteres chinos: 兀窟古."],
+["uilaqu","uilaku","llorar","",""],
+["ayuqu","ayuku","tener miedo","",""],
+["bayasqu","bayasku","alegrarse","",""],
+["kilinglaqu","kilinglaku","enfadarse","",""]],
+"f":[
+["kö'ü","kö-ü","hijo (otra forma)","",""],
+["noγai-ača","nogai-acha","de los perros","",""],
+["sočida'u","sochida-u","asustadizo","",""],
+["te'ün-dür","te-ün-dür","entonces","",""],
+["uila'ad","uila-ad","llorando","",""],
+["γarču","garchu","saliendo","",""],
+["yorčiba","yorchiba","se marchó","",""]],
+"p":[
+["Kö'ü min-u noγai-ača sočida'u büle'e.","kö-ü min-u nogai-acha sochida-u büle-e.","Mi hijo era asustadizo de los perros.",[]],
+["Te'ün-dür Temüǰin uila'ad γarču yorčiba.","te-ün-dür temüdyin uila-ad garchu yorchiba.","Entonces Temüjin, llorando, saliendo, se marchó.",[]]],
+"g":["Tenía miedo a los perros","Al dejar a Temüjin en casa de su suegro, su padre pide: «que no lo asusten los perros». Un libro oficial lo habría callado. Este se llama «secreto» porque era solo para la familia.",[0,1]]},
+
+{"n":"Lo eterno",
+"w":[
+["münke","münke","eterno","","En el libro, con caracteres chinos: 蒙客."],
+["amin","amin","vida/aliento","","En el libro, con caracteres chinos: 阿民."],
+["nutuγ","nutug","campamento","","En el libro, con caracteres chinos: 嫩禿黑."],
+["niuča","niucha","secreto","",""],
+["beye","beye","cuerpo","","En el libro, con caracteres chinos: 別耶."],
+["sülder","sülder","espíritu protector","","En el libro, con caracteres chinos: 速勒迭兒."]],
+"f":[
+["ele","ele","todo (énfasis)","",""],
+["amitan-dur","amitan-dur","para los seres vivos","",""]],
+"p":[
+["Töregsen ele amitan-dur münke ügei aǰu'u.","töregsen ele amitan-dur münke üguei adyu-u.","Para los seres vivos, para todo nacido, no hay nada eterno.",[]]],
+"g":["No hay nada eterno","Lo dice la reina Yesüi cuando Gengis Kan se prepara para otra guerra: eres mortal, dinos quién va a sucederte. Nadie se había atrevido. Murió en 1227, y todavía no se ha encontrado su tumba.",[0]]}]}

@@ -8,10 +8,10 @@
 "w":[
 ["healthy/hail","khahl","","kh ah l"],
 ["thanks","zahnk","","z ah n k"],
-["yes","YEH-ah","","y EH-ah"],
+["yes","YEH-ah","","y EH-ah ·"],
 ["no (answer)/no","NEH-seh","","n eh s eh"],
 ["you (one person)/you","zoo","","z oo"],
-["dear sir/dear","LEH-of","","l eh oh f"]],
+["dear sir/dear","LEH-of","","l EH-oh · f"]],
 "f":[
 ["be (greeting)/was","wes"],
 ["Hrothgar","KHROHZ-gahr"]],
@@ -24,7 +24,7 @@
 "w":[
 ["I","eech","","ee ch"],
 ["he","khay","","kh ay"],
-["she","KHEH-oh","","kh eh oh"],
+["she","KHEH-oh","","kh EH-oh ·"],
 ["it","kheet","","kh ee t"],
 ["we","way","","w ay"],
 ["you (several)/you","yay","","y ay"]],
@@ -45,7 +45,7 @@
 ["father","FEH-der","","f eh d eh r"],
 ["mother","MOH-dor","","m oh d oh r"],
 ["brother","BROH-dor","","b r oh d oh r"],
-["sister","SWEH-os-tor","","s w eh oh s t oh r"],
+["sister","SWEH-os-tor","","s w EH-oh · s t oh r"],
 ["son","SOO-noo","","s oo n oo"],
 ["daughter","DOKH-tor","","d oh kh t oh r"]],
 "f":[
@@ -58,12 +58,12 @@
 
 {"n":"People",
 "w":[
-["man/person","mahn","","m ah n n"],
+["man/person","mahn","","m ah n ·"],
 ["woman/wife","weef","","w ee f"],
 ["child","cheeld","","ch ee l d"],
 ["boy/servant","KNAH-pah","","k n ah p ah"],
-["friend","FREH-ond","","f r eh oh n d"],
-["enemy","FEH-ond","","f eh oh n d"]],
+["friend","FREH-ond","","f r EH-oh · n d"],
+["enemy","FEH-ond","","f EH-oh · n d"]],
 "f":[
 ["love (command)/love","LOO-vyahz"],
 ["your","EH-ow-reh"],
@@ -77,8 +77,8 @@
 ["house","khoos","","kh oo s"],
 ["home","khahm","","kh ah m"],
 ["door","DOO-roo","","d oo r oo"],
-["window","EH-ahg-zü-rel","","EH-ah g z ü r eh l"],
-["bed","bed","","b eh d d"],
+["window","EH-ahg-zü-rel","","EH-ah · g z ü r eh l"],
+["bed","bed","","b eh d ·"],
 ["roof","khrohf","","kh r oh f"]],
 "f":[
 ["the (neuter)/that","zet"],
@@ -95,7 +95,7 @@
 ["bread","khlahf","","kh l ah f"],
 ["water","WEH-ter","","w eh t eh r"],
 ["food","MEH-teh","","m eh t eh"],
-["ale","EH-ah-loo","","EH-ah l oo"],
+["ale","EH-ah-loo","","EH-ah · l oo"],
 ["wine","ween","","w ee n"],
 ["cheese","CHÜ-seh","","ch ü s eh"]],
 "f":[
@@ -115,10 +115,10 @@
 "w":[
 ["butter","BOO-teh-reh","","b oo t eh r eh"],
 ["egg","ay","","ay y"],
-["fish","feesh","","f ee s h"],
-["salt","SEH-ahlt","","s EH-ah l t"],
+["fish","feesh","","f ee sh ·"],
+["salt","SEH-ahlt","","s EH-ah · l t"],
 ["herb/vegetable","würt","","w ü r t"],
-["bean","BEH-ahn","","b EH-ah n"]],
+["bean","BEH-ahn","","b EH-ah · n"]],
 "f":[
 ["more/else","MAH-reh"],
 ["eat","ütst"],
@@ -134,10 +134,10 @@
 
 {"n":"The kingdom",
 "w":[
-["king","KÜ-neeng","","k ü n ee ng"],
+["king","KÜ-neeng","","k ü n ee ng ·"],
 ["queen","kwayn","","k w ay n"],
 ["lord","KHLAH-vord","","kh l ah v oh r d"],
-["nobleman/warrior","EH-orl","","eh oh r l"],
+["nobleman/warrior","EH-orl","","EH-oh · r l"],
 ["thane","zayn","","z eh y n"],
 ["land","lahnd","","l ah n d"]],
 "f":[
@@ -153,10 +153,10 @@
 "w":[
 ["one/a","ahn","","ah n"],
 ["two","TWAY-yen","","t w ay y eh n"],
-["three","ZREE-eh","","z r ee eh"],
-["four","FEH-oh-wer","","f eh oh w eh r"],
+["three","ZREE-eh","","z r EE-eh ·"],
+["four","FEH-oh-wer","","f EH-oh · w eh r"],
 ["five","feef","","f ee f"],
-["six","SEE-eks","","s ee eh ks"]],
+["six","SEE-eks","","s EE-eh · ks"]],
 "f":[
 ["then/the/when","zah"],
 ["came","KOH-mon"],
@@ -168,11 +168,11 @@
 
 {"n":"From seven to twelve",
 "w":[
-["seven","SEH-oh-von","","s eh oh v oh n"],
-["eight","EH-ahkh-tah","","EH-ah kh t ah"],
+["seven","SEH-oh-von","","s EH-oh · v oh n"],
+["eight","EH-ahkh-tah","","EH-ah · kh t ah"],
 ["nine","NEE-gon","","n ee g oh n"],
-["ten","TEE-en","","t ee eh n"],
-["eleven","EN-dleh-oh-vahn","","eh n d l eh oh v ah n"],
+["ten","TEE-en","","t EE-eh · n"],
+["eleven","EN-dleh-oh-vahn","","eh n d l EH-oh · v ah n"],
 ["twelve","twelf","","t w eh l f"]],
 "f":[
 ["how","khoo"],
@@ -187,10 +187,10 @@
 {"n":"Farm animals",
 "w":[
 ["dog/hundred","khoond","","kh oo n d"],
-["cat","kaht","","k ah t t"],
+["cat","kaht","","k ah t ·"],
 ["horse","khors","","kh oh r s"],
 ["cow","koo","","k oo"],
-["sheep","SHEH-ahp","","s h EH-ah p"],
+["sheep","SHEH-ahp","","sh · EH-ah · p"],
 ["ox","OH-ksah","","oh ks ah"]],
 "f":[
 ["drive","DREE-veh"],
@@ -204,10 +204,10 @@
 
 {"n":"From twenty to a thousand",
 "w":[
-["twenty","TWEN-tee","","t w eh n t ee "],
-["thirty","ZREE-tee","","z r ee t ee "],
-["fifty","FEEF-tee","","f ee f t ee "],
-["sixty","SEE-eks-tee","","s ee eh ks t ee "],
+["twenty","TWEN-tee","","t w eh n t ee ·"],
+["thirty","ZREE-tee","","z r ee t ee ·"],
+["fifty","FEEF-tee","","f ee f t ee ·"],
+["sixty","SEE-eks-tee","","s EE-eh · ks t ee ·"],
 ["thousand","ZOO-send","","z oo s eh n d"],
 ["winter/year","WEEN-ter","","w ee n t eh r"]],
 "f":[
@@ -223,8 +223,8 @@
 "w":[
 ["good/well","gohd","","g oh d"],
 ["evil/bad","Ü-vel","","ü v eh l"],
-["old","EH-ahld","","EH-ah l d"],
-["young","YEH-ong","","y eh oh ng"],
+["old","EH-ahld","","EH-ah · l d"],
+["young","YEH-ong","","y EH-oh · ng ·"],
 ["new","NEE-weh","","n ee w eh"],
 ["wise","wees","","w ee s"]],
 "f":[
@@ -241,10 +241,10 @@
 "w":[
 ["big/much","MEE-chel","","m ee ch eh l"],
 ["little","LÜ-tel","","l ü t eh l"],
-["long","lahng","","l ah ng"],
-["short","short","","s h oh r t"],
+["long","lahng","","l ah ng ·"],
+["short","short","","sh · oh r t"],
 ["broad","brahd","","b r ah d"],
-["narrow","NEH-ah-roo","","n EH-ah r oo"]],
+["narrow","NEH-ah-roo","","n EH-ah · r oo"]],
 "f":[
 ["Britain","BREH-ten"],
 ["island","EE-ay-lahnd"],
@@ -258,7 +258,7 @@
 "w":[
 ["wolf","woolf","","w oo l f"],
 ["bear","BEH-rah","","b eh r ah"],
-["stag","KHEH-oh-rot","","kh eh oh r oh t"],
+["stag","KHEH-oh-rot","","kh EH-oh · r oh t"],
 ["boar","bahr","","b ah r"],
 ["hare","KHAH-rah","","kh ah r ah"],
 ["fox","foks","","f oh ks"]],
@@ -274,7 +274,7 @@
 {"n":"Birds",
 "w":[
 ["bird","FOO-gol","","f oo g oh l"],
-["eagle","EH-ahrn","","EH-ah r n"],
+["eagle","EH-ahrn","","EH-ah · r n"],
 ["hawk","KHAH-vok","","kh ah v oh k"],
 ["raven","khrevn","","kh r eh v n"],
 ["swan","swahn","","s w ah n"],
@@ -295,9 +295,9 @@
 {"n":"The wood",
 "w":[
 ["wood","WOO-doo","","w oo d oo"],
-["tree","TREH-ow","","t r eh oh w"],
+["tree","TREH-ow","","t r EH-oh · w"],
 ["stone","stahn","","s t ah n"],
-["river","EH-ah","","EH-ah"],
+["river","EH-ah","","EH-ah ·"],
 ["field","feld","","f eh l d"],
 ["hill","doon","","d oo n"]],
 "f":[
@@ -311,10 +311,10 @@
 
 {"n":"The sky",
 "w":[
-["sun","SOO-neh","","s oo n n eh"],
+["sun","SOO-neh","","s oo n · eh"],
 ["moon","MOH-nah","","m oh n ah"],
-["star","STEH-oh-rah","","s t eh oh r r ah"],
-["sky/heaven","KHEH-oh-von","","kh eh oh v oh n"],
+["star","STEH-oh-rah","","s t EH-oh · r · ah"],
+["sky/heaven","KHEH-oh-von","","kh EH-oh · v oh n"],
 ["wind","weend","","w ee n d"],
 ["rain","rayn","","r eh y n"]],
 "f":[
@@ -334,7 +334,7 @@
 ["fire","für","","f ü r"],
 ["ice","ees","","ee s"],
 ["snow","snahw","","s n ah w"],
-["cold","CHEH-ahld","","ch EH-ah l d"],
+["cold","CHEH-ahld","","ch EH-ah · l d"],
 ["hot","khaht","","kh ah t"],
 ["summer","SOO-mor","","s oo m oh r"]],
 "f":[
@@ -384,12 +384,12 @@
 
 {"n":"The head",
 "w":[
-["head","KHEH-ah-vod","","kh EH-ah v oh d"],
-["eye","EH-ah-geh","","EH-ah g eh"],
-["ear","EH-ah-reh","","EH-ah r eh"],
+["head","KHEH-ah-vod","","kh EH-ah · v oh d"],
+["eye","EH-ah-geh","","EH-ah · g eh"],
+["ear","EH-ah-reh","","EH-ah · r eh"],
 ["mouth","mooz","","m oo z"],
 ["tooth","tohz","","t oh z"],
-["hair","FEH-ahks","","f EH-ah ks"]],
+["hair","FEH-ahks","","f EH-ah · ks"]],
 "f":[
 ["blessed","EH-ah-dee-goo"],
 ["are (they)/are","seend"],
@@ -404,10 +404,10 @@
 
 {"n":"The body",
 "w":[
-["heart","KHEH-or-teh","","kh eh oh r t eh"],
+["heart","KHEH-or-teh","","kh EH-oh · r t eh"],
 ["hand","khahnd","","kh ah n d"],
 ["foot","foht","","f oh t"],
-["finger","FEEN-ger","","f ee ng eh r"],
+["finger","FEEN-ger","","f ee ng · eh r"],
 ["blood","blohd","","b l oh d"],
 ["bone","bahn","","b ah n"]],
 "f":[
@@ -422,7 +422,7 @@
 "w":[
 ["who","khwah","","kh w ah"],
 ["where","khwayr","","kh w ay r"],
-["when","KHWOH-neh","","kh w oh n n eh"],
+["when","KHWOH-neh","","kh w oh n · eh"],
 ["why","for-KHWÜ","","f oh r kh w ü"],
 ["which","khwelch","","kh w eh l ch"],
 ["whence/from where","KHWAH-non","","kh w ah n oh n"]],
@@ -441,11 +441,11 @@
 
 {"n":"Colours",
 "w":[
-["red","REH-ahd","","r EH-ah d"],
+["red","REH-ahd","","r EH-ah · d"],
 ["white","khweet","","kh w ee t"],
 ["black","blek","","b l eh k"],
 ["green","GRAY-neh","","g r ay n eh"],
-["yellow","YEH-oh-loo","","y eh oh l oo"],
+["yellow","YEH-oh-loo","","y EH-oh · l oo"],
 ["blue","KHAY-wen","","kh ay w eh n"]],
 "f":[
 ["eat (several)/eat","EH-tahz"],
@@ -457,10 +457,10 @@
 
 {"n":"The ploughman",
 "w":[
-["ploughman","ÜR-dleeng","","ü r d l ee ng"],
+["ploughman","ÜR-dleeng","","ü r d l ee ng ·"],
 ["acre/field","EH-ker","","eh k eh r"],
 ["plough","soolkh","","s oo l kh"],
-["work","WEH-ork","","w eh oh r k"],
+["work","WEH-ork","","w EH-oh · r k"],
 ["wheat","KHWAY-teh","","kh w ay t eh"],
 ["barn","bern","","b eh r n"]],
 "f":[
@@ -478,10 +478,10 @@
 
 {"n":"The ploughman's winter",
 "w":[
-["labour/toil","yeh-DEH-orf","","y eh d eh oh r f"],
-["free","FREH-okh","","f r eh oh kh"],
-["servant/slave","ZEH-ow","","z eh oh w"],
-["hunger","KHOON-gor","","kh oo ng oh r"],
+["labour/toil","yeh-DEH-orf","","y eh d EH-oh · r f"],
+["free","FREH-okh","","f r EH-oh · kh"],
+["servant/slave","ZEH-ow","","z EH-oh · w"],
+["hunger","KHOON-gor","","kh oo ng · oh r"],
 ["sorrow","sorg","","s oh r g"],
 ["sleep","slayp","","s l ay p"]],
 "f":[
@@ -499,11 +499,11 @@
 {"n":"The fisherman",
 "w":[
 ["sea","say","","s ay"],
-["ship","sheep","","s h ee p"],
-["net","net","","n eh t t"],
+["ship","sheep","","sh · ee p"],
+["net","net","","n eh t ·"],
 ["whale","khwel","","kh w eh l"],
 ["eel","ayl","","ay l"],
-["salmon","LEH-ahks","","l EH-ah ks"]],
+["salmon","LEH-ahks","","l EH-ah · ks"]],
 "f":[
 ["fish (you)/fish","FEES-kahst"],
 ["sometimes","KHWEE-loom"],
@@ -525,10 +525,10 @@
 "w":[
 ["smith","smeez","","s m ee z"],
 ["baker","BEH-keh-reh","","b eh k eh r eh"],
-["shepherd","KHEE-er-deh","","kh ee eh r d eh"],
-["merchant","MAHN-geh-reh","","m ah ng eh r eh"],
-["shoemaker","SHOH-würkh-tah","","s h oh w ü r kh t ah"],
-["carpenter","TREH-oh-wwürkh-tah","","t r eh oh w w ü r kh t ah"]],
+["shepherd","KHEE-er-deh","","kh EE-eh · r d eh"],
+["merchant","MAHN-geh-reh","","m ah ng · eh r eh"],
+["shoemaker","SHOH-würkh-tah","","sh · oh w ü r kh t ah"],
+["carpenter","TREH-oh-wwürkh-tah","","t r EH-oh · w w ü r kh t ah"]],
 "f":[
 ["any","AY-nee"],
 ["thing/things","zeeng"],
@@ -542,9 +542,9 @@
 {"n":"The merchant",
 "w":[
 ["gold","gold","","g oh l d"],
-["silver","SEH-ol-vor","","s eh oh l v oh r"],
-["jewel","yeem","","y ee m m"],
-["silk","SEH-olk","","s eh oh l k"],
+["silver","SEH-ol-vor","","s EH-oh · l v oh r"],
+["jewel","yeem","","y ee m ·"],
+["silk","SEH-olk","","s EH-oh · l k"],
 ["glass","gles","","g l eh s"],
 ["tin","teen","","t ee n"]],
 "f":[
@@ -585,12 +585,12 @@
 
 {"n":"Seeing and hearing",
 "w":[
-["to see","SEH-on","","s eh oh n"],
-["to hear","KHEE-eh-rahn","","kh ee eh r ah n"],
+["to see","SEH-on","","s EH-oh · n"],
+["to hear","KHEE-eh-rahn","","kh EE-eh · r ah n"],
 ["to speak","SPREH-kahn","","s p r eh k ah n"],
-["to say","SEH-dyahn","","s eh d y ah n"],
+["to say","SEH-dyahn","","s eh dy · ah n"],
 ["to ask","AHS-kyahn","","ah s k ee ah n"],
-["to sing","SEEN-gahn","","s ee ng ah n"]],
+["to sing","SEEN-gahn","","s ee ng · ah n"]],
 "f":[
 ["whoever/he","say"],
 ["ears","EH-ah-rahn"],
@@ -604,12 +604,12 @@
 
 {"n":"Giving and taking",
 "w":[
-["to give","SEH-lahn","","s eh l l ah n"],
+["to give","SEH-lahn","","s eh l · ah n"],
 ["to take","NEE-mahn","","n ee m ah n"],
-["to buy","BÜ-dyahn","","b ü d y ah n"],
+["to buy","BÜ-dyahn","","b ü dy · ah n"],
 ["to seek","SAY-chahn","","s ay ch ah n"],
 ["to find","FEEN-dahn","","f ee n d ah n"],
-["to hold/to keep","KHEH-ahl-dahn","","kh EH-ah l d ah n"]],
+["to hold/to keep","KHEH-ahl-dahn","","kh EH-ah · l d ah n"]],
 "f":[
 ["give (command)/give","SÜ-leh"],
 ["me","may"],
@@ -624,12 +624,12 @@
 
 {"n":"Learning",
 "w":[
-["to learn","LEH-or-nyahn","","l eh oh r n ee ah n"],
+["to learn","LEH-or-nyahn","","l EH-oh · r n ee ah n"],
 ["to think","ZEN-chahn","","z eh n ch ah n"],
 ["to know","WEE-tahn","","w ee t ah n"],
 ["to love","LOO-vyahn","","l oo v ee ah n"],
 ["to make/to work","WÜR-chahn","","w ü r ch ah n"],
-["to want","WEE-lahn","","w ee l l ah n"]],
+["to want","WEE-lahn","","w ee l · ah n"]],
 "f":[
 ["eagerly","YEH-orn-lee-cheh"],
 ["learn","LEH-or-nee-yeh"],
@@ -645,11 +645,11 @@
 {"n":"The school",
 "w":[
 ["book","bohk","","b oh k"],
-["teacher","LAH-reh-ow","","l ah r eh oh w"],
+["teacher","LAH-reh-ow","","l ah r EH-oh · w"],
 ["letter/staff","stef","","s t eh f"],
 ["word","word","","w oh r d"],
 ["teaching/lore","lahr","","l ah r"],
-["pupil","LEH-or-neh-reh","","l eh oh r n eh r eh"]],
+["pupil","LEH-or-neh-reh","","l EH-oh · r n eh r eh"]],
 "f":[
 ["want (several)/want","WEE-lahz"],
 ["wise (plural)/wise","WEE-seh"]],
@@ -661,10 +661,10 @@
 {"n":"Languages",
 "w":[
 ["speech/language","spraych","","s p r ay ch"],
-["English","ENG-leesh","","eh ng l ee s h"],
+["English","ENG-leesh","","eh ng · l ee sh ·"],
 ["Latin","LAY-den","","l ay d eh n"],
 ["name","NAH-mah","","n ah m ah"],
-["tongue","TOON-geh","","t oo ng eh"],
+["tongue","TOON-geh","","t oo ng · eh"],
 ["people/folk","folk","","f oh l k"]],
 "f":[
 ["here","khayr"],
@@ -680,12 +680,12 @@
 
 {"n":"The peoples",
 "w":[
-["Angles","ENG-leh","","eh ng l eh"],
-["Saxons","SEH-ah-kseh","","s EH-ah ks eh"],
+["Angles","ENG-leh","","eh ng · l eh"],
+["Saxons","SEH-ah-kseh","","s EH-ah · ks eh"],
 ["Jutes","EE-oh-tahn","","ee oh t ah n"],
-["Britons","BREH-tahs","","b r eh t t ah s"],
+["Britons","BREH-tahs","","b r eh t · ah s"],
 ["Danes","DEH-neh","","d eh n eh"],
-["Welsh","WEH-ah-lahs","","w EH-ah l ah s"]],
+["Welsh","WEH-ah-lahs","","w EH-ah · l ah s"]],
 "f":[
 ["the Jutes (dative)/the Jutes","EE-oh-toom"],
 ["people of Kent","KAHN-twah-reh"]],
@@ -696,11 +696,11 @@
 {"n":"The road",
 "w":[
 ["road/way","way","","w eh y"],
-["bridge","brüdy","","b r ü d y"],
+["bridge","brüdy","","b r ü dy ·"],
 ["street","strayt","","s t r ay t"],
 ["journey","seez","","s ee z"],
 ["village","toon","","t oo n"],
-["gate","YEH-aht","","y EH-ah t"]],
+["gate","YEH-aht","","y EH-ah · t"]],
 "f":[
 ["very","SWEE-deh"],
 ["steep/rough","STEE-kol"]],
@@ -712,9 +712,9 @@
 "w":[
 ["up","oop","","oo p"],
 ["down","NEE-der","","n ee d eh r"],
-["in","een","","ee n n"],
+["in","een","","ee n ·"],
 ["out","oot","","oo t"],
-["east","EH-ahst","","EH-ah s t"],
+["east","EH-ahst","","EH-ah · s t"],
 ["west","west","","w eh s t"]],
 "f":[
 ["pushed","SHOO-von"],
@@ -728,7 +728,7 @@
 
 {"n":"The year",
 "w":[
-["year","YEH-ahr","","y EH-ah r"],
+["year","YEH-ahr","","y EH-ah · r"],
 ["month","MOH-nahz","","m oh n ah z"],
 ["week","WOO-koo","","w oo k oo"],
 ["time/hour","teed","","t ee d"],
@@ -746,8 +746,8 @@
 
 {"n":"Clothes",
 "w":[
-["clothing","shrood","","s h r oo d"],
-["shoe","shohkh","","s h oh kh"],
+["clothing","shrood","","sh · r oo d"],
+["shoe","shohkh","","sh · oh kh"],
 ["hat","khet","","kh eh t"],
 ["cloak/mantle","MEN-tel","","m eh n t eh l"],
 ["glove","glohf","","g l oh f"],
@@ -763,11 +763,11 @@
 {"n":"How you feel",
 "w":[
 ["glad","BLEE-deh","","b l ee d eh"],
-["sad/sorry","SAH-ree","","s ah r ee "],
-["poor/arm","EH-ahrm","","EH-ah r m"],
-["hungry","KHOONG-ree","","kh oo ng r ee "],
-["thirsty","ZOORS-tee","","z oo r s t ee "],
-["weary","WAY-ree","","w ay r ee "]],
+["sad/sorry","SAH-ree","","s ah r ee ·"],
+["poor/arm","EH-ahrm","","EH-ah · r m"],
+["hungry","KHOONG-ree","","kh oo ng · r ee ·"],
+["thirsty","ZOORS-tee","","z oo r s t ee ·"],
+["weary","WAY-ree","","w ay r ee ·"]],
 "f":[
 ["be (after tō)/be","BEH-oh-neh"]],
 "p":[
@@ -780,7 +780,7 @@
 ["never","NAY-vreh","","n ay v r eh"],
 ["often","oft","","oh f t"],
 ["now","noo","","n oo"],
-["than/then/when","ZOH-neh","","z oh n n eh"],
+["than/then/when","ZOH-neh","","z oh n · eh"],
 ["soon/at once","SOH-nah","","s oh n ah"]],
 "f":[
 ["ends","YAYN-dahz"],
@@ -795,10 +795,10 @@
 "w":[
 ["church","CHEE-ree-cheh","","ch ee r ee ch eh"],
 ["monk","MOO-nook","","m oo n oo k"],
-["priest","PREH-ost","","p r eh oh s t"],
-["angel","EN-dyel","","eh ndy eh l"],
+["priest","PREH-ost","","p r EH-oh · s t"],
+["angel","EN-dyel","","eh ndy · eh l"],
 ["prayer","bed","","b eh d"],
-["bishop","BEE-shop","","b ee s h oh p"]],
+["bishop","BEE-shop","","b ee sh · oh p"]],
 "f":[
 ["our","OO-reh"],
 ["heavens","KHEH-oh-voh-noom"],
@@ -811,11 +811,11 @@
 {"n":"The helmet and the sword",
 "w":[
 ["helmet","khelm","","kh eh l m"],
-["sword","SWEH-ord","","s w eh oh r d"],
-["shield","SHEE-eld","","s h ee eh l d"],
+["sword","SWEH-ord","","s w EH-oh · r d"],
+["shield","SHEE-eld","","sh · EE-eh · l d"],
 ["spear","SPEH-reh","","s p eh r eh"],
 ["mail coat","BÜR-neh","","b ü r n eh"],
-["knife","SEH-ahks","","s EH-ah ks"]],
+["knife","SEH-ahks","","s EH-ah · ks"]],
 "f":[
 ["came (I)/came","kohm"],
 ["peace","SEE-beh"],
@@ -832,10 +832,10 @@
 {"n":"War",
 "w":[
 ["army (enemy)/army","KHEH-reh","","kh eh r eh"],
-["army (of the kingdom)","FEE-erd","","f ee eh r d"],
+["army (of the kingdom)","FEE-erd","","f EE-eh · r d"],
 ["victory","SEE-yeh","","s ee y eh"],
-["peace (time of peace)/peace","seeb","","s ee b b"],
-["death","DEH-ahz","","d EH-ah z"],
+["peace (time of peace)/peace","seeb","","s ee b ·"],
+["death","DEH-ahz","","d EH-ah · z"],
 ["life","leef","","l ee f"]],
 "f":[
 ["fought","FOOKH-ton"],
@@ -850,11 +850,11 @@
 
 {"n":"The Danes",
 "w":[
-["Viking/pirate","WEE-keeng","","w ee k ee ng"],
+["Viking/pirate","WEE-keeng","","w ee k ee ng ·"],
 ["fleet","FLOH-tah","","f l oh t ah"],
 ["beach/shore","strahnd","","s t r ah n d"],
 ["voice/prow","stevn","","s t eh v n"],
-["rudder","STEH-or","","s t eh oh r"],
+["rudder","STEH-or","","s t EH-oh · r"],
 ["tide/flood","flohd","","f l oh d"]],
 "f":[
 ["were (they)/were","WAY-ron"],
@@ -869,12 +869,12 @@
 
 {"n":"The hall",
 "w":[
-["hall","KHEH-ahl","","kh EH-ah l l"],
+["hall","KHEH-ahl","","kh EH-ah · l ·"],
 ["mead","MEH-doo","","m eh d oo"],
-["strong drink/beer","BEH-or","","b eh oh r"],
-["harp","KHEH-ahr-peh","","kh EH-ah r p eh"],
-["poem","LEH-oz","","l eh oh z"],
-["poet","shop","","s h oh p"]],
+["strong drink/beer","BEH-or","","b EH-oh · r"],
+["harp","KHEH-ahr-peh","","kh EH-ah · r p eh"],
+["poem","LEH-oz","","l EH-oh · z"],
+["poet","shop","","sh · oh p"]],
 "f":[
 ["of the harp","KHEH-ahr-pahn"],
 ["music/sound","sway"],
@@ -889,9 +889,9 @@
 "w":[
 ["dragon","DRAH-kah","","d r ah k ah"],
 ["hoard","khord","","kh oh r d"],
-["barrow/mountain","BEH-org","","b eh oh r g"],
+["barrow/mountain","BEH-org","","b EH-oh · r g"],
 ["giant","ent","","eh n t"],
-["elf","EE-elf","","ee eh l f"],
+["elf","EE-elf","","EE-eh · l f"],
 ["serpent/worm","würm","","w ü r m"]],
 "f":[
 ["barrow (dative)/barrow","KHLAY-weh"],
@@ -906,11 +906,11 @@
 
 {"n":"The rings",
 "w":[
-["ring","khreeng","","kh r ee ng"],
-["bracelet/arm ring","BEH-ahg","","b EH-ah g"],
+["ring","khreeng","","kh r ee ng ·"],
+["bracelet/arm ring","BEH-ahg","","b EH-ah · g"],
 ["precious object","MAH-doom","","m ah d oo m"],
-["gift","YEE-eh-voo","","y ee eh v oo"],
-["wealth/cattle","FEH-okh","","f eh oh kh"],
+["gift","YEE-eh-voo","","y EE-eh · v oo"],
+["wealth/cattle","FEH-okh","","f EH-oh · kh"],
 ["secret/rune","roon","","r oo n"]],
 "f":[
 ["hall (dative)/hall","KHEH-ah-leh"],
@@ -930,9 +930,9 @@
 ["fate","würd","","w ü r d"],
 ["mind/spirit","mohd","","m oh d"],
 ["fame/praise","lof","","l oh f"],
-["courage","EH-len","","eh l l eh n"],
+["courage","EH-len","","eh l · eh n"],
 ["hero","KHEH-lez","","kh eh l eh z"],
-["world","MEE-dah-nyeh-ahrd","","m ee d d ah n y EH-ah r d"]],
+["world","MEE-dah-nyeh-ahrd","","m ee d · ah n y EH-ah · r d"]],
 "f":[
 ["always/ever","ah"],
 ["she (other form)/she/it","KHEE-oh"],
