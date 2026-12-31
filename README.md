@@ -2,13 +2,13 @@
 
 **https://languageenthusiast.github.io/niche-languages/**
 
-Cursos cortos de 66 lenguas poco habituales: minorizadas, poco conocidas, ya sin hablantes o inventadas. Con lecciones, frases con su fuente, notas de cultura y un mapa. Gratis, sin cuenta y sin anuncios. El progreso se guarda solo en tu navegador.
+Cursos cortos de 67 lenguas poco habituales: minorizadas, poco conocidas, ya sin hablantes o inventadas. Con lecciones, frases con su fuente, notas de cultura y un mapa. Gratis, sin cuenta y sin anuncios. El progreso se guarda solo en tu navegador.
 
 Los cursos los ha escrito una inteligencia artificial, Claude, y todavía no los ha revisado ningún hablante ni especialista. Si hablas una de estas lenguas y ves un error, abre una *issue*: será muy bienvenida.
 
 ## In English
 
-Short courses in 66 lesser-known languages: minoritised, little known, no longer spoken or invented. With lessons, sourced sentences, notes on culture and a map. Free, with no account and no ads. Your progress is kept only in your browser. Press the language button on the main screen to switch the app to English.
+Short courses in 67 lesser-known languages: minoritised, little known, no longer spoken or invented. With lessons, sourced sentences, notes on culture and a map. Free, with no account and no ads. Your progress is kept only in your browser. Press the language button on the main screen to switch the app to English.
 
 The courses were written by an artificial intelligence, Claude, and no speaker or specialist has reviewed them yet. If you speak one of these languages and find a mistake, please open an issue.
 

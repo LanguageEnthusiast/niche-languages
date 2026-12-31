@@ -1,7 +1,8 @@
 {"niveles":[
 ["Ælfric's school","Greetings, family, the house, food, numbers, animals and the sky."],
 ["The trades","Fire, the days, the body, questions, the ploughman, the fisherman, the merchant and verbs."],
-["Beowulf","The peoples, the road, the year, the church, war, the king's hall, the dragon and fate."]],
+["Beowulf","The peoples, the road, the year, the church, war, the king's hall, the dragon and fate."],
+["Kings, wolves and monsters","Whole stories: Samson, Daniel, King Edmund and the wolf, Hengest and Horsa, Grendel and the exile."]],
 
 "lecciones":[
 {"n":"Good health",
@@ -944,9 +945,565 @@
 "p":[
 ["Fate goes ever as it must.","gayz ah würd swah KHEE-oh shel."],
 ["That passed over, and so may this.","zes oh-veh-REH-oh-deh, ZEE-ses swah may."]],
-"g":["This too shall pass","The first sentence is from Beowulf. The second is the refrain of Dēor, a poet who has lost his place and comforts himself by recalling worse misfortunes. middanġeard, “the enclosure in the middle”, is Tolkien's Middle-earth."]}],
+"g":["This too shall pass","The first sentence is from Beowulf. The second is the refrain of Dēor, a poet who has lost his place and comforts himself by recalling worse misfortunes. middanġeard, “the enclosure in the middle”, is Tolkien's Middle-earth."]},
 
-"poemas":{"titulo":"Anglo-Saxon texts","texto":"The beginning of Beowulf, the arrival of the first Saxons according to their Chronicle, a lament that Tolkien imitated and a riddle from the rune poem. Tap a line to see the translation and the words. The words of the texts do not appear in the lessons.",
+{"n":"The two of us",
+"w":[
+["we two","weet","","w ee t"],
+["you two","yeet","","y ee t"],
+["mine/my","meen","","m ee n"],
+["you (object)/to you","zay","","z ay"],
+["own/oneself","self","","s eh l f"],
+["same (that very)/same","EEL-kah","","ee l k ah"]],
+"f":[
+["go","gahz"],
+["us two","oonk"],
+["pray (after tō)/pray","yeh-BEE-deh-neh"],
+["afterwards","SEE-zahn"],
+["we come/come","KOO-mahz"],
+["back","eft"],
+["to you (several)/you","EH-ow"]],
+"p":[
+["I and the child go, the two of us, to pray, and we two afterwards come straight back to you.","eech ahnd zet cheeld gahz oonk toh yeh-BEE-deh-neh, ahnd weet SEE-zahn KOO-mahz SOH-nah eft toh EH-ow."]],
+"g":["A “we” for just two","wit is “we two”, and wē, “we” when there are more. Old English had pronouns for the pair, like Arabic or Slovene. In the love poems, unc and wit are enough to tell you that there is nobody else."]},
+
+{"n":"Abraham",
+"w":[
+["order/be called","KHAH-tahn","","kh ah t ah n"],
+["carry","BEH-rahn","","b eh r ah n"],
+["offering","OH-froong","","oh f · r oo ng ·"],
+["tie","BEEN-dahn","","b ee n d ah n"],
+["call out/call","KLEE-pyahn","","k l ee p ee ah n"],
+["live (somewhere)/stay","WOO-nyahn","","w oo n ee ah n"]],
+"f":[
+["Abraham","AH-brah-khahm"],
+["got up","ah-RAHS"],
+["the (dative)","ZAY-reh"],
+["night (dative)","NEEKH-teh"],
+["ask","AHS-kee-yeh"]],
+"p":[
+["Abraham then got up on the same night.","AH-brah-khahm zah ah-RAHS on ZAY-reh EEL-kahn NEEKH-teh."],
+["My father, I ask where the offering is.","FEH-der meen, eech AHS-kee-yeh khwayr SEH-oh OH-froong SEE-eh."],
+["Here is wood and fire.","khayr ees WOO-doo ahnd für."]],
+"g":["The worried translator","Ælfric translated Genesis around the year 1000, and in the preface he says he was afraid: what if some fool read that the patriarchs had several wives and wanted to do the same? hātan means to order, and also to be called."]},
+
+{"n":"The Queen of Sheba",
+"w":[
+["camel","OL-vend","","oh l v eh n d"],
+["present (offering)/offering","lahk","","l ah k"],
+["wisdom","WEES-dohm","","w ee s d oh m"],
+["nation","ZEH-od","","z EH-oh · d"],
+["famous","MAY-reh","","m ay r eh"],
+["prudent","SNOH-tor","","s n oh t oh r"]],
+"f":[
+["camels","OL-ven-dahs"],
+["carried","BAY-ron"],
+["precious (with þā)/precious","DEH-or-wyer-dahn"],
+["fame (of someone)/fame","KHLEE-sah"],
+["heard","yeh-KHEE-er-deh"]],
+"p":[
+["Camels carried the precious presents.","OL-ven-dahs BAY-ron zah DEH-or-wyer-dahn lahk."],
+["Greater is your wisdom and your work than was the fame that I heard.","MAH-reh ees zeen WEES-dohm ahnd zeen WEH-ork ZOH-neh seh KHLEE-sah WAY-reh zeh eech yeh-KHEE-er-deh."]],
+"g":["An elephant with a hump","olfend, camel, comes from elephantus: nobody had seen either of them, and the names got mixed up. -dōm makes nouns of state or power: wīsdōm, cyningdōm. They live on in wisdom and kingdom."]},
+
+{"n":"The Tower of Babel",
+"w":[
+["brick","TEE-yeh-leh","","t ee y eh l eh"],
+["tower","STEE-eh-pel","","s t EE-eh · p eh l"],
+["wall","WEH-ahl","","w EH-ah · l ·"],
+["temple","TEM-pel","","t eh m p eh l"],
+["build","TEEMB-ryahn","","t ee m b r ee ah n"],
+["high","KHEH-ahkh","","kh EH-ah · kh"]],
+"f":[
+["let us","OO-ton"],
+["until/up to","oz"],
+["high (accusative)","KHEH-ah-neh"],
+["this","zees"]],
+"p":[
+["Let us build ourselves a city, and a tower high up to heaven!","OO-ton TEEMB-ryahn oos CHEH-ahs-treh, ahnd STEE-eh-pel oz KHEH-oh-von KHEH-ah-neh!"],
+["This is one people.","zees ees ahn folk."]],
+"g":["To build is to timber","timbrian, to build, is to make something of wood: the houses, the kings' halls and nearly all the churches were of timber. The ones still standing are the stone ones, and that is why they seem so few. weall comes from Latin vallum."]},
+
+{"n":"The house on the rock",
+"w":[
+["sand","SAHND-cheh-oh-sol","","s ah n d ch EH-oh · s oh l"],
+["blow","BLAH-wahn","","b l ah w ah n"],
+["fall (down)/fall","FEH-ah-lahn","","f EH-ah · l · ah n"],
+["downfall/ruin","KHRÜ-reh","","kh r ü r eh"],
+["foolish","DÜ-see","","d ü s ee ·"],
+["clever","GLEH-ahw","","g l EH-ah · w"]],
+"f":[
+["blew","BLEH-oh-won"],
+["winds","WEEN-dahs"]],
+"p":[
+["Then came rain and a great flood, and winds blew there.","zah kohm zayr rayn ahnd MEE-chel flohd, ahnd zayr BLEH-oh-won WEEN-dahs."],
+["And the house fell, and its downfall was great.","ahnd zet khoos FEH-ol, ahnd khees KHRÜ-reh wes MEE-chel."]],
+"g":["Foolish and dizzy","dysiġ, foolish, ended up as dizzy. The parable is in the Wessex Gospels, the first full translation of the four Gospels into English that survives: it is some four centuries older than Wycliffe's."]},
+
+{"n":"The sower",
+"w":[
+["seed","sayd","","s ay d"],
+["sow","SAH-wahn","","s ah w ah n"],
+["reap","REE-pahn","","r ee p ah n"],
+["thorn","zorn","","z oh r n"],
+["fruit","westm","","w eh s t m"],
+["grow","WEH-ah-ksahn","","w EH-ah · ks ah n"]],
+"f":[
+["went (one)/went","EH-oh-deh"],
+["sower","SAH-weh-reh"],
+["sow (after tō)","SAH-weh-neh"],
+["some (several)/some","SOO-moo"],
+["fell (several)/fell","FEH-oh-lon"],
+["thorns","ZOR-nahs"],
+["grew (several)/grew","WEH-oh-kson"]],
+"p":[
+["Truly the sower went out to sow his seed.","SOH-dlee-cheh oot EH-oh-deh seh SAH-weh-reh khees sayd toh SAH-weh-neh."],
+["Truly some fell on thorns, and the thorns grew.","SOH-dlee-cheh SOO-moo FEH-oh-lon on ZOR-nahs, ahnd zah ZOR-nahs WEH-oh-kson."]],
+"g":["Go and went","“Go” is gā, and “went” is ēode, which looks nothing like it: it is another verb. English swapped it for the past of wend, “to turn one's way”, and that is why we now say go and went."]},
+
+{"n":"The workers in the vineyard",
+"w":[
+["penny","PEH-neeng","","p eh n ee ng ·"],
+["pound","poond","","p oo n d"],
+["wages/reward","mayd","","m ay d"],
+["worker","WÜRKH-tah","","w ü r kh t ah"],
+["hire","KHÜ-rahn","","kh ü r ah n"],
+["idle/empty","EE-del","","ee d eh l"]],
+"f":[
+["why (short)/why","khwü"],
+["stand (you)/stand","STAHN-deh"],
+["idle (several)/idle","EE-dleh"],
+["no (none)/no","nahn"],
+["hired","KHÜR-deh"],
+["take (command)/take","neem"]],
+"p":[
+["Why do you stand here all day idle?","khwü STAHN-deh yay khayr EH-ahl-neh day EE-dleh?"],
+["Because no man hired us.","for zaym zeh oos nahn mahn neh KHÜR-deh."],
+["Take what is yours and go.","neem zet zeen ees, ahnd gah."]],
+"g":["Two hundred and forty pennies","A pound was two hundred and forty silver pennies, and so it stayed until 1971. The penny was almost the only coin. King Offa's bear his face, and there is a gold one that copies an Arab coin, Arabic letters and all."]},
+
+{"n":"The ten maidens",
+"w":[
+["bride","brüd","","b r ü d"],
+["bridegroom","BRÜD-goo-mah","","b r ü d g oo m ah"],
+["lamp","LEH-okht-fet","","l EH-oh · kh t f eh t"],
+["oil","EH-leh","","eh l eh"],
+["maiden","FAYM-neh","","f ay m n eh"],
+["stay awake/watch","WAH-kyahn","","w ah k ee ah n"]],
+"f":[
+["go (several, command)/go","FAH-rahz"],
+["to meet","toh-YEH-ah-nes"],
+["give (several, command)/give","SEH-lahz"],
+["your (dative)/your","EH-ow-room"],
+["truth/true","sohz"],
+["say (I)/say","SEH-dyeh"]],
+"p":[
+["Now the bridegroom is coming, go to meet him!","noo seh BRÜD-goo-mah kümz, FAH-rahz kheem toh-YEH-ah-nes!"],
+["Give us of your oil.","SEH-lahz oos of EH-ow-room EH-leh."],
+["Truth I say to you, I do not know you.","sohz eech EH-ow SEH-dyeh, neh kahn eech EH-ow."]],
+"g":["The bride's man","brȳdguma is “the bride's man”: guma was a man in the poems. When the word was lost, people swapped it for groom, a stable lad, and out came bridegroom. The lamps were “vessels of light”."]},
+
+{"n":"The feast",
+"w":[
+["feast/provisions","FEH-orm","","f EH-oh · r m"],
+["bull","FEH-ahr","","f EH-ah · r ·"],
+["garment/booty","REH-ahf","","r EH-ah · f"],
+["ready","YEH-ah-roo","","y EH-ah · r oo"],
+["be silent","SWEE-gyahn","","s w ee g ee ah n"],
+["darkness","ZEH-os-troo","","z EH-oh · s t r oo"]],
+"f":[
+["bulls","FEH-ah-rahs"],
+["birds","FOO-glahs"],
+["slain","of-SLEH-yeh-neh"],
+["wedding (dative)/wedding","YEE-ef-toom"],
+["was silent","SWEE-goh-deh"]],
+"p":[
+["My bulls and my birds are slain, and all my things are ready: come to the wedding!","MEE-neh FEH-ah-rahs ahnd MEE-neh FOO-glahs seend of-SLEH-yeh-neh, ahnd EH-ahl meen zeeng seend YEH-ah-roo: KOO-mahz toh zaym YEE-ef-toom!"],
+["Then he was silent.","zah SWEE-goh-deh khay."]],
+"g":["Giving and marrying","ġiefta, the wedding, comes from ġiefan, to give: the groom paid a dowry to the family and, the next morning, gave the bride a present, the morgenġiefu, which was hers for ever. It could be a whole farm."]},
+
+{"n":"Samson and the lion",
+"w":[
+["strength","STRENG-zoo","","s t r eh ng · z oo"],
+["lion","LEH-oh","","l EH-oh ·"],
+["rope","rahp","","r ah p"],
+["ass","AH-sah","","ah s · ah"],
+["jawbone","CHEEN-bahn","","ch ee n · b ah n"],
+["treacherous","SWEE-kol","","s w ee k oh l"]],
+"f":[
+["lions/lion (accusative)","LEH-on"],
+["seized","yeh-LAYKH-teh"],
+["a (feminine)/a","AH-neh"],
+["by/about","beh"],
+["road (dative)/road","WEH-yeh"],
+["him (accusative)/him","KHEE-neh"],
+["devour","ah-BEE-tahn"],
+["wanted","WOL-deh"],
+["broke","toh-BREK"],
+["ropes","RAH-pahs"]],
+"p":[
+["He seized a lion by the road, that wanted to devour him.","khay yeh-LAYKH-teh AH-neh LEH-on beh WEH-yeh, zeh KHEE-neh ah-BEE-tahn WOL-deh."],
+["Then he at once broke the ropes.","zah toh-BREK khay SOH-nah zah RAH-pahs."]],
+"g":["Lions by hearsay","Hardly anybody in England had seen a lion, so in the drawings they look like dogs with a mane. lēo comes from Latin, and so does assa. On jewels and swords they put what they did know: boars, wolves and snakes."]},
+
+{"n":"Samson's hair",
+"w":[
+["lock (of hair)/lock","lok","","l oh k ·"],
+["shear","SHEE-eh-rahn","","sh · EE-eh · r ah n"],
+["blind","bleend","","b l ee n d"],
+["grind","GREEN-dahn","","g r ee n d ah n"],
+["prison","KWEH-ahr-tern","","k w EH-ah · r t eh r n"],
+["back (of the body)/back","khrüdy","","kh r ü dy ·"]],
+"f":[
+["be (always)/am","BEH-oh"],
+["shorn","beh-SHOH-ren"],
+["weak","OON-meekh-tee"],
+["men (dative)/men","MAH-noom"],
+["like","yeh-LEECH"]],
+"p":[
+["If I am shorn, then I am weak, like other men.","yeef eech BEH-oh beh-SHOH-ren, ZOH-neh BEH-oh eech OON-meekh-tee, OH-droom MAH-noom yeh-LEECH."]],
+"g":["Two verbs for being","bēo is “am” for what is always so or what will be, and eom, for right now. Today's English has joined them into one: am, is and are come from the second, and be, from the first. Spanish has two as well, ser and estar."]},
+
+{"n":"Daniel in the pit",
+"w":[
+["pit","SEH-ahz","","s EH-ah · z"],
+["prophet","WEE-teh-gah","","w ee t eh g ah"],
+["ravenous","GRAY-dee","","g r ay d ee ·"],
+["flight","flükht","","f l ü kh t"],
+["sorrowful","DREH-oh-ree","","d r EH-oh · r ee ·"],
+["people (of a land)/people","LEH-oh-deh","","l EH-oh · d eh"]],
+"f":[
+["hair (dative)/hair","FEH-ah-kseh"],
+["these","zahs"],
+["Daniel","DAH-nyayl"],
+["sent","SEN-deh"]],
+"p":[
+["In it were seven lions.","on zaym WAY-ron SEH-oh-von LEH-on."],
+["The angel seized him by the hair.","seh EN-dyel yeh-LAYKH-teh KHEE-neh beh zaym FEH-ah-kseh."],
+["You servant of God, Daniel, take these presents that God sent you!","zoo GOH-des ZEH-ow, DAH-nyayl, neem zahs lahk zeh zay god SEN-deh!"]],
+"g":["By the hair","An angel takes by the hair the prophet Habakkuk, who was bringing his reapers their food, and flies him to Babylon so that Daniel can have supper. drēoriġ meant “bloody”, then “sad”, and today dreary is only dull."]},
+
+{"n":"The king who ate grass",
+"w":[
+["grass","gers","","g eh r s"],
+["nail","nayl","","n eh y l"],
+["claw","KLAH-woo","","k l ah w oo"],
+["wild","WEEL-deh","","w ee l d eh"],
+["wild animal/animal","DEH-or","","d EH-oh · r"],
+["eternal","AY-cheh","","ay ch eh"]],
+"f":[
+["eat (you will)/eat","eetst"],
+["do (you)/do","dayst"]],
+"p":[
+["You will eat grass, like an ox, seven years.","zoo eetst gers, swah swah OH-ksah, SEH-oh-von YEH-ahr."],
+["Why do you do so?","khwü dayst zoo swah?"]],
+"g":["Every animal","dēor was any wild animal, and today deer is only the one that was hunted most. The same happened to others: mete, food, ended up as meat, and fugol, bird, is now fowl, a farmyard one."]},
+
+{"n":"The ships arrive",
+"w":[
+["war fleet","SHEEP-kheh-reh","","sh · ee p kh eh r eh"],
+["plunder","KHER-gyahn","","kh eh r g ee ah n"],
+["far and wide","WEE-deh","","w ee d eh"],
+["bold","KAY-neh","","k ay n eh"],
+["cruel","RAY-deh","","r ay d eh"],
+["message","AY-ren-deh","","ay r eh n d eh"]],
+"f":[
+["Ivar","KHEEN-gwahr"],
+["victorious","SEE-yeh-fest"],
+["land (dative)/land","LAHN-deh"],
+["has","khefz"],
+["of nations","ZEH-oh-dah"],
+["power/control","yeh-WEH-ahld"]],
+"p":[
+["Ivar our king, bold and victorious on sea and on land, has power over many nations.","KHEEN-gwahr OO-reh KÜ-neeng, KAY-neh ahnd SEE-yeh-fest on say ahnd on LAHN-deh, khefz FEH-lah ZEH-oh-dah yeh-WEH-ahld."]],
+"g":["Ivar the Boneless","Hinguar is Ívarr, one of the sons of Ragnar whom the sagas tell of. He came in 865 with the “great heathen army” and in a few years did away with three kingdoms. This is the message he sends King Edmund: surrender and share out your gold."]},
+
+{"n":"Edmund's answer",
+"w":[
+["homeland","EH-ahrd","","EH-ah · r d"],
+["flight (escape)/flight","FLEH-ahm","","f l EH-ah · m"],
+["weapon","WAY-pen","","w ay p eh n"],
+["follow","FOL-gyahn","","f oh l g ee ah n"],
+["die","SWEL-tahn","","s w eh l t ah n"],
+["foul","fool","","f oo l"]],
+"f":[
+["habitual","yeh-WOO-neh-leech"],
+["made","WORKH-teh"],
+["flight (genitive)/flight","FLEH-ah-mes"],
+["do not want (I)/do not want","NÜ-leh"],
+["soil","ah-FÜ-lahn"],
+["your (one person)/your","ZEE-noom"],
+["foul (dative)/foul","FOO-loom"],
+["blood (dative)/blood","BLOH-deh"],
+["clean","KLAY-nahn"],
+["hands","KHAHN-dah"]],
+"p":[
+["It was never habitual for me that I made flight.","nes may NAY-vreh yeh-WOO-neh-leech zet eech WORKH-teh FLEH-ah-mes."],
+["I do not want to soil in your foul blood my clean hands.","eech NÜ-leh ah-FÜ-lahn on ZEE-noom FOO-loom BLOH-deh MEE-neh KLAY-nahn KHAHN-dah."]],
+"g":["The king of the arrows","Edmund, king of East Anglia, throws down his weapons and does not run. The Danes tie him to a tree and fill him with arrows “like a hedgehog's bristles”. He was England's first patron saint, before Saint George."]},
+
+{"n":"The wolf that guarded a head",
+"w":[
+["grey","gray","","g r ay y"],
+["wood (grove)/grove","kholt","","kh oh l t"],
+["thick","ZEE-keh","","z ee k · eh"],
+["wonder","WOON-dor","","w oo n d oh r"],
+["companion","yeh-FAY-rah","","y eh f ay r ah"],
+["tame (gentle)/tame","tahm","","t ah m"]],
+"f":[
+["answered","AHN-dwür-deh"],
+["lay","lay"],
+["grey (with se)/grey","GRAY-gah"],
+["looked after","beh-WEES-teh"]],
+"p":[
+["Where are you now, companion?","khwayr EH-ahrt zoo noo, yeh-FAY-rah?"],
+["And the head answered them: here, here, here.","ahnd kheem AHN-dwür-deh zet KHEH-ah-vod: khayr, khayr, khayr."],
+["There lay the grey wolf that looked after the head.","zah lay seh GRAY-gah woolf zeh beh-WEES-teh zet KHEH-ah-vod."]],
+"g":["Here, here, here","The Danes hide the king's head among the brambles. His people look for it, shouting to one another, and the head answers. A wolf had it between its paws and, hungry though it was, did not touch it. The whole story is in the texts."]},
+
+{"n":"Eight thieves",
+"w":[
+["thief","ZEH-of","","z EH-oh · f"],
+["steal","STEH-lahn","","s t eh l ah n"],
+["ladder","KHLAY-der","","kh l ay d eh r"],
+["spade","SPAH-deh","","s p ah d eh"],
+["strike/kill","SLEH-ahn","","s l EH-ah · n"],
+["gallows","YEH-ahl-gah","","y EH-ah · l g ah"]],
+"f":[
+["occasion","sayl"],
+["wretched","OO-nyeh-say-lee-yeh"],
+["thieves","ZEH-oh-vahs"],
+["one (dative)/one","AHN-reh"],
+["work (dative)/work","WEH-or-keh"],
+["firmly","FES-teh"],
+["bound","yeh-BOON-den"]],
+"p":[
+["Then there came on a certain occasion eight wretched thieves in one night.","zah KOH-mon on SOOM-neh sayl OO-nyeh-say-lee-yeh ZEH-oh-vahs EH-ahkh-tah on AHN-reh NEEKH-teh."],
+["And each was firmly bound at his work.","ahnd aylch on khees WEH-or-keh wes FES-teh yeh-BOON-den."]],
+"g":["Still until dawn","They go to steal the gold from Edmund's tomb, and the saint leaves them frozen: one on the ladder, another with the hammer, another digging. The bishop has them hanged, and then is sorry for it all his life."]},
+
+{"n":"Can and must",
+"w":[
+["be able/can","MAH-gahn","","m ah g ah n"],
+["have to/must","SHOO-lahn","","sh · oo l ah n"],
+["be allowed/may","MOH-tahn","","m oh t ah n"],
+["dare (to)/dare","DOO-rahn","","d oo r · ah n"],
+["need","ZOOR-vahn","","z oo r v ah n"],
+["own (have)/own","AH-gahn","","ah g ah n"]],
+"f":[
+["do (something)/do","dohn"],
+["must (we)/must","SHOO-lon"],
+["am allowed","moht"]],
+"p":[
+["God can do all things.","god may dohn EH-ahl zeeng."],
+["What must we do?","khwet SHOO-lon way dohn?"],
+["How can he love God?","khoo may khay LOO-vyahn god?"],
+["Or am I not allowed to do what I want?","OH-zeh neh moht eech dohn zet eech WEE-leh?"]],
+"g":["Six odd verbs","These verbs are very old and go their own way: in the present they take no ending, and that is why we say he can and he must, with no -s. āgan, to possess, left us own and also ought: what you have to pay is what you owe."]},
+
+{"n":"Healing and teaching",
+"w":[
+["help","KHEL-pahn","","kh eh l p ah n"],
+["thank","ZAHN-kyahn","","z ah n k ee ah n"],
+["bless","BLAY-tsyahn","","b l ay t s ee ah n"],
+["create","SHEE-eh-pahn","","sh · EE-eh · p · ah n"],
+["heal","KHAY-lahn","","kh ay l ah n"],
+["teach/advise","LAY-rahn","","l ay r ah n"]],
+"f":[
+["healed","yeh-KHAYL-deh"],
+["a (certain)/certain","soom"],
+["with","meed"],
+["holy (dative)/holy","KHAHL-goom"],
+["water (after mid)/water","WEH-treh"],
+["we can/can","MAH-gon"],
+["however","KHWEH-dreh"],
+["advice","rayd"],
+["teach (fully)/teach","yeh-LAY-rahn"]],
+"p":[
+["He healed a certain woman with holy water.","khay yeh-KHAYL-deh soom weef meed KHAHL-goom WEH-treh."],
+["We can, however, teach you some advice.","way MAH-gon EH-ow KHWEH-dreh rayd yeh-LAY-rahn."]],
+"g":["Blessing with blood","blētsian comes from blōd: to bless was to sprinkle the altar with blood, in heathen times, and the word changed religion. Anglo-Saxon doctors mixed herbs and spells, and one of their eye salves, tested in 2015, kills hospital bacteria."]},
+
+{"n":"The neighbours in the north",
+"w":[
+["north","norz","","n oh r z"],
+["south","sooz","","s oo z"],
+["inhabitant","BOO-end","","b oo eh n d"],
+["dwell","EH-ahr-dyahn","","EH-ah · r d ee ah n"],
+["Picts","PEH-okh-tahs","","p EH-oh · kh t ah s"],
+["Scots","SHOH-tahs","","sh · oh t · ah s"]],
+"f":[
+["at first","AY-rest"],
+["of the land","LAHN-des"],
+["know (we)/know","WEE-ton"],
+["another (one)/another","OH-der"],
+["to the east","beh EH-ahs-tahn"]],
+"p":[
+["At first the inhabitants of this land were Britons.","AY-rest WAY-ron BOO-end ZEE-ses LAHN-des BREH-tahs."],
+["We know another island here to the east.","way WEE-ton OH-der EE-ay-lahnd khayr beh EH-ahs-tahn."]],
+"g":["Scots from Ireland","The Sċottas were then the Irish, and Sċotland, Ireland. When many of them crossed the sea and stayed in the north of Britain, the name went with them. In the Chronicle they give the Picts this advice: there is no room for you here, try across the water."]},
+
+{"n":"Hengest and Horsa",
+"w":[
+["help (support)/support","FOOL-toom","","f oo l t oo m"],
+["send (someone)/send","SEN-dahn","","s eh n d ah n"],
+["fight","FEH-okh-tahn","","f EH-oh · kh t ah n"],
+["kingdom","REE-cheh","","r ee ch eh"],
+["place","STEH-deh","","s t eh d eh"],
+["contend","WEE-nahn","","w ee n · ah n"]],
+"f":[
+["took (one)/took","nahm"],
+["Beorhtric","BEH-orkh-treech"],
+["of Offa","OH-fahn"],
+["Eadburh","EH-ahd-boor-geh"],
+["ordered","khayt"],
+["against","oh-NYEH-ahn"]],
+"p":[
+["In this year King Beorhtric took Offa's daughter Eadburh.","khayr nahm BEH-orkh-treech KÜ-neeng OH-fahn DOKH-tor EH-ahd-boor-geh."],
+["The king ordered them to fight against the Picts.","seh KÜ-neeng khayt KHEE-eh FEH-okh-tahn oh-NYEH-ahn PEH-okh-tahs."]],
+"g":["“Here” is “in this year”","Each entry in the Chronicle begins with hēr, “here”, because the monk was pointing at the year's place on the page. They say that Eadburh poisoned her husband by mistake, with a cup meant for someone else, and ended up begging in Pavia."]},
+
+{"n":"Passing time",
+"w":[
+["while (some time)/while","khweel","","kh w ee l"],
+["end","EN-deh","","eh n d eh"],
+["for a long time","LAHN-geh","","l ah ng · eh"],
+["before","ayr","","ay r"],
+["after/according to","EF-ter","","eh f t eh r"],
+["quickly","KHRAH-deh","","kh r ah d eh"]],
+"f":[
+["go (travel)/go","fahr"],
+["say (command)/say","SEH-yeh"],
+["cruel (after þīnum)/cruel","RAY-dahn"],
+["lord (dative)/lord","KHLAH-vor-deh"]],
+"p":[
+["Go now very quickly, and say to your cruel lord.","fahr noo SWEE-deh KHRAH-deh, ahnd SEH-yeh ZEE-noom RAY-dahn KHLAH-vor-deh."]],
+"g":["While and whilom","hwīl, some time, is today's while; hwīlum, “at times”, became whilom, which nobody uses. hraþe, quickly, disappeared, but its comparative is alive: rather was “sooner”."]},
+
+{"n":"The whole body",
+"w":[
+["knee","KNEH-ow","","k n EH-oh · w"],
+["neck","SWEH-oh-rah","","s w EH-oh · r ah"],
+["skin","khüd","","kh ü d"],
+["corpse/body","leech","","l ee ch"],
+["tear","TEH-ahr","","t EH-ah · r"],
+["wound","woond","","w oo n d"]],
+"f":[
+["people of the land","LAHN-dleh-oh-deh"],
+["laid","LAY-don"],
+["holy (with þǣm)/holy","KHAHL-gahn"],
+["body (dative)/body","BOH-dee-yeh"]],
+"p":[
+["The people of the land afterwards laid the head by the holy body.","zah LAHN-dleh-oh-deh zah SEE-zahn LAY-don zet KHEH-ah-vod toh zaym KHAHL-gahn BOH-dee-yeh."]],
+"g":["The wrapping of the bones","They called the body līċhama, “body cover”, and the poets, bānhūs, “house of bones”. līċ lives on in the word like and in the ending -ly: friendly is “with a friend's body”."]},
+
+{"n":"The storm",
+"w":[
+["cloud","WOL-ken","","w oh l k eh n"],
+["thunder","ZOO-nor","","z oo n oh r"],
+["storm","storm","","s t oh r m"],
+["mist","meest","","m ee s t"],
+["wave","üz","","ü z"],
+["sea (in poems)/sea","LAH-goo","","l ah g oo"]],
+"f":[
+["grew (one)/grew","WEH-oks"],
+["under","OON-der"],
+["clouds (dative)/clouds","WOLK-noom"]],
+"p":[
+["He grew under the clouds.","WEH-oks OON-der WOLK-noom."]],
+"g":["Many words for the sea","sǣ, lagu, mere, brim, flōd, holm… Poets had dozens of words for the sea, for the warrior and for the sword, because each line needed three that began with the same sound. wolcen is today's welkin, the sky of the poets."]},
+
+{"n":"Grendel",
+"w":[
+["monster","AH-glay-chah","","ah g l ay ch ah"],
+["moor","mohr","","m oh r"],
+["fen","fen","","f eh n ·"],
+["shadow","SHEH-ah-doo","","sh · EH-ah · d oo"],
+["fierce","greem","","g r ee m ·"],
+["battle","gooz","","g oo z"]],
+"f":[
+["moor (dative)/moor","MOH-reh"],
+["misty slopes","MEEST-khleh-oh-doom"],
+["Grendel","GREN-del"],
+["walking","GON-gahn"],
+["anger","Ü-reh"],
+["bore","ber"]],
+"p":[
+["Then came from the moor, under misty slopes, Grendel walking, and he bore God's anger.","zah kohm of MOH-reh OON-der MEEST-khleh-oh-doom GREN-del GON-gahn, GOH-des Ü-reh ber."]],
+"g":["Nobody describes him","The poem never says what Grendel is like: only that he is huge, that his eyes shine “like flames” and that swords do nothing to him. āglǣċa is said of the monster and also of Beowulf: perhaps it is just “the one who frightens”."]},
+
+{"n":"What Beowulf says",
+"w":[
+["champion","CHEM-pah","","ch eh m p ah"],
+["warrior/man","sedy","","s eh dy ·"],
+["strength (of the body)/power","MEH-yen","","m eh y eh n"],
+["promise/boast","BEH-ot","","b EH-oh · t"],
+["helper","KHEL-pend","","kh eh l p eh n d"],
+["slayer","BAH-nah","","b ah n ah"]],
+"f":[
+["grieve","SOR-gah"],
+["man (in poems)/man","GOO-mah"],
+["better (more good)/better","SAYL-reh"],
+["for all","AY-khwaym"],
+["avenge","WREH-keh"],
+["mourn","MOOR-neh"]],
+"p":[
+["Do not grieve, prudent man! It is better for all that one avenge his friend than that he mourn much.","neh SOR-gah, SNOH-tor GOO-mah! SAYL-reh beez AY-khwaym zet khay khees FREH-ond WREH-keh, ZOH-neh khay FEH-lah MOOR-neh."]],
+"g":["The promise over the beer","In the hall, cup in hand, the warrior said out loud what he was going to do: that was the bēot. Then he had to do it or die. Grendel's mother has killed the king's best friend, and Beowulf comforts him in his own way."]},
+
+{"n":"The exile",
+"w":[
+["lone man","AHN-khah-gah","","ah n kh ah g ah"],
+["grace/honour","ahr","","ah r"],
+["exile","WREH-chah","","w r eh ch · ah"],
+["hall (in poems)/hall","SEH-leh","","s eh l eh"],
+["retinue","DOO-gooz","","d oo g oo z"],
+["joy","DREH-ahm","","d r EH-ah · m"]],
+"f":[
+["arrived (in poems)/gone","kwohm"],
+["steed","MEH-ahrg"],
+["young man","MAH-goh"],
+["fully/very","fool"],
+["resolved","ah-RAYD"]],
+"p":[
+["Where has the steed gone? Where has the young man gone?","khwayr kwohm MEH-ahrg? khwayr kwohm MAH-goh?"],
+["Fate is fully resolved.","würd beez fool ah-RAYD."]],
+"g":["From exile to wretch","The worst that could happen to anyone was to be left without a lord or a family. wræċċa, the exile, is today's wretch. drēam was the joy of the hall, with music and people, and only later did it become a dream."]},
+
+{"n":"The cowherd who learned to sing",
+"w":[
+["creator","SHEE-eh-pend","","sh · EE-eh · p · eh n d"],
+["glory","WOOL-dor","","w oo l d oh r"],
+["lord (God or king)/lord","DRÜKH-ten","","d r ü kh t eh n"],
+["guardian","WEH-ahrd","","w EH-ah · r d"],
+["child (of someone)/son","BEH-ahrn","","b EH-ah · r n"],
+["holy","KHAH-lee","","kh ah l ee ·"]],
+"f":[
+["praise","KHEH-ryahn"],
+["of the kingdom of heaven","KHEH-oh-von-ree-ches"]],
+"p":[
+["Now we must praise the guardian of the kingdom of heaven.","noo way SHOO-lon KHEH-ryahn KHEH-oh-von-ree-ches WEH-ahrd."]],
+"g":["The first poet with a name","Cædmon looked after cows at a monastery around 670 and used to leave the feasts before the harp reached him, because he could not sing. One night he dreamed that someone asked him for a song, and he made this one. It is the oldest poem in English whose author we know."]},
+
+{"n":"Enjoy this ring",
+"w":[
+["memory","yeh-MÜND","","y eh m ü n d"],
+["thought","yeh-ZAHNK","","y eh z ah n k"],
+["sign","BEH-ah-ken","","b EH-ah · k eh n"],
+["safe and sound","yeh-SOOND","","y eh s oo n d"],
+["enjoy","BROO-kahn","","b r oo k ah n"],
+["trunk (of the body)/body","BOH-dee","","b oh d ee ·"]],
+"f":[
+["enjoy (command)/enjoy","brook"],
+["of the arm ring","BEH-ah-ges"],
+["Beowulf","BEH-oh-woolf"],
+["dear (with a name)/dear","LEH-oh-vah"]],
+"p":[
+["Enjoy this arm ring, dear Beowulf.","brook ZEE-ses BEH-ah-ges, BEH-oh-woolf LEH-oh-vah."],
+["Be what you are.","BEH-oh zet zoo EH-ahrt."]],
+"g":["Be what you are","The first is said by Queen Wealhtheow as she gives him a golden collar. The second is the advice of the wise man in Ælfric's Colloquy: be you priest, monk, farmer or soldier, “be what you are”. It is a good ending for a road of a thousand years."]}],
+
+"poemas":{"titulo":"Anglo-Saxon texts","texto":"The beginning of Beowulf, the arrival of the first Saxons according to their Chronicle, a lament that Tolkien imitated, a riddle from the rune poem and the wolf that guarded a king's head. Tap a line to see the translation and the words. Many words of the texts do not appear in the lessons.",
 "poemas":[
 {"a":"Beowulf",
 "n":"Listen!",
@@ -1009,7 +1566,25 @@
 ["a floor wrought by frost, fair to see.","flohr FORS-teh yeh-WOH-rookht, FEH-yer AHN-sü-neh.",[["floor",""],["by frost",""],["wrought",""],["fair",""]]]],
 "q":[
 ["What does ice look like?","Jewels","Bread","Blood"],
-["Who made that floor?","The frost","A giant","The king"]]}]},
+["Who made that floor?","The frost","A giant","The king"]]},
+
+{"a":"Ælfric of Eynsham",
+"n":"The wolf and the king's head",
+"d":"Life of Saint Edmund, around 995",
+"c":"The Danes have killed King Edmund and hidden his head in the wood. His people look for it. Ælfric's prose has the rhythm of a poem.",
+"v":[
+["They went seeking and calling all the time: “Where are you now, companion?”","KHEE-eh EH-oh-don zah SAY-chen-deh ahnd SEEM-leh KLEE-pyen-deh: khwayr EH-ahrt zoo noo, yeh-FAY-rah?",[["seeking",""],["all the time",""],["calling",""],["companion",""]]],
+["And the head answered them: “Here, here, here”.","ahnd kheem AHN-dwür-deh zet KHEH-ah-vod: khayr, khayr, khayr.",[["answered",""],["head",""],["here",""]]],
+["There lay the grey wolf that looked after the head,","zah lay seh GRAY-gah woolf zeh beh-WEES-teh zet KHEH-ah-vod,",[["lay",""],["grey",""],["looked after",""]]],
+["and with his two paws he had clasped the head,","ahnd meed khees twaym FOH-toom KHEF-deh zet KHEH-ah-vod beh-KLÜ-ped,",[["two",""],["paws",""],["clasped",""]]],
+["ravenous and hungry, and for God's sake did not dare to taste the head, but guarded it from the animals.","GRAY-dee ahnd KHOONG-ree, ahnd for GOH-deh neh DORS-teh zes KHEH-ahf-des on-BÜ-ryahn, ahk KHEH-old kheet weez DEH-or.",[["dared",""],["taste",""],["guarded",""],["animals",""]]],
+["And they carried the holy head home with them.","ahnd zet KHAH-lee-yeh KHEH-ah-vod khahm FEH-reh-don meed kheem.",[["holy",""],["home",""],["carried",""]]],
+["But the wolf followed on with the head until they came to the town, as if he were tame,","ahk seh woolf FOL-goh-deh forz meed zaym KHEH-ahf-deh, oz zet KHEE-eh toh TOO-neh KOH-mon, SWEL-cheh khay tahm WAY-reh,",[["followed",""],["until",""],["town",""],["as if",""],["tame",""]]],
+["and afterwards went back again to the wood.","ahnd yeh-WEN-deh eft SEE-zahn toh WOO-dah oh-NYEH-ahn.",[["went",""],["again",""],["wood",""]]]],
+"q":[
+["What does the head answer?","Here, here, here","Who are you?","Nothing"],
+["Why does the wolf not eat it?","Out of respect for God","Because he is not hungry","Because he is small"],
+["What does the wolf do in the end?","Goes with the people and returns to the wood","Stays in the town","Bites a Dane"]]}]},
 
 "alfabeto":{"texto":"Before they learned the Latin letters, the Anglo-Saxons wrote with runes, and they went on using them for names on swords, rings and crosses. They brought twenty-four from the continent and added others. Here are the twenty-six that the course uses. Two rare ones are missing: ᛇ, ēoh, the yew, and ᛟ, ēþel, the family's land. They do not mark long vowels. Tap a rune to see its name and an example.",
 "letras":[
@@ -1080,6 +1655,8 @@
 
 "equivalencia":{"titulo":"In runes","boton":"Runes","pregunta":"How is it written in runes?"},
 
+"voz":"All of them can be heard, in a synthetic voice.",
+
 "arte":"An Anglo-Saxon king in the Sutton Hoo helmet, with golden eyebrows and moustache in the shape of a dragon, holds a sword and a round shield; behind him, at nightfall, a ship with shields along its side, the great wooden hall lit up and three ravens",
 
-"creditos":"# Sources of the Old English course\n\nVariety: West Saxon, that of Wessex, from the 9th to the 11th centuries.\n\nSentences: none is modern or made up. Somebody wrote all of them about a thousand years ago, and they are literal or a piece of a longer sentence:\n\n- Ælfric's Colloquy, a school dialogue from around the year 1000, copied from [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy). It is a word-for-word translation written above the Latin, and that is why the word order is sometimes odd.\n- Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316), eighth edition, in the public domain: sentences from Ælfric and the Gospels, and pieces of the Anglo-Saxon Chronicle.\n- *Beowulf*, in Moritz Heyne's edition, in the public domain ([Project Gutenberg](https://www.gutenberg.org/ebooks/9700)).\n- *Maxims II*, on [Wikiquote](https://en.wikiquote.org/wiki/Maxims_(Old_English_poems)); *Dēor* and *The Wanderer*, on the [Old English Wikisource](https://ang.wikisource.org/wiki/H%C4%93afodtramet); and the rune poem, in the edition of [Bruce Dickins](https://en.wikisource.org/wiki/Runic_and_Heroic_Poems_of_the_Old_Teutonic_Peoples/The_Runic_Poems/The_Anglo-Saxon_Runic_Poem), 1915.\n\nChanges: each manuscript spelled in its own way, and the course has put everything into a single spelling: þ instead of ð, þū and not ðu, and the forms of Wessex. The long vowels and the dots of ċ and ġ are not in the manuscripts. The course has added them with Sweet's glossary and Wiktionary, and there may be a mistake here or there.\n\nThe translations were written for the course.\n\nWords: from Sweet's glossary and the [English Wiktionary](https://en.wiktionary.org/wiki/Category:Old_English_lemmas) (CC BY-SA 4.0). ġedeorf, sċōwyrhta and forhwȳ come from the Colloquy.\n\nRunes: the Anglo-Saxon ones, the futhorc. In their day runes were used for names and short sentences, and long texts were written in Latin letters. Those in the course are a transcription made by a program, one rune per letter. It does not tell c from ċ, and uses ᛄ only at the start of a word.\n\nThe pronunciation was adapted from the Spanish version of the course. It is the one scholars have reconstructed, and is approximate.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course.\n\nFlag (`banderas/wessex.svg`): drawn for the app, the golden dragon of Wessex on red. Medieval chroniclers tell that the West Saxons raised a golden dragon at the battle of Burford, in 752, and the Bayeux Tapestry puts one next to King Harold. There were no flags like today's back then: the dragon was a standard, and the red background is modern.\n\nCover and border: drawn for the app, with the Sutton Hoo helmet, a wooden hall like the one in Beowulf, a ship, a sword and a shield. The ornaments imitate Anglo-Saxon goldsmiths' work, with its garnets and interlaced animals.\n\n## Good health\n- Wæs þū, Hrōþgār, hāl! — Hail to you, Hrothgar! (*Beowulf*, Heyne's edition, on [Project Gutenberg](https://www.gutenberg.org/ebooks/9700))\n- Ġēa, lēof. — Yes, dear sir. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## I and he\n- Iċ hit eom. — It is I. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Iċ eom fisċere. — I am a fisherman. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Hunta iċ eom. — A hunter I am. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Ġēa, hē is. — Yes, he is. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The family\n- Sōþlīċe þū eart Godes sunu. — Truly you are the son of God. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## People\n- Lufiaþ ēowre fīend. — Love your enemies. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The house\n- Þæt hūs fēoll. — The house fell. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Hit nā ne fēoll. — It did not fall at all. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Bread and ale\n- And hwæt drincst þū? — And what do you drink? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Ealu ġif iċ hæbbe, oþþe wæter ġif iċ næbbe ealu. — Ale if I have it, or water if I do not have ale. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The pantry\n- Hwæt māre ytst þū? — What else do you eat? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Wyrta and ǣġra, fisċ and ċȳse, buteran and bēana iċ ete. — Vegetables and eggs, fish and cheese, butter and beans I eat. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The kingdom\n- God ælmihtiġ is ealra cyninga cyning. — God almighty is the king of all kings. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## From one to six\n- Þā cōmon þrēo sċipu. — Then three ships came. (Anglo-Saxon Chronicle, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## From seven to twelve\n- Hū fela hlāfa hæbbe ġē? Seofon, and fēa fisca. — How many loaves do you have? Seven, and few fish. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Farm animals\n- Iċ drīfe sċēap mīne tō hira lǣse. — I drive my sheep to their pastures. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## From twenty to a thousand\n- Hē wæs cyning ofer eall Englaland twentiġ wintra. — He was king over all England for twenty winters. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Good and bad\n- Gōd mann of gōdum goldhorde bringþ gōd forþ. — A good man brings good forth from a good treasure. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Big and long\n- Breten īeġland is eahta hund mīla lang, and twā hund mīla brād. — The island of Britain is eight hundred miles long and two hundred miles broad. (Anglo-Saxon Chronicle, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Beasts\n- Hwæt ġelǣhtest þū? — What did you catch? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Twēġen heortas and ānne bār. — Two stags and a boar. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## Birds\n- Hæfst þū hafoc? — Do you have a hawk? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Iċ hæbbe. — I have. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Canst þū temian hīe? — Do you know how to tame them? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Ġēa, iċ cann. — Yes, I know how. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The wood\n- Ǣlċ gōd trēow bierþ gōde wæstmas. — Every good tree bears good fruits. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The sky\n- Se mōna his lēoht ne selþ, and steorran of heofone feallaþ. — The moon does not give its light, and stars fall from heaven. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Fire and ice\n- Swā swā wæter ādwǣsċþ fȳr, swā ādwǣsċþ sēo ælmesse synna. — As water puts out fire, so almsgiving puts out sins. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Day and night\n- Wǣre þū tōdæġ on huntoþe? — Were you out hunting today? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Iċ næs, for þām sunnandæġ is. — I was not, because it is Sunday. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The week\n- And ġyrstandæġ iċ wæs on huntunge. — And yesterday I was on a hunt. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The head\n- Ēadigu sind ēowru ēagan, for þǣm þe hīe ġesēoþ. — Blessed are your eyes, because they see. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The body\n- Iċ heortan mannes ġestrangie. — I strengthen the heart of man. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## Questions\n- Hwǣr ċȳpst þū fiscas þīne? — Where do you sell your fish? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- On ċeastre. — In the town. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Hwā byġþ hī? — Who buys them? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## Colours\n- Ġē etaþ wyrta ēowre grēne, and flǣscmettas ēowre hrēawe. — You eat your vegetables green, and your meats raw. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The ploughman\n- Hwæt sæġst þū, yrþling? — What do you say, ploughman? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Hū begǣst þū weorc þīn? — How do you go about your work? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Ēalā, lēof hlāford, þearle iċ deorfe. — Oh, dear lord, I toil very hard! (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The ploughman's winter\n- Nis hit swā stearc winter þæt iċ durre lūtian æt hām. — There is no winter so harsh that I dare hide at home. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Ġēa lēof, miċel ġedeorf hit is, for þām iċ neom frēoh. — Yes sir, it is great toil, because I am not free. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The fisherman\n- Forhwȳ ne fiscast þū on sǣ? — Why do you not fish in the sea? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Hwīlum iċ dō, ac seldon. — Sometimes I do, but seldom. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Wilt þū fōn sumne hwæl? — Do you want to catch some whale? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Niċ. — Not I. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The trades\n- Canst þū ǣniġ þing? — Do you know how to do any thing? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Ǣnne cræft iċ cann. — I know one craft. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The merchant\n- Hwelċe þing ġelǣdst þū ūs? — What things do you bring us? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Pællas and sīdan, dēorwierþe ġimmas and gold. — Purple cloths and silks, precious jewels and gold. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## Eating, coming and going\n- And ǣton and druncon and slēpon. — And we ate and drank and slept. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Gā, and hē gǣþ. — Go, and he goes. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- And tō ōþrum: Cum, and hē cymþ. — And to another: Come, and he comes. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Seeing and hearing\n- Sē þe ēaran hæbbe tō ġehīerenne, ġehīere. — Whoever has ears to hear, let him hear. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Hwonne wille ġē singan ǣfen? — When will you sing vespers? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## Giving and taking\n- Syle mē ānne hafoc. — Give me a hawk. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Iċ sylle lustlīċe, ġif þū sylst mē ānne swiftne hund. — I give it gladly, if you give me a swift dog. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## Learning\n- Forhwȳ swā ġeornlīċe leorniġe ġē? — Why do you learn so eagerly? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- For þām wē nellaþ wesan swā stunte nīetenu. — Because we do not want to be like stupid beasts. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The school\n- And hwæt wille ġē? — And what do you want? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Wē willaþ wesan wīse. — We want to be wise. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## Languages\n- And hēr sind on þǣm īeġlande fīf ġeþēodu: Englisċ, Brettisċ, Sċyttisċ, Pihtisċ and Bōclǣden. — And here on the island there are five languages: English, British, Scottish, Pictish and book Latin. (Anglo-Saxon Chronicle, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The peoples\n- Of Īotum cōmon Cantware. — From the Jutes came the people of Kent. (Anglo-Saxon Chronicle, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The road\n- Se weġ is swīþe nearu and sticol. — The road is very narrow and rough. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## In and out\n- Hīe sċufon ūt hiera sċipu, and ġewendon him beġeondan sǣ. — They pushed out their ships, and went beyond the sea. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The year\n- On þǣm ilcan ġēare wæs se micla hungor ġeond Angelcynn. — In the same year there was the great hunger throughout the English people. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Clothes\n- Hē sċrȳtt mē wel and fētt. — He clothes me well and feeds me. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## How you feel\n- Gōd is ūs hēr tō bēonne. — Good it is for us to be here. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Always and never\n- Hēo ne ġeendaþ nǣfre. — It does not end, never. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Betere is sēo sāwol þonne se mete. — Better is the soul than the food. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The church\n- Fæder ūre, þū þe eart on heofonum, sīe þīn nama ġehālgod. — Our father, you who are in the heavens, hallowed be your name. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The helmet and the sword\n- Ne cōm iċ sibbe tō sendenne, ac sweord. — I did not come to send peace, but a sword. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Sweord sċeal on bearme, drihtliċ īsern. — The sword belongs on the lap, lordly iron. (*Maxims II*, on [Wikiquote](https://en.wikiquote.org/wiki/Maxims_(Old_English_poems)))\n\n## War\n- Hīe fuhton on þā burg ealne dæġ. — They fought against the stronghold all day. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- And þǣr siġe nāmon. — And there they won victory. (Anglo-Saxon Chronicle, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The Danes\n- Þæt wǣron þā ǣrestan sċipu Denisċra manna þe Angelcynnes land ġesōhton. — Those were the first ships of Danish men that sought the land of the English people. (Anglo-Saxon Chronicle, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The hall\n- Þǣr wæs hearpan swēġ, swutol sang sċopes. — There was music of the harp, the clear song of the poet. (*Beowulf*, Heyne's edition, on [Project Gutenberg](https://www.gutenberg.org/ebooks/9700))\n\n## The dragon\n- Draca sċeal on hlǣwe, frōd, frætwum wlanc. — The dragon belongs in its barrow, old and wise, proud of its treasures. (*Maxims II*, on [Wikiquote](https://en.wikiquote.org/wiki/Maxims_(Old_English_poems)))\n- Fisċ sċeal on wætere. — The fish belongs in the water. (*Maxims II*, on [Wikiquote](https://en.wikiquote.org/wiki/Maxims_(Old_English_poems)))\n\n## The rings\n- Cyning sċeal on healle bēagas dǣlan. — The king must share out bracelets in the hall. (*Maxims II*, on [Wikiquote](https://en.wikiquote.org/wiki/Maxims_(Old_English_poems)))\n- Feoh biþ frōfor fīra ġehwelcum. — Wealth is a comfort for everyone of men. (Rune poem, Dickins's edition, on [Wikisource](https://en.wikisource.org/wiki/Runic_and_Heroic_Poems_of_the_Old_Teutonic_Peoples/The_Runic_Poems/The_Anglo-Saxon_Runic_Poem))\n\n## Fate\n- Gǣþ ā wyrd swā hīo sċel. — Fate goes ever as it must. (*Beowulf*, Heyne's edition, on [Project Gutenberg](https://www.gutenberg.org/ebooks/9700))\n- Þæs oferēode, þisses swā mæġ. — That passed over, and so may this. (*Dēor*, on [Wikisource](https://ang.wikisource.org/wiki/D%C4%93or))\n"}
+"creditos":"# Sources of the Old English course\n\nVariety: West Saxon, that of Wessex, from the 9th to the 11th centuries.\n\nSentences: none is modern or made up. Somebody wrote all of them about a thousand years ago, and they are literal or a piece of a longer sentence:\n\n- Ælfric's Colloquy, a school dialogue from around the year 1000, copied from [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy). It is a word-for-word translation written above the Latin, and that is why the word order is sometimes odd.\n- Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316), eighth edition, in the public domain: sentences from Ælfric and the Gospels, and pieces of the Old Testament, the Life of Saint Edmund and the Anglo-Saxon Chronicle.\n- *Beowulf*, in Moritz Heyne's edition, in the public domain ([Project Gutenberg](https://www.gutenberg.org/ebooks/9700)).\n- *Maxims II*, on [Wikiquote](https://en.wikiquote.org/wiki/Maxims_(Old_English_poems)); *Dēor* and *The Wanderer*, on the [Old English Wikisource](https://ang.wikisource.org/wiki/H%C4%93afodtramet); [Cædmon's Hymn](https://en.wikipedia.org/wiki/C%C3%A6dmon%27s_Hymn), on Wikipedia; and the rune poem, in the edition of [Bruce Dickins](https://en.wikisource.org/wiki/Runic_and_Heroic_Poems_of_the_Old_Teutonic_Peoples/The_Runic_Poems/The_Anglo-Saxon_Runic_Poem), 1915.\n\nChanges: each manuscript spelled in its own way, and the course has put everything into a single spelling: þ instead of ð, þū and not ðu, and the forms of Wessex. The long vowels and the dots of ċ and ġ are not in the manuscripts. The course has added them with Sweet's glossary and Wiktionary, and there may be a mistake here or there.\n\nThe translations were written for the course.\n\nWords: from Sweet's glossary and the [English Wiktionary](https://en.wiktionary.org/wiki/Category:Old_English_lemmas) (CC BY-SA 4.0). ġedeorf, sċōwyrhta and forhwȳ come from the Colloquy.\n\nRunes: the Anglo-Saxon ones, the futhorc. In their day runes were used for names and short sentences, and long texts were written in Latin letters. Those in the course are a transcription made by a program, one rune per letter. It does not tell c from ċ, and uses ᛄ only at the start of a word.\n\nThe pronunciation was adapted from the Spanish version of the course. It is the one scholars have reconstructed, and is approximate.\n\nAudio: synthetic. It is made on the computer, from the sounds the course gives it, by the male Frisian voice by Phat Do, of the University of Groningen ([phatdo/Frysk-TTS](https://huggingface.co/spaces/phatdo/Frysk-TTS), MIT licence), trained on Common Voice. It has a Frisian accent, and þ and æ are approximate, because Frisian does not have them.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course.\n\nFlag (`banderas/wessex.svg`): drawn for the app, the golden dragon of Wessex on red. Medieval chroniclers tell that the West Saxons raised a golden dragon at the battle of Burford, in 752, and the Bayeux Tapestry puts one next to King Harold. There were no flags like today's back then: the dragon was a standard, and the red background is modern.\n\nCover and border: drawn for the app, with the Sutton Hoo helmet, a wooden hall like the one in Beowulf, a ship, a sword and a shield. The ornaments imitate Anglo-Saxon goldsmiths' work, with its garnets and interlaced animals.\n\n## Good health\n- Wæs þū, Hrōþgār, hāl! — Hail to you, Hrothgar! (*Beowulf*, Heyne's edition, on [Project Gutenberg](https://www.gutenberg.org/ebooks/9700))\n- Ġēa, lēof. — Yes, dear sir. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## I and he\n- Iċ hit eom. — It is I. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Iċ eom fisċere. — I am a fisherman. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Hunta iċ eom. — A hunter I am. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Ġēa, hē is. — Yes, he is. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The family\n- Sōþlīċe þū eart Godes sunu. — Truly you are the son of God. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## People\n- Lufiaþ ēowre fīend. — Love your enemies. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The house\n- Þæt hūs fēoll. — The house fell. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Hit nā ne fēoll. — It did not fall at all. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Bread and ale\n- And hwæt drincst þū? — And what do you drink? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Ealu ġif iċ hæbbe, oþþe wæter ġif iċ næbbe ealu. — Ale if I have it, or water if I do not have ale. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The pantry\n- Hwæt māre ytst þū? — What else do you eat? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Wyrta and ǣġra, fisċ and ċȳse, buteran and bēana iċ ete. — Vegetables and eggs, fish and cheese, butter and beans I eat. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The kingdom\n- God ælmihtiġ is ealra cyninga cyning. — God almighty is the king of all kings. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## From one to six\n- Þā cōmon þrēo sċipu. — Then three ships came. (Anglo-Saxon Chronicle, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## From seven to twelve\n- Hū fela hlāfa hæbbe ġē? Seofon, and fēa fisca. — How many loaves do you have? Seven, and few fish. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Farm animals\n- Iċ drīfe sċēap mīne tō hira lǣse. — I drive my sheep to their pastures. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## From twenty to a thousand\n- Hē wæs cyning ofer eall Englaland twentiġ wintra. — He was king over all England for twenty winters. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Good and bad\n- Gōd mann of gōdum goldhorde bringþ gōd forþ. — A good man brings good forth from a good treasure. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Big and long\n- Breten īeġland is eahta hund mīla lang, and twā hund mīla brād. — The island of Britain is eight hundred miles long and two hundred miles broad. (Anglo-Saxon Chronicle, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Beasts\n- Hwæt ġelǣhtest þū? — What did you catch? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Twēġen heortas and ānne bār. — Two stags and a boar. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## Birds\n- Hæfst þū hafoc? — Do you have a hawk? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Iċ hæbbe. — I have. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Canst þū temian hīe? — Do you know how to tame them? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Ġēa, iċ cann. — Yes, I know how. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The wood\n- Ǣlċ gōd trēow bierþ gōde wæstmas. — Every good tree bears good fruits. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The sky\n- Se mōna his lēoht ne selþ, and steorran of heofone feallaþ. — The moon does not give its light, and stars fall from heaven. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Fire and ice\n- Swā swā wæter ādwǣsċþ fȳr, swā ādwǣsċþ sēo ælmesse synna. — As water puts out fire, so almsgiving puts out sins. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Day and night\n- Wǣre þū tōdæġ on huntoþe? — Were you out hunting today? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Iċ næs, for þām sunnandæġ is. — I was not, because it is Sunday. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The week\n- And ġyrstandæġ iċ wæs on huntunge. — And yesterday I was on a hunt. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The head\n- Ēadigu sind ēowru ēagan, for þǣm þe hīe ġesēoþ. — Blessed are your eyes, because they see. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The body\n- Iċ heortan mannes ġestrangie. — I strengthen the heart of man. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## Questions\n- Hwǣr ċȳpst þū fiscas þīne? — Where do you sell your fish? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- On ċeastre. — In the town. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Hwā byġþ hī? — Who buys them? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## Colours\n- Ġē etaþ wyrta ēowre grēne, and flǣscmettas ēowre hrēawe. — You eat your vegetables green, and your meats raw. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The ploughman\n- Hwæt sæġst þū, yrþling? — What do you say, ploughman? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Hū begǣst þū weorc þīn? — How do you go about your work? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Ēalā, lēof hlāford, þearle iċ deorfe. — Oh, dear lord, I toil very hard! (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The ploughman's winter\n- Nis hit swā stearc winter þæt iċ durre lūtian æt hām. — There is no winter so harsh that I dare hide at home. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Ġēa lēof, miċel ġedeorf hit is, for þām iċ neom frēoh. — Yes sir, it is great toil, because I am not free. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The fisherman\n- Forhwȳ ne fiscast þū on sǣ? — Why do you not fish in the sea? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Hwīlum iċ dō, ac seldon. — Sometimes I do, but seldom. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Wilt þū fōn sumne hwæl? — Do you want to catch some whale? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Niċ. — Not I. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The trades\n- Canst þū ǣniġ þing? — Do you know how to do any thing? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Ǣnne cræft iċ cann. — I know one craft. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The merchant\n- Hwelċe þing ġelǣdst þū ūs? — What things do you bring us? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Pællas and sīdan, dēorwierþe ġimmas and gold. — Purple cloths and silks, precious jewels and gold. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## Eating, coming and going\n- And ǣton and druncon and slēpon. — And we ate and drank and slept. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Gā, and hē gǣþ. — Go, and he goes. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- And tō ōþrum: Cum, and hē cymþ. — And to another: Come, and he comes. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Seeing and hearing\n- Sē þe ēaran hæbbe tō ġehīerenne, ġehīere. — Whoever has ears to hear, let him hear. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Hwonne wille ġē singan ǣfen? — When will you sing vespers? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## Giving and taking\n- Syle mē ānne hafoc. — Give me a hawk. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Iċ sylle lustlīċe, ġif þū sylst mē ānne swiftne hund. — I give it gladly, if you give me a swift dog. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## Learning\n- Forhwȳ swā ġeornlīċe leorniġe ġē? — Why do you learn so eagerly? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- For þām wē nellaþ wesan swā stunte nīetenu. — Because we do not want to be like stupid beasts. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## The school\n- And hwæt wille ġē? — And what do you want? (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n- Wē willaþ wesan wīse. — We want to be wise. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## Languages\n- And hēr sind on þǣm īeġlande fīf ġeþēodu: Englisċ, Brettisċ, Sċyttisċ, Pihtisċ and Bōclǣden. — And here on the island there are five languages: English, British, Scottish, Pictish and book Latin. (Anglo-Saxon Chronicle, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The peoples\n- Of Īotum cōmon Cantware. — From the Jutes came the people of Kent. (Anglo-Saxon Chronicle, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The road\n- Se weġ is swīþe nearu and sticol. — The road is very narrow and rough. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## In and out\n- Hīe sċufon ūt hiera sċipu, and ġewendon him beġeondan sǣ. — They pushed out their ships, and went beyond the sea. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The year\n- On þǣm ilcan ġēare wæs se micla hungor ġeond Angelcynn. — In the same year there was the great hunger throughout the English people. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Clothes\n- Hē sċrȳtt mē wel and fētt. — He clothes me well and feeds me. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n\n## How you feel\n- Gōd is ūs hēr tō bēonne. — Good it is for us to be here. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Always and never\n- Hēo ne ġeendaþ nǣfre. — It does not end, never. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Betere is sēo sāwol þonne se mete. — Better is the soul than the food. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The church\n- Fæder ūre, þū þe eart on heofonum, sīe þīn nama ġehālgod. — Our father, you who are in the heavens, hallowed be your name. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The helmet and the sword\n- Ne cōm iċ sibbe tō sendenne, ac sweord. — I did not come to send peace, but a sword. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Sweord sċeal on bearme, drihtliċ īsern. — The sword belongs on the lap, lordly iron. (*Maxims II*, on [Wikiquote](https://en.wikiquote.org/wiki/Maxims_(Old_English_poems)))\n\n## War\n- Hīe fuhton on þā burg ealne dæġ. — They fought against the stronghold all day. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- And þǣr siġe nāmon. — And there they won victory. (Anglo-Saxon Chronicle, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The Danes\n- Þæt wǣron þā ǣrestan sċipu Denisċra manna þe Angelcynnes land ġesōhton. — Those were the first ships of Danish men that sought the land of the English people. (Anglo-Saxon Chronicle, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The hall\n- Þǣr wæs hearpan swēġ, swutol sang sċopes. — There was music of the harp, the clear song of the poet. (*Beowulf*, Heyne's edition, on [Project Gutenberg](https://www.gutenberg.org/ebooks/9700))\n\n## The dragon\n- Draca sċeal on hlǣwe, frōd, frætwum wlanc. — The dragon belongs in its barrow, old and wise, proud of its treasures. (*Maxims II*, on [Wikiquote](https://en.wikiquote.org/wiki/Maxims_(Old_English_poems)))\n- Fisċ sċeal on wætere. — The fish belongs in the water. (*Maxims II*, on [Wikiquote](https://en.wikiquote.org/wiki/Maxims_(Old_English_poems)))\n\n## The rings\n- Cyning sċeal on healle bēagas dǣlan. — The king must share out bracelets in the hall. (*Maxims II*, on [Wikiquote](https://en.wikiquote.org/wiki/Maxims_(Old_English_poems)))\n- Feoh biþ frōfor fīra ġehwelcum. — Wealth is a comfort for everyone of men. (Rune poem, Dickins's edition, on [Wikisource](https://en.wikisource.org/wiki/Runic_and_Heroic_Poems_of_the_Old_Teutonic_Peoples/The_Runic_Poems/The_Anglo-Saxon_Runic_Poem))\n\n## Fate\n- Gǣþ ā wyrd swā hīo sċel. — Fate goes ever as it must. (*Beowulf*, Heyne's edition, on [Project Gutenberg](https://www.gutenberg.org/ebooks/9700))\n- Þæs oferēode, þisses swā mæġ. — That passed over, and so may this. (*Dēor*, on [Wikisource](https://ang.wikisource.org/wiki/D%C4%93or))\n\n## The two of us\n- Iċ and þæt ċild gāþ unc tō ġebiddenne, and wit siþþan cumaþ sōna eft tō ēow. — I and the child go, the two of us, to pray, and we two afterwards come straight back to you. (Ælfric, Old Testament, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Abraham\n- Abrahām þā ārās on þǣre ilcan nihte. — Abraham then got up on the same night. (Ælfric, Old Testament, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Fæder mīn, iċ āsciġe hwǣr sēo offrung sīe. — My father, I ask where the offering is. (Ælfric, Old Testament, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Hēr is wudu and fȳr. — Here is wood and fire. (Ælfric, Old Testament, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The Queen of Sheba\n- Olfendas bǣron þā dēorwierþan lāc. — Camels carried the precious presents. (Ælfric, Old Testament, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Māre is þīn wīsdōm and þīn weorc þonne se hlīsa wǣre þe iċ ġehīerde. — Greater is your wisdom and your work than was the fame that I heard. (Ælfric, Old Testament, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The Tower of Babel\n- Uton timbrian ūs ċeastre, and stīepel oþ heofon hēanne! — Let us build ourselves a city, and a tower high up to heaven! (Ælfric, Old Testament, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Þis is ān folc. — This is one people. (Ælfric, Old Testament, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The house on the rock\n- Þā cōm þǣr reġn and miċel flōd, and þǣr blēowon windas. — Then came rain and a great flood, and winds blew there. (Gospel of Matthew, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- And þæt hūs fēoll, and his hryre wæs miċel. — And the house fell, and its downfall was great. (Gospel of Matthew, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The sower\n- Sōþlīċe ūt ēode se sāwere his sǣd tō sāwenne. — Truly the sower went out to sow his seed. (Gospel of Matthew, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Sōþlīċe sumu fēollon on þornas, and þā þornas wēoxon. — Truly some fell on thorns, and the thorns grew. (Gospel of Matthew, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The workers in the vineyard\n- Hwȳ stande ġē hēr ealne dæġ īdle? — Why do you stand here all day idle? (Gospel of Matthew, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- For þǣm þe ūs nān mann ne hȳrde. — Because no man hired us. (Gospel of Matthew, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Nim þæt þīn is, and gā. — Take what is yours and go. (Gospel of Matthew, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The ten maidens\n- Nū se brȳdguma cymþ, faraþ him tōġēanes! — Now the bridegroom is coming, go to meet him! (Gospel of Matthew, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Sellaþ ūs of ēowrum ele. — Give us of your oil. (Gospel of Matthew, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Sōþ iċ ēow seċġe, ne cann iċ ēow. — Truth I say to you, I do not know you. (Gospel of Matthew, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The feast\n- Mīne fearras and mīne fuglas sind ofslæġene, and eall mīn þing sind ġearu: cumaþ tō þǣm ġieftum! — My bulls and my birds are slain, and all my things are ready: come to the wedding! (Gospel of Matthew, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Þā swīgode hē. — Then he was silent. (Gospel of Matthew, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Samson and the lion\n- Hē ġelǣhte āne lēon be weġe, þe hine ābītan wolde. — He seized a lion by the road, that wanted to devour him. (Ælfric, Old Testament, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Þā tōbræc hē sōna þā rāpas. — Then he at once broke the ropes. (Ælfric, Old Testament, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Samson's hair\n- Ġif iċ bēo besċoren, þonne bēo iċ unmihtiġ, ōþrum mannum ġelīċ. — If I am shorn, then I am weak, like other men. (Ælfric, Old Testament, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Daniel in the pit\n- On þǣm wǣron seofon lēon. — In it were seven lions. (Ælfric, Old Testament, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Se enġel ġelǣhte hine be þǣm feaxe. — The angel seized him by the hair. (Ælfric, Old Testament, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Þū Godes þēow, Daniēl, nim þās lāc þe þē God sende! — You servant of God, Daniel, take these presents that God sent you! (Ælfric, Old Testament, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The king who ate grass\n- Þū itst gærs, swā swā oxa, seofon ġēar. — You will eat grass, like an ox, seven years. (Ælfric, Old Testament, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Hwȳ dēst þū swā? — Why do you do so? (Ælfric, Old Testament, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The ships arrive\n- Hinguar ūre cyning, cēne and siġefæst on sǣ and on lande, hæfþ fela þēoda ġeweald. — Ivar our king, bold and victorious on sea and on land, has power over many nations. (Ælfric, Life of Saint Edmund, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Edmund's answer\n- Næs mē nǣfre ġewuneliċ þæt iċ worhte flēames. — It was never habitual for me that I made flight. (Ælfric, Life of Saint Edmund, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Iċ nyle āfȳlan on þīnum fūlum blōde mīne clǣnan handa. — I do not want to soil in your foul blood my clean hands. (Ælfric, Life of Saint Edmund, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The wolf that guarded a head\n- Hwǣr eart þū nū, ġefēra? — Where are you now, companion? (Ælfric, Life of Saint Edmund, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- And him andwyrde þæt hēafod: hēr, hēr, hēr. — And the head answered them: here, here, here. (Ælfric, Life of Saint Edmund, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Þā læġ se grǣga wulf þe bewiste þæt hēafod. — There lay the grey wolf that looked after the head. (Ælfric, Life of Saint Edmund, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Eight thieves\n- Þā cōmon on sumne sǣl unġesǣliġe þēofas eahta on ānre nihte. — Then there came on a certain occasion eight wretched thieves in one night. (Ælfric, Life of Saint Edmund, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- And ǣlċ on his weorce wæs fæste ġebunden. — And each was firmly bound at his work. (Ælfric, Life of Saint Edmund, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Can and must\n- God mæġ dōn eall þing. — God can do all things. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Hwæt sċulon wē dōn? — What must we do? (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Hū mæġ hē lufian God? — How can he love God? (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Oþþe ne mōt iċ dōn þæt iċ wille? — Or am I not allowed to do what I want? (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Healing and teaching\n- Hē ġehǣlde sum wīf mid hālgum wætre. — He healed a certain woman with holy water. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Wē magon ēow hwæþre rǣd ġelǣran. — We can, however, teach you some advice. (sentences from the Gospels and Ælfric, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The neighbours in the north\n- Ǣrest wǣron būend þisses landes Brettas. — At first the inhabitants of this land were Britons. (Anglo-Saxon Chronicle, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Wē witon ōþer īeġland hēr be ēastan. — We know another island here to the east. (Anglo-Saxon Chronicle, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Hengest and Horsa\n- Hēr nam Beorhtrīċ cyning Offan dohtor Ēadburge. — In this year King Beorhtric took Offa's daughter Eadburh. (Anglo-Saxon Chronicle, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n- Se cyning hēt hīe feohtan onġēan Peohtas. — The king ordered them to fight against the Picts. (Anglo-Saxon Chronicle, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## Passing time\n- Far nū swīþe hraþe, and seġe þīnum rēþan hlāforde. — Go now very quickly, and say to your cruel lord. (Ælfric, Life of Saint Edmund, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The whole body\n- Þā landlēode þā siþþan leġdon þæt hēafod tō þǣm hālgan bodiġe. — The people of the land afterwards laid the head by the holy body. (Ælfric, Life of Saint Edmund, in Henry Sweet, [*An Anglo-Saxon Primer*](https://www.gutenberg.org/ebooks/34316))\n\n## The storm\n- Wēox under wolcnum. — He grew under the clouds. (*Beowulf*, Heyne's edition, on [Project Gutenberg](https://www.gutenberg.org/ebooks/9700))\n\n## Grendel\n- Þā cōm of mōre under misthleoþum Grendel gongan, Godes yrre bær. — Then came from the moor, under misty slopes, Grendel walking, and he bore God's anger. (*Beowulf*, Heyne's edition, on [Project Gutenberg](https://www.gutenberg.org/ebooks/9700))\n\n## What Beowulf says\n- Ne sorga, snotor guma! Sēlre biþ ǣġhwǣm þæt hē his frēond wrece, þonne hē fela murne. — Do not grieve, prudent man! It is better for all that one avenge his friend than that he mourn much. (*Beowulf*, Heyne's edition, on [Project Gutenberg](https://www.gutenberg.org/ebooks/9700))\n\n## The exile\n- Hwǣr cwōm mearg? Hwǣr cwōm mago? — Where has the steed gone? Where has the young man gone? (*The Wanderer*, on [Wikisource](https://ang.wikisource.org/wiki/Se_W%C4%ABdfarend))\n- Wyrd biþ ful ārǣd. — Fate is fully resolved. (*The Wanderer*, on [Wikisource](https://ang.wikisource.org/wiki/Se_W%C4%ABdfarend))\n\n## The cowherd who learned to sing\n- Nū wē sċulon herian heofonrīċes weard. — Now we must praise the guardian of the kingdom of heaven. (Cædmon's Hymn, on [Wikipedia](https://en.wikipedia.org/wiki/C%C3%A6dmon%27s_Hymn))\n\n## Enjoy this ring\n- Brūc þisses bēages, Bēowulf lēofa. — Enjoy this arm ring, dear Beowulf. (*Beowulf*, Heyne's edition, on [Project Gutenberg](https://www.gutenberg.org/ebooks/9700))\n- Bēo þæt þū eart. — Be what you are. (Ælfric's Colloquy, on [Wikisource](https://en.wikisource.org/wiki/%C3%86lfric%27s_Colloquy))\n"}

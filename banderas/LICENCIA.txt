@@ -1,3 +1,4 @@
+lituania.svg es la bandera oficial de Lituania, dibujada para la app.
 tug.svg es un dibujo inventado para la app: el estandarte blanco de nueve colas de Gengis Kan sobre el azul del cielo.
 mongolia.svg está dibujada para la app con el diseño de la bandera de Mongolia, con el soyombo.
 wessex.svg es un dibujo propio del dragón dorado de Wessex, hecho para la app.

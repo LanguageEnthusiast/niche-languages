@@ -1,6 +1,6 @@
 {
 "titulo": "Textos anglosajones",
-"texto": "El principio de Beowulf, la llegada de los primeros sajones según su Crónica, un lamento que copió Tolkien y una adivinanza del poema de las runas. Toca una línea para ver la traducción y las palabras. Las palabras de los textos no salen en las lecciones.",
+"texto": "El principio de Beowulf, la llegada de los primeros sajones según su Crónica, un lamento que copió Tolkien, una adivinanza del poema de las runas y el lobo que guardó la cabeza de un rey. Toca una línea para ver la traducción y las palabras. Muchas palabras de los textos no salen en las lecciones.",
 "poemas": [
 {
 "a": "Beowulf",
@@ -684,6 +684,238 @@
 "La helada",
 "Un gigante",
 "El rey"
+]
+]
+},
+{
+"a": "Ælfric de Eynsham",
+"n": "El lobo y la cabeza del rey",
+"d": "Vida de san Edmundo, hacia 995",
+"c": "Los daneses han matado al rey Edmundo y han escondido su cabeza en el bosque. Su gente la busca. La prosa de Ælfric tiene ritmo de poema.",
+"v": [
+[
+"Hīe ēodon þā sēċende and simle clipiende: hwǣr eart þū nū, ġefēra?",
+"ᚻᛁᛖ ᛖᚩᛞᚩᚾ ᚦᚪ ᛋᛖᚳᛖᚾᛞᛖ ᚪᚾᛞ ᛋᛁᛗᛚᛖ ᚳᛚᛁᛈᛁᛖᚾᛞᛖ ᚻᚹᚫᚱ ᛠᚱᛏ ᚦᚢ ᚾᚢ ᚷᛖᚠᛖᚱᚪ",
+"Iban buscando y llamando todo el rato: «¿Dónde estás ahora, compañero?».",
+[
+[
+"sēċende",
+"ᛋᛖᚳᛖᚾᛞᛖ",
+"buscando"
+],
+[
+"simle",
+"ᛋᛁᛗᛚᛖ",
+"siempre"
+],
+[
+"clipiende",
+"ᚳᛚᛁᛈᛁᛖᚾᛞᛖ",
+"llamando"
+],
+[
+"ġefēra",
+"ᚷᛖᚠᛖᚱᚪ",
+"compañero"
+]
+],
+"jíe éodon zaa séechende and símle klípiende: jweer éart zuu nuu, yeféera?"
+],
+[
+"And him andwyrde þæt hēafod: hēr, hēr, hēr.",
+"ᚪᚾᛞ ᚻᛁᛗ ᚪᚾᛞᚹᚣᚱᛞᛖ ᚦᚫᛏ ᚻᛠᚠᚩᛞ ᚻᛖᚱ ᚻᛖᚱ ᚻᛖᚱ",
+"Y la cabeza les contestó: «Aquí, aquí, aquí».",
+[
+[
+"andwyrde",
+"ᚪᚾᛞᚹᚣᚱᛞᛖ",
+"contestó"
+],
+[
+"hēafod",
+"ᚻᛠᚠᚩᛞ",
+"cabeza"
+],
+[
+"hēr",
+"ᚻᛖᚱ",
+"aquí"
+]
+],
+"and jim ándwürde zet jéavod: jeer, jeer, jeer."
+],
+[
+"Þā læġ se grǣga wulf þe bewiste þæt hēafod,",
+"ᚦᚪ ᛚᚫᚷ ᛋᛖ ᚷᚱᚫᚷᚪ ᚹᚢᛚᚠ ᚦᛖ ᛒᛖᚹᛁᛋᛏᛖ ᚦᚫᛏ ᚻᛠᚠᚩᛞ",
+"Allí estaba echado el lobo gris que cuidaba la cabeza,",
+[
+[
+"læġ",
+"ᛚᚫᚷ",
+"estaba echado"
+],
+[
+"grǣga",
+"ᚷᚱᚫᚷᚪ",
+"gris"
+],
+[
+"bewiste",
+"ᛒᛖᚹᛁᛋᛏᛖ",
+"cuidaba"
+]
+],
+"zaa ley se gréega wulf ze bewíste zet jéavod,"
+],
+[
+"and mid his twǣm fōtum hæfde þæt hēafod beclypped,",
+"ᚪᚾᛞ ᛗᛁᛞ ᚻᛁᛋ ᛏᚹᚫᛗ ᚠᚩᛏᚢᛗ ᚻᚫᚠᛞᛖ ᚦᚫᛏ ᚻᛠᚠᚩᛞ ᛒᛖᚳᛚᚣᛈᛈᛖᛞ",
+"y con las dos patas tenía abrazada la cabeza,",
+[
+[
+"twǣm",
+"ᛏᚹᚫᛗ",
+"dos"
+],
+[
+"fōtum",
+"ᚠᚩᛏᚢᛗ",
+"patas"
+],
+[
+"beclypped",
+"ᛒᛖᚳᛚᚣᛈᛈᛖᛞ",
+"abrazada"
+]
+],
+"and mid jis tweem fóotum jéfde zet jéavod beklǘped,"
+],
+[
+"grǣdiġ and hungriġ, and for Gode ne dorste þæs hēafdes onbyrġan, ac hēold hit wiþ dēor.",
+"ᚷᚱᚫᛞᛁᚷ ᚪᚾᛞ ᚻᚢᛝᚱᛁᚷ ᚪᚾᛞ ᚠᚩᚱ ᚷᚩᛞᛖ ᚾᛖ ᛞᚩᚱᛋᛏᛖ ᚦᚫᛋ ᚻᛠᚠᛞᛖᛋ ᚩᚾᛒᚣᚱᚷᚪᚾ ᚪᚳ ᚻᛖᚩᛚᛞ ᚻᛁᛏ ᚹᛁᚦ ᛞᛖᚩᚱ",
+"voraz y hambriento, y por Dios no se atrevía a probarla, sino que la guardaba de los animales.",
+[
+[
+"dorste",
+"ᛞᚩᚱᛋᛏᛖ",
+"se atrevía"
+],
+[
+"onbyrġan",
+"ᚩᚾᛒᚣᚱᚷᚪᚾ",
+"probar"
+],
+[
+"hēold",
+"ᚻᛖᚩᛚᛞ",
+"guardaba"
+],
+[
+"dēor",
+"ᛞᛖᚩᚱ",
+"animales"
+]
+],
+"gréedi and júngri, and for góde ne dórste zes jéafdes onbǘryan, ak jéold jit wiz déor."
+],
+[
+"And þæt hāliġe hēafod hām feredon mid him.",
+"ᚪᚾᛞ ᚦᚫᛏ ᚻᚪᛚᛁᚷᛖ ᚻᛠᚠᚩᛞ ᚻᚪᛗ ᚠᛖᚱᛖᛞᚩᚾ ᛗᛁᛞ ᚻᛁᛗ",
+"Y se llevaron la santa cabeza a casa.",
+[
+[
+"hāliġe",
+"ᚻᚪᛚᛁᚷᛖ",
+"santa"
+],
+[
+"hām",
+"ᚻᚪᛗ",
+"a casa"
+],
+[
+"feredon",
+"ᚠᛖᚱᛖᛞᚩᚾ",
+"llevaron"
+]
+],
+"and zet jáaliye jéavod jaam féredon mid jim."
+],
+[
+"Ac se wulf folgode forþ mid þǣm hēafde, oþ þæt hīe tō tūne cōmon, swelċe hē tam wǣre,",
+"ᚪᚳ ᛋᛖ ᚹᚢᛚᚠ ᚠᚩᛚᚷᚩᛞᛖ ᚠᚩᚱᚦ ᛗᛁᛞ ᚦᚫᛗ ᚻᛠᚠᛞᛖ ᚩᚦ ᚦᚫᛏ ᚻᛁᛖ ᛏᚩ ᛏᚢᚾᛖ ᚳᚩᛗᚩᚾ ᛋᚹᛖᛚᚳᛖ ᚻᛖ ᛏᚪᛗ ᚹᚫᚱᛖ",
+"Pero el lobo siguió adelante con la cabeza hasta que llegaron al pueblo, como si fuera manso,",
+[
+[
+"folgode",
+"ᚠᚩᛚᚷᚩᛞᛖ",
+"siguió"
+],
+[
+"oþ þæt",
+"ᚩᚦ ᚦᚫᛏ",
+"hasta que"
+],
+[
+"tūne",
+"ᛏᚢᚾᛖ",
+"pueblo"
+],
+[
+"swelċe",
+"ᛋᚹᛖᛚᚳᛖ",
+"como si"
+],
+[
+"tam",
+"ᛏᚪᛗ",
+"manso"
+]
+],
+"ak se wulf fólgode forz mid zeem jéafde, oz zet jíe too túune kóomon, swélche jee tam wéere,"
+],
+[
+"and ġewende eft siþþan tō wuda onġēan.",
+"ᚪᚾᛞ ᚷᛖᚹᛖᚾᛞᛖ ᛖᚠᛏ ᛋᛁᚦᚦᚪᚾ ᛏᚩ ᚹᚢᛞᚪ ᚩᚾᚷᛠᚾ",
+"y después se volvió otra vez al bosque.",
+[
+[
+"ġewende",
+"ᚷᛖᚹᛖᚾᛞᛖ",
+"se fue"
+],
+[
+"eft",
+"ᛖᚠᛏ",
+"de nuevo"
+],
+[
+"wuda",
+"ᚹᚢᛞᚪ",
+"bosque"
+]
+],
+"and yewénde eft sízan too wúda onyéan."
+]
+],
+"q": [
+[
+"¿Qué contesta la cabeza?",
+"Aquí, aquí, aquí",
+"¿Quién eres?",
+"Nada"
+],
+[
+"¿Por qué no se la come el lobo?",
+"Por respeto a Dios",
+"Porque no tiene hambre",
+"Porque es pequeño"
+],
+[
+"¿Qué hace el lobo al final?",
+"Acompaña a la gente y vuelve al bosque",
+"Se queda en el pueblo",
+"Muerde a un danés"
 ]
 ]
 }

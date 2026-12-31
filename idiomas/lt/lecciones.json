@@ -1,0 +1,828 @@
+{"niveles":[
+["A0","El roble sagrado","Saludar, la familia, la casa, la comida, los números, los animales, el bosque y los colores.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16]],
+["A1","El rayo de Perkūnas","El frío, las preguntas, el cuerpo, los verbos, los días y los dioses antiguos.",[17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32]],
+["A2","La Revolución Cantada","La ciudad, los viajes, los sentimientos, los libros, la paz y despedirse.",[33,34,35,36,37,38,39,40,41,42,43]]],
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["labas","lábas","hola","",""],
+["ačiū","áchuu","gracias","",""],
+["taip","taíp","sí/así","",""],
+["ne","ne","no","",""],
+["prašau","prashaú","por favor/de nada","",""],
+["sudie","sudié","adiós","",""]],
+"f":[
+["puiku","puikú","estupendo","",""],
+["iš","ish","de","",""],
+["anksto","ánkstoo","antemano (con iš)/antemano","",""]],
+"p":[
+["Puiku, ačiū!","puikú, áchuu!","¡Estupendo, gracias!",[]],
+["Iš anksto ačiū.","ish ánkstoo áchuu.","Gracias de antemano.",[]]],
+"g":["La abuela del latín","El lituano es la lengua viva que más se parece al indoeuropeo de hace cinco mil años. Un lingüista francés decía que quien quiera saber cómo hablaban aquellos antepasados debe ir a escuchar a un campesino lituano. sudie viene de su Dievu, «con Dios».",[0,1]]},
+
+{"n":"Yo y tú",
+"w":[
+["aš","ash","yo","",""],
+["tu","tu","tú","",""],
+["jis","yis","él","",""],
+["ji","yi","ella","",""],
+["mes","mes","nosotros","",""],
+["jūs","yuus","vosotros/usted","",""]],
+"f":[
+["esu","esú","soy/estoy","",""],
+["Perkūnas","perkúunas","Perkūnas","",""],
+["ar","ar","¿? (al empezar)/o","",""],
+["žinai","zhinaí","sabes","",""],
+["kas","kas","quién/qué","",""]],
+"p":[
+["Aš esu Perkūnas.","ash esú perkúunas.","Yo soy Perkūnas.",[]],
+["Ar žinai, kas aš?","ar zhinaí, kas ash?","¿Sabes quién soy yo?",[]]],
+"g":["El dios del trueno","Lo dice en una leyenda un hombre enorme que se le aparece a un cazador en el bosque. Perkūnas es el dios del trueno, el más querido de los bálticos. ar al principio convierte la frase en una pregunta.",[0,1]]},
+
+{"n":"La gente",
+"w":[
+["žmogus","zhmoogús","persona","",""],
+["vyras","víiras","hombre/marido","",""],
+["moteris","móoteris","mujer","",""],
+["vaikas","vaíkas","niño","",""],
+["draugas","draúgas","amigo","",""],
+["mergaitė","mergáitee","niña","",""]],
+"f":[
+["tavo","távoo","tu/tuyo","",""],
+["yra","iirá","es/está/hay","",""],
+["mano","mánoo","mi","",""],
+["šitas","shítas","este","",""],
+["kinas","kínas","chino","",""]],
+"p":[
+["Tavo draugas yra mano draugas.","távoo draúgas iirá mánoo draúgas.","Tu amigo es mi amigo.",[]],
+["Šitas žmogus yra kinas.","shítas zhmoogús iirá kínas.","Esta persona es china.",[]]],
+"g":["Hombre de la tierra","žmogus, persona, viene de žemė, la tierra, igual que en latín homo viene de humus. La š suena sh y la ž, como la j francesa o como la «y» de Buenos Aires.",[0,1]]},
+
+{"n":"La familia",
+"w":[
+["tėvas","téevas","padre","",""],
+["motina","móotina","madre","",""],
+["brolis","bróolis","hermano","",""],
+["sesuo","sesuó","hermana","",""],
+["sūnus","suunús","hijo","",""],
+["dukra","dukrá","hija","",""]],
+"f":[
+["myliu","míiliu","quiero (con amor)/quiero","",""],
+["mamą","mámaa","mamá (acusativo)/mamá","",""],
+["turi","turí","tienes","",""],
+["brolį","bróolii","hermano (acusativo)/hermano","",""]],
+"p":[
+["Aš myliu mamą.","ash míiliu mámaa.","Yo quiero a mamá.",[]],
+["Ar tu turi brolį?","ar tu turí bróolii?","¿Tienes tú un hermano?",[]]],
+"g":["Siete finales","brolis es el hermano que hace algo, y brolį, el que lo recibe. Los nombres lituanos tienen siete casos, y la colita de ą, ę, į y ų dice que ahí había una n: hoy solo alarga la vocal. sūnus es casi igual que en sánscrito, sūnus.",[0,1]]},
+
+{"n":"La lengua",
+"w":[
+["vardas","várdas","nombre","",""],
+["kalba","kalbá","lengua/idioma","",""],
+["lietuvis","lietúvis","lituano","",""],
+["lietuviškai","lietúvishkai","en lituano","",""],
+["žodis","zhóodis","palabra","",""],
+["šalis","shalís","país","",""]],
+"f":[
+["žinau","zhinaú","sé/conozco","",""],
+["vardą","várdaa","nombre (acusativo)/nombre","",""],
+["kalbu","kalbú","hablo","",""],
+["angliškai","ánglishkai","en inglés","",""],
+["kokioje","kookiooyé","en qué","",""],
+["šalyje","shaliiyé","país (con «en»)/país","",""],
+["gyveni","guiivení","vives","",""]],
+"p":[
+["Aš žinau tavo vardą.","ash zhinaú távoo várdaa.","Yo sé tu nombre.",[]],
+["Aš kalbu angliškai.","ash kalbú ánglishkai.","Yo hablo en inglés.",[]],
+["Kokioje šalyje tu gyveni?","kookiooyé shaliiyé tu guiivení?","¿En qué país vives tú?",[]]],
+"g":["«En» va pegado","No hay palabra para «en»: šalis es país, y šalyje, «en el país». Entre 1864 y 1904 el zar prohibió imprimir en lituano con letras latinas. Los libros se pasaban de contrabando desde Prusia, a la espalda y de noche.",[0,1,2]]},
+
+{"n":"La casa",
+"w":[
+["namas","námas","casa","",""],
+["durys","dúriis","puerta","",""],
+["langas","lángas","ventana","",""],
+["stalas","stálas","mesa","",""],
+["kėdė","keedée","silla","",""],
+["lova","lóova","cama","",""]],
+"f":[
+["mūsų","múusuu","nuestro/nuestra","",""],
+["namai","namaí","hogar","",""],
+["jūsų","yúusuu","vuestro/vuestra","",""],
+["raktas","ráktas","llave","",""],
+["ant","ant","encima de","",""],
+["stalo","stáloo","mesa (genitivo)/mesa","",""]],
+"p":[
+["Mūsų namai yra jūsų namai.","múusuu namaí iirá yúusuu namaí.","Nuestro hogar es vuestro hogar.",[]],
+["Raktas ant stalo.","ráktas ant stáloo.","La llave está encima de la mesa.",[]]],
+"g":["Caballos en el tejado","Las casas de madera llevan en lo alto dos cabezas de caballo cruzadas, para proteger a la familia. El verbo «estar» se puede callar: «la llave, encima de la mesa». No hay artículos: ni «un» ni «el».",[0,1]]},
+
+{"n":"El desayuno",
+"w":[
+["duona","dúona","pan","",""],
+["vanduo","vanduó","agua","",""],
+["pienas","píenas","leche","",""],
+["sūris","súuris","queso","",""],
+["kiaušinis","kiaushínis","huevo","",""],
+["arbata","arbatá","té","",""]],
+"f":[
+["perkame","pérkame","compramos","",""],
+["duoną","dúonaa","pan (acusativo)/pan","",""],
+["saldi","saldí","dulce","",""]],
+"p":[
+["Mes perkame duoną.","mes pérkame dúonaa.","Nosotros compramos pan.",[]],
+["Arbata saldi.","arbatá saldí.","El té está dulce.",[]]],
+"g":["Pan negro","El pan de centeno era sagrado: si se caía, se recogía y se besaba. No se ponía boca abajo ni se dejaba el cuchillo clavado en él. La ė es una e larga y cerrada, y solo existe en lituano.",[0,1]]},
+
+{"n":"La comida",
+"w":[
+["obuolys","oobuolíis","manzana","",""],
+["mėsa","meesá","carne","",""],
+["žuvis","zhuvís","pez/pescado","",""],
+["druska","druská","sal","",""],
+["alus","alús","cerveza","",""],
+["medus","medús","miel","",""]],
+"f":[
+["nori","nóori","quieres","",""],
+["obuolio","óobuolioo","manzana (genitivo)/manzana","",""],
+["valgau","válgau","como","",""],
+["obuolį","óobuolii","manzana (acusativo)","",""]],
+"p":[
+["Ar tu nori obuolio?","ar tu nóori óobuolioo?","¿Quieres tú una manzana?",[]],
+["Aš valgau obuolį.","ash válgau óobuolii.","Yo como una manzana.",[]],
+["Aš esu žuvis.","ash esú zhuvís.","Yo soy un pez.",[]]],
+"g":["Amigos de abejas","Las abejas eran casi de la familia. De ellas se dice que «mueren» como las personas, y no como los animales. bičiulis, buen amigo, viene de bitė, abeja: era aquel con quien compartías las colmenas.",[0,1,2]]},
+
+{"n":"Grande y pequeño",
+"w":[
+["didelis","dídelis","grande","",""],
+["mažas","mázhas","pequeño","",""],
+["naujas","naúyas","nuevo","",""],
+["senas","sénas","viejo","",""],
+["gražus","grazhús","bonito","",""],
+["geras","guéras","bueno","",""]],
+"f":[
+["gana","ganá","bastante","",""],
+["gražų","grázhuu","bonito (acusativo)","",""],
+["arklį","árklii","caballo (acusativo)/caballo","",""]],
+"p":[
+["Tu gana mažas.","tu ganá mázhas.","Tú eres bastante pequeño.",[]],
+["Tu turi gražų arklį.","tu turí grázhuu árklii.","Tú tienes un caballo bonito.",[]]],
+"g":["Todo termina en s","Casi todas las palabras masculinas acaban en -s: naujas, vyras, langas. Hasta los nombres extranjeros la llevan: Shakespeare es Šekspyras y García Lorca, Garsija Lorka. En femenino acaban en -a o -ė.",[0,1]]},
+
+{"n":"Del uno al seis",
+"w":[
+["vienas","víenas","uno/solo","",""],
+["du","du","dos","",""],
+["trys","triis","tres","",""],
+["keturi","keturí","cuatro","",""],
+["penki","penkí","cinco","",""],
+["šeši","sheshí","seis","",""]],
+"f":[
+["brolius","bróolius","hermanos","",""],
+["turime","túrime","tenemos","",""],
+["vieną","víenaa","un/una","",""],
+["katę","kátee","gato (acusativo)/gato","",""],
+["ir","ir","y/también","",""],
+["šunį","shúnii","perro (acusativo)/perro","",""]],
+"p":[
+["Tu turi du brolius.","tu turí du bróolius.","Tú tienes dos hermanos.",[]],
+["Mes turime vieną katę ir vieną šunį.","mes túrime víenaa kátee ir víenaa shúnii.","Nosotros tenemos un gato y un perro.",[]]],
+"g":["Primos lejanos","du, trys, penki y šeši se parecen a dos, tres, y al penta y hexa del griego, porque todos salen de la misma lengua. Vilna y Benarés están a seis mil kilómetros, y tres se dice trys en una y trayas en la otra.",[0,1]]},
+
+{"n":"Del siete al cien",
+"w":[
+["septyni","septiiní","siete","",""],
+["aštuoni","ashtuoní","ocho","",""],
+["devyni","deviiní","nueve","",""],
+["dešimt","déshimt","diez","",""],
+["dvidešimt","dvídeshimt","veinte","",""],
+["šimtas","shímtas","cien","",""]],
+"f":[
+["jau","yaú","ya","",""],
+["beveik","beveík","casi","",""]],
+"p":[
+["Jau beveik dešimt.","yaú beveík déshimt.","Ya son casi las diez.",[]]],
+"g":["El número de los cuentos","devyni, nueve, es el número mágico: el dragón tiene nueve cabezas, los hermanos son nueve y las encinas, nueve veces centenarias. En Vilna, los dioses pedían leña de encina para un fuego que no se apagaba nunca.",[0]]},
+
+{"n":"Animales de la granja",
+"w":[
+["šuo","shuó","perro","",""],
+["katė","katée","gato/gata","",""],
+["arklys","arklíis","caballo","",""],
+["karvė","kárvee","vaca","",""],
+["avis","avís","oveja","",""],
+["ožka","oozhká","cabra","",""]],
+"f":[
+["miega","miéga","duerme","",""],
+["karvės","kárvees","vacas","",""],
+["mums","mums","a nosotros","",""],
+["duoda","dúoda","dan","",""],
+["pieną","píenaa","leche (acusativo)/leche","",""]],
+"p":[
+["Arklys miega.","arklíis miéga.","El caballo duerme.",[]],
+["Karvės mums duoda pieną.","kárvees mums dúoda píenaa.","Las vacas nos dan leche.",[]]],
+"g":["Los que oyen a los muertos","En la nochebuena, dicen, los animales hablan a medianoche, pero quien los escucha se arrepiente. avis es la misma palabra que «oveja» y que la primera palabra de «La oveja y los caballos», el cuento del curso de protoindoeuropeo.",[0,1]]},
+
+{"n":"El bosque se mueve",
+"w":[
+["vilkas","vílkas","lobo","",""],
+["meška","meshká","osa/oso","",""],
+["lapė","lápee","zorro/zorra","",""],
+["paukštis","paúkshtis","pájaro","",""],
+["gandras","gándras","cigüeña","",""],
+["žaltys","zhaltíis","culebra","",""]],
+"f":[
+["meškos","méshkoos","osos","",""],
+["gali","gáli","pueden/puede","",""],
+["į","ii","a (hacia)/a","",""],
+["medį","médii","árbol (acusativo)/árbol","",""],
+["įkopti","iikóopti","trepar","",""],
+["tai","taí","eso/esto/entonces","",""],
+["drakonas","drakóonas","dragón","",""]],
+"p":[
+["Meškos gali į medį įkopti.","méshkoos gáli ii médii iikóopti.","Los osos pueden trepar a un árbol.",[]],
+["Tai paukštis ar drakonas?","taí paúkshtis ar drakóonas?","¿Eso es un pájaro o un dragón?",[]]],
+"g":["La culebra de la casa","La culebra de collar, žaltys, era sagrada. Vivía junto a la estufa, le daban leche y matarla traía desgracia: «si ve una culebra muerta, el sol llora». La cigüeña es el ave nacional, y se le ponen ruedas para el nido.",[0,1]]},
+
+{"n":"El cielo",
+"w":[
+["saulė","sáulee","sol","",""],
+["mėnulis","meenúlis","luna","",""],
+["žvaigždė","zhvaigzhdée","estrella","",""],
+["dangus","dangús","cielo","",""],
+["vėjas","véeyas","viento","",""],
+["lietus","lietús","lluvia","",""]],
+"f":[
+["šiandien","shándien","hoy","",""],
+["giedras","guíedras","despejado","",""],
+["kyla","kíila","se levanta","",""]],
+"p":[
+["Šiandien giedras dangus.","shándien guíedras dangús.","Hoy el cielo está despejado.",[]],
+["Vėjas kyla.","véeyas kíila.","Se levanta viento.",[]]],
+"g":["La madre Saulė","El sol es una mujer, Saulė, que cruza el cielo en un carro de caballos y de noche vuelve en barca. La luna es un hombre, Mėnuo, y es su marido. El fin no es bueno: lo verás más adelante.",[0,1]]},
+
+{"n":"Los árboles",
+"w":[
+["miškas","míshkas","bosque","",""],
+["medis","médis","árbol","",""],
+["ąžuolas","áazhuolas","roble","",""],
+["upė","úpee","río","",""],
+["ežeras","ézheras","lago","",""],
+["kalnas","kálnas","montaña","",""]],
+"f":[
+["po","poo","debajo de","",""],
+["medžiu","medyú","árbol (instrumental)","",""],
+["takas","tákas","sendero","",""],
+["vingiuoja","vinguiúoya","serpentea","",""],
+["per","per","por/durante","",""],
+["mišką","míshkaa","bosque (acusativo)/bosque","",""]],
+"p":[
+["Aš esu po medžiu.","ash esú poo medyú.","Yo estoy debajo de un árbol.",[]],
+["Takas vingiuoja per mišką.","tákas vinguiúoya per míshkaa.","Un sendero serpentea por el bosque.",[]]],
+"g":["Bosques sagrados","Los bálticos no levantaban templos: rezaban en bosques sagrados donde nadie cortaba una rama. El roble era de Perkūnas, y el tilo, de Laima. El roble de Stelmužė tiene unos mil quinientos años y sigue vivo.",[0,1]]},
+
+{"n":"El mar de ámbar",
+"w":[
+["jūra","yúura","mar","",""],
+["gintaras","guíntaras","ámbar","",""],
+["smėlis","sméelis","arena","",""],
+["akmuo","akmuó","piedra","",""],
+["žemė","zhémee","tierra","",""],
+["ugnis","ugnís","fuego","",""]],
+"f":[
+["jūrą","yúuraa","mar (acusativo)","",""],
+["nemėtyk","neméetiik","no tires","",""],
+["akmenų","akmenúu","piedras (genitivo)/piedras","",""]],
+"p":[
+["Aš myliu jūrą.","ash míiliu yúuraa.","Yo quiero el mar.",[]],
+["Nemėtyk akmenų.","neméetiik akmenúu.","No tires piedras.",[]]],
+"g":["El palacio de Jūratė","El ámbar es resina de hace cuarenta millones de años. La leyenda dice que es el palacio de la diosa del mar, Jūratė. Se enamoró de un pescador, Perkūnas lo hizo trizas de un rayo, y las olas todavía traen los pedazos.",[0,1]]},
+
+{"n":"Los colores",
+"w":[
+["baltas","báltas","blanco","",""],
+["juodas","yúodas","negro","",""],
+["raudonas","raudóonas","rojo","",""],
+["žalias","zhálias","verde","",""],
+["geltonas","gueltóonas","amarillo","",""],
+["mėlynas","méeliinas","azul","",""]],
+"f":[
+["mėlyna","méeliina","azul (femenino)","",""],
+["rožės","róozhees","rosas","",""],
+["raudonos","raudóonoos","rojas","",""],
+["stalu","stalú","mesa (instrumental)","",""],
+["buvo","búvoo","había/era","",""],
+["katinas","kátinas","gato macho/gato","",""]],
+"p":[
+["Jūra mėlyna.","yúura méeliina.","El mar es azul.",[]],
+["Rožės raudonos.","róozhees raudóonoos.","Las rosas son rojas.",[]],
+["Po stalu buvo juodas katinas.","poo stalú búvoo yúodas kátinas.","Debajo de la mesa había un gato negro.",[]]],
+"g":["La bandera","Amarillo por el trigo y el sol, verde por los bosques y rojo por la sangre de los que la defendieron. baltas, blanco, se parece a Báltico, y puede que el mar se llame así por eso.",[0,1,2]]},
+
+{"n":"Frío y calor",
+"w":[
+["šaltas","sháltas","frío","",""],
+["šiltas","shíltas","templado","",""],
+["sniegas","sniégas","nieve","",""],
+["ledas","lédas","hielo","",""],
+["žiema","zhiemá","invierno","",""],
+["vasara","vásara","verano","",""]],
+"f":[
+["šiaurėje","sháureeye","en el norte","",""],
+["šalta","shaltá","fría","",""],
+["man","man","a mí","",""],
+["nepatinka","nepatínka","no gusta","",""]],
+"p":[
+["Šiaurėje žiema yra šalta.","sháureeye zhiemá iirá shaltá.","En el norte el invierno es frío.",[]],
+["Man nepatinka vasara.","man nepatínka vásara.","A mí no me gusta el verano.",[]]],
+"g":["Echar al invierno","En Užgavėnės, a finales de invierno, la gente se disfraza de diablos y brujas y quema a Morė, una muñeca enorme. Luego pelean Lašininis, el gordo, y Kanapinis, el flaco, y siempre gana el flaco. Se comen tortitas, redondas como el sol.",[0,1]]},
+
+{"n":"Preguntas",
+"w":[
+["kur","kur","dónde","",""],
+["kada","kadá","cuándo","",""],
+["kodėl","koodéel","por qué","",""],
+["kiek","kíek","cuánto","",""],
+["kaip","kaíp","cómo","",""],
+["koks","kooks","cuál (qué clase)/qué clase de","",""]],
+"f":[
+["grįši","gríishi","volverás","",""],
+["miegojai","miegóoyai","dormiste","",""],
+["liūdnas","liúudnas","triste","",""]],
+"p":[
+["Kada tu grįši?","kadá tu gríishi?","¿Cuándo volverás tú?",[]],
+["Kaip miegojai?","kaíp miegóoyai?","¿Cómo dormiste?",[]],
+["Kodėl tu liūdnas?","koodéel tu liúudnas?","¿Por qué estás tú triste?",[]]],
+"g":["La k que pregunta","Casi todas las preguntas empiezan por k, donde el latín ponía qu-: quando, quot, qualis. La fuerza de la palabra puede caer en cualquier sílaba, y cambia según el caso: es lo más difícil del lituano.",[0,1,2]]},
+
+{"n":"El cuerpo",
+"w":[
+["galva","galvá","cabeza","",""],
+["akis","akís","ojo/ojos","",""],
+["ausis","ausís","oreja","",""],
+["nosis","nóosis","nariz","",""],
+["burna","burná","boca","",""],
+["ranka","ranká","mano/brazo","",""]],
+"f":[
+["žmogaus","zhmoogaús","de la persona","",""],
+["kūno","kúunoo","del cuerpo","",""],
+["dalis","dalís","parte","",""],
+["ką","kaa","qué (acusativo)/qué","",""],
+["savo","sávoo","propio/tu","",""],
+["rankoje","ránkooye","en la mano","",""],
+["užmerk","uzhmérk","cierra","",""]],
+"p":[
+["Galva yra žmogaus kūno dalis.","galvá iirá zhmoogaús kúunoo dalís.","La cabeza es una parte del cuerpo de la persona.",[]],
+["Ką tu turi savo rankoje?","kaa tu turí sávoo ránkooye?","¿Qué tienes tú en tu mano?",[]],
+["Užmerk akis.","uzhmérk akís.","Cierra los ojos.",[]]],
+"g":["Parientes por todas partes","akis es ojo y se parece a «ocular»; nosis, a nariz; ausis, a oreja, que en latín era auris. savo quiere decir «propio», y sirve para mi, tu y su cuando la cosa es del que hace la acción.",[0,1,2]]},
+
+{"n":"Por dentro",
+"w":[
+["širdis","shirdís","corazón","",""],
+["koja","kóoya","pierna/pie","",""],
+["kraujas","kraúyas","sangre","",""],
+["dantis","dantís","diente","",""],
+["plaukai","plaukaí","pelo","",""],
+["pirštas","pírshtas","dedo","",""]],
+"f":[
+["žiūrėk","zhuuréek","mira","",""],
+["pirštus","pirshtús","dedos","",""],
+["jos","yoos","su (de ella)/su","",""],
+["nebeplaka","nebepláka","ya no late","",""]],
+"p":[
+["Žiūrėk į mano pirštus.","zhuuréek ii mánoo pirshtús.","Mira mis dedos.",[]],
+["Jos širdis nebeplaka.","yoos shirdís nebepláka.","Su corazón ya no late.",[]]],
+"g":["Ya no, en tres letras","plaka es «late»; neplaka, «no late», y nebeplaka, «ya no late». Esas letras pegadas delante dicen mucho en poco sitio. širdis, corazón, es prima de cardio y del inglés heart.",[0,1]]},
+
+{"n":"Comer y dormir",
+"w":[
+["valgyti","válguiiti","comer","",""],
+["gerti","guérti","beber","",""],
+["miegoti","miegóoti","dormir","",""],
+["eiti","eíti","ir (a pie)/ir","",""],
+["ateiti","ateíti","venir","",""],
+["sėdėti","seedéeti","estar sentado","",""]],
+"f":[
+["kelintą","kelíntaa","a qué","",""],
+["valandą","válandaa","hora (acusativo)/hora","",""],
+["eini","einí","vas","",""],
+["nevalgyk","neválguiik","no comas","",""],
+["stovėdamas","stoovéedamas","estando de pie","",""]],
+"p":[
+["Kelintą valandą tu eini miegoti?","kelíntaa válandaa tu einí miegóoti?","¿A qué hora vas tú a dormir?",[]],
+["Nevalgyk stovėdamas!","neválguiik stoovéedamas!","¡No comas estando de pie!",[]]],
+"g":["Acaban en -ti","Todos los verbos acaban en -ti: valgyti, gerti, eiti. En ruso y en letón perdieron la i. Hay además un verbo solo para el pasado repetido: eidavo, «solía ir».",[0,1]]},
+
+{"n":"Ver y saber",
+"w":[
+["matyti","matíiti","ver","",""],
+["girdėti","guirdéeti","oír","",""],
+["kalbėti","kalbéeti","hablar","",""],
+["sakyti","sakíiti","decir","",""],
+["žinoti","zhinóoti","saber","",""],
+["klausti","kláusti","preguntar","",""]],
+"f":[
+["matau","mataú","veo","",""],
+["kažkokį","kazhkóokii","algún/una (cualquiera)","",""],
+["namą","námaa","casa (acusativo)/casa","",""],
+["pasakyti","pasakíiti","decir (una vez)/decir","",""],
+["visko","vískoo","de todo/todo","",""],
+["klausk","kláusk","pregunta","",""]],
+"p":[
+["Aš matau kažkokį namą.","ash mataú kazhkóokii námaa.","Yo veo una casa.",[]],
+["Kaip tai pasakyti?","kaíp taí pasakíiti?","¿Cómo decir eso?",[]],
+["Visko klausk.","vískoo kláusk.","Pregunta de todo.",[]]],
+"g":["Decir y haber dicho","sakyti es decir; pasakyti, decirlo del todo y acabar. Con un prefijo, el verbo pasa de «estar haciendo» a «hacer entero». Los rusos y los polacos lo hacen igual.",[0,1,2]]},
+
+{"n":"Leer y cantar",
+"w":[
+["skaityti","skaitíiti","leer","",""],
+["rašyti","rashíiti","escribir","",""],
+["mokytis","móokiitis","aprender","",""],
+["dainuoti","dainúoti","cantar","",""],
+["šokti","shóokti","bailar/saltar","",""],
+["žaisti","zhaísti","jugar","",""]],
+"f":[
+["daug","daúg","mucho/mucha","",""],
+["skaitau","skaitaú","leo","",""],
+["mokausi","móokausi","aprendo","",""],
+["mėgstu","méegstu","me gusta","",""],
+["laiškus","láishkus","cartas","",""]],
+"p":[
+["Aš daug skaitau.","ash daúg skaitaú.","Yo leo mucho.",[]],
+["Aš mokausi dainuoti.","ash móokausi dainúoti.","Yo aprendo a cantar.",[]],
+["Aš mėgstu rašyti laiškus.","ash méegstu rashíiti láishkus.","A mí me gusta escribir cartas.",[]]],
+"g":["Una revolución cantada","Se han recogido más de medio millón de canciones populares, las dainos. En 1988 y 1989 cientos de miles de lituanos se juntaban a cantar las prohibidas, y la independencia que llegó en 1990 se llama la Revolución Cantada.",[0,1,2]]},
+
+{"n":"Dar y ayudar",
+"w":[
+["daryti","daríiti","hacer","",""],
+["duoti","dúoti","dar","",""],
+["imti","ímti","coger","",""],
+["rasti","rásti","encontrar","",""],
+["padėti","padéeti","ayudar/poner","",""],
+["dirbti","dírbti","trabajar","",""]],
+"f":[
+["kuo","kuó","con qué/en qué","",""],
+["galiu","galiú","puedo","",""],
+["tau","táu","a ti/te","",""],
+["kiekvieną","kiekvíenaa","cada","",""],
+["dieną","diénaa","día (acusativo)/día","",""],
+["dirbu","dírbu","trabajo","",""],
+["pavargau","pavargaú","me cansé","",""]],
+"p":[
+["Kuo aš galiu tau padėti?","kuó ash galiú táu padéeti?","¿En qué te puedo ayudar yo?",[]],
+["Aš kiekvieną dieną dirbu.","ash kiekvíenaa diénaa dírbu.","Yo trabajo cada día.",[]],
+["Aš pavargau dirbti.","ash pavargaú dírbti.","Yo me cansé de trabajar.",[]]],
+"g":["La talka","Cuando había un trabajo grande, como segar o levantar una casa, venían todos los vecinos. Eso es una talka: no se cobraba, se comía, se bebía cerveza y se cantaba. Hoy se llama así a la limpieza de bosques de cada abril.",[0,1,2]]},
+
+{"n":"El día y la noche",
+"w":[
+["diena","diená","día","",""],
+["naktis","naktís","noche","",""],
+["rytas","ríitas","mañana (del día)/mañana","",""],
+["vakaras","vákaras","tarde (el anochecer)/tarde","",""],
+["rytoj","riitóoy","mañana (el día siguiente)","",""],
+["vakar","vákar","ayer","",""]],
+"f":[
+["už","uzh","más que/detrás de","",""],
+["vakarą","vákaraa","tarde (acusativo)","",""],
+["protingesnis","prootinguésnis","más sabio","",""],
+["praėjo","praéeyoo","pasó","",""]],
+"p":[
+["Rytas už vakarą protingesnis.","ríitas uzh vákaraa prootinguésnis.","La mañana es más sabia que la tarde.",[]],
+["Kaip praėjo diena?","kaíp praéeyoo diená?","¿Cómo pasó el día?",[]]],
+"g":["Consúltalo con la almohada","Es el consejo de los cuentos: cuando el héroe tiene un problema imposible, una vieja le dice que se acueste, que la mañana es más sabia que la tarde. Y por la mañana el problema se ha resuelto solo.",[0,1]]},
+
+{"n":"La semana",
+"w":[
+["pirmadienis","pirmádienis","lunes","",""],
+["antradienis","antrádienis","martes","",""],
+["trečiadienis","trechádienis","miércoles","",""],
+["ketvirtadienis","ketvirtádienis","jueves","",""],
+["penktadienis","penktádienis","viernes","",""],
+["šeštadienis","sheshtádienis","sábado","",""]],
+"f":[
+["sekmadieniais","sekmádieniais","los domingos","",""],
+["dažnai","dazhnaí","a menudo","",""],
+["eidavo","eídavoo","solía ir","",""],
+["žvejoti","zhveyóoti","pescar","",""]],
+"p":[
+["Sekmadieniais jis dažnai eidavo žvejoti.","sekmádieniais yis dazhnaí eídavoo zhveyóoti.","Los domingos él solía ir a menudo a pescar.",[]]],
+"g":["Primer día, segundo día","Los días van numerados: pirmadienis es «día primero», antradienis, «día segundo». El domingo, sekmadienis, es el séptimo. El jueves era el día de Perkūnas, y esa tarde no se hilaba.",[0]]},
+
+{"n":"Las estaciones",
+"w":[
+["pavasaris","pavásaris","primavera","",""],
+["ruduo","ruduó","otoño","",""],
+["mėnuo","méenuo","mes/Luna (el dios)","",""],
+["metai","métai","año","",""],
+["savaitė","saváitee","semana","",""],
+["laikas","laíkas","tiempo","",""]],
+"f":[
+["obelys","óobeliis","manzanos","",""],
+["žydi","zhíidi","florecen","",""],
+["pavasarį","pavásarii","en primavera","",""],
+["rudenį","rúdenii","en otoño","",""],
+["lapai","lapaí","hojas","",""],
+["pagelsta","paguélsta","amarillean","",""],
+["jiems","yíems","para ellos","",""],
+["pinigai","pinigaí","dinero","",""]],
+"p":[
+["Obelys žydi pavasarį.","óobeliis zhíidi pavásarii.","Los manzanos florecen en primavera.",[]],
+["Rudenį lapai pagelsta.","rúdenii lapaí paguélsta.","En otoño las hojas amarillean.",[]],
+["Jiems laikas yra pinigai.","yíems laíkas iirá pinigaí.","Para ellos el tiempo es dinero.",[]]],
+"g":["Meses con hojas y palomas","Los meses no llevan nombres romanos: birželis, junio, es el del abedul; balandis, abril, el de la paloma; lapkritis, noviembre, el de «caen las hojas»; y sausis, enero, el seco.",[0,1,2]]},
+
+{"n":"La boda del Sol y la Luna",
+"w":[
+["daina","dainá","canción","",""],
+["dievas","diévas","dios","",""],
+["deivė","deívee","diosa","",""],
+["aušrinė","aushrínee","lucero del alba","",""],
+["vestuvės","vestúvees","boda","",""],
+["kardas","kárdas","espada","",""]],
+"f":[
+["saulužę","saulúzhee","solecito (a Saulė)","",""],
+["vedė","védee","se casó con","",""],
+["pirmą","pírmaa","primera/primer","",""],
+["pavasarėlį","pavasaréelii","primaverita","",""],
+["Perkūns","perkúuns","Perkūnas (en verso)","",""],
+["didžiai","didyaí","grandemente","",""],
+["supykęs","supíikees","enfadado","",""],
+["jį","yii","a él/lo","",""],
+["kardu","kardú","con la espada","",""],
+["perdalijo","perdalíyoo","partió","",""]],
+"p":[
+["Mėnuo saulužę vedė pirmą pavasarėlį.","méenuo saulúzhee védee pírmaa pavasaréelii.","El dios Luna se casó con el solecito la primera primavera.",[]],
+["Perkūns, didžiai supykęs, jį kardu perdalijo.","perkúuns, didyaí supíikees, yii kardú perdalíyoo.","Perkūnas, grandemente enfadado, lo partió con la espada.",[]]],
+"g":["Por qué mengua la luna","Mėnuo se casó con Saulė, pero se enamoró de Aušrinė, el lucero del alba. Perkūnas lo partió en dos de un espadazo, y por eso la luna mengua cada mes. La canción entera está en los textos.",[0,1]]},
+
+{"n":"Perkūnas",
+"w":[
+["griaustinis","griaustínis","trueno","",""],
+["žaibas","zhaíbas","rayo","",""],
+["audra","áudra","tormenta","",""],
+["velnias","vélnias","diablo","",""],
+["kirvis","kírvis","hacha","",""],
+["debesis","debesís","nube","",""]],
+"f":[
+["mušė","múshee","golpeó","",""],
+["velnią","vélniaa","diablo (acusativo)/diablo","",""],
+["visą","vísaa","toda/todo","",""],
+["naktį","náktii","noche (acusativo)/noche","",""],
+["bet","bet","pero","",""],
+["nepataikė","nepatáikee","no acertó","",""]],
+"p":[
+["Taip Perkūnas mušė velnią per visą naktį, bet nepataikė.","taíp perkúunas múshee vélniaa per vísaa náktii, bet nepatáikee.","Así Perkūnas golpeó al diablo durante toda la noche, pero no acertó.",[]]],
+"g":["El diablo se burla","Es de una leyenda contada por campesinos: el diablo salta de un pajar a un árbol y de ahí a una piedra, sacándole la lengua a Perkūnas, que le tira rayos sin parar. El velnias lituano es más un pillo que el demonio.",[0]]},
+
+{"n":"Laima",
+"w":[
+["laimė","láimee","suerte/felicidad","",""],
+["likimas","likímas","destino","",""],
+["gyvenimas","guiivénimas","vida","",""],
+["mirtis","mirtís","muerte","",""],
+["siela","síela","alma","",""],
+["sapnas","sápnas","sueño","",""]],
+"f":[
+["lėmė","léemee","decidió","",""],
+["kiekvienam","kiekvíenam","a cada uno","",""],
+["duota","duotá","dada","",""]],
+"p":[
+["Taip laimė lėmė!","taíp láimee léemee!","¡Así lo decidió la suerte!",[]],
+["Kiekvienam yra laimė duota.","kiekvíenam iirá láimee duotá.","A cada uno le está dada una suerte.",[]]],
+"g":["La que habla en la ventana","Laima es la diosa que decide la suerte de cada niño al nacer. La gente contaba que se la oía bajo la ventana, diciendo cómo iba a ser su vida. Lo que ella dice no lo puede cambiar ni Perkūnas.",[0,1]]},
+
+{"n":"El fuego sagrado",
+"w":[
+["aukuras","aúkuras","altar","",""],
+["šventė","shvéntee","fiesta","",""],
+["rasa","rasá","rocío","",""],
+["vainikas","vainíkas","corona de flores","",""],
+["žolė","zhoolée","hierba","",""],
+["žvakė","zhvákee","vela","",""]],
+"f":[
+["pasėjai","paséeyai","sembraste","",""],
+["tą","taa","aquello/eso","",""],
+["pjausi","pyáusi","segarás","",""]],
+"p":[
+["Ką pasėjai, tą ir pjausi.","kaa paséeyai, taa ir pyáusi.","Lo que sembraste, eso también segarás.",[]]],
+"g":["La noche de Rasos","En la noche más corta se encienden hogueras, se echan coronas de flores al río y se busca la flor del helecho, que no existe. Al fuego de la casa, Gabija, se le daba de comer sal y pan, y se la «acostaba» cada noche.",[0]]},
+
+{"n":"Seres del bosque",
+"w":[
+["ragana","rágana","bruja","",""],
+["laumė","láumee","hada","",""],
+["aitvaras","áitvaras","dragón de fuego","",""],
+["milžinas","mílzhinas","gigante","",""],
+["karalius","karálius","rey","",""],
+["karalienė","karalíenee","reina","",""]],
+"f":[
+["susijuokė","susiyuókee","se rio","",""],
+["pabėgo","pabéegoo","se escapó","",""],
+["turėjęs","turéeyees","tenía (según cuentan)/tenía","",""]],
+"p":[
+["Velnias susijuokė ir pabėgo.","vélnias susiyuókee ir pabéegoo.","El diablo se rio y se escapó.",[]],
+["Perkūnas turėjęs daug akmenų.","perkúunas turéeyees daúg akmenúu.","Cuentan que Perkūnas tenía muchas piedras.",[]]],
+"g":["El tiempo del «dicen que»","turėjęs es «tenía, según cuentan»: el lituano tiene una forma del verbo solo para lo que uno no ha visto. El aitvaras parece un gallo en casa y un dragón en el cielo, y trae a su dueño lo que roba a los vecinos.",[0,1]]},
+
+{"n":"La ciudad",
+"w":[
+["miestas","miéstas","ciudad","",""],
+["gatvė","gátvee","calle","",""],
+["kelias","kélias","camino","",""],
+["parduotuvė","parduotúvee","tienda","",""],
+["turgus","túrgus","mercado","",""],
+["tiltas","tíltas","puente","",""]],
+"f":[
+["pilnas","pílnas","lleno","",""],
+["žmonių","zhmooniúu","de gente","",""],
+["gyventi","guiivénti","vivir","",""],
+["mieste","miesté","en la ciudad","",""]],
+"p":[
+["Turgus pilnas žmonių.","túrgus pílnas zhmooniúu.","El mercado está lleno de gente.",[]],
+["Man nepatinka gyventi mieste.","man nepatínka guiivénti miesté.","A mí no me gusta vivir en la ciudad.",[]]],
+"g":["El lobo de hierro","El gran duque Gediminas soñó con un lobo de hierro que aullaba en una colina como cien lobos. Su sacerdote le dijo que construyera allí una ciudad que se oiría en el mundo entero. Es Vilna.",[0,1]]},
+
+{"n":"El dinero",
+"w":[
+["kaina","káina","precio","",""],
+["pigus","pigús","barato","",""],
+["brangus","brangús","caro/querido","",""],
+["pirkti","pírkti","comprar","",""],
+["parduoti","pardúoti","vender","",""],
+["moneta","moonetá","moneda","",""]],
+"f":[
+["kainuoja","kainúoya","cuesta","",""],
+["ši","shi","esta","",""],
+["suknelė","suknélee","vestido","",""],
+["noriu","nóoriu","quiero (deseo)/quiero","",""],
+["nusipirkti","nusipírkti","comprarme","",""],
+["obuolių","oobuoliúu","manzanas (genitivo)/manzanas","",""]],
+"p":[
+["Kiek kainuoja ši suknelė?","kíek kainúoya shi suknélee?","¿Cuánto cuesta este vestido?",[]],
+["Aš noriu nusipirkti obuolių.","ash nóoriu nusipírkti oobuoliúu.","Yo quiero comprarme manzanas.",[]]],
+"g":["Caro y querido","brangus es caro, y también querido, como en español: brangi mama, «querida mamá». Lituania usó el litas hasta 2015, cuando entró en el euro.",[0,1]]},
+
+{"n":"De viaje",
+"w":[
+["traukinys","traukiníis","tren","",""],
+["autobusas","autoobúsas","autobús","",""],
+["automobilis","autoomoobílis","coche","",""],
+["laivas","laívas","barco","",""],
+["dviratis","dvirátis","bicicleta","",""],
+["kelionė","kelióonee","viaje","",""]],
+"f":[
+["atvyks","atvíiks","llegará","",""],
+["dešimtą","deshímtaa","a las diez","",""],
+["automobilio","autoomoobílioo","coche (genitivo)/coche","",""]],
+"p":[
+["Traukinys atvyks dešimtą.","traukiníis atvíiks deshímtaa.","El tren llegará a las diez.",[]],
+["Ar nori automobilio?","ar nóori autoomoobílioo?","¿Quieres un coche?",[]]],
+"g":["Dos millones de la mano","El 23 de agosto de 1989, unos dos millones de lituanos, letones y estonios se dieron la mano y formaron una cadena de Vilna a Tallin, seiscientos kilómetros, para pedir la libertad. dviratis es «dos ruedas».",[0,1]]},
+
+{"n":"La ropa",
+"w":[
+["batai","bátai","zapatos","",""],
+["marškiniai","marshkiniaí","camisa","",""],
+["kepurė","kepúree","gorro","",""],
+["paltas","páltas","abrigo","",""],
+["pirštinės","pírshtinees","guantes","",""],
+["juosta","yúosta","faja","",""]],
+"f":[
+["čia","cha","aquí","",""]],
+"p":[
+["Tavo batai yra čia.","távoo bátai iirá cha.","Tus zapatos están aquí.",[]]],
+"g":["La faja que habla","Las fajas tejidas, juostos, llevan dibujos de soles, serpientes y estrellas. Se regalaban en las bodas y ataban las manos de los novios. El lino, linas, era el orgullo de la casa, y tiene su propio dios, Vaižgantas.",[0]]},
+
+{"n":"Dónde",
+"w":[
+["kairė","kairée","izquierda","",""],
+["dešinė","deshinée","derecha","",""],
+["viršuje","virshuyé","arriba","",""],
+["apačioje","apachooyé","abajo","",""],
+["toli","toolí","lejos","",""],
+["arti","artí","cerca","",""]],
+"f":[
+["sėdi","séedi","está sentado/se sienta","",""],
+["šalia","shaliá","al lado de","",""],
+["brolio","bróolioo","del hermano","",""]],
+"p":[
+["Jis sėdi šalia brolio.","yis séedi shaliá bróolioo.","Él está sentado al lado del hermano.",[]]],
+"g":["El rincón bueno","En la mesa había un sitio de honor, el rincón frente a la puerta, bajo un ramo de plantas secas. Allí se ponía en la cosecha la última gavilla de centeno, la «vieja», donde vivía el espíritu del campo.",[0]]},
+
+{"n":"Los sentimientos",
+"w":[
+["meilė","méilee","amor","",""],
+["baimė","báimee","miedo","",""],
+["pyktis","píiktis","ira","",""],
+["džiaugsmas","dyaúgsmas","alegría","",""],
+["juokas","yuókas","risa","",""],
+["ašara","áshara","lágrima","",""]],
+"f":[
+["būti","búuti","ser","",""],
+["laiminga","laimínga","feliz","",""],
+["bijo","bíyoo","tiene miedo de","",""],
+["šunų","shunúu","perros (genitivo)/perros","",""],
+["ko","koo","de qué/por qué (de qué)","",""],
+["juokiesi","yuokíesi","te ríes","",""]],
+"p":[
+["Aš noriu būti laiminga.","ash nóoriu búuti laimínga.","Yo quiero ser feliz.",[]],
+["Mergaitė bijo šunų.","mergáitee bíyoo shunúu.","La niña tiene miedo de los perros.",[]],
+["Ko tu juokiesi?","koo tu yuokíesi?","¿De qué te ríes tú?",[]]],
+"g":["Tener miedo pide genitivo","bijo šunų es «teme de perros»: temer, querer y buscar piden el genitivo. dž suena como la y de «cónyuge». laimingas, feliz, viene de Laima, y también laimė.",[0,1,2]]},
+
+{"n":"Cómo es",
+"w":[
+["stiprus","stiprús","fuerte","",""],
+["silpnas","sílpnas","débil","",""],
+["greitas","greítas","rápido","",""],
+["lėtas","léetas","lento","",""],
+["protingas","prootíngas","listo","",""],
+["tylus","tiilús","silencioso","",""]],
+"f":[
+["kalbėkite","kalbéekite","hable/hablad","",""],
+["lėtai","leetaí","despacio","",""],
+["tyla","tiilá","silencio","",""],
+["bus","bus","será","",""],
+["atsakymas","atsákiimas","respuesta","",""]],
+"p":[
+["Prašau, kalbėkite lėtai.","prashaú, kalbéekite leetaí.","Por favor, hable despacio.",[]],
+["Tyla bus mano atsakymas.","tiilá bus mánoo atsákiimas.","El silencio será mi respuesta.",[]]],
+"g":["De lento a despacio","El adverbio se hace con -ai: lėtas, lento; lėtai, despacio; geras, bueno; gerai, bien. A los lituanos les gusta decir que son callados, y que por eso las palabras les duraron tanto.",[0,1]]},
+
+{"n":"Los libros",
+"w":[
+["knyga","kniigá","libro","",""],
+["mokykla","mookiiklá","escuela","",""],
+["mokytojas","móokiitooyas","maestro","",""],
+["raidė","raídee","letra","",""],
+["popierius","póopierius","papel","",""],
+["laiškas","láishkas","carta","",""]],
+"f":[
+["kasdien","kasdién","a diario","",""],
+["knygas","kniigás","libros","",""],
+["jo","yoo","su (de él)","",""]],
+"p":[
+["Aš kasdien skaitau knygas.","ash kasdién skaitaú kniigás.","Yo leo libros a diario.",[]],
+["Kur jo knyga? Ant stalo.","kur yoo kniigá? ant stáloo.","¿Dónde está su libro? Encima de la mesa.",[]]],
+"g":["El primer libro","Es un catecismo de 1547, impreso en Prusia, y empieza: «Hermanas, hermanos, tomadme y leedme». En el mismo prólogo el autor riñe a la gente porque todavía reza a Perkūnas y a Žemyna, la tierra.",[0,1]]},
+
+{"n":"Guerra y paz",
+"w":[
+["karas","káras","guerra","",""],
+["taika","taiká","paz","",""],
+["laisvė","láisvee","libertad","",""],
+["tauta","tautá","pueblo/nación","",""],
+["tiesa","tiesá","verdad","",""],
+["melas","mélas","mentira","",""]],
+"f":[
+["jei","yéi","si","",""],
+["taikos","taikóos","paz (genitivo)","",""],
+["būk","buuk","estate/sé","",""],
+["pasiruošęs","pasiruóshees","preparado","",""],
+["karui","kárui","para la guerra","",""],
+["sakė","sákee","dijo","",""],
+["tiesą","tiésaa","verdad (acusativo)","",""]],
+"p":[
+["Jei nori taikos, būk pasiruošęs karui.","yéi nóori taikóos, buuk pasiruóshees kárui.","Si quieres la paz, estate preparado para la guerra.",[]],
+["Motina sakė tiesą.","móotina sákee tiésaa.","La madre dijo la verdad.",[]]],
+"g":["Los últimos paganos","Lituania fue el último país pagano de Europa: resistió dos siglos de cruzadas de los caballeros teutones y no se bautizó hasta 1387. Para entonces era el Estado más grande del continente, del Báltico casi al mar Negro.",[0,1]]},
+
+{"n":"Siempre y nunca",
+"w":[
+["visada","visadá","siempre","",""],
+["niekada","niekadá","nunca","",""],
+["vėl","veel","otra vez","",""],
+["dabar","dabár","ahora","",""],
+["greitai","greítai","pronto/deprisa","",""],
+["vėliau","veeliaú","más tarde","",""]],
+"f":[
+["nebuvai","nebuvaí","no fuiste/no estuviste","",""],
+["veiki","veikí","haces","",""]],
+"p":[
+["Tu niekada nebuvai vienas.","tu niekadá nebuvaí víenas.","Tú nunca estuviste solo.",[]],
+["Ką tu dabar veiki?","kaa tu dabár veikí?","¿Qué haces tú ahora?",[]]],
+"g":["Los que siguen aquí","En noviembre, en Vėlinės, los cementerios se llenan de velas. Antes se dejaba comida en la mesa para los vėlės, las almas de la familia, y la puerta sin cerrar. Dos negaciones no molestan: «nunca no estuviste solo».",[0,1]]},
+
+{"n":"Hasta la vista",
+"w":[
+["sveikas","sveíkas","sano/hola","",""],
+["svečias","svéchas","huésped","",""],
+["dovana","doovaná","regalo","",""],
+["pažadas","pázhadas","promesa","",""],
+["namo","namóo","a casa","",""],
+["sveikata","sveikatá","salud","",""]],
+"f":[
+["linkiu","linkiú","deseo","",""],
+["laimės","láimees","suerte (genitivo)/suerte","",""],
+["tave","tavé","te/a ti (acusativo)","",""],
+["nuvešiu","nuvéshu","llevaré","",""]],
+"p":[
+["Linkiu laimės!","linkiú láimees!","¡Te deseo suerte!",[]],
+["Aš tave nuvešiu namo.","ash tavé nuvéshu namóo.","Yo te llevaré a casa.",[]]],
+"g":["¡A tu salud!","Al brindar se dice į sveikatą, «a la salud», y es lo mismo que se le dice a quien estornuda. Desde 1967 hay otra vez comunidades que encienden el fuego antiguo: la más conocida se llama Romuva, como el santuario perdido.",[0,1]]}]}

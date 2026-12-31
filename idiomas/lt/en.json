@@ -1,0 +1,922 @@
+{"niveles":[
+["The sacred oak","Greetings, family, the house, food, numbers, animals, the forest and colours."],
+["The bolt of Perkūnas","The cold, questions, the body, verbs, the days and the old gods."],
+["The Singing Revolution","The city, travel, feelings, books, peace and saying goodbye."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello","LAH-bahs"],
+["thank you","AH-choo"],
+["yes/so","tah-EEP"],
+["no","neh"],
+["please/you're welcome","prah-shah-OO"],
+["goodbye","soo-DYEH"]],
+"f":[
+["great","pwee-KOO"],
+["from/in","eesh"],
+["advance","AHNKS-toh"]],
+"p":[
+["Great, thank you!","pwee-KOO, AH-choo!"],
+["Thank you in advance.","eesh AHNKS-toh AH-choo."]],
+"g":["Latin's grandmother","Lithuanian is the living language most like the Indo-European of five thousand years ago. A French linguist said that anyone who wants to know how those ancestors spoke should go and listen to a Lithuanian farmer. sudie comes from su Dievu, “with God”."]},
+
+{"n":"I and you",
+"w":[
+["I","ahsh"],
+["you","too"],
+["he","yees"],
+["she","yee"],
+["we","mes"],
+["you (plural, polite)/you","yoos"]],
+"f":[
+["am","eh-SOO"],
+["Perkūnas","per-KOO-nahs"],
+["? (at the start)/or","ahr"],
+["know","zhee-nah-EE"],
+["who/what","kahs"]],
+"p":[
+["I am Perkūnas.","ahsh eh-SOO per-KOO-nahs."],
+["Do you know who I am?","ahr zhee-nah-EE, kahs ahsh?"]],
+"g":["The god of thunder","In a legend it is said by a huge man who appears to a hunter in the forest. Perkūnas is the god of thunder, the best loved of the Balts. ar at the start turns the sentence into a question."]},
+
+{"n":"People",
+"w":[
+["person","zhmoh-GOOS"],
+["man/husband","VEE-rahs"],
+["woman","MOH-teh-rees"],
+["child","vah-EE-kahs"],
+["friend","drah-OO-gahs"],
+["girl","mer-GY-tay"]],
+"f":[
+["your","TAH-voh"],
+["is/there is","ee-RAH"],
+["my","MAH-noh"],
+["this","SHEE-tahs"],
+["Chinese","KEE-nahs"]],
+"p":[
+["Your friend is my friend.","TAH-voh drah-OO-gahs ee-RAH MAH-noh drah-OO-gahs."],
+["This person is Chinese.","SHEE-tahs zhmoh-GOOS ee-RAH KEE-nahs."]],
+"g":["Man from the earth","žmogus, person, comes from žemė, the earth, just as in Latin homo comes from humus. š sounds sh and ž, like the s in pleasure."]},
+
+{"n":"The family",
+"w":[
+["father","TAY-vahs"],
+["mother","MOH-tee-nah"],
+["brother","BROH-lees"],
+["sister","seh-SWOH"],
+["son","soo-NOOS"],
+["daughter","doo-KRAH"]],
+"f":[
+["love","MEE-lyoo"],
+["mum (accusative)/mum","MAH-mah"],
+["have","too-REE"],
+["brother (accusative)/brother","BROH-lee"]],
+"p":[
+["I love mum.","ahsh MEE-lyoo MAH-mah."],
+["Do you have a brother?","ahr too too-REE BROH-lee?"]],
+"g":["Seven endings","brolis is the brother who does something, and brolį, the one it is done to. Lithuanian nouns have seven cases, and the little tail of ą, ę, į and ų says that there used to be an n there: today it only lengthens the vowel. sūnus is almost the same as in Sanskrit, sūnus."]},
+
+{"n":"The language",
+"w":[
+["name","VAHR-dahs"],
+["language","kahl-BAH"],
+["Lithuanian (person)/Lithuanian","lyeh-TOO-vees"],
+["in Lithuanian","lyeh-TOO-veesh-ky"],
+["word","ZHOH-dees"],
+["country","shah-LEES"]],
+"f":[
+["know (I)/know","zhee-nah-OO"],
+["name (accusative)/name","VAHR-dah"],
+["speak","kahl-BOO"],
+["in English","AHNG-leesh-ky"],
+["in what","koh-kyoh-YEH"],
+["country (with “in”)/country","shah-lee-YEH"],
+["live","gee-veh-NEE"]],
+"p":[
+["I know your name.","ahsh zhee-nah-OO TAH-voh VAHR-dah."],
+["I speak in English.","ahsh kahl-BOO AHNG-leesh-ky."],
+["In what country do you live?","koh-kyoh-YEH shah-lee-YEH too gee-veh-NEE?"]],
+"g":["“In” is stuck on","There is no word for “in”: šalis is country, and šalyje, “in the country”. Between 1864 and 1904 the tsar banned printing Lithuanian in Latin letters. Books were smuggled in from Prussia, on people's backs and at night."]},
+
+{"n":"The house",
+"w":[
+["house","NAH-mahs"],
+["door","DOO-rees"],
+["window","LAHN-gahs"],
+["table","STAH-lahs"],
+["chair","kay-DAY"],
+["bed","LOH-vah"]],
+"f":[
+["our","MOO-soo"],
+["home","nah-mah-EE"],
+["your (plural)/your","YOO-soo"],
+["key","RAHK-tahs"],
+["on","ahnt"],
+["table (genitive)/table","STAH-loh"]],
+"p":[
+["Our home is your home.","MOO-soo nah-mah-EE ee-RAH YOO-soo nah-mah-EE."],
+["The key is on the table.","RAHK-tahs ahnt STAH-loh."]],
+"g":["Horses on the roof","Wooden houses have two crossed horses' heads at the top, to protect the family. The verb “to be” can be left out: “the key on the table”. There are no articles: neither “a” nor “the”."]},
+
+{"n":"Breakfast",
+"w":[
+["bread","DOO-oh-nah"],
+["water","vahn-DWOH"],
+["milk","PEE-eh-nahs"],
+["cheese","SOO-rees"],
+["egg","kyow-SHEE-nees"],
+["tea","ahr-bah-TAH"]],
+"f":[
+["are buying","PER-kah-meh"],
+["bread (accusative)/bread","DOO-oh-nah"],
+["sweet","sahl-DEE"]],
+"p":[
+["We are buying bread.","mes PER-kah-meh DOO-oh-nah."],
+["The tea is sweet.","ahr-bah-TAH sahl-DEE."]],
+"g":["Black bread","Rye bread was sacred: if it fell, it was picked up and kissed. It was never put upside down, nor was the knife left stuck in it. ė is a long, closed e, and only Lithuanian has it."]},
+
+{"n":"Food",
+"w":[
+["apple","oh-bwoh-LEES"],
+["meat","may-SAH"],
+["fish","zhoo-VEES"],
+["salt","droos-KAH"],
+["beer","ah-LOOS"],
+["honey","meh-DOOS"]],
+"f":[
+["want","NOH-ree"],
+["apple (genitive)/apple","OH-bwoh-lyoh"],
+["eat","VAHL-gow"],
+["apple (accusative)/apple","OH-bwoh-lee"]],
+"p":[
+["Do you want an apple?","ahr too NOH-ree OH-bwoh-lyoh?"],
+["I eat an apple.","ahsh VAHL-gow OH-bwoh-lee."],
+["I am a fish.","ahsh eh-SOO zhoo-VEES."]],
+"g":["Friends through bees","Bees were almost part of the family. Of them people say that they “die” like persons, and not like animals. bičiulis, a good friend, comes from bitė, bee: he was the one you shared your hives with."]},
+
+{"n":"Big and small",
+"w":[
+["big","DEE-deh-lees"],
+["small","MAH-zhahs"],
+["new","nah-OO-yahs"],
+["old","SEH-nahs"],
+["pretty","grah-ZHOOS"],
+["good","GEH-rahs"]],
+"f":[
+["quite","gah-NAH"],
+["pretty (accusative)/pretty","GRAH-zhoo"],
+["horse (accusative)/horse","AHR-klee"]],
+"p":[
+["You are quite small.","too gah-NAH MAH-zhahs."],
+["You have a pretty horse.","too too-REE GRAH-zhoo AHR-klee."]],
+"g":["Everything ends in s","Nearly all masculine words end in -s: naujas, vyras, langas. Even foreign names have it: Shakespeare is Šekspyras and George Bush, Džordžas Bušas. In the feminine they end in -a or -ė."]},
+
+{"n":"From one to six",
+"w":[
+["one/alone","VEE-eh-nahs"],
+["two","doo"],
+["three","trees"],
+["four","keh-too-REE"],
+["five","pen-KEE"],
+["six","sheh-SHEE"]],
+"f":[
+["brothers","BROH-lyoos"],
+["have (we)/have","TOO-ree-meh"],
+["one (accusative)/one/a","VEE-eh-nah"],
+["cat (accusative)/cat","KAH-tay"],
+["and/also","eer"],
+["dog (accusative)/dog","SHOO-nee"]],
+"p":[
+["You have two brothers.","too too-REE doo BROH-lyoos."],
+["We have a cat and a dog.","mes TOO-ree-meh VEE-eh-nah KAH-tay eer VEE-eh-nah SHOO-nee."]],
+"g":["Distant cousins","du, trys, penki and šeši resemble two, three, and Greek penta and hexa, because they all come from the same language. Vilnius and Varanasi are six thousand kilometres apart, and three is trys in one and trayas in the other."]},
+
+{"n":"From seven to a hundred",
+"w":[
+["seven","sep-tee-NEE"],
+["eight","ahsh-twoh-NEE"],
+["nine","deh-vee-NEE"],
+["ten","DEH-sheemt"],
+["twenty","DVEE-deh-sheemt"],
+["hundred","SHEEM-tahs"]],
+"f":[
+["already","yah-OO"],
+["almost","beh-veh-EEK"]],
+"p":[
+["It is already almost ten.","yah-OO beh-veh-EEK DEH-sheemt."]],
+"g":["The number in the tales","devyni, nine, is the magic number: the dragon has nine heads, the brothers are nine and the oaks, nine times a hundred years old. In Vilnius the gods asked for oak wood for a fire that never went out."]},
+
+{"n":"Farm animals",
+"w":[
+["dog","shwoh"],
+["cat","kah-TAY"],
+["horse","ahr-KLEES"],
+["cow","KAHR-vay"],
+["sheep","ah-VEES"],
+["goat","ohzh-KAH"]],
+"f":[
+["is sleeping","MYEH-gah"],
+["cows","KAHR-vays"],
+["us (dative)/us","mooms"],
+["give","DOO-oh-dah"],
+["milk (accusative)/milk","PEE-eh-nah"]],
+"p":[
+["The horse is sleeping.","ahr-KLEES MYEH-gah."],
+["Cows give us milk.","KAHR-vays mooms DOO-oh-dah PEE-eh-nah."]],
+"g":["Those who hear the dead","On Christmas Eve, they say, animals speak at midnight, but whoever listens to them is sorry. avis is the same word as “ewe” and as the first word of “The Sheep and the Horses”, the tale in the Proto-Indo-European course."]},
+
+{"n":"The forest is moving",
+"w":[
+["wolf","VEEL-kahs"],
+["bear","mesh-KAH"],
+["fox","LAH-pay"],
+["bird","pah-OOKSH-tees"],
+["stork","GAHN-drahs"],
+["grass snake/snake","zhahl-TEES"]],
+"f":[
+["bears","MESH-kohs"],
+["can","GAH-lee"],
+["to/up","ee"],
+["tree (accusative)/tree","MEH-dee"],
+["climb","ee-KOHP-tee"],
+["that/then","tah-EE"],
+["dragon","drah-KOH-nahs"]],
+"p":[
+["Bears can climb up a tree.","MESH-kohs GAH-lee ee MEH-dee ee-KOHP-tee."],
+["Is that a bird or a dragon?","tah-EE pah-OOKSH-tees ahr drah-KOH-nahs?"]],
+"g":["The snake of the house","The grass snake, žaltys, was sacred. It lived by the stove, was given milk, and to kill it brought bad luck: “if it sees a dead snake, the sun weeps”. The stork is the national bird, and people put up wheels for its nest."]},
+
+{"n":"The sky",
+"w":[
+["sun","SOW-lay"],
+["moon","may-NOO-lees"],
+["star","zhvighgzh-DAY"],
+["sky","dahn-GOOS"],
+["wind","VAY-yahs"],
+["rain","lyeh-TOOS"]],
+"f":[
+["today","SHAHN-dyen"],
+["clear","GEE-eh-drahs"],
+["is rising","KEE-lah"]],
+"p":[
+["Today the sky is clear.","SHAHN-dyen GEE-eh-drahs dahn-GOOS."],
+["The wind is rising.","VAY-yahs KEE-lah."]],
+"g":["Mother Saulė","The sun is a woman, Saulė, who crosses the sky in a horse-drawn chariot and goes back at night by boat. The moon is a man, Mėnuo, and he is her husband. It does not end well: you will see further on."]},
+
+{"n":"The trees",
+"w":[
+["forest","MEESH-kahs"],
+["tree","MEH-dees"],
+["oak","AH-zhwoh-lahs"],
+["river","OO-pay"],
+["lake","EH-zheh-rahs"],
+["mountain","KAHL-nahs"]],
+"f":[
+["under","poh"],
+["tree (instrumental)/tree","meh-JOO"],
+["path","TAH-kahs"],
+["winds","veen-GYOO-oh-yah"],
+["through/during","per"],
+["forest (accusative)/forest","MEESH-kah"]],
+"p":[
+["I am under a tree.","ahsh eh-SOO poh meh-JOO."],
+["A path winds through the forest.","TAH-kahs veen-GYOO-oh-yah per MEESH-kah."]],
+"g":["Sacred groves","The Balts did not build temples: they prayed in sacred groves where nobody cut a branch. The oak was Perkūnas's, and the lime tree, Laima's. The oak of Stelmužė is about fifteen hundred years old and still alive."]},
+
+{"n":"The amber sea",
+"w":[
+["sea","YOO-rah"],
+["amber","GEEN-tah-rahs"],
+["sand","SMAY-lees"],
+["stone","ahk-MWOH"],
+["earth","ZHEH-may"],
+["fire","oog-NEES"]],
+"f":[
+["sea (accusative)/sea","YOO-rah"],
+["do not throw","neh-MAY-teek"],
+["stones (genitive)/stones","ahk-meh-NOO"]],
+"p":[
+["I love the sea.","ahsh MEE-lyoo YOO-rah."],
+["Do not throw stones.","neh-MAY-teek ahk-meh-NOO."]],
+"g":["Jūratė's palace","Amber is resin from forty million years ago. Legend has it that it is the palace of the sea goddess, Jūratė. She fell in love with a fisherman, Perkūnas smashed it with a thunderbolt, and the waves still bring the pieces."]},
+
+{"n":"Colours",
+"w":[
+["white","BAHL-tahs"],
+["black","YOO-oh-dahs"],
+["red","row-DOH-nahs"],
+["green","ZHAH-lyahs"],
+["yellow","gel-TOH-nahs"],
+["blue","MAY-lee-nahs"]],
+"f":[
+["blue (feminine)/blue","MAY-lee-nah"],
+["roses","ROH-zhays"],
+["red (plural)/red","row-DOH-nohs"],
+["table (instrumental)/table","stah-LOO"],
+["there was/was","BOO-voh"],
+["tomcat/cat","KAH-tee-nahs"]],
+"p":[
+["The sea is blue.","YOO-rah MAY-lee-nah."],
+["Roses are red.","ROH-zhays row-DOH-nohs."],
+["Under the table there was a black cat.","poh stah-LOO BOO-voh YOO-oh-dahs KAH-tee-nahs."]],
+"g":["The flag","Yellow for the wheat and the sun, green for the forests and red for the blood of those who defended it. baltas, white, looks like Baltic, and the sea may be named after it."]},
+
+{"n":"Cold and warm",
+"w":[
+["cold","SHAHL-tahs"],
+["warm","SHEEL-tahs"],
+["snow","SNYEH-gahs"],
+["ice","LEH-dahs"],
+["winter","zhyeh-MAH"],
+["summer","VAH-sah-rah"]],
+"f":[
+["in the north","SHOW-ray-yeh"],
+["cold (feminine)/cold","shahl-TAH"],
+["to me/me","mahn"],
+["do not like (is not pleasing)/do not like","neh-pah-TEEN-kah"]],
+"p":[
+["In the north the winter is cold.","SHOW-ray-yeh zhyeh-MAH ee-RAH shahl-TAH."],
+["I do not like summer.","mahn neh-pah-TEEN-kah VAH-sah-rah."]],
+"g":["Driving out the winter","At Užgavėnės, at the end of winter, people dress up as devils and witches and burn Morė, a huge doll. Then Lašininis, the fat one, fights Kanapinis, the thin one, and the thin one always wins. They eat pancakes, as round as the sun."]},
+
+{"n":"Questions",
+"w":[
+["where","koor"],
+["when","kah-DAH"],
+["why","koh-DAYL"],
+["how much","KEE-ek"],
+["how","kah-EEP"],
+["what kind of/what","kohks"]],
+"f":[
+["will return","GREE-shee"],
+["did you sleep","myeh-GOH-yy"],
+["sad","LYOOD-nahs"]],
+"p":[
+["When will you return?","kah-DAH too GREE-shee?"],
+["How did you sleep?","kah-EEP myeh-GOH-yy?"],
+["Why are you sad?","koh-DAYL too LYOOD-nahs?"]],
+"g":["The k that asks","Nearly all questions begin with k, where Latin had qu-: quando, quot, qualis. The stress can fall on any syllable, and it changes with the case: it is the hardest thing in Lithuanian."]},
+
+{"n":"The body",
+"w":[
+["head","gahl-VAH"],
+["eye/eyes","ah-KEES"],
+["ear","ow-SEES"],
+["nose","NOH-sees"],
+["mouth","boor-NAH"],
+["hand/arm","rahn-KAH"]],
+"f":[
+["person's","zhmoh-gah-OOS"],
+["of the body","KOO-noh"],
+["part","dah-LEES"],
+["what (accusative)/what","kah"],
+["own/your own","SAH-voh"],
+["in the hand","RAHN-koh-yeh"],
+["close","oozh-MERK"]],
+"p":[
+["The head is a part of the person's body.","gahl-VAH ee-RAH zhmoh-gah-OOS KOO-noh dah-LEES."],
+["What do you have in your own hand?","kah too too-REE SAH-voh RAHN-koh-yeh?"],
+["Close your eyes.","oozh-MERK ah-KEES."]],
+"g":["Relatives everywhere","akis is eye and looks like “ocular”; nosis, nose; ausis, ear, which in Latin was auris. savo means “own”, and it does for my, your and his when the thing belongs to the one doing the action."]},
+
+{"n":"Inside the body",
+"w":[
+["heart","sheer-DEES"],
+["leg/foot","KOH-yah"],
+["blood","krah-OO-yahs"],
+["tooth","dahn-TEES"],
+["hair","plow-kah-EE"],
+["finger","PEERSH-tahs"]],
+"f":[
+["look","zhoo-RAYK"],
+["fingers","peersh-TOOS"],
+["her","yohs"],
+["no longer beats","neh-beh-PLAH-kah"]],
+"p":[
+["Look at my fingers.","zhoo-RAYK ee MAH-noh peersh-TOOS."],
+["Her heart no longer beats.","yohs sheer-DEES neh-beh-PLAH-kah."]],
+"g":["No longer, in three letters","plaka is “beats”; neplaka, “does not beat”, and nebeplaka, “no longer beats”. Those letters stuck on in front say a lot in little space. širdis, heart, is a cousin of cardio and of heart itself."]},
+
+{"n":"Eating and sleeping",
+"w":[
+["to eat","VAHL-gee-tee"],
+["to drink","GER-tee"],
+["to sleep","myeh-GOH-tee"],
+["to go (on foot)/to go","eh-EE-tee"],
+["to come","ah-teh-EE-tee"],
+["to be sitting/to sit","say-DAY-tee"]],
+"f":[
+["at what (time)/at what","keh-LEEN-tah"],
+["hour (accusative)/hour","VAH-lahn-dah"],
+["go","ay-NEE"],
+["do not eat","neh-VAHL-geek"],
+["standing up","stoh-VAY-dah-mahs"]],
+"p":[
+["At what hour do you go to sleep?","keh-LEEN-tah VAH-lahn-dah too ay-NEE myeh-GOH-tee?"],
+["Do not eat standing up!","neh-VAHL-geek stoh-VAY-dah-mahs!"]],
+"g":["They end in -ti","All verbs end in -ti: valgyti, gerti, eiti. There is also a tense just for repeated past actions: eidavo, “used to go”."]},
+
+{"n":"Seeing and knowing",
+"w":[
+["to see","mah-TEE-tee"],
+["to hear","geer-DAY-tee"],
+["to speak","kahl-BAY-tee"],
+["to say","sah-KEE-tee"],
+["to know","zhee-NOH-tee"],
+["to ask","KLOWS-tee"]],
+"f":[
+["see","mah-tah-OO"],
+["some","kahzh-KOH-kee"],
+["house (accusative)/house","NAH-mah"],
+["to say (once)/to say","pah-sah-KEE-tee"],
+["everything/anything","VEES-koh"],
+["ask","klowsk"]],
+"p":[
+["I see some house.","ahsh mah-tah-OO kahzh-KOH-kee NAH-mah."],
+["How to say that?","kah-EEP tah-EE pah-sah-KEE-tee?"],
+["Ask anything.","VEES-koh klowsk."]],
+"g":["Saying and having said","sakyti is to say; pasakyti, to say it right through to the end. With a prefix, the verb goes from “being doing” to “doing entirely”. Russian and Polish do the same."]},
+
+{"n":"Reading and singing",
+"w":[
+["to read","sky-TEE-tee"],
+["to write","rah-SHEE-tee"],
+["to learn","MOH-kee-tees"],
+["to sing","dy-NOO-oh-tee"],
+["to dance/to jump","SHOHK-tee"],
+["to play","zhah-EES-tee"]],
+"f":[
+["a lot","dah-OOG"],
+["read","sky-tah-OO"],
+["am learning","MOH-kow-see"],
+["like","MAYGS-too"],
+["letters","LIGHSH-koos"]],
+"p":[
+["I read a lot.","ahsh dah-OOG sky-tah-OO."],
+["I am learning to sing.","ahsh MOH-kow-see dy-NOO-oh-tee."],
+["I like to write letters.","ahsh MAYGS-too rah-SHEE-tee LIGHSH-koos."]],
+"g":["A sung revolution","More than half a million folk songs, the dainos, have been collected. In 1988 and 1989 hundreds of thousands of Lithuanians gathered to sing the banned ones, and the independence that came in 1990 is called the Singing Revolution."]},
+
+{"n":"Giving and helping",
+"w":[
+["to do","dah-REE-tee"],
+["to give","DOO-oh-tee"],
+["to take","EEM-tee"],
+["to find","RAHS-tee"],
+["to help/to put","pah-DAY-tee"],
+["to work","DEERB-tee"]],
+"f":[
+["with what/how","kwoh"],
+["can (I)/can","gah-LYOO"],
+["you (dative)/you","tow"],
+["each/every","kyek-VEE-eh-nah"],
+["day (accusative)/day","DYEH-nah"],
+["work","DEER-boo"],
+["got tired","pah-vahr-gah-OO"]],
+"p":[
+["How can I help you?","kwoh ahsh gah-LYOO tow pah-DAY-tee?"],
+["I work every day.","ahsh kyek-VEE-eh-nah DYEH-nah DEER-boo."],
+["I got tired of working.","ahsh pah-vahr-gah-OO DEERB-tee."]],
+"g":["The talka","When there was a big job, such as reaping or raising a house, all the neighbours came. That is a talka: nobody was paid, everyone ate, drank beer and sang. Today it is the name of the forest clean-up every April."]},
+
+{"n":"Day and night",
+"w":[
+["day","dyeh-NAH"],
+["night","nahk-TEES"],
+["morning","REE-tahs"],
+["evening","VAH-kah-rahs"],
+["tomorrow","ree-TOY"],
+["yesterday","VAH-kahr"]],
+"f":[
+["than/behind","oozh"],
+["evening (accusative)/evening","VAH-kah-rah"],
+["wiser","proh-teen-GES-nees"],
+["went by","prah-AY-yoh"]],
+"p":[
+["The morning is wiser than the evening.","REE-tahs oozh VAH-kah-rah proh-teen-GES-nees."],
+["How did the day go by?","kah-EEP prah-AY-yoh dyeh-NAH?"]],
+"g":["Sleep on it","It is the advice in the tales: when the hero has an impossible problem, an old woman tells him to go to bed, for the morning is wiser than the evening. And in the morning the problem has solved itself."]},
+
+{"n":"The week",
+"w":[
+["Monday","peer-MAH-dyeh-nees"],
+["Tuesday","ahn-TRAH-dyeh-nees"],
+["Wednesday","treh-CHAH-dyeh-nees"],
+["Thursday","ket-veer-TAH-dyeh-nees"],
+["Friday","penk-TAH-dyeh-nees"],
+["Saturday","shesh-TAH-dyeh-nees"]],
+"f":[
+["on Sundays","sek-MAH-dyeh-nyighs"],
+["often","dahzh-nah-EE"],
+["used to go","eh-EE-dah-voh"],
+["fishing","zhveh-YOH-tee"]],
+"p":[
+["On Sundays he often used to go fishing.","sek-MAH-dyeh-nyighs yees dahzh-nah-EE eh-EE-dah-voh zhveh-YOH-tee."]],
+"g":["First day, second day","The days are numbered: pirmadienis is “first day”, antradienis, “second day”. Sunday, sekmadienis, is the seventh. Thursday was the day of Perkūnas, and nobody span that evening."]},
+
+{"n":"The seasons",
+"w":[
+["spring","pah-VAH-sah-rees"],
+["autumn","roo-DWOH"],
+["month/Moon (the god)","MAY-nwoh"],
+["year","MEH-ty"],
+["week","sah-VY-tay"],
+["time","lah-EE-kahs"]],
+"f":[
+["apple trees","OH-beh-lees"],
+["blossom","ZHEE-dee"],
+["in spring","pah-VAH-sah-ree"],
+["in autumn","ROO-deh-nee"],
+["leaves","lah-pah-EE"],
+["turn yellow","pah-GELS-tah"],
+["for them","YEE-ems"],
+["money","pee-nee-gah-EE"]],
+"p":[
+["Apple trees blossom in spring.","OH-beh-lees ZHEE-dee pah-VAH-sah-ree."],
+["In autumn the leaves turn yellow.","ROO-deh-nee lah-pah-EE pah-GELS-tah."],
+["For them time is money.","YEE-ems lah-EE-kahs ee-RAH pee-nee-gah-EE."]],
+"g":["Months with leaves and doves","The months do not have Roman names: birželis, June, is the birch's; balandis, April, the dove's; lapkritis, November, the one when “leaves fall”; and sausis, January, the dry one."]},
+
+{"n":"The wedding of Sun and Moon",
+"w":[
+["song","dy-NAH"],
+["god","DYEH-vahs"],
+["goddess","deh-EE-vay"],
+["morning star","ow-SHREE-nay"],
+["wedding","ves-TOO-vays"],
+["sword","KAHR-dahs"]],
+"f":[
+["dear sun (Saulė)","sow-LOO-zhay"],
+["married","VEH-day"],
+["first","PEER-mah"],
+["spring (affectionate)","pah-vah-sah-RAY-lee"],
+["Perkūnas (in verse)","per-KOONS"],
+["greatly","dee-jah-EE"],
+["angered","soo-PEE-kays"],
+["him","yee"],
+["with a sword","kahr-DOO"],
+["split","per-dah-LEE-yoh"]],
+"p":[
+["The Moon god married the dear sun in the first spring.","MAY-nwoh sow-LOO-zhay VEH-day PEER-mah pah-vah-sah-RAY-lee."],
+["Perkūnas, greatly angered, split him with a sword.","per-KOONS, dee-jah-EE soo-PEE-kays, yee kahr-DOO per-dah-LEE-yoh."]],
+"g":["Why the moon wanes","Mėnuo married Saulė, but fell in love with Aušrinė, the morning star. Perkūnas split him in two with a sword, and that is why the moon wanes every month. The whole song is in the texts."]},
+
+{"n":"Perkūnas",
+"w":[
+["thunder","gryows-TEE-nees"],
+["lightning","zhah-EE-bahs"],
+["storm","OW-drah"],
+["devil","VEL-nyahs"],
+["axe","KEER-vees"],
+["cloud","deh-beh-SEES"]],
+"f":[
+["beat","MOO-shay"],
+["devil (accusative)/devil","VEL-nyah"],
+["all (accusative)/all/whole","VEE-sah"],
+["night (accusative)/night","NAHK-tee"],
+["but","bet"],
+["did not hit","neh-pah-TY-kay"]],
+"p":[
+["So Perkūnas beat the devil through the whole night, but did not hit him.","tah-EEP per-KOO-nahs MOO-shay VEL-nyah per VEE-sah NAHK-tee, bet neh-pah-TY-kay."]],
+"g":["The devil makes fun","It is from a legend told by country people: the devil jumps from a haystack to a tree and from there to a stone, sticking his tongue out at Perkūnas, who keeps hurling bolts at him. The Lithuanian velnias is more a rascal than the devil."]},
+
+{"n":"Laima",
+"w":[
+["luck/happiness","LY-may"],
+["fate","lee-KEE-mahs"],
+["life","gee-VEH-nee-mahs"],
+["death","meer-TEES"],
+["soul","SEE-eh-lah"],
+["dream","SAHP-nahs"]],
+"f":[
+["decided","LAY-may"],
+["to each one","kyek-VEE-eh-nahm"],
+["given","dwoh-TAH"]],
+"p":[
+["So luck decided!","tah-EEP LY-may LAY-may!"],
+["To each one luck is given.","kyek-VEE-eh-nahm ee-RAH LY-may dwoh-TAH."]],
+"g":["The one who speaks at the window","Laima is the goddess who decides the fate of each child at birth. People said she could be heard under the window, telling how its life would be. What she says not even Perkūnas can change."]},
+
+{"n":"The sacred fire",
+"w":[
+["altar","ah-OO-koo-rahs"],
+["feast","SHVEN-tay"],
+["dew","rah-SAH"],
+["garland","vy-NEE-kahs"],
+["grass","zhoh-LAY"],
+["candle","ZHVAH-kay"]],
+"f":[
+["sowed","pah-SAY-yy"],
+["that (which)","tah"],
+["will reap","PYOW-see"]],
+"p":[
+["What you sowed, that you will also reap.","kah pah-SAY-yy, tah eer PYOW-see."]],
+"g":["The night of Rasos","On the shortest night bonfires are lit, garlands are thrown into the river and people look for the fern flower, which does not exist. The hearth fire, Gabija, was fed with salt and bread, and “put to bed” every night."]},
+
+{"n":"Beings of the forest",
+"w":[
+["witch","RAH-gah-nah"],
+["fairy","LOW-may"],
+["fire dragon","EYET-vah-rahs"],
+["giant","MEEL-zhee-nahs"],
+["king","kah-RAH-lyoos"],
+["queen","kah-rah-LEE-eh-nay"]],
+"f":[
+["laughed","soo-see-YWOH-kay"],
+["ran away","pah-BAY-goh"],
+["had (they say)/had","too-RAY-yays"]],
+"p":[
+["The devil laughed and ran away.","VEL-nyahs soo-see-YWOH-kay eer pah-BAY-goh."],
+["They say Perkūnas had a lot of stones.","per-KOO-nahs too-RAY-yays dah-OOG ahk-meh-NOO."]],
+"g":["The tense of “they say”","turėjęs is “had, so they say”: Lithuanian has a form of the verb just for what one has not seen. The aitvaras looks like a cock in the house and like a dragon in the sky, and brings its owner what it steals from the neighbours."]},
+
+{"n":"The city",
+"w":[
+["city","MYES-tahs"],
+["street","GAHT-vay"],
+["road","KEH-lyahs"],
+["shop","pahr-dwoh-TOO-vay"],
+["market","TOOR-goos"],
+["bridge","TEEL-tahs"]],
+"f":[
+["full","PEEL-nahs"],
+["of people","zhmoh-NYOO"],
+["to live","gee-VEN-tee"],
+["in the city","myes-TEH"]],
+"p":[
+["The market is full of people.","TOOR-goos PEEL-nahs zhmoh-NYOO."],
+["I do not like to live in the city.","mahn neh-pah-TEEN-kah gee-VEN-tee myes-TEH."]],
+"g":["The iron wolf","Grand Duke Gediminas dreamt of an iron wolf howling on a hill like a hundred wolves. His priest told him to build there a city that would be heard of all over the world. It is Vilnius."]},
+
+{"n":"Money",
+"w":[
+["price","KY-nah"],
+["cheap","pee-GOOS"],
+["expensive/dear","brahn-GOOS"],
+["to buy","PEERK-tee"],
+["to sell","pahr-DOO-oh-tee"],
+["coin","moh-neh-TAH"]],
+"f":[
+["costs","ky-NOO-oh-yah"],
+["this (feminine)/this","shee"],
+["dress","sook-NEH-lay"],
+["want (I)/want","NOH-ryoo"],
+["to buy (for myself)/to buy","noo-see-PEERK-tee"],
+["apples (genitive)/apples","oh-bwoh-LYOO"]],
+"p":[
+["How much does this dress cost?","KEE-ek ky-NOO-oh-yah shee sook-NEH-lay?"],
+["I want to buy apples.","ahsh NOH-ryoo noo-see-PEERK-tee oh-bwoh-LYOO."]],
+"g":["Dear and dear","brangus is dear, in both senses: brangi mama, “dear mum”. Lithuania used the litas until 2015, when it joined the euro."]},
+
+{"n":"Travelling",
+"w":[
+["train","trow-kee-NEES"],
+["bus","ow-toh-BOO-sahs"],
+["car","ow-toh-moh-BEE-lees"],
+["ship","lah-EE-vahs"],
+["bicycle","dvee-RAH-tees"],
+["journey","keh-LYOH-nay"]],
+"f":[
+["will arrive","aht-VEEKS"],
+["at ten","deh-SHEEM-tah"],
+["car (genitive)/car","ow-toh-moh-BEE-lyoh"]],
+"p":[
+["The train will arrive at ten.","trow-kee-NEES aht-VEEKS deh-SHEEM-tah."],
+["Do you want a car?","ahr NOH-ree ow-toh-moh-BEE-lyoh?"]],
+"g":["Two million hand in hand","On 23 August 1989, some two million Lithuanians, Latvians and Estonians joined hands and formed a chain from Vilnius to Tallinn, six hundred kilometres, to ask for freedom. dviratis is “two-wheels”."]},
+
+{"n":"Clothes",
+"w":[
+["shoes","BAH-ty"],
+["shirt","mahrsh-kee-nyah-EE"],
+["cap","keh-POO-ray"],
+["coat","PAHL-tahs"],
+["gloves","PEERSH-tee-nays"],
+["sash","YOO-os-tah"]],
+"f":[
+["here","chah"]],
+"p":[
+["Your shoes are here.","TAH-voh BAH-ty ee-RAH chah."]],
+"g":["The sash that speaks","The woven sashes, juostos, have patterns of suns, snakes and stars. They were given at weddings and tied the bride's and groom's hands together. Linen was the pride of the home, and it has a god of its own, Vaižgantas."]},
+
+{"n":"Where",
+"w":[
+["left","ky-RAY"],
+["right","deh-shee-NAY"],
+["above","veer-shoo-YEH"],
+["below","ah-pah-choh-YEH"],
+["far","toh-LEE"],
+["near","ahr-TEE"]],
+"f":[
+["is sitting","SAY-dee"],
+["beside","shah-LYAH"],
+["of the brother/brother","BROH-lyoh"]],
+"p":[
+["He is sitting beside the brother.","yees SAY-dee shah-LYAH BROH-lyoh."]],
+"g":["The good corner","At table there was a place of honour, the corner opposite the door, under a bunch of dried plants. At harvest the last sheaf of rye was put there, the “old woman”, where the spirit of the field lived."]},
+
+{"n":"Feelings",
+"w":[
+["love (the feeling)/love","MAY-lay"],
+["fear","BY-may"],
+["anger","PEEK-tees"],
+["joy","jah-OOGS-mahs"],
+["laughter","YWOH-kahs"],
+["tear","AH-shah-rah"]],
+"f":[
+["to be","BOO-tee"],
+["happy","ly-MEEN-gah"],
+["is afraid of","BEE-yoh"],
+["dogs (genitive)/dogs","shoo-NOO"],
+["of what/at what","koh"],
+["are laughing","ywoh-KEE-eh-see"]],
+"p":[
+["I want to be happy.","ahsh NOH-ryoo BOO-tee ly-MEEN-gah."],
+["The girl is afraid of dogs.","mer-GY-tay BEE-yoh shoo-NOO."],
+["At what are you laughing?","koh too ywoh-KEE-eh-see?"]],
+"g":["Fear asks for the genitive","bijo šunų is “fears of dogs”: fearing, wanting and looking for ask for the genitive. dž sounds like the j in jam. laimingas, happy, comes from Laima, and so does laimė."]},
+
+{"n":"What they are like",
+"w":[
+["strong","stee-PROOS"],
+["weak","SEELP-nahs"],
+["fast","greh-EE-tahs"],
+["slow","LAY-tahs"],
+["clever","proh-TEEN-gahs"],
+["quiet","tee-LOOS"]],
+"f":[
+["speak (please)/speak","kahl-BAY-kee-teh"],
+["slowly","lay-tah-EE"],
+["silence","tee-LAH"],
+["will be","boos"],
+["answer","ah-TSAH-kee-mahs"]],
+"p":[
+["Please speak slowly.","prah-shah-OO, kahl-BAY-kee-teh lay-tah-EE."],
+["Silence will be my answer.","tee-LAH boos MAH-noh ah-TSAH-kee-mahs."]],
+"g":["From slow to slowly","Adverbs are made with -ai: lėtas, slow; lėtai, slowly; geras, good; gerai, well. Lithuanians like to say that they are quiet, and that this is why their words have lasted so long."]},
+
+{"n":"Books",
+"w":[
+["book","knee-GAH"],
+["school","moh-kee-KLAH"],
+["teacher","MOH-kee-toh-yahs"],
+["letter (of the alphabet)","rah-EE-day"],
+["paper","POH-pyeh-ryoos"],
+["letter (by post)","LIGHSH-kahs"]],
+"f":[
+["every day","kahs-DYEN"],
+["books","knee-GAHS"],
+["his","yoh"]],
+"p":[
+["I read books every day.","ahsh kahs-DYEN sky-tah-OO knee-GAHS."],
+["Where is his book? On the table.","koor yoh knee-GAH? ahnt STAH-loh."]],
+"g":["The first book","It is a catechism from 1547, printed in Prussia, and it begins: “Sisters, brothers, take me and read me”. In the same foreword the author scolds people because they still pray to Perkūnas and to Žemyna, the earth."]},
+
+{"n":"War and peace",
+"w":[
+["war","KAH-rahs"],
+["peace","ty-KAH"],
+["freedom","LIGHS-vay"],
+["nation/people","tow-TAH"],
+["truth","tyeh-SAH"],
+["lie","MEH-lahs"]],
+"f":[
+["if","yay"],
+["peace (genitive)/peace","ty-KOHS"],
+["be","book"],
+["prepared","pah-see-RWOH-shays"],
+["for war","KAH-rwee"],
+["told/said","SAH-kay"],
+["truth (accusative)/truth","TYEH-sah"]],
+"p":[
+["If you want peace, be prepared for war.","yay NOH-ree ty-KOHS, book pah-see-RWOH-shays KAH-rwee."],
+["The mother told the truth.","MOH-tee-nah SAH-kay TYEH-sah."]],
+"g":["The last pagans","Lithuania was the last pagan country in Europe: it held out against two centuries of crusades by the Teutonic Knights and was not baptised until 1387. By then it was the largest state on the continent, from the Baltic almost to the Black Sea."]},
+
+{"n":"Always and never",
+"w":[
+["always","vee-sah-DAH"],
+["never","nyeh-kah-DAH"],
+["again","vayl"],
+["now","dah-BAHR"],
+["soon/quickly","greh-EE-ty"],
+["later","vay-lyah-OO"]],
+"f":[
+["were not","neh-boo-vah-EE"],
+["are doing","vay-KEE"]],
+"p":[
+["You were never alone.","too nyeh-kah-DAH neh-boo-vah-EE VEE-eh-nahs."],
+["What are you doing now?","kah too dah-BAHR vay-KEE?"]],
+"g":["Those who are still here","In November, at Vėlinės, the cemeteries fill with candles. People used to leave food on the table for the vėlės, the souls of the family, and the door unlocked. Two negatives do no harm: “you never were not alone”."]},
+
+{"n":"See you",
+"w":[
+["healthy/hello there","sveh-EE-kahs"],
+["guest","SVEH-chahs"],
+["gift","doh-vah-NAH"],
+["promise","PAH-zhah-dahs"],
+["homewards/home","nah-MOH"],
+["health","svay-kah-TAH"]],
+"f":[
+["wish","leen-KYOO"],
+["luck (genitive)/luck","LY-mays"],
+["you (accusative)/you","tah-VEH"],
+["will take","noo-VEH-shoo"]],
+"p":[
+["I wish you luck!","leen-KYOO LY-mays!"],
+["I will take you home.","ahsh tah-VEH noo-VEH-shoo nah-MOH."]],
+"g":["To your health!","When drinking a toast people say į sveikatą, “to health”, and they say the same to someone who sneezes. Since 1967 there have again been communities that light the old fire: the best known is called Romuva, like the lost sanctuary."]}],
+
+"poemas":{"titulo":"Myths and legends","texto":"A song about the wedding of the Moon and the Sun, two legends of Perkūnas told by country people and the beginning of the first great poem in Lithuanian. Tap a line to see the translation and the words. The words of the texts do not appear in the lessons.",
+"poemas":[
+{"a":"Folk song",
+"n":"Mėnuo saulužę vedė",
+"d":"published by Liudvikas Rėza in 1825",
+"c":"It explains why the moon wanes. It is the most famous mythological song in Lithuania, although some scholars suspect that Rėza touched it up.",
+"v":[
+["Mėnuo married the dear sun in the first spring.","MAY-nwoh sow-LOO-zhay VEH-day PEER-mah pah-vah-sah-RAY-lee.",[["Moon, the god","MAY-nwoh"],["dear sun","sow-LOO-zhay"],["spring","pah-vah-sah-RAY-lee"]]],
+["She got up early, and he parted from her.","sow-LOO-zhay ahnks-tee kay-lays, MAY-noo-zhees ah-tsees-kee-ray.",[["early","ahnks-tee"],["got up","kay-lays"],["parted","ah-tsees-kee-ray"]]],
+["Mėnuo walked alone and fell in love with Aušrinė.","MAY-nwoh vyens vighksh-tee-nay-yoh, ow-shree-NAY pah-mee-lay-yoh.",[["alone","vyens"],["walked","vighksh-tee-nay-yoh"],["fell in love with","pah-mee-lay-yoh"]]],
+["Perkūnas, greatly angered, split him with a sword:","per-KOONS, dee-jah-EE soo-PEE-kays, yee kahr-DOO per-dah-LEE-yoh:",[["angered","soo-PEE-kays"],["with a sword","kahr-DOO"],["split","per-dah-LEE-yoh"]]],
+["“Why did you part from the dear sun? Did you fall in love with Aušrinė?”","koh sow-loo-ZHAYS ah-tsees-KEE-ray? ow-shree-NAY pah-mee-lay-yy?",[["why","koh"],["did you part","ah-tsees-KEE-ray"],["did you fall in love","pah-mee-lay-yy"]]],
+["“Were you walking alone at night?”","vyens NAHK-tee vighksh-tee-NAY-yy?",[["at night","NAHK-tee"],["were you walking","vighksh-tee-NAY-yy"]]]],
+"q":[
+["Whom did Mėnuo fall in love with?","Aušrinė","Laima","Saulė"],
+["What did Perkūnas do?","He split him with a sword","He forgave him","He married him again"],
+["When was the wedding?","In the first spring","In winter","On a stormy night"]]},
+
+{"a":"Folk legend",
+"n":"The devil who owed money",
+"d":"collected in the Lithuanian countryside",
+"c":"Why lightning strikes houses and trees.",
+"v":[
+["Very long ago, the devil borrowed money from Perkūnas.","lah-by seh-ny VEL-nyahs pah-sees-koh-lee-noh eesh per-koo-noh pee-nee-GOO.",[["long ago","seh-ny"],["borrowed","pah-sees-koh-lee-noh"],["money","pee-nee-GOO"]]],
+["But when Perkūnas demanded that he pay back the debt, the devil laughed and ran away.","bet ky per-KOO-nahs pah-ray-kah-lah-VOH GRAH-zheen-tee skoh-lah, VEL-nyahs soo-see-YWOH-kay eer pah-BAY-goh.",[["demanded","pah-ray-kah-lah-VOH"],["pay back","GRAH-zheen-tee"],["debt","skoh-lah"],["ran away","pah-BAY-goh"]]],
+["From then on Perkūnas was very angry with the devil and began to chase him everywhere.","nwoh toh kahr-TOH per-KOO-nahs lah-by soo-pee-koh ahnt vel-NYOH eer ay-may yee vee-soor per-seh-KYOH-tee.",[["from that time","nwoh toh kahr-TOH"],["got angry","soo-pee-koh"],["everywhere","vee-soor"],["chase","per-seh-KYOH-tee"]]],
+["Wherever he sees the devil, there he strikes.","koor teek pah-mah-TOH VEL-nyah, ten eer tren-kyah.",[["sees","pah-mah-TOH"],["there","ten"],["strikes with lightning","tren-kyah"]]],
+["The devil, afraid of Perkūnas, wants to hide, and gets into houses, animals and people's clothes,","VEL-nyahs, bee-YOH-dah-mahs per-koo-noh, NOH-ree pah-see-SLAYP-tee eer len-dah ee TROH-bahs, GEE-voo-lyoos, ZHMOH-gee ee drah-boo-zhoos,",[["fearing","bee-YOH-dah-mahs"],["hide","pah-see-SLAYP-tee"],["cottages","TROH-bahs"],["animals","GEE-voo-lyoos"],["clothes","drah-boo-zhoos"]]],
+["but Perkūnas sees him everywhere and strikes him down.","bet per-KOO-nahs yee vee-soor pahs-teh-bee eer noo-tren-kyah.",[["notices","pahs-teh-bee"],["strikes down","noo-tren-kyah"]]]],
+"q":[
+["What did the devil owe Perkūnas?","Money","A cow","An axe"],
+["Where does the devil hide?","In houses, animals and clothes","On the moon","In a boat"],
+["What does Perkūnas do when he sees him?","He strikes him with lightning","He asks his pardon","He laughs"]]},
+
+{"a":"Folk legend",
+"n":"The devil mocks Perkūnas",
+"d":"collected in the Lithuanian countryside",
+"c":"A beggar who could see spirits hides from a storm in a haystack, and looks out.",
+"v":[
+["By the light of a flash he sees that, on another haystack, the devil is showing his backside to Perkūnas.","zhy-bwee noosh-vyeh-toos, ZHOO-ree, kahd ahnt kee-TOHS koo-peh-ty-TAYS VEL-nyahs per-KOO-nwee oozh-pah-kah-LEE roh-doh.",[["as lightning flashed","zhy-bwee noosh-vyeh-toos"],["another","kee-TOHS"],["little haystack","koo-peh-ty-TAYS"],["backside","oozh-pah-kah-LEE"],["is showing","roh-doh"]]],
+["What a bolt Perkūnas let fly! But the devil was nimble and quickly jumped into a tree.","kahd tren-KAY per-KOO-nahs! bet VEL-nyahs BOO-voh vee-kroos eer grayt ee-shoh-koh ee MEH-dee.",[["struck","tren-KAY"],["nimble","vee-kroos"],["jumped into","ee-shoh-koh"],["tree","MEH-dee"]]],
+["There he stuck his tongue out at Perkūnas. Perkūnas struck again.","ten pah-roh-day per-KOO-nwee lyeh-zhoo-VEE. per-KOO-nahs vayl tren-KAY.",[["showed","pah-roh-day"],["tongue","lyeh-zhoo-VEE"],["again","vayl"]]],
+["In the end the devil jumped onto a stone and makes a rude sign at him.","gah-lyow-syy VEL-nyahs pah-shoh-koh ahnt ahk-mens eer shpee-gah roh-doh.",[["in the end","gah-lyow-syy"],["stone","ahk-mens"],["fig sign, a mocking gesture","shpee-gah"]]],
+["So Perkūnas beat the devil through the whole night, but did not hit him.","tah-EEP per-KOO-nahs MOO-shay VEL-nyah per VEE-sah NAHK-tee, bet neh-pah-TY-kay.",[["beat","MOO-shay"],["the whole night","VEE-sah NAHK-tee"],["did not hit","neh-pah-TY-kay"]]]],
+"q":[
+["What did the devil show him first?","His backside","A coin","An axe"],
+["Where did he jump next?","Into a tree","Into the river","Onto a cloud"],
+["Who won that night?","The devil","Perkūnas","The beggar"]]},
+
+{"a":"Kristijonas Donelaitis (1714-1780)",
+"n":"The sun wakes the world",
+"d":"“The Seasons”, published in 1818",
+"c":"The beginning of the first great poem in Lithuanian. The author was a village pastor in Prussia, and the book tells of a year in the life of the peasants.",
+"v":[
+["Now the dear sun, climbing up again, was waking the world","yah-OO sow-leh-LAY vayl aht-KOHP-dah-mah boo-dee-NOH svyeh-TAH",[["dear sun","sow-leh-LAY"],["climbing","aht-KOHP-dah-mah"],["was waking","boo-dee-NOH"],["world","svyeh-TAH"]]],
+["and laughed as she knocked down the works of cold winter.","eer zhyeh-MOHS shahl-TOHS TRYOO-soos pahrg-ryow-dah-mah ywoh-KAYS.",[["of winter","zhyeh-MOHS"],["works","TRYOO-soos"],["knocking down","pahrg-ryow-dah-mah"],["laughed","ywoh-KAYS"]]],
+["The handiwork of the frosts began to melt away with the ice,","shahl-CHOO prah-moh-nays soo leh-dighs soo-gighsh-tee pah-gah-VOH,",[["of the colds","shahl-CHOO"],["ices","leh-dighs"],["perish","soo-gighsh-tee"]]],
+["and the snow, foaming, turned to nothing everywhere.","eer poo-TOH-dahms snyegs vee-soor ee nyeh-KAH pah-veer-TOH.",[["foaming","poo-TOH-dahms"],["snow","snyegs"],["nothing","nyeh-KAH"],["turned into","pah-veer-TOH"]]]],
+"q":[
+["Who wakes the world?","The sun","A cock","The wind"],
+["What happens to the snow?","It melts away","It grows","It turns to stone"],
+["What was the author's job?","Church pastor","King","Hunter"]]}]},
+
+"info":{
+"familia": [
+"Indo-European",
+"Baltic",
+"East Baltic",
+"Lithuanian"
+],
+"hablantes": "About 3 million",
+"detalle": "It is the official language of Lithuania and one of those of the European Union. It is also spoken by emigrants in the United Kingdom, Ireland, Norway, the United States and other countries. Its only living sister is Latvian, which is also in this app. The two parted more than a thousand years ago, and their speakers do not understand each other.",
+"historia": [
+"The Balts have spent some four thousand years on the same coast. They lived on amber and rye and worshipped the thunder, the sun and fire. In the 13th and 14th centuries the Teutonic Knights wiped out the Prussians, their neighbours and relatives, but could not manage Lithuania.",
+"Lithuania was baptised in 1387, the last in Europe. It then joined with Poland, the nobles went over to Polish, and Lithuanian was left as the language of peasants. That may be why it changed so little. Between 1864 and 1904 the Russian Empire banned its books, and smugglers carried them in.",
+"It was independent between 1918 and 1940, and has been again since 1990. Common Lithuanian was settled around 1900 on the basis of the speech of the south-west. In the west people also speak Samogitian, which many consider a language of its own."
+],
+"fuentes": [
+[
+"Wikipedia: Lithuanian language",
+"https://en.wikipedia.org/wiki/Lithuanian_language"
+],
+[
+"Wikipedia: Lithuanian mythology",
+"https://en.wikipedia.org/wiki/Lithuanian_mythology"
+]
+]
+},
+
+"arte":"Night in a sacred grove of the Balts: a priestess with a crown of flowers feeds the fire on a stone altar beside a great oak, a crowned snake coils by the trunk, and in the clouds the god Perkūnas, with a red beard and an axe, hurls a lightning bolt; beside them, a carved pole with the sun",
+
+"creditos":"# Sources of the Lithuanian course\n\nVariety: standard Lithuanian.\n\nSentences: none is invented. Most are from [Tatoeba](https://tatoeba.org), under a [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/) licence, and each one links to its page. Those about the gods come from folk legends on the [Lithuanian Wikisource](https://lt.wikisource.org/wiki/Kategorija:Mitologin%C4%97s_sakm%C4%97s), from the song “Mėnuo saulužę vedė” and from a tale by Petras Cvirka (1909-1947). “Aš esu Perkūnas”, “Velnias susijuokė ir pabėgo”, “Kiekvienam yra laimė duota” and “Perkūnas turėjęs daug akmenų” are pieces of longer sentences. In the one from the tale, pjausi has been written for piausi, the old spelling.\n\nThe translations were written for the course, and sometimes keep closer to the letter than those of the sources.\n\nTexts: “Mėnuo saulužę vedė”, published by Liudvikas Rėza in 1825; the text on [patarles.lt](http://www.patarles.lt/tautosaka/mitologines-dainos/) has been followed. The legends [Velnias – Perkūno skolininkas](https://lt.wikisource.org/wiki/Velnias_%E2%80%93_Perk%C5%ABno_skolininkas) and [Velnias erzina Perkūną](https://lt.wikisource.org/wiki/Velnias_erzina_Perk%C5%ABn%C4%85), slightly shortened, and [“Metai”](https://lt.wikisource.org/wiki/Metai), by Kristijonas Donelaitis (1714-1780), are on Wikisource. All of them are in the public domain.\n\nWords and stress: from the [English Wiktionary](https://en.wiktionary.org/wiki/Category:Lithuanian_lemmas) (CC BY-SA 4.0). The stress of declined and conjugated forms was added by the course, and there may be a mistake here or there. In the texts, words that are not on the list carry no stress mark.\n\nThe pronunciation was adapted from the Spanish version of the course. It follows the general rules. It marks the stressed syllable and the long vowels, but not the tones, nor the difference between e and ė, which is closer.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them.\n\nMythology: what is known of the Baltic gods comes from Christian chroniclers, from songs and from legends collected centuries later. Much of it is disputed, and the notes tell the best-known versions.\n\nFlag (`banderas/lituania.svg`): the official flag of Lithuania. Cover and border: drawn for the app in a pagan Baltic style, with a sacred oak, a fire altar, the wheel of the sun, Perkūnas, the žaltys snake and carved poles. The cross of Perkūnas, the perkūnkryžius, has been left out on purpose, because it has the shape of a swastika.\n\n## Hello and thank you\n- Puiku, ačiū! — Great, thank you! ([Tatoeba 14129005](https://tatoeba.org/en/sentences/show/14129005), byglavsaltulo)\n- Iš anksto ačiū. — Thank you in advance. ([Tatoeba 14149566](https://tatoeba.org/en/sentences/show/14149566), byglavsaltulo)\n\n## I and you\n- Aš esu Perkūnas. — I am Perkūnas. (legend [Perkūno dovana](https://lt.wikisource.org/wiki/Perk%C5%ABno_dovana), on Wikisource)\n- Ar žinai, kas aš? — Do you know who I am? ([Tatoeba 13702881](https://tatoeba.org/en/sentences/show/13702881), byglavsaltulo)\n\n## People\n- Tavo draugas yra mano draugas. — Your friend is my friend. ([Tatoeba 13699444](https://tatoeba.org/en/sentences/show/13699444), byglavsaltulo)\n- Šitas žmogus yra kinas. — This person is Chinese. ([Tatoeba 13764210](https://tatoeba.org/en/sentences/show/13764210), byglavsaltulo)\n\n## The family\n- Aš myliu mamą. — I love mum. ([Tatoeba 14151950](https://tatoeba.org/en/sentences/show/14151950), byglavsaltulo)\n- Ar tu turi brolį? — Do you have a brother? ([Tatoeba 14116303](https://tatoeba.org/en/sentences/show/14116303), byglavsaltulo)\n\n## The language\n- Aš žinau tavo vardą. — I know your name. ([Tatoeba 14017187](https://tatoeba.org/en/sentences/show/14017187), byglavsaltulo)\n- Aš kalbu angliškai. — I speak in English. ([Tatoeba 14041826](https://tatoeba.org/en/sentences/show/14041826), byglavsaltulo)\n- Kokioje šalyje tu gyveni? — In what country do you live? ([Tatoeba 13840096](https://tatoeba.org/en/sentences/show/13840096), byglavsaltulo)\n\n## The house\n- Mūsų namai yra jūsų namai. — Our home is your home. ([Tatoeba 13759177](https://tatoeba.org/en/sentences/show/13759177), byglavsaltulo)\n- Raktas ant stalo. — The key is on the table. ([Tatoeba 13840261](https://tatoeba.org/en/sentences/show/13840261), byglavsaltulo)\n\n## Breakfast\n- Mes perkame duoną. — We are buying bread. ([Tatoeba 14036844](https://tatoeba.org/en/sentences/show/14036844), byglavsaltulo)\n- Arbata saldi. — The tea is sweet. ([Tatoeba 13527171](https://tatoeba.org/en/sentences/show/13527171), byglavsaltulo)\n\n## Food\n- Ar tu nori obuolio? — Do you want an apple? ([Tatoeba 13712875](https://tatoeba.org/en/sentences/show/13712875), byglavsaltulo)\n- Aš valgau obuolį. — I eat an apple. ([Tatoeba 2676224](https://tatoeba.org/en/sentences/show/2676224), byglavsaltulo)\n- Aš esu žuvis. — I am a fish. ([Tatoeba 14045276](https://tatoeba.org/en/sentences/show/14045276), byglavsaltulo)\n\n## Big and small\n- Tu gana mažas. — You are quite small. ([Tatoeba 13757622](https://tatoeba.org/en/sentences/show/13757622), byglavsaltulo)\n- Tu turi gražų arklį. — You have a pretty horse. ([Tatoeba 13762055](https://tatoeba.org/en/sentences/show/13762055), byglavsaltulo)\n\n## From one to six\n- Tu turi du brolius. — You have two brothers. ([Tatoeba 13932560](https://tatoeba.org/en/sentences/show/13932560), byglavsaltulo)\n- Mes turime vieną katę ir vieną šunį. — We have a cat and a dog. ([Tatoeba 3227354](https://tatoeba.org/en/sentences/show/3227354), bykotik)\n\n## From seven to a hundred\n- Jau beveik dešimt. — It is already almost ten. ([Tatoeba 13845184](https://tatoeba.org/en/sentences/show/13845184), byglavsaltulo)\n\n## Farm animals\n- Arklys miega. — The horse is sleeping. ([Tatoeba 13712281](https://tatoeba.org/en/sentences/show/13712281), byglavsaltulo)\n- Karvės mums duoda pieną. — Cows give us milk. ([Tatoeba 2671427](https://tatoeba.org/en/sentences/show/2671427), bykotik)\n\n## The forest is moving\n- Meškos gali į medį įkopti. — Bears can climb up a tree. ([Tatoeba 6785489](https://tatoeba.org/en/sentences/show/6785489), byglavsaltulo)\n- Tai paukštis ar drakonas? — Is that a bird or a dragon? ([Tatoeba 13738813](https://tatoeba.org/en/sentences/show/13738813), byglavsaltulo)\n\n## The sky\n- Šiandien giedras dangus. — Today the sky is clear. ([Tatoeba 13251340](https://tatoeba.org/en/sentences/show/13251340), byglavsaltulo)\n- Vėjas kyla. — The wind is rising. ([Tatoeba 13542513](https://tatoeba.org/en/sentences/show/13542513), byglavsaltulo)\n\n## The trees\n- Aš esu po medžiu. — I am under a tree. ([Tatoeba 8851066](https://tatoeba.org/en/sentences/show/8851066), byglavsaltulo)\n- Takas vingiuoja per mišką. — A path winds through the forest. ([Tatoeba 6827768](https://tatoeba.org/en/sentences/show/6827768), byglavsaltulo)\n\n## The amber sea\n- Aš myliu jūrą. — I love the sea. ([Tatoeba 13756862](https://tatoeba.org/en/sentences/show/13756862), byglavsaltulo)\n- Nemėtyk akmenų. — Do not throw stones. ([Tatoeba 13241479](https://tatoeba.org/en/sentences/show/13241479), byglavsaltulo)\n\n## Colours\n- Jūra mėlyna. — The sea is blue. ([Tatoeba 11525928](https://tatoeba.org/en/sentences/show/11525928), byglavsaltulo)\n- Rožės raudonos. — Roses are red. ([Tatoeba 13562528](https://tatoeba.org/en/sentences/show/13562528), byglavsaltulo)\n- Po stalu buvo juodas katinas. — Under the table there was a black cat. ([Tatoeba 10662534](https://tatoeba.org/en/sentences/show/10662534), byglavsaltulo)\n\n## Cold and warm\n- Šiaurėje žiema yra šalta. — In the north the winter is cold. ([Tatoeba 14073989](https://tatoeba.org/en/sentences/show/14073989), byglavsaltulo)\n- Man nepatinka vasara. — I do not like summer. ([Tatoeba 2152094](https://tatoeba.org/en/sentences/show/2152094), byfanty)\n\n## Questions\n- Kada tu grįši? — When will you return? ([Tatoeba 13754876](https://tatoeba.org/en/sentences/show/13754876), byglavsaltulo)\n- Kaip miegojai? — How did you sleep? ([Tatoeba 13410515](https://tatoeba.org/en/sentences/show/13410515), byglavsaltulo)\n- Kodėl tu liūdnas? — Why are you sad? ([Tatoeba 13932616](https://tatoeba.org/en/sentences/show/13932616), byglavsaltulo)\n\n## The body\n- Galva yra žmogaus kūno dalis. — The head is a part of the person's body. ([Tatoeba 13784624](https://tatoeba.org/en/sentences/show/13784624), byglavsaltulo)\n- Ką tu turi savo rankoje? — What do you have in your own hand? ([Tatoeba 13916749](https://tatoeba.org/en/sentences/show/13916749), byglavsaltulo)\n- Užmerk akis. — Close your eyes. ([Tatoeba 13417964](https://tatoeba.org/en/sentences/show/13417964), byglavsaltulo)\n\n## Inside the body\n- Žiūrėk į mano pirštus. — Look at my fingers. ([Tatoeba 13878666](https://tatoeba.org/en/sentences/show/13878666), byglavsaltulo)\n- Jos širdis nebeplaka. — Her heart no longer beats. ([Tatoeba 13273046](https://tatoeba.org/en/sentences/show/13273046), byglavsaltulo)\n\n## Eating and sleeping\n- Kelintą valandą tu eini miegoti? — At what hour do you go to sleep? ([Tatoeba 14038910](https://tatoeba.org/en/sentences/show/14038910), byglavsaltulo)\n- Nevalgyk stovėdamas! — Do not eat standing up! ([Tatoeba 13721249](https://tatoeba.org/en/sentences/show/13721249), byglavsaltulo)\n\n## Seeing and knowing\n- Aš matau kažkokį namą. — I see some house. ([Tatoeba 13892677](https://tatoeba.org/en/sentences/show/13892677), byglavsaltulo)\n- Kaip tai pasakyti? — How to say that? ([Tatoeba 14041832](https://tatoeba.org/en/sentences/show/14041832), byglavsaltulo)\n- Visko klausk. — Ask anything. ([Tatoeba 14060771](https://tatoeba.org/en/sentences/show/14060771), byglavsaltulo)\n\n## Reading and singing\n- Aš daug skaitau. — I read a lot. ([Tatoeba 13794281](https://tatoeba.org/en/sentences/show/13794281), byglavsaltulo)\n- Aš mokausi dainuoti. — I am learning to sing. ([Tatoeba 13713627](https://tatoeba.org/en/sentences/show/13713627), byglavsaltulo)\n- Aš mėgstu rašyti laiškus. — I like to write letters. ([Tatoeba 13713831](https://tatoeba.org/en/sentences/show/13713831), byglavsaltulo)\n\n## Giving and helping\n- Kuo aš galiu tau padėti? — How can I help you? ([Tatoeba 14041805](https://tatoeba.org/en/sentences/show/14041805), byglavsaltulo)\n- Aš kiekvieną dieną dirbu. — I work every day. ([Tatoeba 13713277](https://tatoeba.org/en/sentences/show/13713277), byglavsaltulo)\n- Aš pavargau dirbti. — I got tired of working. ([Tatoeba 13712699](https://tatoeba.org/en/sentences/show/13712699), byglavsaltulo)\n\n## Day and night\n- Rytas už vakarą protingesnis. — The morning is wiser than the evening. ([Tatoeba 13829706](https://tatoeba.org/en/sentences/show/13829706), byglavsaltulo)\n- Kaip praėjo diena? — How did the day go by? ([Tatoeba 14041801](https://tatoeba.org/en/sentences/show/14041801), byglavsaltulo)\n\n## The week\n- Sekmadieniais jis dažnai eidavo žvejoti. — On Sundays he often used to go fishing. ([Tatoeba 13731322](https://tatoeba.org/en/sentences/show/13731322), byglavsaltulo)\n\n## The seasons\n- Obelys žydi pavasarį. — Apple trees blossom in spring. ([Tatoeba 2724988](https://tatoeba.org/en/sentences/show/2724988), bykotik)\n- Rudenį lapai pagelsta. — In autumn the leaves turn yellow. ([Tatoeba 8357113](https://tatoeba.org/en/sentences/show/8357113), byglavsaltulo)\n- Jiems laikas yra pinigai. — For them time is money. ([Tatoeba 13709212](https://tatoeba.org/en/sentences/show/13709212), byglavsaltulo)\n\n## The wedding of Sun and Moon\n- Mėnuo saulužę vedė pirmą pavasarėlį. — The Moon god married the dear sun in the first spring. (song “Mėnuo saulužę vedė”, published by Rėza in 1825)\n- Perkūns, didžiai supykęs, jį kardu perdalijo. — Perkūnas, greatly angered, split him with a sword. (song “Mėnuo saulužę vedė”, published by Rėza in 1825)\n\n## Perkūnas\n- Taip Perkūnas mušė velnią per visą naktį, bet nepataikė. — So Perkūnas beat the devil through the whole night, but did not hit him. (legend [Velnias erzina Perkūną](https://lt.wikisource.org/wiki/Velnias_erzina_Perk%C5%ABn%C4%85), on Wikisource)\n\n## Laima\n- Taip laimė lėmė! — So luck decided! (legend [Laimės ir kūdikis](https://lt.wikisource.org/wiki/Laim%C4%97s_ir_k%C5%ABdikis), on Wikisource)\n- Kiekvienam yra laimė duota. — To each one luck is given. (legend [Laimės ir kūdikis](https://lt.wikisource.org/wiki/Laim%C4%97s_ir_k%C5%ABdikis), on Wikisource)\n\n## The sacred fire\n- Ką pasėjai, tą ir pjausi. — What you sowed, that you will also reap. (tale by Petras Cvirka [Saulė, mėnulis ir vėjas](https://lt.wikisource.org/wiki/Saul%C4%97,_m%C4%97nulis_ir_v%C4%97jas), on Wikisource)\n\n## Beings of the forest\n- Velnias susijuokė ir pabėgo. — The devil laughed and ran away. (legend [Velnias – Perkūno skolininkas](https://lt.wikisource.org/wiki/Velnias_%E2%80%93_Perk%C5%ABno_skolininkas), on Wikisource)\n- Perkūnas turėjęs daug akmenų. — They say Perkūnas had a lot of stones. (legend [Perkūno ir velnio nesantaika](https://lt.wikisource.org/wiki/Perk%C5%ABno_ir_velnio_nesantaika), on Wikisource)\n\n## The city\n- Turgus pilnas žmonių. — The market is full of people. ([Tatoeba 13693955](https://tatoeba.org/en/sentences/show/13693955), byglavsaltulo)\n- Man nepatinka gyventi mieste. — I do not like to live in the city. ([Tatoeba 13911959](https://tatoeba.org/en/sentences/show/13911959), byglavsaltulo)\n\n## Money\n- Kiek kainuoja ši suknelė? — How much does this dress cost? ([Tatoeba 14106885](https://tatoeba.org/en/sentences/show/14106885), byLily_at_School)\n- Aš noriu nusipirkti obuolių. — I want to buy apples. ([Tatoeba 13712890](https://tatoeba.org/en/sentences/show/13712890), byglavsaltulo)\n\n## Travelling\n- Traukinys atvyks dešimtą. — The train will arrive at ten. ([Tatoeba 10761981](https://tatoeba.org/en/sentences/show/10761981), byglavsaltulo)\n- Ar nori automobilio? — Do you want a car? ([Tatoeba 13712879](https://tatoeba.org/en/sentences/show/13712879), byglavsaltulo)\n\n## Clothes\n- Tavo batai yra čia. — Your shoes are here. ([Tatoeba 14016185](https://tatoeba.org/en/sentences/show/14016185), byglavsaltulo)\n\n## Where\n- Jis sėdi šalia brolio. — He is sitting beside the brother. ([Tatoeba 13862180](https://tatoeba.org/en/sentences/show/13862180), byglavsaltulo)\n\n## Feelings\n- Aš noriu būti laiminga. — I want to be happy. ([Tatoeba 13899411](https://tatoeba.org/en/sentences/show/13899411), byglavsaltulo)\n- Mergaitė bijo šunų. — The girl is afraid of dogs. ([Tatoeba 13804547](https://tatoeba.org/en/sentences/show/13804547), byglavsaltulo)\n- Ko tu juokiesi? — At what are you laughing? ([Tatoeba 13714470](https://tatoeba.org/en/sentences/show/13714470), byglavsaltulo)\n\n## What they are like\n- Prašau, kalbėkite lėtai. — Please speak slowly. ([Tatoeba 14041829](https://tatoeba.org/en/sentences/show/14041829), byglavsaltulo)\n- Tyla bus mano atsakymas. — Silence will be my answer. ([Tatoeba 13871455](https://tatoeba.org/en/sentences/show/13871455), byglavsaltulo)\n\n## Books\n- Aš kasdien skaitau knygas. — I read books every day. ([Tatoeba 13713272](https://tatoeba.org/en/sentences/show/13713272), byglavsaltulo)\n- Kur jo knyga? Ant stalo. — Where is his book? On the table. ([Tatoeba 13967518](https://tatoeba.org/en/sentences/show/13967518), byglavsaltulo)\n\n## War and peace\n- Jei nori taikos, būk pasiruošęs karui. — If you want peace, be prepared for war. ([Tatoeba 3320573](https://tatoeba.org/en/sentences/show/3320573), byasveja)\n- Motina sakė tiesą. — The mother told the truth. ([Tatoeba 13761982](https://tatoeba.org/en/sentences/show/13761982), byglavsaltulo)\n\n## Always and never\n- Tu niekada nebuvai vienas. — You were never alone. ([Tatoeba 13758572](https://tatoeba.org/en/sentences/show/13758572), byglavsaltulo)\n- Ką tu dabar veiki? — What are you doing now? ([Tatoeba 14004814](https://tatoeba.org/en/sentences/show/14004814), byglavsaltulo)\n\n## See you\n- Linkiu laimės! — I wish you luck! ([Tatoeba 13103090](https://tatoeba.org/en/sentences/show/13103090), byglavsaltulo)\n- Aš tave nuvešiu namo. — I will take you home. ([Tatoeba 13714524](https://tatoeba.org/en/sentences/show/13714524), byglavsaltulo)\n"}

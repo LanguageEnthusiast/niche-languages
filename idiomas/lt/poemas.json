@@ -1,0 +1,64 @@
+{"titulo":"Mitos y leyendas",
+"texto":"Una canción sobre la boda de la Luna y el Sol, dos leyendas de Perkūnas que contaba la gente del campo y el comienzo del primer gran poema en lituano. Toca una línea para ver la traducción y las palabras. Las palabras de los textos no salen en las lecciones.",
+
+"poemas":[
+{"a":"Canción popular",
+"n":"Mėnuo saulužę vedė",
+"d":"publicada por Liudvikas Rėza en 1825",
+"c":"Explica por qué mengua la luna. Es la canción mitológica más famosa de Lituania, aunque algunos estudiosos sospechan que Rėza la retocó.",
+"v":[
+["Mėnuo saulužę vedė pirmą pavasarėlį.","méenuo saulúzhee védee pírmaa pavasaréelii.","Mėnuo se casó con el solecito la primera primavera.",[["Mėnuo","méenuo","Luna, el dios"],["saulužę","saulúzhee","solecito"],["pavasarėlį","pavasaréelii","primavera"]]],
+["Saulužė anksti kėlės, mėnužis atsiskyrė.","saulúzhee anksti keelees, meenuzhis atsiskiiree.","Ella se levantó temprano, y él se separó.",[["anksti","anksti","temprano"],["kėlės","keelees","se levantó"],["atsiskyrė","atsiskiiree","se separó"]]],
+["Mėnuo viens vaikštinėjo, Aušrinę pamylėjo.","méenuo viens vaikshtineeyoo, aushrinee pamiileeyoo.","Mėnuo paseaba solo y se enamoró de Aušrinė.",[["viens","viens","solo"],["vaikštinėjo","vaikshtineeyoo","paseaba"],["pamylėjo","pamiileeyoo","se enamoró de"]]],
+["Perkūns, didžiai supykęs, jį kardu perdalijo:","perkúuns, didyaí supíikees, yii kardú perdalíyoo:","Perkūnas, muy enfadado, lo partió con la espada:",[["supykęs","supíikees","enfadado"],["kardu","kardú","con la espada"],["perdalijo","perdalíyoo","partió"]]],
+["Ko saulužės atsiskyrei? Aušrinę pamylėjai?","koo sauluzhees atsiskiirei? aushrinee pamiileeyai?","«¿Por qué te separaste del solecito? ¿Te enamoraste de Aušrinė?»",[["ko","koo","por qué"],["atsiskyrei","atsiskiirei","te separaste"],["pamylėjai","pamiileeyai","te enamoraste"]]],
+["Viens naktį vaikštinėjai?","viens náktii vaikshtineeyai?","«¿Paseabas solo de noche?»",[["naktį","náktii","de noche"],["vaikštinėjai","vaikshtineeyai","paseabas"]]]],
+"q":[
+["¿De quién se enamoró Mėnuo?","De Aušrinė","De Laima","De Saulė"],
+["¿Qué hizo Perkūnas?","Lo partió con la espada","Lo perdonó","Lo casó otra vez"],
+["¿Cuándo fue la boda?","La primera primavera","En invierno","Una noche de tormenta"]]},
+
+{"a":"Leyenda popular",
+"n":"El diablo que debía dinero",
+"d":"recogida en el campo lituano",
+"c":"Por qué caen rayos en las casas y en los árboles.",
+"v":[
+["Labai seniai velnias pasiskolino iš Perkūno pinigų.","labai seniai vélnias pasiskoolinoo ish perkuunoo piniguu.","Hace muchísimo, el diablo le pidió dinero prestado a Perkūnas.",[["seniai","seniai","hace tiempo"],["pasiskolino","pasiskoolinoo","tomó prestado"],["pinigų","piniguu","dinero"]]],
+["Bet kai Perkūnas pareikalavo grąžinti skolą, velnias susijuokė ir pabėgo.","bet kai perkúunas pareikalavoo graazhinti skoolaa, vélnias susiyuókee ir pabéegoo.","Pero cuando Perkūnas le exigió que devolviera la deuda, el diablo se rio y se escapó.",[["pareikalavo","pareikalavoo","exigió"],["grąžinti","graazhinti","devolver"],["skolą","skoolaa","deuda"],["pabėgo","pabéegoo","se escapó"]]],
+["Nuo to karto Perkūnas labai supyko ant velnio ir ėmė jį visur persekioti.","nuo too kartoo perkúunas labai supiikoo ant velnioo ir eemee yii visur persekiooti.","Desde entonces Perkūnas se enfadó mucho con el diablo y empezó a perseguirlo por todas partes.",[["nuo to karto","nuo too kartoo","desde aquella vez"],["supyko","supiikoo","se enfadó"],["visur","visur","por todas partes"],["persekioti","persekiooti","perseguir"]]],
+["Kur tik pamato velnią, ten ir trenkia.","kur tik pamatoo vélniaa, ten ir trenkia.","Allí donde ve al diablo, allí suelta un rayo.",[["pamato","pamatoo","ve"],["ten","ten","allí"],["trenkia","trenkia","golpea con el rayo"]]],
+["Velnias, bijodamas Perkūno, nori pasislėpti ir lenda į trobas, gyvulius, žmogui į drabužius,","vélnias, biyoodamas perkuunoo, nóori pasisleepti ir lenda ii troobas, guiivulius, zhmoogui ii drabuzhus,","El diablo, por miedo a Perkūnas, quiere esconderse, y se mete en las casas, en los animales y en la ropa de la gente,",[["bijodamas","biyoodamas","temiendo"],["pasislėpti","pasisleepti","esconderse"],["trobas","troobas","casas de campo"],["gyvulius","guiivulius","animales"],["drabužius","drabuzhus","ropa"]]],
+["bet Perkūnas jį visur pastebi ir nutrenkia.","bet perkúunas yii visur pastebi ir nutrenkia.","pero Perkūnas lo ve en todas partes y lo fulmina.",[["pastebi","pastebi","nota, ve"],["nutrenkia","nutrenkia","fulmina"]]]],
+"q":[
+["¿Qué le debía el diablo a Perkūnas?","Dinero","Una vaca","Un hacha"],
+["¿Dónde se esconde el diablo?","En casas, animales y ropa","En la luna","En un barco"],
+["¿Qué hace Perkūnas al verlo?","Le suelta un rayo","Le pide perdón","Se ríe"]]},
+
+{"a":"Leyenda popular",
+"n":"El diablo se burla de Perkūnas",
+"d":"recogida en el campo lituano",
+"c":"Un mendigo que veía espíritus se esconde de una tormenta en un montón de heno, y mira.",
+"v":[
+["Žaibui nušvietus, žiūri, kad ant kitos kupetaitės velnias Perkūnui užpakalį rodo.","zhaibui nushvietus, zhuuri, kad ant kitoos kupetaitees vélnias perkuunui uzhpakalii roodoo.","A la luz de un rayo ve que, encima de otro montón de heno, el diablo le enseña el trasero a Perkūnas.",[["žaibui nušvietus","zhaibui nushvietus","al brillar un rayo"],["kitos","kitoos","otro"],["kupetaitės","kupetaitees","montoncito de heno"],["užpakalį","uzhpakalii","trasero"],["rodo","roodoo","enseña"]]],
+["Kad trenkė Perkūnas! Bet velnias buvo vikrus ir greit įšoko į medį.","kad trenkee perkúunas! bet vélnias búvoo vikrus ir greit iishookoo ii médii.","¡Menudo rayo soltó Perkūnas! Pero el diablo era ágil y saltó deprisa a un árbol.",[["trenkė","trenkee","soltó un rayo"],["vikrus","vikrus","ágil"],["įšoko","iishookoo","saltó a"],["medį","médii","árbol"]]],
+["Ten parodė Perkūnui liežuvį. Perkūnas vėl trenkė.","ten paroodee perkuunui liezhuvii. perkúunas veel trenkee.","Allí le sacó la lengua a Perkūnas. Perkūnas soltó otro rayo.",[["parodė","paroodee","enseñó"],["liežuvį","liezhuvii","lengua"],["vėl","veel","otra vez"]]],
+["Galiausiai velnias pašoko ant akmens ir špygą rodo.","galiausiai vélnias pashookoo ant akmens ir shpiigaa roodoo.","Al final el diablo saltó encima de una piedra y le hace la higa.",[["galiausiai","galiausiai","al final"],["akmens","akmens","piedra"],["špygą","shpiigaa","higa, gesto de burla"]]],
+["Taip Perkūnas mušė velnią per visą naktį, bet nepataikė.","taíp perkúunas múshee vélniaa per vísaa náktii, bet nepatáikee.","Así Perkūnas golpeó al diablo durante toda la noche, pero no acertó.",[["mušė","múshee","golpeó"],["visą naktį","vísaa náktii","toda la noche"],["nepataikė","nepatáikee","no acertó"]]]],
+"q":[
+["¿Qué le enseñó primero el diablo?","El trasero","Una moneda","Un hacha"],
+["¿Adónde saltó después?","A un árbol","Al río","A una nube"],
+["¿Quién ganó aquella noche?","El diablo","Perkūnas","El mendigo"]]},
+
+{"a":"Kristijonas Donelaitis (1714-1780)",
+"n":"El sol despierta al mundo",
+"d":"«Las estaciones», publicado en 1818",
+"c":"El principio del primer gran poema en lituano. El autor era un pastor de aldea de Prusia, y el libro cuenta un año en la vida de los campesinos.",
+"v":[
+["Jau saulelė vėl atkopdama budino svietą","yaú saulelee veel atkoopdama budinoo svietaa","Ya el solecito, subiendo otra vez, despertaba al mundo",[["saulelė","saulelee","solecito"],["atkopdama","atkoopdama","subiendo"],["budino","budinoo","despertaba"],["svietą","svietaa","mundo"]]],
+["ir žiemos šaltos triūsus pargriaudama juokės.","ir zhiemoos shaltoos triuusus pargriaudama yuokees.","y se reía al derribar los trabajos del frío invierno.",[["žiemos","zhiemoos","del invierno"],["triūsus","triuusus","trabajos"],["pargriaudama","pargriaudama","derribando"],["juokės","yuokees","se reía"]]],
+["Šalčių pramonės su ledais sugaišti pagavo,","shalchuu pramoonees su ledais sugaishti pagavoo,","Las obras de las heladas empezaron a perderse con el hielo,",[["šalčių","shalchuu","de los fríos"],["ledais","ledais","hielos"],["sugaišti","sugaishti","perderse"]]],
+["ir putodams sniegs visur į nieką pavirto.","ir putoodams sniegs visur ii niekaa pavirtoo.","y la nieve, espumeando, se volvió nada por todas partes.",[["putodams","putoodams","espumeando"],["sniegs","sniegs","nieve"],["nieką","niekaa","nada"],["pavirto","pavirtoo","se convirtió en"]]]],
+"q":[
+["¿Quién despierta al mundo?","El sol","Un gallo","El viento"],
+["¿Qué le pasa a la nieve?","Se deshace","Crece","Se vuelve piedra"],
+["¿Qué oficio tenía el autor?","Pastor de iglesia","Rey","Cazador"]]}]}
