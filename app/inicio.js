@@ -3,7 +3,7 @@ import {$,json,abrir,vestir} from './motor.js';
 import {creditos,aviso} from './creditos.js';
 import {T,EN,enLengua} from './lengua.js';
 import {novedades} from './novedades.js';
-import {migrar,copia,traer,usar,leer,general,ajustar,hechas,racha} from './progreso.js';
+import {migrar,copia,traer,usar,general,ajustar,hechas,racha} from './progreso.js';
 const NOMBRE='Niche Languages';
 let indice=[],todos=[],ctl; // todos: el registro entero, para el progreso; indice: los que hay en la lengua de la app
 // de entrada solo salen las lenguas vivas; el botón de la portada y el del mapa cambian a las muertas (historica). Las inventadas (inventada) van aparte, con su botón, y no salen en el mapa
@@ -30,7 +30,7 @@ function falla(e){vestir();$('mundo').hidden=$('creditos').hidden=$('ordenar').h
 
 async function ruta(){
  ctl?.abort();const {signal}=ctl=new AbortController();
- $('ficha').close();$('novs').close();$('creditos').hidden=true;
+ $('ficha').close();$('novs')?.close();$('creditos').hidden=true;
  const cr=location.hash.match(/^#creditos(?:\/([\w-]+))?$/);if(cr){vestir();document.title=T`Créditos y fuentes`+' · '+NOMBRE;$('home').hidden=$('play').hidden=$('inicio').hidden=$('mundo').hidden=true;$('creditos').hidden=false;return creditos(indice,cr[1])}
  if(location.hash==='#mapa')try{const {mapa}=await import('./mapa.js');if(signal.aborted)return;vestir();document.title=T`Mapa de idiomas`+' · '+NOMBRE;$('home').hidden=$('play').hidden=$('inicio').hidden=true;$('mundo').hidden=false;scrollTo(0,0);return await mapa(indice,vista)}catch(e){return falla(e)}
  const I=indice.find(x=>'#'+x.codigo===location.hash);if(!I){$('mundo').hidden=true;inicio();return scrollTo(0,0)}
@@ -58,4 +58,4 @@ $('fichero').addEventListener('change',async e=>{const f=e.target.files[0];if(!f
 $('traer').addEventListener('submit',e=>{e.preventDefault();recibe($('pegado').value)});
 function recibe(t){const l=traer(todos,t).map(I=>indice.find(x=>x.codigo===I.codigo)||I);if(l.length){$('pegado').value='';inicio()}
  $('traido').textContent=l.length?T`Hecho. ${l.map(I=>I.nombre+': '+T`${hechas(I)} de ${I.lecciones} lecciones`).join('. ')}.`:T`Eso no parece un progreso de la app. Prueba a guardarlo o copiarlo de nuevo.`}
-try{todos=await json('idiomas/indice.json');migrar(todos);const nadie=!Object.keys(general()).length&&!todos.some(I=>leer(I.codigo));indice=await enLengua(todos);addEventListener('hashchange',ruta);novedades(indice,bandera,nadie);await ruta()}catch(e){falla(e)}
+try{todos=await json('idiomas/indice.json');migrar(todos);indice=await enLengua(todos);addEventListener('hashchange',ruta);novedades(indice,bandera);await ruta()}catch(e){falla(e)}
