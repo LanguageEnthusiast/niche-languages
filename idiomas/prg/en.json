@@ -1,0 +1,674 @@
+{"niveles":[
+["The oak of Romuva","Greetings, family, the house, bread and beer and the commandments."],
+["The wild forest","The farm, the animals of the forest, trees, the sky, the year, the body and colours."],
+["The Teutonic Order","Verbs, the gods, lords and serfs, weapons, trades and the fields."]],
+
+"lecciones":[
+{"n":"Good health, sir",
+"w":[
+["healthy/health","kighls","","k eye · l s"],
+["yes","yah","","y ah"],
+["no/not","nee","","n ee"],
+["good/well","LAH-bahn","","l ah b · ah n"],
+["dear","meels","","m ee · l s"],
+["lord/sir","ree-KEES","","r ee k ee · s"]],
+"f":[
+["good health/health","KY-leh"],
+["sir (in greetings)/sir","REH-kee-seh"],
+["our","NOW-sen"],
+["friend","GNEE-geh-teh"]],
+"p":[
+["Yes, dear sir.","yah, meels ree-KEES."],
+["Good health, sir!","KY-leh REH-kee-seh!"],
+["Good health, our friend!","kighls NOW-sen GNEE-geh-teh!"]],
+"g":["The first Prussians","The Old Prussians were not Germans: they were a Baltic people, cousins of the Lithuanians and the Latvians. The Teutonic Knights conquered them in the 13th century, and the Germans who came after them kept even their name. A student wrote Kayle rekyse around 1369, and it is the oldest Baltic sentence that survives."]},
+
+{"n":"I and you",
+"w":[
+["I","ahs","","ah s"],
+["you (one person)/you","too","","t oo"],
+["he","tahns","","t ah n s"],
+["we","mes","","m eh s"],
+["you (several)/you","yoos","","ee oo · s"],
+["they","TEH-nay","","t eh n · ay ·"]],
+"f":[
+["believe (I)/believe","droo-VAY"],
+["believe (you)/believe","droo-VAY-seh"],
+["beg","MAH-dlee"],
+["you (object)/you","vahns"]],
+"p":[
+["I believe.","ahs droo-VAY."],
+["Do you believe?","droo-VAY-seh too?"],
+["I beg you.","ahs MAH-dlee vahns."]],
+"g":["A translator who did not know","Nearly all the sentences come from the catechism of 1561. It was translated by the priest Abel Will, who hardly knew any Prussian, with a peasant, Paul Megott, who told him what to say. Will wrote down what he heard, the German way, and that is why the same word is spelled in several ways."]},
+
+{"n":"Questions",
+"w":[
+["who","kahs","","k ah s"],
+["what","kah","","k ah"],
+["where","kvay","","kv · ay ·"],
+["how/that","ky","","k eye ·"],
+["when","KAH-den","","k ah d eh n"],
+["which","kah-VEEDS","","k ah v ee · d s"]],
+"f":[
+["is/are","ahst"],
+["this","stah"],
+["say (to be said)/say","bee-LEE-ton"],
+["which ones","kah-VEE-dy"],
+["those","sty"],
+["happens","ow-DAHST"],
+["itself","SEE-en"]],
+"p":[
+["What is this to say?","kah ahst stah bee-LEE-ton?"],
+["Which ones are those?","kah-VEE-dy ahst sty?"],
+["How does this happen?","ky ow-DAHST SEE-en stah?"]],
+"g":["What does it mean?","Ka ast sta billīton? appears dozens of times in the catechism: the father asked it after each commandment, and the children answered from memory. In the sentence, ast does for “is” and for “are”."]},
+
+{"n":"The family",
+"w":[
+["father","TOH-vees","","t oh v ee s"],
+["mother","MOH-teh","","m oh t · eh"],
+["brother","BROH-teh","","b r oh t eh"],
+["sister","SVES-troh","","s v eh s t r oh"],
+["son","VY-klees","","v eye · k l ee s"],
+["daughter","DOOK-tee","","d oo k · t ee"]],
+"f":[
+["brother (when calling)/brother","BRAH-tee"],
+["you (other spelling)/you","too"],
+["must/have","TOO-rree"],
+["your","TVAH-yahn"],
+["father (accusative)/father","TAH-vahn"],
+["and","bheh"],
+["mother (accusative)/mother","MOO-tyen"],
+["honour","SMOO-neent"]],
+"p":[
+["Dear brother!","meels BRAH-tee!"],
+["You must honour your father and your mother.","too TOO-rree TVAH-yahn TAH-vahn bheh MOO-tyen SMOO-neent."]],
+"g":["Two books, two Prussians","brote and swestro are from a vocabulary of eight hundred words copied around 1400 in Marienburg and found in Elbing. The sentences are from another district and a century and a half later. The course mixes the two, because there is nothing else."]},
+
+{"n":"People",
+"w":[
+["man","smoy","","s m oy ·"],
+["woman","GEH-noh","","g eh n · oh"],
+["child","MAHL-deh-nee-kees","","m ah l d eh n ee k ee s"],
+["girl","MER-goh","","m eh r g oh"],
+["servant","GEH-vee-nays","","g eh v ee n ay · s"],
+["lady of the house","VIGHS-pah-teen","","v eye · s p ah t · ee n"]],
+"f":[
+["dear (several)/dear","MEE-lahs"],
+["friends","GEE-nees"],
+["you (yet another spelling)/you","yoos"],
+["husbands/men","VEE-ry"],
+["love (command)/love","mee-LEE-tee"],
+["your (several)/your","YOO-sahns"],
+["wives/women","GEH-nahns"]],
+"p":[
+["Dear friends!","MEE-lahs GEE-nees!"],
+["You husbands, love your wives!","yoos VEE-ry, mee-LEE-tee YOO-sahns GEH-nahns!"]],
+"g":["Woman, queen","genno is related to Greek gynḗ, which gave us gynaecology and misogyny, and to the English word queen. waispattin, the lady of the house, is almost the same word as in Sanskrit, viśpátnī: three thousand years and seven thousand kilometres away."]},
+
+{"n":"The house",
+"w":[
+["house","BOO-tahn","","b oo t · ah n"],
+["door","VAHR-toh","","v ah r t oh"],
+["window","LAHNKS-toh","","l ah n ks t oh"],
+["table","STAH-lees","","s t ah l ee s"],
+["bed","LAHS-toh","","l ah s t oh"],
+["roof","STOH-gees","","s t oh g ee s"]],
+"f":[
+["open","ET-veh-rrays"],
+["the (accusative)/the","stahn"],
+["door (accusative)/door","VAHR-teen"],
+["so/thus","teet"],
+["will be","veerst"],
+["well (with a verb)/well","LAH-by"],
+["standing","STAH-lyoons"],
+["in the","ENS-tahn"]],
+"p":[
+["Open the door.","ET-veh-rrays stahn VAHR-teen."],
+["So it will be standing well in the house.","teet veerst LAH-by STAH-lyoons ENS-tahn BOO-tahn."]],
+"g":["Farms and forts","They lived in scattered farms and villages, with a fort of earth and timber to flee to. They had no king and no common state: they were a dozen tribes, and that is what lost them. The second sentence closes the catechism's advice to the family."]},
+
+{"n":"Bread",
+"w":[
+["bread","GAY-tyeh","","g ay · t y eh"],
+["meat","MEN-soh","","m eh n s oh"],
+["fish","SOO-kees","","s oo k · ee s"],
+["cheese","SOO-rees","","s oo r ee s"],
+["apple","VOH-bleh","","v oh b l eh"],
+["milk","DAH-dahn","","d ah d ah n"]],
+"f":[
+["our (other spelling)/our","NOO-son"],
+["daily","DAY-neh-neen"],
+["bread (accusative)/bread","GAY-tyen"],
+["give","dighs"],
+["us","NOO-mahns"],
+["this (accusative)/this","shahn"],
+["day","DAY-nahn"]],
+"p":[
+["Our daily bread give us this day.","NOO-son DAY-neh-neen GAY-tyen dighs NOO-mahns shahn DAY-nahn."]],
+"g":["A Lord's Prayer for linguists","The Lord's Prayer is the most translated text in Europe, and thanks to it we know languages of which almost nothing else is left. There are five or six versions in Prussian. One, from 1545, is complete in the texts."]},
+
+{"n":"Beer",
+"w":[
+["beer","PEE-vees","","p ee v ee s"],
+["water","VOON-dahn","","v oo n d ah n"],
+["mead","AH-loo","","ah l oo"],
+["wine","VEE-nees","","v ee n ee s"],
+["honey","MEH-doh","","m eh d · oh"],
+["jug","KRAH-gees","","k r ah g ee s"]],
+"f":[
+["if","eg"],
+["want (you)/want","KOY-teh"],
+["drink","POY-teh"],
+["do not want","NEE-koy-teh"],
+["money","PAY-neh-gah"],
+["give (infinitive)/give","DOY-teh"],
+["health after health","POS-kighls"],
+["one","eyens"],
+["after","pahr"],
+["another","AHN-tres"]],
+"p":[
+["If you want to drink, you do not want to give money.","eg KOY-teh POY-teh, NEE-koy-teh PAY-neh-gah DOY-teh."],
+["Health after health, one after another!","kighls POS-kighls, eyens pahr AHN-tres!"]],
+"g":["The sponger of Prague","The first sentence follows Kayle rekyse: it mocks a friend who drinks and does not pay, and is written in the margin of a book of physics. The second is a toast of the Sudovians, the last pagans, who drank in turns to it."]},
+
+{"n":"First to sixth",
+"w":[
+["first","PEER-moys","","p ee r m oy · s"],
+["second","AHN-tahrs","","ah n t ah r s"],
+["third","teerts","","t ee r t s"],
+["fourth","KET-veerts","","k eh t · v ee r t s"],
+["fifth","pyaynkts","","p ee ay n k t s"],
+["sixth","ooshts","","oo sh · · t s"]],
+"f":[
+["the","stahs"],
+["commandment","PAH-lighps"],
+["tell","EN-ger-dows"],
+["one (accusative)/one","EYE-nahn"],
+["or/but","AH-der"],
+["two","dvy"]],
+"p":[
+["The first commandment.","stahs PEER-moys PAH-lighps."],
+["Tell one or two.","EN-ger-dows EYE-nahn AH-der dvy."]],
+"g":["Missing numbers","We know the ordinals because the ten commandments are numbered. Of the ordinary numbers only one, two, ten, a thousand and little else survive: nobody wrote down how to say “five”. With the second sentence, the priest asks the sinner to tell one or two sins."]},
+
+{"n":"Seventh to a thousand",
+"w":[
+["seventh","SEPT-mahs","","s eh p t m ah s"],
+["eighth","AHS-moos","","ah s m oo s"],
+["ninth","neh-VEENTS","","n eh v ee n t s"],
+["tenth","deh-SEEMTS","","d eh s · ee m t s"],
+["thousand","TOO-seem-tons","","t oo s ee m t oh n s"],
+["both","AH-by","","ah b · eye ·"]],
+"f":[
+["must not","NEE-too-rree"],
+["steal","RAHNKT-vay"],
+["kill","GAH-leent-vay"]],
+"p":[
+["You must not steal.","too NEE-too-rree RAHNKT-vay."],
+["You must not kill.","too NEE-too-rree GAH-leent-vay."]],
+"g":["Stealing with your hands","rānctwei, to steal, comes from rānkan, the hand. In Lithuanian today rinkti is “to gather”. The course does not give the numbers invented by those who are now trying to revive the language: only what is written down."]},
+
+{"n":"The farm",
+"w":[
+["dog","SOO-nees","","s oo n ee s"],
+["horse","SEER-gees","","s ee r g ee s"],
+["cow","KLEN-teh","","k l eh n t eh"],
+["sheep","KAHMS-tyahn","","k ah m s t ee ah n"],
+["goat","VOH-say","","v oh s eh eh"],
+["pig","SVEEN-tyahn","","s v ee n t ee ah n"]],
+"f":[
+["must (other spelling)/must","TOO-ray"],
+["to the","STES-moo"],
+["ox","KOOR-vahn"],
+["in the threshing place","AH-rryen"],
+["threshes","TLAH-koo"],
+["mouth (accusative)/mouth","OWS-teen"],
+["tie up","peh-RRAYST"]],
+"p":[
+["You must not tie up the mouth of the ox that threshes in the threshing place.","too TOO-ray STES-moo KOOR-vahn, kahs AH-rryen TLAH-koo, nee stahn OWS-teen peh-RRAYST."]],
+"g":["Mare's milk","aswinan, mare's milk, had a name of its own. A traveller of the 9th century, Wulfstan, tells that among these peoples the rich drank mare's milk, and the poor and the slaves, mead, and that they held horse races for the inheritance of the dead."]},
+
+{"n":"The wild forest",
+"w":[
+["forest","MEH-dyahn","","m eh d ee ah n"],
+["bear","KLOH-kees","","k l oh k ee s"],
+["wolf","VEEL-kees","","v ee l k ee s"],
+["aurochs","TOW-rees","","t ow · r ee s"],
+["fox","LAH-peh","","l ah p eh"],
+["hare","SAHS-nees","","s ah s n ee s"]],
+"f":[
+["aurochs (when calling)/aurochs","TOW-reh"],
+["not (other spelling)/not","neh"],
+["stand","STOH-nighs"],
+["under","poh"],
+["pine","PEE-ev-sen"]],
+"p":[
+["Aurochs, do not stand under the pine!","TOW-reh, neh STOH-nighs poh PEE-ev-sen!"]],
+"g":["The green border","A roadless forest separated the Prussians from Lithuania and Poland. The last aurochs, the wild bulls, lived there: the very last died in Poland in 1627. The sentence is from some verses found not long ago in a manuscript from Crete."]},
+
+{"n":"Trees",
+"w":[
+["tree","GAH-ryahn","","g ah r ee ah n"],
+["oak","AHN-soh-nees","","ah n s oh n ee s"],
+["birch","BER-seh","","b eh r s eh"],
+["lime tree","LEE-peh","","l ee p eh"],
+["fir","AH-dleh","","ah d · l eh"],
+["apple tree","VOH-bahl-neh","","v oh b ah l n eh"]],
+"f":[
+["lime tree (accusative)/lime tree","LAY-pen"],
+["in bloom","ZY-dyahnt"],
+["here","AH-khah"],
+["carries","PEH-dah"],
+["bee","BEH-teh"],
+["honey (other spelling)/honey","MEH-deh"]],
+"p":[
+["Stand under the lime tree in bloom.","STOH-nighs poh LAY-pen ZY-dyahnt."],
+["Here the bee carries honey.","AH-khah PEH-dah BEH-teh MEH-deh."]],
+"g":["The oak of Romuva","The chronicles tell that in Romuva there was an evergreen oak where a sacred fire burned and where the Krivis lived, the priest whom all the Balts obeyed “as Christians obey the pope”. The chronicler may have been exaggerating to make it sound like a rival to Rome."]},
+
+{"n":"The sky",
+"w":[
+["sky/heaven","DAHN-goos","","d ah n g oo s"],
+["sun","SOW-leh","","s ow · l eh"],
+["moon","MEH-neeg","","m eh n ee g"],
+["stars","LOWKS-nos","","l ow · ks n oh s"],
+["thunder","PER-koo-nees","","p eh r k oo n ee s"],
+["wind","VEH-troh","","v eh t r oh"]],
+"f":[
+["father (when calling)/father","TAH-vah"],
+["our (with ū)/our","NOO-son"],
+["are (you)/are","EH-say"],
+["in heaven","EN-dahn-gon"]],
+"p":[
+["Our father, you who are in heaven.","TAH-vah NOO-son, kahs too EH-say EN-dahn-gon."]],
+"g":["The god of thunder","percunis is thunder, and also the god: the Perkūnas of the Lithuanians and the Pērkons of the Latvians, who have their courses in this app. dangus is the sky and also the roof of the mouth."]},
+
+{"n":"Earth, water and fire",
+"w":[
+["earth","SAH-meh","","s ah m eh"],
+["hill","GRAH-bees","","g r ah b ee s"],
+["river","AH-peh","","ah p eh"],
+["lake","AH-sah-rahn","","ah s · ah r ah n"],
+["sea","LOO-ryy","","l oo r ee eye ·"],
+["fire","PAH-noh","","p ah n · oh"]],
+"f":[
+["oh","OH-khoh"],
+["my","moy"],
+["dear (other spelling)/dear","MEE-leh"],
+["holy","SHVAHN-teh"],
+["little fire","PAH-nee-keh"],
+["to you","TEH-bay"],
+["may go/go","ayt"],
+["long","EEL-gah"],
+["may live/live","GEE-vah-see"],
+["on earth","NOH-seh-myen"]],
+"p":[
+["Oh, my dear holy little fire!","OH-khoh moy MEE-leh SHVAHN-teh PAH-nee-keh!"],
+["That it may go well with you and you may live long on earth.","ky TEH-bay LAH-bahn ayt bheh EEL-gah GEE-vah-see NOH-seh-myen."]],
+"g":["The fire that moves house","Among the Sudovians, the bride wept as she took leave of her parents' hearth: “Who will look after you now, my dear holy little fire?”. panno is of the same family as Gothic fōn, and looks like no other Baltic word."]},
+
+{"n":"The year",
+"w":[
+["snow","SNY-gees","","s n eye · g ee s"],
+["rain","AH-gloh","","ah g l oh"],
+["ice","LAH-dees","","l ah d ee s"],
+["summer","DAH-gees","","d ah g ee s"],
+["autumn","AH-sah-nees","","ah s · ah n ee s"],
+["winter","SEH-moh","","s eh m oh"]],
+"f":[
+["God (in the catechism)/God","dayvs"],
+["gives","dahst"],
+["daily (other spelling)/daily","DAY-neh-nyen"],
+["bread (other spelling)/bread","GAY-tahn"]],
+"p":[
+["God gives daily bread.","dayvs dahst DAY-neh-nyen GAY-tahn."]],
+"g":["Two rains","The vocabulary notes two words: aglo, rain, and suge, “raining” or a shower. Spring does not appear among the seasons. semo, winter, is the same word as in Himalaya, “home of the snow”."]},
+
+{"n":"The week",
+"w":[
+["week","SAH-vy-teh","","s ah v eye · t eh"],
+["Sunday","NAH-deh-leh","","n ah d eh l eh"],
+["Monday","POH-nah-deh-leh","","p oh n ah d eh l eh"],
+["Thursday","KET-veer-tee-reh","","k eh t v ee r t ee r eh"],
+["Friday","PEN-teenks","","p eh n t ee n ks"],
+["Saturday","SAH-bah-tee-koh","","s ah b ah t ee k oh"]],
+"f":[
+["of rest","LAHN-kee-nahn"],
+["keep holy","SVEEN-teent"]],
+"p":[
+["You must keep holy the day of rest.","too TOO-rree stahn LAHN-kee-nahn DAY-nahn SVEEN-teent."]],
+"g":["Borrowed days","nadele is “the day of not working”, as in Polish and Belarusian. The names of the days came with Christianity, nearly all through the Slavs. sabatico is the Jewish Sabbath, and ketwirtire, the fourth day."]},
+
+{"n":"The head",
+"w":[
+["head","GLAH-voh","","g l ah v oh"],
+["eye","AH-geens","","ah g ee n s"],
+["ear","OW-seens","","ow · s ee n s"],
+["nose","NOH-zee","","n oh z ee"],
+["mouth","OWS-toh","","ow · s t oh"],
+["tooth","DAHN-tees","","d ah n t ee s"]],
+"f":[
+["all","VEE-sahs"],
+["eyes","AH-kees"],
+["wait","GYAY-dee"],
+["on you","NOH-tyen"]],
+"p":[
+["All eyes wait on you, lord.","VEE-sahs AH-kees GYAY-dee NOH-tyen, ree-KEES."]],
+"g":["Grace before meals","It was said before eating, standing and with folded hands. The Elbing vocabulary goes by subject, from God to the ants, and the body takes up more than a hundred words, down to earwax and the sole of the foot."]},
+
+{"n":"The body",
+"w":[
+["arm","EER-moh","","ee r m oh"],
+["finger","PEERS-ten","","p ee r s t eh n"],
+["foot","NAH-geh","","n ah g eh"],
+["heart","sayr","","s ay · r"],
+["blood","KROW-yoh","","k r ow · y oh"],
+["bone","KOW-lahn","","k ow · l ah n"]],
+"f":[
+["at last","eye-nah-VEE-dee"],
+["bone (other spelling)/bone","KOW-lay"],
+["of","EH-seh"],
+["my (several)/my","MAH-yahns"],
+["bones","KOW-leens"]],
+"p":[
+["This is at last bone of my bones.","stah ahst eye-nah-VEE-dee KOW-lay EH-seh MAH-yahns KOW-leens."]],
+"g":["Bone of my bones","Adam says it when he sees Eve. That piece of Genesis was read at weddings and is in the texts. seyr, heart, is related to the English word heart, and to Latin cor."]},
+
+{"n":"Colours",
+"w":[
+["white","GY-lees","","g eye · l ee s"],
+["black","KEERS-nahn","","k ee r s n ah n"],
+["red","VOR-myahn","","v oh r m y ah n"],
+["blue","GOH-leem-bahn","","g oh l ee m b ah n"],
+["yellow","GEH-lah-tee-nahn","","g eh l ah t ee n ah n"],
+["green","SAH-lee-gahn","","s ah l ee g ah n"]],
+"f":[
+["for certain","PEH-rahr-vees-koo"],
+["true","AHR-vee"]],
+"p":[
+["This is for certain true.","stah ahst PEH-rahr-vees-koo AHR-vee."]],
+"g":["Worm red","wormyan, red, comes from “worm”: the dye was taken from an insect that lives on roots. The same thing happens in English: vermilion comes from vermiculus, little worm, and crimson, from the kermes insect. golimban, blue, is the colour of a dove."]},
+
+{"n":"Saying and doing",
+"w":[
+["say","bee-LEET","","b ee l · ee t"],
+["hear","keer-DEET","","k ee r d ee t"],
+["teach","MOO-keent","","m oo k ee n t"],
+["eat","eest","","ee s t"],
+["drink (with ū)/drink","POO-ton","","p oo · t oh n"],
+["speak","gerbt","","g eh r b t"]],
+"f":[
+["say (command)/say","GER-dows"],
+["have done","seh-GEE-OONS"],
+["to me","MEH-nay"],
+["ordered","LY-pee-nons"]],
+"p":[
+["Say this.","GER-dows shahn."],
+["I have not done what they have ordered me.","ahs nee seh-GEE-OONS, kah sty MEH-nay LY-pee-nons."]],
+"g":["A servant's words","The second sentence is a servant's model confession: “I have not done what they ordered me, I have made them angry and made them curse”. Those who spoke Prussian were by then only serfs, and the catechism teaches them above all to obey."]},
+
+{"n":"Living and asking",
+"w":[
+["live","gee-VEET","","g ee v ee t"],
+["believe (infinitive)/believe","droo-VEET","","d r oo v ee t"],
+["ask/pray","MAH-dleet","","m ah d l ee t"],
+["love","mee-LEET","","m ee l ee · t"],
+["give (with ā)/give","daht","","d ah t"],
+["be","BOO-ton","","b oo t oh n"]],
+"f":[
+["thank","DEEN-kah-mah"],
+["comes/come","peh-RAYT"],
+["yours","tvighs"],
+["kingdom","reeks"]],
+"p":[
+["I thank you.","ahs DEEN-kah-mah TEH-bay."],
+["Come the kingdom of yours.","peh-RAYT tvighs reeks."]],
+"g":["Living looks alike","giwīt is the same verb as Latin vīvere, Russian жить and Greek bíos: they all come from a root of five thousand years ago, which you can see in this app in the Proto-Indo-European course. dīnkama and rijks, on the other hand, are loans from German."]},
+
+{"n":"Gods and devils",
+"w":[
+["god","DAY-vees","","d ay · v ee s"],
+["angel","RAH-pah","","r ah p ah"],
+["devil","PEE-kools","","p ee k · oo l s"],
+["hell","PEE-kools","","p ee k oo l s"],
+["soul","DOO-see","","d oo s ee"],
+["holy (other spelling)/holy","sveents","","s v ee n t s"]],
+"f":[
+["run","BAY-gay-teh"],
+["run (other spelling)/run","BAY-gay-teh"],
+["devils","PEH-koh-leh"],
+["our (in Grunau)/our","NOH-sen"],
+["lord (in Grunau)/lord","REE-kyeh"],
+["may give/give","DAH-seh"],
+["you (yet another object)/you","YOO-oo-mahs"],
+["his","SVAH-yahn"],
+["peace","PAH-koon"]],
+"p":[
+["Run, run, devils!","BAY-gay-teh, BAY-gay-teh, PEH-koh-leh!"],
+["This is our lord, our lord.","stah NOH-sen REE-kyeh, NOH-sen REE-kyeh."],
+["May God give you his peace.","dayvs DAH-seh YOO-oo-mahs SVAH-yahn PAH-koon."]],
+"g":["Out of the wedding","The Sudovians shouted the first sentence when they took the bride away, to frighten off evil spirits. Peckols was the god of the dead and of darkness; the priests turned him into the devil. According to a chronicler, three gods were worshipped at the oak of Romuva: that of thunder, that of the harvest and that of the dead."]},
+
+{"n":"Lords and serfs",
+"w":[
+["king","KOH-nah-gees","","k oh n ah g ee s"],
+["knight","VAHLD-vee-koh","","v ah l d v ee k oh"],
+["landlord/lord","REE-kees","","r ee k ee s"],
+["vassal","LOW-kee-nee-kees","","l ow · k ee n ee k ee s"],
+["freeman","TAH-loh-kee-nee-kees","","t ah l · oh k ee n ee k ee s"],
+["peasant","KOO-meh-tees","","k oo m eh t ee s"]],
+"f":[
+["give (to several)/give","DY-tee"],
+["emperor","KAY-seh-reen"],
+["of the","STAY-say"]],
+"p":[
+["Give to the emperor what is of the emperor.","DY-tee STES-moo KAY-seh-reen, kah STAY-say KAY-seh-reen ahst."]],
+"g":["The Teutonic Order","The knights arrived in 1230, called in by a Polish duke, and took fifty years to subdue the country. The Prussians rose several times; in the great uprising Herkus Monte, who had been schooled in Magdeburg, defeated them for thirteen years. Nobles who were baptized were allowed to keep land."]},
+
+{"n":"Weapons",
+"w":[
+["sword","KAH-lah-byahn","","k ah l ah b ee ah n"],
+["shield","STY-tahn","","s t eye · t ah n"],
+["helmet","SAHL-mees","","s ah l m ee s"],
+["lance","KEH-lyahn","","k eh l ee ah n"],
+["armour","SAHR-vees","","s ah r v ee s"],
+["coat of mail","BROO-nyos","","b r oo n y oh s"]],
+"f":[
+["carter","KEH-leh-ves-zeh"],
+["is arriving","PEH-ryot"]],
+"p":[
+["The carter is arriving, the carter is arriving!","KEH-leh-ves-zeh PEH-ryot, KEH-leh-ves-zeh PEH-ryot!"]],
+"g":["A wedding, not a battle","The shout announces the cart that brings the bride: people went out to meet it with a torch and a jug of beer. Many weapons have foreign names: brunyos is Gothic, and salmis, Germanic. The forts of earth and timber held out for years against the Order's catapults."]},
+
+{"n":"War",
+"w":[
+["military campaign","KAH-ryah-goh","","k ah r y ah g oh"],
+["camp","LEES-tsees","","l ee s ts ee s"],
+["war cry","VAH-kees","","v ah k · ee s"],
+["banner","TSEE-nyahn-goos","","ts ee n y ah n g oo s"],
+["voyage","AHRT-ves","","ah r t v eh s"],
+["death","GOH-lees","","g oh l ee s"]],
+"f":[
+["go","yays"],
+["thither","PRAY-pows"],
+["in","en"],
+["peace (other spelling)/peace","PAH-kahn"]],
+"p":[
+["Go thither in peace.","yays PRAY-pows en PAH-kahn."]],
+"g":["The journey to Prussia","During the 14th century nobles from all over Europe went to Prussia to make war on the Lithuanians as if they were going to a tournament. The Order gave banquets and handed out shields. Chaucer's knight in the “Canterbury Tales” has been there many times."]},
+
+{"n":"Trades",
+"w":[
+["smith","VOO-trees","","v oo t r ee s"],
+["weaver","TOO-koh-rees","","t oo k · oh r ee s"],
+["shoemaker","SHOO-vee-kees","","sh · · oo v ee k ee s"],
+["tanner","MEE-neeks","","m ee n ee ks"],
+["baker","PEH-koh-reh","","p eh k · oh r eh"],
+["hunter","MEH-dyes","","m eh d ee eh s"]],
+"f":[
+["worker","DEE-lahnts"],
+["of his","SVY-say"],
+["wage","AHL-gahs"],
+["worthy","verts"]],
+"p":[
+["A worker is worthy of his wage.","eyens DEE-lahnts ahst SVY-say AHL-gahs verts."]],
+"g":["Borrowed bakers","peccore is from Polish, and schuwikis, from German, but wutris, the smith, looks like no word of its neighbours. ālgas is related to Greek alphḗ, “gain”, and in Lithuanian alga is still the word for wages."]},
+
+{"n":"Metals",
+"w":[
+["gold","OW-sees","","ow · s ee s"],
+["silver","SEE-rah-plees","","s ee r ah p l ee s"],
+["iron","GEL-soh","","g eh l s oh"],
+["copper","VAHR-gyen","","v ah r g ee eh n"],
+["lead","AHL-vees","","ah l v ee s"],
+["tin","STAHRS-tees","","s t ah r s t ee s"]],
+"f":[
+["with","sen"],
+["gold (accusative)/gold","OW-seen"],
+["silver (accusative)/silver","SEE-rah-blahn"]],
+"p":[
+["Not with gold or silver.","nee sen OW-seen AH-der SEE-rah-blahn."]],
+"g":["The gold of the Baltic","The most precious thing on these coasts was amber, the resin of pines from forty million years ago, which was already reaching the Greece of Mycenae. The Order kept it all: whoever pocketed a piece from the beach risked the gallows. The Elbing vocabulary does not give the word."]},
+
+{"n":"The fields",
+"w":[
+["ploughland","SAH-myeh","","s ah m y eh"],
+["plough","PLOO-gees","","p l oo g ee s"],
+["rye","ROO-gees","","r oo g ee s"],
+["wheat","GY-dees","","g eye · d ee s"],
+["barley","MOH-ah-sees","","m oh ah s ee s"],
+["seed","SEH-men","","s eh m eh n"]],
+"f":[
+["cursed","per-klahn-TEETS"],
+["be (let it)/be","BOO-seh"],
+["field","lowks"],
+["sweat","prah-KIGHS-nahn"],
+["of your","TVY-seh"],
+["face","PROS-nahn"],
+["bread (with i)/bread","GAY-teen"],
+["eat (with w)/eat","EEST-veh"]],
+"p":[
+["Cursed be the field.","per-klahn-TEETS BOO-seh stahs lowks."],
+["In the sweat of your face you must eat your bread.","en prah-KIGHS-nahn TVY-seh PROS-nahn TOO-rree too TVAH-yahn GAY-teen EEST-veh."]],
+"g":["By the sweat of your brow","They are from Genesis, when God drives Adam out of paradise. They too were read at weddings, so that nobody should have any illusions. laucks is related to Latin lūcus, a sacred clearing in a wood."]},
+
+{"n":"The world",
+"w":[
+["world","SVEH-tahn","","s v eh t ah n"],
+["country","TOW-toh","","t ow · t oh"],
+["town","MES-tahn","","m eh s t ah n"],
+["village","KY-mees","","k eye · m ee s"],
+["path","LON-kee","","l oh n k ee"],
+["name","EM-nes","","eh m n eh s"]],
+"f":[
+["ask (command)/ask","MAH-dlee-tee"],
+["thus (other spelling)/so","teet"],
+["will have","VEERS-ty"],
+["you (without ū)/you","YOO-oos"],
+["received","EE-moo-sees"],
+["seek","low-KEE-tee"],
+["found","OW-pah-loo-sees"]],
+"p":[
+["Ask, so will you have received.","MAH-dlee-tee, teet VEERS-ty YOO-oos EE-moo-sees."],
+["Seek, so will you have found.","low-KEE-tee, teet VEERS-ty YOO-oos OW-pah-loo-sees."]],
+"g":["The last voice","Between 1709 and 1711 the plague killed a third of the country, and with it went the last speakers of Prussian. In a copy of the catechism somebody noted: “This old Prussian language is entirely lost”. Today a few dozen people have reconstructed it and speak it to their children."]}],
+
+"poemas":{"titulo":"What is left of Prussian","texto":"A student's joke, the Lord's Prayer of 1545, the creation of Eve and the children who come to Jesus. It is nearly all there is: the rest is vocabularies and the catechism. Tap a line to see the translation and the words.",
+"poemas":[
+{"a":"A student",
+"n":"The sponger",
+"d":"Prague, around 1369",
+"c":"It is in the margin of a book of physics, next to the drawing of a man making a gesture. It is the oldest text that survives in a Baltic language. There are doubts about the second line.",
+"v":[
+["Good health, sir!","KY-leh REH-kee-seh!",[["good health","KY-leh"],["sir","REH-kee-seh"]]],
+["You are no longer a good little fellow","TOH-neh-ahv LAH-boh-nah-kheh TEH-veh-lee-seh.",[["good little","LAH-boh-nah-kheh"],["fellow","TEH-veh-lee-seh"]]],
+["if you want to drink","eg KOY-teh POY-teh,",[["want","KOY-teh"],["drink","POY-teh"]]],
+["and do not want to give money.","NEE-koy-teh PAY-neh-gah DOY-teh.",[["money","PAY-neh-gah"],["give","DOY-teh"]]]],
+"q":[
+["What is he complaining about?","Someone who drinks and does not pay","A professor","The cold in Prague"],
+["Where was it written?","In the margin of a book","On a stone","On a sword"]]},
+
+{"a":"First catechism",
+"n":"Thawe nuson",
+"d":"Königsberg, 1545",
+"c":"Duke Albert had a catechism printed so that the peasants could understand it. It is from a different district than the one of 1561, and the words change: there tāwa noūson, here thawe nuson.",
+"v":[
+["Our father, who art in heaven.","TAH-veh NOO-son, kahs too AH-seh AHN-dahn-gon.",[["father","TAH-veh"],["our","NOO-son"],["in heaven","AHN-dahn-gon"]]],
+["Hallowed will be thy name.","SVEEN-teents veerst tvighs EH-mens.",[["hallowed","SVEEN-teents"],["name","EH-mens"]]],
+["Thy kingdom come.","PER-gays tvighs LAH-ayms.",[["come","PER-gays"],["kingdom, wealth","LAH-ayms"]]],
+["Thy will be done on earth as it is in heaven.","tvighs kvights OW-dah-say-seen nah SEH-may, kay AHN-dahn-gon.",[["will","kvights"],["may it happen","OW-dah-say-seen"],["earth","SEH-may"]]],
+["Our daily bread give us today.","NOO-sahn DAY-nee-nahn GAY-teen dighs NOO-mons SHEEN-day-nahn.",[["bread","GAY-teen"],["give","dighs"],["today","SHEEN-day-nahn"]]],
+["And forgive us our debts,","bhah AHT-ver-pays NOO-mahns NOO-son OW-show-teens,",[["forgive","AHT-ver-pays"],["debts","OW-show-teens"]]],
+["as we forgive our debtors.","ky mahs AHT-ver-pee-my NOO-son OW-showt-nee-kah-mahns.",[["forgive","AHT-ver-pee-my"],["debtors","OW-showt-nee-kah-mahns"]]],
+["And lead us not into temptation.","bhah nee VEH-dighs mahns EN-per-bahn-dahn.",[["lead","VEH-dighs"],["into temptation","EN-per-bahn-dahn"]]],
+["But deliver us from evil. Amen.","sklight ees RAHN-kays mahns AH-sah VAHR-gahn. AH-men.",[["deliver, gather","RAHN-kays"],["evil","VAHR-gahn"]]]],
+"q":[
+["What does geittin mean?","Bread","Father","Heaven"],
+["What are the auschautins?","The debts","The hands","The stars"]]},
+
+{"a":"Catechism of 1561",
+"n":"Bone of my bones",
+"d":"Genesis, 2, 18-24",
+"c":"It was read in front of the church, at weddings. It is slightly shortened. Abel Will translated word for word from Luther's German.",
+"v":[
+["And God, the lord, said: it is not good that man should be alone.","bheh dayvs ree-KEES BEE-lah: stah ahst nee LAH-bahn, ky stahs SMOO-nents eyens ahst.",[["said","BEE-lah"],["good","LAH-bahn"],["human being","SMOO-nents"],["alone, one","eyens"]]],
+["I want to make him a helper who may be with him.","ahs kvoy STES-moo EYE-nahn POH-gahl-bahn TEH-keent, KAH-vee-dah SOOR-gee TEH-nen BOO-say.",[["want","kvoy"],["helper","POH-gahl-bahn"],["make","TEH-keent"]]],
+["Then God let a deep sleep fall on man, and he fell asleep.","stvee dy dayvs EYE-nahn GEE-leen MY-goon kroot NOS-tahn SMOO-nen-tee-nahn, bheh tahns ees-mee-GAY.",[["deep","GEE-leen"],["sleep","MY-goon"],["fall","kroot"],["fell asleep","ees-mee-GAY"]]],
+["And he took one of his ribs.","bheh EE-mahts SVY-seh GRAY-vah-kow-leen EYE-nahn.",[["took","EE-mahts"],["rib, “crooked bone”","GRAY-vah-kow-leen"]]],
+["And God, the lord, built a woman from the rib.","bheh dayvs ree-KEES KOO-rah EYE-nahn GEH-nahn EH-ses-tahn GRAY-vah-kow-leen.",[["built","KOO-rah"],["woman","GEH-nahn"]]],
+["Then the man said: this is at last bone of my bones and flesh of my flesh.","stvee BEE-lah stahs SMOO-nents: stah ahst eye-nah-VEE-dee KOW-lay EH-seh MAH-yahns KOW-leens bheh men-SAH EH-seh MAH-yahn MEN-sahn.",[["bone","KOW-lay"],["flesh","men-SAH"]]],
+["That is why a man will leave his father and his mother and cling to his wife.","STEH-seh PAH-gahn veerst eyens veers SVAH-yahn TAH-vahn bheh MOO-teen poh-VYAYR-poons bheh en SVAH-yahs-moo GEH-nahn kah-BEE-OONS.",[["because of","PAH-gahn"],["man","veers"],["left","poh-VYAYR-poons"],["clung","kah-BEE-OONS"]]],
+["And they will be one flesh.","bheh sty veerst BOO-oons eyens MEN-sahs.",[["been","BOO-oons"],["flesh","MEN-sahs"]]]],
+"q":[
+["What is woman made of?","A rib","Clay","An oak"],
+["What happened to the man first?","He fell asleep","He fell from a tree","He went to the river"]]},
+
+{"a":"Catechism of 1561",
+"n":"Let the children come",
+"d":"Gospel of Mark, 10, 13-16",
+"c":"It was read at baptisms. malnijkiks, little child, is the tenderest word in the book, and it appears many times.",
+"v":[
+["At that time they brought little children to Jesus so that he should touch them.","ENS-tahn KAYR-dahn per-PEE-dy TEH-nay mahl-NEE-kee-kahns pray YEH-soom, ky tahns TEH-nahns too-RREE-ly EN-kow-seent.",[["time","KAYR-dahn"],["little children","mahl-NEE-kee-kahns"],["touch","EN-kow-seent"]]],
+["But when Jesus saw it, he grew angry and said to them:","KAH-den AH-der YEH-soos stahn VEE-dy, POS-tahn tahns neek-VY-teengs bheh bee-LAHTS pray TEH-nahns:",[["saw","VEE-dy"],["angry","neek-VY-teengs"],["said","bee-LAHTS"]]],
+["let the little children come to me and do not forbid them,","DY-tee stahns mahl-NEE-kee-kahns PRAY-myen peh-RAYT bheh NEE-drow-dyay-tee STAY-son,",[["let, give","DY-tee"],["to me","PRAY-myen"],["come","peh-RAYT"],["do not forbid","NEE-drow-dyay-tee"]]],
+["for theirs is the kingdom of God.","BEH-gee STAY-mahns ahst stahs REE-kee DAY-vahs.",[["for","BEH-gee"],["kingdom","REE-kee"],["of God","DAY-vahs"]]],
+["And he hugged them, laid his hand on them and blessed them.","bheh tahns poh-glah-BOO-deens bheh LAH-see-nah RAHN-kahn NOH-deens bheh ebsg-NAH-deens.",[["hugged them","poh-glah-BOO-deens"],["hand","RAHN-kahn"],["blessed them","ebsg-NAH-deens"]]]],
+"q":[
+["Why does Jesus grow angry?","Because they do not let the children come near","Because they make a noise","Because he is sleepy"],
+["What does he do in the end?","Hugs them","Sends them home","Gives them bread"]]}]},
+
+"info":{
+"familia": [
+"Indo-European",
+"Baltic",
+"West Baltic",
+"Old Prussian"
+],
+"hablantes": "Nobody since 1710",
+"detalle": "It is the only West Baltic language of which texts survive. Its living relatives are Lithuanian and Latvian, which are in this app, but they belong to the other branch, and their speakers would not understand a Prussian. Since the eighties a few enthusiasts and linguists have made up what was missing and speak a new Prussian. This course uses only the old one.",
+"historia": [
+"They lived between the Vistula and the Neman, in a dozen tribes: Pomesanians, Warmians, Natangians, Sambians, Sudovians. They sold amber, bred horses and were pagans. In 997 they killed Adalbert of Prague, who had gone to convert them.",
+"In 1230 the Teutonic Order arrived, with the black cross on the white cloak. It conquered the country in fifty years, in spite of several uprisings, and filled it with castles and German peasants. In 1525 the grand master became a Lutheran and a duke, and had catechisms printed for those who knew no German.",
+"Those who spoke Prussian were by then serfs. The language faded away during the 17th century, and the plague of 1709 to 1711 put an end to it. Meanwhile, in 1701, the duke had crowned himself king in Königsberg: the kingdom that came to unite Germany bore the name of the people that had vanished."
+],
+"fuentes": [
+[
+"Wikipedia: Old Prussian language",
+"https://en.wikipedia.org/wiki/Old_Prussian_language"
+],
+[
+"Wikipedia: Old Prussians",
+"https://en.wikipedia.org/wiki/Old_Prussians"
+],
+[
+"Universidad de Vilna: base de datos del prusiano",
+"http://www.prusistika.flf.vu.lt/"
+]
+]
+},
+
+"arte":"Sunset on the banks of the Nogat: the brick castle of Malbork and, in front, face to face, a knight of the Teutonic Order with a white cloak and a black cross and a bearded Prussian warrior with a wolfskin, a spear and an amber necklace; between them, a stone statue, and on the right, the sacred oak with a fire",
+
+"creditos":"# Sources of the Old Prussian course\n\nVariety: there is no single one. Nearly all the nouns are from the Elbing vocabulary, copied around 1400, which records the speech of Pomesania; nearly all the sentences, from the catechism of 1561, which records that of Sambia.\n\nSentences: none is invented or modern, and all of them were written in their own time. They were read in the [Old Prussian database](http://www.prusistika.flf.vu.lt/tekstai/paieska/) of Vilnius University, which gives the German original alongside, and on Wikipedia. They are whole sentences or an unbroken piece of a longer one. Capitals, punctuation and some letters have been made uniform: s instead of ſ, and u or j where the printer used v or i. All the rest is as in the source, with its mistakes and its various ways of writing the same word.\n\nThe translations were written for the course, with the German text alongside, and keep close to the letter.\n\nTexts: the Basel epigram; the Lord's Prayer from the first catechism, of 1545, where one misprint, audangon for andangon, has been corrected, and two shortened passages from the catechism of 1561, on pages 101 and 111 to 113.\n\nWords: from the [Elbing vocabulary](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=E&puslapis=170) and the catechism, compared with the [English Wiktionary](https://en.wiktionary.org/wiki/Category:Old_Prussian_lemmas) (CC BY-SA 4.0). The copyist made mistakes, and it is not quite known what some words meant.\n\nThe pronunciation was adapted from the Spanish version of the course. It is very approximate. The people who wrote these texts were German, and they are read in the German way of that time: w is v, sch is sh. The line marks a long vowel, and nearly always the strong syllable. Where there is no line, the stress goes on the first syllable, which is only the most likely.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No specialist has reviewed them.\n\nFlag (`banderas/prusia.svg`): that of the Kingdom of Prussia at the end of the 19th century, with the black eagle, drawn for the app. It is not that of the Old Prussians, who had none: the kingdom was German and only inherited their name. The eagle is indeed old: according to tradition, the emperor gave it to the grand master of the Order in the 13th century.\n\nCover and border: drawn for the app, with the castle of Malbork, a knight of the Teutonic Order, a Prussian warrior, the sacred oak and a stone statue like those they call “Prussian women”.\n\n## Good health, sir\n- Ja, mijls rikijs. — Yes, dear sir. (catechism of 1561, page 71, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=71))\n- Kayle rekyse! — Good health, sir! (Basel epigram, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=BPT&puslapis=1))\n- Kails naussen gnigethe! — Good health, our friend! (Sudovian Book, by Hieronymus Maletius, 16th century, on [Wikipedia](https://en.wikipedia.org/wiki/Old_Prussian_language))\n\n## I and you\n- As druwē. — I believe. (catechism of 1561, page 39, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=39))\n- Druwēse tu? — Do you believe? (catechism of 1561, page 71, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=71))\n- As madli wans. — I beg you. (catechism of 1561, page 67, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=67))\n\n## Questions\n- Ka ast sta billīton? — What is this to say? (catechism of 1561, page 27, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=27))\n- Kawīdai ast stai? — Which ones are those? (catechism of 1561, page 61, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=61))\n- Kai audāst sien sta? — How does this happen? (catechism of 1561, page 49, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=49))\n\n## The family\n- Mijls brāti! — Dear brother! (catechism of 1561, page 67, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=67))\n- Tou turri twaian tāwan bhe mūtien smūnint. — You must honour your father and your mother. (catechism of 1561, page 29, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=29))\n\n## People\n- Mijlas ginnis! — Dear friends! (catechism of 1561, page 113, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=113))\n- Jous wijrai, milijti ioūsans gennans! — You husbands, love your wives! (catechism of 1561, page 103, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=103))\n\n## The house\n- Etwerreis stan wartin. — Open the door. (catechism of 1561, pages 117 and 119, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=117))\n- Tīt wīrst labbai stalliuns enstan buttan. — So it will be standing well in the house. (catechism of 1561, page 97, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=97))\n\n## Bread\n- Nouson deinennin geitien dais noūmans schan deinan. — Our daily bread give us this day. (catechism of 1561, page 53, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=53))\n\n## Beer\n- Eg koyte poyte, nykoyte pênega doyte. — If you want to drink, you do not want to give money. (Basel epigram, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=BPT&puslapis=1))\n- Kails poskails, ains par antres! — Health after health, one after another! (Sudovian Book, by Hieronymus Maletius, 16th century, on [Wikipedia](https://en.wikipedia.org/wiki/Old_Prussian_language))\n\n## First to sixth\n- Stas pirmois pallaips. — The first commandment. (catechism of 1561, page 27, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=27))\n- Engerdaus ainan adder dwai. — Tell one or two. (catechism of 1561, page 69, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=69))\n\n## Seventh to a thousand\n- Tou niturri rānctwei. — You must not steal. (catechism of 1561, page 33, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=33))\n- Tou niturri gallintwei. — You must not kill. (catechism of 1561, page 31, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=31))\n\n## The farm\n- Tu turei stesmu kurwan, kas arrien tlāku, ni stan āustin perrēist. — You must not tie up the mouth of the ox that threshes in the threshing place. (catechism of 1561, page 89, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=89))\n\n## The wild forest\n- Thaure, ne stonais po pievssen! — Aurochs, do not stand under the pine! (verses from the Cretan manuscript, on [Wikipedia](https://en.wikipedia.org/wiki/Old_Prussian_language))\n\n## Trees\n- Stonais po leipen zaidiant. — Stand under the lime tree in bloom. (verses from the Cretan manuscript, on [Wikipedia](https://en.wikipedia.org/wiki/Old_Prussian_language))\n- Acha peda bete medde. — Here the bee carries honey. (verses from the Cretan manuscript, on [Wikipedia](https://en.wikipedia.org/wiki/Old_Prussian_language))\n\n## The sky\n- Tāwa noūson, kas tu essei endangon. — Our father, you who are in heaven. (catechism of 1561, page 47, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=47))\n\n## Earth, water and fire\n- Ocho moy myle schwante panicke! — Oh, my dear holy little fire! (Sudovian Book, by Hieronymus Maletius, 16th century, on [Wikipedia](https://en.wikipedia.org/wiki/Old_Prussian_language))\n- Kai tebbei labban ēit bhe ilga gīwasi nosemmien. — That it may go well with you and you may live long on earth. (catechism of 1561, page 95, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=95))\n\n## The year\n- Deiws dāst deinennien geitan. — God gives daily bread. (catechism of 1561, page 53, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=53))\n\n## The week\n- Tou turri stan lānkinan deinan swintint. — You must keep holy the day of rest. (catechism of 1561, page 29, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=29))\n\n## The head\n- Wissas ackis giēidi notien, rikijs. — All eyes wait on you, lord. (catechism of 1561, page 83, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=83))\n\n## The body\n- Sta ast ainawijdi kaulei esse maians kaūlins. — This is at last bone of my bones. (catechism of 1561, page 101, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=101))\n\n## Colours\n- Sta ast perarwisku arwi. — This is for certain true. (catechism of 1561, page 41, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=41))\n\n## Saying and doing\n- Gerdaus schan. — Say this. (catechism of 1561, page 67, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=67))\n- As ni seggīuns, ka stai mennei laipinnons. — I have not done what they have ordered me. (catechism of 1561, page 67, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=67))\n\n## Living and asking\n- As dīnkama tebbei. — I thank you. (catechism of 1561, page 81, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=81))\n- Perēit twais rijks. — Come the kingdom of yours. (catechism of 1561, page 49, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=49))\n\n## Gods and devils\n- Beigeite, beygeyte, peckolle! — Run, run, devils! (Sudovian Book, by Hieronymus Maletius, 16th century, on [Wikipedia](https://en.wikipedia.org/wiki/Old_Prussian_language))\n- Sta nossen rickie, nossen rickie. — This is our lord, our lord. (Simon Grunau, chronicle, around 1520, on [Wikipedia](https://en.wikipedia.org/wiki/Old_Prussian_language))\n- Deiws dase ioumas swaian packun. — May God give you his peace. (catechism of 1561, page 109, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=109))\n\n## Lords and serfs\n- Dāiti stesmu keiserin, ka steisei keiserin ast. — Give to the emperor what is of the emperor. (catechism of 1561, page 91, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=91))\n\n## Weapons\n- Kellewesze perioth, kellewesze perioth! — The carter is arriving, the carter is arriving! (Sudovian Book, by Hieronymus Maletius, 16th century, on [Wikipedia](https://en.wikipedia.org/wiki/Old_Prussian_language))\n\n## War\n- Jeis preipaus en packan. — Go thither in peace. (catechism of 1561, page 71, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=71))\n\n## Trades\n- Ains dīlants ast swaisei ālgas werts. — A worker is worthy of his wage. (catechism of 1561, page 87, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=87))\n\n## Metals\n- Ni sen ausin adder sirablan. — Not with gold or silver. (catechism of 1561, page 43, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=43))\n\n## The fields\n- Perklantīts bouse stas laucks. — Cursed be the field. (catechism of 1561, page 105, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=105))\n- En prakāisnan twaise prosnan turri tu twaian geitin istwe. — In the sweat of your face you must eat your bread. (catechism of 1561, page 105, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=105))\n\n## The world\n- Madliti, tijt wīrstai ious immusis. — Ask, so will you have received. (catechism of 1561, page 117, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=117))\n- Laukijti, tijt wīrstai ious aupallusis. — Seek, so will you have found. (catechism of 1561, page 117, in the [Vilnius database](http://www.prusistika.flf.vu.lt/tekstai/paieska/?saltinis=III&puslapis=117))\n"}

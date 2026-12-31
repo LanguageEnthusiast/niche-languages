@@ -1,0 +1,29 @@
+{
+"familia": [
+"Indoeuropea",
+"Báltica",
+"Báltica occidental",
+"Prusiano antiguo"
+],
+"hablantes": "Nadie desde 1710",
+"detalle": "Es la única lengua báltica occidental de la que quedan textos. Sus parientes vivos son el lituano y el letón, que están en esta app, pero son de la otra rama, y no se entenderían con un prusiano. Desde los años ochenta, unos pocos aficionados y lingüistas han inventado lo que faltaba y hablan un prusiano nuevo. Este curso solo usa el antiguo.",
+"historia": [
+"Vivían entre el Vístula y el Niemen, en una docena de tribus: pomesanos, varmios, natangos, sambios, sudovios. Vendían ámbar, criaban caballos y eran paganos. En 997 mataron a Adalberto de Praga, que había ido a convertirlos.",
+"En 1230 llegó la Orden Teutónica, con la cruz negra sobre la capa blanca. Conquistó el país en cincuenta años, a pesar de varias rebeliones, y lo llenó de castillos y de campesinos alemanes. En 1525 el gran maestre se hizo luterano y duque, y mandó imprimir catecismos para los que no sabían alemán.",
+"Los que hablaban prusiano eran ya siervos. La lengua se fue apagando durante el siglo XVII, y la peste de 1709 a 1711 acabó con ella. Mientras tanto, en 1701, el duque se había coronado rey en Königsberg: el reino que llegó a unir Alemania llevaba el nombre del pueblo que había desaparecido."
+],
+"fuentes": [
+[
+"Wikipedia: Old Prussian language",
+"https://en.wikipedia.org/wiki/Old_Prussian_language"
+],
+[
+"Wikipedia: Old Prussians",
+"https://en.wikipedia.org/wiki/Old_Prussians"
+],
+[
+"Universidad de Vilna: base de datos del prusiano",
+"http://www.prusistika.flf.vu.lt/"
+]
+]
+}

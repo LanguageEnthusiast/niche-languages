@@ -1,0 +1,575 @@
+{"niveles":[
+["A0","El roble de Romuva","Saludar, la familia, la casa, el pan y la cerveza y los mandamientos.",[0,1,2,3,4,5,6,7,8,9]],
+["A1","La selva","La granja, los animales del bosque, los árboles, el cielo, el año, el cuerpo y los colores.",[10,11,12,13,14,15,16,17,18,19]],
+["A2","La Orden Teutónica","Los verbos, los dioses, los señores y los siervos, las armas, los oficios y el campo.",[20,21,22,23,24,25,26,27,28,29]]],
+"lecciones":[
+{"n":"Salud, señor",
+"w":[
+["kails","kails","sano/salud","k ai · l s",""],
+["ja","ya","sí","y a",""],
+["ni","ni","no","n i",""],
+["labban","lában","bueno/bien","l a b · a n",""],
+["mijls","miils","querido","m ii · l s",""],
+["rikijs","rikíis","señor","r i k ii · s",""]],
+"f":[
+["kayle","káile","salud (al saludar)/salud","",""],
+["rekyse","rékise","señor (al saludar)/señor","",""],
+["naussen","náusen","nuestro","",""],
+["gnigethe","gníguete","amigo","",""]],
+"p":[
+["Ja, mijls rikijs.","ya, miils rikíis.","Sí, querido señor.",[]],
+["Kayle rekyse!","káile rékise!","¡Salud, señor!",[]],
+["Kails naussen gnigethe!","kails náusen gníguete!","¡Salud, amigo nuestro!",[]]],
+"g":["Los primeros prusianos","Los prusianos antiguos no eran alemanes: eran un pueblo báltico, primo de lituanos y letones. Los caballeros teutones los conquistaron en el siglo XIII, y los alemanes que llegaron después se quedaron hasta con su nombre. Kayle rekyse lo escribió un estudiante hacia 1369, y es la frase báltica más antigua que se conserva.",[0,1,2]]},
+
+{"n":"Yo y tú",
+"w":[
+["as","as","yo","a s",""],
+["tu","tu","tú","t u",""],
+["tāns","taans","él","t aa n s",""],
+["mes","mes","nosotros","m e s",""],
+["ioūs","iúus","vosotros","i uu · s",""],
+["tennei","ténei","ellos","t e n · ei ·",""]],
+"f":[
+["druwē","druvée","creo","",""],
+["druwēse","druvéese","crees","",""],
+["madli","mádli","ruego","",""],
+["wans","vans","a vosotros","",""]],
+"p":[
+["As druwē.","as druvée.","Yo creo.",[]],
+["Druwēse tu?","druvéese tu?","¿Crees tú?",[]],
+["As madli wans.","as mádli vans.","Yo os ruego a vosotros.",[]]],
+"g":["Un traductor que no sabía","Casi todas las frases vienen del catecismo de 1561. Lo tradujo el cura Abel Will, que apenas sabía prusiano, con un campesino, Paul Megott, que se lo iba diciendo. Will escribía lo que oía, a la alemana, y por eso la misma palabra sale escrita de varias maneras.",[0,1,2]]},
+
+{"n":"Preguntas",
+"w":[
+["kas","kas","quién","k a s",""],
+["ka","ka","qué","k a",""],
+["quei","kvei","dónde","kv · ei ·",""],
+["kai","kai","cómo/que","k ai ·",""],
+["kaden","káden","cuándo","k a d e n",""],
+["kawijds","kavíids","cuál","k a v ii · d s",""]],
+"f":[
+["ast","ast","es","",""],
+["sta","sta","esto","",""],
+["billīton","bilíiton","decir","",""],
+["kawīdai","kavíidai","cuáles","",""],
+["stai","stai","esos","",""],
+["audāst","audáast","sucede","",""],
+["sien","síen","se","",""]],
+"p":[
+["Ka ast sta billīton?","ka ast sta bilíiton?","¿Qué es decir esto?",[]],
+["Kawīdai ast stai?","kavíidai ast stai?","¿Cuáles son esos?",[]],
+["Kai audāst sien sta?","kai audáast síen sta?","¿Cómo sucede esto?",[]]],
+"g":["¿Qué quiere decir?","Ka ast sta billīton? sale docenas de veces en el catecismo: el padre lo preguntaba después de cada mandamiento, y los hijos contestaban de memoria. En la frase, ast vale para «es» y para «son».",[0,1,2]]},
+
+{"n":"La familia",
+"w":[
+["towis","tóvis","padre","t o v i s",""],
+["mothe","móte","madre","m o t · e",""],
+["brote","bróte","hermano","b r o t e",""],
+["swestro","svéstro","hermana","s v e s t r o",""],
+["wayklis","váiklis","hijo","v ai · k l i s",""],
+["duckti","dúkti","hija","d u k · t i",""]],
+"f":[
+["brāti","bráati","hermano (al llamar)/hermano","",""],
+["tou","tuu","tú (otra grafía)/tú","",""],
+["turri","túrri","debes/tienen","",""],
+["twaian","tváian","tu","",""],
+["tāwan","táavan","al padre","",""],
+["bhe","bhe","y","",""],
+["mūtien","múutien","a la madre","",""],
+["smūnint","smúunint","honrar","",""]],
+"p":[
+["Mijls brāti!","miils bráati!","¡Querido hermano!",[]],
+["Tou turri twaian tāwan bhe mūtien smūnint.","tuu túrri tváian táavan bhe múutien smúunint.","Tú debes honrar a tu padre y a tu madre.",[]]],
+"g":["Dos libros, dos prusianos","brote y swestro son de un vocabulario de ochocientas palabras copiado hacia 1400 en Marienburgo y encontrado en Elbing. Las frases son de otra comarca y de siglo y medio más tarde. El curso mezcla los dos, porque no hay más.",[0,1]]},
+
+{"n":"La gente",
+"w":[
+["smoy","smoi","hombre","s m oi ·",""],
+["genno","guéno","mujer","g e n · o",""],
+["maldenikis","máldenikis","niño","m a l d e n i k i s",""],
+["mergo","mérgo","muchacha","m e r g o",""],
+["gewineis","guévineis","criado","g e v i n ei · s",""],
+["waispattin","váispatin","señora de la casa","v ai · s p a t · i n",""]],
+"f":[
+["mijlas","míilas","queridos","",""],
+["ginnis","guínis","amigos","",""],
+["jous","yuus","vosotros (otra grafía)/vosotros","",""],
+["wijrai","víirai","maridos/hombres","",""],
+["milijti","milíiti","amad","",""],
+["ioūsans","iúusans","a vuestras","",""],
+["gennans","guénans","mujeres","",""]],
+"p":[
+["Mijlas ginnis!","míilas guínis!","¡Queridos amigos!",[]],
+["Jous wijrai, milijti ioūsans gennans!","yuus víirai, milíiti iúusans guénans!","¡Vosotros, maridos, amad a vuestras mujeres!",[]]],
+"g":["Mujer, reina","genno es pariente del griego gynḗ, de donde vienen «ginecólogo» y «misógino», y del inglés queen. waispattin, la señora de la casa, es casi la misma palabra que en sánscrito, viśpátnī: tres mil años y siete mil kilómetros de distancia.",[0,1]]},
+
+{"n":"La casa",
+"w":[
+["buttan","bútan","casa","b u t · a n",""],
+["warto","várto","puerta","v a r t o",""],
+["lanxto","lánksto","ventana","l a n ks t o",""],
+["stalis","stális","mesa","s t a l i s",""],
+["lasto","lásto","cama","l a s t o",""],
+["stogis","stóguis","tejado","s t o g i s",""]],
+"f":[
+["etwerreis","étverreis","abre","",""],
+["stan","stan","la/el (acusativo)","",""],
+["wartin","vártin","puerta (acusativo)/puerta","",""],
+["tīt","tiit","así","",""],
+["wīrst","viirst","será/estará","",""],
+["labbai","lábai","bien (en un verbo)/bien","",""],
+["stalliuns","stáliuns","en pie","",""],
+["enstan","énstan","en la","",""]],
+"p":[
+["Etwerreis stan wartin.","étverreis stan vártin.","Abre la puerta.",[]],
+["Tīt wīrst labbai stalliuns enstan buttan.","tiit viirst lábai stáliuns énstan bútan.","Así todo estará bien en pie en la casa.",[]]],
+"g":["Granjas y fuertes","Vivían en granjas sueltas y aldeas, con un fuerte de tierra y madera al que huir. No tenían rey ni un Estado común: eran una docena de tribus, y eso fue lo que las perdió. La segunda frase cierra los consejos del catecismo para la familia.",[0,1]]},
+
+{"n":"El pan",
+"w":[
+["geytye","guéitye","pan","g ei · t y e",""],
+["menso","ménso","carne","m e n s o",""],
+["suckis","súkis","pez","s u k · i s",""],
+["suris","súris","queso","s u r i s",""],
+["woble","vóble","manzana","v o b l e",""],
+["dadan","dádan","leche","d a d a n",""]],
+"f":[
+["nouson","núuson","nuestro (otra grafía)/nuestro","",""],
+["deinennin","déinenin","de cada día","",""],
+["geitien","guéitien","pan (acusativo)/pan","",""],
+["dais","dais","da","",""],
+["noūmans","núumans","a nosotros","",""],
+["schan","shan","este","",""],
+["deinan","déinan","día","",""]],
+"p":[
+["Nouson deinennin geitien dais noūmans schan deinan.","núuson déinenin guéitien dais núumans shan déinan.","Nuestro pan de cada día da a nosotros este día.",[]]],
+"g":["Un padrenuestro para lingüistas","El padrenuestro es el texto que más se tradujo en Europa, y gracias a él conocemos lenguas de las que no queda casi nada más. Del prusiano hay cinco o seis versiones. Una, de 1545, está entera en los textos.",[0]]},
+
+{"n":"La cerveza",
+"w":[
+["piwis","pívis","cerveza","p i v i s",""],
+["wundan","vúndan","agua","v u n d a n",""],
+["alu","álu","hidromiel","a l u",""],
+["winis","vínis","vino","v i n i s",""],
+["meddo","médo","miel","m e d · o",""],
+["kragis","kráguis","jarra","k r a g i s",""]],
+"f":[
+["eg","eg","si","",""],
+["koyte","kóite","quieres","",""],
+["poyte","póite","beber","",""],
+["nykoyte","níkoite","no quieres","",""],
+["pênega","péenega","dinero","",""],
+["doyte","dóite","dar","",""],
+["poskails","póskails","tras salud","",""],
+["ains","ains","uno","",""],
+["par","par","por/tras","",""],
+["antres","ántres","otro","",""]],
+"p":[
+["Eg koyte poyte, nykoyte pênega doyte.","eg kóite póite, níkoite péenega dóite.","Si quieres beber, no quieres dar dinero.",[]],
+["Kails poskails, ains par antres!","kails póskails, ains par ántres!","¡Salud tras salud, uno por otro!",[]]],
+"g":["El gorrón de Praga","La primera frase sigue a Kayle rekyse: es la burla a un compañero que bebe y no paga, escrita en el margen de un libro de física. La segunda es un brindis de los sudovios, los últimos paganos, con el que se bebía por turnos.",[0,1]]},
+
+{"n":"Del primero al sexto",
+"w":[
+["pirmois","pírmois","primero","p i r m oi · s",""],
+["antars","ántars","segundo","a n t a r s",""],
+["tīrts","tiirts","tercero","t ii r t s",""],
+["kettwirts","kétvirts","cuarto","k e t · v i r t s",""],
+["piēncts","piéenkts","quinto","p i ee n k t s",""],
+["uschts","ushts","sexto","u sh · · t s",""]],
+"f":[
+["stas","stas","el","",""],
+["pallaips","pálaips","mandamiento","",""],
+["engerdaus","énguerdaus","cuenta (di)/cuenta","",""],
+["ainan","áinan","uno (acusativo)/uno","",""],
+["adder","áder","o/pero","",""],
+["dwai","dvai","dos","",""]],
+"p":[
+["Stas pirmois pallaips.","stas pírmois pálaips.","El primer mandamiento.",[]],
+["Engerdaus ainan adder dwai.","énguerdaus áinan áder dvai.","Cuenta uno o dos.",[]]],
+"g":["Números que faltan","Conocemos los ordinales porque los diez mandamientos van numerados. De los números normales solo se conservan uno, dos, diez, mil y poco más: nadie apuntó cómo se decía «cinco». Con la segunda frase, el cura pide al pecador que cuente uno o dos pecados.",[0,1]]},
+
+{"n":"Del séptimo al mil",
+"w":[
+["septmas","séptmas","séptimo","s e p t m a s",""],
+["asmus","ásmus","octavo","a s m u s",""],
+["newīnts","nevíints","noveno","n e v ii n t s",""],
+["dessīmts","desíimts","décimo","d e s · ii m t s",""],
+["tūsimtons","túusimtons","mil","t uu s i m t o n s",""],
+["abbai","ábai","ambos","a b · ai ·",""]],
+"f":[
+["niturri","níturri","no debes","",""],
+["rānctwei","ráanktvei","robar","",""],
+["gallintwei","gálintvei","matar","",""]],
+"p":[
+["Tou niturri rānctwei.","tuu níturri ráanktvei.","Tú no debes robar.",[]],
+["Tou niturri gallintwei.","tuu níturri gálintvei.","Tú no debes matar.",[]]],
+"g":["Robar con las manos","rānctwei, robar, viene de rānkan, la mano. Hoy en lituano rinkti es «recoger». El curso no pone los números que han inventado los que hoy intentan resucitar la lengua: solo lo que está escrito.",[0,1]]},
+
+{"n":"La granja",
+"w":[
+["sunis","súnis","perro","s u n i s",""],
+["sirgis","sírguis","caballo","s i r g i s",""],
+["klente","klénte","vaca","k l e n t e",""],
+["camstian","kámstian","oveja","k a m s t i a n",""],
+["wosee","vósee","cabra","v o s e e",""],
+["swintian","svíntian","cerdo","s v i n t i a n",""]],
+"f":[
+["turei","túrei","debes (otra grafía)/debes","",""],
+["stesmu","stésmu","al","",""],
+["kurwan","kúrvan","buey","",""],
+["arrien","árrien","en la era","",""],
+["tlāku","tláaku","trilla","",""],
+["āustin","áaustin","boca (acusativo)/boca","",""],
+["perrēist","perréist","atar","",""]],
+"p":[
+["Tu turei stesmu kurwan, kas arrien tlāku, ni stan āustin perrēist.","tu túrei stésmu kúrvan, kas árrien tláaku, ni stan áaustin perréist.","Tú no debes atar la boca al buey que trilla en la era.",[]]],
+"g":["Leche de yegua","aswinan, la leche de yegua, tenía nombre propio. Un viajero del siglo IX, Wulfstan, cuenta que entre estas gentes los ricos bebían leche de yegua, y los pobres y los esclavos, hidromiel, y que hacían carreras de caballos por la herencia de los muertos.",[0]]},
+
+{"n":"La selva",
+"w":[
+["median","médian","bosque","m e d i a n",""],
+["clokis","klókis","oso","k l o k i s",""],
+["wilkis","vílkis","lobo","v i l k i s",""],
+["tauris","táuris","uro","t au · r i s",""],
+["lape","lápe","zorro","l a p e",""],
+["sasnis","sásnis","liebre","s a s n i s",""]],
+"f":[
+["thaure","táure","uro (al llamar)/uro","",""],
+["ne","ne","no (otra grafía)/no","",""],
+["stonais","stónais","te pares/párate","",""],
+["po","po","bajo","",""],
+["pievssen","píevsen","pino","",""]],
+"p":[
+["Thaure, ne stonais po pievssen!","táure, ne stónais po píevsen!","¡Uro, no te pares bajo el pino!",[]]],
+"g":["La frontera verde","Una selva sin caminos separaba a los prusianos de Lituania y de Polonia. Allí vivieron los últimos uros, los toros salvajes: el último murió en Polonia en 1627. La frase es de unos versos encontrados hace poco en un manuscrito de Creta.",[0]]},
+
+{"n":"Los árboles",
+"w":[
+["garian","gárian","árbol","g a r i a n",""],
+["ansonis","ánsonis","roble","a n s o n i s",""],
+["berse","bérse","abedul","b e r s e",""],
+["lipe","lípe","tilo","l i p e",""],
+["addle","ádle","abeto","a d · l e",""],
+["wobalne","vóbalne","manzano","v o b a l n e",""]],
+"f":[
+["leipen","léipen","tilo (acusativo)/tilo","",""],
+["zaidiant","záidiant","en flor","",""],
+["acha","ája","aquí","",""],
+["peda","péda","lleva","",""],
+["bete","béte","abeja","",""],
+["medde","méde","miel (otra grafía)/miel","",""]],
+"p":[
+["Stonais po leipen zaidiant.","stónais po léipen záidiant.","Párate bajo el tilo en flor.",[]],
+["Acha peda bete medde.","ája péda béte méde.","Aquí la abeja lleva miel.",[]]],
+"g":["El roble de Romuva","Cuentan las crónicas que en Romuva había un roble siempre verde donde ardía un fuego sagrado y vivía el Krivis, el sacerdote al que obedecían todos los bálticos «como los cristianos al papa». Puede que el cronista exagerase para que sonara a rival de Roma.",[0,1]]},
+
+{"n":"El cielo",
+"w":[
+["dangus","dángus","cielo","d a n g u s",""],
+["saule","sáule","sol","s au · l e",""],
+["menig","ménig","luna","m e n i g",""],
+["lauxnos","láuksnos","estrellas","l au · ks n o s",""],
+["percunis","pérkunis","trueno","p e r k u n i s",""],
+["wetro","vétro","viento","v e t r o",""]],
+"f":[
+["tāwa","táava","padre (al llamar)/padre","",""],
+["noūson","núuson","nuestro (con ū)/nuestro","",""],
+["essei","ései","estás","",""],
+["endangon","éndangon","en el cielo","",""]],
+"p":[
+["Tāwa noūson, kas tu essei endangon.","táava núuson, kas tu ései éndangon.","Padre nuestro, tú que estás en el cielo.",[]]],
+"g":["El dios del trueno","percunis es el trueno, y también el dios: el Perkūnas de los lituanos y el Pērkons de los letones, que tienen su curso en esta app. dangus es el cielo y también el paladar, «el cielo de la boca», igual que en español.",[0]]},
+
+{"n":"Tierra, agua y fuego",
+"w":[
+["same","sáme","tierra","s a m e",""],
+["grabis","grábis","monte","g r a b i s",""],
+["ape","ápe","río","a p e",""],
+["assaran","ásaran","lago","a s · a r a n",""],
+["luriay","lúriai","mar","l u r i ai ·",""],
+["panno","páno","fuego","p a n · o",""]],
+"f":[
+["ocho","ójo","oh","",""],
+["moy","moi","mi","",""],
+["myle","míle","querido (otra grafía)/querido","",""],
+["schwante","shvánte","santo","",""],
+["panicke","pánike","fueguito","",""],
+["tebbei","tébei","a ti","",""],
+["ēit","eit","vaya","",""],
+["ilga","ílga","mucho tiempo","",""],
+["gīwasi","guíivasi","vivas","",""],
+["nosemmien","nósemien","en la tierra","",""]],
+"p":[
+["Ocho moy myle schwante panicke!","ójo moi míle shvánte pánike!","¡Oh, mi querido santo fueguito!",[]],
+["Kai tebbei labban ēit bhe ilga gīwasi nosemmien.","kai tébei lában eit bhe ílga guíivasi nósemien.","Que a ti te vaya bien y vivas mucho tiempo en la tierra.",[]]],
+"g":["El fuego que se muda","Entre los sudovios, la novia se despedía llorando del hogar de sus padres: «¿Quién te cuidará ahora, mi querido santo fueguito?». panno es de la misma familia que el gótico fōn y no se parece a ninguna otra palabra báltica.",[0,1]]},
+
+{"n":"El año",
+"w":[
+["snaygis","snáiguis","nieve","s n ai · g i s",""],
+["aglo","áglo","lluvia","a g l o",""],
+["ladis","ládis","hielo","l a d i s",""],
+["dagis","dáguis","verano","d a g i s",""],
+["assanis","ásanis","otoño","a s · a n i s",""],
+["semo","sémo","invierno","s e m o",""]],
+"f":[
+["deiws","deivs","Dios (en el catecismo)/Dios","",""],
+["dāst","daast","da (él)/da","",""],
+["deinennien","déinenien","de cada día (otra grafía)/de cada día","",""],
+["geitan","guéitan","pan (otra grafía)/pan","",""]],
+"p":[
+["Deiws dāst deinennien geitan.","deivs daast déinenien guéitan.","Dios da el pan de cada día.",[]]],
+"g":["Dos lluvias","El vocabulario apunta dos palabras: aglo, la lluvia, y suge, «llueve» o el chaparrón. La primavera no aparece entre las estaciones. semo, el invierno, es la misma palabra que Himalaya, «morada de la nieve».",[0]]},
+
+{"n":"La semana",
+"w":[
+["sawayte","sávaite","semana","s a v ai · t e",""],
+["nadele","nádele","domingo","n a d e l e",""],
+["ponadele","pónadele","lunes","p o n a d e l e",""],
+["ketwirtire","kétvirtire","jueves","k e t v i r t i r e",""],
+["pentinx","péntinks","viernes","p e n t i n ks",""],
+["sabatico","sábatiko","sábado","s a b a t i k o",""]],
+"f":[
+["lānkinan","láankinan","de fiesta","",""],
+["swintint","svíntint","santificar","",""]],
+"p":[
+["Tou turri stan lānkinan deinan swintint.","tuu túrri stan láankinan déinan svíntint.","Tú debes santificar el día de fiesta.",[]]],
+"g":["Días prestados","nadele es «el día de no hacer», como en polaco y en bielorruso. Los nombres de los días llegaron con el cristianismo, casi todos por los eslavos. sabatico es el sábado judío, y ketwirtire, el cuarto día.",[0]]},
+
+{"n":"La cabeza",
+"w":[
+["glawo","glávo","cabeza","g l a v o",""],
+["agins","águins","ojo","a g i n s",""],
+["ausins","áusins","oreja","au · s i n s",""],
+["nozy","nózi","nariz","n o z i",""],
+["austo","áusto","boca","au · s t o",""],
+["dantis","dántis","diente","d a n t i s",""]],
+"f":[
+["wissas","vísas","todos","",""],
+["ackis","ákis","ojos","",""],
+["giēidi","guiéidi","esperan","",""],
+["notien","nótien","en ti","",""]],
+"p":[
+["Wissas ackis giēidi notien, rikijs.","vísas ákis guiéidi nótien, rikíis.","Todos los ojos esperan en ti, señor.",[]]],
+"g":["La bendición de la mesa","Se decía antes de comer, de pie y con las manos juntas. El vocabulario de Elbing va por temas, de Dios a las hormigas, y el cuerpo ocupa más de cien palabras, hasta la cera de los oídos y la suela del pie.",[0]]},
+
+{"n":"El cuerpo",
+"w":[
+["irmo","írmo","brazo","i r m o",""],
+["pirsten","pírsten","dedo","p i r s t e n",""],
+["nage","nágue","pie","n a g e",""],
+["seyr","seir","corazón","s ei · r",""],
+["crauyo","kráuyo","sangre","k r au · y o",""],
+["caulan","káulan","hueso","k au · l a n",""]],
+"f":[
+["ainawijdi","ainavíidi","igual/al fin","",""],
+["kaulei","káulei","hueso (otra grafía)/hueso","",""],
+["esse","ése","de","",""],
+["maians","máians","mis","",""],
+["kaūlins","káulins","huesos","",""]],
+"p":[
+["Sta ast ainawijdi kaulei esse maians kaūlins.","sta ast ainavíidi káulei ése máians káulins.","Esto es al fin hueso de mis huesos.",[]]],
+"g":["Hueso de mis huesos","Lo dice Adán cuando ve a Eva. Ese trozo del Génesis se leía en las bodas y está en los textos. seyr, corazón, es pariente del latín cor, del inglés heart y del español «corazón».",[0]]},
+
+{"n":"Los colores",
+"w":[
+["gaylis","gáilis","blanco","g ai · l i s",""],
+["kirsnan","kírsnan","negro","k i r s n a n",""],
+["wormyan","vórmyan","rojo","v o r m y a n",""],
+["golimban","gólimban","azul","g o l i m b a n",""],
+["gelatynan","guélatinan","amarillo","g e l a t i n a n",""],
+["saligan","sáligan","verde","s a l i g a n",""]],
+"f":[
+["perarwisku","pérarvisku","con seguridad","",""],
+["arwi","árvi","verdad","",""]],
+"p":[
+["Sta ast perarwisku arwi.","sta ast pérarvisku árvi.","Esto es verdad con seguridad.",[]]],
+"g":["Rojo gusano","wormyan, rojo, viene de «gusano»: el tinte se sacaba de una cochinilla que vive en las raíces. Pasa igual en español: «bermejo» viene de vermiculus, gusanito, y carmesí, del quermes. golimban, azul, es color de paloma.",[0]]},
+
+{"n":"Decir y hacer",
+"w":[
+["billīt","bilíit","decir (del todo)/decir","b i l · ii t",""],
+["kirdīt","kirdíit","oír","k i r d ii t",""],
+["mukint","múkint","enseñar","m u k i n t",""],
+["īst","iist","comer","ii s t",""],
+["poūton","púuton","beber (con ū)/beber","p uu · t o n",""],
+["gerbt","guerbt","hablar","g e r b t",""]],
+"f":[
+["gerdaus","guérdaus","di","",""],
+["seggīuns","seguíiuns","he hecho","",""],
+["mennei","ménei","a mí","",""],
+["laipinnons","láipinons","mandado","",""]],
+"p":[
+["Gerdaus schan.","guérdaus shan.","Di esto.",[]],
+["As ni seggīuns, ka stai mennei laipinnons.","as ni seguíiuns, ka stai ménei láipinons.","Yo no he hecho lo que ellos me han mandado a mí.",[]]],
+"g":["Palabras de criado","Lo segundo es la confesión modelo de un criado: «No he hecho lo que me mandaron, los he enfadado y los he hecho maldecir». Los que hablaban prusiano eran ya solo siervos, y el catecismo les enseña sobre todo a obedecer.",[0,1]]},
+
+{"n":"Vivir y pedir",
+"w":[
+["giwīt","guivíit","vivir","g i v ii t",""],
+["druwīt","druvíit","creer","d r u v ii t",""],
+["madlit","mádlit","pedir/rezar","m a d l i t",""],
+["milijt","milíit","amar","m i l ii · t",""],
+["dāt","daat","dar (con ā)/dar","d aa t",""],
+["būton","búuton","ser","b uu t o n",""]],
+"f":[
+["dīnkama","díinkama","doy gracias","",""],
+["perēit","peréit","viene/venga","",""],
+["twais","tvais","tuyo","",""],
+["rijks","riiks","reino","",""]],
+"p":[
+["As dīnkama tebbei.","as díinkama tébei.","Yo te doy gracias a ti.",[]],
+["Perēit twais rijks.","peréit tvais riiks.","Venga el reino tuyo.",[]]],
+"g":["Vivir se parece","giwīt es el mismo verbo que el latín vīvere, el ruso жить y el griego bíos: todos salen de una raíz de hace cinco mil años, que en la app puedes ver en el curso de protoindoeuropeo. dīnkama y rijks, en cambio, son préstamos del alemán.",[0,1]]},
+
+{"n":"Dioses y diablos",
+"w":[
+["deywis","déivis","dios","d ei · v i s",""],
+["rapa","rápa","ángel","r a p a",""],
+["pickuls","píkuls","diablo","p i k · u l s",""],
+["pyculs","píkuls","infierno","p i k u l s",""],
+["dusi","dúsi","alma","d u s i",""],
+["swints","svints","santo (otra grafía)/santo","s v i n t s",""]],
+"f":[
+["beigeite","béigueite","corred","",""],
+["beygeyte","béigueite","corred (otra grafía)/corred","",""],
+["peckolle","pékole","diablos","",""],
+["nossen","nósen","nuestro (en Grunau)/nuestro","",""],
+["rickie","ríkie","señor (en Grunau)/señor","",""],
+["dase","dáse","dé","",""],
+["ioumas","íuumas","a vosotros (otra grafía)/os","",""],
+["swaian","sváian","su","",""],
+["packun","pákun","paz","",""]],
+"p":[
+["Beigeite, beygeyte, peckolle!","béigueite, béigueite, pékole!","¡Corred, corred, diablos!",[]],
+["Sta nossen rickie, nossen rickie.","sta nósen ríkie, nósen ríkie.","Este es nuestro señor, nuestro señor.",[]],
+["Deiws dase ioumas swaian packun.","deivs dáse íuumas sváian pákun.","Dios os dé su paz.",[]]],
+"g":["Fuera de la boda","Los sudovios gritaban lo primero al llevar a la novia, para espantar a los malos espíritus. Peckols era el dios de los muertos y de la oscuridad; los curas lo convirtieron en el diablo. Según un cronista, en el roble de Romuva se adoraba a tres dioses: el del trueno, el de las cosechas y el de los muertos.",[0,1,2]]},
+
+{"n":"Señores y siervos",
+"w":[
+["konagis","kónaguis","rey","k o n a g i s",""],
+["waldwico","váldviko","caballero","v a l d v i k o",""],
+["rikis","ríkis","señor de tierras/señor","r i k i s",""],
+["laukinikis","láukinikis","vasallo","l au · k i n i k i s",""],
+["tallokinikis","tálokinikis","hombre libre","t a l · o k i n i k i s",""],
+["kumetis","kúmetis","campesino","k u m e t i s",""]],
+"f":[
+["dāiti","dáiti","dad","",""],
+["keiserin","kéiserin","emperador","",""],
+["steisei","stéisei","del","",""]],
+"p":[
+["Dāiti stesmu keiserin, ka steisei keiserin ast.","dáiti stésmu kéiserin, ka stéisei kéiserin ast.","Dad al emperador lo que es del emperador.",[]]],
+"g":["La Orden Teutónica","Los caballeros llegaron en 1230, llamados por un duque polaco, y tardaron cincuenta años en someter el país. Los prusianos se levantaron varias veces; en la gran revuelta, Herkus Monte, educado en Magdeburgo, los derrotó durante trece años. A los nobles que se bautizaban les dejaban tierras.",[0]]},
+
+{"n":"Las armas",
+"w":[
+["kalabian","kálabian","espada","k a l a b i a n",""],
+["staytan","stáitan","escudo","s t ai · t a n",""],
+["salmis","sálmis","yelmo","s a l m i s",""],
+["kelian","kélian","lanza","k e l i a n",""],
+["sarwis","sárvis","armadura","s a r v i s",""],
+["brunyos","brúnyos","cota de malla","b r u n y o s",""]],
+"f":[
+["kellewesze","kélevesze","carretero","",""],
+["perioth","périot","llega","",""]],
+"p":[
+["Kellewesze perioth, kellewesze perioth!","kélevesze périot, kélevesze périot!","¡El carretero llega, el carretero llega!",[]]],
+"g":["Boda, no batalla","El grito anuncia al carro que trae a la novia: salían a recibirlo con una antorcha y una jarra de cerveza. Muchas armas tienen nombre de fuera: brunyos es gótico, y salmis, germánico. Los fuertes de tierra y madera aguantaron años contra las catapultas de la Orden.",[0]]},
+
+{"n":"La guerra",
+"w":[
+["karyago","káryago","campaña militar","k a r y a g o",""],
+["liscis","lístsis","campamento","l i s ts i s",""],
+["wackis","vákis","grito de guerra","v a k · i s",""],
+["cinyangus","tsínyangus","bandera","ts i n y a n g u s",""],
+["artwes","ártves","viaje por mar","a r t v e s",""],
+["golis","gólis","muerte","g o l i s",""]],
+"f":[
+["jeis","yeis","ve","",""],
+["preipaus","préipaus","allá","",""],
+["en","en","en","",""],
+["packan","pákan","paz (otra grafía)/paz","",""]],
+"p":[
+["Jeis preipaus en packan.","yeis préipaus en pákan.","Ve allá en paz.",[]]],
+"g":["El viaje a Prusia","Durante el siglo XIV, nobles de toda Europa iban a Prusia a guerrear contra los lituanos como quien va a un torneo. La Orden montaba banquetes y repartía escudos. Chaucer hace que su caballero de los «Cuentos de Canterbury» haya estado allí varias veces.",[0]]},
+
+{"n":"Los oficios",
+"w":[
+["wutris","vútris","herrero","v u t r i s",""],
+["tuckoris","túkoris","tejedor","t u k · o r i s",""],
+["schuwikis","shúvikis","zapatero","sh · · u v i k i s",""],
+["mynix","míniks","curtidor","m i n i ks",""],
+["peccore","pékore","panadero","p e k · o r e",""],
+["medies","médies","cazador","m e d i e s",""]],
+"f":[
+["dīlants","díilants","trabajador","",""],
+["swaisei","sváisei","de su","",""],
+["ālgas","áalgas","salario","",""],
+["werts","verts","digno","",""]],
+"p":[
+["Ains dīlants ast swaisei ālgas werts.","ains díilants ast sváisei áalgas verts.","Un trabajador es digno de su salario.",[]]],
+"g":["Panaderos prestados","peccore es del polaco, y schuwikis, del alemán, pero wutris, el herrero, no se parece a ninguna palabra de sus vecinos. ālgas es pariente del griego alphḗ, «ganancia», y vale también para el sueldo en lituano: alga.",[0]]},
+
+{"n":"Los metales",
+"w":[
+["ausis","áusis","oro","au · s i s",""],
+["siraplis","síraplis","plata","s i r a p l i s",""],
+["gelso","guélso","hierro","g e l s o",""],
+["wargien","várguien","cobre","v a r g i e n",""],
+["alwis","álvis","plomo","a l v i s",""],
+["starstis","stárstis","estaño","s t a r s t i s",""]],
+"f":[
+["sen","sen","con","",""],
+["ausin","áusin","oro (acusativo)/oro","",""],
+["sirablan","sírablan","plata (acusativo)/plata","",""]],
+"p":[
+["Ni sen ausin adder sirablan.","ni sen áusin áder sírablan.","No con oro o plata.",[]]],
+"g":["El oro del Báltico","Lo más valioso de estas costas era el ámbar, resina de pinos de hace cuarenta millones de años, que llegaba ya a la Grecia de Micenas. La Orden se lo quedó todo: quien guardaba un trozo de la playa se jugaba la horca. El vocabulario de Elbing no trae la palabra.",[0]]},
+
+{"n":"El campo",
+"w":[
+["samye","sámye","campo de labor","s a m y e",""],
+["plugis","plúguis","arado","p l u g i s",""],
+["rugis","rúguis","centeno","r u g i s",""],
+["gaydis","gáidis","trigo","g ai · d i s",""],
+["moasis","móasis","cebada","m o a s i s",""],
+["semen","sémen","semilla","s e m e n",""]],
+"f":[
+["perklantīts","perklantíits","maldito","",""],
+["bouse","búuse","sea","",""],
+["laucks","lauks","campo","",""],
+["prakāisnan","prakáisnan","sudor","",""],
+["twaise","tváise","de tu","",""],
+["prosnan","prósnan","cara","",""],
+["geitin","guéitin","pan (con i)/pan","",""],
+["istwe","ístve","comer (con w)/comer","",""]],
+"p":[
+["Perklantīts bouse stas laucks.","perklantíits búuse stas lauks.","Maldito sea el campo.",[]],
+["En prakāisnan twaise prosnan turri tu twaian geitin istwe.","en prakáisnan tváise prósnan túrri tu tváian guéitin ístve.","En el sudor de tu cara debes comer tu pan.",[]]],
+"g":["Con el sudor de tu frente","Son del Génesis, cuando Dios echa a Adán del paraíso. También se leían en las bodas, para que nadie se hiciera ilusiones. laucks es pariente del latín lūcus, un claro sagrado del bosque.",[0,1]]},
+
+{"n":"El mundo",
+"w":[
+["swetan","svétan","mundo","s v e t a n",""],
+["tauto","táuto","país","t au · t o",""],
+["mestan","méstan","ciudad","m e s t a n",""],
+["caymis","káimis","aldea","k ai · m i s",""],
+["lonki","lónki","sendero","l o n k i",""],
+["emnes","émnes","nombre","e m n e s",""]],
+"f":[
+["madliti","mádliti","pedid","",""],
+["tijt","tiit","así (otra grafía)/así","",""],
+["wīrstai","víirstai","seréis/iréis a","",""],
+["ious","íuus","vosotros (sin ū)/vosotros","",""],
+["immusis","ímusis","recibido","",""],
+["laukijti","laukíiti","buscad","",""],
+["aupallusis","áupalusis","encontrado","",""]],
+"p":[
+["Madliti, tijt wīrstai ious immusis.","mádliti, tiit víirstai íuus ímusis.","Pedid, y así vosotros habréis recibido.",[]],
+["Laukijti, tijt wīrstai ious aupallusis.","laukíiti, tiit víirstai íuus áupalusis.","Buscad, y así vosotros habréis encontrado.",[]]],
+"g":["La última voz","Entre 1709 y 1711 la peste mató a un tercio del país, y con ella se fueron los últimos que hablaban prusiano. En una copia del catecismo alguien anotó: «Esta vieja lengua prusiana se ha perdido del todo». Hoy unas decenas de personas la han reconstruido y hablan con ella a sus hijos.",[0,1]]}]}

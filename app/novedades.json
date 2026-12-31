@@ -1,4 +1,7 @@
 [
+{"id":3,"fecha":"2026-12-31","que":[
+{"c":"la","es":"Curso nuevo: 48 lecciones con frases de Plauto, César, Séneca y Catulo.","en":"New course: 48 lessons with sentences by Plautus, Caesar, Seneca and Catullus."},
+{"c":"prg","es":"Curso nuevo: 30 lecciones de la lengua báltica que desapareció hacia 1710.","en":"New course: 30 lessons of the Baltic language that disappeared around 1710."}]},
 {"id":2,"fecha":"2026-12-31","que":[
 {"c":"be","es":"Curso nuevo: 46 lecciones en cirílico, con poemas de Kupala y Bahdanóvich y un lobo que prefiere la libertad.","en":"New course: 46 lessons in Cyrillic, with poems by Kupala and Bahdanovich and a wolf who prefers freedom."}]},
 {"id":1,"fecha":"2026-12-31","que":[

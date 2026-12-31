@@ -1,0 +1,65 @@
+{"titulo":"Lo que queda del prusiano",
+"texto":"La broma de un estudiante, el padrenuestro de 1545, la creación de Eva y los niños que se acercan a Jesús. Es casi todo lo que hay: el resto son vocabularios y el catecismo. Toca una línea para ver la traducción y las palabras.",
+
+"poemas":[
+{"a":"Un estudiante",
+"n":"El gorrón",
+"d":"Praga, hacia 1369",
+"c":"Está en el margen de un libro de física, junto al dibujo de un hombre que hace un gesto. Es el texto más antiguo que se conserva en una lengua báltica. Hay dudas sobre la segunda línea.",
+"v":[
+["Kayle rekyse!","káile rékise!","¡Salud, señor!",[["kayle","káile","salud"],["rekyse","rékise","señor"]]],
+["Thoneaw labonache thewelyse.","tóneav lábonaje tévelise.","Ya no eres un buen compañero",[["labonache","lábonaje","buenecito"],["thewelyse","tévelise","compañero"]]],
+["Eg koyte poyte,","eg kóite póite,","si quieres beber",[["koyte","kóite","quieres"],["poyte","póite","beber"]]],
+["nykoyte pênega doyte.","níkoite péenega dóite.","y no quieres dar dinero.",[["pênega","péenega","dinero"],["doyte","dóite","dar"]]]],
+"q":[
+["¿De qué se queja?","De uno que bebe y no paga","De un profesor","Del frío de Praga"],
+["¿Dónde estaba escrito?","En el margen de un libro","En una piedra","En una espada"]]},
+
+{"a":"Primer catecismo",
+"n":"Thawe nuson",
+"d":"Königsberg, 1545",
+"c":"El duque Alberto mandó imprimir un catecismo para que los campesinos lo entendieran. Es de otra comarca que el de 1561, y las palabras cambian: allí tāwa noūson, aquí thawe nuson.",
+"v":[
+["Thawe nuson, kas thu asse andangon.","táve núson, kas tu áse ándangon.","Padre nuestro, que estás en el cielo.",[["thawe","táve","padre"],["nuson","núson","nuestro"],["andangon","ándangon","en el cielo"]]],
+["Swintints wirst twais emmens.","svíntints virst tvais émens.","Santificado será tu nombre.",[["swintints","svíntints","santificado"],["emmens","émens","nombre"]]],
+["Pergeis twais laeims.","pérgueis tvais láeims.","Venga tu reino.",[["pergeis","pérgueis","venga"],["laeims","láeims","reino, riqueza"]]],
+["Twais quaits audasseisin na semmey, key andangon.","tvais kvaits áudaseisin na sémei, kei ándangon.","Hágase tu voluntad en la tierra como en el cielo.",[["quaits","kvaits","voluntad"],["audasseisin","áudaseisin","que suceda"],["semmey","sémei","tierra"]]],
+["Nusan deininan geittin dais numons schindeinan.","núsan déininan guéitin dais númons shíndeinan.","Nuestro pan diario danos hoy.",[["geittin","guéitin","pan"],["dais","dais","da"],["schindeinan","shíndeinan","hoy"]]],
+["Bha atwerpeis noumans nuson auschautins,","bha átverpeis núumans núson áushautins,","Y perdónanos nuestras deudas,",[["atwerpeis","átverpeis","perdona"],["auschautins","áushautins","deudas"]]],
+["kay mas atwerpimay nuson auschautnikamans.","kai mas átverpimai núson áushautnikamans.","como nosotros perdonamos a nuestros deudores.",[["atwerpimay","átverpimai","perdonamos"],["auschautnikamans","áushautnikamans","deudores"]]],
+["Bha ny wedais mans enperbandan.","bha ni védais mans énperbandan.","Y no nos lleves a la tentación.",[["wedais","védais","lleves"],["enperbandan","énperbandan","a la tentación"]]],
+["Sclait is rankeis mans assa wargan. Amen.","sklait is ránkeis mans ása várgan. ámen.","Sino líbranos del mal. Amén.",[["rankeis","ránkeis","libra, recoge"],["wargan","várgan","mal"]]]],
+"q":[
+["¿Qué quiere decir geittin?","Pan","Padre","Cielo"],
+["¿Qué son las auschautins?","Las deudas","Las manos","Las estrellas"]]},
+
+{"a":"Catecismo de 1561",
+"n":"Hueso de mis huesos",
+"d":"Génesis, 2, 18-24",
+"c":"Se leía delante de la iglesia, en las bodas. Va algo acortado. Abel Will tradujo palabra por palabra del alemán de Lutero.",
+"v":[
+["Bhe deiws rikijs billa: sta ast ni labban, kai stas smunents ains ast.","bhe deivs rikíis bíla: sta ast ni lában, kai stas smúnents ains ast.","Y dijo Dios, el señor: no es bueno que el hombre esté solo.",[["billa","bíla","dijo"],["labban","lában","bueno"],["smunents","smúnents","ser humano"],["ains","ains","solo, uno"]]],
+["As quoi stesmu ainan pogalban teckint, kawida surgi tennen boūsei.","as kvoi stésmu áinan pógalban tékint, kávida súrgui ténen búusei.","Quiero hacerle una ayuda que esté junto a él.",[["quoi","kvoi","quiero"],["pogalban","pógalban","ayuda"],["teckint","tékint","hacer"]]],
+["Stwi dai deiws ainan gillin maiggun krūt nostan smunentinan, bhe tans ismigē.","stvi dai deivs áinan guílin máigun kruut nóstan smúnentinan, bhe tans ismiguée.","Entonces Dios hizo caer sobre el hombre un sueño profundo, y se durmió.",[["gillin","guílin","profundo"],["maiggun","máigun","sueño"],["krūt","kruut","caer"],["ismigē","ismiguée","se durmió"]]],
+["Bhe immats swaise grēiwakaulin ainan.","bhe ímats sváise gréivakaulin áinan.","Y le cogió una de sus costillas.",[["immats","ímats","cogió"],["grēiwakaulin","gréivakaulin","costilla, «hueso torcido»"]]],
+["Bhe deiws rikijs kūra ainan gennan essestan greiwakaulin.","bhe deivs rikíis kúura áinan guénan ésestan gréivakaulin.","Y Dios, el señor, construyó una mujer de la costilla.",[["kūra","kúura","construyó"],["gennan","guénan","mujer"]]],
+["Stwi billa stas smunents: sta ast ainawijdi kaulei esse maians kaūlins bhe mensā esse maian mensan.","stvi bíla stas smúnents: sta ast ainavíidi káulei ése máians káulins bhe mensáa ése máian ménsan.","Entonces dijo el hombre: esto es al fin hueso de mis huesos y carne de mi carne.",[["kaulei","káulei","hueso"],["mensā","mensáa","carne"]]],
+["Stesse paggan wīrst ains wirs swaian tawan bhe mūtin powiērpuns bhe en swaiasmu gennan kabīuns.","stése págan viirst ains virs sváian távan bhe múutin poviéerpuns bhe en sváiasmu guénan kabíiuns.","Por eso el hombre dejará a su padre y a su madre y se unirá a su mujer.",[["paggan","págan","a causa de"],["wirs","virs","hombre"],["powiērpuns","poviéerpuns","dejado"],["kabīuns","kabíiuns","colgado"]]],
+["Bhe stai wīrst boūuns ains mensas.","bhe stai viirst búuuns ains ménsas.","Y serán una carne.",[["boūuns","búuuns","sido"],["mensas","ménsas","carne"]]]],
+"q":[
+["¿De qué está hecha la mujer?","De una costilla","De barro","De un roble"],
+["¿Qué le pasó antes al hombre?","Que se durmió","Que se cayó de un árbol","Que se fue al río"]]},
+
+{"a":"Catecismo de 1561",
+"n":"Dejad que vengan los niños",
+"d":"Evangelio de Marcos, 10, 13-16",
+"c":"Se leía en los bautizos. malnijkiks, niñito, es la palabra más tierna del libro, y sale muchas veces.",
+"v":[
+["Enstan kērdan perpīdai tennei malnijkikans prei Jesum, kai tāns tennans turrīlai enkausint.","énstan kéerdan perpíidai ténei malníikikans prei yésum, kai taans ténans turríilai énkausint.","En aquel tiempo llevaron niñitos a Jesús para que los tocara.",[["kērdan","kéerdan","tiempo"],["malnijkikans","malníikikans","niñitos"],["enkausint","énkausint","tocar"]]],
+["Kaden adder Jesus stan widdai, postan tans niquāitings bhe billāts prei tennans:","káden áder yésus stan vídai, póstan tans nikváitings bhe biláats prei ténans:","Pero cuando Jesús lo vio, se enfadó y les dijo:",[["widdai","vídai","vio"],["niquāitings","nikváitings","enfadado"],["billāts","biláats","dijo"]]],
+["Dāiti stans malnijkikans prēmien perēit bhe nidraudieiti steison,","dáiti stans malníikikans préemien peréit bhe nídraudieiti stéison,","dejad que los niñitos vengan a mí y no se lo prohibáis,",[["dāiti","dáiti","dejad, dad"],["prēmien","préemien","a mí"],["perēit","peréit","venir"],["nidraudieiti","nídraudieiti","no prohibáis"]]],
+["beggi stēimans ast stas rīki deiwas.","bégui stéimans ast stas ríiki déivas.","pues de ellos es el reino de Dios.",[["beggi","bégui","pues"],["rīki","ríiki","reino"],["deiwas","déivas","de Dios"]]],
+["Bhe tans poglabūdins bhe lasinna rānkan nodins bhe ebsgnādins.","bhe tans poglabúudins bhe lásina ráankan nódins bhe ebsgnáadins.","Y los abrazó, les puso la mano encima y los bendijo.",[["poglabūdins","poglabúudins","los abrazó"],["rānkan","ráankan","mano"],["ebsgnādins","ebsgnáadins","los bendijo"]]]],
+"q":[
+["¿Por qué se enfada Jesús?","Porque no dejan acercarse a los niños","Porque hacen ruido","Porque tiene sueño"],
+["¿Qué hace al final?","Los abraza","Los manda a casa","Les da pan"]]}]}

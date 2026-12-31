@@ -1,0 +1,1121 @@
+{"niveles":[
+["Recruit","Greetings, family, the house, food, numbers, animals, the sky and the day."],
+["The Appian Way","The face and the body, verbs, the city, money, clothes, love, doctors and books."],
+["The eagles of Rome","The legion, war, Caesar, the gladiators, the gods, fortune, the poets and Cicero."]],
+
+"lecciones":[
+{"n":"Hello, recruit",
+"w":[
+["hello","SAL-way","","s ah l w ay"],
+["hello (to several)/hello","sal-WAY-teh","","s ah l w ay t eh"],
+["goodbye","WAH-lay","","w ah l ay"],
+["please","KWY-soh","","kw · eye · s oh"],
+["so/yes","IH-tah","","ee t ah"],
+["no/not","nohn","","n oh n"]],
+"f":[
+["young man","ah-doo-LAYS-kayns"],
+["girls","poo-EL-ly"],
+["now/already","yam"],
+["well","BEH-neh"],
+["is","est"]],
+"p":[
+["Hello, young man.","SAL-way, ah-doo-LAYS-kayns."],
+["Hello, girls.","sal-WAY-teh, poo-EL-ly."],
+["Goodbye now.","yam WAH-lay."],
+["So it is.","IH-tah est."]],
+"g":["May you be healthy","salvē means “be healthy”, and valē, “be strong”. There was no word for “yes”: people said ita, “so”, or repeated the verb. The course uses the Latin of Rome between the years 200 BC and AD 120."]},
+
+{"n":"I and you",
+"w":[
+["I","EH-goh","","eh g oh"],
+["you (one person)/you","too","","t oo"],
+["we","nohs","","n oh s"],
+["you (several)/you","wohs","","w oh s"],
+["he/that","IL-leh","","ee l l eh"],
+["she/that","IL-lah","","ee l l ah"]],
+"f":[
+["and/also","et"],
+["am","soom"]],
+"p":[
+["I am.","EH-goh soom."],
+["Hello to you also.","et too SAL-way."],
+["I and you.","EH-goh et too."],
+["Not I.","nohn EH-goh."]],
+"g":["The person is inside","sum is already “I am”: ego is only said to insist. The line above a vowel means that it is long and lasts twice as much. The Romans hardly ever marked it; the course does, because it changes the meaning and the stress."]},
+
+{"n":"Questions",
+"w":[
+["who","kwis","","kw · ee s"],
+["what","kwid","","kw · ee d"],
+["where","OO-bih","","oo b ee"],
+["where from","OON-deh","","oo n d eh"],
+["why","koor","","k oo r"],
+["where to","kwoh","","kw · oh"]],
+"f":[
+["this (person)/this","hik"],
+["this (thing)/this","hok"],
+["are","es"],
+["want (you)/want","wees"]],
+"p":[
+["Who is this?","kwis hik est?"],
+["What is this?","kwid hok est?"],
+["Where are you?","OO-bih too es?"],
+["Where is it from?","OON-deh est?"],
+["Why do you not want to?","koor nohn wees?"]],
+"g":["Plautus in the street","Nearly all the easy sentences in the course are from the comedies of Plautus, from around 200 BC: clever slaves, boastful soldiers and stingy old men who talk the way people talked in Rome."]},
+
+{"n":"The family",
+"w":[
+["father","PAH-ter","","p ah t eh r"],
+["mother","MAH-ter","","m ah t eh r"],
+["son","FEE-lih-oos","","f ee l ee oo s"],
+["daughter","FEE-lih-ah","","f ee l ee ah"],
+["brother","FRAH-ter","","f r ah t eh r"],
+["sister","SOH-ror","","s oh r oh r"]],
+"f":[
+["my (feminine)/my","MEH-ah"],
+["is here","AH-dest"],
+["that (thing)/that","id"]],
+"p":[
+["Father is here.","PAH-ter AH-dest."],
+["My daughter, hello.","FEE-lih-ah MEH-ah, SAL-way."],
+["You also, brother.","et too, FRAH-ter."],
+["What is that, sister?","kwid est id, SOH-ror?"]],
+"g":["Father rules","The pater familiās had, in theory, power of life and death over his children, even when they were consuls. Daughters were called by the family's name: every one of the Julii's was Julia."]},
+
+{"n":"People",
+"w":[
+["person/man","HOH-moh","","h oh m oh"],
+["man","wir","","w ee r"],
+["woman","FAY-mih-nah","","f ay m ee n ah"],
+["boy","POO-er","","p oo eh r"],
+["girl","poo-EL-lah","","p oo eh l l ah"],
+["old man","SEH-neks","","s eh n eh ks"]],
+"f":[
+["but","sed"],
+["over there","IL-leek"],
+["certainly","EH-kwih-dem"]],
+"p":[
+["Who is the man?","kwis HOH-moh est?"],
+["But where is this man?","sed OO-bih hik est HOH-moh?"],
+["The old man is over there.","SEH-neks IL-leek est."],
+["I am certainly a man.","wir soom EH-kwih-dem."]],
+"g":["homo is not vir","homō is any person, and vir, only a grown male. virtūs comes from vir: for a Roman, virtue was being a real man, that is, brave."]},
+
+{"n":"A Roman citizen",
+"w":[
+["name","NOH-men","","n oh m eh n"],
+["language/tongue","LIN-gwah","","l ee n gw · ah"],
+["word","WER-boom","","w eh r b oo m"],
+["citizen","KEE-wis","","k ee w ee s"],
+["Roman","roh-MAH-noos","","r oh m ah n oo s"],
+["homeland","PAH-trih-ah","","p ah t r ee ah"]],
+"f":[
+["was","EH-rat"],
+["to him/he","EH-ee"],
+["knight/horseman","EH-kwes"],
+["love","AH-mor"],
+["this (feminine)/this","highk"]],
+"p":[
+["What name did he have?","kwid EH-rat EH-ee NOH-men?"],
+["Are you a Roman knight?","EH-kwes roh-MAH-noos es?"],
+["I am a Roman citizen.","KEE-wis roh-MAH-noos soom."],
+["This is my love, this is my homeland.","hik AH-mor, highk PAH-trih-ah est."]],
+"g":["The sentence that stopped the whips","A citizen could not be flogged or crucified. Cicero tells of a governor of Sicily who had a man nailed to the cross, facing Italy, while he shouted Cīvis Rōmānus sum."]},
+
+{"n":"The house",
+"w":[
+["house","DOH-moos","","d oh m oo s"],
+["door","YAH-noo-ah","","y ah n oo ah"],
+["window","feh-NES-trah","","f eh n eh s t r ah"],
+["table","MAYN-sah","","m ay n s ah"],
+["bed","LEK-toos","","l eh k t oo s"],
+["hearth","FOH-koos","","f oh k oo s"]],
+"f":[
+["am going/that","EH-oh"],
+["home","DOH-moom"],
+["am coming back","REH-deh-oh"],
+["get away","abs-KAY-deh"],
+["from","ab"],
+["door (after ab)/door","YAH-noo-ah"],
+["nobody","NAY-moh"],
+["lives","HAH-bih-tat"]],
+"p":[
+["I am going home.","EH-oh DOH-moom."],
+["I am coming back home.","REH-deh-oh DOH-moom."],
+["Get away from the door.","abs-KAY-deh ab YAH-noo-ah."],
+["Nobody lives there.","NAY-moh HAH-bih-tat."]],
+"g":["A hole in the roof","The domus of the rich did not look onto the street, but onto a courtyard with an open roof, the ātrium, which caught the rain. The rest lived in blocks of rented flats five storeys high, which often collapsed and burnt."]},
+
+{"n":"Food",
+"w":[
+["bread","PAH-nis","","p ah n ee s"],
+["cheese","KAH-seh-oos","","k ah s eh oo s"],
+["egg","OH-woom","","oh w oo m"],
+["meat","KAH-roh","","k ah r oh"],
+["fish","PIS-kis","","p ee s k ee s"],
+["salt","sahl","","s ah l"]],
+"f":[
+["mouse","moos"],
+["however/but","OW-tem"],
+["cheese (accusative)/cheese","KAH-seh-oom"],
+["gnaws","ROH-dit"],
+["is brought","af-FER-toor"],
+["unasked","OOL-troh"]],
+"p":[
+["The mouse, however, gnaws the cheese.","moos OW-tem KAH-seh-oom ROH-dit."],
+["Bread is brought unasked.","af-FER-toor OOL-troh PAH-nis."]],
+"g":["Seneca's mouse","Seneca makes fun of the philosophers: “mūs is a syllable; a mouse gnaws cheese; therefore a syllable gnaws cheese”. They had bread and cheese for breakfast, and the big meal, the cēna, was in the afternoon, lying down."]},
+
+{"n":"Drink",
+"w":[
+["wine","WEE-noom","","w ee n oo m"],
+["water","AH-kwah","","ah kw · ah"],
+["milk","lak","","l ah k"],
+["honey","mel","","m eh l"],
+["oil","OH-leh-oom","","oh l eh oo m"],
+["cup","POH-koo-loom","","p oh k oo l oo m"]],
+"f":[
+["life","WEE-tah"],
+["water (accusative)/water","AH-kwam"],
+["for (because)/for","EH-nim"],
+["offered","por-RAYKS-it"],
+["take","KAH-peh"],
+["this (feminine accusative)/this","hank"],
+["if you please/please/are","sees","It is sī vīs, “if you want”, said quickly. The same letters also spell “you may be”."]],
+"p":[
+["Wine is life.","WEE-tah WEE-noom est."],
+["For nobody offered water.","AH-kwam EH-nim NAY-moh por-RAYKS-it."],
+["Take this water, please.","KAH-peh AH-kwam hank sees."]],
+"g":["Wine with water","Drinking neat wine was for barbarians: it was mixed with water, sometimes hot, and with honey. Soldiers drank posca, water with vinegar. Everything was drenched in garum, a sauce of fermented fish that came from Hispania."]},
+
+{"n":"One to six",
+"w":[
+["one","OO-noos","","oo n oo s"],
+["two","DOO-oh","","d oo oh"],
+["three","trays","","t r ay s"],
+["four","KWAT-too-or","","kw · ah t t oo oh r"],
+["five","KWEEN-kweh","","kw · ee n kw · eh"],
+["six","seks","","s eh ks"]],
+"f":[
+["Gaul","GAL-lih-ah"],
+["whole/all","OM-nis"],
+["divided","dee-WEE-sah"],
+["in/into","in"],
+["parts","PAR-tays"],
+["which/who","kwee"],
+["now (at this moment)/now","noonk"],
+["beg (I)/beg","OB-seh-kroh"],
+["you (accusative)/you","tay"],
+["one thing","OO-noom"]],
+"p":[
+["The whole of Gaul is divided into three parts.","GAL-lih-ah est OM-nis dee-WEE-sah in PAR-tays trays."],
+["Which two?","kwee DOO-oh?"],
+["Now I beg you this one thing.","noonk OB-seh-kroh tay hok OO-noom."]],
+"g":["That is how Caesar begins","The first sentence opens the book of the war in Gaul. Caesar wrote it in the third person, as if he were talking about somebody else, and for centuries it was the first thing that students of Latin read."]},
+
+{"n":"Seven to a thousand",
+"w":[
+["seven","SEP-tem","","s eh p t eh m"],
+["eight","OK-toh","","oh k t oh"],
+["nine","NOH-wem","","n oh w eh m"],
+["ten","DEH-kem","","d eh k eh m"],
+["hundred/a hundred","KEN-toom","","k eh n t oo m"],
+["thousand/a thousand","MEEL-leh","","m ee l l eh"]],
+"f":[
+["those","IS-tee"],
+["are (they)/are","soont"],
+["thousands","MEE-lih-ah"],
+["do you want?/do you want","ween"],
+["will give (I)/will give","DAH-boh"],
+["coins","NOOM-moom"]],
+"p":[
+["Those are now ten.","yam IS-tee soont DEH-kem."],
+["Seven thousands.","SEP-tem MEE-lih-ah."],
+["Do you want a hundred and a thousand?","ween KEN-toom et MEEL-leh?"],
+["I will give a thousand coins.","MEEL-leh DAH-boh NOOM-moom."]],
+"g":["Letters that count","V is half an X, and X, two Vs. To count in earnest they used a pocket abacus. september, octōber, november and december were months seven, eight, nine and ten, because the year began in March."]},
+
+{"n":"Animals",
+"w":[
+["dog","KAH-nis","","k ah n ee s"],
+["wolf","LOO-poos","","l oo p oo s"],
+["horse","EH-kwoos","","eh kw · oo s"],
+["donkey","AH-sih-noos","","ah s ee n oo s"],
+["eagle","AH-kwih-lah","","ah kw · ee l ah"],
+["lion","LEH-oh","","l eh oh"]],
+"f":[
+["lamb","ANG-noos"],
+["hunting","way-NAN-tays"],
+["go away","AH-bee"],
+["beware of","KAH-way"],
+["dog (accusative)/dog","KAH-nem"],
+["boar","AH-per"]],
+"p":[
+["The wolf and the lamb.","LOO-poos et ANG-noos."],
+["The donkey and the lion hunting.","AH-sih-noos et LEH-oh way-NAN-tays."],
+["Go away, dog.","AH-bee, KAH-nis."],
+["Beware of the dog.","KAH-way KAH-nem."]],
+"g":["Beware of the dog","Cavē canem is on a mosaic in Pompeii, at the entrance of a house, and in Petronius's novel, where the painted dog frightens a guest. The first two are titles of fables by Phaedrus."]},
+
+{"n":"More animals",
+"w":[
+["ox","bohs","","b oh s"],
+["sheep","OH-wis","","oh w ee s"],
+["deer","KER-woos","","k eh r w oo s"],
+["fox","WOOL-pays","","w oo l p ay s"],
+["frog","RAH-nah","","r ah n ah"],
+["bird","AH-wis","","ah w ee s"]],
+"f":[
+["fox (other form)/fox","WOOL-pis"],
+["to/by","ad"],
+["oxen","BOH-ways"],
+["burst","ROOP-tah"]],
+"p":[
+["The fox and the eagle.","WOOL-pis et AH-kwih-lah."],
+["The deer by the oxen.","KER-woos ad BOH-ways."],
+["The sheep, the deer and the wolf.","OH-wis, KER-woos et LOO-poos."],
+["The burst frog and the ox.","RAH-nah ROOP-tah et bohs."]],
+"g":["The frog that swelled up","A frog saw an ox and swelled and swelled to be just as big, until it burst. Phaedrus, who told these fables in verse, had been a slave, and he said they were invented so that people could speak freely without being punished."]},
+
+{"n":"Good and big",
+"w":[
+["big/great","MANG-noos","","m ah ng n oo s"],
+["small","PAR-woos","","p ah r w oo s"],
+["good","BOH-noos","","b oh n oo s"],
+["bad","MAH-loos","","m ah l oo s"],
+["new","NOH-woos","","n oh w oo s"],
+["old","WEH-toos","","w eh t oo s"]],
+"f":[
+["bad (feminine)/bad","MAH-lah"],
+["for what reason","KWAH-ray"],
+["then/therefore","ER-goh"],
+["wise man","SAH-pih-ayns"],
+["be","ES-toh"]],
+"p":[
+["You are bad.","MAH-lah es."],
+["He is good.","BOH-noos est."],
+["For what reason, then, is the wise man great?","KWAH-ray ER-goh SAH-pih-ayns MANG-noos est?"],
+["Be good.","BOH-noos ES-toh."]],
+"g":["Every word tells its part","bonus is for a man, bona, for a woman, and bonum, for a thing. The ending also tells what the word does in the sentence, and that is why the order can change without changing the meaning."]},
+
+{"n":"Colours",
+"w":[
+["white","AL-boos","","ah l b oo s"],
+["black","NIH-ger","","n ee g eh r"],
+["red","ROO-ber","","r oo b eh r"],
+["green","WIH-rih-dis","","w ee r ee d ee s"],
+["blond/yellow","FLAH-woos","","f l ah w oo s"],
+["blue","ky-ROO-leh-oos","","k eye · r oo l eh oo s"]],
+"f":[
+["lead/bring","dook"],
+["black (plural)/black","NIH-grahs"],
+["sheep (flock)/sheep","PEH-koo-days"],
+["whether","OO-troom"],
+["or","an"],
+["dark","AH-ter"]],
+"p":[
+["Bring black sheep.","dook NIH-grahs PEH-koo-days."],
+["Whether you are a white or a dark man.","OO-troom sees AL-boos an AH-ter HOH-moh."]],
+"g":["Matt white, shiny white","albus was white without shine, and candidus, the gleaming kind. Men asking for votes rubbed their togas with chalk to make them shine, and that is where “candidate” comes from. Catullus says the second sentence to Julius Caesar: he does not care what he is like."]},
+
+{"n":"The sky",
+"w":[
+["sky","KY-loom","","k eye · l oo m"],
+["sun","sohl","","s oh l"],
+["moon","LOO-nah","","l oo n ah"],
+["star","STAYL-lah","","s t ay l l ah"],
+["cloud","NOO-bays","","n oo b ay s"],
+["wind","WEN-toos","","w eh n t oo s"]],
+"f":[
+["for everybody","OM-nih-boos"],
+["shines","LOO-ket"],
+["frogs","RAH-ny"],
+["sun (accusative)/sun","SOH-lem"],
+["unroofed","day-TAYKS-it"],
+["country house","WEEL-lam"]],
+"p":[
+["The sun shines for everybody.","sohl OM-nih-boos LOO-ket."],
+["The frogs to the sun.","RAH-ny ad SOH-lem."],
+["The wind unroofed the country house.","day-TAYKS-it WEN-toos WEEL-lam."]],
+"g":["Days with planets","sōl, lūna and the five planets gave their names to the days. English kept Sunday, Monday and Saturday, and swapped the others for its own gods: the day of Mars became Tiw's, Tuesday, and that of Jupiter, Thor's, Thursday."]},
+
+{"n":"Land and water",
+"w":[
+["land","TER-rah","","t eh r r ah"],
+["sea","MAH-reh","","m ah r eh"],
+["river","FLOO-men","","f l oo m eh n"],
+["mountain","mohns","","m oh n s"],
+["forest","SIL-wah","","s ee l w ah"],
+["fire","ING-nis","","ee ng n ee s"]],
+"f":[
+["seas","MAH-rih-ah"],
+["grow","KRAYS-koont"],
+["fire (accusative)/fire","ING-nem"],
+["big (neuter)/big","MANG-noom"],
+["here","heek"],
+["will do/will make","FAH-kih-am"],
+["river (after in)/river","FLOO-mih-neh"],
+["bridge","pohns"]],
+"p":[
+["The seas do not grow.","MAH-rih-ah nohn KRAYS-koont."],
+["I will make a big fire here.","ING-nem MANG-noom heek FAH-kih-am."],
+["In that river there was a bridge.","in EH-oh FLOO-mih-neh pohns EH-rat."]],
+"g":["Our sea","They called the Mediterranean mare nostrum, “our sea”, and it was true: Rome came to hold all its shores. It is the only empire that has managed it."]},
+
+{"n":"Day and night",
+"w":[
+["day","DIH-ays","","d ee ay s"],
+["night","noks","","n oh ks"],
+["hour","HOH-rah","","h oh r ah"],
+["today","HOH-dih-ay","","h oh d ee ay"],
+["tomorrow","krahs","","k r ah s"],
+["yesterday","HEH-ree","","h eh r ee"]],
+"f":[
+["night (accusative)/night","NOK-tem"],
+["follows","SEH-kwih-toor"],
+["words","WER-bah"],
+["are making (we)/are making","FAH-kih-moos"],
+["goes","it"],
+["ask for it","PEH-tih-toh"]],
+"p":[
+["Is it night already?","yam noks est?"],
+["Day follows night.","NOK-tem DIH-ays SEH-kwih-toor."],
+["We are making words, and the day goes.","WER-bah FAH-kih-moos, it DIH-ays."],
+["Ask for it tomorrow.","PEH-tih-toh krahs."]],
+"g":["Rubber hours","The day always had twelve hours from sunrise to sunset, so in summer they were long, and in winter, short. The Spanish siesta is the hōra sexta, the sixth hour, just when it is hottest."]},
+
+{"n":"The face",
+"w":[
+["head","KAH-poot","","k ah p oo t"],
+["eye","OH-koo-loos","","oh k oo l oo s"],
+["ear","OW-ris","","ow · r ee s"],
+["nose","NAH-soos","","n ah s oo s"],
+["mouth/face","ohs","","oh s"],
+["tooth","dayns","","d ay n s"]],
+"f":[
+["oh","oh"],
+["charming","LEH-pih-doom"],
+["ouch","wah"],
+["eyes","OH-koo-lee"],
+["hurt","DOH-lent"],
+["my (several)/my","MEH-ee"],
+["were","EH-rant"]],
+"p":[
+["Oh, charming head!","oh LEH-pih-doom KAH-poot!"],
+["Ouch, my eyes hurt.","wah, OH-koo-lee DOH-lent."],
+["For my eyes were here.","OH-koo-lee EH-nim MEH-ee heek EH-rant."]],
+"g":["Heads and pots","In the street they called the head testa, “earthenware pot”, and that is where French tête and Italian testa come from. Calling somebody a “charming head” was an endearment very typical of Plautus."]},
+
+{"n":"The body",
+"w":[
+["body","KOR-poos","","k oh r p oo s"],
+["hand","MAH-noos","","m ah n oo s"],
+["foot","pays","","p ay s"],
+["heart","kor","","k oh r"],
+["blood","SAN-gwis","","s ah n gw · ee s"],
+["finger","DIH-gih-toos","","d ee g ee t oo s"]],
+"f":[
+["hand (accusative)/hand","MAH-noom"],
+["washes","LAH-wat"],
+["take away","OW-fer"],
+["if","see"],
+["good (neuter)/good","BOH-noom"]],
+"p":[
+["One hand washes the other hand.","MAH-noos MAH-noom LAH-wat."],
+["Take your hand away.","OW-fer MAH-noom."],
+["If it is a body, it is good.","see KOR-poos est, BOH-noom est."]],
+"g":["One hand washes the other","A freedman who talks in proverbs says it in Petronius's novel, and Seneca uses it too. manus is feminine although it ends in -us, and that is why Spanish says la mano and not el mano."]},
+
+{"n":"Seeing and knowing",
+"w":[
+["see","WIH-deh-oh","","w ee d eh oh"],
+["hear","OW-dih-oh","","ow · d ee oh"],
+["know","SKIH-oh","","s k ee oh"],
+["do not know","NES-kih-oh","","n eh s k ee oh"],
+["understand","in-TEL-leh-goh","","ee n t eh l l eh g oh"],
+["believe","KRAY-doh","","k r ay d oh"]],
+"f":[
+["should say (I)/should say","DEE-kam"],
+["that (of yours)/that","IS-took"]],
+"p":[
+["I see you.","tay WIH-deh-oh."],
+["I do not understand.","nohn in-TEL-leh-goh."],
+["Now I do not know what I should say.","noonk kwid DEE-kam NES-kih-oh."],
+["I know that.","EH-goh IS-took SKIH-oh."]],
+"g":["In the first person","In Latin dictionaries verbs are listed not in the infinitive but as “I”: videō, “I see”, and not vidēre, “to see”. The verb usually goes at the end of the sentence, but in conversation it moves about a good deal."]},
+
+{"n":"Speaking and keeping quiet",
+"w":[
+["say","DEE-koh","","d ee k oh"],
+["speak","LOH-kwor","","l oh kw · oh r"],
+["ask","ROH-goh","","r oh g oh"],
+["answer","res-PON-deh-oh","","r eh s p oh n d eh oh"],
+["look for/ask","KWY-roh","","kw · eye · r oh"],
+["am silent/keep quiet","TAH-keh-oh","","t ah k eh oh"]],
+"f":[
+["the truth/true","WAY-rah"],
+["tell","deek"],
+["me/to me","MIH-hih"],
+["speaks/is speaking","LOH-kwih-toor"],
+["are asking (you)/are asking","KWY-ris"]],
+"p":[
+["I say the truth.","WAY-rah DEE-koh."],
+["Tell me.","deek MIH-hih."],
+["Who is speaking here?","kwis hik LOH-kwih-toor?"],
+["But why are you asking that?","sed kwid too id KWY-ris?"]],
+"g":["Everything is sounded","c is always k: dīcit was said “DEE-kit”, and Cicerō, “KIH-keh-roh”. v was a quick w, and ae, the eye in eyes. We know from the spelling mistakes on the walls and because the Greeks wrote Kikérōn."]},
+
+{"n":"Wanting and being able",
+"w":[
+["want","WOH-loh","","w oh l oh"],
+["do not want","NOH-loh","","n oh l oh"],
+["can","POS-soom","","p oh s s oo m"],
+["do/make","FAH-kih-oh","","f ah k ee oh"],
+["give","doh","","d oh"],
+["have","HAH-beh-oh","","h ah b eh oh"]],
+"f":[
+["know (infinitive)/know","SKEE-reh"],
+["do not (command)/do not","NOH-lee"],
+["stand","STAH-reh"]],
+"p":[
+["I do not have it.","nohn HAH-beh-oh."],
+["I want to know.","WOH-loh SKEE-reh."],
+["What will I do now?","kwid EH-goh noonk FAH-kih-am?"],
+["Do not stand.","NOH-lee STAH-reh."]],
+"g":["Do not want to","To forbid something politely you say nōlī, “do not want to”: nōlī stāre is “do not want to stand”. nōlō is nōn volō said quickly."]},
+
+{"n":"Living",
+"w":[
+["live","WEE-woh","","w ee w oh"],
+["eat","EH-doh","","eh d oh"],
+["drink","BIH-boh","","b ee b oh"],
+["sleep","DOR-mih-oh","","d oh r m ee oh"],
+["play","LOO-doh","","l oo d oh"],
+["work","lah-BOH-roh","","l ah b oh r oh"]],
+"f":[
+["very little","MIH-nih-moom"],
+["there (by you)/there","IS-teek"],
+["sleeps/is sleeping","DOR-mit"],
+["live (infinitive)/live","WEE-weh-reh"],
+["know (you)/know","skees"]],
+"p":[
+["I sleep very little.","DOR-mih-oh MIH-nih-moom."],
+["Who is sleeping there?","kwis IS-teek DOR-mit?"],
+["You want to live. Do you know how, then?","WEE-weh-reh wees: skees EH-nim?"]],
+"g":["Knowing how to live","Seneca asks a man who is afraid of dying: “You want to live. Do you know how, then?”. He wrote more than a hundred letters to his friend Lucilius. He was born in Córdoba and was the teacher of Nero, who in the end ordered him to kill himself."]},
+
+{"n":"Coming and going",
+"w":[
+["come","WEH-nih-oh","","w eh n ee oh"],
+["run","KOOR-roh","","k oo r r oh"],
+["walk","AM-boo-loh","","ah m b oo l oh"],
+["stay","MAH-neh-oh","","m ah n eh oh"],
+["flee","FOO-gih-oh","","f oo g ee oh"],
+["am sitting","SEH-deh-oh","","s eh d eh oh"]],
+"f":[
+["comes/is coming","WEH-nit"],
+["me (accusative)/me","may"],
+["wait","MAH-nay"],
+["shall flee (I)/shall flee","FOO-gih-am"],
+["run (command)/run","KOOR-reh"],
+["inside","IN-troh"],
+["and also/and","AT-kweh"],
+["bring out","ek-FER-toh"]],
+"p":[
+["Is he not coming?","nohn WEH-nit?"],
+["Wait for me here.","heek may MAH-nay."],
+["Where shall I flee to?","kwoh FOO-gih-am?"],
+["Run inside and bring out water.","KOOR-reh IN-troh AT-kweh ek-FER-toh AH-kwam."]],
+"g":["Twenty miles a day","A legionary walked some thirty kilometres in five hours, with more than twenty kilos on his back. They called themselves “Marius's mules”, after the general who made them carry everything."]},
+
+{"n":"The city",
+"w":[
+["city","oorbs","","oo r b s"],
+["road/street","WIH-ah","","w ee ah"],
+["square","FOH-room","","f oh r oo m"],
+["temple","TEM-ploom","","t eh m p l oo m"],
+["shop/tavern","tah-BER-nah","","t ah b eh r n ah"],
+["city gate/gate","POR-tah","","p oh r t ah"]],
+"f":[
+["from (without b)/from","ah"],
+["square (after ā)/square","FOH-roh"],
+["am walking","in-KAY-doh"],
+["is made","fit"],
+["by force","wee"]],
+"p":[
+["I am walking home from the square.","ah FOH-roh in-KAY-doh DOH-moom."],
+["A road is made by force.","fit WIH-ah wee."]],
+"g":["The queen of roads","The Appian Way was begun in 312 BC and you can still walk along it. The roads had stones every mile, a thousand double paces, with the distance written on them. The second sentence is by Virgil, about the night when Troy fell."]},
+
+{"n":"Senate and people",
+"w":[
+["Rome","ROH-mah","","r oh m ah"],
+["senate","seh-NAH-toos","","s eh n ah t oo s"],
+["people","POH-poo-loos","","p oh p oo l oo s"],
+["consul","KOHN-sool","","k oh n s oo l"],
+["king","rayks","","r ay ks"],
+["law","layks","","l ay ks"]],
+"f":[
+["our","NOS-ter"],
+["mind/spirit","AH-nih-moos"],
+["sent (I)/sent","MEE-see"],
+["to Rome","ROH-mam"],
+["never","NOOM-kwam"],
+["wanted (I)/wanted","WOH-loo-ee"],
+["people (dative)/people","POH-poo-loh"],
+["please (infinitive)/please","plah-KAY-reh"]],
+"p":[
+["Our king is the mind.","rayks NOS-ter est AH-nih-moos."],
+["I sent to Rome.","MEE-see ROH-mam."],
+["I never wanted to please the people.","NOOM-kwam WOH-loo-ee POH-poo-loh plah-KAY-reh."]],
+"g":["SPQR","Senātus Populusque Rōmānus, “the senate and the people of Rome”: the four letters were on buildings, coins and pipes, and are still on Rome's manhole covers. The Romans had hated the word rēx ever since they threw out their kings, in 509 BC."]},
+
+{"n":"Money",
+"w":[
+["money","peh-KOO-nih-ah","","p eh k oo n ee ah"],
+["gold","OW-room","","ow · r oo m"],
+["silver","ar-GEN-toom","","ah r g eh n t oo m"],
+["price","PREH-tih-oom","","p r eh t ee oo m"],
+["buy","EH-moh","","eh m oh"],
+["sell","WAYN-doh","","w ay n d oh"]],
+"f":[
+["go","ee"],
+["give back","RED-deh"],
+["for (on behalf of)/for","proh"],
+["gave","DEH-dit"],
+["be bought","EH-mee"],
+["can (it)/can","POH-test"]],
+"p":[
+["Go, give back the gold.","ee, RED-deh OW-room."],
+["Who gave the silver for you.","kwee proh tay ar-GEN-toom DEH-dit."],
+["It cannot be bought.","EH-mee nohn POH-test."]],
+"g":["Cows and coins","pecūnia comes from pecus, cattle, because people used to pay with cows. Coins were struck in the temple of Juno Moneta, “the one who warns”, and her nickname gave us “money” and “mint”."]},
+
+{"n":"Clothes",
+"w":[
+["clothes","WES-tis","","w eh s t ee s"],
+["toga","TOH-gah","","t oh g ah"],
+["tunic","TOO-nih-kah","","t oo n ee k ah"],
+["shoe","KAL-keh-oos","","k ah l k eh oo s"],
+["ring","AH-noo-loos","","ah n oo l oo s"],
+["soldier's cloak","SAH-goom","","s ah g oo m"]],
+"f":[
+["let it shine/shine","SPLEN-deh-at"],
+["let not/nor","nay"],
+["let it be dirty/be dirty","SOR-deh-at"],
+["even","KWIH-dem"],
+["among","IN-ter"],
+["tunics","TOO-nih-kahs"],
+["have (you may)/have","HAH-beh-ahs"]],
+"p":[
+["Let the toga not shine, nor even be dirty.","nohn SPLEN-deh-at TOH-gah, nay SOR-deh-at KWIH-dem."],
+["Let you not have it among your tunics.","nay IN-ter TOO-nih-kahs HAH-beh-ahs."]],
+"g":["Six metres of wool","The toga was a cloth some six metres long, with no buttons or brooches, heavy and hard to put on. Only citizens could wear it. In war they changed it for the sagum, a woollen cloak that did as a blanket."]},
+
+{"n":"Free people and slaves",
+"w":[
+["slave","SER-woos","","s eh r w oo s"],
+["slave woman","an-KIL-lah","","ah n k ee l l ah"],
+["master","DOH-mih-noos","","d oh m ee n oo s"],
+["friend","ah-MEE-koos","","ah m ee k oo s"],
+["enemy (personal)/enemy","ih-nih-MEE-koos","","ee n ee m ee k oo s"],
+["free","LEE-ber","","l ee b eh r"]],
+"f":[
+["slaves","SER-wee"],
+["no, on the contrary","IM-moh"],
+["human beings/people","HOH-mih-nays"],
+["humble","HOO-mih-lays"],
+["friends","ah-MEE-kee"],
+["loves","AH-mat"]],
+"p":[
+["“They are slaves.” No, on the contrary: people.","SER-wee soont. IM-moh HOH-mih-nays."],
+["“They are slaves.” No, on the contrary: humble friends.","SER-wee soont. IM-moh HOO-mih-lays ah-MEE-kee."],
+["Be free.","LEE-ber ES-toh."],
+["Who is a friend, loves.","kwee ah-MEE-koos est, AH-mat."]],
+"g":["One in three","Perhaps a third of the people in Italy were slaves. Seneca asks for them to be treated as people, and he had many himself. A master could free them, and their children were born citizens."]},
+
+{"n":"Love",
+"w":[
+["love (I)/love","AH-moh","","ah m oh"],
+["hate","OH-dee","","oh d ee"],
+["wife","OOKS-or","","oo ks oh r"],
+["husband","mah-REE-toos","","m ah r ee t oo s"],
+["kiss","BAH-sih-oom","","b ah s ee oo m"],
+["gift","DOH-noom","","d oh n oo m"]],
+"f":[
+["Venus","WEH-noos"],
+["give (command)/give","dah"],
+["to me (short)/me","mee"],
+["kisses","BAH-sih-ah"],
+["everything","OM-nih-ah"],
+["conquers","WIN-kit"]],
+"p":[
+["I hate and I love.","OH-dee et AH-moh."],
+["Venus loves me.","WEH-noos may AH-mat."],
+["Give me a thousand kisses.","dah mee BAH-sih-ah MEEL-leh."],
+["Love conquers everything.","OM-nih-ah WIN-kit AH-mor."]],
+"g":["Catullus and Lesbia","Catullus fell in love with a married woman whom he calls Lesbia. He asked her for thousands of kisses and ended up writing Ōdī et amō, the shortest and most famous poem in Latin. The one about the kisses is in the texts."]},
+
+{"n":"Glad and sad",
+"w":[
+["glad","LY-toos","","l eye · t oo s"],
+["sad","TREES-tis","","t r ee s t ee s"],
+["wretched","MIH-ser","","m ee s eh r"],
+["happy","beh-AH-toos","","b eh ah t oo s"],
+["tired","FES-soos","","f eh s s oo s"],
+["angry","ee-RAH-toos","","ee r ah t oo s"]],
+"f":[
+["happy (feminine)/happy","beh-AH-tah"]],
+"p":[
+["I am wretched.","EH-goh soom MIH-ser."],
+["Why are you sad?","kwid too TREES-tis es?"],
+["What is a happy life?","kwid est beh-AH-tah WEE-tah?"]],
+"g":["What a happy life is","Seneca asks, and answers himself: safety and calm that never end. For the Stoics the only bad thing was to act badly; all the rest, poverty or death, was not in our hands."]},
+
+{"n":"Doctors and death",
+"w":[
+["healthy","SAH-noos","","s ah n oo s"],
+["ill","EYE-ger","","eye · g eh r"],
+["doctor","MEH-dih-koos","","m eh d ee k oo s"],
+["pain","DOH-lor","","d oh l oh r"],
+["medicine","meh-dih-KEE-nah","","m eh d ee k ee n ah"],
+["death","mors","","m oh r s"]],
+"f":[
+["by any chance?/by any chance","noom"],
+["has gone away","AH-bih-it"],
+["father-in-law","SOH-keh-roos"],
+["be (infinitive)/be","ES-seh"]],
+"p":[
+["Please, are you healthy?","KWY-soh, SAH-noos es?"],
+["Are you by any chance, please, a doctor?","noom MEH-dih-koos, KWY-soh, es?"],
+["The father-in-law has gone away, the doctor has gone away.","AH-bih-it SOH-keh-roos, AH-bih-it MEH-dih-koos."],
+["Death is not to be.","mors est nohn ES-seh."]],
+"g":["Real doctors","The best doctors were Greek, and many were slaves. Those of the army were very good: they stitched wounds, cleaned their instruments with boiling water and vinegar and had hospitals in the forts."]},
+
+{"n":"Books and letters",
+"w":[
+["book","LIH-ber","","l ee b eh r"],
+["letter (message)/letter","eh-PIS-too-lah","","eh p ee s t oo l ah"],
+["letter (of the alphabet)/letter","LIT-teh-rah","","l ee t t eh r ah"],
+["papyrus/paper","KAR-tah","","k · ah r t ah"],
+["read","LEH-goh","","l eh g oh"],
+["write","SKREE-boh","","s k r ee b oh"]],
+"f":[
+["to whom","KOO-ih"],
+["give (as a present)/give","DOH-noh"],
+["new (neuter)/new","NOH-woom"],
+["little book","lih-BEL-loom"],
+["must (I)/must","DAY-beh-oh"],
+["letter (accusative)/letter","eh-PIS-too-lam"],
+["close","in-KLOO-deh-reh"]],
+"p":[
+["To whom do I give this charming new little book?","KOO-ih DOH-noh LEH-pih-doom NOH-woom lih-BEL-loom?"],
+["But now I must close the letter.","sed yam DAY-beh-oh eh-PIS-too-lam in-KLOO-deh-reh."]],
+"g":["liber and līber","liber, with a short i, is a book, and līber, with a long i, a free man. Books were rolls of papyrus several metres long. The first sentence is the beginning of Catullus's book."]},
+
+{"n":"The legion",
+"w":[
+["soldier","MEE-les","","m ee l eh s"],
+["legion","LEH-gih-oh","","l eh g ee oh"],
+["camp","KAS-trah","","k ah s t r ah"],
+["centurion","ken-TOO-rih-oh","","k eh n t oo r ee oh"],
+["standard/signal","SING-noom","","s ee ng n oo m"],
+["trumpet","TOO-bah","","t oo b ah"]],
+"f":[
+["signals/standards","SING-nah"],
+["sound/sing","KAH-noont"],
+["with the trumpet","TOO-bah"],
+["to be given","DAN-doom"],
+["legions","leh-gih-OH-nays"],
+["winter quarters","hee-BER-nah"],
+["sends","MIT-tit"]],
+"p":[
+["The signals sound.","SING-nah KAH-noont."],
+["The signal is to be given with the trumpet.","SING-noom TOO-bah DAN-doom."],
+["He sends the legions into winter quarters.","leh-gih-OH-nays in hee-BER-nah MIT-tit."]],
+"g":["Five thousand men","A legion had some five thousand men, in sixty centuries of eighty. Every night they built the same camp, with a ditch, a fence and the same streets. Many towns grew out of one: Chester and Manchester carry castra in their names."]},
+
+{"n":"Weapons",
+"w":[
+["sword","GLAH-dih-oos","","g l ah d ee oo s"],
+["shield","SKOO-toom","","s k oo t oo m"],
+["javelin","PEE-loom","","p ee l oo m"],
+["helmet","GAH-leh-ah","","g ah l eh ah"],
+["armour","loh-REE-kah","","l oh r ee k ah"],
+["weapons","AR-mah","","ah r m ah"]],
+"f":[
+["men","WIH-ree"],
+["bring","FER-teh"],
+["and the man","wih-ROOM-kweh"],
+["sing (I)/sing","KAH-noh"]],
+"p":[
+["It was not a sword.","GLAH-dih-oos nohn EH-rat."],
+["Weapons, men, bring weapons!","AR-mah, WIH-ree, FER-teh AR-mah!"],
+["I sing of weapons and the man.","AR-mah wih-ROOM-kweh KAH-noh."]],
+"g":["Throw and stab","First the pīlum was thrown: its tip bent in the enemy's shield and it could not be thrown back. Then they went in with the gladius, a short sword copied from the peoples of Hispania. Arma virumque canō is the beginning of the Aeneid."]},
+
+{"n":"War",
+"w":[
+["war","BEL-loom","","b eh l l oo m"],
+["battle","POONG-nah","","p oo ng n ah"],
+["enemy (in war)/enemy","HOS-tis","","h oh s t ee s"],
+["victory","wik-TOH-rih-ah","","w ee k t oh r ee ah"],
+["peace","pahks","","p ah ks"],
+["ditch","FOS-sah","","f oh s s ah"]],
+"f":[
+["fight","poong-NAH-reh"],
+["enemies","HOS-tays"],
+["backs","TER-gah"],
+["turn","WER-toont"],
+["at that time/then","toom"],
+["peace (accusative)/peace","PAH-kem"],
+["asks for","PEH-tit"]],
+"p":[
+["Do you want to fight?","wees poong-NAH-reh?"],
+["The enemies turn their backs.","HOS-tays TER-gah WER-toont."],
+["Then the king asks for peace.","toom rayks PAH-kem PEH-tit."]],
+"g":["The gates of Janus","In Rome there was an arch with two gates dedicated to Janus. Open meant war, and closed, peace everywhere. In seven hundred years they had been closed twice, and Augustus boasted of having done it three times."]},
+
+{"n":"Caesar",
+"w":[
+["leader/general","dooks","","d oo ks"],
+["commander/emperor","im-peh-RAH-tor","","ee m p eh r ah t oh r"],
+["Caesar","KY-sar","","k eye · s ah r"],
+["cavalry","eh-kwih-TAH-toos","","eh kw · ee t ah t oo s"],
+["battle line","AH-kih-ays","","ah k ee ay s"],
+["troops","KOH-pih-eye","","k oh p ee eye ·"]],
+"f":[
+["came (I)/came","WAY-nee"],
+["saw","WEE-dee"],
+["conquered","WEE-kee"],
+["soon/then","moks"],
+["to Alexandria","ah-leks-an-DREE-am"],
+["came (he)/came","WAY-nit"],
+["cast","YAK-tah"],
+["die (for playing)/die","AH-leh-ah"]],
+"p":[
+["I came, I saw, I conquered.","WAY-nee, WEE-dee, WEE-kee."],
+["Soon Caesar came to Alexandria.","moks KY-sar ah-leks-an-DREE-am WAY-nit."],
+["The die is cast.","YAK-tah AH-leh-ah est."]],
+"g":["The Rubicon","No general was allowed into Italy with his army. In January 49 BC Caesar crossed the Rubicon, a little stream, and started the civil war. Suetonius says that he then said Iacta ālea est, and Plutarch, that he said it in Greek."]},
+
+{"n":"The amphitheatre",
+"w":[
+["gladiator","glah-dih-AH-tor","","g l ah d ee ah t oh r"],
+["arena/sand","hah-RAY-nah","","h ah r ay n ah"],
+["game/school","LOO-doos","","l oo d oo s"],
+["circus","KIR-koos","","k ee r k oo s"],
+["amphitheatre","am-pih-teh-AH-troom","","ah m p · ee t · eh ah t r oo m"],
+["show","spek-TAH-koo-loom","","s p eh k t ah k oo l oo m"]],
+"f":[
+["hail","AH-way"],
+["those about to die","moh-rih-TOO-ree"],
+["salute","sah-LOO-tant"],
+["look","EK-keh"],
+["another/other","AH-lih-oos"]],
+"p":[
+["Hail, emperor, those about to die salute you!","AH-way, im-peh-RAH-tor, moh-rih-TOO-ree tay sah-LOO-tant!"],
+["Look, another game.","EK-keh AH-lih-oos LOO-doos."]],
+"g":["They said it once","Moritūrī tē salūtant was not the gladiators' greeting. Suetonius tells of it only once, and it was said by some condemned men before a battle of ships on a lake. Claudius answered “or not”, and they refused to fight."]},
+
+{"n":"The ship",
+"w":[
+["ship","NAH-wis","","n ah w ee s"],
+["sailor","NOW-tah","","n ow · t ah"],
+["harbour","POR-toos","","p oh r t oo s"],
+["island/block of flats","EEN-soo-lah","","ee n s oo l ah"],
+["sail","WAY-loom","","w ay l oo m"],
+["oar","RAY-moos","","r ay m oo s"]],
+"f":[
+["broken","kohn-FRAHK-tah"],
+["sea (after in)/sea","MAH-ree"],
+["to them","IL-lees"],
+["big (feminine)/big","MANG-nah"],
+["much/great","MANG-nam"],
+["strength","for-tih-TOO-dih-nem"],
+["has","HAH-bet"]],
+"p":[
+["The ship is broken on them in the sea.","kohn-FRAHK-tah NAH-wis in MAH-ree est IL-lees."],
+["You know, a big ship has great strength.","skees, MANG-nah NAH-wis MANG-nam for-tih-TOO-dih-nem HAH-bet."]],
+"g":["Wheat from Egypt","Rome ate the wheat that came from Egypt in ships more than fifty metres long. Nobody sailed in winter. The second sentence is said by Trimalchio, a newly rich man who lost five ships in a day and started again."]},
+
+{"n":"The gods",
+"w":[
+["god","DEH-oos","","d eh oo s"],
+["goddess","DEH-ah","","d eh ah"],
+["Jupiter","YOOP-pih-ter","","y oo p p ee t eh r"],
+["Mars","mahrs","","m ah r s"],
+["Juno","YOO-noh","","y oo n oh"],
+["altar","AH-rah","","ah r ah"]],
+"f":[
+["gods","dee"],
+["may they love/love","AH-ment"],
+["touch","TAN-geh"],
+["altar (accusative)/altar","AH-ram"],
+["of Venus","WEH-neh-ris"],
+["may they do/do","FAH-kih-ant"]],
+"p":[
+["May the gods love you.","dee tay AH-ment."],
+["Touch this altar of Venus.","TAN-geh AH-ram hank WEH-neh-ris."],
+["May the gods do so.","IH-tah dee FAH-kih-ant."],
+["Mars and Venus.","mahrs et WEH-noos."]],
+"g":["A deal with the gods","Roman religion was a deal: dō ut dēs, “I give so that you give”. You promised something to a god, and paid only if they delivered. Every soldier made offerings, and the legion's eagles were kept in a chapel."]},
+
+{"n":"Fortune",
+"w":[
+["fortune","for-TOO-nah","","f oh r t oo n ah"],
+["fate","FAH-toom","","f ah t oo m"],
+["courage/virtue","WIR-toos","","w ee r t oo s"],
+["glory","GLOH-rih-ah","","g l oh r ee ah"],
+["honour/office","HOH-nor","","h oh n oh r"],
+["fame","FAH-mah","","f ah m ah"]],
+"f":[
+["the daring","ow-DEN-tees"],
+["helps","YOO-wat"],
+["also/even","EH-tih-am"],
+["lightness","leh-wih-TAH-tem"]],
+"p":[
+["Fortune helps the daring.","ow-DEN-tees for-TOO-nah YOO-wat."],
+["Even bad fortune has its lightness.","HAH-bet EH-tih-am MAH-lah for-TOO-nah leh-wih-TAH-tem."]],
+"g":["Said by the one who lost","Audentīs Fortūna iuvat is shouted by Turnus in the Aeneid, and then he loses and dies. Pliny the Elder said something like it as he sailed towards Vesuvius in eruption, to rescue people, and he did not come back either."]},
+
+{"n":"The year",
+"w":[
+["year","AN-noos","","ah n n oo s"],
+["month","MAYN-sis","","m ay n s ee s"],
+["spring","wayr","","w ay r"],
+["summer","EYES-tahs","","eye · s t ah s"],
+["autumn","ow-TOOM-noos","","ow · t oo m n oo s"],
+["winter","HIH-ems","","h ee eh m s"]],
+"f":[
+["cold (plural)/cold","FREE-goh-rah"],
+["brings","ad-DOO-kit"],
+["to be cold/be cold","al-GEN-doom"],
+["heat (plural)/heat","kah-LOH-rays"],
+["brings back","REH-fert"],
+["to be hot/be hot","eyes-too-AN-doom"],
+["seize/pluck","KAR-peh"],
+["day (accusative)/day","DIH-em"]],
+"p":[
+["Winter brings the cold: we have to be cold.","HIH-ems FREE-goh-rah ad-DOO-kit: al-GEN-doom est."],
+["Summer brings back the heat: we have to be hot.","EYES-tahs kah-LOH-rays REH-fert: eyes-too-AN-doom est."],
+["Seize the day.","KAR-peh DIH-em."]],
+"g":["Pluck the day","carpe is what you do with a ripe fruit: pluck it. It was written by Horace, who as a young man threw away his shield and ran from a battle, and told the story laughing. In 46 BC Caesar fixed the year of 365 days with one more every four."]},
+
+{"n":"The countryside",
+"w":[
+["field","AH-ger","","ah g eh r"],
+["garden","HOR-toos","","h oh r t oo s"],
+["tree","AR-bor","","ah r b oh r"],
+["flower","flohs","","f l oh s"],
+["grass","HER-bah","","h eh r b ah"],
+["fruit","POH-moom","","p oh m oo m"]],
+"f":[
+["trees","AR-boh-rays"],
+["of the gods","deh-OH-room"],
+["protection","too-TAY-lah"],
+["most pleasant","grah-TIS-sih-mah"],
+["fruits","POH-mah"],
+["when/with","koom"],
+["are running out/flee","FOO-gih-oont"]],
+"p":[
+["The trees under the protection of the gods.","AR-boh-rays in deh-OH-room too-TAY-lah."],
+["Fruits are most pleasant when they are running out.","grah-TIS-sih-mah soont POH-mah koom FOO-gih-oont."]],
+"g":["Legionaries with land","After twenty-five years of service, a soldier was given money or a field. Mérida, Emerita Augusta, was founded for the veterans of two legions. The sentence about the fruit is by Seneca, who is talking about growing old."]},
+
+{"n":"Time",
+"w":[
+["time","TEM-poos","","t eh m p oo s"],
+["age","EYE-tahs","","eye · t ah s"],
+["youth","yoo-WEN-toos","","y oo w eh n t oo s"],
+["old age","seh-NEK-toos","","s eh n eh k t oo s"],
+["memory","meh-MOH-rih-ah","","m eh m oh r ee ah"],
+["dream/sleep","SOM-noos","","s oh m n oo s"]],
+"f":[
+["of learning","dis-KEN-dee"],
+["that which","kwod"],
+["flees","FOO-git"],
+["to be seized","ok-koo-PAN-doom"],
+["times","TEM-poh-rah"],
+["customs","MOH-rays"]],
+"p":[
+["This is the time of learning.","hok est dis-KEN-dee TEM-poos."],
+["That which flees is to be seized.","kwod FOO-git, ok-koo-PAN-doom est."],
+["Oh times, oh customs!","oh TEM-poh-rah, oh MOH-rays!"]],
+"g":["The good old days","Ō tempora, ō mōrēs! is by Cicero, furious because Catiline, who was preparing a coup, still took his seat in the senate. Complaining about the customs of today was already old back then."]},
+
+{"n":"Poets and fables",
+"w":[
+["story/play","FAH-boo-lah","","f ah b oo l ah"],
+["poem/song","KAR-men","","k ah r m eh n"],
+["poet","poh-AY-tah","","p oh ay t ah"],
+["muse","MOO-sah","","m oo s ah"],
+["voice","wohks","","w oh ks"],
+["laugh","REE-deh-oh","","r ee d eh oh"]],
+"f":[
+["story (after in)/story","FAH-boo-lah"],
+["Demetrius","day-MAY-trih-oos"],
+["Menander","meh-NAN-der"],
+["are laughing (you)/are laughing","REE-days"]],
+"p":[
+["The wolf in the story!","LOO-poos in FAH-boo-lah!"],
+["King Demetrius and the poet Menander.","day-MAY-trih-oos rayks et meh-NAN-der poh-AY-tah."],
+["What are you laughing at?","kwid REE-days?"]],
+"g":["Speak of the devil","Lupus in fābulā was said when the person you were talking about turned up. It is from a comedy by Terence, who came to Rome as a slave from Carthage and wrote the finest Latin of his time."]},
+
+{"n":"Cicero",
+"w":[
+["speaker","oh-RAH-tor","","oh r ah t oh r"],
+["senate house","KOO-rih-ah","","k oo r ee ah"],
+["right/law","yoos","","y oo s"],
+["justice","yoos-TIH-tih-ah","","y oo s t ee t ee ah"],
+["patience","pah-tih-EN-tih-ah","","p ah t ee eh n t ee ah"],
+["fault/guilt","KOOL-pah","","k oo l p ah"]],
+"f":[
+["until/as far as","OOS-kweh"],
+["at last","TAN-dem"],
+["will abuse (you)/will abuse","ah-boo-TAY-reh"],
+["Catiline","kah-tih-LEE-nah"],
+["patience (after abūtēre)/patience","pah-tih-EN-tih-ah"],
+["our (feminine)/our","NOS-trah"],
+["equal","EYE-kwoom"],
+["all (several)/all","OM-nays"],
+["citizens","KEE-ways"],
+["let there be/be","sit"]],
+"p":[
+["Until when, at last, will you abuse, Catiline, our patience?","kwoh OOS-kweh TAN-dem ah-boo-TAY-reh, kah-tih-LEE-nah, pah-tih-EN-tih-ah NOS-trah?"],
+["Let there be equal right among all citizens.","EYE-kwoom IN-ter OM-nays KEE-ways yoos sit."]],
+"g":["Head and hands","Cicero spoke like this in the senate in 63 BC. Twenty years later he wrote fourteen speeches against Mark Antony, and Antony had his head and his hands nailed to the platform he used to speak from."]},
+
+{"n":"The empire",
+"w":[
+["power/empire","im-PEH-rih-oom","","ee m p eh r ee oo m"],
+["nation/clan","gayns","","g ay n s"],
+["world","MOON-doos","","m oo n d oo s"],
+["Hispania","his-PAH-nih-ah","","h ee s p ah n ee ah"],
+["beginning","ih-NIH-tih-oom","","ee n ee t ee oo m"],
+["end/border","FEE-nis","","f ee n ee s"]],
+"f":[
+["rule","REH-geh-reh"],
+["with your power","im-PEH-rih-oh"],
+["the peoples","POH-poo-lohs"],
+["Roman (when calling)/Roman","roh-MAH-neh"],
+["remember","meh-MEN-toh"]],
+"p":[
+["You, Roman, remember to rule the peoples with your power.","too REH-geh-reh im-PEH-rih-oh POH-poo-lohs, roh-MAH-neh, meh-MEN-toh."],
+["I am a person.","HOH-moh soom."]],
+"g":["It is not the end","Latin did not die: it turned into Spanish, Portuguese, Catalan, French, Italian and Romanian, and more than half the words of English come from it. Homō sum is by Terence, and goes on: “nothing human is foreign to me”."]}],
+
+"poemas":{"titulo":"Roman texts","texto":"The beginning of the Aeneid, Catullus's kisses, Phaedrus's wolf and lamb and the day when Caesar's standard-bearer jumped into the water. Tap a line to see the translation and the words. Many words of the texts do not appear in the lessons.",
+"poemas":[
+{"a":"Virgil",
+"n":"I sing of arms and the man",
+"d":"Aeneid, I, 1-7, 19 BC",
+"c":"This is how Rome's great poem begins. Aeneas flees from Troy in flames and looks for a new land. Virgil died without finishing it and asked for it to be burnt; Augustus did not allow it.",
+"v":[
+["I sing of arms and the man who, first, from the coasts of Troy","AR-mah wih-ROOM-kweh KAH-noh, TROH-yy kwee PREE-moos ab OH-rees",[["weapons","AR-mah"],["sing","KAH-noh"],["first","PREE-moos"],["coasts","OH-rees"]]],
+["came to Italy, driven out by fate, and to the shores","ee-TAH-lih-am, FAH-toh PROH-foo-goos, lah-wee-NIH-ah-kweh WAY-nit",[["by fate","FAH-toh"],["driven out","PROH-foo-goos"],["came","WAY-nit"]]],
+["of Lavinium; much tossed on land and on the deep","LEE-toh-rah, MOOL-toom IL-leh et TER-rees yak-TAH-toos et AL-toh",[["shores","LEE-toh-rah"],["tossed","yak-TAH-toos"],["deep sea","AL-toh"]]],
+["by the force of the gods and the unforgetting anger of cruel Juno;","wee SOO-peh-room SY-wy MEH-moh-rem yoo-NOH-nis ob EE-ram;",[["force","wee"],["cruel","SY-wy"],["unforgetting","MEH-moh-rem"],["anger","EE-ram"]]],
+["and he suffered much in war as well, until he could found a city","MOOL-tah KWOH-kweh et BEL-loh PAS-soos, doom KON-deh-ret OOR-bem,",[["many things","MOOL-tah"],["war","BEL-loh"],["having suffered","PAS-soos"],["could found","KON-deh-ret"]]],
+["and bring his gods to Latium; from there come the Latin race,","een-fer-RET-kweh DEH-ohs LAH-tih-oh, GEH-noos OON-deh lah-TEE-noom,",[["gods","DEH-ohs"],["to Latium","LAH-tih-oh"],["race","GEH-noos"]]],
+["the fathers of Alba and the walls of high Rome.","al-bah-NEE-kweh PAH-trays, AT-kweh AL-ty MOY-nih-ah ROH-my.",[["fathers","PAH-trays"],["high","AL-ty"],["walls","MOY-nih-ah"]]]],
+"q":[
+["Where does the man come from?","From Troy","From Rome","From Carthage"],
+["Which goddess is furious with him?","Juno","Venus","Minerva"],
+["What does he want to found?","A city","A temple of Juno","A school"]]},
+
+{"a":"Catullus",
+"n":"Give me a thousand kisses",
+"d":"Poem 5, around 60 BC",
+"c":"To Lesbia, so that the two of them forget what the old men may say. At the end he muddles the sums on purpose: if nobody knows how many kisses there are, nobody can put the evil eye on them.",
+"v":[
+["Let us live, my Lesbia, and let us love,","wee-WAH-moos, MEH-ah LES-bih-ah, AT-kweh ah-MAY-moos,",[["let us live","wee-WAH-moos"],["let us love","ah-MAY-moos"]]],
+["and the gossip of the sterner old men","roo-moh-RAYS-kweh SEH-noom seh-way-rih-OH-room",[["and the gossip","roo-moh-RAYS-kweh"],["of old men","SEH-noom"],["sterner","seh-way-rih-OH-room"]]],
+["let us value, all of it, at a single penny!","OM-nays OO-nih-oos eyes-tih-MAY-moos AS-sis!",[["let us value","eyes-tih-MAY-moos"],["coin of little worth","AS-sis"]]],
+["Suns can set and come back;","SOH-lays ok-KIH-deh-reh et reh-DEE-reh POS-soont;",[["suns","SOH-lays"],["set, die","ok-KIH-deh-reh"],["come back","reh-DEE-reh"]]],
+["for us, once our brief light has set,","NOH-bees koom SEH-mel OK-kih-dit BREH-wis looks,",[["once","SEH-mel"],["brief","BREH-wis"],["light","looks"]]],
+["there is one never-ending night to be slept.","noks est per-PEH-too-ah OO-nah dor-mih-EN-dah.",[["night","noks"],["never-ending","per-PEH-too-ah"],["to be slept","dor-mih-EN-dah"]]],
+["Give me a thousand kisses, then a hundred,","dah mee BAH-sih-ah MEEL-leh, deh-IN-deh KEN-toom,",[["kisses","BAH-sih-ah"],["then","deh-IN-deh"]]],
+["then another thousand, then a second hundred,","DEH-in MEEL-leh AL-teh-rah, DEH-in seh-KOON-dah KEN-toom,",[["another","AL-teh-rah"],["second","seh-KOON-dah"]]],
+["then without stopping another thousand, then a hundred.","deh-IN-deh OOS-kweh AL-teh-rah MEEL-leh, deh-IN-deh KEN-toom.",[["without stopping","OOS-kweh"]]],
+["Then, when we have made many thousands,","DEH-in, koom MEE-lih-ah MOOL-tah fay-keh-REE-moos,",[["thousands","MEE-lih-ah"],["have made","fay-keh-REE-moos"]]],
+["we shall muddle them up, so as not to know,","kon-toor-BAH-bih-moos IL-lah, nay skih-AH-moos,",[["shall muddle","kon-toor-BAH-bih-moos"],["may know","skih-AH-moos"]]],
+["or so that no wicked man can cast the evil eye","owt nay kwis MAH-loos in-wih-DAY-reh POS-sit,",[["wicked","MAH-loos"],["cast the evil eye","in-wih-DAY-reh"],["can","POS-sit"]]],
+["when he knows that there are so many kisses.","koom TAN-toom SKIH-at ES-seh bah-sih-OH-room.",[["so many","TAN-toom"],["of kisses","bah-sih-OH-room"]]]],
+"q":[
+["What is the old men's gossip worth?","A penny","A thousand kisses","A lot of gold"],
+["What happens when our light sets?","We sleep for ever","It comes back the next day","The moon comes out"],
+["Why does he muddle the sums?","So that nobody knows how many kisses there are","Because he cannot count","To pay less"]]},
+
+{"a":"Phaedrus",
+"n":"The wolf and the lamb",
+"d":"Fables, I, 1, 1st century",
+"c":"A wolf looks for an excuse. Phaedrus ends by saying that the fable is for those who crush the innocent with made-up pretexts.",
+"v":[
+["To the same stream a wolf and a lamb had come,","ad REE-woom eh-OON-dem LOO-poos et ANG-noos WAY-neh-rant",[["stream","REE-woom"],["same","eh-OON-dem"],["had come","WAY-neh-rant"]]],
+["driven by thirst; higher up stood the wolf,","SIH-tee kom-POOL-see; soo-PEH-rih-or STAH-bat LOO-poos",[["by thirst","SIH-tee"],["higher up","soo-PEH-rih-or"],["stood","STAH-bat"]]],
+["and far lower down, the lamb.","lon-GAY-kweh een-FEH-rih-or ANG-noos.",[["and far","lon-GAY-kweh"],["lower down","een-FEH-rih-or"]]],
+["“Why”, he said, “have you muddied my water while I am drinking?”","koor IN-kwit toor-boo-LEN-tam fay-KIS-tee MIH-hih AH-kwam bih-BEN-tee",[["said","IN-kwit"],["muddy","toor-boo-LEN-tam"],["have made","fay-KIS-tee"],["drinking","bih-BEN-tee"]]],
+["“How can I, please, do what you complain about, wolf?","kwee POS-soom, KWY-soh, FAH-keh-reh, kwod KWEH-reh-ris, LOO-peh?",[["can","POS-soom"],["do","FAH-keh-reh"],["complain","KWEH-reh-ris"]]],
+["The water runs down from you to where I drink.”","ah tay day-KOOR-rit ad MEH-ohs HOWS-toos LIH-kwor.",[["runs down","day-KOOR-rit"],["draughts","HOWS-toos"],["water, liquid","LIH-kwor"]]],
+["“Six months ago”, he says, “you spoke ill of me.”","AN-teh hohs seks MAYN-says MAH-leh AH-it deeks-IS-tee MIH-hih.",[["months","MAYN-says"],["ill","MAH-leh"],["said","deeks-IS-tee"]]],
+["The lamb answered: “But I had not been born.”","res-PON-dit ANG-noos: EH-kwih-dem NAH-toos nohn EH-ram.",[["answered","res-PON-dit"],["born","NAH-toos"]]],
+["“By Hercules, it was your father”, said he, “who spoke ill of me!”","PAH-ter HER-kleh TOO-oos IL-leh IN-kwit MAH-leh DEEKS-it MIH-hih.",[["by Hercules","HER-kleh"],["your","TOO-oos"]]],
+["And so he seizes it and tears it to pieces in an unjust killing.","AT-kweh IH-tah kor-REP-toom LAH-keh-rat ih-nih-OOS-tah NEH-keh.",[["seized","kor-REP-toom"],["tears","LAH-keh-rat"],["killing","NEH-keh"]]]],
+"q":[
+["Where was the wolf?","Higher up","Lower down","In the forest"],
+["Why could it not have insulted him six months ago?","Because it had not been born","Because it was ill","Because it could not talk"],
+["What does the wolf do in the end?","Eats it with an excuse","Says sorry","Goes to another stream"]]},
+
+{"a":"Julius Caesar",
+"n":"The eagle of the Tenth",
+"d":"The Gallic War, IV, 25",
+"c":"55 BC: Caesar's ships reach Britain, and the soldiers dare not jump into the water. Losing the eagle was the greatest shame for a legion.",
+"v":[
+["And while our soldiers were hesitating, above all because of the depth of the sea,","AT-kweh NOS-trees mee-LIH-tih-boos koonk-TAN-tih-boos, MAKS-ih-may PROP-ter al-tih-TOO-dih-nem MAH-ris,",[["soldiers","mee-LIH-tih-boos"],["hesitating","koonk-TAN-tih-boos"],["depth","al-tih-TOO-dih-nem"]]],
+["the man who carried the eagle of the Tenth legion","kwee DEH-kih-my leh-gih-OH-nis AH-kwih-lam geh-RAY-bat,",[["tenth","DEH-kih-my"],["eagle","AH-kwih-lam"],["carried","geh-RAY-bat"]]],
+["said: “Jump down, soldiers, unless you want to give the eagle up to the enemy;","day-sih-LEE-teh, IN-kwit, MEE-lih-tays, NIH-sih WOOL-tis AH-kwih-lam HOS-tih-boos PROH-deh-reh;",[["jump down","day-sih-LEE-teh"],["want","WOOL-tis"],["give up","PROH-deh-reh"]]],
+["I, at least, will have done my duty to my country and my general.”","EH-goh KER-tay MEH-oom REH-ee POO-blih-ky AT-kweh im-peh-rah-TOH-ree of-FIH-kih-oom prighs-TIH-teh-roh.",[["duty","of-FIH-kih-oom"],["will have done","prighs-TIH-teh-roh"],["general","im-peh-rah-TOH-ree"]]],
+["When he had said this in a loud voice, he threw himself from the ship","hok koom WOH-keh MANG-nah deeks-IS-set, say eks NAH-wee proh-YAY-kit",[["voice","WOH-keh"],["ship","NAH-wee"],["threw","proh-YAY-kit"]]],
+["and began to carry the eagle against the enemy.","AT-kweh in HOS-tays AH-kwih-lam FER-reh KOY-pit.",[["enemies","HOS-tays"],["carry","FER-reh"],["began","KOY-pit"]]],
+["Then our men all jumped down from the ship.","toom NOS-tree oo-nih-WER-see eks NAH-wee day-sih-loo-AY-roont.",[["our men","NOS-tree"],["all together","oo-nih-WER-see"],["jumped down","day-sih-loo-AY-roont"]]]],
+"q":[
+["What were the soldiers afraid of?","How deep the sea was","The wolves","The cold"],
+["What was the first man to jump carrying?","The eagle","Caesar's shield","A letter"],
+["What did the others do?","They all jumped","They went back home","They stayed on the ship"]]}]},
+
+"info":{
+"familia": [
+"Indo-European",
+"Italic",
+"Latino-Faliscan",
+"Latin"
+],
+"hablantes": "Nobody as a mother tongue",
+"detalle": "Perhaps fifty million people or more lived in the Roman Empire around the year 100, and in its western half Latin gradually won out over almost every other language. It did not die: it kept changing until it was Spanish, Portuguese, French, Italian, Romanian and the other Romance languages. Until the 18th century it was still the language of science.",
+"historia": [
+"At first it was spoken in a few villages of Latium, by the Tiber, among Etruscans, Oscans and Umbrians. The oldest inscriptions are from the 7th and 6th centuries BC. The letters came from the Greeks by way of the Etruscans.",
+"The legions, the roads and the colonies of veterans carried it from Britain to Syria. Classical Latin is that of the books of the 1st centuries BC and AD: Cicero, Caesar, Virgil, Horace. In the street people spoke a looser one, Vulgar Latin, which has its own course in this app.",
+"When the Western Empire fell apart, in the 5th century, people went on speaking their Latin, each region in its own way. In the year 813 a council ordered priests to preach in the “rustic Roman language”, because the people no longer understood the Latin of the books."
+],
+"fuentes": [
+[
+"Wikipedia: Classical Latin",
+"https://en.wikipedia.org/wiki/Classical_Latin"
+],
+[
+"Wikipedia: Latin phonology and orthography",
+"https://en.wikipedia.org/wiki/Latin_phonology_and_orthography"
+],
+[
+"Wikipedia: Roman legion",
+"https://en.wikipedia.org/wiki/Roman_legion"
+]
+]
+},
+
+"arte":"Sunset by an aqueduct: a standard-bearer in a wolfskin raises the golden eagle of the legion, and beside him stand three legionaries with helmets, plate armour, red shields with wings and thunderbolts, and a banner with the letters SPQR",
+
+"creditos":"# Sources of the Classical Latin course\n\nVariety: the Latin of Rome, from Plautus (around 200 BC) to Suetonius (around AD 120).\n\nSentences: none is invented. All of them are in Roman works, read on the [Latin Wikisource](https://la.wikisource.org), and each one says which it is from and links to its page. Nearly all the conversational ones are from the comedies of Plautus, who wrote some hundred and fifty years before Cicero. The rest are by Seneca, Petronius, Caesar, Virgil, Catullus and others. They are literal or an unbroken piece of a longer sentence. Only capitals, punctuation and spelling have been made uniform: v instead of consonant u, cui for quoi and avē for havē.\n\nThe translations were written for the course, and sometimes keep closer to the letter than sounds natural.\n\nTexts: *Aeneid*, I, 1-7; Catullus, 5; Phaedrus, I, 1, without lines 4 and 9 and the moral, and Caesar, *The Gallic War*, IV, 25, shortened. All of them are on Wikisource.\n\nWords and long vowels: checked in the [English Wiktionary](https://en.wiktionary.org/wiki/Category:Latin_lemmas) (CC BY-SA 4.0). The Romans hardly ever wrote the line over long vowels. Those in the texts were added by the course, and there may be a mistake here or there.\n\nThe pronunciation was adapted from the Spanish version of the course. It is the reconstructed one, that of an educated Roman of the 1st century BC: c and g always hard, v like w, ae like the eye in eyes. The h was only lightly breathed.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No specialist has reviewed them.\n\nFlag (`banderas/spqr.svg`): drawn for the app. Rome had no flag like today's. The picture brings together the red cloth of the legions' standards, the golden eagle, the laurel wreath and the letters SPQR, which are indeed Roman; the combination is modern.\n\nCover and border: drawn for the app, with legionaries from Trajan's time, the eagle, a standard and an aqueduct. The border imitates the shields, with wings and thunderbolts.\n\n## Hello, recruit\n- Salvē, adulēscēns. — Hello, young man. (Plautus, *Rudens*, on [Wikisource](https://la.wikisource.org/wiki/Rudens))\n- Salvēte, puellae. — Hello, girls. (Plautus, *Rudens*, on [Wikisource](https://la.wikisource.org/wiki/Rudens))\n- Iam valē. — Goodbye now. (Plautus, *Miles gloriosus*, on [Wikisource](https://la.wikisource.org/wiki/Miles_gloriosus))\n- Ita est. — So it is. (Caesar, *The Gallic War*, on [Wikisource](https://la.wikisource.org/wiki/Commentarii_de_bello_Gallico/Liber_VI))\n\n## I and you\n- Ego sum. — I am. (Plautus, *Aulularia*, on [Wikisource](https://la.wikisource.org/wiki/Aulularia))\n- Et tū salvē. — Hello to you also. (Plautus, *Miles gloriosus*, on [Wikisource](https://la.wikisource.org/wiki/Miles_gloriosus))\n- Ego et tū. — I and you. (Plautus, *Mostellaria*, on [Wikisource](https://la.wikisource.org/wiki/Mostellaria))\n- Nōn ego. — Not I. (Plautus, *Aulularia*, on [Wikisource](https://la.wikisource.org/wiki/Aulularia))\n\n## Questions\n- Quis hic est? — Who is this? (Plautus, *Miles gloriosus*, on [Wikisource](https://la.wikisource.org/wiki/Miles_gloriosus))\n- Quid hoc est? — What is this? (Plautus, *Captivi*, on [Wikisource](https://la.wikisource.org/wiki/Captivi))\n- Ubi tū es? — Where are you? (Plautus, *Aulularia*, on [Wikisource](https://la.wikisource.org/wiki/Aulularia))\n- Unde est? — Where is it from? (Plautus, *Miles gloriosus*, on [Wikisource](https://la.wikisource.org/wiki/Miles_gloriosus))\n- Cūr nōn vīs? — Why do you not want to? (Plautus, *Miles gloriosus*, on [Wikisource](https://la.wikisource.org/wiki/Miles_gloriosus))\n\n## The family\n- Pater adest. — Father is here. (Plautus, *Mostellaria*, on [Wikisource](https://la.wikisource.org/wiki/Mostellaria))\n- Fīlia mea, salvē. — My daughter, hello. (Plautus, *Rudens*, on [Wikisource](https://la.wikisource.org/wiki/Rudens))\n- Et tū, frāter. — You also, brother. (Plautus, *Aulularia*, on [Wikisource](https://la.wikisource.org/wiki/Aulularia))\n- Quid est id, soror? — What is that, sister? (Plautus, *Aulularia*, on [Wikisource](https://la.wikisource.org/wiki/Aulularia))\n\n## People\n- Quis homō est? — Who is the man? (Plautus, *Captivi*, on [Wikisource](https://la.wikisource.org/wiki/Captivi))\n- Sed ubi hic est homō? — But where is this man? (Plautus, *Aulularia*, on [Wikisource](https://la.wikisource.org/wiki/Aulularia))\n- Senex illīc est. — The old man is over there. (Plautus, *Mostellaria*, on [Wikisource](https://la.wikisource.org/wiki/Mostellaria))\n- Vir sum equidem. — I am certainly a man. (Plautus, *Rudens*, on [Wikisource](https://la.wikisource.org/wiki/Rudens))\n\n## A Roman citizen\n- Quid erat eī nōmen? — What name did he have? (Plautus, *Captivi*, on [Wikisource](https://la.wikisource.org/wiki/Captivi))\n- Eques Rōmānus es? — Are you a Roman knight? (Petronius, *Satyricon*, on [Wikisource](https://la.wikisource.org/wiki/Satyricon))\n- Cīvis Rōmānus sum. — I am a Roman citizen. (Cicero, *Against Verres*, on [Wikisource](https://la.wikisource.org/wiki/In_Verrem/Actio_II/Liber_V))\n- Hic amor, haec patria est. — This is my love, this is my homeland. (Virgil, *Aeneid*, on [Wikisource](https://la.wikisource.org/wiki/Aeneis/Liber_IV))\n\n## The house\n- Eō domum. — I am going home. (Plautus, *Menaechmi*, on [Wikisource](https://la.wikisource.org/wiki/Menaechmi))\n- Redeō domum. — I am coming back home. (Plautus, *Rudens*, on [Wikisource](https://la.wikisource.org/wiki/Rudens))\n- Abscēde ab iānuā. — Get away from the door. (Plautus, *Mostellaria*, on [Wikisource](https://la.wikisource.org/wiki/Mostellaria))\n- Nēmō habitat. — Nobody lives there. (Plautus, *Mostellaria*, on [Wikisource](https://la.wikisource.org/wiki/Mostellaria))\n\n## Food\n- Mūs autem cāseum rōdit. — The mouse, however, gnaws the cheese. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_V))\n- Affertur ultrō pānis. — Bread is brought unasked. (Phaedrus, *Fables*, on [Wikisource](https://la.wikisource.org/wiki/Fabulae_%28Phaedrus%29/Liber_III))\n\n## Drink\n- Vīta vīnum est. — Wine is life. (Petronius, *Satyricon*, on [Wikisource](https://la.wikisource.org/wiki/Satyricon))\n- Aquam enim nēmō porrēxit. — For nobody offered water. (Petronius, *Satyricon*, on [Wikisource](https://la.wikisource.org/wiki/Satyricon))\n- Cape aquam hanc sīs. — Take this water, please. (Plautus, *Rudens*, on [Wikisource](https://la.wikisource.org/wiki/Rudens))\n\n## One to six\n- Gallia est omnis dīvīsa in partēs trēs. — The whole of Gaul is divided into three parts. (Caesar, *The Gallic War*, on [Wikisource](https://la.wikisource.org/wiki/Commentarii_de_bello_Gallico/Liber_I))\n- Quī duo? — Which two? (Plautus, *Miles gloriosus*, on [Wikisource](https://la.wikisource.org/wiki/Miles_gloriosus))\n- Nunc obsecrō tē hoc ūnum. — Now I beg you this one thing. (Plautus, *Captivi*, on [Wikisource](https://la.wikisource.org/wiki/Captivi))\n\n## Seven to a thousand\n- Iam istī sunt decem. — Those are now ten. (Plautus, *Menaechmi*, on [Wikisource](https://la.wikisource.org/wiki/Menaechmi))\n- Septem mīlia. — Seven thousands. (Plautus, *Miles gloriosus*, on [Wikisource](https://la.wikisource.org/wiki/Miles_gloriosus))\n- Vīn centum et mīlle? — Do you want a hundred and a thousand? (Plautus, *Rudens*, on [Wikisource](https://la.wikisource.org/wiki/Rudens))\n- Mīlle dabō nummum. — I will give a thousand coins. (Plautus, *Rudens*, on [Wikisource](https://la.wikisource.org/wiki/Rudens))\n\n## Animals\n- Lupus et agnus. — The wolf and the lamb. (Phaedrus, *Fables*, on [Wikisource](https://la.wikisource.org/wiki/Fabulae_%28Phaedrus%29/Liber_I))\n- Asinus et leō vēnantēs. — The donkey and the lion hunting. (Phaedrus, *Fables*, on [Wikisource](https://la.wikisource.org/wiki/Fabulae_%28Phaedrus%29/Liber_I))\n- Abī, canis. — Go away, dog. (Plautus, *Mostellaria*, on [Wikisource](https://la.wikisource.org/wiki/Mostellaria))\n- Cavē canem. — Beware of the dog. (Petronius, *Satyricon*, on [Wikisource](https://la.wikisource.org/wiki/Satyricon))\n\n## More animals\n- Vulpis et aquila. — The fox and the eagle. (Phaedrus, *Fables*, on [Wikisource](https://la.wikisource.org/wiki/Fabulae_%28Phaedrus%29/Liber_I))\n- Cervus ad bovēs. — The deer by the oxen. (Phaedrus, *Fables*, on [Wikisource](https://la.wikisource.org/wiki/Fabulae_%28Phaedrus%29/Liber_II))\n- Ovis, cervus et lupus. — The sheep, the deer and the wolf. (Phaedrus, *Fables*, on [Wikisource](https://la.wikisource.org/wiki/Fabulae_%28Phaedrus%29/Liber_I))\n- Rāna rupta et bōs. — The burst frog and the ox. (Phaedrus, *Fables*, on [Wikisource](https://la.wikisource.org/wiki/Fabulae_%28Phaedrus%29/Liber_I))\n\n## Good and big\n- Mala es. — You are bad. (Plautus, *Miles gloriosus*, on [Wikisource](https://la.wikisource.org/wiki/Miles_gloriosus))\n- Bonus est. — He is good. (Publilius Syrus, *Maxims*, on [Wikisource](https://la.wikisource.org/wiki/Sententiae_%28Publilius_Syrus%29))\n- Quārē ergō sapiēns magnus est? — For what reason, then, is the wise man great? (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_XI_-_XIII))\n- Bonus estō. — Be good. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_XIV_-_XV))\n\n## Colours\n- Dūc nigrās pecudēs. — Bring black sheep. (Virgil, *Aeneid*, on [Wikisource](https://la.wikisource.org/wiki/Aeneis/Liber_VI))\n- Utrum sīs albus an āter homō. — Whether you are a white or a dark man. (Catullus, *Poems*, on [Wikisource](https://la.wikisource.org/wiki/Carmina_%28Catullus%2C_ed._Cornish%29/93))\n\n## The sky\n- Sōl omnibus lūcet. — The sun shines for everybody. (Petronius, *Satyricon*, on [Wikisource](https://la.wikisource.org/wiki/Satyricon))\n- Rānae ad sōlem. — The frogs to the sun. (Phaedrus, *Fables*, on [Wikisource](https://la.wikisource.org/wiki/Fabulae_%28Phaedrus%29/Liber_I))\n- Dētēxit ventus vīllam. — The wind unroofed the country house. (Plautus, *Rudens*, on [Wikisource](https://la.wikisource.org/wiki/Rudens))\n\n## Land and water\n- Maria nōn crēscunt. — The seas do not grow. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_IX))\n- Ignem magnum hīc faciam. — I will make a big fire here. (Plautus, *Rudens*, on [Wikisource](https://la.wikisource.org/wiki/Rudens))\n- In eō flūmine pōns erat. — In that river there was a bridge. (Caesar, *The Gallic War*, on [Wikisource](https://la.wikisource.org/wiki/Commentarii_de_bello_Gallico/Liber_II))\n\n## Day and night\n- Iam nox est? — Is it night already? (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_XX))\n- Noctem diēs sequitur. — Day follows night. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_XVII_-_XVIII))\n- Verba facimus, it diēs. — We are making words, and the day goes. (Plautus, *Rudens*, on [Wikisource](https://la.wikisource.org/wiki/Rudens))\n- Petitō crās. — Ask for it tomorrow. (Plautus, *Mostellaria*, on [Wikisource](https://la.wikisource.org/wiki/Mostellaria))\n\n## The face\n- Ō lepidum caput! — Oh, charming head! (Plautus, *Miles gloriosus*, on [Wikisource](https://la.wikisource.org/wiki/Miles_gloriosus))\n- Vah, oculī dolent. — Ouch, my eyes hurt. (Plautus, *Mostellaria*, on [Wikisource](https://la.wikisource.org/wiki/Mostellaria))\n- Oculī enim meī hīc erant. — For my eyes were here. (Petronius, *Satyricon*, on [Wikisource](https://la.wikisource.org/wiki/Satyricon))\n\n## The body\n- Manus manum lavat. — One hand washes the other hand. (Petronius, *Satyricon*, on [Wikisource](https://la.wikisource.org/wiki/Satyricon))\n- Aufer manum. — Take your hand away. (Plautus, *Menaechmi*, on [Wikisource](https://la.wikisource.org/wiki/Menaechmi))\n- Sī corpus est, bonum est. — If it is a body, it is good. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_XIX))\n\n## Seeing and knowing\n- Tē videō. — I see you. (Plautus, *Captivi*, on [Wikisource](https://la.wikisource.org/wiki/Captivi))\n- Nōn intellegō. — I do not understand. (Plautus, *Mostellaria*, on [Wikisource](https://la.wikisource.org/wiki/Mostellaria))\n- Nunc quid dīcam nesciō. — Now I do not know what I should say. (Plautus, *Mostellaria*, on [Wikisource](https://la.wikisource.org/wiki/Mostellaria))\n- Ego istuc sciō. — I know that. (Plautus, *Miles gloriosus*, on [Wikisource](https://la.wikisource.org/wiki/Miles_gloriosus))\n\n## Speaking and keeping quiet\n- Vēra dīcō. — I say the truth. (Plautus, *Mostellaria*, on [Wikisource](https://la.wikisource.org/wiki/Mostellaria))\n- Dīc mihi. — Tell me. (Plautus, *Aulularia*, on [Wikisource](https://la.wikisource.org/wiki/Aulularia))\n- Quis hic loquitur? — Who is speaking here? (Plautus, *Captivi*, on [Wikisource](https://la.wikisource.org/wiki/Captivi))\n- Sed quid tū id quaeris? — But why are you asking that? (Plautus, *Captivi*, on [Wikisource](https://la.wikisource.org/wiki/Captivi))\n\n## Wanting and being able\n- Nōn habeō. — I do not have it. (Plautus, *Mostellaria*, on [Wikisource](https://la.wikisource.org/wiki/Mostellaria))\n- Volō scīre. — I want to know. (Plautus, *Aulularia*, on [Wikisource](https://la.wikisource.org/wiki/Aulularia))\n- Quid ego nunc faciam? — What will I do now? (Plautus, *Miles gloriosus*, on [Wikisource](https://la.wikisource.org/wiki/Miles_gloriosus))\n- Nōlī stāre. — Do not stand. (Plautus, *Miles gloriosus*, on [Wikisource](https://la.wikisource.org/wiki/Miles_gloriosus))\n\n## Living\n- Dormiō minimum. — I sleep very little. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_X))\n- Quis istīc dormit? — Who is sleeping there? (Plautus, *Mostellaria*, on [Wikisource](https://la.wikisource.org/wiki/Mostellaria))\n- Vīvere vīs: scīs enim? — You want to live. Do you know how, then? (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_IX))\n\n## Coming and going\n- Nōn venit? — Is he not coming? (Petronius, *Satyricon*, on [Wikisource](https://la.wikisource.org/wiki/Satyricon))\n- Hīc mē manē. — Wait for me here. (Plautus, *Menaechmi*, on [Wikisource](https://la.wikisource.org/wiki/Menaechmi))\n- Quō fugiam? — Where shall I flee to? (Plautus, *Mostellaria*, on [Wikisource](https://la.wikisource.org/wiki/Mostellaria))\n- Curre intrō atque ecfertō aquam. — Run inside and bring out water. (Plautus, *Miles gloriosus*, on [Wikisource](https://la.wikisource.org/wiki/Miles_gloriosus))\n\n## The city\n- Ā forō incēdō domum. — I am walking home from the square. (Plautus, *Mostellaria*, on [Wikisource](https://la.wikisource.org/wiki/Mostellaria))\n- Fit via vī. — A road is made by force. (Virgil, *Aeneid*, on [Wikisource](https://la.wikisource.org/wiki/Aeneis/Liber_II))\n\n## Senate and people\n- Rēx noster est animus. — Our king is the mind. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_XIX))\n- Mīsī Rōmam. — I sent to Rome. (Petronius, *Satyricon*, on [Wikisource](https://la.wikisource.org/wiki/Satyricon))\n- Numquam voluī populō placēre. — I never wanted to please the people. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_III))\n\n## Money\n- Ī, redde aurum. — Go, give back the gold. (Plautus, *Aulularia*, on [Wikisource](https://la.wikisource.org/wiki/Aulularia))\n- Quī prō tē argentum dedit. — Who gave the silver for you. (Plautus, *Rudens*, on [Wikisource](https://la.wikisource.org/wiki/Rudens))\n- Emī nōn potest. — It cannot be bought. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_IX))\n\n## Clothes\n- Nōn splendeat toga, nē sordeat quidem. — Let the toga not shine, nor even be dirty. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_I))\n- Nē inter tunicās habeās. — Let you not have it among your tunics. (Plautus, *Aulularia*, on [Wikisource](https://la.wikisource.org/wiki/Aulularia))\n\n## Free people and slaves\n- Servī sunt. Immō hominēs. — “They are slaves.” No, on the contrary: people. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_V))\n- Servī sunt. Immō humilēs amīcī. — “They are slaves.” No, on the contrary: humble friends. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_V))\n- Līber estō. — Be free. (Petronius, *Satyricon*, on [Wikisource](https://la.wikisource.org/wiki/Satyricon))\n- Quī amīcus est, amat. — Who is a friend, loves. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_IV))\n\n## Love\n- Ōdī et amō. — I hate and I love. (Catullus, *Poems*, on [Wikisource](https://la.wikisource.org/wiki/Carmina_%28Catullus%2C_ed._Cornish%29/85))\n- Venus mē amat. — Venus loves me. (Plautus, *Miles gloriosus*, on [Wikisource](https://la.wikisource.org/wiki/Miles_gloriosus))\n- Dā mī bāsia mīlle. — Give me a thousand kisses. (Catullus, *Poems*, on [Wikisource](https://la.wikisource.org/wiki/Carmina_%28Catullus%2C_ed._Cornish%29/5))\n- Omnia vincit amor. — Love conquers everything. (Virgil, *Eclogues*, on [Wikisource](https://la.wikisource.org/wiki/Eclogae_vel_bucolica/Ecloga_X))\n\n## Glad and sad\n- Ego sum miser. — I am wretched. (Plautus, *Aulularia*, on [Wikisource](https://la.wikisource.org/wiki/Aulularia))\n- Quid tū trīstis es? — Why are you sad? (Plautus, *Menaechmi*, on [Wikisource](https://la.wikisource.org/wiki/Menaechmi))\n- Quid est beāta vīta? — What is a happy life? (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_XIV_-_XV))\n\n## Doctors and death\n- Quaesō, sānus es? — Please, are you healthy? (Plautus, *Rudens*, on [Wikisource](https://la.wikisource.org/wiki/Rudens))\n- Num medicus, quaesō, es? — Are you by any chance, please, a doctor? (Plautus, *Rudens*, on [Wikisource](https://la.wikisource.org/wiki/Rudens))\n- Abiit socerus, abiit medicus. — The father-in-law has gone away, the doctor has gone away. (Plautus, *Menaechmi*, on [Wikisource](https://la.wikisource.org/wiki/Menaechmi))\n- Mors est nōn esse. — Death is not to be. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_VI))\n\n## Books and letters\n- Cui dōnō lepidum novum libellum? — To whom do I give this charming new little book? (Catullus, *Poems*, on [Wikisource](https://la.wikisource.org/wiki/Carmina_%28Catullus%2C_ed._Cornish%29/1))\n- Sed iam dēbeō epistulam inclūdere. — But now I must close the letter. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_I))\n\n## The legion\n- Signa canunt. — The signals sound. (Virgil, *Aeneid*, on [Wikisource](https://la.wikisource.org/wiki/Aeneis/Liber_X))\n- Signum tubā dandum. — The signal is to be given with the trumpet. (Caesar, *The Gallic War*, on [Wikisource](https://la.wikisource.org/wiki/Commentarii_de_bello_Gallico/Liber_II))\n- Legiōnēs in hīberna mittit. — He sends the legions into winter quarters. (Caesar, *The Gallic War*, on [Wikisource](https://la.wikisource.org/wiki/Commentarii_de_bello_Gallico/Liber_VII))\n\n## Weapons\n- Gladius nōn erat. — It was not a sword. (Plautus, *Rudens*, on [Wikisource](https://la.wikisource.org/wiki/Rudens))\n- Arma, virī, ferte arma! — Weapons, men, bring weapons! (Virgil, *Aeneid*, on [Wikisource](https://la.wikisource.org/wiki/Aeneis/Liber_II))\n- Arma virumque canō. — I sing of weapons and the man. (Virgil, *Aeneid*, on [Wikisource](https://la.wikisource.org/wiki/Aeneis/Liber_I))\n\n## War\n- Vīs pugnāre? — Do you want to fight? (Plautus, *Rudens*, on [Wikisource](https://la.wikisource.org/wiki/Rudens))\n- Hostēs terga vertunt. — The enemies turn their backs. (Caesar, *The Gallic War*, on [Wikisource](https://la.wikisource.org/wiki/Commentarii_de_bello_Gallico/Liber_VII))\n- Tum rēx pācem petit. — Then the king asks for peace. (Eutropius, *Breviary*, on [Wikisource](https://la.wikisource.org/wiki/Breviarium_historiae_romanae/Liber_IV))\n\n## Caesar\n- Vēnī, vīdī, vīcī. — I came, I saw, I conquered. (Suetonius, *Lives of the Caesars*, on [Wikisource](https://la.wikisource.org/wiki/De_vita_Caesarum_libri_VIII/Vita_divi_Iuli))\n- Mox Caesar Alexandrīam vēnit. — Soon Caesar came to Alexandria. (Eutropius, *Breviary*, on [Wikisource](https://la.wikisource.org/wiki/Breviarium_historiae_romanae/Liber_VI))\n- Iacta ālea est. — The die is cast. (Suetonius, *Lives of the Caesars*, on [Wikisource](https://la.wikisource.org/wiki/De_vita_Caesarum_libri_VIII/Vita_divi_Iuli))\n\n## The amphitheatre\n- Avē, imperātor, moritūrī tē salūtant! — Hail, emperor, those about to die salute you! (Suetonius, *Lives of the Caesars*, on [Wikisource](https://la.wikisource.org/wiki/De_vita_Caesarum_libri_VIII/Vita_divi_Claudi))\n- Ecce alius lūdus. — Look, another game. (Petronius, *Satyricon*, on [Wikisource](https://la.wikisource.org/wiki/Satyricon))\n\n## The ship\n- Cōnfrācta nāvis in marī est illīs. — The ship is broken on them in the sea. (Plautus, *Rudens*, on [Wikisource](https://la.wikisource.org/wiki/Rudens))\n- Scīs, magna nāvis magnam fortitūdinem habet. — You know, a big ship has great strength. (Petronius, *Satyricon*, on [Wikisource](https://la.wikisource.org/wiki/Satyricon))\n\n## The gods\n- Dī tē ament. — May the gods love you. (Plautus, *Aulularia*, on [Wikisource](https://la.wikisource.org/wiki/Aulularia))\n- Tange āram hanc Veneris. — Touch this altar of Venus. (Plautus, *Rudens*, on [Wikisource](https://la.wikisource.org/wiki/Rudens))\n- Ita dī faciant. — May the gods do so. (Plautus, *Aulularia*, on [Wikisource](https://la.wikisource.org/wiki/Aulularia))\n- Mārs et Venus. — Mars and Venus. (Plautus, *Miles gloriosus*, on [Wikisource](https://la.wikisource.org/wiki/Miles_gloriosus))\n\n## Fortune\n- Audentīs Fortūna iuvat. — Fortune helps the daring. (Virgil, *Aeneid*, on [Wikisource](https://la.wikisource.org/wiki/Aeneis/Liber_X))\n- Habet etiam mala fortūna levitātem. — Even bad fortune has its lightness. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_II))\n\n## The year\n- Hiems frīgora addūcit: algendum est. — Winter brings the cold: we have to be cold. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_XVII_-_XVIII))\n- Aestās calōrēs refert: aestuandum est. — Summer brings back the heat: we have to be hot. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_XVII_-_XVIII))\n- Carpe diem. — Seize the day. (Horace, *Odes*, on [Wikisource](https://la.wikisource.org/wiki/Carmina_%28Horatius%29/Liber_I/Carmen_XI))\n\n## The countryside\n- Arborēs in deōrum tūtēlā. — The trees under the protection of the gods. (Phaedrus, *Fables*, on [Wikisource](https://la.wikisource.org/wiki/Fabulae_%28Phaedrus%29/Liber_III))\n- Grātissima sunt pōma cum fugiunt. — Fruits are most pleasant when they are running out. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_I))\n\n## Time\n- Hoc est discendī tempus. — This is the time of learning. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_IV))\n- Quod fugit, occupandum est. — That which flees is to be seized. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_XVII_-_XVIII))\n- Ō tempora, ō mōrēs! — Oh times, oh customs! (Cicero, *Against Catiline*, on [Wikisource](https://la.wikisource.org/wiki/In_L._Catilinam_orationes/Oratio_I))\n\n## Poets and fables\n- Lupus in fābulā! — The wolf in the story! (Terence, *Adelphoe*, on [Wikisource](https://la.wikisource.org/wiki/Adelphoe_%28ed._Kauer-Lindsay%29))\n- Dēmētrius rēx et Menander poēta. — King Demetrius and the poet Menander. (Phaedrus, *Fables*, on [Wikisource](https://la.wikisource.org/wiki/Fabulae_%28Phaedrus%29/Liber_V))\n- Quid rīdēs? — What are you laughing at? (Petronius, *Satyricon*, on [Wikisource](https://la.wikisource.org/wiki/Satyricon))\n\n## Cicero\n- Quō ūsque tandem abūtēre, Catilīna, patientiā nostrā? — Until when, at last, will you abuse, Catiline, our patience? (Cicero, *Against Catiline*, on [Wikisource](https://la.wikisource.org/wiki/In_L._Catilinam_orationes/Oratio_I))\n- Aequum inter omnēs cīvēs iūs sit. — Let there be equal right among all citizens. (Seneca, *Letters to Lucilius*, on [Wikisource](https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_XI_-_XIII))\n\n## The empire\n- Tū regere imperiō populōs, Rōmāne, mementō. — You, Roman, remember to rule the peoples with your power. (Virgil, *Aeneid*, on [Wikisource](https://la.wikisource.org/wiki/Aeneis/Liber_VI))\n- Homō sum. — I am a person. (Terence, *Heautontimorumenos*, on [Wikisource](https://la.wikisource.org/wiki/Heautontimorumenos))\n"}
