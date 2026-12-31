@@ -1,0 +1,1084 @@
+{"niveles":[
+["Bread and salt","Greetings, family, the house, food, numbers, animals, colours and the weather."],
+["The road to town","Asking, the body, verbs, the week, travelling, shopping, dressing and saying how you are."],
+["Forests, castles and house spirits","Books, nature, tales, history, love, feasts and proverbs."]],
+
+"lecciones":[
+{"n":"Hello and thank you",
+"w":[
+["hello","pree-vee-TAHN-nyeh","","p r ee v ee t ah n ny eh"],
+["thank you","DZYAH-kwee","","dz · yah k oo y"],
+["yes","tahk","","t ah k"],
+["no","nyeh","","ny eh"],
+["well/all right","DOH-brah","","d oh b r ah"],
+["pleasant/pleased","pree-YEM-nah","","p r ee yeh m n ah"]],
+"f":[
+["to everybody","oo-SEEM","","oo s ee m"],
+["please","kah-LEE LAHS-kah"],
+["goodbye","dah spaht-KAHN-nyah"],
+["very","VYEL-mee","","v yeh l m ee"],
+["sincere","SHCHEE-ree","","sh ch ee r ee"]],
+"p":[
+["Hello to everybody!","oo-SEEM pree-vee-TAHN-nyeh!"],
+["Very pleased.","VYEL-mee pree-YEM-nah."],
+["Please!","kah-LEE LAHS-kah!"],
+["Goodbye!","dah spaht-KAHN-nyah!"]],
+"g":["A letter only they have","ў, a u with a little hat, does not exist in Russian or in Ukrainian. It sounds like the w in cow. Belarusians love it so much that in 2003 they put up a statue to it in Polatsk, the oldest town in the country."]},
+
+{"n":"I and you",
+"w":[
+["I","yah","","yah"],
+["you","tee","","t ee"],
+["he","yon","","yoh n"],
+["she","yah-NAH","","yah n ah"],
+["we","mee","","m ee"],
+["they","yah-NEE","","yah n ee"]],
+"f":[
+["where","dzyeh","","dz · yeh"],
+["at home","DOH-mah","","d oh m ah"],
+["here is","vos","","v oh s"],
+["you (several)/you","vee","","v ee"]],
+"p":[
+["Where are you?","dzyeh tee?"],
+["Is she at home?","yah-NAH DOH-mah?"],
+["Here she is!","vos yah-NAH!"]],
+"g":["No verb “to be”","In the present, the verb “to be” is left out: Дзе ты? is “where you?”. To ask, you only need to raise your voice. вы is “you” for several people, and also the polite way of speaking to one."]},
+
+{"n":"People",
+"w":[
+["person","chah-lah-VYEK","","ch ah l ah v yeh k"],
+["man","moosh-CHEE-nah","","m oo sh ch ee n ah"],
+["woman","zhahn-CHEE-nah","","zh ah n ch ee n ah"],
+["small child/child","dzee-TSYAH","","dz · ee ts yah"],
+["friend","SYAH-bahr","","s yah b ah r"],
+["doctor","LYEH-kahr","","l yeh k ah r"]],
+"f":[
+["your/yours","tvoy","","t v oh y"]],
+"p":[
+["I am a woman.","yah zhahn-CHEE-nah."],
+["You are a child.","tee dzee-TSYAH."],
+["He is a doctor.","yon LYEH-kahr."],
+["I am not your friend.","yah nyeh tvoy SYAH-bahr."]],
+"g":["Written as it sounds","Where a Russian writes o and says a, a Belarusian writes a: it is the rule of akanne. That is why it is easier to read than Russian. You only have to know which syllable is the strong one, and that is not written."]},
+
+{"n":"The family",
+"w":[
+["mother","MAH-tsee","","m ah ts ee"],
+["father","BAHTS-kah","","b ah ts k ah"],
+["brother","braht","","b r ah t"],
+["sister","syahs-TRAH","","s yah s t r ah"],
+["son","seen","","s ee n"],
+["daughter","dahch-KAH","","d ah ch k ah"]],
+"f":[
+["which/like","yah-KEE","","yah k ee"],
+["such/so","tah-KEE","","t ah k ee"],
+["and/also","ee","","ee"],
+["at/in","oo","","oo"],
+["he (after у)/him","yah-GOH","","yah g oh"],
+["there is","yosts","","yoh s ts"],
+["brothers","brah-TEE","","b r ah t ee"]],
+"p":[
+["Like father, like son.","yah-KEE BAHTS-kah — tah-KEE ee seen."],
+["Does he have brothers?","oo yah-GOH yosts brah-TEE?"]],
+"g":["To have is “there is at”","People seldom say “he has”, but у яго ёсць, “at him there is”. It is said that way of everything: brothers, a dog or a cold. бацькі, “the fathers”, are the two parents together."]},
+
+{"n":"The language",
+"w":[
+["name","ee-MYAH","","ee m yah"],
+["language","MOH-vah","","m oh v ah"],
+["word","SLOH-vah","","s l oh v ah"],
+["Belarusian (person)/Belarusian","byeh-lah-ROOS","","b yeh l ah r oo s"],
+["country","krah-EE-nah","","k r ah ee n ah"],
+["Belarusian (adjective)/Belarusian","byeh-lah-ROOS-kee","","b yeh l ah r oo s k ee"]],
+"f":[
+["know (I)/know","VYEH-dah-yoo","","v yeh d ah yoo"],
+["your (neuter)/your","tvah-YOH","","t v ah yoh"],
+["what/that","shtoh","","sh t oh"],
+["means","ZNAH-cheets","","z n ah ch ee ts"],
+["this/it","GEH-tah","","g eh t ah"]],
+"p":[
+["I know your name.","yah VYEH-dah-yoo tvah-YOH ee-MYAH."],
+["What does this word mean?","shtoh ZNAH-cheets GEH-tah SLOH-vah?"]],
+"g":["White Rus","Беларусь is “White Rus”. Nobody knows for sure why white: perhaps for the linen clothes, or because it paid no tribute to the Mongols. It is not a part of Russia, and people do not like it to be taken for one."]},
+
+{"n":"The house",
+"w":[
+["house","KHAH-tah","","kh ah t ah"],
+["door","DZVYEH-ree","","dz · v yeh r ee"],
+["window","ahk-NOH","","ah k n oh"],
+["table","stol","","s t oh l"],
+["chair","KREH-slah","","k r eh s l ah"],
+["bed","LOH-zhahk","","l oh zh ah k"]],
+"f":[
+["there","tahm","","t ah m"],
+["open","ah-chee-NYEE","","ah t ch ee ny ee"],
+["close","zah-KROY","","z ah k r oh y"]],
+"p":[
+["There is a table there.","tahm stol."],
+["This is a chair.","GEH-tah KREH-slah."],
+["Open the window.","ah-chee-NYEE ahk-NOH."],
+["Close the door.","zah-KROY DZVYEH-ree."]],
+"g":["No articles","There is no “the” or “a”: стол is “table”, “the table” or “a table”. The хата is the wooden house of the countryside, with its vegetable garden and its huge stove, in which people used to cook and on top of which they slept."]},
+
+{"n":"Bread and salt",
+"w":[
+["bread","khlyep","","kh l yeh p"],
+["salt","sol","","s oh l"],
+["water","vah-DAH","","v ah d ah"],
+["milk","mah-lah-KOH","","m ah l ah k oh"],
+["cheese","seer","","s ee r"],
+["apple","YAH-bleek","","yah b l ee k"]],
+"f":[
+["pass","pyeh-rah-DY-tsyeh","","p yeh r ah d ah y ts yeh"],
+["want (you)/want","KHOH-chahsh","","kh oh ch ah sh"],
+["drink","peets","","p ee ts"]],
+"p":[
+["This is bread.","GEH-tah khlyep."],
+["Pass the salt.","pyeh-rah-DY-tsyeh sol."],
+["Do you want to drink?","KHOH-chahsh peets?"],
+["Is this milk?","GEH-tah mah-lah-KOH?"]],
+"g":["The welcome","An important guest is met with a round loaf and a salt cellar on top, on an embroidered cloth. You pinch off a piece, dip it in the salt and eat it. Rye bread, black and a little sour, is the everyday one."]},
+
+{"n":"The potato",
+"w":[
+["potato","BOOL-bah","","b oo l b ah"],
+["meat","MYAH-sah","","m yah s ah"],
+["egg","YY-kah","","yah y k ah"],
+["soup","soop","","s oo p"],
+["tea","chy","","ch ah y"],
+["fish","REE-bah","","r ee b ah"]],
+"f":[
+["? (particle)/or","tsee","It goes at the start to ask a question. It is also “or”.","ts ee"],
+["is pleasing","pah-dah-BAH-yet-tsah","","p ah d ah b ah yeh t ts ah"],
+["to you","tah-BYEH","","t ah b yeh"]],
+"p":[
+["Where is the soup?","dzyeh soop?"],
+["Is tea pleasing to you?","tsee pah-dah-BAH-yet-tsah tah-BYEH chy?"],
+["Is fish pleasing to you?","tsee pah-dah-BAH-yet-tsah tah-BYEH REE-bah?"]],
+"g":["The second bread","It is one of the countries that eat the most potatoes per person, and that is where the Belarusians' nickname comes from, bulbashi. The national dish is дранікі, fried pancakes of grated potato, with sour cream."]},
+
+{"n":"One to six",
+"w":[
+["one","ah-DZEEN","","ah dz · ee n"],
+["two","dvah","","d v ah"],
+["three","tree","","t r ee"],
+["four","chah-TEE-ree","","ch ah t ee r ee"],
+["five","pyahts","","p yah ts"],
+["six","shests","","sh eh s ts"]],
+"f":[
+["choose","ah-byah-REE","","ah b yah r ee"],
+["you (several, after у)/you","vahs","","v ah s"],
+["cats","kah-TEE","","k ah t ee"],
+["have (I)/have","MAH-yoo","","m ah yoo"],
+["tickets","bee-LYEH-tee","","b ee l yeh t ee"]],
+"p":[
+["Choose one.","ah-byah-REE ah-DZEEN."],
+["You have three cats.","oo vahs tree kah-TEE."],
+["I have three tickets.","yah MAH-yoo tree bee-LYEH-tee."]],
+"g":["Distant cousins","два, тры and two, three come from the same words of five thousand years ago. From five on the noun changes its form: два каты, “two cats”, but пяць катоў, “five of cats”."]},
+
+{"n":"Seven to a hundred",
+"w":[
+["seven","syem","","s yeh m"],
+["eight","VOH-syem","","v oh s yeh m"],
+["nine","DZYEH-vyahts","","dz · yeh v yah ts"],
+["ten","DZYEH-syahts","","dz · yeh s yah ts"],
+["twenty","DVAHT-tsahts","","d v ah t ts ah ts"],
+["hundred/a hundred","stoh","","s t oh"]],
+"f":[
+["plus","plyoos","","p l yoo s"],
+["will be/is","BOO-dzyeh","","b oo dz · yeh"],
+["agreed/in agreement","ZGOD-nee","","z g oh d n ee"],
+["on/to","nah","","n ah"],
+["per cent","ah-TSOT-kow","","ah t s oh t k ah oo"]],
+"p":[
+["Five plus two will be seven.","pyahts plyoos dvah BOO-dzyeh syem."],
+["I am a hundred per cent in agreement.","yah ZGOD-nee nah stoh ah-TSOT-kow."]],
+"g":["дз and ц","Where other Slavs say a soft d and t, Belarusian says dz and ts: дзень, цётка. It is called dzekanne and tsekanne, and it is the first thing a neighbour notices. You hear it at once in дзевяць and дзесяць."]},
+
+{"n":"In the farmyard",
+"w":[
+["cat","kot","","k oh t"],
+["dog","sah-BAH-kah","","s ah b ah k ah"],
+["cow","kah-ROH-vah","","k ah r oh v ah"],
+["horse","kon","","k oh ny"],
+["hen","KOO-ree-tsah","","k oo r ee ts ah"],
+["pig","sveen-NYAH","","s v ee n ny ah"]],
+"f":[
+["my/mine","moy","","m oh y"],
+["me (after у)/me","myah-NYEH","","m yah ny eh"],
+["pink","roo-ZHOH-vah-yah","","r oo zh oh v ah yah"]],
+"p":[
+["Where is the cat?","dzyeh kot?"],
+["The dog is mine.","sah-BAH-kah moy."],
+["I have a dog.","oo myah-NYEH yosts sah-BAH-kah."],
+["The pig is pink.","sveen-NYAH roo-ZHOH-vah-yah."]],
+"g":["A telling dog","собака is a feminine word in Russian, and сабака, masculine in Belarusian: сабака белы, “white dog”. It looks like a detail, but it is one of the tricks for telling which of the two languages you are being spoken to in."]},
+
+{"n":"The forest",
+"w":[
+["bison","zoobr","","z oo b r"],
+["wolf","vohk","","v oh oo k"],
+["bear","myahdz-VYETS","","m yah dz · v yeh ts ·"],
+["fox","lee-SAH","","l ee s ah"],
+["hare","ZAH-yahts","","z ah yah ts"],
+["stork","BOO-syel","","b oo s yeh l"]],
+"f":[
+["werewolf","vow-kah-LAHK","","v ah oo k ah l ah k"],
+["know (you)/know","VYEH-dah-yeh-tsyeh","","v yeh d ah yeh ts yeh"]],
+"p":[
+["He is a werewolf.","yon vow-kah-LAHK."],
+["Do you know him?","tsee vee yah-GOH VYEH-dah-yeh-tsyeh?"],
+["I do not know him.","yah yah-GOH nyeh VYEH-dah-yoo."]],
+"g":["The king of the forest","The зубр, the European bison, died out in the wild a century ago. Some fifty were left in zoos, and all of today's come from twelve of them. Many live in Belavezhskaya Pushcha, the primeval forest that Belarus and Poland share."]},
+
+{"n":"Colours",
+"w":[
+["white","BYEH-lee","","b yeh l ee"],
+["black","CHOR-nee","","ch oh r n ee"],
+["red","cheer-VOH-nee","","ch ee r v oh n ee"],
+["green","zyah-LYOH-nee","","z yah l yoh n ee"],
+["blue","SEE-nyee","","s ee ny ee"],
+["yellow","ZHOH-tee","","zh oh oo t ee"]],
+"f":[
+["house (building)/house","dom","","d oh m"]],
+"p":[
+["The house is red.","dom cheer-VOH-nee."],
+["The dog is white.","sah-BAH-kah BYEH-lee."],
+["The table is green.","stol zyah-LYOH-nee."],
+["The cheese is yellow.","seer ZHOH-tee."]],
+"g":["Red on white","It is the colour of the embroidery: red thread on white linen, on shirts, tablecloths and towels. Every pattern meant something, such as the sun, the harvest or the family, and protected whoever wore it."]},
+
+{"n":"Big and small",
+"w":[
+["big","vyah-LEE-kee","","v yah l ee k ee"],
+["small","mah-LEE","","m ah l ee"],
+["new","NOH-vee","","n oh v ee"],
+["old","stah-REE","","s t ah r ee"],
+["good","DOH-bree","","d oh b r ee"],
+["bad","DREH-nee","","d r eh n n ee"]],
+"f":[
+["too (much)/too","zah-NAHT-tah","","z ah n ah t t ah"],
+["small (neuter)/small","mah-LOH-yeh","","m ah l oh yeh"],
+["real","sah-PROWD-nee","","s ah p r ah oo d n ee"],
+["fabric/material","mah-teh-ree-YAHL","","m ah t eh r ee yah l"]],
+"p":[
+["Too small!","zah-NAHT-tah mah-LOH-yeh!"],
+["Is the fabric good?","mah-teh-ree-YAHL DOH-bree?"],
+["This is not real black bread.","GEH-tah nyeh sah-PROWD-nee CHOR-nee khlyep."]],
+"g":["Three genders","Adjectives change with the noun: малы for masculine ones, малая for feminine ones and малое for neuter ones. You can nearly always tell by the ending: a consonant, masculine; а, feminine; о or е, neuter."]},
+
+{"n":"The sky",
+"w":[
+["sky","NYEH-bah","","ny eh b ah"],
+["sun","SON-tsah","","s oh n ts ah"],
+["moon/month","MYEH-syahts","","m yeh s yah ts"],
+["star","ZOR-kah","","z oh r k ah"],
+["wind","VYEH-tsyer","","v yeh ts yeh r"],
+["earth/land","zyahm-LYAH","","z yah m l yah"]],
+"f":[
+["bright","YAHR-kee","","yah r k ee"],
+["appeared","pah-kah-ZAH-lah-syah","","p ah k ah z ah l ah s yah"],
+["one day","ahd-NOY-chee","","ah d n oh y ch ee"],
+["will run (I)/will run","pah-byah-GOO","","p ah b yah g oo"],
+["as/like/how","yahk","","yah k"]],
+"p":[
+["The moon is bright.","MYEH-syahts YAHR-kee."],
+["The land appeared.","pah-kah-ZAH-lah-syah zyahm-LYAH."],
+["One day I will run like the wind.","ahd-NOY-chee yah pah-byah-GOO yahk VYEH-tsyer."]],
+"g":["The moon and the month","месяц is the moon and also the month, because months were counted by moons. Venus is simply called Зорка Венера, “the star Venus”, and it is in the country's best-loved love song. You will find it in the texts."]},
+
+{"n":"The weather",
+"w":[
+["rain","doshch","","d oh sh ch ·"],
+["snow","snyekh","","s ny eh kh"],
+["lightning","mah-LAHN-kah","","m ah l ah n k ah"],
+["thunder","grom","","g r oh m"],
+["cloud","KHMAH-rah","","kh m ah r ah"],
+["it is cold/cold","KHOH-lahd-nah","","kh oh l ah d n ah"]],
+"f":[
+["again","eez-NOH","","ee z n oh oo"],
+["can","MOH-zhah","","m oh zh ah"],
+["be","beets","","b ee ts"],
+["dangerous","nyeh-byahs-PYECH-ny","","ny eh b yah s p yeh ch n ah y"]],
+"p":[
+["Rain again!","eez-NOH doshch!"],
+["It is cold there.","tahm KHOH-lahd-nah."],
+["Lightning can be dangerous.","mah-LAHN-kah MOH-zhah beets nyeh-byahs-PYECH-ny."]],
+"g":["Zips and lightning","маланка is lightning, and also a zip. Thunder belonged to Piarun, the god with the copper beard, a cousin of the Lithuanian Perkūnas. People still curse by him: “may Piarun strike you!”."]},
+
+{"n":"Day and night",
+"w":[
+["day","dzyen","","dz · yeh ny"],
+["night","noch","","n oh ch"],
+["morning","RAH-nyee-tsah","","r ah ny ee ts ah"],
+["evening","VYEH-chahr","","v yeh ch ah r"],
+["today","SYON-nyah","","s yoh n ny ah"],
+["tomorrow","ZOW-trah","","z ah oo t r ah"]],
+"f":[
+["until/to","dah","","d ah"],
+["think (I)/think","DOO-mah-yoo","","d oo m ah yoo"],
+["in (after a vowel)/in","oo","It is the same у, which gets shorter after a vowel.","oo"],
+["us (after у)/we","nahs","","n ah s"]],
+"p":[
+["Good evening!","DOH-bree VYEH-chahr!"],
+["Until tomorrow.","dah ZOW-trah."],
+["I think tomorrow there will be rain.","DOO-mah-yoo, ZOW-trah BOO-dzyeh doshch."],
+["What day do we have today?","yah-KEE oo nahs SYON-nyah dzyen?"]],
+"g":["The shrinking у","After a vowel, у becomes ў: у горадзе, “in the city”, but яна ў горадзе. It happens to the preposition and at the start of many words. That way the sentence runs without stumbling."]},
+
+{"n":"Questions",
+"w":[
+["who","khtoh","","kh t oh"],
+["why","chah-MOO","","ch ah m oo"],
+["where to","koo-DEE","","k oo d ee"],
+["how much/how many","KOL-kee","","k oh l k ee"],
+["where from","aht-KOOL","","ah t k oo l"],
+["what for","nah-VOSH-tah","","n ah v oh sh t ah"]],
+"f":[
+["knows","VYEH-dah-yeh","","v yeh d ah yeh"],
+["children (after колькі)/children","dzyah-TSYAY","","dz · yah ts yeh y"]],
+"p":[
+["Who knows?","khtoh VYEH-dah-yeh?"],
+["Where are you from?","aht-KOOL vee?"],
+["Why not?","chah-MOO nyeh?"],
+["How many children do you have?","KOL-kee oo vahs dzyah-TSYAY?"]],
+"g":["Where and where to","дзе asks about the place where you are, куды, about the place you are going to, and адкуль, about the place you come from. They cannot be swapped for one another. English used to do the same with where, whither and whence."]},
+
+{"n":"The face",
+"w":[
+["head","gah-lah-VAH","","g ah l ah v ah"],
+["eye","VOH-kah","","v oh k ah"],
+["ear","VOO-khah","","v oo kh ah"],
+["nose","nos","","n oh s"],
+["mouth","rot","","r oh t"],
+["tooth","zoop","","z oo p"]],
+"f":[
+["open (your mouth)/open","aht-KREEY","","ah t k r ee y"],
+["hurts","bah-LEETS","","b ah l ee ts"],
+["they (after у)/them","eekh","","ee kh"],
+["there was/was","bee-LOH","","b ee l oh"],
+["teeth","zoo-BOH","","z oo b oh oo"]],
+"p":[
+["Open your mouth!","rot aht-KREEY!"],
+["My head hurts very much.","oo myah-NYEH VYEL-mee bah-LEETS gah-lah-VAH."],
+["They had no teeth.","oo eekh nyeh bee-LOH zoo-BOH."]],
+"g":["What is missing goes into the genitive","“To have no teeth” is “there to be no of teeth”: зубы becomes зубоў. With не было, “there was no”, and няма, “there is no”, the thing that is missing always changes its form."]},
+
+{"n":"The body",
+"w":[
+["hand/arm","roo-KAH","","r oo k ah"],
+["leg/foot","nah-GAH","","n ah g ah"],
+["heart","SER-tsah","","s eh r ts ah"],
+["blood","kroh","","k r oh oo"],
+["finger","PAH-lyets","","p ah l yeh ts"],
+["face","tvahr","","t v ah r"]],
+"f":[
+["back","SPEE-nah","","s p ee n ah"],
+["simply","PROS-tah","","p r oh s t ah"],
+["broke","rahz-BEE-lah","","r ah z b ee l ah"],
+["me/to me","mnyeh","","m ny eh"],
+["face (after да)/face","TVAH-roo","","t v ah r oo"]],
+"p":[
+["My back hurts.","oo myah-NYEH bah-LEETS SPEE-nah."],
+["This simply broke my heart.","GEH-tah PROS-tah rahz-BEE-lah mnyeh SER-tsah."],
+["Green suits your face very well.","zyah-LYOH-nee tah-BYEH VYEL-mee dah TVAH-roo."]],
+"g":["To the face","When something suits you, it is да твару, “to the face”. рука is the hand and the whole arm as well, and нага, the foot and the leg: where one ends and the other begins is left to common sense."]},
+
+{"n":"Understanding",
+"w":[
+["know","VYEH-dahts","","v yeh d ah ts"],
+["understand","rah-zoo-MYETS","","r ah z oo m yeh ts"],
+["speak","gah-vah-REETS","","g ah v ah r ee ts"],
+["see","BAH-cheets","","b ah ch ee ts"],
+["hear","choots","","ch oo ts"],
+["listen","SLOO-khahts","","s l oo kh ah ts"]],
+"f":[
+["listen (I)/listen","SLOO-khah-yoo","","s l oo kh ah yoo"],
+["nothing","nyee-CHOH-gah","","ny ee ch oh g ah"],
+["understand (I)/understand","rah-zoo-MYEH-yoo","","r ah z oo m yeh yoo"],
+["understand (you)/understand","rah-zoo-MYEH-yeh-tsyeh","","r ah z oo m yeh yeh ts yeh"],
+["glad","RAH-dee","","r ah d ee"],
+["you (object)/you","tsyah-BYEH","","ts yah b yeh"]],
+"p":[
+["I am listening.","yah SLOO-khah-yoo."],
+["I understand nothing.","yah nyee-CHOH-gah nyeh rah-zoo-MYEH-yoo."],
+["Do you understand me?","tsee vee myah-NYEH rah-zoo-MYEH-yeh-tsyeh?"],
+["I am very glad to see you.","yah VYEL-mee RAH-dee tsyah-BYEH BAH-cheets."]],
+"g":["The person is in the ending","Verbs change their endings: разумею, “I understand”, разумееш, “you understand”, разумее, “he understands”. The infinitive nearly always ends in -ць. Even so, people usually say the “I” and the “you”."]},
+
+{"n":"Living",
+"w":[
+["do","rah-BEETS","","r ah b ee ts"],
+["live","zheets","","zh ee ts"],
+["eat","YES-tsee","","yeh s ts ee"],
+["sleep","spahts","","s p ah ts"],
+["work","prah-tsah-VAHTS","","p r ah ts ah v ah ts"],
+["read","chee-TAHTS","","ch ee t ah ts"]],
+"f":[
+["time","chahs","","ch ah s"],
+["now","tsyah-PYER","","ts yah p yeh r"],
+["do (you)/do","ROH-beesh","","r oh b ee sh"],
+["live (you)/live","zhee-VYESH","","zh ee v yeh sh"],
+["read (I)/read","chee-TAH-yoo","","ch ee t ah yoo"],
+["this (accusative)/this","GEH-too","","g eh t oo"],
+["book (accusative)/book","KNYEE-goo","","k ny ee g oo"]],
+"p":[
+["It is time to sleep.","chahs spahts."],
+["What are you doing now?","shtoh tee tsyah-PYER ROH-beesh?"],
+["Where do you live now?","dzyeh tee tsyah-PYER zhee-VYESH?"],
+["I am reading this book.","yah chee-TAH-yoo GEH-too KNYEE-goo."]],
+"g":["One present for everything","Я чытаю is “I read” and also “I am reading”: there are not two forms. Feminine nouns in -а change it to -у when they receive the action: кніга, “book”, but чытаю кнігу."]},
+
+{"n":"Wanting and being able",
+"w":[
+["want","khah-TSYETS","","kh ah ts yeh ts"],
+["be able","mahkh-CHEE","","m ah kh ch ee"],
+["like/love","lyoo-BEETS","","l yoo b ee ts"],
+["think","DOO-mahts","","d oo m ah ts"],
+["write","pee-SAHTS","","p ee s ah ts"],
+["go","ees-TSEE","","ee s ts ee"]],
+"f":[
+["want (I)/want","khah-CHOO","","kh ah ch oo"],
+["can (you)/can","MOH-zhahsh","","m oh zh ah sh"],
+["do (and finish)/do","zrah-BEETS","","z r ah b ee ts"],
+["need to/it is necessary","TREH-bah","","t r eh b ah"]],
+"p":[
+["I do not want to eat this.","yah nyeh khah-CHOO GEH-tah YES-tsee."],
+["You can do this!","tee MOH-zhahsh zrah-BEETS GEH-tah!"],
+["I need to go to sleep.","mnyeh TREH-bah ees-TSEE spahts."]],
+"g":["Two verbs for doing","рабіць is to do without saying whether you finish, and зрабіць, to do it to the end. Nearly all verbs go in pairs like this. In the past, рабіў is “was doing”, and зрабіў, “did”."]},
+
+{"n":"The week",
+"w":[
+["Monday","pah-nyah-DZYEH-lahk","","p ah ny ah dz · yeh l ah k"],
+["Tuesday","ow-TOH-rahk","","ah oo t oh r ah k"],
+["Wednesday","syeh-rah-DAH","","s yeh r ah d ah"],
+["Thursday","chahts-VYER","","ch ah ts v yeh r"],
+["Friday","PYAHT-nyee-tsah","","p yah t ny ee ts ah"],
+["Saturday","soo-BOH-tah","","s oo b oh t ah"]],
+"f":[
+["Sunday","nyah-DZYEH-lyah","","ny ah dz · yeh l yah"],
+["the day after tomorrow","pahs-lyah-ZOW-trah","","p ah s l yah z ah oo t r ah"]],
+"p":[
+["Today is Sunday.","SYON-nyah nyah-DZYEH-lyah."],
+["Tomorrow is Monday.","ZOW-trah pah-nyah-DZYEH-lahk."],
+["The day after tomorrow is Tuesday.","pahs-lyah-ZOW-trah ow-TOH-rahk."]],
+"g":["The day for not doing","нядзеля is “doing nothing”, and панядзелак, the day “after doing nothing”. The others are counted: аўторак, the second; серада, the middle one; чацвер, the fourth, and пятніца, the fifth."]},
+
+{"n":"The year",
+"w":[
+["spring","vyahs-NAH","","v yah s n ah"],
+["summer","LYEH-tah","","l yeh t ah"],
+["autumn","VOH-syen","","v oh s yeh ny"],
+["winter","zee-MAH","","z ee m ah"],
+["year","got","","g oh t"],
+["week","TEE-dzyen","","t ee dz · yeh ny"]],
+"f":[
+["soon/fast","KHOOT-kah","","kh oo t k ah"],
+["has come","nahs-too-PEE-lah","","n ah s t oo p ee l ah"],
+["a lot of/much","shmaht","","sh m ah t"],
+["snow (after шмат)/snow","SNYEH-goo","","s ny eh g oo"],
+["in winter","zee-MOY","","z ee m oh y"]],
+"p":[
+["Soon it is winter.","KHOOT-kah zee-MAH."],
+["Spring has come.","nahs-too-PEE-lah vyahs-NAH."],
+["We have a lot of snow in winter.","oo nahs shmaht SNYEH-goo zee-MOY."]],
+"g":["Months that make sense","The months do not have Roman names: January is студзень, “the freezing one”; February, люты, “the fierce one”; July, ліпень, that of the lime trees; August, жнівень, that of the harvest, and November, лістапад, “leaf fall”."]},
+
+{"n":"Old and young",
+"w":[
+["grandmother","bah-BOO-lyah","","b ah b oo l yah"],
+["grandfather","dzyet","","dz · yeh t"],
+["family","syahm-YAH","","s yah m yah"],
+["girl","dzyow-CHEEN-kah","","dz · yah oo ch ee n k ah"],
+["boy","KHLOP-cheek","","kh l oh p ch ee k"],
+["wife","ZHON-kah","","zh oh n k ah"]],
+"f":[
+["there will be","BOO-doots","","b oo d oo ts"],
+["guests","GOS-tsee","","g oh s ts ee"],
+["everybody/all","oo-SYEH","","oo s yeh"],
+["grown-ups","dah-ROH-slee-yah","","d ah r oh s l ee yah"],
+["once","kah-LEES-tsee","","k ah l ee s ts ee"],
+["were","bee-LEE","","b ee l ee"],
+["children (after “to be”)/children","DZYETS-mee","","dz · yeh ts m ee"]],
+"p":[
+["Everybody is at home.","oo-SYEH DOH-mah."],
+["Tomorrow there will be guests at our place.","ZOW-trah oo nahs BOO-doots GOS-tsee."],
+["All grown-ups were once children.","oo-SYEH dah-ROH-slee-yah kah-LEES-tsee bee-LEE DZYETS-mee."]],
+"g":["An apostrophe you can hear","In сям’я the apostrophe separates: you say “syam-YA”, not “sya-MYA”. Belarusian does not have the Russian letter ъ and uses the apostrophe in its place. The last sentence is from “The Little Prince”."]},
+
+{"n":"The city",
+"w":[
+["city","GOH-raht","","g oh r ah t"],
+["street","VOO-lee-tsah","","v oo l ee ts ah"],
+["shop","KRAH-mah","","k r ah m ah"],
+["school","SHKOH-lah","","sh k oh l ah"],
+["village","VYOS-kah","","v yoh s k ah"],
+["bridge","most","","m oh s t"]],
+"f":[
+["school (accusative)/school","SHKOH-loo","","sh k oh l oo"],
+["my (feminine)/mine","mah-YAH","","m ah yah"],
+["tiny/little","mah-LYEN-kee","","m ah l yeh ny k ee"]],
+"p":[
+["I need to go to school.","mnyeh TREH-bah ees-TSEE oo SHKOH-loo."],
+["This school is not mine.","GEH-tah SHKOH-lah nyeh mah-YAH."],
+["The city is little.","GOH-raht mah-LYEN-kee."]],
+"g":["Minsk","Nearly the whole city was destroyed in the war and built anew, with enormous avenues. Today you hear mostly Russian there. In the villages you hear трасянка, “a mix of hay and straw”: that is what they call speaking the two languages jumbled up."]},
+
+{"n":"Travelling",
+"w":[
+["road","dah-ROH-gah","","d ah r oh g ah"],
+["train","tsyahg-NYEEK","","ts yah g ny ee k"],
+["car","mah-SHEE-nah","","m ah sh ee n ah"],
+["station","vahg-ZAHL","","v ah g z ah l"],
+["stop","pree-PEE-nahk","","p r ee p ee n ah k"],
+["bicycle","ROH-vahr","","r oh v ah r"]],
+"f":[
+["is late","spahz-NYAH-yet-tsah","","s p ah z ny ah yeh t ts ah"]],
+"p":[
+["Where is the station?","dzyeh vahg-ZAHL?"],
+["The train is late.","tsyahg-NYEEK spahz-NYAH-yet-tsah."],
+["Is this your bicycle?","tsee GEH-tah tvoy ROH-vahr?"]],
+"g":["An English bicycle","ровар comes from Rover, the English make, and Poles and Ukrainians say it too. In Russian it is велосипед. Words like this, which came from the west, do a lot to set Belarusian apart."]},
+
+{"n":"Near here",
+"w":[
+["here","toot","","t oo t"],
+["this way/here","syoo-DEE","","s yoo d ee"],
+["far","dah-LYOH-kah","","d ah l yoh k ah"],
+["near","BLEES-kah","","b l ee s k ah"],
+["upstairs/above","nah-VYER-syeh","","n ah v yeh r s yeh"],
+["slowly","pah-VOL-nah","","p ah v oh l n ah"]],
+"f":[
+["go (command)/go/come","ee-DZEE","","ee dz · ee"],
+["wait","chah-KY","","ch ah k ah y"]],
+"p":[
+["Come this way!","ee-DZEE syoo-DEE!"],
+["Go slowly.","ee-DZEE pah-VOL-nah."],
+["Wait here.","chah-KY toot."]],
+"g":["Go and come","ідзі does for “go” and for “come”: it depends on whether you say туды, “that way”, or сюды, “this way”, after it. It is going on foot. To go by car, by train or on horseback you need another verb, ехаць."]},
+
+{"n":"The market",
+"w":[
+["money","GROH-shee","","g r oh sh ee"],
+["buy","koop-LYAHTS","","k oo p l yah ts"],
+["sell","prah-dah-VAHTS","","p r ah d ah v ah ts"],
+["expensive/dear","dah-rah-GEE","","d ah r ah g ee"],
+["cheap","TAH-nee","","t ah n n ee"],
+["pay","plah-TSEETS","","p l ah ts ee ts"]],
+"f":[
+["there is no","nyah-MAH","","ny ah m ah"],
+["money (after няма)/money","GROH-shy","","g r oh sh ah y"],
+["needed/necessary","pah-TREB-nee-yah","","p ah t r eh b n ee yah"],
+["forget","zah-BOOTS","","z ah b oo ts ·"],
+["your (own)/your","svah-YEH","","s v ah yeh"]],
+"p":[
+["I have no money.","oo myah-NYEH nyah-MAH GROH-shy."],
+["Is money needed by you?","tsee tah-BYEH pah-TREB-nee-yah GROH-shee?"],
+["Do not forget your money.","nyeh zah-BOOTS svah-YEH GROH-shee."]],
+"g":["Banknotes with hares","The first Belarusian roubles, from 1992, had animals on them: a squirrel, a wolf, a bison. A hare ran across the one-rouble note, and they called all money зайчыкі, “bunnies”."]},
+
+{"n":"Clothes",
+"w":[
+["shirt","kah-SHOO-lyah","","k ah sh oo l yah"],
+["hat","SHAHP-kah","","sh ah p k ah"],
+["belt","POH-yahs","","p oh yah s"],
+["shoes/footwear","ah-BOO-tahk","","ah b oo t ah k"],
+["clothes","ah-DZYEN-nyeh","","ah dz · yeh n ny eh"],
+["dress","soo-KYEN-kah","","s oo k yeh n k ah"]],
+"f":[
+["take off","zdee-MY","","z d ee m ah y"],
+["green (feminine)/green","zyah-LYOH-nah-yah","","z yah l yoh n ah yah"],
+["her/to her","yoy","","yoh y"],
+["suits","pah-SOO-yeh","","p ah s oo yeh"]],
+"p":[
+["Take off your shoes.","zdee-MY ah-BOO-tahk."],
+["The dress is green.","soo-KYEN-kah zyah-LYOH-nah-yah."],
+["This dress suits her very well.","GEH-tah soo-KYEN-kah yoy VYEL-mee pah-SOO-yeh."]],
+"g":["Slutsk belts","In the 18th century the nobles wore silk and gold sashes two metres long, woven in Slutsk. Each one had four faces, for weddings, feasts, every day and mourning. The poem of the weavers is in the texts."]},
+
+{"n":"At the table",
+"w":[
+["coffee","KAH-vah","","k ah v ah"],
+["beer","PEE-vah","","p ee v ah"],
+["honey","myot","","m yoh t"],
+["mushroom","greep","","g r ee p"],
+["cabbage","kah-POOS-tah","","k ah p oo s t ah"],
+["sour cream","smyah-TAH-nah","","s m yah t ah n ah"]],
+"f":[
+["want (you, several)/want","KHOH-chah-tsyeh","","kh oh ch ah ts yeh"],
+["tea (some)/tea","CHAH-yoo","","ch ah yoo"],
+["coffee (some)/coffee","KAH-vee","","k ah v ee"],
+["to/for","zah","","z ah"],
+["health","zdah-ROH-yeh","","z d ah r oh oo yeh"],
+["try","pahs-prah-BOOY","","p ah s p r ah b oo y"]],
+"p":[
+["Do you want tea or coffee?","vee KHOH-chah-tsyeh CHAH-yoo tsee KAH-vee?"],
+["Try this.","pahs-prah-BOOY GEH-tah."],
+["To health!","zah zdah-ROH-yeh!"]],
+"g":["Mushrooms and honey","In autumn half the country goes off to the woods with a basket. The mushrooms are dried or salted for the winter. The honey of forest bees, kept in hollow trunks, is still collected by climbing up with ropes."]},
+
+{"n":"How you feel",
+"w":[
+["happy","shchah-SLEE-vee","","sh ch ah s l ee v ee"],
+["sad","SOOM-nee","","s oo m n ee"],
+["hungry","gah-LOD-nee","","g ah l oh d n ee"],
+["ill","KHVOH-ree","","kh v oh r ee"],
+["tired","STOM-lyeh-nee","","s t oh m l yeh n ee"],
+["cheerful","vyah-SYOH-lee","","v yah s yoh l ee"]],
+"f":[
+["why (from what)/why","chah-GOH","","ch ah g oh"],
+["tired (several)/tired","STOM-lyeh-nee-yah","","s t oh m l yeh n ee yah"]],
+"p":[
+["I am hungry.","yah gah-LOD-nee."],
+["We are tired.","mee STOM-lyeh-nee-yah."],
+["Why are you so sad?","tee chah-GOH tah-KEE SOOM-nee?"]],
+"g":["He and she","A man says Я хворы, “I am ill”, and a woman, Я хворая: the adjective takes the feminine ending. It is the same with Я галодны and Я галодная. With мы there is only one form for everybody: Мы стомленыя."]},
+
+{"n":"The things of life",
+"w":[
+["matter/affair","SPRAH-vah","","s p r ah v ah"],
+["truth","PROW-dah","","p r ah oo d ah"],
+["problem","prahb-LYEH-mah","","p r ah b l yeh m ah"],
+["present","pah-dah-ROO-nahk","","p ah d ah r oo n ah k"],
+["help","dah-pah-MOH-gah","","d ah p ah m oh g ah"],
+["answer","aht-KAHS","","ah t k ah s"]],
+"f":[
+["matters/affairs","SPRAH-vee","","s p r ah v ee"],
+["problems","prahb-LYEM","","p r ah b l yeh m"],
+["for","dlyah","","d l yah"],
+["help (command)/help","dah-pah-mah-ZHEE","","d ah p ah m ah zh ee"],
+["know (you, one person)/know","VYEH-dah-yesh","","v yeh d ah yeh sh"]],
+"p":[
+["How are matters?","yahk SPRAH-vee?"],
+["There are no problems.","nyah-MAH prahb-LYEM."],
+["This is a present for you.","GEH-tah pah-dah-ROO-nahk dlyah tsyah-BYEH."],
+["Help me, please.","dah-pah-mah-ZHEE mnyeh, kah-LEE LAHS-kah."]],
+"g":["How are you?","Як справы? is the everyday “how are you?”, “how are matters?”. The answer is Добра, “well”, or Нармальна, and if things are not going well, Памаленьку, “little by little”, which is very Belarusian."]},
+
+{"n":"Books and letters",
+"w":[
+["talk","rahz-mow-LYAHTS","","r ah z m ah oo l yah ts"],
+["dictionary","SLOH-nyeek","","s l oh oo ny ee k"],
+["book","KNYEE-gah","","k ny ee g ah"],
+["letter/sheet","leest","","l ee s t"],
+["sentence","skahs","","s k ah s"],
+["question","pee-TAHN-nyeh","","p ee t ah n ny eh"]],
+"f":[
+["talk (you)/speak","rahz-mow-LYAH-yeh-tsyeh","","r ah z m ah oo l yah yeh ts yeh"],
+["in Spanish","pah-ees-PAHNS-koo"],
+["is (lying)/is","lyah-ZHEETS","","l yah zh ee ts"],
+["table (after на)/table","stah-LYEH","","s t ah l yeh"],
+["yesterday","oo-CHOH-rah","","oo ch oh r ah"],
+["received/got","ah-tree-MOW","","ah t r ee m ah oo"]],
+"p":[
+["Do you speak in Spanish?","tsee rahz-mow-LYAH-yeh-tsyeh vee pah-ees-PAHNS-koo?"],
+["The book is on the table.","KNYEE-gah lyah-ZHEETS nah stah-LYEH."],
+["Yesterday I got your letter.","oo-CHOH-rah yah ah-tree-MOW tvoy leest."]],
+"g":["Skaryna, the printer","In 1517 Frantsysk Skaryna, a doctor from Polatsk, printed the Psalms in Prague, in Slavonic with traits of his own land. It was one of the first printed books of the eastern Slavs, half a century before those of Moscow."]},
+
+{"n":"Trees",
+"w":[
+["forest","lyes","","l yeh s"],
+["tree","DREH-vah","","d r eh v ah"],
+["flower","KVYET-kah","","k v yeh t k ah"],
+["grass","trah-VAH","","t r ah v ah"],
+["birch","byah-ROH-zah","","b yah r oh z ah"],
+["oak","doop","","d oo p"]],
+"f":[
+["green (neuter)/green","zyah-LYOH-nah-yeh","","z yah l yoh n ah yeh"],
+["was picking","zbee-RAH-lah","","z b ee r ah l ah"],
+["flowers","KVYET-kee","","k v yeh t k ee"],
+["garden","SAH-dzyeh","","s ah dz · yeh"],
+["was afraid","bah-YAH-lah-syah","","b ah yah l ah s yah"],
+["through","prahs","","p r ah s"]],
+"p":[
+["The tree is green.","DREH-vah zyah-LYOH-nah-yeh."],
+["She was picking flowers in the garden.","yah-NAH zbee-RAH-lah KVYET-kee oo SAH-dzyeh."],
+["She was afraid to go through the forest.","yah-NAH bah-YAH-lah-syah ees-TSEE prahs lyes."]],
+"g":["Birch sap","Forest covers two fifths of the country. In March they make a hole in the trunk of the birches and collect the sap, a slightly sweet water that is drunk fresh or fermented: it is called бярозавік."]},
+
+{"n":"Rivers and marshes",
+"w":[
+["river","rah-KAH","","r ah k ah"],
+["lake","VOH-zyeh-rah","","v oh z yeh r ah"],
+["marsh","bah-LOH-tah","","b ah l oh t ah"],
+["sea","MOH-rah","","m oh r ah"],
+["mountain","gah-RAH","","g ah r ah"],
+["bank/shore","BYEH-rahkh","","b yeh r ah kh"]],
+"f":[
+["was","byoo","","b ee oo"],
+["mountains","gah-RAHKH","","g ah r ah kh"],
+["needed (feminine)/needed","pah-TREB-nah","","p ah t r eh b n ah"],
+["glass","SHKLYAHN-kah","","sh k l yah n k ah"],
+["water (of)/water","vah-DEE","","v ah d ee"]],
+"p":[
+["I was in the mountains.","yah byoo oo gah-RAHKH."],
+["A glass of water is needed by me.","mnyeh pah-TREB-nah SHKLYAHN-kah vah-DEE."]],
+"g":["The country with no sea or mountains","The highest point is 345 metres high. On the other hand there are some eleven thousand lakes, and in the south, in Palesia, the greatest marshes in Europe. Every spring the villages there were turned into islands."]},
+
+{"n":"Fire",
+"w":[
+["fire","ah-GON","","ah g oh ny"],
+["stove/oven","pyech","","p yeh ch"],
+["smoke","deem","","d ee m"],
+["warmth","tsyah-PLOH","","ts yah p l oh"],
+["spoon","LEESH-kah","","l ee sh k ah"],
+["knife","nosh","","n oh sh"]],
+"f":[
+["ready","gah-TOH-vah-yah","","g ah t oh v ah yah"],
+["are preparing (you)/are preparing","reekh-TOO-yesh","","r ee kh t oo yeh sh"],
+["hot","GOH-rah-chah","","g oh r ah ch ah"]],
+"p":[
+["The fish is ready.","REE-bah gah-TOH-vah-yah."],
+["What are you preparing?","shtoh reekh-TOO-yesh?"],
+["Too hot.","zah-NAHT-tah GOH-rah-chah."]],
+"g":["The queen of the house","The печ took up a quarter of the house: it cooked, heated, dried mushrooms and was a bed for the grandparents and the children. You could not swear in front of it, and when people moved they took its embers to the new house."]},
+
+{"n":"Scary tales",
+"w":[
+["tale","KAHS-kah","","k ah s k ah"],
+["witch","VYEDZ-mah","","v yeh dz · m ah"],
+["devil","chort","","ch oh r t"],
+["water nymph","roo-SAHL-kah","","r oo s ah l k ah"],
+["house spirit","dah-mah-VEEK","","d ah m ah v ee k"],
+["castle","ZAH-mahk","","z ah m ah k"]],
+"f":[
+["this (after у)/this","GEH-ty","","g eh t ah y"],
+["flat","kvah-TEH-ree","","k v ah t eh r ee"],
+["lives","zhee-VYEH","","zh ee v yeh"],
+["demon","DEH-mahn","","d eh m ah n"],
+["believe","VYEH-ree-tsyeh","","v yeh r ee ts yeh"],
+["ghosts","PREE-vee-dee","","p r ee v ee d ee"],
+["be afraid","BOY-syah","","b oh y s yah"]],
+"p":[
+["In this flat lives a demon.","oo GEH-ty kvah-TEH-ree zhee-VYEH DEH-mahn."],
+["Do you believe in ghosts?","tsee VYEH-ree-tsyeh vee oo PREE-vee-dee?"],
+["Do not be afraid.","nyeh BOY-syah."]],
+"g":["The house spirit and the black lady","The дамавік, the spirit that looks after the house, is left a little milk and bread. In Niasvizh Castle they say the Black Lady wanders, Barbara Radziwiłł: her widower wanted to see her ghost in a mirror and could not help touching it."]},
+
+{"n":"Princes and knights",
+"w":[
+["prince","knyahs","","k ny ah s"],
+["knight","REE-tsahr","","r ee ts ah r"],
+["king","kah-ROL","","k ah r oh l"],
+["queen","kah-rah-LYEH-vah","","k ah r ah l yeh v ah"],
+["sword","myech","","m yeh ch"],
+["flag","stsyahkh","","s ts yah kh"]],
+"f":[
+["these","GEH-teem","","g eh t ee m"],
+["buildings","boo-DEEN-kahm","","b oo d ee n k ah m"],
+["for each/by","pah","","p ah"],
+["five hundred","pyahts-SOT","","p yah ts s oh t"],
+["years","gah-DOH","","g ah d oh oo"],
+["have won","pyeh-rah-MOKH","","p yeh r ah m oh kh"]],
+"p":[
+["These buildings are five hundred years old.","GEH-teem boo-DEEN-kahm pah pyahts-SOT gah-DOH."],
+["You have won.","tee pyeh-rah-MOKH."]],
+"g":["The Grand Duchy","For four centuries these lands and Lithuania were a single state, the Grand Duchy of Lithuania, which reached the Black Sea. Its laws, the Statute of 1588, were written in the language that Belarusian and Ukrainian come from."]},
+
+{"n":"War and peace",
+"w":[
+["war","vy-NAH","","v ah y n ah"],
+["peace","meer","","m ee r"],
+["people (nation)/people","nah-ROT","","n ah r oh t"],
+["freedom","VOH-lyah","","v oh l yah"],
+["death","smyerts","","s m yeh r ts"],
+["life","zheet-TSYOH","","zh ee t ts yoh"]],
+"f":[
+["lasted","DOH-zhee-lah-syah","","d oh oo zh ee l ah s yah"],
+["almost","ah-MAHL","","ah m ah l"],
+["fought","zmah-GAH-lee-syah","","z m ah g ah l ee s yah"],
+["our","NAH-shoo","","n ah sh oo"],
+["language (accusative)/language","MOH-voo","","m oh v oo"],
+["wonderful","vee-DAHT-nah-yeh","","v ee d ah t n ah yeh"]],
+"p":[
+["The war lasted almost ten years.","vy-NAH DOH-zhee-lah-syah ah-MAHL DZYEH-syahts gah-DOH."],
+["We fought for our language.","mee zmah-GAH-lee-syah zah NAH-shoo MOH-voo."],
+["Life is wonderful.","zheet-TSYOH vee-DAHT-nah-yeh."]],
+"g":["One in four","In the Second World War at least one in four people in the country died, and nearly all its Jews. In Khatyn, a village burnt with its inhabitants, there are three birches, and a flame where the fourth ought to be."]},
+
+{"n":"Love",
+"w":[
+["love","kah-KHAHN-nyeh","","k ah kh ah n ny eh"],
+["happiness","SHCHAHS-tsyeh","","sh ch ah s ts yeh"],
+["soul","doo-SHAH","","d oo sh ah"],
+["joy","RAH-dahsts","","r ah d ah s ts"],
+["sadness","SMOO-tahk","","s m oo t ah k"],
+["hope","nah-DZYEH-yah","","n ah dz · yeh yah"]],
+"f":[
+["love (you)/love","kah-KHAH-yesh","","k ah kh ah yeh sh"],
+["is/such a thing","tah-KOH-yeh","","t ah k oh yeh"],
+["miss (I)/miss","soo-MOO-yoo","","s oo m oo yoo"],
+["for each/by","pah","","p ah"]],
+"p":[
+["Do you love me?","tsee tee myah-NYEH kah-KHAH-yesh?"],
+["Do you know what happiness is?","VYEH-dah-yesh, shtoh tah-KOH-yeh SHCHAHS-tsyeh?"],
+["I miss you.","yah soo-MOO-yoo pah tah-BYEH."]],
+"g":["Two loves","каханне is the love of a couple, and любоў, all the others: for a mother, a homeland or soup. That is why Я цябе кахаю is said to only one person, while Я люблю will do for tea."]},
+
+{"n":"Music and feasts",
+"w":[
+["song","PYES-nyah","","p yeh s ny ah"],
+["music","MOO-zee-kah","","m oo z ee k ah"],
+["dance","TAH-nyets","","t ah ny eh ts"],
+["feast/holiday","SVYAH-tah","","s v yah t ah"],
+["bagpipes","doo-DAH","","d oo d ah"],
+["guest","gosts","","g oh s ts"]],
+"f":[
+["words","SLOH-vee","","s l oh v ee"],
+["song (of)/song","PYES-nyee","","p yeh s ny ee"],
+["start","pah-chee-NY","","p ah ch ee n ah y"],
+["sing","spyah-VAHTS","","s p yah v ah ts"]],
+"p":[
+["Is music pleasing to you?","tsee pah-dah-BAH-yet-tsah tah-BYEH MOO-zee-kah?"],
+["Do you know the words of this song?","tee VYEH-dah-yesh SLOH-vee GEH-ty PYES-nyee?"],
+["Start to sing.","pah-chee-NY spyah-VAHTS."]],
+"g":["The Belarusian bagpipes","The дуда was made from the whole skin of a goat. It was banned several times as devilish, and almost lost. Today there are pipers again. The цымбалы, a dulcimer played with small hammers, is the country's other sound."]},
+
+{"n":"Midsummer night",
+"w":[
+["Christmas","kah-LYAH-dee","","k ah l yah d ee"],
+["Midsummer night","koo-PAH-lyeh","","k oo p ah l · yeh"],
+["wreath of flowers","vyah-NOK","","v yah n oh k"],
+["fern","PAH-pah-rahts","","p ah p ah r ah ts"],
+["miracle","tsoot","","ts oo t"],
+["riddle","zah-GAHT-kah","","z ah g ah t k ah"]],
+"f":[
+["before long","nyehw-zah-BAH-vyeh","","ny eh oo z ah b ah v yeh"]],
+"p":[
+["It is Christmas!","GEH-tah kah-LYAH-dee!"],
+["Tomorrow is Christmas.","ZOW-trah kah-LYAH-dee."],
+["Before long it is Christmas.","nyehw-zah-BAH-vyeh kah-LYAH-dee."]],
+"g":["The fern flower","At Купалле people leap over bonfires, girls float wreaths of flowers down the river, and couples look in the forest for the flower of the fern, which opens for an instant at midnight. Whoever finds it understands the animals. Ferns have no flowers."]},
+
+{"n":"Proverbs",
+"w":[
+["proverb","PREE-kahs-kah","","p r ee k ah s k ah"],
+["work (labour)/work","PRAH-tsah","","p r ah ts ah"],
+["good sense/mind","ROH-zoom","","r oh z oo m"],
+["tongue","yah-ZEEK","","yah z ee k"],
+["bird","PTOOSH-kah","","p t oo sh k ah"],
+["field","POH-lyeh","","p oh l yeh"]],
+"f":[
+["better","lyepsh","","l yeh p sh"],
+["late","POZ-nah","","p oh z n ah"],
+["than","cheem","","ch ee m"],
+["never","nyee-KOH-lee","","ny ee k oh l ee"],
+["people (after да)/people","lyoo-DZYAY","","l yoo dz · yeh y"],
+["folk/people","LYOO-dzee","","l yoo dz · ee"],
+["makes an effort","DBAH-yeh","","d b ah yeh"],
+["that one","toy","","t oh y"],
+["has","MAH-yeh","","m ah yeh"]],
+"p":[
+["Better late than never.","lyepsh POZ-nah, cheem nyee-KOH-lee."],
+["Who makes an effort, that one has.","khtoh DBAH-yeh, toy MAH-yeh."],
+["As you to people, so people to you.","yahk tee dah lyoo-DZYAY, tahk LYOO-dzee dah tsyah-BYEH."]],
+"g":["Tsiotka's proverbs","The last two are from the first little reading book for children in Belarusian, of 1906. It was written by Tsiotka, “auntie”, a poet and nurse who opened schools when teaching in Belarusian was forbidden."]},
+
+{"n":"Belarus",
+"w":[
+["Belarus","byeh-lah-ROOS","","b yeh l ah r oo s"],
+["homeland","rah-DZEE-mah","","r ah dz · ee m ah"],
+["flax","lyon","","l yoh n"],
+["cornflower","vah-see-LYOK","","v ah s ee l yoh k"],
+["memory","PAH-myahts","","p ah m yah ts"],
+["history","gees-TOH-ree-yah","","g ee s t oh r ee yah"]],
+"f":[
+["one (of)/one","ahd-NOY","","ah d n oh y"],
+["language (of)/language","MOH-vee","","m oh v ee"],
+["enough","DOH-seets","","d oh s ee ts"],
+["and (new topic)/and","ah","","ah"],
+["is going","ee-DZYEH","","ee dz · yeh"],
+["Belarusians","byeh-lah-ROO-see","","b yeh l ah r oo s ee"]],
+"p":[
+["One language is never enough.","ahd-NOY MOH-vee nyee-KOH-lee nyeh DOH-seets."],
+["And who is going there? Belarusians.","ah khtoh tahm ee-DZYEH? byeh-lah-ROO-see."]],
+"g":["And who goes there?","It is the poem by Yanka Kupala, from 1905, that almost became the national anthem. Flax and the blue cornflower of the fields are its flowers. The language is official, but nearly everything is done in Russian, and anyone who speaks Belarusian in the street draws attention."]}],
+
+"poemas":{"titulo":"Poems and tales","texto":"Two poems every Belarusian knows, the weavers of Slutsk, a wolf who prefers freedom and Tsiotka's riddles. Tap a line to see the translation and the words. Many words of the texts do not appear in the lessons.",
+"poemas":[
+{"a":"Yanka Kupala",
+"n":"And who goes there?",
+"d":"1905-1907",
+"c":"A crowd is walking, and somebody asks who they are. The poem went round the world, and Gorky translated it into Russian. Kupala was born into a family of landless peasants.",
+"v":[
+["And who goes there, and who goes there","",[["goes",""]]],
+["in such an enormous crowd?","",[["enormous",""],["crowd",""]]],
+["— Belarusians.","",[["Belarusians",""]]],
+["And what do they carry on their thin shoulders,","",[["carry",""],["thin",""],["shoulders",""]]],
+["on hands with blood, on feet in bast shoes?","",[["hands",""],["blood",""],["bast shoes",""]]],
+["— Their wrong.","",[["wrong, injustice",""]]],
+["And where do they carry all this wrong,","",[["where to",""],["all",""]]],
+["and where do they carry it to show?","",[["show",""]]],
+["— To the whole world.","",[["world",""],["whole",""]]],
+["And who, not just one million of them,","",[["million",""]]],
+["taught them to carry the wrong, woke them from their sleep?","",[["taught",""],["woke",""],["sleep",""]]],
+["— Misery, grief.","",[["misery",""],["grief",""]]],
+["And what, what have they come to want,","",[["have come to want",""]]],
+["scorned for ages, they, blind, deaf?","",[["age, century",""],["blind",""],["deaf",""]]],
+["— To be called people.","",[["people",""],["be called",""]]]],
+"q":[
+["Who are walking?","The Belarusians","The soldiers","The wolves"],
+["What do they carry?","Their wrong","Bread and salt","Gold"],
+["What do they want?","To be called people","To go home","To sleep"]]},
+
+{"a":"Maksim Bahdanovich",
+"n":"The star Venus",
+"d":"1912",
+"c":"It is the best-known love song in the country, set to music since the thirties. Bahdanovich died of tuberculosis at twenty-five, and left a single book.",
+"v":[
+["The star Venus rose above the earth,","",[["star",""],["rose",""],["earth",""]]],
+["and brought bright memories with it…","",[["bright",""],["memories",""],["brought",""]]],
+["Do you remember, when I met you,","",[["remember",""],["met",""]]],
+["the star Venus rose.","",[["rose",""]]],
+["From that time I began to gaze","",[["time",""],["began",""],["gaze",""]]],
+["at the night sky, and looked for the star.","",[["of the night",""],["looked for",""]]],
+["But the time is coming for us to part;","",[["part",""],["time",""]]],
+["surely that is our fate now!","",[["surely",""],["fate",""]]],
+["I have loved you dearly, my dear,","",[["dearly",""],["loved",""],["dear",""]]],
+["but it is time for us to part.","",[["part",""]]],
+["Look at it now and then, when we are apart:","",[["look",""],["now and then",""],["parting",""]]],
+["there we shall join our glances with it…","",[["shall join",""],["glances",""]]],
+["So that love may rise again, if only for an instant,","",[["instant",""],["rose again",""],["love",""]]],
+["look at it now and then…","",[["look",""]]]],
+"q":[
+["What rose on the night they met?","The star Venus","The moon","The sun"],
+["What happens to the two of them?","They have to part","They get married","They quarrel"],
+["What does he ask of her?","To look at the star","To write to him","To sing"]]},
+
+{"a":"Maksim Bahdanovich",
+"n":"The weavers of Slutsk",
+"d":"1912",
+"c":"The weavers of Slutsk were taken from their villages to make golden sashes with Persian patterns. One of them lets her mind wander, and another flower comes out. It is the end of the poem.",
+"v":[
+["And beyond the wall the field is laughing,","",[["wall",""],["is laughing",""],["field",""]]],
+["the sky shines through the window —","",[["shines",""],["sky",""],["window",""]]],
+["and thoughts slip away of themselves","",[["thoughts",""],["unwittingly",""]]],
+["to where the spring has blossomed,","",[["blossomed",""],["spring",""]]],
+["where the corn gleams in the bright distance,","",[["gleams",""],["corn",""],["distance",""]]],
+["the cornflowers show their gentle blue,","",[["show blue",""],["cornflowers",""]]],
+["with cold silver shine the waves","",[["silver",""],["waves",""]]],
+["of the river that flows among the hills.","",[["hills",""],["river",""]]],
+["The jagged edge of the pinewood darkens…","",[["darkens",""],["edge",""],["pinewood",""]]],
+["And the hand, forgetting itself, weaves,","",[["weaves",""],["forgetting itself",""],["hand",""]]],
+["instead of the Persian pattern,","",[["instead of",""],["pattern",""]]],
+["the flower of the homeland, the cornflower.","",[["flower",""],["homeland",""],["cornflower",""]]]],
+"q":[
+["What did she have to weave?","A Persian pattern","A cornflower","A shirt"],
+["What does she weave in the end?","A cornflower","A wolf","A star"],
+["Why does she go wrong?","Because she is thinking of her land","Because it is dark","Because she cannot weave"]]},
+
+{"a":"Folk tale",
+"n":"The wolf and the dog",
+"d":"published in 1929",
+"c":"An old fable, told the Belarusian way. It is slightly shortened, and moved from the Latin letters of that book into today's spelling.",
+"v":[
+["A thin wolf was walking near a village and met a well-fed dog.","",[["thin",""],["near",""],["met",""],["well-fed",""]]],
+["— Tell me, dog, where do you get your food?","",[["tell",""],["food",""],["take",""]]],
+["— People give it to us.","",[["people",""],["give",""]]],
+["— You must do a hard service for people.","",[["must be",""],["hard",""],["service",""]]],
+["— No, our service is not hard: to guard the yard at night.","",[["at night",""],["yard",""],["guard",""]]],
+["The wolf was glad and went to serve people.","",[["glad",""],["went",""]]],
+["But he sees that the dog's fur is worn away on its neck.","",[["sees",""],["neck",""],["worn away",""],["fur",""]]],
+["— And what is that from, dog?","",[["from what",""]]],
+["— Oh, that is from the chain. By day I am on a chain, you see.","",[["chain",""],["by day",""],["sit",""]]],
+["— Well then, good health to you, dog! I will not go and live with people.","",[["be well, goodbye",""],["will go",""]]],
+["I may not eat so well, but I am free!","",[["let, though",""],["will eat",""],["freedom",""]]]],
+"q":[
+["What does the dog have on its neck?","The mark of the chain","A bell","A wolf's bite"],
+["What is the dog's job?","Guarding the yard at night","Hunting hares","Looking after children"],
+["What does the wolf prefer?","Freedom","Food","Sleep"]]},
+
+{"a":"Tsiotka",
+"n":"Riddles",
+"d":"1906",
+"c":"Riddles from the first little book for children in Belarusian, printed when the language could hardly be used in books. The answer is among the words of each one.",
+"v":[
+["Four brothers stand under one hat.","",[["hat",""],["stand",""],["the answer: the table, стол",""]]],
+["A little barrel full of wine, and not a hole anywhere.","",[["little barrel",""],["little hole",""],["the answer: the egg, яйка",""]]],
+["In the fire it does not burn, in the water it does not sink.","",[["burns",""],["sinks",""],["the answer: the shadow, цень",""]]],
+["In the evening it comes flying, all night it lies on the ground, and in the morning it flies up to the sky again.","",[["comes flying",""],["lies",""],["will fly",""],["the answer: the dew, раса",""]]]],
+"q":[
+["Who are the four brothers?","The legs of the table","The winds","Auntie's sons"],
+["What is the little barrel with no holes?","The egg","The apple","The moon"],
+["Who sleeps on the ground and goes back to the sky?","The dew","The stork","The snow"]]}]},
+
+"alfabeto":{"texto":"Belarusian is written in Cyrillic, with thirty-two letters. It is read almost as it is written, much better than Russian. Two letters give it away at once: ў, which is its own alone, and і with a dot, which Russian does not have. Consonants soften before я, е, ё, ю, і and ь, as if they carried a very short y. At the end of a word, voiced ones become voiceless: хлеб is said “khlyep”. Tap a letter to see how it sounds and an example.",
+"letras":[
+["","ah",""],
+["","o","It always carries the stress."],
+["","oo",""],
+["","e","The e in bet, without softening."],
+["","ee","It softens the consonant before it."],
+["hard i","i","A dark i, with the tongue drawn back. It does not soften."],
+["","m",""],
+["","k",""],
+["","t",""],
+["","n","When soft, it is the ny in canyon."],
+["","s",""],
+["","v","With the teeth on the lip."],
+["","r","Rolled, and always hard."],
+["","kh","The ch in loch."],
+["","b",""],
+["","d","With з it makes дз, a d and a z together; with ж, дж, the j in jam."],
+["","z","The z in zoo."],
+["","l","Hard and dark, as in full, unless it is soft."],
+["","p",""],
+["","g","Very soft, almost an h with voice."],
+["","f","Only in words from abroad."],
+["","zh","The s in measure."],
+["","sh",""],
+["","ch","Always hard."],
+["","ts",""],
+["short u","w","The w in cow. It only comes after a vowel."],
+["short i","y","The y in boy."],
+["soft sign","","It has no sound: it softens the consonant before it."],
+["","ya","After a consonant, it softens it."],
+["","ye",""],
+["","yo","It always carries the stress."],
+["","yoo",""]],
+"grupos":[
+"The hard vowels. In a syllable without stress, о and э hardly ever appear: they turn into а.",
+"The misleading ones: в is v, н is n, р is r, с is s and х is the ch in loch.",
+"These do not look like ours, but they sound like them.",
+"The hissing sounds.",
+"ў, й and the soft sign, which do not make a syllable.",
+"Each one stands for a y plus a vowel, or softens the consonant before it."],
+"ejemplos":["paint"],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Indo-European",
+"Slavic",
+"East Slavic",
+"Belarusian"
+],
+"hablantes": "Some 5 million",
+"detalle": "In the 2019 census, more than half of Belarusians said it was their mother tongue, but only a quarter spoke it at home: the rest use Russian. Both are official. Unesco counts it among the vulnerable languages. It is also spoken by the Belarusians of Poland, around Białystok.",
+"historia": [
+"It comes from the Slavic spoken in Kyivan Rus. Between the 14th and the 17th centuries, the written language of these lands was that of the chancery of the Grand Duchy of Lithuania, and its laws were drawn up in it. In 1696, by then within Poland, Polish took its place.",
+"At the end of the 18th century the country passed to the Russian Empire. For part of the 19th it was not allowed to print in Belarusian, and it was held to be a peasants' way of speaking. In 1906 the first legal newspaper came out, and modern literature was born with the magazine “Nasha Niva”: Kupala, Kolas, Bahdanovich, Tsiotka.",
+"In the twenties it was taught in every school, but Stalin had many of its writers shot, and in 1933 a reform brought the spelling closer to Russian. Belarus has been independent since 1991. The official language is taught less and less, and outside school it is kept alive by writers, musicians and young people."
+],
+"fuentes": [
+[
+"Wikipedia: Belarusian language",
+"https://en.wikipedia.org/wiki/Belarusian_language"
+],
+[
+"Wikipedia: History of the Belarusian language",
+"https://en.wikipedia.org/wiki/History_of_the_Belarusian_language"
+],
+[
+"Wikipedia: Belarusian alphabet",
+"https://en.wikipedia.org/wiki/Belarusian_alphabet"
+]
+]
+},
+
+"arte":"Summer in Belarus: a bison in a meadow, Mir Castle with its red and white towers by the water, a stork's nest on a pole, two birches and a field of rye with cornflowers",
+
+"creditos":"# Sources of the Belarusian course\n\nVariety: common Belarusian, in the official spelling.\n\nSentences: none is invented. Nearly all are from [Tatoeba](https://tatoeba.org), under a [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/) licence, written by people who say that Belarusian is their mother tongue, and each one links to its page. The proverbs are from Tsiotka's little book of 1906, moved into today's spelling, and the last sentence comes from Kupala's poem.\n\nThe translations were written for the course, and sometimes keep closer to the letter than those of the sources.\n\nTexts: all of them are on Wikisource and in the public domain. [“А хто там ідзе?”](https://be.wikisource.org/wiki/%D0%90_%D1%85%D1%82%D0%BE_%D1%82%D0%B0%D0%BC_%D1%96%D0%B4%D0%B7%D0%B5%3F), by Yanka Kupala (1882-1942); “Романс” (“Зорка Венера”) and “Слуцкія ткачыхі”, by Maksim Bahdanovich (1891-1917), from the book [“Вянок”](https://be.wikisource.org/wiki/%D0%92%D1%8F%D0%BD%D0%BE%D0%BA_(1927)); the [riddles](https://be.wikisource.org/wiki/Pierszaje_czytannie_dla_dzietak_bie%C5%82aruso%C5%AD_(1906)/II/9) of Tsiotka (1876-1916), and the folk tale [“Воўк і сабака”](https://be.wikisource.org/wiki/Pierszy_pramie%C5%84_(1929)/73), slightly shortened. The tale and the riddles were in Latin letters. All have been moved into today's official spelling. Only the second half of “Слуцкія ткачыхі” is included.\n\nWords and stress: from the [English Wiktionary](https://en.wiktionary.org/wiki/Category:Belarusian_lemmas) (CC BY-SA 4.0). Seven common words, such as зубр, танец or папараць, have no Belarusian entry there and are from memory. The stress of inflected forms and of the texts was added by the course, and there may be a mistake here or there.\n\nWriting: Belarusian Cyrillic. The second line is in łacinka, the Latin writing that many Belarusian books used until the thirties: č is ch; š, sh; ž, zh; ch, the ch in loch; c, ts; ŭ, a short u; ł, the hard l. The pronunciation was adapted from the Spanish version of the course. It follows the general rules and is approximate: it does not tell ы from і, nor every soft consonant.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them.\n\nFlag (`banderas/bielorrusia.svg`): the country's official flag since 1995, drawn for the app, with the embroidery simplified. Many Belarusians use another one, the white, red and white of 1918, which was also official between 1991 and 1995.\n\nCover and border: drawn for the app, with a bison, a stork's nest, Mir Castle, birches, rye and cornflowers. The border imitates red embroidery on white linen.\n\n## Hello and thank you\n- Усім прывітанне! — Hello to everybody! ([Tatoeba 8004377](https://tatoeba.org/en/sentences/show/8004377), by seveleu_dubrovnik)\n- Вельмі прыемна. — Very pleased. ([Tatoeba 8004548](https://tatoeba.org/en/sentences/show/8004548), by seveleu_dubrovnik)\n- Калі ласка! — Please! ([Tatoeba 8004670](https://tatoeba.org/en/sentences/show/8004670), by seveleu_dubrovnik)\n- Да спаткання! — Goodbye! ([Tatoeba 8004349](https://tatoeba.org/en/sentences/show/8004349), by seveleu_dubrovnik)\n\n## I and you\n- Дзе ты? — Where are you? ([Tatoeba 8004059](https://tatoeba.org/en/sentences/show/8004059), by seveleu_dubrovnik)\n- Яна дома? — Is she at home? ([Tatoeba 5907191](https://tatoeba.org/en/sentences/show/5907191), by Demetrius5)\n- Вось яна! — Here she is! ([Tatoeba 5907202](https://tatoeba.org/en/sentences/show/5907202), by Demetrius5)\n\n## People\n- Я жанчына. — I am a woman. ([Tatoeba 8004404](https://tatoeba.org/en/sentences/show/8004404), by seveleu_dubrovnik)\n- Ты дзіця. — You are a child. ([Tatoeba 7860479](https://tatoeba.org/en/sentences/show/7860479), by seveleu_dubrovnik)\n- Ён лекар. — He is a doctor. ([Tatoeba 8004373](https://tatoeba.org/en/sentences/show/8004373), by seveleu_dubrovnik)\n- Я не твой сябар. — I am not your friend. ([Tatoeba 8004545](https://tatoeba.org/en/sentences/show/8004545), by seveleu_dubrovnik)\n\n## The family\n- Які бацька — такі і сын. — Like father, like son. ([Tatoeba 8004066](https://tatoeba.org/en/sentences/show/8004066), by seveleu_dubrovnik)\n- У яго ёсць браты? — Does he have brothers? ([Tatoeba 8456997](https://tatoeba.org/en/sentences/show/8456997), by Demetrius5)\n\n## The language\n- Я ведаю тваё імя. — I know your name. ([Tatoeba 8004114](https://tatoeba.org/en/sentences/show/8004114), by seveleu_dubrovnik)\n- Што значыць гэта слова? — What does this word mean? ([Tatoeba 8004826](https://tatoeba.org/en/sentences/show/8004826), by seveleu_dubrovnik)\n\n## The house\n- Там стол. — There is a table there. ([Tatoeba 7096767](https://tatoeba.org/en/sentences/show/7096767), by Demetrius5)\n- Гэта крэсла. — This is a chair. ([Tatoeba 7971125](https://tatoeba.org/en/sentences/show/7971125), by Demetrius5)\n- Адчыні акно. — Open the window. ([Tatoeba 4308816](https://tatoeba.org/en/sentences/show/4308816), by Demetrius5)\n- Закрой дзверы. — Close the door. ([Tatoeba 8004209](https://tatoeba.org/en/sentences/show/8004209), by seveleu_dubrovnik)\n\n## Bread and salt\n- Гэта хлеб. — This is bread. ([Tatoeba 8330463](https://tatoeba.org/en/sentences/show/8330463), by Demetrius5)\n- Перадайце соль. — Pass the salt. ([Tatoeba 8095405](https://tatoeba.org/en/sentences/show/8095405), by Demetrius5)\n- Хочаш піць? — Do you want to drink? ([Tatoeba 8004170](https://tatoeba.org/en/sentences/show/8004170), by seveleu_dubrovnik)\n- Гэта малако? — Is this milk? ([Tatoeba 8330464](https://tatoeba.org/en/sentences/show/8330464), by Demetrius5)\n\n## The potato\n- Дзе суп? — Where is the soup? ([Tatoeba 7971588](https://tatoeba.org/en/sentences/show/7971588), by Demetrius5)\n- Ці падабаецца табе чай? — Is tea pleasing to you? ([Tatoeba 8004255](https://tatoeba.org/en/sentences/show/8004255), by seveleu_dubrovnik)\n- Ці падабаецца табе рыба? — Is fish pleasing to you? ([Tatoeba 8004253](https://tatoeba.org/en/sentences/show/8004253), by seveleu_dubrovnik)\n\n## One to six\n- Абяры адзін. — Choose one. ([Tatoeba 8004206](https://tatoeba.org/en/sentences/show/8004206), by seveleu_dubrovnik)\n- У вас тры каты. — You have three cats. ([Tatoeba 8004951](https://tatoeba.org/en/sentences/show/8004951), by seveleu_dubrovnik)\n- Я маю тры білеты. — I have three tickets. ([Tatoeba 7960545](https://tatoeba.org/en/sentences/show/7960545), by Demetrius5)\n\n## Seven to a hundred\n- Пяць плюс два будзе сем. — Five plus two will be seven. ([Tatoeba 7860495](https://tatoeba.org/en/sentences/show/7860495), by seveleu_dubrovnik)\n- Я згодны на сто адсоткаў. — I am a hundred per cent in agreement. ([Tatoeba 11649261](https://tatoeba.org/en/sentences/show/11649261), by ssvb)\n\n## In the farmyard\n- Дзе кот? — Where is the cat? ([Tatoeba 4307891](https://tatoeba.org/en/sentences/show/4307891), by Demetrius5)\n- Сабака мой. — The dog is mine. ([Tatoeba 4602420](https://tatoeba.org/en/sentences/show/4602420), by Demetrius5)\n- У мяне ёсць сабака. — I have a dog. ([Tatoeba 8004447](https://tatoeba.org/en/sentences/show/8004447), by seveleu_dubrovnik)\n- Свіння ружовая. — The pig is pink. ([Tatoeba 7325452](https://tatoeba.org/en/sentences/show/7325452), by Demetrius5)\n\n## The forest\n- Ён ваўкалак. — He is a werewolf. ([Tatoeba 7255307](https://tatoeba.org/en/sentences/show/7255307), by Demetrius5)\n- Ці вы яго ведаеце? — Do you know him? ([Tatoeba 8004245](https://tatoeba.org/en/sentences/show/8004245), by seveleu_dubrovnik)\n- Я яго не ведаю. — I do not know him. ([Tatoeba 8004063](https://tatoeba.org/en/sentences/show/8004063), by seveleu_dubrovnik)\n\n## Colours\n- Дом чырвоны. — The house is red. ([Tatoeba 7971099](https://tatoeba.org/en/sentences/show/7971099), by Demetrius5)\n- Сабака белы. — The dog is white. ([Tatoeba 4602434](https://tatoeba.org/en/sentences/show/4602434), by Demetrius5)\n- Стол зялёны. — The table is green. ([Tatoeba 7310965](https://tatoeba.org/en/sentences/show/7310965), by Demetrius5)\n- Сыр жоўты. — The cheese is yellow. ([Tatoeba 7303234](https://tatoeba.org/en/sentences/show/7303234), by Demetrius5)\n\n## Big and small\n- Занадта малое! — Too small! ([Tatoeba 8004591](https://tatoeba.org/en/sentences/show/8004591), by seveleu_dubrovnik)\n- Матэрыял добры? — Is the fabric good? ([Tatoeba 4580872](https://tatoeba.org/en/sentences/show/4580872), by Demetrius5)\n- Гэта не сапраўдны чорны хлеб. — This is not real black bread. ([Tatoeba 11533022](https://tatoeba.org/en/sentences/show/11533022), by ssvb)\n\n## The sky\n- Месяц яркі. — The moon is bright. ([Tatoeba 4020680](https://tatoeba.org/en/sentences/show/4020680), by Demetrius5)\n- Паказалася зямля. — The land appeared. ([Tatoeba 13870125](https://tatoeba.org/en/sentences/show/13870125), by ssvb)\n- Аднойчы я пабягу як вецер. — One day I will run like the wind. ([Tatoeba 12107472](https://tatoeba.org/en/sentences/show/12107472), by pavuk3)\n\n## The weather\n- Ізноў дождж! — Rain again! ([Tatoeba 4200792](https://tatoeba.org/en/sentences/show/4200792), by Demetrius5)\n- Там холадна. — It is cold there. ([Tatoeba 11552071](https://tatoeba.org/en/sentences/show/11552071), by Palina)\n- Маланка можа быць небяспечнай. — Lightning can be dangerous. ([Tatoeba 11522778](https://tatoeba.org/en/sentences/show/11522778), by ssvb)\n\n## Day and night\n- Добры вечар! — Good evening! ([Tatoeba 12014694](https://tatoeba.org/en/sentences/show/12014694), by ssvb)\n- Да заўтра. — Until tomorrow. ([Tatoeba 8004676](https://tatoeba.org/en/sentences/show/8004676), by seveleu_dubrovnik)\n- Думаю, заўтра будзе дождж. — I think tomorrow there will be rain. ([Tatoeba 8982204](https://tatoeba.org/en/sentences/show/8982204), by Demetrius5)\n- Які ў нас сёння дзень? — What day do we have today? ([Tatoeba 13905110](https://tatoeba.org/en/sentences/show/13905110), by PlagaMed)\n\n## Questions\n- Хто ведае? — Who knows? ([Tatoeba 8004890](https://tatoeba.org/en/sentences/show/8004890), by seveleu_dubrovnik)\n- Адкуль вы? — Where are you from? ([Tatoeba 8004864](https://tatoeba.org/en/sentences/show/8004864), by seveleu_dubrovnik)\n- Чаму не? — Why not? ([Tatoeba 8004908](https://tatoeba.org/en/sentences/show/8004908), by seveleu_dubrovnik)\n- Колькі ў вас дзяцей? — How many children do you have? ([Tatoeba 8004395](https://tatoeba.org/en/sentences/show/8004395), by seveleu_dubrovnik)\n\n## The face\n- Рот адкрый! — Open your mouth! ([Tatoeba 8004036](https://tatoeba.org/en/sentences/show/8004036), by seveleu_dubrovnik)\n- У мяне вельмі баліць галава. — My head hurts very much. ([Tatoeba 12015365](https://tatoeba.org/en/sentences/show/12015365), by Demetrius5)\n- У іх не было зубоў. — They had no teeth. ([Tatoeba 8105390](https://tatoeba.org/en/sentences/show/8105390), by Demetrius5)\n\n## The body\n- У мяне баліць спіна. — My back hurts. ([Tatoeba 12107067](https://tatoeba.org/en/sentences/show/12107067), by pavuk3)\n- Гэта проста разбіла мне сэрца. — This simply broke my heart. ([Tatoeba 7860411](https://tatoeba.org/en/sentences/show/7860411), by seveleu_dubrovnik)\n- Зялёны табе вельмі да твару. — Green suits your face very well. ([Tatoeba 7311045](https://tatoeba.org/en/sentences/show/7311045), by Demetrius5)\n\n## Understanding\n- Я слухаю. — I am listening. ([Tatoeba 8359049](https://tatoeba.org/en/sentences/show/8359049), by ZareckiBot)\n- Я нічога не разумею. — I understand nothing. ([Tatoeba 7959426](https://tatoeba.org/en/sentences/show/7959426), by Demetrius5)\n- Ці вы мяне разумееце? — Do you understand me? ([Tatoeba 8004284](https://tatoeba.org/en/sentences/show/8004284), by seveleu_dubrovnik)\n- Я вельмі рады цябе бачыць. — I am very glad to see you. ([Tatoeba 8004559](https://tatoeba.org/en/sentences/show/8004559), by seveleu_dubrovnik)\n\n## Living\n- Час спаць. — It is time to sleep. ([Tatoeba 6147681](https://tatoeba.org/en/sentences/show/6147681), by Demetrius5)\n- Што ты цяпер робіш? — What are you doing now? ([Tatoeba 8004799](https://tatoeba.org/en/sentences/show/8004799), by seveleu_dubrovnik)\n- Дзе ты цяпер жывеш? — Where do you live now? ([Tatoeba 8004865](https://tatoeba.org/en/sentences/show/8004865), by seveleu_dubrovnik)\n- Я чытаю гэту кнігу. — I am reading this book. ([Tatoeba 8004549](https://tatoeba.org/en/sentences/show/8004549), by seveleu_dubrovnik)\n\n## Wanting and being able\n- Я не хачу гэта есці. — I do not want to eat this. ([Tatoeba 8982200](https://tatoeba.org/en/sentences/show/8982200), by Demetrius5)\n- Ты можаш зрабіць гэта! — You can do this! ([Tatoeba 8004010](https://tatoeba.org/en/sentences/show/8004010), by seveleu_dubrovnik)\n- Мне трэба ісці спаць. — I need to go to sleep. ([Tatoeba 8004011](https://tatoeba.org/en/sentences/show/8004011), by seveleu_dubrovnik)\n\n## The week\n- Сёння нядзеля. — Today is Sunday. ([Tatoeba 8004762](https://tatoeba.org/en/sentences/show/8004762), by seveleu_dubrovnik)\n- Заўтра панядзелак. — Tomorrow is Monday. ([Tatoeba 6197511](https://tatoeba.org/en/sentences/show/6197511), by Demetrius5)\n- Паслязаўтра аўторак. — The day after tomorrow is Tuesday. ([Tatoeba 6199422](https://tatoeba.org/en/sentences/show/6199422), by Demetrius5)\n\n## The year\n- Хутка зіма. — Soon it is winter. ([Tatoeba 8321516](https://tatoeba.org/en/sentences/show/8321516), by Demetrius5)\n- Наступіла вясна. — Spring has come. ([Tatoeba 7792886](https://tatoeba.org/en/sentences/show/7792886), by Demetrius5)\n- У нас шмат снегу зімой. — We have a lot of snow in winter. ([Tatoeba 4147464](https://tatoeba.org/en/sentences/show/4147464), by Demetrius5)\n\n## Old and young\n- Усе дома. — Everybody is at home. ([Tatoeba 11534011](https://tatoeba.org/en/sentences/show/11534011), by ssvb)\n- Заўтра ў нас будуць госці. — Tomorrow there will be guests at our place. ([Tatoeba 5984985](https://tatoeba.org/en/sentences/show/5984985), by Demetrius5)\n- Усе дарослыя калісьці былі дзецьмі. — All grown-ups were once children. ([Tatoeba 6197535](https://tatoeba.org/en/sentences/show/6197535), by Demetrius5)\n\n## The city\n- Мне трэба ісці ў школу. — I need to go to school. ([Tatoeba 11549090](https://tatoeba.org/en/sentences/show/11549090), by ssvb)\n- Гэта школа не мая. — This school is not mine. ([Tatoeba 8982198](https://tatoeba.org/en/sentences/show/8982198), by Demetrius5)\n- Горад маленькі. — The city is little. ([Tatoeba 7247431](https://tatoeba.org/en/sentences/show/7247431), by Demetrius5)\n\n## Travelling\n- Дзе вакзал? — Where is the station? ([Tatoeba 4046657](https://tatoeba.org/en/sentences/show/4046657), by Demetrius5)\n- Цягнік спазняецца. — The train is late. ([Tatoeba 4046685](https://tatoeba.org/en/sentences/show/4046685), by Demetrius5)\n- Ці гэта твой ровар? — Is this your bicycle? ([Tatoeba 8004571](https://tatoeba.org/en/sentences/show/8004571), by seveleu_dubrovnik)\n\n## Near here\n- Ідзі сюды! — Come this way! ([Tatoeba 8004213](https://tatoeba.org/en/sentences/show/8004213), by seveleu_dubrovnik)\n- Ідзі павольна. — Go slowly. ([Tatoeba 8004781](https://tatoeba.org/en/sentences/show/8004781), by seveleu_dubrovnik)\n- Чакай тут. — Wait here. ([Tatoeba 8004776](https://tatoeba.org/en/sentences/show/8004776), by seveleu_dubrovnik)\n\n## The market\n- У мяне няма грошай. — I have no money. ([Tatoeba 8004453](https://tatoeba.org/en/sentences/show/8004453), by seveleu_dubrovnik)\n- Ці табе патрэбныя грошы? — Is money needed by you? ([Tatoeba 8004259](https://tatoeba.org/en/sentences/show/8004259), by seveleu_dubrovnik)\n- Не забудзь свае грошы. — Do not forget your money. ([Tatoeba 8004296](https://tatoeba.org/en/sentences/show/8004296), by seveleu_dubrovnik)\n\n## Clothes\n- Здымай абутак. — Take off your shoes. ([Tatoeba 8004726](https://tatoeba.org/en/sentences/show/8004726), by seveleu_dubrovnik)\n- Сукенка зялёная. — The dress is green. ([Tatoeba 7310978](https://tatoeba.org/en/sentences/show/7310978), by Demetrius5)\n- Гэта сукенка ёй вельмі пасуе. — This dress suits her very well. ([Tatoeba 7905999](https://tatoeba.org/en/sentences/show/7905999), by Demetrius5)\n\n## At the table\n- Вы хочаце чаю ці кавы? — Do you want tea or coffee? ([Tatoeba 6147680](https://tatoeba.org/en/sentences/show/6147680), by Demetrius5)\n- Паспрабуй гэта. — Try this. ([Tatoeba 8004731](https://tatoeba.org/en/sentences/show/8004731), by seveleu_dubrovnik)\n- За здароўе! — To health! ([Tatoeba 8004205](https://tatoeba.org/en/sentences/show/8004205), by seveleu_dubrovnik)\n\n## How you feel\n- Я галодны. — I am hungry. ([Tatoeba 8004538](https://tatoeba.org/en/sentences/show/8004538), by seveleu_dubrovnik)\n- Мы стомленыя. — We are tired. ([Tatoeba 5318479](https://tatoeba.org/en/sentences/show/5318479), by tihotapec)\n- Ты чаго такі сумны? — Why are you so sad? ([Tatoeba 8004899](https://tatoeba.org/en/sentences/show/8004899), by seveleu_dubrovnik)\n\n## The things of life\n- Як справы? — How are matters? ([Tatoeba 8004845](https://tatoeba.org/en/sentences/show/8004845), by seveleu_dubrovnik)\n- Няма праблем. — There are no problems. ([Tatoeba 8004648](https://tatoeba.org/en/sentences/show/8004648), by seveleu_dubrovnik)\n- Гэта падарунак для цябе. — This is a present for you. ([Tatoeba 8004751](https://tatoeba.org/en/sentences/show/8004751), by seveleu_dubrovnik)\n- Дапамажы мне, калі ласка. — Help me, please. ([Tatoeba 8004383](https://tatoeba.org/en/sentences/show/8004383), by seveleu_dubrovnik)\n\n## Books and letters\n- Ці размаўляеце вы па-іспанску? — Do you speak in Spanish? ([Tatoeba 8004278](https://tatoeba.org/en/sentences/show/8004278), by seveleu_dubrovnik)\n- Кніга ляжыць на стале. — The book is on the table. ([Tatoeba 8004744](https://tatoeba.org/en/sentences/show/8004744), by seveleu_dubrovnik)\n- Учора я атрымаў твой ліст. — Yesterday I got your letter. ([Tatoeba 5951819](https://tatoeba.org/en/sentences/show/5951819), by Demetrius5)\n\n## Trees\n- Дрэва зялёнае. — The tree is green. ([Tatoeba 7310967](https://tatoeba.org/en/sentences/show/7310967), by Demetrius5)\n- Яна збірала кветкі ў садзе. — She was picking flowers in the garden. ([Tatoeba 8095400](https://tatoeba.org/en/sentences/show/8095400), by Demetrius5)\n- Яна баялася ісці праз лес. — She was afraid to go through the forest. ([Tatoeba 7860367](https://tatoeba.org/en/sentences/show/7860367), by seveleu_dubrovnik)\n\n## Rivers and marshes\n- Я быў у гарах. — I was in the mountains. ([Tatoeba 8003977](https://tatoeba.org/en/sentences/show/8003977), by seveleu_dubrovnik)\n- Мне патрэбна шклянка вады. — A glass of water is needed by me. ([Tatoeba 11522819](https://tatoeba.org/en/sentences/show/11522819), by ssvb)\n\n## Fire\n- Рыба гатовая. — The fish is ready. ([Tatoeba 6197783](https://tatoeba.org/en/sentences/show/6197783), by Demetrius5)\n- Што рыхтуеш? — What are you preparing? ([Tatoeba 8004798](https://tatoeba.org/en/sentences/show/8004798), by seveleu_dubrovnik)\n- Занадта горача. — Too hot. ([Tatoeba 8004590](https://tatoeba.org/en/sentences/show/8004590), by seveleu_dubrovnik)\n\n## Scary tales\n- У гэтай кватэры жыве дэман. — In this flat lives a demon. ([Tatoeba 4323392](https://tatoeba.org/en/sentences/show/4323392), by Demetrius5)\n- Ці верыце Вы ў прывіды? — Do you believe in ghosts? ([Tatoeba 8004230](https://tatoeba.org/en/sentences/show/8004230), by seveleu_dubrovnik)\n- Не бойся. — Do not be afraid. ([Tatoeba 8004294](https://tatoeba.org/en/sentences/show/8004294), by seveleu_dubrovnik)\n\n## Princes and knights\n- Гэтым будынкам па пяцьсот гадоў. — These buildings are five hundred years old. ([Tatoeba 6599483](https://tatoeba.org/en/sentences/show/6599483), by Demetrius5)\n- Ты перамог. — You have won. ([Tatoeba 8004977](https://tatoeba.org/en/sentences/show/8004977), by seveleu_dubrovnik)\n\n## War and peace\n- Вайна доўжылася амаль дзесяць гадоў. — The war lasted almost ten years. ([Tatoeba 8095430](https://tatoeba.org/en/sentences/show/8095430), by Demetrius5)\n- Мы змагаліся за нашу мову. — We fought for our language. ([Tatoeba 8103908](https://tatoeba.org/en/sentences/show/8103908), by Demetrius5)\n- Жыццё выдатнае. — Life is wonderful. ([Tatoeba 8004052](https://tatoeba.org/en/sentences/show/8004052), by seveleu_dubrovnik)\n\n## Love\n- Ці ты мяне кахаеш? — Do you love me? ([Tatoeba 8004257](https://tatoeba.org/en/sentences/show/8004257), by seveleu_dubrovnik)\n- Ведаеш, што такое шчасце? — Do you know what happiness is? ([Tatoeba 12014787](https://tatoeba.org/en/sentences/show/12014787), by Demetrius5)\n- Я сумую па табе. — I miss you. ([Tatoeba 8003984](https://tatoeba.org/en/sentences/show/8003984), by seveleu_dubrovnik)\n\n## Music and feasts\n- Ці падабаецца табе музыка? — Is music pleasing to you? ([Tatoeba 8004254](https://tatoeba.org/en/sentences/show/8004254), by seveleu_dubrovnik)\n- Ты ведаеш словы гэтай песні? — Do you know the words of this song? ([Tatoeba 5984997](https://tatoeba.org/en/sentences/show/5984997), by Demetrius5)\n- Пачынай спяваць. — Start to sing. ([Tatoeba 8004700](https://tatoeba.org/en/sentences/show/8004700), by seveleu_dubrovnik)\n\n## Midsummer night\n- Гэта Каляды! — It is Christmas! ([Tatoeba 5159395](https://tatoeba.org/en/sentences/show/5159395), by Demetrius5)\n- Заўтра Каляды. — Tomorrow is Christmas. ([Tatoeba 5159392](https://tatoeba.org/en/sentences/show/5159392), by Demetrius5)\n- Неўзабаве Каляды. — Before long it is Christmas. ([Tatoeba 5159393](https://tatoeba.org/en/sentences/show/5159393), by Demetrius5)\n\n## Proverbs\n- Лепш позна, чым ніколі. — Better late than never. ([Tatoeba 8004065](https://tatoeba.org/en/sentences/show/8004065), by seveleu_dubrovnik)\n- Хто дбае, той мае. — Who makes an effort, that one has. (proverb, *Першае чытанне для дзетак беларусаў* (1906), by Tsiotka, en [Wikisource](https://be.wikisource.org/wiki/Pierszaje_czytannie_dla_dzietak_bie%C5%82aruso%C5%AD_(1906)/II/8))\n- Як ты да людзей, так людзі да цябе. — As you to people, so people to you. (proverb, *Першае чытанне для дзетак беларусаў* (1906), by Tsiotka, en [Wikisource](https://be.wikisource.org/wiki/Pierszaje_czytannie_dla_dzietak_bie%C5%82aruso%C5%AD_(1906)/II/8))\n\n## Belarus\n- Адной мовы ніколі не досыць. — One language is never enough. ([Tatoeba 8004655](https://tatoeba.org/en/sentences/show/8004655), by seveleu_dubrovnik)\n- А хто там ідзе? Беларусы. — And who is going there? Belarusians. (Янка Купала, [«А хто там ідзе?»](https://be.wikisource.org/wiki/%D0%90_%D1%85%D1%82%D0%BE_%D1%82%D0%B0%D0%BC_%D1%96%D0%B4%D0%B7%D0%B5%3F), on Wikisource)\n"}

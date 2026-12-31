@@ -1,0 +1,1198 @@
+{
+"titulo": "Poemas y cuentos",
+"texto": "Dos poemas que todo bielorruso conoce, las tejedoras de Slutsk, un lobo que prefiere la libertad y las adivinanzas de Tsiotka. Toca una línea para ver la traducción y las palabras. Muchas palabras de los textos no salen en las lecciones.",
+"poemas": [
+{
+"a": "Янка Купала",
+"n": "А хто там ідзе?",
+"d": "1905-1907",
+"c": "Una multitud avanza y alguien pregunta quiénes son. El poema dio la vuelta al mundo, y Gorki lo tradujo al ruso. Kupala nació en una familia de campesinos sin tierra.",
+"v": [
+[
+"А хто там ідзе, а хто там ідзе",
+"A chto tam idzie, a chto tam idzie",
+"¿Y quién va allí, y quién va allí",
+[
+[
+"ідзе",
+"idzie",
+"va"
+]
+]
+],
+[
+"у вагромністай такой грамадзе?",
+"u vahromnistaj takoj hramadzie?",
+"en una multitud tan enorme?",
+[
+[
+"вагромністай",
+"vahromnistaj",
+"enorme"
+],
+[
+"грамадзе",
+"hramadzie",
+"multitud"
+]
+]
+],
+[
+"— Беларусы.",
+"— Biełarusy.",
+"—Bielorrusos.",
+[
+[
+"Беларусы",
+"Biełarusy",
+"bielorrusos"
+]
+]
+],
+[
+"А што яны нясуць на худых плячах,",
+"A što jany niasuć na chudych plačach,",
+"¿Y qué llevan en los hombros flacos,",
+[
+[
+"нясуць",
+"niasuć",
+"llevan"
+],
+[
+"худых",
+"chudych",
+"flacos"
+],
+[
+"плячах",
+"plačach",
+"hombros"
+]
+]
+],
+[
+"на руках у крыві, на нагах у лапцях?",
+"na rukach u kryvi, na nahach u łapciach?",
+"en las manos con sangre, en los pies con zapatos de corteza?",
+[
+[
+"руках",
+"rukach",
+"manos"
+],
+[
+"крыві",
+"kryvi",
+"sangre"
+],
+[
+"лапцях",
+"łapciach",
+"zapatos de corteza de tilo"
+]
+]
+],
+[
+"— Сваю крыўду.",
+"— Svaju kryŭdu.",
+"—Su agravio.",
+[
+[
+"крыўду",
+"kryŭdu",
+"agravio, injusticia"
+]
+]
+],
+[
+"А куды ж нясуць гэту крыўду ўсю,",
+"A kudy ž niasuć hetu kryŭdu ŭsiu,",
+"¿Y adónde llevan todo ese agravio,",
+[
+[
+"куды",
+"kudy",
+"adónde"
+],
+[
+"ўсю",
+"ŭsiu",
+"todo"
+]
+]
+],
+[
+"а куды ж нясуць на паказ сваю?",
+"a kudy ž niasuć na pakaz svaju?",
+"y adónde lo llevan a enseñarlo?",
+[
+[
+"паказ",
+"pakaz",
+"muestra"
+]
+]
+],
+[
+"— На свет цэлы.",
+"— Na sviet ceły.",
+"—Al mundo entero.",
+[
+[
+"свет",
+"sviet",
+"mundo"
+],
+[
+"цэлы",
+"ceły",
+"entero"
+]
+]
+],
+[
+"А хто гэта іх, не адзін мільён,",
+"A chto heta ich, nie adzin miljon,",
+"¿Y quién a ellos, no un solo millón,",
+[
+[
+"мільён",
+"miljon",
+"millón"
+]
+]
+],
+[
+"крыўду несць наўчыў, разбудзіў іх сон?",
+"kryŭdu niesć naŭčyŭ, razbudziŭ ich son?",
+"les enseñó a llevar el agravio, los despertó de su sueño?",
+[
+[
+"наўчыў",
+"naŭčyŭ",
+"enseñó"
+],
+[
+"разбудзіў",
+"razbudziŭ",
+"despertó"
+],
+[
+"сон",
+"son",
+"sueño"
+]
+]
+],
+[
+"— Бяда, гора.",
+"— Biada, hora.",
+"—La desgracia, la pena.",
+[
+[
+"бяда",
+"biada",
+"desgracia"
+],
+[
+"гора",
+"hora",
+"pena"
+]
+]
+],
+[
+"А чаго ж, чаго захацелась ім,",
+"A čaho ž, čaho zachaciełaś im,",
+"¿Y qué, qué han querido ellos,",
+[
+[
+"захацелась",
+"zachaciełaś",
+"han querido"
+]
+]
+],
+[
+"пагарджаным век, ім, сляпым, глухім?",
+"pahardžanym viek, im, slapym, hłuchim?",
+"despreciados siempre, ellos, ciegos, sordos?",
+[
+[
+"век",
+"viek",
+"siempre, un siglo"
+],
+[
+"сляпым",
+"slapym",
+"ciegos"
+],
+[
+"глухім",
+"hłuchim",
+"sordos"
+]
+]
+],
+[
+"— Людзьмі звацца.",
+"— Ludźmi zvacca.",
+"—Llamarse personas.",
+[
+[
+"людзьмі",
+"ludźmi",
+"personas"
+],
+[
+"звацца",
+"zvacca",
+"llamarse"
+]
+]
+]
+],
+"q": [
+[
+"¿Quiénes caminan?",
+"Los bielorrusos",
+"Los soldados",
+"Los lobos"
+],
+[
+"¿Qué llevan?",
+"Su agravio",
+"Pan y sal",
+"Oro"
+],
+[
+"¿Qué quieren?",
+"Que los llamen personas",
+"Volver a casa",
+"Dormir"
+]
+]
+},
+{
+"a": "Максім Багдановіч",
+"n": "Зорка Венера",
+"d": "1912",
+"c": "Es la canción de amor más conocida del país, con música desde los años treinta. Bahdanóvich murió de tuberculosis a los veinticinco años, y dejó un solo libro.",
+"v": [
+[
+"Зорка Венера ўзышла над зямлёю,",
+"Zorka Vieniera ŭzyšła nad ziamloju,",
+"La estrella Venus salió sobre la tierra,",
+[
+[
+"зорка",
+"zorka",
+"estrella"
+],
+[
+"ўзышла",
+"ŭzyšła",
+"salió"
+],
+[
+"зямлёю",
+"ziamloju",
+"tierra"
+]
+]
+],
+[
+"светлыя згадкі з сабой прывяла…",
+"svietłyja zhadki z saboj pryviała…",
+"trajo consigo recuerdos luminosos…",
+[
+[
+"светлыя",
+"svietłyja",
+"luminosos"
+],
+[
+"згадкі",
+"zhadki",
+"recuerdos"
+],
+[
+"прывяла",
+"pryviała",
+"trajo"
+]
+]
+],
+[
+"Помніш, калі я спаткаўся з табою,",
+"Pomniš, kali ja spatkaŭsia z taboju,",
+"¿Recuerdas?, cuando me encontré contigo",
+[
+[
+"помніш",
+"pomniš",
+"recuerdas"
+],
+[
+"спаткаўся",
+"spatkaŭsia",
+"me encontré"
+]
+]
+],
+[
+"зорка Венера ўзышла.",
+"zorka Vieniera ŭzyšła.",
+"salió la estrella Venus.",
+[
+[
+"ўзышла",
+"ŭzyšła",
+"salió"
+]
+]
+],
+[
+"З гэтай пары я пачаў углядацца",
+"Z hetaj pary ja pačaŭ uhladacca",
+"Desde entonces empecé a mirar",
+[
+[
+"пары",
+"pary",
+"tiempo"
+],
+[
+"пачаў",
+"pačaŭ",
+"empecé"
+],
+[
+"углядацца",
+"uhladacca",
+"mirar con atención"
+]
+]
+],
+[
+"у неба начное і зорку шукаў.",
+"u nieba načnoje i zorku šukaŭ.",
+"el cielo de noche, y buscaba la estrella.",
+[
+[
+"начное",
+"načnoje",
+"nocturno"
+],
+[
+"шукаў",
+"šukaŭ",
+"buscaba"
+]
+]
+],
+[
+"Але расстацца нам час наступае;",
+"Ale rasstacca nam čas nastupaje;",
+"Pero nos llega la hora de separarnos;",
+[
+[
+"расстацца",
+"rasstacca",
+"separarse"
+],
+[
+"час",
+"čas",
+"hora"
+]
+]
+],
+[
+"пэўна, ўжо доля такая у нас!",
+"peŭna, ŭžo dola takaja u nas!",
+"seguro que ese es ya nuestro destino.",
+[
+[
+"пэўна",
+"peŭna",
+"seguramente"
+],
+[
+"доля",
+"dola",
+"destino"
+]
+]
+],
+[
+"Моцна кахаў я цябе, дарагая, —",
+"Mocna kachaŭ ja ciabie, darahaja, —",
+"Te he amado con fuerza, querida,",
+[
+[
+"моцна",
+"mocna",
+"con fuerza"
+],
+[
+"кахаў",
+"kachaŭ",
+"amé"
+],
+[
+"дарагая",
+"darahaja",
+"querida"
+]
+]
+],
+[
+"але расстацца нам час.",
+"ale rasstacca nam čas.",
+"pero es hora de separarnos.",
+[
+[
+"расстацца",
+"rasstacca",
+"separarse"
+]
+]
+],
+[
+"Глянь іншы раз на яе, у расстанні,",
+"Hlań inšy raz na jaje, u rasstanni,",
+"Mírala alguna vez, cuando estemos lejos:",
+[
+[
+"глянь",
+"hlań",
+"mira"
+],
+[
+"іншы раз",
+"inšy raz",
+"alguna vez"
+],
+[
+"расстанні",
+"rasstanni",
+"separación"
+]
+]
+],
+[
+"там з ёй зліём мы пагляды свае…",
+"tam z joj zlijom my pahlady svaje…",
+"allí juntaremos con ella nuestras miradas…",
+[
+[
+"зліём",
+"zlijom",
+"juntaremos"
+],
+[
+"пагляды",
+"pahlady",
+"miradas"
+]
+]
+],
+[
+"Каб хоць на міг уваскрэсла каханне,",
+"Kab choć na mih uvaskresła kachannie,",
+"Para que resucite el amor, aunque sea un instante,",
+[
+[
+"міг",
+"mih",
+"instante"
+],
+[
+"уваскрэсла",
+"uvaskresła",
+"resucitara"
+],
+[
+"каханне",
+"kachannie",
+"amor"
+]
+]
+],
+[
+"глянь іншы раз на яе…",
+"hlań inšy raz na jaje…",
+"mírala alguna vez…",
+[
+[
+"глянь",
+"hlań",
+"mira"
+]
+]
+]
+],
+"q": [
+[
+"¿Qué salió la noche en que se encontraron?",
+"La estrella Venus",
+"La luna",
+"El sol"
+],
+[
+"¿Qué les pasa a los dos?",
+"Que tienen que separarse",
+"Que se casan",
+"Que se pelean"
+],
+[
+"¿Qué le pide a ella?",
+"Que mire la estrella",
+"Que le escriba",
+"Que cante"
+]
+]
+},
+{
+"a": "Максім Багдановіч",
+"n": "Слуцкія ткачыхі",
+"d": "1912",
+"c": "A las tejedoras de Slutsk las sacaban de sus aldeas para hacer fajas de oro con dibujos persas. Una se distrae, y le sale otra flor. Es el final del poema.",
+"v": [
+[
+"А за сцяной смяецца поле,",
+"A za scianoj smiajecca pole,",
+"Y tras la pared se ríe el campo,",
+[
+[
+"сцяной",
+"scianoj",
+"pared"
+],
+[
+"смяецца",
+"smiajecca",
+"se ríe"
+],
+[
+"поле",
+"pole",
+"campo"
+]
+]
+],
+[
+"зіяе неба з-за акна —",
+"zijaje nieba z-za akna —",
+"brilla el cielo por la ventana,",
+[
+[
+"зіяе",
+"zijaje",
+"brilla"
+],
+[
+"неба",
+"nieba",
+"cielo"
+],
+[
+"акна",
+"akna",
+"ventana"
+]
+]
+],
+[
+"і думкі мкнуцца мімаволі",
+"i dumki mknucca mimavoli",
+"y los pensamientos se escapan sin querer",
+[
+[
+"думкі",
+"dumki",
+"pensamientos"
+],
+[
+"мімаволі",
+"mimavoli",
+"sin querer"
+]
+]
+],
+[
+"туды, дзе расцвіла вясна,",
+"tudy, dzie rascviła viasna,",
+"allí donde floreció la primavera,",
+[
+[
+"расцвіла",
+"rascviła",
+"floreció"
+],
+[
+"вясна",
+"viasna",
+"primavera"
+]
+]
+],
+[
+"дзе блешча збожжа ў яснай далі,",
+"dzie blešča zbožža ŭ jasnaj dali,",
+"donde relumbra el trigo a lo lejos,",
+[
+[
+"блешча",
+"blešča",
+"relumbra"
+],
+[
+"збожжа",
+"zbožža",
+"cereal"
+],
+[
+"далі",
+"dali",
+"lejanía"
+]
+]
+],
+[
+"сінеюць міла васількі,",
+"siniejuć miła vasilki,",
+"azulean dulces los acianos,",
+[
+[
+"сінеюць",
+"siniejuć",
+"azulean"
+],
+[
+"васількі",
+"vasilki",
+"acianos"
+]
+]
+],
+[
+"халодным срэбрам ззяюць хвалі",
+"chałodnym srebram zziajuć chvali",
+"con plata fría relucen las olas",
+[
+[
+"срэбрам",
+"srebram",
+"plata"
+],
+[
+"хвалі",
+"chvali",
+"olas"
+]
+]
+],
+[
+"між гор ліючайся ракі.",
+"miž hor lijučajsia raki.",
+"del río que corre entre montes.",
+[
+[
+"гор",
+"hor",
+"montes"
+],
+[
+"ракі",
+"raki",
+"río"
+]
+]
+],
+[
+"Цямнее край зубчаты бору…",
+"Ciamnieje kraj zubčaty boru…",
+"Oscurece el borde dentado del pinar…",
+[
+[
+"цямнее",
+"ciamnieje",
+"oscurece"
+],
+[
+"край",
+"kraj",
+"borde"
+],
+[
+"бору",
+"boru",
+"pinar"
+]
+]
+],
+[
+"І тчэ, забыўшыся, рука",
+"I tče, zabyŭšysia, ruka",
+"Y teje, olvidada de sí, la mano,",
+[
+[
+"тчэ",
+"tče",
+"teje"
+],
+[
+"забыўшыся",
+"zabyŭšysia",
+"olvidándose"
+],
+[
+"рука",
+"ruka",
+"mano"
+]
+]
+],
+[
+"заміж персідскага узору",
+"zamiž piersidskaha uzoru",
+"en lugar del dibujo persa,",
+[
+[
+"заміж",
+"zamiž",
+"en lugar de"
+],
+[
+"узору",
+"uzoru",
+"dibujo"
+]
+]
+],
+[
+"цвяток радзімы васілька.",
+"cviatok radzimy vasilka.",
+"la flor de la patria, el aciano.",
+[
+[
+"цвяток",
+"cviatok",
+"flor"
+],
+[
+"радзімы",
+"radzimy",
+"patria"
+],
+[
+"васілька",
+"vasilka",
+"aciano"
+]
+]
+]
+],
+"q": [
+[
+"¿Qué tenía que tejer?",
+"Un dibujo persa",
+"Un aciano",
+"Una camisa"
+],
+[
+"¿Qué teje al final?",
+"Un aciano",
+"Un lobo",
+"Una estrella"
+],
+[
+"¿Por qué se equivoca?",
+"Porque piensa en su tierra",
+"Porque está oscuro",
+"Porque no sabe tejer"
+]
+]
+},
+{
+"a": "Cuento popular",
+"n": "Воўк і сабака",
+"d": "publicado en 1929",
+"c": "Una vieja fábula, contada a la manera bielorrusa. Va algo acortada, y pasada de las letras latinas de aquel libro a la ortografía de hoy.",
+"v": [
+[
+"Худы воўк хадзіў каля вёскі і сустрэў сытага сабаку.",
+"Chudy voŭk chadziŭ kala vioski i sustreŭ sytaha sabaku.",
+"Un lobo flaco andaba cerca de una aldea y se encontró con un perro bien comido.",
+[
+[
+"худы",
+"chudy",
+"flaco"
+],
+[
+"каля",
+"kala",
+"cerca de"
+],
+[
+"сустрэў",
+"sustreŭ",
+"encontró"
+],
+[
+"сытага",
+"sytaha",
+"harto de comer"
+]
+]
+],
+[
+"— Скажы, сабака, адкуль вы сабе яду бераце?",
+"— Skažy, sabaka, adkul vy sabie jadu bieracie?",
+"—Dime, perro, ¿de dónde sacáis la comida?",
+[
+[
+"скажы",
+"skažy",
+"di"
+],
+[
+"яду",
+"jadu",
+"comida"
+],
+[
+"бераце",
+"bieracie",
+"tomáis"
+]
+]
+],
+[
+"— Людзі нам даюць.",
+"— Ludzi nam dajuć.",
+"—Nos la da la gente.",
+[
+[
+"людзі",
+"ludzi",
+"gente"
+],
+[
+"даюць",
+"dajuć",
+"dan"
+]
+]
+],
+[
+"— Мусіць, вы цяжкую службу людзям служыце?",
+"— Musić, vy ciažkuju słužbu ludziam słužycie?",
+"—Será que hacéis a la gente un servicio muy duro.",
+[
+[
+"мусіць",
+"musić",
+"será que"
+],
+[
+"цяжкую",
+"ciažkuju",
+"duro"
+],
+[
+"службу",
+"słužbu",
+"servicio"
+]
+]
+],
+[
+"— Не, наша служба не цяжкая: уначы двор сцерагчы.",
+"— Nie, naša słužba nie ciažkaja: unačy dvor scierahčy.",
+"—No, nuestro servicio no es duro: guardar el patio de noche.",
+[
+[
+"уначы",
+"unačy",
+"de noche"
+],
+[
+"двор",
+"dvor",
+"patio"
+],
+[
+"сцерагчы",
+"scierahčy",
+"guardar"
+]
+]
+],
+[
+"Воўк рад быў і пайшоў да людзей на службу.",
+"Voŭk rad byŭ i pajšoŭ da ludziej na słužbu.",
+"El lobo se alegró y se fue a servir a la gente.",
+[
+[
+"рад",
+"rad",
+"contento"
+],
+[
+"пайшоў",
+"pajšoŭ",
+"se fue"
+]
+]
+],
+[
+"Але бачыць, што ў сабакі на шыі абцёрта поўсць.",
+"Ale bačyć, što ŭ sabaki na šyi abciorta poŭsć.",
+"Pero ve que el perro tiene el pelo gastado en el cuello.",
+[
+[
+"бачыць",
+"bačyć",
+"ve"
+],
+[
+"шыі",
+"šyi",
+"cuello"
+],
+[
+"абцёрта",
+"abciorta",
+"gastado"
+],
+[
+"поўсць",
+"poŭsć",
+"pelo"
+]
+]
+],
+[
+"— А гэта ад чаго ў цябе, сабака?",
+"— A heta ad čaho ŭ ciabie, sabaka?",
+"—¿Y eso de qué lo tienes, perro?",
+[
+[
+"ад чаго",
+"ad čaho",
+"de qué"
+]
+]
+],
+[
+"— Ды так — ад ланцуга. Я ж днём на ланцугу сяджу.",
+"— Dy tak — ad łancuha. Ja ž dniom na łancuhu siadžu.",
+"—Pues nada, de la cadena. Es que de día estoy atado.",
+[
+[
+"ланцуга",
+"łancuha",
+"cadena"
+],
+[
+"днём",
+"dniom",
+"de día"
+],
+[
+"сяджу",
+"siadžu",
+"estoy sentado"
+]
+]
+],
+[
+"— Ну, дык будзь здароў, сабака! Не пайду я да людзей жыць.",
+"— Nu, dyk budź zdaroŭ, sabaka! Nie pajdu ja da ludziej žyć.",
+"—¡Pues que te vaya bien, perro! No me voy a vivir con la gente.",
+[
+[
+"будзь здароў",
+"budź zdaroŭ",
+"que estés sano, adiós"
+],
+[
+"пайду",
+"pajdu",
+"iré"
+]
+]
+],
+[
+"Няхай не так пад’ем, але за тое на волі!",
+"Niachaj nie tak padjem, ale za toje na voli!",
+"No comeré tan bien, ¡pero en libertad!",
+[
+[
+"няхай",
+"niachaj",
+"que, aunque"
+],
+[
+"пад’ем",
+"padjem",
+"comeré"
+],
+[
+"волі",
+"voli",
+"libertad"
+]
+]
+]
+],
+"q": [
+[
+"¿Qué tiene el perro en el cuello?",
+"La marca de la cadena",
+"Un cencerro",
+"Una herida de lobo"
+],
+[
+"¿Cuál es el trabajo del perro?",
+"Guardar el patio de noche",
+"Cazar liebres",
+"Cuidar niños"
+],
+[
+"¿Qué prefiere el lobo?",
+"La libertad",
+"La comida",
+"Dormir"
+]
+]
+},
+{
+"a": "Цётка",
+"n": "Загадкі",
+"d": "1906",
+"c": "Adivinanzas del primer librito para niños en bielorruso, impreso cuando la lengua apenas podía usarse en los libros. La respuesta está en las palabras de cada una.",
+"v": [
+[
+"Чатыры браты пад адной шапкай стаяць.",
+"Čatyry braty pad adnoj šapkaj stajać.",
+"Cuatro hermanos están de pie bajo un solo gorro.",
+[
+[
+"шапкай",
+"šapkaj",
+"gorro"
+],
+[
+"стаяць",
+"stajać",
+"están de pie"
+],
+[
+"Чатыры",
+"Čatyry",
+"la respuesta: la mesa, стол"
+]
+]
+],
+[
+"Поўна бочачка віна, нідзе дзірачкі няма.",
+"Poŭna bočačka vina, nidzie dzirački niama.",
+"Un barrilito lleno de vino, y ni un agujerito en ninguna parte.",
+[
+[
+"бочачка",
+"bočačka",
+"barrilito"
+],
+[
+"дзірачкі",
+"dzirački",
+"agujerito"
+],
+[
+"віна",
+"vina",
+"la respuesta: el huevo, яйка"
+]
+]
+],
+[
+"У агні не гарыць, на вадзе не тоне.",
+"U ahni nie haryć, na vadzie nie tonie.",
+"En el fuego no arde, en el agua no se hunde.",
+[
+[
+"гарыць",
+"haryć",
+"arde"
+],
+[
+"тоне",
+"tonie",
+"se hunde"
+],
+[
+"вадзе",
+"vadzie",
+"la respuesta: la sombra, цень"
+]
+]
+],
+[
+"Увечары прыляціць, усю ноч на зямлі праляжыць, а раніцай на неба ізноў паляціць.",
+"Uviečary prylacić, usiu noč na ziamli pralažyć, a ranicaj na nieba iznoŭ palacić.",
+"Al anochecer llega volando, toda la noche se tumba en la tierra, y por la mañana vuela otra vez al cielo.",
+[
+[
+"прыляціць",
+"prylacić",
+"llega volando"
+],
+[
+"праляжыць",
+"pralažyć",
+"se tumba"
+],
+[
+"паляціць",
+"palacić",
+"vuela"
+],
+[
+"раніцай",
+"ranicaj",
+"la respuesta: el rocío, раса"
+]
+]
+]
+],
+"q": [
+[
+"¿Quiénes son los cuatro hermanos?",
+"Las patas de la mesa",
+"Los vientos",
+"Los hijos de la tía"
+],
+[
+"¿Qué es el barrilito sin agujeros?",
+"El huevo",
+"La manzana",
+"La luna"
+],
+[
+"¿Quién duerme en la tierra y vuelve al cielo?",
+"El rocío",
+"La cigüeña",
+"La nieve"
+]
+]
+}
+]
+}

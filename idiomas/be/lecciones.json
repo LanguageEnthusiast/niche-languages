@@ -1,0 +1,897 @@
+{"niveles":[
+["A0","Pan y sal","Saludar, la familia, la casa, la comida, los números, los animales, los colores y el tiempo.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16]],
+["A1","El camino a la ciudad","Preguntar, el cuerpo, los verbos, la semana, viajar, comprar, vestirse y contar cómo estás.",[17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33]],
+["A2","Bosques, castillos y duendes","Los libros, la naturaleza, los cuentos, la historia, el amor, las fiestas y los refranes.",[34,35,36,37,38,39,40,41,42,43,44,45]]],
+"lecciones":[
+{"n":"Hola y gracias",
+"w":[
+["прывітанне","pryvitannie","hola","p r i v i t a n ñ e","","privitánñe"],
+["дзякуй","dziakuj","gracias","dz · ia k u y","","dziákuy"],
+["так","tak","sí","t a k","","tak"],
+["не","nie","no","ñ e","","ñe"],
+["добра","dobra","bien/vale","d o b r a","","dóbra"],
+["прыемна","pryjemna","agradable/gusto","p r i ye m n a","","priyémna"]],
+"f":[
+["усім","usim","a todos","u s i m","","usím"],
+["калі ласка","kali łaska","por favor","","","kalí láska"],
+["да спаткання","da spatkannia","adiós","","","da spatkánña"],
+["вельмі","vielmi","muy/mucho","v ie l m i","","viélmi"],
+["шчыры","ščyry","sincero","sh ch i r i","","shchíri"]],
+"p":[
+["Усім прывітанне!","Usim pryvitannie!","¡Hola a todos!",[],"usím privitánñe!"],
+["Вельмі прыемна.","Vielmi pryjemna.","Mucho gusto.",[],"viélmi priyémna."],
+["Калі ласка!","Kali łaska!","¡Por favor!",[],"kalí láska!"],
+["Да спаткання!","Da spatkannia!","¡Adiós!",[],"da spatkánña!"]],
+"g":["Una letra que solo tienen ellos","La ў, una у con gorrito, no existe en ruso ni en ucraniano. Suena como la u de «auto». Los bielorrusos la quieren tanto que en 2003 le pusieron una estatua en Pólatsk, la ciudad más antigua del país.",[0,1,2,3]]},
+
+{"n":"Yo y tú",
+"w":[
+["я","ja","yo","ya","","ya"],
+["ты","ty","tú","t i","","ti"],
+["ён","jon","él","yo n","","yon"],
+["яна","jana","ella","ya n a","","yaná"],
+["мы","my","nosotros","m i","","mi"],
+["яны","jany","ellos","ya n i","","yaní"]],
+"f":[
+["дзе","dzie","dónde","dz · ie","","dzie"],
+["дома","doma","en casa","d o m a","","dóma"],
+["вось","voś","aquí está","v o s","","vos"],
+["вы","vy","vosotros/usted","v i","","vi"]],
+"p":[
+["Дзе ты?","Dzie ty?","¿Dónde estás tú?",[],"dzie ti?"],
+["Яна дома?","Jana doma?","¿Ella está en casa?",[],"yaná dóma?"],
+["Вось яна!","Voś jana!","¡Aquí está ella!",[],"vos yaná!"]],
+"g":["Sin verbo «ser»","En presente, el verbo «ser» se calla: Дзе ты? es «¿dónde tú?». Para preguntar basta con subir el tono. вы es «vosotros», y también la forma de tratar de usted a una sola persona.",[0,1,2]]},
+
+{"n":"La gente",
+"w":[
+["чалавек","čałaviek","persona","ch a l a v ie k","","chalaviék"],
+["мужчына","mužčyna","hombre","m u sh ch i n a","","mushchína"],
+["жанчына","žančyna","mujer","zh a n ch i n a","","zhanchína"],
+["дзіця","dzicia","niño pequeño/niño","dz · i ts ia","","dzitsiá"],
+["сябар","siabar","amigo","s ia b a r","","siábar"],
+["лекар","lekar","médico","l ie k a r","","liékar"]],
+"f":[
+["твой","tvoj","tu/tuyo","t v o y","","tvoy"]],
+"p":[
+["Я жанчына.","Ja žančyna.","Yo soy una mujer.",[],"ya zhanchína."],
+["Ты дзіця.","Ty dzicia.","Tú eres un niño.",[],"ti dzitsiá."],
+["Ён лекар.","Jon lekar.","Él es médico.",[],"yon liékar."],
+["Я не твой сябар.","Ja nie tvoj siabar.","Yo no soy tu amigo.",[],"ya ñe tvoy siábar."]],
+"g":["Se escribe como suena","Donde un ruso escribe o y dice a, un bielorruso escribe a: es la regla del akanne. Por eso se lee mejor que el ruso. Solo hay que saber qué sílaba es la fuerte, y esa no se escribe.",[0,1,2,3]]},
+
+{"n":"La familia",
+"w":[
+["маці","maci","madre","m a ts i","","mátsi"],
+["бацька","baćka","padre","b a ts k a","","bátska"],
+["брат","brat","hermano","b r a t","","brat"],
+["сястра","siastra","hermana","s ia s t r a","","siastrá"],
+["сын","syn","hijo","s i n","","sin"],
+["дачка","dačka","hija","d a ch k a","","dachká"]],
+"f":[
+["які","jaki","cual/qué","ya k i","","yakí"],
+["такі","taki","tal/tan","t a k i","","takí"],
+["і","i","y/también","i","","i"],
+["у","u","en/de","u","","u"],
+["яго","jaho","él (tras у)/lo","ya g o","","yagó"],
+["ёсць","josć","hay","yo s ts","","yosts"],
+["браты","braty","hermanos","b r a t i","","bratí"]],
+"p":[
+["Які бацька — такі і сын.","Jaki baćka — taki i syn.","Cual padre, tal hijo.",[],"yakí bátska — takí i sin."],
+["У яго ёсць браты?","U jaho josć braty?","¿Él tiene hermanos?",[],"u yagó yosts bratí?"]],
+"g":["Tener es «haber en»","No se suele decir «él tiene», sino у яго ёсць, «en él hay». Se dice así con todo: hermanos, un perro o frío. Los padres juntos son бацькі, «los padres», igual que en español.",[0,1]]},
+
+{"n":"La lengua",
+"w":[
+["імя","imia","nombre","i m ia","","imiá"],
+["мова","mova","lengua","m o v a","","móva"],
+["слова","słova","palabra","s l o v a","","slóva"],
+["беларус","biełarus","bielorruso (persona)/bielorruso","b ie l a r u s","","bielarús"],
+["краіна","kraina","país","k r a i n a","","kraína"],
+["беларускі","biełaruski","bielorruso (adjetivo)/bielorruso","b ie l a r u s k i","","bielarúski"]],
+"f":[
+["ведаю","viedaju","sé/conozco","v ie d a yu","","viédayu"],
+["тваё","tvajo","tu (neutro)/tu","t v a yo","","tvayó"],
+["што","što","qué/que","sh t o","","shto"],
+["значыць","značyć","significa","z n a ch i ts","","znáchits"],
+["гэта","heta","esto/este","g e t a","","guéta"]],
+"p":[
+["Я ведаю тваё імя.","Ja viedaju tvajo imia.","Yo sé tu nombre.",[],"ya viédayu tvayó imiá."],
+["Што значыць гэта слова?","Što značyć heta słova?","¿Qué significa esta palabra?",[],"shto znáchits guéta slóva?"]],
+"g":["La Rus blanca","Беларусь es «Rus blanca». Nadie sabe seguro por qué blanca: quizá por la ropa de lino, o porque no pagaba tributo a los mongoles. No es una parte de Rusia, y a la gente no le gusta que lo parezca.",[0,1]]},
+
+{"n":"La casa",
+"w":[
+["хата","chata","casa","j a t a","","játa"],
+["дзверы","dzviery","puerta","dz · v ie r i","","dzviéri"],
+["акно","akno","ventana","a k n o","","aknó"],
+["стол","stoł","mesa","s t o l","","stol"],
+["крэсла","kresła","silla","k r e s l a","","krésla"],
+["ложак","łožak","cama","l o zh a k","","lózhak"]],
+"f":[
+["там","tam","allí","t a m","","tam"],
+["адчыні","adčyni","abre","a t ch i ñ i","","atchiñí"],
+["закрой","zakroj","cierra","z a k r o y","","zakróy"]],
+"p":[
+["Там стол.","Tam stoł.","Allí hay una mesa.",[],"tam stol."],
+["Гэта крэсла.","Heta kresła.","Esto es una silla.",[],"guéta krésla."],
+["Адчыні акно.","Adčyni akno.","Abre la ventana.",[],"atchiñí aknó."],
+["Закрой дзверы.","Zakroj dzviery.","Cierra la puerta.",[],"zakróy dzviéri."]],
+"g":["Sin artículos","No hay «el» ni «una»: стол es «mesa», «la mesa» o «una mesa». La хата es la casa de madera del campo, con su huerto y su estufa enorme, en la que antes se cocinaba y encima se dormía.",[0,1,2,3]]},
+
+{"n":"Pan y sal",
+"w":[
+["хлеб","chleb","pan","j l ie p","","jliep"],
+["соль","sol","sal","s o l","","sol"],
+["вада","vada","agua","v a d a","","vadá"],
+["малако","małako","leche","m a l a k o","","malakó"],
+["сыр","syr","queso","s i r","","sir"],
+["яблык","jabłyk","manzana","ya b l i k","","yáblik"]],
+"f":[
+["перадайце","pieradajcie","pasad/pase","p ie r a d a y ts ie","","pieradáytsie"],
+["хочаш","chočaš","quieres","j o ch a sh","","jóchash"],
+["піць","pić","beber","p i ts","","pits"]],
+"p":[
+["Гэта хлеб.","Heta chleb.","Esto es pan.",[],"guéta jliep."],
+["Перадайце соль.","Pieradajcie sol.","Pasad la sal.",[],"pieradáytsie sol."],
+["Хочаш піць?","Chočaš pić?","¿Quieres beber?",[],"jóchash pits?"],
+["Гэта малако?","Heta małako?","¿Esto es leche?",[],"guéta malakó?"]],
+"g":["La bienvenida","A un invitado importante se le recibe con un pan redondo y un salero encima, sobre un paño bordado. Se arranca un pellizco, se moja en la sal y se come. El pan de centeno, negro y algo agrio, es el de todos los días.",[0,1,2,3]]},
+
+{"n":"La patata",
+"w":[
+["бульба","bulba","patata","b u l b a","","búlba"],
+["мяса","miasa","carne","m ia s a","","miása"],
+["яйка","jajka","huevo","ya y k a","","yáyka"],
+["суп","sup","sopa","s u p","","sup"],
+["чай","čaj","té","ch a y","","chay"],
+["рыба","ryba","pescado/pez","r i b a","","ríba"]],
+"f":[
+["ці","ci","¿? (partícula)/o","ts i","Se pone al principio para preguntar. También es «o».","tsi"],
+["падабаецца","padabajecca","gusta","p a d a b a ye t ts a","","padabáyettsa"],
+["табе","tabie","te/a ti","t a b ie","","tabié"]],
+"p":[
+["Дзе суп?","Dzie sup?","¿Dónde está la sopa?",[],"dzie sup?"],
+["Ці падабаецца табе чай?","Ci padabajecca tabie čaj?","¿Te gusta el té?",[],"tsi padabáyettsa tabié chay?"],
+["Ці падабаецца табе рыба?","Ci padabajecca tabie ryba?","¿Te gusta el pescado?",[],"tsi padabáyettsa tabié ríba?"]],
+"g":["El segundo pan","Es de los países que más patatas comen por persona, y de ahí el mote de los bielorrusos, bulbashí. El plato nacional son los дранікі, tortitas de patata rallada fritas, con nata agria.",[0,1,2]]},
+
+{"n":"Del uno al seis",
+"w":[
+["адзін","adzin","uno/un","a dz · i n","","adzín"],
+["два","dva","dos","d v a","","dva"],
+["тры","try","tres","t r i","","tri"],
+["чатыры","čatyry","cuatro","ch a t i r i","","chatíri"],
+["пяць","piać","cinco","p ia ts","","piats"],
+["шэсць","šesć","seis","sh e s ts","","shests"]],
+"f":[
+["абяры","abiary","elige","a b ia r i","","abiarí"],
+["вас","vas","vosotros (tras у)/vosotros","v a s","","vas"],
+["каты","katy","gatos","k a t i","","katí"],
+["маю","maju","tengo","m a yu","","máyu"],
+["білеты","bilety","billetes","b i l ie t i","","biliéti"]],
+"p":[
+["Абяры адзін.","Abiary adzin.","Elige uno.",[],"abiarí adzín."],
+["У вас тры каты.","U vas try katy.","Vosotros tenéis tres gatos.",[],"u vas tri katí."],
+["Я маю тры білеты.","Ja maju try bilety.","Yo tengo tres billetes.",[],"ya máyu tri biliéti."]],
+"g":["Primos lejanos","два, тры y dos, tres vienen de las mismas palabras de hace cinco mil años. A partir de cinco el nombre cambia de forma: два каты, «dos gatos», pero пяць катоў, «cinco de gatos».",[0,1,2]]},
+
+{"n":"Del siete al cien",
+"w":[
+["сем","siem","siete","s ie m","","siem"],
+["восем","vosiem","ocho","v o s ie m","","vósiem"],
+["дзевяць","dzieviać","nueve","dz · ie v ia ts","","dziéviats"],
+["дзесяць","dziesiać","diez","dz · ie s ia ts","","dziésiats"],
+["дваццаць","dvaccać","veinte","d v a t ts a ts","","dváttsats"],
+["сто","sto","cien","s t o","","sto"]],
+"f":[
+["плюс","plus","más","p l iu s","","plius"],
+["будзе","budzie","será/es","b u dz · ie","","búdzie"],
+["згодны","zhodny","de acuerdo","z g o d n i","","zgódni"],
+["на","na","en (encima)/al","n a","","na"],
+["адсоткаў","adsotkaŭ","por ciento","a t s o t k a u","","atsótkau"]],
+"p":[
+["Пяць плюс два будзе сем.","Piać plus dva budzie siem.","Cinco más dos es siete.",[],"piats plius dva búdzie siem."],
+["Я згодны на сто адсоткаў.","Ja zhodny na sto adsotkaŭ.","Yo estoy de acuerdo al cien por ciento.",[],"ya zgódni na sto atsótkau."]],
+"g":["дз y ц","Donde otros eslavos dicen d y t blandas, el bielorruso dice dz y ts: дзень, цётка. Se llama dzékanne y tsékanne, y es lo primero que reconoce un vecino. El oído lo nota enseguida en дзевяць y дзесяць.",[0,1]]},
+
+{"n":"En el corral",
+"w":[
+["кот","kot","gato","k o t","","kot"],
+["сабака","sabaka","perro","s a b a k a","","sabáka"],
+["карова","karova","vaca","k a r o v a","","karóva"],
+["конь","koń","caballo","k o ñ","","koñ"],
+["курыца","kuryca","gallina","k u r i ts a","","kúritsa"],
+["свіння","svinnia","cerdo","s v i n ñ a","","svinñá"]],
+"f":[
+["мой","moj","mi/mío","m o y","","moy"],
+["мяне","mianie","mí/me","m ia ñ e","","miañé"],
+["ружовая","ružovaja","rosa","r u zh o v a ya","","ruzhóvaya"]],
+"p":[
+["Дзе кот?","Dzie kot?","¿Dónde está el gato?",[],"dzie kot?"],
+["Сабака мой.","Sabaka moj.","El perro es mío.",[],"sabáka moy."],
+["У мяне ёсць сабака.","U mianie josć sabaka.","Yo tengo un perro.",[],"u miañé yosts sabáka."],
+["Свіння ружовая.","Svinnia ružovaja.","El cerdo es rosa.",[],"svinñá ruzhóvaya."]],
+"g":["Un perro de campeonato","собака es palabra femenina en ruso, y сабака, masculina en bielorruso: сабака белы, «perro blanco». Parece un detalle, pero es uno de los trucos para saber en cuál de las dos lenguas te hablan.",[0,1,2,3]]},
+
+{"n":"El bosque",
+"w":[
+["зубр","zubr","bisonte","z u b r","","zubr"],
+["воўк","voŭk","lobo","v o u k","","vouk"],
+["мядзведзь","miadzviedź","oso","m ia dz · v ie ts ·","","miadzviéts"],
+["ліса","lisa","zorro","l i s a","","lisá"],
+["заяц","zajac","liebre","z a ya ts","","záyats"],
+["бусел","busieł","cigüeña","b u s ie l","","búsiel"]],
+"f":[
+["ваўкалак","vaŭkałak","hombre lobo","v a u k a l a k","","vaukalák"],
+["ведаеце","viedajecie","conocéis/sabéis","v ie d a ye ts ie","","viédayetsie"]],
+"p":[
+["Ён ваўкалак.","Jon vaŭkałak.","Él es un hombre lobo.",[],"yon vaukalák."],
+["Ці вы яго ведаеце?","Ci vy jaho viedajecie?","¿Vosotros lo conocéis?",[],"tsi vi yagó viédayetsie?"],
+["Я яго не ведаю.","Ja jaho nie viedaju.","Yo no lo conozco.",[],"ya yagó ñe viédayu."]],
+"g":["El rey del bosque","El зубр, el bisonte europeo, desapareció en libertad hace un siglo. Quedaban unos cincuenta en los zoos, y de doce de ellos vienen todos los de hoy. Muchos viven en Belavéžskaya Pushcha, el bosque primitivo que comparten Bielorrusia y Polonia.",[0,1,2]]},
+
+{"n":"Los colores",
+"w":[
+["белы","bieły","blanco","b ie l i","","biéli"],
+["чорны","čorny","negro","ch o r n i","","chórni"],
+["чырвоны","čyrvony","rojo","ch i r v o n i","","chirvóni"],
+["зялёны","zialony","verde","z ia l io n i","","zialióni"],
+["сіні","sini","azul","s i ñ i","","síñi"],
+["жоўты","žoŭty","amarillo","zh o u t i","","zhóuti"]],
+"f":[
+["дом","dom","casa (edificio)/casa","d o m","","dom"]],
+"p":[
+["Дом чырвоны.","Dom čyrvony.","La casa es roja.",[],"dom chirvóni."],
+["Сабака белы.","Sabaka bieły.","El perro es blanco.",[],"sabáka biéli."],
+["Стол зялёны.","Stoł zialony.","La mesa es verde.",[],"stol zialióni."],
+["Сыр жоўты.","Syr žoŭty.","El queso es amarillo.",[],"sir zhóuti."]],
+"g":["Rojo sobre blanco","Es el color de los bordados: hilo rojo sobre lino blanco, en camisas, manteles y paños. Cada dibujo quería decir algo, como el sol, la cosecha o la familia, y protegía a quien lo llevaba.",[0,1,2,3]]},
+
+{"n":"Grande y pequeño",
+"w":[
+["вялікі","vialiki","grande","v ia l i k i","","vialíki"],
+["малы","mały","pequeño","m a l i","","malí"],
+["новы","novy","nuevo","n o v i","","nóvi"],
+["стары","stary","viejo","s t a r i","","starí"],
+["добры","dobry","bueno","d o b r i","","dóbri"],
+["дрэнны","drenny","malo","d r e n n i","","drénni"]],
+"f":[
+["занадта","zanadta","demasiado","z a n a t t a","","zanátta"],
+["малое","małoje","pequeño (neutro)/pequeño","m a l o ye","","malóye"],
+["сапраўдны","sapraŭdny","auténtico","s a p r a u d n i","","sapráudni"],
+["матэрыял","materyjał","tela/material","m a t e r i ya l","","materiyál"]],
+"p":[
+["Занадта малое!","Zanadta małoje!","¡Demasiado pequeño!",[],"zanátta malóye!"],
+["Матэрыял добры?","Materyjał dobry?","¿La tela es buena?",[],"materiyál dóbri?"],
+["Гэта не сапраўдны чорны хлеб.","Heta nie sapraŭdny čorny chleb.","Esto no es auténtico pan negro.",[],"guéta ñe sapráudni chórni jliep."]],
+"g":["Tres géneros","Los adjetivos cambian con el nombre: малы para los masculinos, малая para los femeninos y малое para los neutros. Casi siempre se ve por el final: consonante, masculino; а, femenino; о o е, neutro.",[0,1,2]]},
+
+{"n":"El cielo",
+"w":[
+["неба","nieba","cielo","ñ e b a","","ñéba"],
+["сонца","sonca","sol","s o n ts a","","sóntsa"],
+["месяц","miesiac","luna/mes","m ie s ia ts","","miésiats"],
+["зорка","zorka","estrella","z o r k a","","zórka"],
+["вецер","viecier","viento","v ie ts ie r","","viétsier"],
+["зямля","ziamla","tierra","z ia m l ia","","ziamliá"]],
+"f":[
+["яркі","jarki","brillante","ya r k i","","yárki"],
+["паказалася","pakazałasia","apareció","p a k a z a l a s ia","","pakazálasia"],
+["аднойчы","adnojčy","un día","a d n o y ch i","","adnóychi"],
+["пабягу","pabiahu","correré","p a b ia g u","","pabiagú"],
+["як","jak","como/cómo","ya k","","yak"]],
+"p":[
+["Месяц яркі.","Miesiac jarki.","La luna es brillante.",[],"miésiats yárki."],
+["Паказалася зямля.","Pakazałasia ziamla.","Apareció la tierra.",[],"pakazálasia ziamliá."],
+["Аднойчы я пабягу як вецер.","Adnojčy ja pabiahu jak viecier.","Un día yo correré como el viento.",[],"adnóychi ya pabiagú yak viétsier."]],
+"g":["La luna y el mes","месяц es la luna y también el mes, porque los meses se contaban por lunas. A Venus la llaman sencillamente Зорка Венера, y sale en la canción de amor más querida del país. Está en los textos.",[0,1,2]]},
+
+{"n":"El tiempo que hace",
+"w":[
+["дождж","doždž","lluvia","d o sh ch ·","","doshch"],
+["снег","snieh","nieve","s ñ e j","","sñej"],
+["маланка","małanka","relámpago","m a l a n k a","","malánka"],
+["гром","hrom","trueno","g r o m","","grom"],
+["хмара","chmara","nube","j m a r a","","jmára"],
+["холадна","choładna","hace frío/frío","j o l a d n a","","jóladna"]],
+"f":[
+["ізноў","iznoŭ","otra vez","i z n o u","","iznóu"],
+["можа","moža","puede","m o zh a","","mózha"],
+["быць","być","ser","b i ts","","bits"],
+["небяспечнай","niebiaspiečnaj","peligroso","ñ e b ia s p ie ch n a y","","ñebiaspiéchnay"]],
+"p":[
+["Ізноў дождж!","Iznoŭ doždž!","¡Otra vez lluvia!",[],"iznóu doshch!"],
+["Там холадна.","Tam choładna.","Allí hace frío.",[],"tam jóladna."],
+["Маланка можа быць небяспечнай.","Małanka moža być niebiaspiečnaj.","El relámpago puede ser peligroso.",[],"malánka mózha bits ñebiaspiéchnay."]],
+"g":["Cremalleras y rayos","маланка es el relámpago, y también la cremallera. El trueno era cosa de Piarún, el dios de la barba de cobre, primo del Perkūnas lituano. Todavía se maldice con él: «¡que te dé Piarún!».",[0,1,2]]},
+
+{"n":"Día y noche",
+"w":[
+["дзень","dzień","día","dz · ie ñ","","dzieñ"],
+["ноч","noč","noche","n o ch","","noch"],
+["раніца","ranica","mañana (parte del día)/mañana","r a ñ i ts a","","ráñitsa"],
+["вечар","viečar","tarde/noche","v ie ch a r","","viéchar"],
+["сёння","sionnia","hoy","s io n ñ a","","siónña"],
+["заўтра","zaŭtra","mañana","z a u t r a","","záutra"]],
+"f":[
+["да","da","hasta/a","d a","","da"],
+["думаю","dumaju","creo/pienso","d u m a yu","","dúmayu"],
+["ў","ŭ","en (tras vocal)/en","u","Es la misma у, que se acorta detrás de una vocal.","u"],
+["нас","nas","nosotros (tras у)/nosotros","n a s","","nas"]],
+"p":[
+["Добры вечар!","Dobry viečar!","¡Buenas tardes!",[],"dóbri viéchar!"],
+["Да заўтра.","Da zaŭtra.","Hasta mañana.",[],"da záutra."],
+["Думаю, заўтра будзе дождж.","Dumaju, zaŭtra budzie doždž.","Creo que mañana será lluvia.",[],"dúmayu, záutra búdzie doshch."],
+["Які ў нас сёння дзень?","Jaki ŭ nas sionnia dzień?","¿Qué día tenemos hoy?",[],"yakí u nas siónña dzieñ?"]],
+"g":["La у que se encoge","Detrás de una vocal, у se vuelve ў: у горадзе, «en la ciudad», pero яна ў горадзе. Le pasa a la preposición y al principio de muchas palabras. Así la frase corre sin tropezar.",[0,1,2,3]]},
+
+{"n":"Preguntas",
+"w":[
+["хто","chto","quién","j t o","","jto"],
+["чаму","čamu","por qué","ch a m u","","chamú"],
+["куды","kudy","adónde","k u d i","","kudí"],
+["колькі","kolki","cuánto","k o l k i","","kólki"],
+["адкуль","adkul","de dónde","a t k u l","","atkúl"],
+["навошта","navošta","para qué","n a v o sh t a","","navóshta"]],
+"f":[
+["ведае","viedaje","sabe","v ie d a ye","","viédaye"],
+["дзяцей","dziaciej","niños","dz · ia ts ie y","","dziatsiéy"]],
+"p":[
+["Хто ведае?","Chto viedaje?","¿Quién sabe?",[],"jto viédaye?"],
+["Адкуль вы?","Adkul vy?","¿De dónde sois vosotros?",[],"atkúl vi?"],
+["Чаму не?","Čamu nie?","¿Por qué no?",[],"chamú ñe?"],
+["Колькі ў вас дзяцей?","Kolki ŭ vas dziaciej?","¿Cuántos niños tenéis vosotros?",[],"kólki u vas dziatsiéy?"]],
+"g":["Dónde y adónde","дзе pregunta por el sitio donde estás, куды, por el sitio adonde vas, y адкуль, por el sitio de donde vienes. No se pueden cambiar entre sí, como en español tampoco «dónde» y «de dónde».",[0,1,2,3]]},
+
+{"n":"La cara",
+"w":[
+["галава","hałava","cabeza","g a l a v a","","galavá"],
+["вока","voka","ojo","v o k a","","vóka"],
+["вуха","vucha","oreja","v u j a","","vúja"],
+["нос","nos","nariz","n o s","","nos"],
+["рот","rot","boca","r o t","","rot"],
+["зуб","zub","diente","z u p","","zup"]],
+"f":[
+["адкрый","adkryj","abre (la boca)/abre","a t k r i y","","atkríy"],
+["баліць","balić","duele","b a l i ts","","balíts"],
+["іх","ich","ellos (tras у)/ellos","i j","","ij"],
+["было","było","había/era","b i l o","","biló"],
+["зубоў","zuboŭ","dientes","z u b o u","","zubóu"]],
+"p":[
+["Рот адкрый!","Rot adkryj!","¡Abre la boca!",[],"rot atkríy!"],
+["У мяне вельмі баліць галава.","U mianie vielmi balić hałava.","Me duele mucho la cabeza.",[],"u miañé viélmi balíts galavá."],
+["У іх не было зубоў.","U ich nie było zuboŭ.","Ellos no tenían dientes.",[],"u ij ñe biló zubóu."]],
+"g":["Lo que falta va en genitivo","«No tener dientes» es «no haber de dientes»: зубы pasa a зубоў. Con не было, «no había», y няма, «no hay», la cosa que falta siempre cambia de forma.",[0,1,2]]},
+
+{"n":"El cuerpo",
+"w":[
+["рука","ruka","mano/brazo","r u k a","","ruká"],
+["нага","naha","pierna/pie","n a g a","","nagá"],
+["сэрца","serca","corazón","s e r ts a","","sértsa"],
+["кроў","kroŭ","sangre","k r o u","","krou"],
+["палец","palec","dedo","p a l ie ts","","páliets"],
+["твар","tvar","cara","t v a r","","tvar"]],
+"f":[
+["спіна","spina","espalda","s p i n a","","spína"],
+["проста","prosta","simplemente","p r o s t a","","prósta"],
+["разбіла","razbiła","rompió","r a z b i l a","","razbíla"],
+["мне","mnie","me/a mí","m ñ e","","mñe"],
+["твару","tvaru","cara (tras да)/cara","t v a r u","","tváru"]],
+"p":[
+["У мяне баліць спіна.","U mianie balić spina.","Me duele la espalda.",[],"u miañé balíts spína."],
+["Гэта проста разбіла мне сэрца.","Heta prosta razbiła mnie serca.","Esto simplemente me rompió el corazón.",[],"guéta prósta razbíla mñe sértsa."],
+["Зялёны табе вельмі да твару.","Zialony tabie vielmi da tvaru.","El verde te va muy bien a la cara.",[],"zialióni tabié viélmi da tváru."]],
+"g":["A la cara","Cuando algo te sienta bien, está да твару, «a la cara». рука es la mano y también el brazo entero, y нага, el pie y la pierna: donde acaba una cosa y empieza la otra se deja al buen entender.",[0,1,2]]},
+
+{"n":"Entender",
+"w":[
+["ведаць","viedać","saber","v ie d a ts","","viédats"],
+["разумець","razumieć","entender","r a z u m ie ts","","razumiéts"],
+["гаварыць","havaryć","hablar","g a v a r i ts","","gavaríts"],
+["бачыць","bačyć","ver","b a ch i ts","","báchits"],
+["чуць","čuć","oír","ch u ts","","chuts"],
+["слухаць","słuchać","escuchar","s l u j a ts","","slújats"]],
+"f":[
+["слухаю","słuchaju","escucho","s l u j a yu","","slújayu"],
+["нічога","ničoha","nada","ñ i ch o g a","","ñichóga"],
+["разумею","razumieju","entiendo","r a z u m ie yu","","razumiéyu"],
+["разумееце","razumiejecie","entendéis","r a z u m ie ye ts ie","","razumiéyetsie"],
+["рады","rady","contento","r a d i","","rádi"],
+["цябе","ciabie","te (a ti)/ti","ts ia b ie","","tsiabié"]],
+"p":[
+["Я слухаю.","Ja słuchaju.","Yo escucho.",[],"ya slújayu."],
+["Я нічога не разумею.","Ja ničoha nie razumieju.","Yo no entiendo nada.",[],"ya ñichóga ñe razumiéyu."],
+["Ці вы мяне разумееце?","Ci vy mianie razumiejecie?","¿Vosotros me entendéis?",[],"tsi vi miañé razumiéyetsie?"],
+["Я вельмі рады цябе бачыць.","Ja vielmi rady ciabie bačyć.","Yo estoy muy contento de verte.",[],"ya viélmi rádi tsiabié báchits."]],
+"g":["La persona va en el final","Los verbos cambian de final, como en español: разумею, «entiendo», разумееш, «entiendes», разумее, «entiende». El infinitivo acaba casi siempre en -ць. Aun así, suele decirse el «yo» y el «tú».",[0,1,2,3]]},
+
+{"n":"Vivir",
+"w":[
+["рабіць","rabić","hacer","r a b i ts","","rabíts"],
+["жыць","žyć","vivir","zh i ts","","zhits"],
+["есці","jesci","comer","ye s ts i","","yéstsi"],
+["спаць","spać","dormir","s p a ts","","spats"],
+["працаваць","pracavać","trabajar","p r a ts a v a ts","","pratsaváts"],
+["чытаць","čytać","leer","ch i t a ts","","chitáts"]],
+"f":[
+["час","čas","tiempo/hora","ch a s","","chas"],
+["цяпер","ciapier","ahora","ts ia p ie r","","tsiapiér"],
+["робіш","robiš","haces","r o b i sh","","róbish"],
+["жывеш","žyvieš","vives","zh i v ie sh","","zhiviésh"],
+["чытаю","čytaju","leo","ch i t a yu","","chitáyu"],
+["гэту","hetu","este (acusativo)/este","g e t u","","guétu"],
+["кнігу","knihu","libro (acusativo)/libro","k ñ i g u","","kñígu"]],
+"p":[
+["Час спаць.","Čas spać.","Es hora de dormir.",[],"chas spats."],
+["Што ты цяпер робіш?","Što ty ciapier robiš?","¿Qué haces tú ahora?",[],"shto ti tsiapiér róbish?"],
+["Дзе ты цяпер жывеш?","Dzie ty ciapier žyvieš?","¿Dónde vives tú ahora?",[],"dzie ti tsiapiér zhiviésh?"],
+["Я чытаю гэту кнігу.","Ja čytaju hetu knihu.","Yo leo este libro.",[],"ya chitáyu guétu kñígu."]],
+"g":["Un presente para todo","Я чытаю es «leo» y también «estoy leyendo»: no hay dos formas. Los nombres femeninos en -а la cambian por -у cuando reciben la acción: кніга, «libro», pero чытаю кнігу.",[0,1,2,3]]},
+
+{"n":"Querer y poder",
+"w":[
+["хацець","chacieć","querer","j a ts ie ts","","jatsiéts"],
+["магчы","mahčy","poder","m a j ch i","","majchí"],
+["любіць","lubić","gustar/querer a alguien","l iu b i ts","","liubíts"],
+["думаць","dumać","pensar","d u m a ts","","dúmats"],
+["пісаць","pisać","escribir","p i s a ts","","pisáts"],
+["ісці","isci","ir","i s ts i","","istsí"]],
+"f":[
+["хачу","chaču","quiero","j a ch u","","jachú"],
+["можаш","možaš","puedes","m o zh a sh","","mózhash"],
+["зрабіць","zrabić","hacer (y acabar)/hacer","z r a b i ts","","zrabíts"],
+["трэба","treba","hace falta/tengo que","t r e b a","","tréba"]],
+"p":[
+["Я не хачу гэта есці.","Ja nie chaču heta jesci.","Yo no quiero comer esto.",[],"ya ñe jachú guéta yéstsi."],
+["Ты можаш зрабіць гэта!","Ty možaš zrabić heta!","¡Tú puedes hacer esto!",[],"ti mózhash zrabíts guéta!"],
+["Мне трэба ісці спаць.","Mnie treba isci spać.","Tengo que ir a dormir.",[],"mñe tréba istsí spats."]],
+"g":["Dos verbos para hacer","рабіць es hacer sin decir si se acaba, y зрабіць, hacerlo hasta el final. Casi todos los verbos van en parejas así. En pasado, рабіў es «hacía», y зрабіў, «hizo».",[0,1,2]]},
+
+{"n":"La semana",
+"w":[
+["панядзелак","paniadziełak","lunes","p a ñ a dz · ie l a k","","pañadziélak"],
+["аўторак","aŭtorak","martes","a u t o r a k","","autórak"],
+["серада","sierada","miércoles","s ie r a d a","","sieradá"],
+["чацвер","čacvier","jueves","ch a ts v ie r","","chatsviér"],
+["пятніца","piatnica","viernes","p ia t ñ i ts a","","piátñitsa"],
+["субота","subota","sábado","s u b o t a","","subóta"]],
+"f":[
+["нядзеля","niadziela","domingo","ñ a dz · ie l ia","","ñadziélia"],
+["паслязаўтра","paslazaŭtra","pasado mañana","p a s l ia z a u t r a","","pasliazáutra"]],
+"p":[
+["Сёння нядзеля.","Sionnia niadziela.","Hoy es domingo.",[],"siónña ñadziélia."],
+["Заўтра панядзелак.","Zaŭtra paniadziełak.","Mañana es lunes.",[],"záutra pañadziélak."],
+["Паслязаўтра аўторак.","Paslazaŭtra aŭtorak.","Pasado mañana es martes.",[],"pasliazáutra autórak."]],
+"g":["El día de no hacer","нядзеля es «sin hacer nada», y панядзелак, el día «después de no hacer nada». Los otros van contados: аўторак, el segundo; серада, el del medio; чацвер, el cuarto, y пятніца, el quinto.",[0,1,2]]},
+
+{"n":"El año",
+"w":[
+["вясна","viasna","primavera","v ia s n a","","viasná"],
+["лета","leta","verano","l ie t a","","liéta"],
+["восень","vosień","otoño","v o s ie ñ","","vósieñ"],
+["зіма","zima","invierno","z i m a","","zimá"],
+["год","hod","año","g o t","","got"],
+["тыдзень","tydzień","semana","t i dz · ie ñ","","tídzieñ"]],
+"f":[
+["хутка","chutka","pronto/rápido","j u t k a","","jútka"],
+["наступіла","nastupiła","ha llegado","n a s t u p i l a","","nastupíla"],
+["шмат","šmat","mucho","sh m a t","","shmat"],
+["снегу","sniehu","nieve (tras шмат)/nieve","s ñ e g u","","sñégu"],
+["зімой","zimoj","en invierno","z i m o y","","zimóy"]],
+"p":[
+["Хутка зіма.","Chutka zima.","Pronto será invierno.",[],"jútka zimá."],
+["Наступіла вясна.","Nastupiła viasna.","Ha llegado la primavera.",[],"nastupíla viasná."],
+["У нас шмат снегу зімой.","U nas šmat sniehu zimoj.","Nosotros tenemos mucha nieve en invierno.",[],"u nas shmat sñégu zimóy."]],
+"g":["Meses con sentido","Los meses no llevan nombres romanos: enero es студзень, «el helador»; febrero, люты, «el feroz»; julio, ліпень, el de los tilos; agosto, жнівень, el de la siega, y noviembre, лістапад, «caída de la hoja».",[0,1,2]]},
+
+{"n":"Mayores y pequeños",
+"w":[
+["бабуля","babula","abuela","b a b u l ia","","babúlia"],
+["дзед","dzied","abuelo","dz · ie t","","dziet"],
+["сям’я","siamja","familia","s ia m ya","","siamyá"],
+["дзяўчынка","dziaŭčynka","niña","dz · ia u ch i n k a","","dziauchínka"],
+["хлопчык","chłopčyk","niño (chico)/niño","j l o p ch i k","","jlópchik"],
+["жонка","žonka","esposa","zh o n k a","","zhónka"]],
+"f":[
+["будуць","buduć","habrá/serán","b u d u ts","","búduts"],
+["госці","hosci","invitados","g o s ts i","","góstsi"],
+["усе","usie","todos","u s ie","","usié"],
+["дарослыя","darosłyja","adultos","d a r o s l i ya","","darósliya"],
+["калісьці","kaliści","alguna vez","k a l i s ts i","","kalístsi"],
+["былі","byli","fueron","b i l i","","bilí"],
+["дзецьмі","dziećmi","niños (tras «ser»)/niños","dz · ie ts m i","","dziétsmi"]],
+"p":[
+["Усе дома.","Usie doma.","Todos están en casa.",[],"usié dóma."],
+["Заўтра ў нас будуць госці.","Zaŭtra ŭ nas buduć hosci.","Mañana habrá invitados en nuestra casa.",[],"záutra u nas búduts góstsi."],
+["Усе дарослыя калісьці былі дзецьмі.","Usie darosłyja kaliści byli dziećmi.","Todos los adultos fueron alguna vez niños.",[],"usié darósliya kalístsi bilí dziétsmi."]],
+"g":["Un apóstrofo que suena","En сям’я el apóstrofo separa: se dice «siam-yá», no «siamiá». El bielorruso no tiene la letra ъ del ruso y usa el apóstrofo en su lugar. La última frase es de «El principito».",[0,1,2]]},
+
+{"n":"La ciudad",
+"w":[
+["горад","horad","ciudad","g o r a t","","górat"],
+["вуліца","vulica","calle","v u l i ts a","","vúlitsa"],
+["крама","krama","tienda","k r a m a","","kráma"],
+["школа","škoła","escuela","sh k o l a","","shkóla"],
+["вёска","vioska","pueblo","v io s k a","","vióska"],
+["мост","most","puente","m o s t","","most"]],
+"f":[
+["школу","škołu","escuela (acusativo)/escuela","sh k o l u","","shkólu"],
+["мая","maja","mi (femenino)/mía","m a ya","","mayá"],
+["маленькі","maleńki","pequeñito","m a l ie ñ k i","","maliéñki"]],
+"p":[
+["Мне трэба ісці ў школу.","Mnie treba isci ŭ škołu.","Tengo que ir a la escuela.",[],"mñe tréba istsí u shkólu."],
+["Гэта школа не мая.","Heta škoła nie maja.","Esta escuela no es mía.",[],"guéta shkóla ñe mayá."],
+["Горад маленькі.","Horad maleńki.","La ciudad es pequeñita.",[],"górat maliéñki."]],
+"g":["Minsk","Casi toda la ciudad se destruyó en la guerra y se levantó de nuevo, con avenidas enormes. Hoy allí se oye sobre todo ruso. En las aldeas suena la трасянка, «mezcla de heno y paja»: así llaman a hablar las dos lenguas revueltas.",[0,1,2]]},
+
+{"n":"De viaje",
+"w":[
+["дарога","daroha","camino","d a r o g a","","daróga"],
+["цягнік","ciahnik","tren","ts ia g ñ i k","","tsiagñík"],
+["машына","mašyna","coche","m a sh i n a","","mashína"],
+["вакзал","vakzał","estación","v a g z a l","","vagzál"],
+["прыпынак","prypynak","parada","p r i p i n a k","","pripínak"],
+["ровар","rovar","bicicleta","r o v a r","","róvar"]],
+"f":[
+["спазняецца","spazniajecca","llega tarde","s p a z ñ a ye t ts a","","spazñáyettsa"]],
+"p":[
+["Дзе вакзал?","Dzie vakzał?","¿Dónde está la estación?",[],"dzie vagzál?"],
+["Цягнік спазняецца.","Ciahnik spazniajecca.","El tren llega tarde.",[],"tsiagñík spazñáyettsa."],
+["Ці гэта твой ровар?","Ci heta tvoj rovar?","¿Esta es tu bicicleta?",[],"tsi guéta tvoy róvar?"]],
+"g":["Una bicicleta inglesa","ровар viene de Rover, la marca inglesa, y lo dicen también los polacos y los ucranianos. En ruso es велосипед. Las palabras así, llegadas por el oeste, distinguen mucho al bielorruso.",[0,1,2]]},
+
+{"n":"Aquí cerca",
+"w":[
+["тут","tut","aquí","t u t","","tut"],
+["сюды","siudy","hacia aquí","s iu d i","","siudí"],
+["далёка","daloka","lejos","d a l io k a","","dalióka"],
+["блізка","blizka","cerca","b l i s k a","","blíska"],
+["наверсе","naviersie","arriba","n a v ie r s ie","","naviérsie"],
+["павольна","pavolna","despacio","p a v o l n a","","pavólna"]],
+"f":[
+["ідзі","idzi","ve/ven","i dz · i","","idzí"],
+["чакай","čakaj","espera","ch a k a y","","chakáy"]],
+"p":[
+["Ідзі сюды!","Idzi siudy!","¡Ven hacia aquí!",[],"idzí siudí!"],
+["Ідзі павольна.","Idzi pavolna.","Ve despacio.",[],"idzí pavólna."],
+["Чакай тут.","Čakaj tut.","Espera aquí.",[],"chakáy tut."]],
+"g":["Ve y ven","ідзі vale para «ve» y para «ven»: depende de si detrás dices туды, «hacia allí», o сюды, «hacia aquí». Es ir a pie. Para ir en coche, en tren o a caballo hace falta otro verbo, ехаць.",[0,1,2]]},
+
+{"n":"El mercado",
+"w":[
+["грошы","hrošy","dinero","g r o sh i","","gróshi"],
+["купляць","kuplać","comprar","k u p l ia ts","","kupliáts"],
+["прадаваць","pradavać","vender","p r a d a v a ts","","pradaváts"],
+["дарагі","darahi","caro/querido","d a r a g i","","daraguí"],
+["танны","tanny","barato","t a n n i","","tánni"],
+["плаціць","płacić","pagar","p l a ts i ts","","platsíts"]],
+"f":[
+["няма","niama","no hay","ñ a m a","","ñamá"],
+["грошай","hrošaj","dinero (tras няма)/dinero","g r o sh a y","","gróshay"],
+["патрэбныя","patrebnyja","necesario","p a t r e b n i ya","","patrébniya"],
+["забудзь","zabudź","olvides","z a b u ts ·","","zabúts"],
+["свае","svaje","tu (propio)/tu","s v a ye","","svayé"]],
+"p":[
+["У мяне няма грошай.","U mianie niama hrošaj.","Yo no tengo dinero.",[],"u miañé ñamá gróshay."],
+["Ці табе патрэбныя грошы?","Ci tabie patrebnyja hrošy?","¿Te es necesario el dinero?",[],"tsi tabié patrébniya gróshi?"],
+["Не забудзь свае грошы.","Nie zabudź svaje hrošy.","No olvides tu dinero.",[],"ñe zabúts svayé gróshi."]],
+"g":["Billetes con liebres","Los primeros rublos bielorrusos, de 1992, llevaban animales: una ardilla, un lobo, un bisonte. En el de un rublo corría una liebre, y a todo el dinero lo llamaron зайчыкі, «liebrecitas».",[0,1,2]]},
+
+{"n":"La ropa",
+"w":[
+["кашуля","kašula","camisa","k a sh u l ia","","kashúlia"],
+["шапка","šapka","gorro","sh a p k a","","shápka"],
+["пояс","pojas","cinturón","p o ya s","","póyas"],
+["абутак","abutak","zapatos/calzado","a b u t a k","","abútak"],
+["адзенне","adziennie","ropa","a dz · ie n ñ e","","adziénñe"],
+["сукенка","sukienka","vestido","s u k ie n k a","","sukiénka"]],
+"f":[
+["здымай","zdymaj","quítate","z d i m a y","","zdimáy"],
+["зялёная","zialonaja","verde (femenino)/verde","z ia l io n a ya","","zialiónaya"],
+["ёй","joj","le/a ella","yo y","","yoy"],
+["пасуе","pasuje","sienta bien","p a s u ye","","pasúye"]],
+"p":[
+["Здымай абутак.","Zdymaj abutak.","Quítate los zapatos.",[],"zdimáy abútak."],
+["Сукенка зялёная.","Sukienka zialonaja.","El vestido es verde.",[],"sukiénka zialiónaya."],
+["Гэта сукенка ёй вельмі пасуе.","Heta sukienka joj vielmi pasuje.","Este vestido le sienta muy bien.",[],"guéta sukiénka yoy viélmi pasúye."]],
+"g":["Cinturones de Slutsk","En el siglo XVIII los nobles se ceñían con fajas de seda y oro de dos metros, tejidas en Slutsk. Cada una tenía cuatro caras, para la boda, la fiesta, el diario y el luto. El poema de las tejedoras está en los textos.",[0,1,2]]},
+
+{"n":"En la mesa",
+"w":[
+["кава","kava","café","k a v a","","káva"],
+["піва","piva","cerveza","p i v a","","píva"],
+["мёд","miod","miel","m io t","","miot"],
+["грыб","hryb","seta","g r i p","","grip"],
+["капуста","kapusta","col","k a p u s t a","","kapústa"],
+["смятана","smiatana","nata agria","s m ia t a n a","","smiatána"]],
+"f":[
+["хочаце","chočacie","queréis","j o ch a ts ie","","jóchatsie"],
+["чаю","čaju","té (un poco)/té","ch a yu","","cháyu"],
+["кавы","kavy","café (un poco)/café","k a v i","","kávi"],
+["за","za","por","z a","","za"],
+["здароўе","zdaroŭje","salud","z d a r o u ye","","zdaróuye"],
+["паспрабуй","pasprabuj","prueba","p a s p r a b u y","","pasprabúy"]],
+"p":[
+["Вы хочаце чаю ці кавы?","Vy chočacie čaju ci kavy?","¿Vosotros queréis té o café?",[],"vi jóchatsie cháyu tsi kávi?"],
+["Паспрабуй гэта.","Pasprabuj heta.","Prueba esto.",[],"pasprabúy guéta."],
+["За здароўе!","Za zdaroŭje!","¡Por la salud!",[],"za zdaróuye!"]],
+"g":["Setas y miel","En otoño medio país se va al bosque con un cesto. Las setas se secan o se ponen en salmuera para el invierno. La miel de abejas del bosque, criadas en troncos huecos, se saca todavía trepando con cuerdas.",[0,1,2]]},
+
+{"n":"Cómo te sientes",
+"w":[
+["шчаслівы","ščaslivy","feliz","sh ch a s l i v i","","shchaslívi"],
+["сумны","sumny","triste","s u m n i","","súmni"],
+["галодны","hałodny","hambriento","g a l o d n i","","galódni"],
+["хворы","chvory","enfermo","j v o r i","","jvóri"],
+["стомлены","stomleny","cansado","s t o m l ie n i","","stómlieni"],
+["вясёлы","viasioły","alegre","v ia s io l i","","viasióli"]],
+"f":[
+["чаго","čaho","por qué (de qué)/por qué","ch a g o","","chagó"],
+["стомленыя","stomlenyja","cansados","s t o m l ie n i ya","","stómlieniya"]],
+"p":[
+["Я галодны.","Ja hałodny.","Yo estoy hambriento.",[],"ya galódni."],
+["Мы стомленыя.","My stomlenyja.","Nosotros estamos cansados.",[],"mi stómlieniya."],
+["Ты чаго такі сумны?","Ty čaho taki sumny?","¿Por qué estás tú tan triste?",[],"ti chagó takí súmni?"]],
+"g":["Ser y estar, lo mismo","Я хворы es «estoy enfermo», y Я лекар, «soy médico»: sin verbo no hay que elegir. Si habla una mujer, dice Я галодная y Я хворая, con el adjetivo en femenino.",[0,1,2]]},
+
+{"n":"Las cosas de la vida",
+"w":[
+["справа","sprava","asunto","s p r a v a","","správa"],
+["праўда","praŭda","verdad","p r a u d a","","práuda"],
+["праблема","prablema","problema","p r a b l ie m a","","prabliéma"],
+["падарунак","padarunak","regalo","p a d a r u n a k","","padarúnak"],
+["дапамога","dapamoha","ayuda","d a p a m o g a","","dapamóga"],
+["адказ","adkaz","respuesta","a t k a s","","atkás"]],
+"f":[
+["справы","spravy","asuntos","s p r a v i","","správi"],
+["праблем","prablem","problemas","p r a b l ie m","","prabliém"],
+["для","dla","para","d l ia","","dlia"],
+["дапамажы","dapamažy","ayuda (tú)/ayuda","d a p a m a zh i","","dapamazhí"],
+["ведаеш","viedaješ","sabes","v ie d a ye sh","","viédayesh"]],
+"p":[
+["Як справы?","Jak spravy?","¿Cómo van los asuntos?",[],"yak správi?"],
+["Няма праблем.","Niama prablem.","No hay problemas.",[],"ñamá prabliém."],
+["Гэта падарунак для цябе.","Heta padarunak dla ciabie.","Esto es un regalo para ti.",[],"guéta padarúnak dlia tsiabié."],
+["Дапамажы мне, калі ласка.","Dapamažy mnie, kali łaska.","Ayúdame, por favor.",[],"dapamazhí mñe, kalí láska."]],
+"g":["¿Qué tal?","Як справы? es el «¿qué tal?» de cada día, «¿cómo los asuntos?». Se contesta Добра, «bien», o Нармальна, y si no va bien, Памаленьку, «poquito a poco», que es muy bielorruso.",[0,1,2,3]]},
+
+{"n":"Libros y cartas",
+"w":[
+["размаўляць","razmaŭlać","conversar/hablar con alguien","r a z m a u l ia ts","","razmauliáts"],
+["слоўнік","słoŭnik","diccionario","s l o u ñ i k","","slóuñik"],
+["кніга","kniha","libro","k ñ i g a","","kñíga"],
+["ліст","list","carta/hoja","l i s t","","list"],
+["сказ","skaz","frase","s k a s","","skas"],
+["пытанне","pytannie","pregunta","p i t a n ñ e","","pitánñe"]],
+"f":[
+["размаўляеце","razmaŭlajecie","habláis/habla","r a z m a u l ia ye ts ie","","razmauliáyetsie"],
+["па-іспанску","pa-ispansku","en español","","","pa-ispánsku"],
+["ляжыць","lažyć","está (tumbado)/está","l ia zh i ts","","liazhíts"],
+["стале","stale","mesa (tras на)/mesa","s t a l ie","","stalié"],
+["учора","učora","ayer","u ch o r a","","uchóra"],
+["атрымаў","atrymaŭ","recibí","a t r i m a u","","atrimáu"]],
+"p":[
+["Ці размаўляеце вы па-іспанску?","Ci razmaŭlajecie vy pa-ispansku?","¿Habla usted en español?",[],"tsi razmauliáyetsie vi pa-ispánsku?"],
+["Кніга ляжыць на стале.","Kniha lažyć na stale.","El libro está en la mesa.",[],"kñíga liazhíts na stalié."],
+["Учора я атрымаў твой ліст.","Učora ja atrymaŭ tvoj list.","Ayer yo recibí tu carta.",[],"uchóra ya atrimáu tvoy list."]],
+"g":["Skaryna, el impresor","En 1517 Frantsysk Skaryna, un médico de Pólatsk, imprimió en Praga los Salmos en eslavo con rasgos de su tierra. Fue de los primeros libros impresos de los eslavos del este, medio siglo antes que los de Moscú.",[0,1,2]]},
+
+{"n":"Los árboles",
+"w":[
+["лес","les","bosque","l ie s","","lies"],
+["дрэва","dreva","árbol","d r e v a","","dréva"],
+["кветка","kvietka","flor","k v ie t k a","","kviétka"],
+["трава","trava","hierba","t r a v a","","travá"],
+["бяроза","biaroza","abedul","b ia r o z a","","biaróza"],
+["дуб","dub","roble","d u p","","dup"]],
+"f":[
+["зялёнае","zialonaje","verde (neutro)/verde","z ia l io n a ye","","zialiónaye"],
+["збірала","zbirała","recogía","z b i r a l a","","zbirála"],
+["кветкі","kvietki","flores","k v ie t k i","","kviétki"],
+["садзе","sadzie","jardín","s a dz · ie","","sádzie"],
+["баялася","bajałasia","tenía miedo de","b a ya l a s ia","","bayálasia"],
+["праз","praz","por (a través de)/por","p r a s","","pras"]],
+"p":[
+["Дрэва зялёнае.","Dreva zialonaje.","El árbol es verde.",[],"dréva zialiónaye."],
+["Яна збірала кветкі ў садзе.","Jana zbirała kvietki ŭ sadzie.","Ella recogía flores en el jardín.",[],"yaná zbirála kviétki u sádzie."],
+["Яна баялася ісці праз лес.","Jana bajałasia isci praz les.","Ella tenía miedo de ir por el bosque.",[],"yaná bayálasia istsí pras lies."]],
+"g":["Savia de abedul","El bosque cubre dos quintas partes del país. En marzo se hace un agujero en el tronco de los abedules y se recoge la savia, un agua un poco dulce que se bebe fresca o fermentada: es el бярозавік.",[0,1,2]]},
+
+{"n":"Ríos y pantanos",
+"w":[
+["рака","raka","río","r a k a","","raká"],
+["возера","voziera","lago","v o z ie r a","","vóziera"],
+["балота","bałota","pantano","b a l o t a","","balóta"],
+["мора","mora","mar","m o r a","","móra"],
+["гара","hara","montaña","g a r a","","gará"],
+["бераг","bierah","orilla","b ie r a j","","biéraj"]],
+"f":[
+["быў","byŭ","estuve/era","b i u","","biu"],
+["гарах","harach","montañas","g a r a j","","garáj"],
+["патрэбна","patrebna","necesito/es necesaria","p a t r e b n a","","patrébna"],
+["шклянка","šklanka","vaso","sh k l ia n k a","","shkliánka"],
+["вады","vady","agua (de)/agua","v a d i","","vadí"]],
+"p":[
+["Я быў у гарах.","Ja byŭ u harach.","Yo estuve en las montañas.",[],"ya biu u garáj."],
+["Мне патрэбна шклянка вады.","Mnie patrebna šklanka vady.","Necesito un vaso de agua.",[],"mñe patrébna shkliánka vadí."]],
+"g":["El país sin mar ni montañas","El punto más alto mide 345 metros. A cambio hay unos once mil lagos, y al sur, en Palesia, los mayores pantanos de Europa. Las aldeas de allí se quedaban cada primavera convertidas en islas.",[0,1]]},
+
+{"n":"El fuego",
+"w":[
+["агонь","ahoń","fuego","a g o ñ","","agóñ"],
+["печ","pieč","estufa/horno","p ie ch","","piech"],
+["дым","dym","humo","d i m","","dim"],
+["цяпло","ciapło","calor","ts ia p l o","","tsiapló"],
+["лыжка","łyžka","cuchara","l i sh k a","","líshka"],
+["нож","nož","cuchillo","n o sh","","nosh"]],
+"f":[
+["гатовая","hatovaja","lista/hecha","g a t o v a ya","","gatóvaya"],
+["рыхтуеш","rychtuješ","preparas","r i j t u ye sh","","rijtúyesh"],
+["горача","horača","caliente","g o r a ch a","","góracha"]],
+"p":[
+["Рыба гатовая.","Ryba hatovaja.","El pescado está listo.",[],"ríba gatóvaya."],
+["Што рыхтуеш?","Što rychtuješ?","¿Qué preparas?",[],"shto rijtúyesh?"],
+["Занадта горача.","Zanadta horača.","Demasiado caliente.",[],"zanátta góracha."]],
+"g":["La reina de la casa","La печ ocupaba un cuarto de la casa: cocinaba, calentaba, secaba setas y servía de cama a los abuelos y a los niños. No se podía decir palabrotas delante de ella, y al mudarse se llevaban sus brasas a la casa nueva.",[0,1,2]]},
+
+{"n":"Cuentos de miedo",
+"w":[
+["казка","kazka","cuento","k a s k a","","káska"],
+["ведзьма","viedźma","bruja","v ie dz · m a","","viédzma"],
+["чорт","čort","diablo","ch o r t","","chort"],
+["русалка","rusałka","ondina","r u s a l k a","","rusálka"],
+["дамавік","damavik","duende de la casa","d a m a v i k","","damavík"],
+["замак","zamak","castillo","z a m a k","","zámak"]],
+"f":[
+["гэтай","hetaj","este (tras у)/este","g e t a y","","guétay"],
+["кватэры","kvatery","piso","k v a t e r i","","kvatéri"],
+["жыве","žyvie","vive","zh i v ie","","zhivié"],
+["дэман","deman","demonio","d e m a n","","déman"],
+["верыце","vierycie","creéis","v ie r i ts ie","","viéritsie"],
+["прывіды","pryvidy","fantasmas","p r i v i d i","","prívidi"],
+["бойся","bojsia","tengas miedo","b o y s ia","","bóysia"]],
+"p":[
+["У гэтай кватэры жыве дэман.","U hetaj kvatery žyvie deman.","En este piso vive un demonio.",[],"u guétay kvatéri zhivié déman."],
+["Ці верыце Вы ў прывіды?","Ci vierycie Vy ŭ pryvidy?","¿Vosotros creéis en los fantasmas?",[],"tsi viéritsie vi u prívidi?"],
+["Не бойся.","Nie bojsia.","No tengas miedo.",[],"ñe bóysia."]],
+"g":["El duende y la dama negra","Al дамавік, el duende que cuida la casa, se le deja un poco de leche y pan. En el castillo de Niásvizh dicen que vaga la Dama Negra, Barbara Radziwiłł: su viudo quiso ver su fantasma en un espejo y no pudo resistirse a tocarlo.",[0,1,2]]},
+
+{"n":"Príncipes y caballeros",
+"w":[
+["князь","kniaź","príncipe","k ñ a s","","kñas"],
+["рыцар","rycar","caballero","r i ts a r","","rítsar"],
+["кароль","karol","rey","k a r o l","","karól"],
+["каралева","karaleva","reina","k a r a l ie v a","","karaliéva"],
+["меч","mieč","espada","m ie ch","","miech"],
+["сцяг","sciah","bandera","s ts ia j","","stsiaj"]],
+"f":[
+["гэтым","hetym","a estos","g e t i m","","guétim"],
+["будынкам","budynkam","edificios","b u d i n k a m","","budínkam"],
+["па","pa","por cada uno/por","p a","","pa"],
+["пяцьсот","piaćsot","quinientos","p ia ts s o t","","piatssót"],
+["гадоў","hadoŭ","años","g a d o u","","gadóu"],
+["перамог","pieramoh","has ganado","p ie r a m o j","","pieramój"]],
+"p":[
+["Гэтым будынкам па пяцьсот гадоў.","Hetym budynkam pa piaćsot hadoŭ.","Estos edificios tienen quinientos años.",[],"guétim budínkam pa piatssót gadóu."],
+["Ты перамог.","Ty pieramoh.","Tú has ganado.",[],"ti pieramój."]],
+"g":["El Gran Ducado","Durante cuatro siglos estas tierras y Lituania fueron un solo Estado, el Gran Ducado de Lituania, que llegaba al mar Negro. Sus leyes, el Estatuto de 1588, se escribieron en la lengua de la que vienen el bielorruso y el ucraniano.",[0,1]]},
+
+{"n":"Guerra y paz",
+"w":[
+["вайна","vajna","guerra","v a y n a","","vayná"],
+["мір","mir","paz","m i r","","mir"],
+["народ","narod","pueblo (gente)/pueblo","n a r o t","","narót"],
+["воля","vola","libertad","v o l ia","","vólia"],
+["смерць","smierć","muerte","s m ie r ts","","smierts"],
+["жыццё","žyccio","vida","zh i t ts io","","zhittsió"]],
+"f":[
+["доўжылася","doŭžyłasia","duró","d o u zh i l a s ia","","dóuzhilasia"],
+["амаль","amal","casi","a m a l","","amál"],
+["змагаліся","zmahalisia","luchamos","z m a g a l i s ia","","zmagálisia"],
+["нашу","našu","nuestra","n a sh u","","náshu"],
+["мову","movu","lengua (acusativo)/lengua","m o v u","","móvu"],
+["выдатнае","vydatnaje","estupenda","v i d a t n a ye","","vidátnaye"]],
+"p":[
+["Вайна доўжылася амаль дзесяць гадоў.","Vajna doŭžyłasia amal dziesiać hadoŭ.","La guerra duró casi diez años.",[],"vayná dóuzhilasia amál dziésiats gadóu."],
+["Мы змагаліся за нашу мову.","My zmahalisia za našu movu.","Nosotros luchamos por nuestra lengua.",[],"mi zmagálisia za náshu móvu."],
+["Жыццё выдатнае.","Žyccio vydatnaje.","La vida es estupenda.",[],"zhittsió vidátnaye."]],
+"g":["Una de cada cuatro","En la Segunda Guerra Mundial murió al menos una de cada cuatro personas del país, y casi todos sus judíos. En Jatyn, una aldea quemada con sus vecinos, hay tres abedules y una llama donde debería estar el cuarto.",[0,1,2]]},
+
+{"n":"El amor",
+"w":[
+["каханне","kachannie","amor","k a j a n ñ e","","kajánñe"],
+["шчасце","ščascie","felicidad","sh ch a s ts ie","","shchástsie"],
+["душа","duša","alma","d u sh a","","dushá"],
+["радасць","radasć","alegría","r a d a s ts","","rádasts"],
+["смутак","smutak","tristeza","s m u t a k","","smútak"],
+["надзея","nadzieja","esperanza","n a dz · ie ya","","nadziéya"]],
+"f":[
+["кахаеш","kachaješ","amas","k a j a ye sh","","kajáyesh"],
+["такое","takoje","es/tal cosa","t a k o ye","","takóye"],
+["сумую","sumuju","echo de menos","s u m u yu","","sumúyu"],
+["па","pa","por cada uno/por","p a","","pa"]],
+"p":[
+["Ці ты мяне кахаеш?","Ci ty mianie kachaješ?","¿Tú me amas?",[],"tsi ti miañé kajáyesh?"],
+["Ведаеш, што такое шчасце?","Viedaješ, što takoje ščascie?","¿Sabes qué es la felicidad?",[],"viédayesh, shto takóye shchástsie?"],
+["Я сумую па табе.","Ja sumuju pa tabie.","Yo te echo de menos.",[],"ya sumúyu pa tabié."]],
+"g":["Dos amores","каханне es el amor de pareja, y любоў, todos los demás: a la madre, a la patria, a la sopa. Por eso Я цябе кахаю solo se le dice a una persona, y Я люблю vale para el té.",[0,1,2]]},
+
+{"n":"Música y fiesta",
+"w":[
+["песня","piesnia","canción","p ie s ñ a","","piésña"],
+["музыка","muzyka","música","m u z i k a","","múzika"],
+["танец","taniec","baile","t a ñ e ts","","táñets"],
+["свята","sviata","fiesta","s v ia t a","","sviáta"],
+["дуда","duda","gaita","d u d a","","dudá"],
+["госць","hosć","invitado","g o s ts","","gosts"]],
+"f":[
+["словы","słovy","palabras","s l o v i","","slóvi"],
+["песні","piesni","canción (de)/canción","p ie s ñ i","","piésñi"],
+["пачынай","pačynaj","empieza","p a ch i n a y","","pachináy"],
+["спяваць","spiavać","cantar","s p ia v a ts","","spiaváts"]],
+"p":[
+["Ці падабаецца табе музыка?","Ci padabajecca tabie muzyka?","¿Te gusta la música?",[],"tsi padabáyettsa tabié múzika?"],
+["Ты ведаеш словы гэтай песні?","Ty viedaješ słovy hetaj piesni?","¿Tú sabes las palabras de esta canción?",[],"ti viédayesh slóvi guétay piésñi?"],
+["Пачынай спяваць.","Pačynaj spiavać.","Empieza a cantar.",[],"pachináy spiaváts."]],
+"g":["La gaita bielorrusa","La дуда se hacía con la piel entera de una cabra. Estuvo prohibida varias veces por diabólica, y casi se perdió. Hoy hay otra vez gaiteros. La цымбалы, un salterio que se toca con palillos, es el otro sonido del país.",[0,1,2]]},
+
+{"n":"Noche de San Juan",
+"w":[
+["Каляды","Kalady","Navidad","k a l ia d i","","kaliádi"],
+["Купалле","Kupalle","noche de San Juan","k u p a l · ie","","kupálie"],
+["вянок","vianok","corona de flores","v ia n o k","","vianók"],
+["папараць","paparać","helecho","p a p a r a ts","","páparats"],
+["цуд","cud","milagro","ts u t","","tsut"],
+["загадка","zahadka","adivinanza","z a g a t k a","","zagátka"]],
+"f":[
+["неўзабаве","nieŭzabavie","dentro de poco","ñ e u z a b a v ie","","ñeuzabávie"]],
+"p":[
+["Гэта Каляды!","Heta Kalady!","¡Esto es la Navidad!",[],"guéta kaliádi!"],
+["Заўтра Каляды.","Zaŭtra Kalady.","Mañana es Navidad.",[],"záutra kaliádi."],
+["Неўзабаве Каляды.","Nieŭzabavie Kalady.","Dentro de poco es Navidad.",[],"ñeuzabávie kaliádi."]],
+"g":["La flor del helecho","En Купалле se saltan hogueras, las chicas echan coronas de flores al río y las parejas buscan en el bosque la flor del helecho, que se abre un instante a medianoche. Quien la encuentra entiende a los animales. Los helechos no dan flores.",[0,1,2]]},
+
+{"n":"Refranes",
+"w":[
+["прыказка","prykazka","refrán","p r i k a s k a","","príkaska"],
+["праца","praca","trabajo","p r a ts a","","prátsa"],
+["розум","rozum","juicio/mente","r o z u m","","rózum"],
+["язык","jazyk","lengua (de la boca)/lengua","ya z i k","","yazík"],
+["птушка","ptuška","pájaro","p t u sh k a","","ptúshka"],
+["поле","pole","campo","p o l ie","","pólie"]],
+"f":[
+["лепш","lepš","mejor","l ie p sh","","liepsh"],
+["позна","pozna","tarde (a deshora)/tarde","p o z n a","","pózna"],
+["чым","čym","que (al comparar)/que","ch i m","","chim"],
+["ніколі","nikoli","nunca","ñ i k o l i","","ñikóli"],
+["людзей","ludziej","gente (tras да)/gente","l iu dz · ie y","","liudziéy"],
+["людзі","ludzi","gente","l iu dz · i","","liúdzi"],
+["дбае","dbaje","se esfuerza","d b a ye","","dbáye"],
+["той","toj","ese","t o y","","toy"],
+["мае","maje","tiene","m a ye","","máye"]],
+"p":[
+["Лепш позна, чым ніколі.","Lepš pozna, čym nikoli.","Mejor tarde que nunca.",[],"liepsh pózna, chim ñikóli."],
+["Хто дбае, той мае.","Chto dbaje, toj maje.","Quien se esfuerza, ese tiene.",[],"jto dbáye, toy máye."],
+["Як ты да людзей, так людзі да цябе.","Jak ty da ludziej, tak ludzi da ciabie.","Como tú a la gente, así la gente a ti.",[],"yak ti da liudziéy, tak liúdzi da tsiabié."]],
+"g":["Los refranes de Tsiotka","Los dos últimos son del primer librito de lectura para niños en bielorruso, de 1906. Lo escribió Tsiotka, «la tía», una poeta y enfermera que abría escuelas cuando enseñar en bielorruso estaba prohibido.",[0,1,2]]},
+
+{"n":"Bielorrusia",
+"w":[
+["Беларусь","Biełaruś","Bielorrusia","b ie l a r u s","","bielarús"],
+["радзіма","radzima","patria","r a dz · i m a","","radzíma"],
+["лён","lon","lino","l io n","","lion"],
+["васілёк","vasilok","aciano","v a s i l io k","","vasiliók"],
+["памяць","pamiać","memoria","p a m ia ts","","pámiats"],
+["гісторыя","historyja","historia","g i s t o r i ya","","guistóriya"]],
+"f":[
+["адной","adnoj","una (de)/una","a d n o y","","adnóy"],
+["мовы","movy","lengua (de)/lengua","m o v i","","móvi"],
+["досыць","dosyć","bastante","d o s i ts","","dósits"],
+["а","a","y (cambio de tema)/y","a","","a"],
+["ідзе","idzie","va","i dz · ie","","idzié"],
+["беларусы","biełarusy","bielorrusos","b ie l a r u s i","","bielarúsi"]],
+"p":[
+["Адной мовы ніколі не досыць.","Adnoj movy nikoli nie dosyć.","Una lengua nunca es bastante.",[],"adnóy móvi ñikóli ñe dósits."],
+["А хто там ідзе? Беларусы.","A chto tam idzie? Biełarusy.","¿Y quién va allí? Los bielorrusos.",[],"a jto tam idzié? bielarúsi."]],
+"g":["¿Y quién va allí?","Es el poema de Yanka Kupala, de 1905, que casi fue el himno del país. El lino y el aciano azul de los campos son sus flores. La lengua es oficial, pero casi todo se hace en ruso, y quien habla bielorruso por la calle llama la atención.",[0,1]]}]}
