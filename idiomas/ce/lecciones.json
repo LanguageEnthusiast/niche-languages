@@ -1,0 +1,590 @@
+{"niveles":[
+["A0","El invitado","Saludar, la familia, la casa, la comida, los números, los animales y la montaña.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]],
+["A1","El lobo","El cielo, el día, la semana, el cuerpo, la salud, los verbos, el amor y la ciudad.",[16,17,18,19,20,21,22,23,24,25,26]],
+["A2","La torre","El mercado, la ropa, la música, la guerra, los refranes y el país.",[27,28,29,30,31,32,33]]],
+"lecciones":[
+{"n":"Libertad para ti",
+"w":[
+["салам","salam","hola","s a l a m","","sálam"],
+["баркалла","barkalla","gracias","b a r k a l l a","","bárkal-la"],
+["хӏаъ","haə","sí","h aʼ","","haʼ"],
+["ца","ca","no (delante del verbo)/no","ts a","","tsa"],
+["дика","dika","bueno/bien","d i k a","","díka"],
+["маршалла","marşalla","saludo","m a r sh a l l a","","márshal-la"]],
+"f":[
+["ду","du","hay/es","d u","","du"],
+["хьоьга","ẋöga","a ti","hh ö g a","","hhö́ga"],
+["доккха","dokqa","grande/mucho","d o k qj · a","","dókqja"],
+["ӏодика","jodika","adiós","ʿ o d i k a","","ʿódika"],
+["йойла","yoyla","que sea","y o y l a","","yóyla"]],
+"p":[
+["Маршалла ду хьоьга!","Marşalla du ẋöga!","¡Hay un saludo para ti!",[],"márshal-la du hhö́ga!"],
+["Доккха баркалла!","Dokqa barkalla!","¡Muchas gracias!",[],"dókqja bárkal-la!"],
+["Ӏодика йойла!","Jodika yoyla!","¡Adiós!",[],"ʿódika yóyla!"]],
+"g":["Un saludo que es una palabra grande","маршалла viene de марша, «libre»: saludar es desearte que vivas en libertad. Para despedirse se dice Марша ӏайла, «quédate libre». Los chechenos llaman a su lengua нохчийн мотт y a sí mismos, нохчий.",[0,1,2]]},
+
+{"n":"Yo y tú",
+"w":[
+["со","so","yo","s o","","so"],
+["хьо","ẋo","tú","hh o","","hho"],
+["иза","iza","él/ella/eso","i z a","","íza"],
+["тхо","txo","nosotros (sin ti)/nosotros","t j o","","tjo"],
+["вай","vay","nosotros (contigo)/nosotros","v a y","","vay"],
+["шу","şu","vosotros","sh uu","","shuu"]],
+"f":[
+["муха","muxa","cómo","m u j a","","múja"],
+["ву","vu","es (un hombre)/es/está/estás/estoy","v u","","vu"],
+["йу","yu","es (una mujer)/es/está/estás/estoy","y uu","","yuu"]],
+"p":[
+["Хьо муха ву?","Ẋo muxa vu?","¿Cómo estás tú? (a un hombre)",[],"hho múja vu?"],
+["Хьо муха йу?","Ẋo muxa yu?","¿Cómo estás tú? (a una mujer)",[],"hho múja yuu?"],
+["Дика ду, баркалла.","Dika du, barkalla.","Está bien, gracias.",[],"díka du, bárkal-la."]],
+"g":["Cuatro maneras de ser","«Ser» cambia de letra según de qué se hable: ву para un hombre, йу para una mujer, y ду o бу para otras cosas. Las cosas se reparten en clases sin mucha lógica: el lobo va con йу, el sol, con бу, y el agua, con ду. Cada nombre lleva aquí la suya.",[0,1,2]]},
+
+{"n":"Preguntas",
+"w":[
+["мила","mila","quién","m i l a","","míla"],
+["хӏун","hun","qué","h u n","","hun"],
+["маса","masa","cuántos","m a s a","","mása"],
+["маца","maca","cuándo","m a ts a","","mátsa"],
+["хӏунда","hunda","por qué","h u n d a","","húnda"],
+["хаттар","xattar","pregunta","j a t t a r","","játtar"]],
+"f":[
+["мичахь","miçaẋ","dónde","m i ch a hh","","míchahh"],
+["ӏаш","jaş","viviendo","ʿ a sh","","ʿash"],
+["соьлжа-гӏалахь","sölƶa-ġalaẋ","en Grozni","s ö l zh a · gh a l a hh","","sö́lzha-ghálahh"]],
+"p":[
+["Иза мила ву?","Iza mila vu?","¿Quién es él?",[],"íza míla vu?"],
+["Иза мила йу?","Iza mila yu?","¿Quién es ella?",[],"íza míla yuu?"],
+["Хьо мичахь ӏаш ву?","Ẋo miçaẋ jaş vu?","¿Dónde estás viviendo tú?",[],"hho míchahh ʿash vu?"],
+["Со Соьлжа-ГӀалахь ӏаш ву.","So Sölƶa-Ġalaẋ jaş vu.","Yo estoy viviendo en Grozni.",[],"so sö́lzha-ghálahh ʿash vu."]],
+"g":["Grozni, «la terrible»","Los rusos llamaron Grozni, «terrible», al fuerte que levantaron en 1818 para someter el país. En checheno la ciudad es Соьлжа-ГӀала, «la ciudad del Sunzha», por su río. иза vale para él, ella y eso: se distinguen por ву o йу.",[0,1,2,3]]},
+
+{"n":"El nombre",
+"w":[
+["цӏе","ċe","nombre/fuego","tsʼ e","Con йу.","tsʼe"],
+["мотт","mott","lengua","m o t t","Con бу.","mott"],
+["нохчийн","noxçiyn","checheno","n o j ch i i n","","nójchiin"],
+["стаг","stag","hombre/persona","s t a g","Con ву.","stag"],
+["нах","nax","gente","n aa j","Con бу.","naaj"],
+["дош","doş","palabra","d o sh","Con ду.","dosh"]],
+"f":[
+["сан","san","mi","s a n","","san"],
+["хьан","ẋan","tu","hh a n","","hhan"],
+["пека","peka","Pekka","p e k a","","péka"],
+["хӏу","hu","qué (corto)/qué","h u","","hu"]],
+"p":[
+["Хьан цӏе хӏу йу?","Ẋan ċe hu yu?","¿Cuál es tu nombre?",[],"hhan tsʼe hu yuu?"],
+["Салам, сан цӏе Пека ву.","Salam, san ċe Peka vu.","Hola, mi nombre es Pekka.",[],"sálam, san tsʼe péka vu."]],
+"g":["Letras con palo","El palito ӏ se llama palochka. Detrás de una consonante la hace estallar, con un golpe de garganta: кӏ, пӏ, тӏ, цӏ, чӏ. Solo, es un sonido del fondo de la garganta, como el ع del árabe. El checheno tiene unas cuarenta consonantes.",[0,1]]},
+
+{"n":"Entender",
+"w":[
+["хаа","xaa","saber","j a a","","jáa"],
+["кхета","qeta","entender","qj · e t a","","qjéta"],
+["ала","ala","decir","a l a","","ála"],
+["деша","deşa","leer/estudiar","d e sh a","","désha"],
+["хаза","xaza","oír/bonito","j a z a","","jáza"],
+["йаздар","yazdar","escritura","y a z d a r","","yázdar"]],
+"f":[
+["суна","suna","a mí","s u n a","","súna"],
+["ас","as","yo (el que hace)/yo","a s","","as"],
+["буьйцу","büycu","hablo","b ü ü ts u","","bǘütsu"],
+["английн","angliyn","inglés","a n g l i i n","","ángliin"],
+["хӏан-хӏа","han-ha","no (respuesta)/no","h a n · h a","","han-ha"]],
+"p":[
+["Со ца кхета.","So ca qeta.","Yo no entiendo.",[],"so tsa qjéta."],
+["Суна нохчийн мотт ца хаа.","Suna noxçiyn mott ca xaa.","Yo no sé la lengua chechena.",[],"súna nójchiin mott tsa jáa."],
+["Хӏан-хӏа, суна английн мотт ца хаа.","Han-ha, suna angliyn mott ca xaa.","No, yo no sé la lengua inglesa.",[],"han-ha, súna ángliin mott tsa jáa."],
+["Ас нохчийн мотт ца буьйцу.","As noxçiyn mott ca büycu.","Yo no hablo la lengua chechena.",[],"as nójchiin mott tsa bǘütsu."]],
+"g":["Tres maneras de decir «yo»","со es «yo» a secas; ас, «yo» cuando hago algo a otra cosa, y суна, «a mí», para lo que se sabe, se ve o se quiere. Se llama ergativo, y lo tienen también el euskera y el georgiano.",[0,1,2,3]]},
+
+{"n":"La familia",
+"w":[
+["да","da","padre","d aa","Con ву.","daa"],
+["нана","nana","madre","n aa n a","Con йу.","náana"],
+["ваша","vaşa","hermano","v a sh a","Con ву.","vásha"],
+["йиша","yişa","hermana","y i sh a","Con йу.","yísha"],
+["кӏант","khant","hijo/chico","kʼ a n t","Con ву.","kʼant"],
+["йоӏ","yoj","hija/chica","y oʿ","Con йу.","yoʿ"]],
+"f":[
+["уьш","üş","ellos","ü sh","","üsh"],
+["бу","bu","son","b u","","bu"],
+["да-нана","da-nana","padres","d a · n a n a","","daa-náana"]],
+"p":[
+["Иза сан ваша ву.","Iza san vaşa vu.","Él es mi hermano.",[],"íza san vásha vu."],
+["Иза сан йиша йу.","Iza san yişa yu.","Ella es mi hermana.",[],"íza san yísha yuu."],
+["Уьш сан да-нана бу.","Üş san da-nana bu.","Ellos son mis padres.",[],"üsh san daa-náana bu."]],
+"g":["Siete abuelos","A un niño le enseñan los nombres de sus siete antepasados por parte de padre, y de cuál aul venían. Un primo se dice «hijo del hermano del padre», y no hay una sola palabra para «tío»: es «hermano del padre» o «hermano de la madre».",[0,1,2]]},
+
+{"n":"La gente",
+"w":[
+["зуда","zuda","mujer","z u d a","Con йу.","zúda"],
+["бер","ber","niño","b ee r","Con ду.","beer"],
+["доттагӏ","dottaġ","amigo","d o t t a gh","Con ву.","dóttagh"],
+["къона","q̇ona","joven","qʼ o n a","","qʼóna"],
+["хьеша","ẋeşa","invitado","hh e sh a","","hhésha"],
+["лор","lor","médico","l o r","Con ву.","lor"]],
+"f":[
+["бераш","beraş","niños","b e r a sh","","bérash"],
+["шуьга","şüga","a vosotros","sh ü g a","","shǘga"],
+["оьшу","öşu","hace falta","ö sh u","","ö́shu"]],
+"p":[
+["Маршалла ду шуьга!","Marşalla du şüga!","¡Hay un saludo para vosotros!",[],"márshal-la du shǘga!"],
+["Бераш муха ду?","Beraş muxa du?","¿Cómo están los niños?",[],"bérash múja du?"],
+["Суна лор оьшу.","Suna lor öşu.","A mí me hace falta un médico.",[],"súna lor ö́shu."]],
+"g":["El invitado es sagrado","A un huésped, aunque sea un enemigo, se le da techo, comida y protección, y el dueño de la casa responde de él con su vida. Hasta el tercer día no se le pregunta a qué ha venido. Es parte del нохчалла, el código de lo que es ser checheno.",[0,1,2]]},
+
+{"n":"La casa",
+"w":[
+["цӏа","ċa","casa","tsʼ a","Con ду.","tsʼa"],
+["неӏ","nej","puerta","n eʿ","Con йу.","neʿ"],
+["кор","kor","ventana","k o r","Con ду.","kor"],
+["тхов","txov","tejado","t j o u","Con бу.","tjou"],
+["пеш","peş","estufa","p e sh","","pesh"],
+["маьнга","mänga","cama","m ä n g a","Con бу.","mä́nga"]],
+"f":[
+["са","sa","mi (corto)/mi","s a","","sa"],
+["цӏен","ċen","de la casa/rojo","tsʼ ee n","","tsʼeen"],
+["цӏи","ċi","rojo (corto)/rojo","tsʼ i","","tsʼi"]],
+"p":[
+["Са цӏен тхов цӏи бу.","Sa ċen txov ċi bu.","El tejado de mi casa es rojo.",[],"sa tsʼeen tjou tsʼi bu."]],
+"g":["La cadena del fuego","цӏе es el fuego y también el nombre: una familia sin fuego no era nadie. Del techo de la sala colgaba una cadena sobre el hogar, y era lo más sagrado de la casa. Quien la tocaba, aunque fuera un asesino, quedaba protegido.",[0]]},
+
+{"n":"El pan",
+"w":[
+["бепиг","bepig","pan","b ee p i g","Con ду.","béepig"],
+["жижиг","ƶiƶig","carne","zh i zh i g","Con ду.","zhízhig"],
+["нехча","nexça","queso","n e j ch a","Con йу.","néjcha"],
+["шура","şura","leche","sh u r a","Con йу.","shúra"],
+["туьха","tüxa","sal","t ü j a","Con ду.","tǘja"],
+["стом","stom","fruta","s t o m","","stom"]],
+"f":[
+["молу","molu","bebo","m o l u","","mólu"],
+["лоьмо","lömo","león (el que hace)/león","l ö m o","","lö́mo"],
+["доу","dou","come","d o u","","dóu"]],
+"p":[
+["Ас шура молу.","As şura molu.","Yo bebo leche.",[],"as shúra mólu."],
+["Лоьмо жижиг доу.","Lömo ƶiƶig dou.","El león come carne.",[],"lö́mo zhízhig dóu."]],
+"g":["жижиг-галнаш","El plato nacional es carne cocida con pasta hecha a mano, los галнаш, y una salsa de ajo tan fuerte que se nota al día siguiente. En las montañas la pasta es de maíz, larga como un dedo, y en el llano, de trigo y plana.",[0,1]]},
+
+{"n":"La bebida",
+"w":[
+["хи","xi","agua/río","j i","Con ду.","ji"],
+["моз","moz","miel","m o z","Con ду.","moz"],
+["даьтта","dätta","mantequilla","d ä t t a","Con ду.","dä́tta"],
+["чорпа","çorpa","sopa","ch o r p a","","chórpa"],
+["шун","şun","mesa puesta","sh u n","Con ду.","shun"],
+["кад","kad","taza","k a d","","kad"]],
+"f":[
+["ахь","aẋ","tú (el que hace)/tú","a hh","","ahh"],
+["чай","çay","té","ch a y","","chay"],
+["молий","moliy","bebes","m o l i i","","mólii"],
+["мерза","merza","dulce","m e r z a","","mérza"]],
+"p":[
+["Ахь чай молий?","Aẋ çay moliy?","¿Bebes tú té?",[],"ahh chay mólii?"],
+["Моз мерза ду.","Moz merza du.","La miel es dulce.",[],"moz mérza du."]],
+"g":["Cuando pasa el mayor","Nadie se sienta a la mesa ni empieza a comer antes que el mayor. Cuando un anciano entra, todos se ponen de pie, y los hijos no se sientan delante de su padre. El té se toma negro o, en las montañas, con leche, sal y mantequilla.",[0,1]]},
+
+{"n":"Del uno al seis",
+"w":[
+["цхьаъ","cẋaə","uno","ts hh aʼ","","tshhaʼ"],
+["шиъ","şiə","dos","sh iʼ","","shiʼ"],
+["кхоъ","qoə","tres","qj · oʼ","","qjoʼ"],
+["диъ","diə","cuatro","d iʼ","","diʼ"],
+["пхиъ","pxiə","cinco","p j iʼ","","pjiʼ"],
+["йалх","yalx","seis","y aa l j","","yaalj"]],
+"f":[
+["цициг","cicig","gato","ts i ts i g","","tsítsig"]],
+"p":[
+["Сан шиъ цициг ду.","San şiə cicig du.","Yo tengo dos gatos.",[],"san shiʼ tsítsig du."]],
+"g":["Un cuatro que cambia","диъ, cuatro, es el único número que cambia de clase como «ser»: диъ, виъ, йиъ, биъ. Después de un número el nombre se queda en singular: шиъ цициг, «dos gato». Y «tener» se dice «lo mío es»: сан ... ду.",[0]]},
+
+{"n":"Del siete al cien",
+"w":[
+["ворхӏ","vorh","siete","v o r h","","vorh"],
+["бархӏ","barh","ocho","b aa r h","","baarh"],
+["исс","iss","nueve","i s s","","iss"],
+["итт","itt","diez","i t t","","itt"],
+["ткъа","tq̇a","veinte","t qʼ a","","tqʼa"],
+["бӏе","bje","cien","bʿ ee","","bʿee"]],
+"f":[
+["шо","şo","año","sh oo","","shoo"]],
+"p":[
+["Маса шо ду хьан?","Masa şo du ẋan?","¿Cuántos años tienes tú?",[],"mása shoo du hhan?"],
+["Цхьаъ, шиъ, кхоъ, диъ, пхиъ, йалх, ворхӏ, бархӏ, исс, итт.","Cẋaə, şiə, qoə, diə, pxiə, yalx, vorh, barh, iss, itt.","Uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez.",[],"tshhaʼ, shiʼ, qjoʼ, diʼ, pjiʼ, yaalj, vorh, baarh, iss, itt."]],
+"g":["De veinte en veinte","Se cuenta por veintenas, como en euskera o en georgiano: cuarenta es шовзткъа, «dos veintes»; sesenta, кхузткъа, y ochenta, доьзткъа. Setenta es «sesenta y diez». Dicen que es de cuando se contaba con los dedos de las manos y de los pies.",[0,1]]},
+
+{"n":"Los animales",
+"w":[
+["говр","govr","caballo","g o u r","Con йу.","gour"],
+["йетт","yett","vaca","y e t t","Con бу.","yett"],
+["уьстагӏ","üstaġ","oveja","ü s t a gh","Con бу.","ǘstagh"],
+["газа","gaza","cabra","g aa z a","Con йу.","gáaza"],
+["котам","kotam","gallina","k oo t a m","Con йу.","kóotam"],
+["жӏаьла","ƶjäla","perro","zhʿ ä l a","Con ду.","zhʿä́la"]],
+"f":[
+["цигахь","cigaẋ","allí","ts i g a hh","","tsígahh"]],
+"p":[
+["Цигахь!","Cigaẋ!","¡Allí!",[],"tsígahh!"]],
+"g":["Ovejas y lobos","Las aldeas de montaña vivían de las ovejas: daban carne, queso, y la lana de las capas de fieltro, los верта, que servían de abrigo, de manta y de tienda.",[0]]},
+
+{"n":"El lobo y el águila",
+"w":[
+["борз","borz","lobo","b o r z","Con йу.","borz"],
+["лом","lom","león","l o m","","lom"],
+["ча","ça","oso","ch a","Con йу.","cha"],
+["аьрзу","ärzu","águila","ä r z uu","Con йу.","ä́rzuu"],
+["цхьогал","cẋogal","zorro","ts hh oo g a l","Con ду.","tshhóogal"],
+["сай","say","ciervo","s a y","Con бу.","say"]],
+"f":[
+["уггаре","uggare","el más","u g g a r e","","úggare"],
+["а","a","y/también","a","","a"],
+["олхазар","olxazar","ave/pájaro","oo l j a z a r","","óoljazar"],
+["санна","sanna","como","s a n n a","","sánna"],
+["майра","mayra","valiente","m a y r a","","máyra"]],
+"p":[
+["Аьрзу уггаре а доккха олхазар ду.","Ärzu uggare a dokqa olxazar du.","El águila es el ave más grande.",[],"ä́rzuu úggare a dókqja óoljazar du."],
+["Борз санна майра.","Borz sanna mayra.","Valiente como un lobo.",[],"borz sánna máyra."]],
+"g":["Por qué el lobo","борз es el animal nacional. Cuentan que, cuando el fin del mundo trajo un viento terrible, todos los animales huyeron, y solo el lobo se quedó quieto y le hizo frente. Es el único, dicen, que se atreve con alguien más fuerte y mira a la muerte sin quejarse.",[0,1]]},
+
+{"n":"Los colores",
+"w":[
+["кӏайн","khayn","blanco","kʼ a y n","","kʼayn"],
+["ӏаьржа","järƶa","negro","ʿ ä r zh a","","ʿä́rzha"],
+["сийна","siyna","azul","s i i n a","","síina"],
+["баьццара","bäccara","verde","b ä ts ts a r a","","bä́tstsara"],
+["можа","moƶa","amarillo","m oo zh a","","móozha"],
+["сирла","sirla","claro/brillante","s i r l a","","sírla"]],
+"f":[
+["ло","lo","nieve","l oo","","loo"],
+["кӏай","khay","blanco (corto)/blanco","kʼ a y","","kʼay"]],
+"p":[
+["Ло кӏай ду.","Lo khay du.","La nieve es blanca.",[],"loo kʼay du."]],
+"g":["Verde, blanco y rojo","En la bandera de Ichkeria, el verde es la vida; el blanco, el camino a un futuro mejor, y el rojo, la sangre que costó. La república se declaró independiente en 1991, y dejó de existir tras dos guerras que mataron a decenas de miles de personas.",[0]]},
+
+{"n":"La montaña",
+"w":[
+["лам","lam","montaña","l aa m","Con бу.","laam"],
+["тӏулг","thulg","piedra","tʼ u l g","Con бу.","tʼulg"],
+["бӏов","bjov","torre","bʿ o u","Con йу.","bʿou"],
+["хьун","ẋun","bosque","hh u n","Con йу.","hhun"],
+["тогӏи","toġi","valle","t oo gh i","Con йу.","tóoghi"],
+["некъ","neq̇","camino","n e qʼ","Con бу.","neqʼ"]],
+"f":[
+["ламанан","lamanan","de montañas","l a m a n a n","","lámanan"],
+["мохк","moxk","país/tierra","m o j k","","mojk"]],
+"p":[
+["Ламанан мохк.","Lamanan moxk.","País de montañas.",[],"lámanan mojk."],
+["Ламанан аьрзу.","Lamanan ärzu.","Águila de montaña.",[],"lámanan ä́rzuu."]],
+"g":["Torres de un año","Las torres de guerra tienen cuatro o cinco pisos y hasta veinticinco metros, y acaban en una pirámide de piedra. Había que levantarlas en un año: si no, traía desgracia a la familia. A la última piedra solo subía el maestro, y se le pagaba con un buey.",[0,1]]},
+
+{"n":"El cielo",
+"w":[
+["стигал","stigal","cielo","s t i g a l","Con йу.","stígal"],
+["малх","malx","sol","m aa l j","Con бу.","maalj"],
+["бутт","butt","luna/mes","b u t t","Con бу.","butt"],
+["седа","seda","estrella","s ee d a","Con бу.","séeda"],
+["догӏа","doġa","lluvia","d oo gh a","Con ду.","dóogha"],
+["латта","latta","tierra","l aa t t a","Con ду.","láatta"]],
+"f":[
+["йуьхьанца","yüẋanca","al principio","y ü hh a n ts a","","yǘhhantsa"],
+["дала","dala","Dios (el que hace)/Dios","d a l a","","dála"],
+["кхоьллира","qöllira","creó","qj · ö l l i r a","","qjö́l-lira"],
+["стигалшший","stigalşşiy","los cielos y","s t i g a l sh sh i i","","stígalshshii"],
+["латтий","lattiy","y la tierra","l a t t i i","","láttii"]],
+"p":[
+["Йуьхьанца Дала кхоьллира стигалшший, латтий.","Yüẋanca Dala qöllira stigalşşiy, lattiy.","Al principio Dios creó los cielos y la tierra.",[],"yǘhhantsa dála qjö́l-lira stígalshshii, láttii."]],
+"g":["«Y» se dice dos veces","Para unir dos cosas, el checheno alarga las dos: стигалшший, латтий es «los cielos y también la tierra también». Con las palabras cortas se pone а detrás de cada una. La frase es el comienzo del Génesis, y sigue en los textos.",[0]]},
+
+{"n":"Agua y fuego",
+"w":[
+["хӏорд","hord","mar","h o r d","Con бу.","hord"],
+["мох","mox","viento","m o j","Con бу.","moj"],
+["кӏур","khur","humo","kʼ u r","Con бу.","kʼur"],
+["ша","şa","hielo","sh a","Con бу.","sha"],
+["алу","alu","llama","aa l uu","Con йу.","áaluu"],
+["серло","serlo","luz","s e r l o","","sérlo"]],
+"f":[
+["элира","elira","dijo","e l i r a","","élira"],
+["хуьлийла","xüliyla","que haya","j ü l i i l a","","jǘliila"],
+["тӏаккха","thakqa","entonces","tʼ a k qj · a","","tʼákqja"],
+["хилира","xilira","hubo","j i l i r a","","jílira"]],
+"p":[
+["Дала элира: хуьлийла серло.","Dala elira: xüliyla serlo.","Dios dijo: que haya luz.",[],"dála élira: jǘliila sérlo."],
+["Тӏаккха серло хилира.","Thakqa serlo xilira.","Entonces hubo luz.",[],"tʼákqja sérlo jílira."]],
+"g":["El que robó el fuego","Пхьармат robó el fuego a Села, el dios del trueno, y se lo dio a los hombres. Села lo encadenó a la cumbre del Bashlam, el monte Kazbek, donde un ave le come el hígado cada mañana. Los griegos cuentan la misma historia de Prometeo, y en el mismo sitio.",[0,1]]},
+
+{"n":"El día",
+"w":[
+["де","de","día","d e","Con ду.","de"],
+["буьйса","büysa","noche","b ü ü s a","Con йу.","bǘüsa"],
+["суьйре","süyre","tarde","s ü ü r e","","sǘüre"],
+["тахана","taxana","hoy","t a j a n a","","tájana"],
+["кхана","qana","mañana","qj · a n a","","qjána"],
+["селхана","selxana","ayer","s e l j a n a","","séljana"]],
+"f":[
+["дойла","doyla","que sea (con ду)/que sea","d o y l a","","dóyla"],
+["ӏуьйре","jüyre","mañana (parte del día)/mañana","ʿ ü ü r e","","ʿǘüre"],
+["декъала","deq̇ala","feliz","d e qʼ a l a","","déqʼala"]],
+"p":[
+["Де дика дойла!","De dika doyla!","¡Que el día sea bueno!",[],"de díka dóyla!"],
+["Суьйре дика йойла!","Süyre dika yoyla!","¡Que la tarde sea buena!",[],"sǘüre díka yóyla!"],
+["Ӏуьйре дика йойла!","Jüyre dika yoyla!","¡Que la mañana sea buena!",[],"ʿǘüre díka yóyla!"],
+["Буьйса декъала йойла!","Büysa deq̇ala yoyla!","¡Que la noche sea feliz!",[],"bǘüsa déqʼala yóyla!"]],
+"g":["Todo son deseos","«Buenos días» es «que el día sea bueno». йойла y дойла son la misma palabra: de nuevo cambia la letra según la clase, porque де va con ду, y буьйса, con йу.",[0,1,2,3]]},
+
+{"n":"La semana",
+"w":[
+["оршот","orşot","lunes","o r sh o t","Con ду.","órshot"],
+["шинара","şinara","martes","sh i n a r a","Con ду.","shínara"],
+["кхаара","qaara","miércoles","qj · a a r a","Con ду.","qjáara"],
+["еара","eara","jueves","ye a r a","Con йу.","yéara"],
+["пӏераска","pheraska","viernes","pʼ ee r a s k a","Con ду.","pʼéeraska"],
+["шот","şot","sábado","sh o t","Con ду.","shot"]],
+"f":[
+["хьоме","ẋome","querido","hh o m e","","hhóme"],
+["кӏиран","khiran","de la semana","kʼ i r a n","","kʼíran"]],
+"p":[
+["Хьан уггаре хьоме хӏу кӏиран де ду?","Ẋan uggare ẋome hu khiran de du?","¿Qué día de la semana es tu más querido?",[],"hhan úggare hhóme hu kʼíran de du?"]],
+"g":["Contar desde el lunes","шинара es «el segundo»; кхаара, «el tercero», y еара, «el cuarto». пӏераска viene del griego paraskeué, «preparación», el viernes de los cristianos, que lo fueron en parte hasta que llegó el islam. El domingo, кӏиранде, viene también del griego kyriaké.",[0]]},
+
+{"n":"El año",
+"w":[
+["бӏаьсте","bjäste","primavera","bʿ ä s t ee","Con йу.","bʿä́stee"],
+["аьхке","äxke","verano","ä j k ee","Con йу.","ä́jkee"],
+["гуьйре","güyre","otoño","g ü ü r ee","Con йу.","gǘüree"],
+["ӏа","ja","invierno","ʿ a","Con ду.","ʿa"],
+["хан","xan","tiempo","j a n","Con йу.","jan"],
+["кӏира","khira","semana","kʼ i r a","Con ду.","kʼíra"]],
+"f":[
+["гуьйренна","güyrenna","al otoño","g ü ü r e n n a","","gǘürenna"],
+["бӏаьстенна","bjästenna","a la primavera","bʿ ä s t e n n a","","bʿä́stenna"],
+["йукъахь","yuq̇aẋ","entre/en medio","y u qʼ a hh","","yúqʼahh"]],
+"p":[
+["Гуьйренна а, бӏаьстенна а йукъахь.","Güyrenna a, bjästenna a yuq̇aẋ.","Entre el otoño y la primavera.",[],"gǘürenna a, bʿä́stenna a yúqʼahh."]],
+"g":["Entre el otoño y la primavera","Es como la Wikipedia en checheno define el invierno. Tiene más de medio millón de artículos, casi todos de pueblos y hechos por un programa, y otros escritos a mano por unos pocos voluntarios.",[0]]},
+
+{"n":"El cuerpo",
+"w":[
+["корта","korta","cabeza","k o r t a","Con бу.","kórta"],
+["бӏаьрг","bjärg","ojo","bʿ ä r g","Con бу.","bʿärg"],
+["лерг","lerg","oreja","l e r g","Con ду.","lerg"],
+["бага","baga","boca","b a g a","Con ду.","bága"],
+["куьг","küg","mano","k ü g","Con ду.","küg"],
+["ког","kog","pie","k o g","Con бу.","kog"]],
+"f":[
+["чохь","çoẋ","dentro de","ch o hh","","chohh"],
+["хуьлу","xülu","suele haber/hay","j ü l u","","jǘlu"],
+["хье","ẋe","cerebro","hh e","","hhe"],
+["соьх","söx","a mí (tocar)/a mí","s ö j","","söj"],
+["куьйгаш","küygaş","manos","k ü ü g a sh","","kǘügash"],
+["ма","ma","no (al prohibir)/no","m a","","ma"],
+["ӏиттахь","jittaẋ","toques","ʿ i t t a hh","","ʿíttahh"]],
+"p":[
+["Корта чохь хуьлу хье.","Korta çoẋ xülu ẋe.","Dentro de la cabeza suele haber un cerebro.",[],"kórta chohh jǘlu hhe."],
+["Соьх куьйгаш ма ӏиттахь!","Söx küygaş ma jittaẋ!","¡No me toques con las manos!",[],"söj kǘügash ma ʿíttahh!"]],
+"g":["Mirar y no tocar","Un hombre y una mujer que no son familia no se dan la mano ni se tocan. Si una mujer tira su pañuelo entre dos que se pelean, tienen que parar en el acto.",[0,1]]},
+
+{"n":"Por dentro",
+"w":[
+["дог","dog","corazón","d o g","Con ду.","dog"],
+["цӏий","ċiy","sangre","tsʼ i i","Con ду.","tsʼii"],
+["дегӏ","deġ","cuerpo","d e gh","Con ду.","degh"],
+["букъ","buq̇","espalda","b u qʼ","Con бу.","buqʼ"],
+["даьӏахк","däjaxk","hueso","d äʿ a j k","Con йу.","dä́ʿajk"],
+["са","sa","alma/mi","s a","","sa"]],
+"f":[
+["лаьтто","lätto","tierra (la que hace)/tierra","l ä t t o","","lä́tto"],
+["адам","adam","persona","a d a m","","ádam"],
+["кхобу","qobu","alimenta","qj · o b u","","qjóbu"],
+["нанас","nanas","madre (la que hace)/madre","n a n a s","","nánas"]],
+"p":[
+["Лаьтто адам кхобу, нанас бер кхобу.","Lätto adam qobu, nanas ber qobu.","La tierra alimenta a la persona, y la madre alimenta al niño.",[],"lä́tto ádam qjóbu, nánas beer qjóbu."]],
+"g":["El que hace lleva marca","латта es «la tierra»; лаьтто, «la tierra, que hace algo a otro». нана pasa a нанас. Es la marca del ergativo. Así se sabe quién alimenta a quién aunque se cambie el orden. La frase es un refrán.",[0]]},
+
+{"n":"La salud",
+"w":[
+["могуш","moguş","sano","m o g u sh","","mógush"],
+["лазар","lazar","dolor/enfermedad","l a z a r","","lázar"],
+["гӏо","ġo","ayuda","gh o","","gho"],
+["накъост","naq̇ost","compañero","n aa qʼ o s t","Con ву.","náaqʼost"],
+["наб","nab","sueño","n aa b","Con йу.","naab"],
+["мацалла","macalla","hambre","m a ts a l l a","Con йу.","mátsal-la"]],
+"f":[
+["дуй","duy","¿estáis?/¿hay?","d u y","","duy"],
+["цомгуш","comguş","enfermo","ts o m g u sh","","tsómgush"],
+["накъосталла","naq̇ostalla","ayuda (de compañero)/ayuda","n a qʼ o s t a l l a","","náqʼostal-la"]],
+"p":[
+["Могуш дуй шу?","Moguş duy şu?","¿Estáis sanos vosotros?",[],"mógush duy shuu?"],
+["Со цомгуш ву.","So comguş vu.","Yo estoy enfermo.",[],"so tsómgush vu."],
+["Суна хьан накъосталла оьшу.","Suna ẋan naq̇ostalla öşu.","A mí me hace falta tu ayuda.",[],"súna hhan náqʼostal-la ö́shu."]],
+"g":["Preguntar con una й","Para preguntar no se cambia el orden: se añade -й al verbo. ду es «es» y дуй, «¿es?»; молу, «bebo», y молий, «¿bebes?». Si ya hay una palabra como муха o мила, no hace falta.",[0,1,2]]},
+
+{"n":"Hacer y querer",
+"w":[
+["дан","dan","hacer","d a n","","dan"],
+["даа","daa","comer","d a a","","dáa"],
+["мала","mala","beber","m a l a","","mála"],
+["вижа","viƶa","acostarse","v i zh a","","vízha"],
+["лела","lela","andar","l e l a","","léla"],
+["болх","bolx","trabajo","b o l j","Con бу.","bolj"]],
+"f":[
+["лаьа","läa","quiero","l ä a","","lä́a"],
+["школе","şkole","a la escuela","sh k o l e","","shkóle"],
+["ваха","vaxa","ir","v a j a","","vája"],
+["беш","beş","haciendo","b e sh","","besh"]],
+"p":[
+["Суна ца лаьа школе ваха.","Suna ca läa şkole vaxa.","Yo no quiero ir a la escuela.",[],"súna tsa lä́a shkóle vája."],
+["Мичахь болх беш ву хьо?","Miçaẋ bolx beş vu ẋo?","¿Dónde estás haciendo un trabajo tú?",[],"míchahh bolj besh vu hho?"]],
+"g":["Verbos con puerta","ваха es «ir» si va un hombre, йаха, si va una mujer, y даха, si va un niño o un animal. Solo una parte de los verbos cambia así. En el diccionario salen con д-: дан, «hacer», es бан cuando lo que se hace es болх.",[0,1]]},
+
+{"n":"El amor",
+"w":[
+["безам","bezam","amor","b ee z a m","Con бу.","béezam"],
+["нускал","nuskal","novia","n u s k a l","Con ду.","núskal"],
+["ловзар","lovzar","boda","l o u z a r","Con ду.","lóuzar"],
+["зезаг","zezag","flor","z ee z a g","Con ду.","zéezag"],
+["хелхар","xelxar","baile","j e l j a r","","jéljar"],
+["хазалла","xazalla","belleza","j a z a l l a","","jázal-la"]],
+"f":[
+["йеза","yeza","querida (una mujer)/querida","y e z a","","yéza"],
+["девзина","devzina","conocerse","d e v z i n a","","dévzina"],
+["хета","xeta","me parece","j e t a","","jéta"]],
+"p":[
+["Суна хьо йеза.","Suna ẋo yeza.","A mí me eres querida.",[],"súna hho yéza."],
+["Девзина хаза хета.","Devzina xaza xeta.","Me parece bonito conocerse.",[],"dévzina jáza jéta."]],
+"g":["Dicho a ella y a él","A una mujer se le dice Суна хьо йеза, y a un hombre, Суна хьо веза. En las bodas, la novia pasa la fiesta de pie en un rincón, callada y con velo, hasta que un pariente del novio le «suelta la lengua» pidiéndole agua.",[0,1]]},
+
+{"n":"La ciudad",
+"w":[
+["гӏала","ġala","ciudad/castillo","gh aa l a","Con йу.","gháala"],
+["йурт","yurt","aldea","y u r t","Con йу.","yurt"],
+["урам","uram","calle","uu r a m","Con йу.","úuram"],
+["базар","bazar","mercado","b aa z a r","Con йу.","báazar"],
+["туька","tüka","tienda","t ü k a","","tǘka"],
+["тӏай","thay","puente","tʼ a y","","tʼay"]],
+"f":[
+["москвахь","moskvaẋ","en Moscú","m o s k v a hh","","móskvahh"]],
+"p":[
+["Хьан ваша мичахь ӏаш ву?","Ẋan vaşa miçaẋ jaş vu?","¿Dónde está viviendo tu hermano?",[],"hhan vásha míchahh ʿash vu?"],
+["Сан ваша Москвахь ӏаш ву.","San vaşa Moskvaẋ jaş vu.","Mi hermano está viviendo en Moscú.",[],"san vásha móskvahh ʿash vu."]],
+"g":["Trece años sin país","El 23 de febrero de 1944 Stalin deportó a todos los chechenos a Asia Central, en vagones de ganado y en pleno invierno. Murió quizá uno de cada cuatro. Las aldeas se borraron del mapa, y hasta 1957 no los dejaron volver.",[0,1]]},
+
+{"n":"El mercado",
+"w":[
+["ахча","axça","dinero","aa j ch a","Con ду.","áajcha"],
+["мах","max","precio","m a j","","maj"],
+["дораха","doraxa","barato","d o r a j a","","dóraja"],
+["деза","deza","caro/pesado","d e z a","","déza"],
+["эца","eca","comprar","ee ts a","","éetsa"],
+["йохкар","yoxkar","venta","y o j k a r","","yójkar"]],
+"f":[
+["билетан","biletan","del billete","b i l e t a n","","bíletan"]],
+"p":[
+["Билетан хӏун мах бу?","Biletan hun max bu?","¿Qué precio es el del billete?",[],"bíletan hun maj bu?"]],
+"g":["Un precio con clase","мах va con бу, y por eso la pregunta acaba en бу, y no en ду. ахча, «dinero», viene del akçe, una moneda de plata de los turcos otomanos.",[0]]},
+
+{"n":"La ropa",
+"w":[
+["куй","kuy","gorro","k u y","Con бу.","kuy"],
+["коч","koç","camisa/vestido","k o ch","","koch"],
+["мача","maça","zapato","m a ch a","Con йу.","mácha"],
+["доьхка","döxka","cinturón","d ö j k a","","dö́jka"],
+["шаьлта","şälta","puñal","sh ä l t a","Con йу.","shä́lta"],
+["пазат","pazat","calcetín","p a z a t","","pázat"]],
+"f":[
+["даьржина","därƶina","extendido","d ä r zh i n a","","dä́rzhina"],
+["божарийн","boƶariyn","de hombres","b o zh a r i i n","","bózhariin"],
+["барзакъ","barzaq̇","ropa","b a r z a qʼ","","bárzaqʼ"],
+["къилбаседа","q̇ilbaseda","norte","qʼ i l b a s e d a","","qʼílbaseda"],
+["кавказехь","kavkazeẋ","en el Cáucaso","k a v k a z e hh","","kávkazehh"]],
+"p":[
+["Уггаре даьржина божарийн барзакъ Къилбаседа Кавказехь.","Uggare därƶina boƶariyn barzaq̇ Q̇ilbaseda Kavkazeẋ.","La ropa de hombres más extendida en el Cáucaso Norte.",[],"úggare dä́rzhina bózhariin bárzaqʼ qʼílbaseda kávkazehh."]],
+"g":["La чоа","Habla de la чоа, el abrigo largo y ceñido con tubos en el pecho, que eran para llevar la pólvora ya medida. El gorro de piel no se tocaba: tirárselo a alguien era una ofensa de muerte. El puñal se desenvainaba solo si se iba a usar.",[0]]},
+
+{"n":"La música",
+"w":[
+["пондар","pondar","acordeón/laúd","p o n d a r","","póndar"],
+["вота","vota","tambor","v o t a","Con йу.","vóta"],
+["мерз","merz","cuerda","m e r z","Con бу.","merz"],
+["аз","az","voz/sonido","aa z","Con ду.","aaz"],
+["сурт","surt","foto/dibujo","s u r t","","surt"],
+["хабар","xabar","noticia","j a b a r","","jábar"]],
+"f":[
+["лакха","laqa","canta/toca","l a qj · a","","láqja"],
+["даккха","dakqa","saca","d a k qj · a","","dákqja"]],
+"p":[
+["Лакха!","Laqa!","¡Canta!",[],"láqja!"],
+["Сурт даккха.","Surt dakqa.","Saca una foto.",[],"surt dákqja."]],
+"g":["El laúd de tres cuerdas","El дечиг-пондар se hace de una sola pieza de madera. Los илли son cantos épicos de asaltos y de hombres generosos. El baile, хелхар, lo hace una pareja sin tocarse: él, sobre las puntas de los pies; ella, como si se deslizara.",[0,1]]},
+
+{"n":"La guerra",
+"w":[
+["тӏом","thom","guerra","tʼ o m","Con бу.","tʼom"],
+["машар","maşar","paz","m a sh a r","","máshar"],
+["маршо","marşo","libertad","m a r sh o","","mársho"],
+["мостагӏ","mostaġ","enemigo","m o s t a gh","Con ву.","móstagh"],
+["герз","gerz","arma","g e r z","Con ду.","guerz"],
+["эскар","eskar","ejército","e s k a r","","éskar"]],
+"f":[
+["марша","marşa","libre","m a r sh a","","mársha"],
+["ӏайла","jayla","quédate","ʿ a y l a","","ʿáyla"]],
+"p":[
+["Марша ӏайла!","Marşa jayla!","¡Quédate libre!",[],"mársha ʿáyla!"]],
+"g":["Tolstói estuvo allí","Rusia tardó casi cincuenta años en someter el Cáucaso, hasta 1859. Tolstói, que era soldado, apuntó dos canciones chechenas y al final de su vida escribió «Hadji Murat», donde los protagonistas son los montañeses y los rusos queman la aldea.",[0]]},
+
+{"n":"Mayores y pequeños",
+"w":[
+["сий","siy","honor","s i i","Con ду.","sii"],
+["барт","bart","acuerdo","b a r t","Con бу.","bart"],
+["дов","dov","pelea","d o u","Con ду.","dou"],
+["къена","q̇ena","viejo","qʼ e n a","","qʼéna"],
+["жима","ƶima","pequeño/joven","zh i m a","","zhíma"],
+["хьехар","ẋexar","enseñanza","hh e j a r","","hhéjar"]],
+"f":[
+["воккхачун","vokqaçun","al mayor","v o k qj · a ch u n","","vókqjachun"],
+["де","de","haz/día","d e","","de"],
+["жимачун","ƶimaçun","al pequeño","zh i m a ch u n","","zhímachun"],
+["хьехам","ẋexam","consejo","hh e j a m","","hhéjam"],
+["бе","be","haz (con бу)/haz","b e","","be"]],
+"p":[
+["Воккхачун сий де, жимачун хьехам бе.","Vokqaçun siy de, ƶimaçun ẋexam be.","Haz honor al mayor, da consejo al pequeño.",[],"vókqjachun sii de, zhímachun hhéjam be."]],
+"g":["Una asamblea sin rey","Los chechenos no tuvieron reyes ni nobles: expulsaron a los que lo intentaron. Se gobernaban por clanes, los тайпа, más de cien, con un consejo de ancianos. Todavía se dice que un checheno es «libre e igual, como el lobo».",[0]]},
+
+{"n":"Refranes",
+"w":[
+["тӏам","tham","ala","tʼ a m","Con бу.","tʼam"],
+["леча","leça","halcón","l ee ch a","Con ду.","léecha"],
+["дитт","ditt","árbol","d i t t","Con ду.","ditt"],
+["буц","buc","hierba","b u ts","Con йу.","buts"],
+["кӏорга","khorga","profundo","kʼ o r g a","","kʼórga"],
+["лекха","leqa","alto","l e qj · a","","léqja"]],
+"f":[
+["воцу","vocu","sin (hermano)/sin","v o ts u","","vótsu"],
+["боцу","bocu","sin (ala)/sin","b o ts u","","bótsu"],
+["хилча","xilça","si hay","j i l ch a","","jílcha"]],
+"p":[
+["Ваша воцу ваша – тӏам боцу леча.","Vaşa vocu vaşa – tham bocu leça.","Un hermano sin hermano es un halcón sin ala.",[],"vásha vótsu vásha – tʼam bótsu léecha."],
+["Кӏант ца хилча, тхов ца хуьлу.","Khant ca xilça, txov ca xülu.","Si no hay un hijo, no suele haber tejado.",[],"kʼant tsa jílcha, tjou tsa jǘlu."]],
+"g":["Sin hermano, sin ala","воцу y боцу son la misma palabra, «que no tiene»: la primera letra cambia porque ваша va con ву, y тӏам, con бу. El segundo refrán es de una casa donde los hijos se quedaban y las hijas se iban al casarse.",[0,1]]},
+
+{"n":"El país",
+"w":[
+["байракх","bayraq","bandera","b a y r a qj ·","Con йу.","báyraqj"],
+["дуьне","düne","mundo","d ü n ee","Con ду.","dǘnee"],
+["наьрт","närt","nart/gigante","n ää r t","Con ву.","näärt"],
+["йешап","yeşap","bruja","y ee sh a p","Con ду.","yéeshap"],
+["паччахь","paççaẋ","rey","p a ch ch a hh","","páchchahh"],
+["машен","maşen","coche","m a sh e n","Con йу.","máshen"]],
+"f":[
+["нохчий","noxçiy","chechenos","n o j ch i i","","nójchii"],
+["кавказан","kavkazan","del Cáucaso","k a v k a z a n","","kávkazan"],
+["къам","q̇am","pueblo/nación","qʼ a m","","qʼam"],
+["хӏинца","hinca","ahora","h i n ts a","","híntsa"],
+["хезаш","xezaş","oyendo","j e z a sh","","jézash"],
+["хьуна","ẋuna","te digo","hh u n a","","hhúna"]],
+"p":[
+["Нохчий – Къилбаседа Кавказан къам.","Noxçiy – Q̇ilbaseda Kavkazan q̇am.","Los chechenos son un pueblo del Cáucaso Norte.",[],"nójchii – qʼílbaseda kávkazan qʼam."],
+["Хӏинца суна хьо хезаш ву хьуна.","Hinca suna ẋo xezaş vu ẋuna.","Ahora sí que te oigo.",[],"híntsa súna hho jézash vu hhúna."]],
+"g":["Los nart","Los наьрт son los gigantes de las leyendas que comparten todos los pueblos del Cáucaso, los chechenos, los osetios y los circasianos. El checheno solo es pariente del ingusetio y del bats, y quizá, muy de lejos, de las lenguas de Daguestán. Lo hablan casi dos millones de personas.",[0,1]]}]}

@@ -1,0 +1,730 @@
+{"niveles":[
+["The guest","Greetings, family, the house, food, numbers, animals and the mountains."],
+["The wolf","The sky, the day, the week, the body, health, verbs, love and the city."],
+["The tower","The market, clothes, music, war, proverbs and the country."]],
+
+"lecciones":[
+{"n":"Freedom to you",
+"w":[
+["hello","SAH-lahm","","s ah l ah m"],
+["thank you","BAHR-kahl-lah","","b ah r k ah l l ah"],
+["yes","hahʼ","","h ahʼ"],
+["no (before the verb)/not","tsah","","ts ah"],
+["good/well","DEE-kah","","d ee k ah"],
+["greeting","MAHR-shahl-lah","","m ah r sh ah l l ah"]],
+"f":[
+["there is/is","doo","","d oo"],
+["to you","HHÖ-gah","","hh ö g ah"],
+["big/great","DOK-qkhah","","d oh k qkh · ah"],
+["goodbye","ʿOH-dee-kah","","ʿ oh d ee k ah"],
+["may it be","YOY-lah","","y oh y l ah"]],
+"p":[
+["There is a greeting to you!","MAHR-shahl-lah doo HHÖ-gah!"],
+["A big thank you!","DOK-qkhah BAHR-kahl-lah!"],
+["Goodbye!","ʿOH-dee-kah YOY-lah!"]],
+"g":["A greeting that is a big word","маршалла comes from марша, “free”: to greet is to wish that you live in freedom. To say goodbye you say Марша ӏайла, “stay free”. The Chechens call their language нохчийн мотт and themselves нохчий."]},
+
+{"n":"You and I",
+"w":[
+["I","soh","","s oh"],
+["you (one person)/you","hhoh","","hh oh"],
+["he/she/it","EE-zah","","ee z ah"],
+["we (without you)/we","tkhoh","","t kh oh"],
+["we (with you)/we","vy","","v ah y"],
+["you (several people)/you","shoo","","sh oo"]],
+"f":[
+["how","MOO-khah","","m oo kh ah"],
+["is (a man)/is/are/am","voo","","v oo"],
+["is (a woman)/is/are/am","yoo","","y oo"]],
+"p":[
+["How are you? (to a man)","hhoh MOO-khah voo?"],
+["How are you? (to a woman)","hhoh MOO-khah yoo?"],
+["It is well, thank you.","DEE-kah doo, BAHR-kahl-lah."]],
+"g":["Four ways of being","“To be” changes its letter depending on what you are talking about: ву for a man, йу for a woman, and ду or бу for other things. Things are shared out into classes without much logic: the wolf goes with йу, the sun with бу and water with ду. Here each noun shows its own."]},
+
+{"n":"Questions",
+"w":[
+["who","MEE-lah","","m ee l ah"],
+["what","hoon","","h oo n"],
+["how many","MAH-sah","","m ah s ah"],
+["when","MAH-tsah","","m ah ts ah"],
+["why","HOON-dah","","h oo n d ah"],
+["question","KHAHT-tahr","","kh ah t t ah r"]],
+"f":[
+["where","MEE-chahh","","m ee ch ah hh"],
+["living","ʿahsh","","ʿ ah sh"],
+["in Grozny","SÖL-zhah-GHAH-lahh","","s ö l zh ah · gh ah l ah hh"]],
+"p":[
+["Who is he?","EE-zah MEE-lah voo?"],
+["Who is she?","EE-zah MEE-lah yoo?"],
+["Where are you living?","hhoh MEE-chahh ʿahsh voo?"],
+["I am living in Grozny.","soh SÖL-zhah-GHAH-lahh ʿahsh voo."]],
+"g":["Grozny, “the terrible”","The Russians gave the name Grozny, “terrible”, to the fort they built in 1818 to subdue the country. In Chechen the city is Соьлжа-ГӀала, “the city of the Sunzha”, after its river. иза does for he, she and it: ву or йу tells them apart."]},
+
+{"n":"The name",
+"w":[
+["name/fire","tsʼeh","With йу.","tsʼ eh"],
+["tongue/language","mott","With бу.","m oh t t"],
+["Chechen","NOKH-cheen","","n oh kh ch ee ee n"],
+["man/person","stahg","With ву.","s t ah g"],
+["people","nahkh","With бу.","n ah kh"],
+["word","dosh","With ду.","d oh sh"]],
+"f":[
+["my","sahn","","s ah n"],
+["your","hhahn","","hh ah n"],
+["Pekka","PEH-kah","","p eh k ah"],
+["what (short)/what","hoo","","h oo"]],
+"p":[
+["What is your name?","hhahn tsʼeh hoo yoo?"],
+["Hello, my name is Pekka.","SAH-lahm, sahn tsʼeh PEH-kah voo."]],
+"g":["Letters with a stick","The little stick ӏ is called a palochka. After a consonant it makes it burst, with a catch in the throat: кӏ, пӏ, тӏ, цӏ, чӏ. On its own it is a sound from the bottom of the throat, like the Arabic ع. Chechen has some forty consonants."]},
+
+{"n":"Understanding",
+"w":[
+["to know","KHAH-ah","","kh ah ah"],
+["to understand","QKHEH-tah","","qkh · eh t ah"],
+["to say","AH-lah","","ah l ah"],
+["to read/to study","DEH-shah","","d eh sh ah"],
+["to hear/beautiful","KHAH-zah","","kh ah z ah"],
+["writing","YAHZ-dahr","","y ah z d ah r"]],
+"f":[
+["to me","SOO-nah","","s oo n ah"],
+["I (the one who does it)/I","ahs","","ah s"],
+["speak","BÜ-tsoo","","b ü ü ts oo"],
+["English","AHNG-leen","","ah n g l ee ee n"],
+["no (as an answer)/no","hahn-hah","","h ah n · h ah"]],
+"p":[
+["I do not understand.","soh tsah QKHEH-tah."],
+["I do not know the Chechen language.","SOO-nah NOKH-cheen mott tsah KHAH-ah."],
+["No, I do not know the English language.","hahn-hah, SOO-nah AHNG-leen mott tsah KHAH-ah."],
+["I do not speak the Chechen language.","ahs NOKH-cheen mott tsah BÜ-tsoo."]],
+"g":["Three ways of saying “I”","со is plain “I”; ас is “I” when I do something to something else, and суна, “to me”, is for what you know, see or love. This is called ergative, and Basque and Georgian have it too."]},
+
+{"n":"The family",
+"w":[
+["father","dah","With ву.","d ah"],
+["mother","NAH-nah","With йу.","n ah n ah"],
+["brother","VAH-shah","With ву.","v ah sh ah"],
+["sister","YEE-shah","With йу.","y ee sh ah"],
+["son/boy","kʼahnt","With ву.","kʼ ah n t"],
+["daughter/girl","yoʿ","With йу.","y ohʿ"]],
+"f":[
+["they","üsh","","ü sh"],
+["are","boo","","b oo"],
+["parents","dah-NAH-nah","","d ah · n ah n ah"]],
+"p":[
+["He is my brother.","EE-zah sahn VAH-shah voo."],
+["She is my sister.","EE-zah sahn YEE-shah yoo."],
+["They are my parents.","üsh sahn dah-NAH-nah boo."]],
+"g":["Seven grandfathers","Children are taught the names of their seven forefathers on the father's side, and the village they came from. A cousin is called “son of the father's brother”, and there is no single word for “uncle”: he is “father's brother” or “mother's brother”."]},
+
+{"n":"People",
+"w":[
+["woman","ZOO-dah","With йу.","z oo d ah"],
+["child","bayr","With ду.","b eh r"],
+["friend","DOT-tahgh","With ву.","d oh t t ah gh"],
+["young","QʼOH-nah","","qʼ oh n ah"],
+["guest","HHEH-shah","","hh eh sh ah"],
+["doctor","lor","With ву.","l oh r"]],
+"f":[
+["children","BEH-rahsh","","b eh r ah sh"],
+["to you all","SHÜ-gah","","sh ü g ah"],
+["is needed","Ö-shoo","","ö sh oo"]],
+"p":[
+["There is a greeting to you all!","MAHR-shahl-lah doo SHÜ-gah!"],
+["How are the children?","BEH-rahsh MOO-khah doo?"],
+["I need a doctor.","SOO-nah lor Ö-shoo."]],
+"g":["The guest is sacred","A guest, even an enemy, is given a roof, food and protection, and the master of the house answers for them with his life. Until the third day nobody asks what they came for. It is part of нохчалла, the code of what it is to be Chechen."]},
+
+{"n":"The house",
+"w":[
+["house","tsʼah","With ду.","tsʼ ah"],
+["door","neʿ","With йу.","n ehʿ"],
+["window","kor","With ду.","k oh r"],
+["roof","tkhoh","With бу.","t kh oh oo"],
+["stove","pesh","","p eh sh"],
+["bed","MAN-gah","With бу.","m a n g ah"]],
+"f":[
+["my (short)/my","sah","","s ah"],
+["of the house/red","tsʼayn","","tsʼ eh n"],
+["red (short)/red","tsʼee","","tsʼ ee"]],
+"p":[
+["The roof of my house is red.","sah tsʼayn tkhoh tsʼee boo."]],
+"g":["The hearth chain","цӏе is fire and also name: a family without fire was nobody. From the ceiling of the main room a chain hung over the hearth, and it was the most sacred thing in the house. Whoever touched it, even a murderer, was protected."]},
+
+{"n":"Bread",
+"w":[
+["bread","BEH-peeg","With ду.","b eh p ee g"],
+["meat","ZHEE-zheeg","With ду.","zh ee zh ee g"],
+["cheese","NEKH-chah","With йу.","n eh kh ch ah"],
+["milk","SHOO-rah","With йу.","sh oo r ah"],
+["salt","TÜ-khah","With ду.","t ü kh ah"],
+["fruit","stom","","s t oh m"]],
+"f":[
+["drink","MOH-loo","","m oh l oo"],
+["lion (the one who does it)/lion","LÖ-moh","","l ö m oh"],
+["eats","DOH-oo","","d oh oo"]],
+"p":[
+["I drink milk.","ahs SHOO-rah MOH-loo."],
+["The lion eats meat.","LÖ-moh ZHEE-zheeg DOH-oo."]],
+"g":["жижиг-галнаш","The national dish is boiled meat with handmade pasta, галнаш, and a garlic sauce so strong that you still notice it the next day. In the mountains the pasta is made of maize, as long as a finger, and on the plain, of wheat and flat."]},
+
+{"n":"Drinks",
+"w":[
+["water/river","khee","With ду.","kh ee"],
+["honey","moz","With ду.","m oh z"],
+["butter","DAT-tah","With ду.","d a t t ah"],
+["soup","CHOR-pah","","ch oh r p ah"],
+["laid table","shoon","With ду.","sh oo n"],
+["cup","kahd","","k ah d"]],
+"f":[
+["you (the one who does it)/you","ahh","","ah hh"],
+["tea","chy","","ch ah y"],
+["do you drink","MOH-lee","","m oh l ee ee"],
+["sweet","MER-zah","","m eh r z ah"]],
+"p":[
+["Do you drink tea?","ahh chy MOH-lee?"],
+["Honey is sweet.","moz MER-zah doo."]],
+"g":["When the elder comes in","Nobody sits down at the table or starts eating before the eldest. When an old person comes in, everybody stands up, and sons do not sit down in front of their father. Tea is drunk black or, in the mountains, with milk, salt and butter."]},
+
+{"n":"From one to six",
+"w":[
+["one","tshhahʼ","","ts hh ahʼ"],
+["two","sheeʼ","","sh eeʼ"],
+["three","qkhoʼ","","qkh · ohʼ"],
+["four","deeʼ","","d eeʼ"],
+["five","pkheeʼ","","p kh eeʼ"],
+["six","yahlkh","","y ah l kh"]],
+"f":[
+["cat","TSEE-tseeg","","ts ee ts ee g"]],
+"p":[
+["I have two cats.","sahn sheeʼ TSEE-tseeg doo."]],
+"g":["A four that changes","диъ, four, is the only number that changes class as “to be” does: диъ, виъ, йиъ, биъ. After a number the noun stays in the singular: шиъ цициг, “two cat”. And “to have” is said “mine is”: сан ... ду."]},
+
+{"n":"From seven to a hundred",
+"w":[
+["seven","vorh","","v oh r h"],
+["eight","bahrh","","b ah r h"],
+["nine","eess","","ee s s"],
+["ten","eett","","ee t t"],
+["twenty","tqʼah","","t qʼ ah"],
+["hundred","bʿeh","","bʿ eh"]],
+"f":[
+["year","shoh","","sh oh"]],
+"p":[
+["How many years do you have?","MAH-sah shoh doo hhahn?"],
+["One, two, three, four, five, six, seven, eight, nine, ten.","tshhahʼ, sheeʼ, qkhoʼ, deeʼ, pkheeʼ, yahlkh, vorh, bahrh, eess, eett."]],
+"g":["Twenty by twenty","You count in twenties, as in Basque or Georgian: forty is шовзткъа, “two twenties”; sixty, кхузткъа, and eighty, доьзткъа. Seventy is “sixty and ten”. They say it comes from the days when people counted on their fingers and toes."]},
+
+{"n":"Animals",
+"w":[
+["horse","gohr","With йу.","g oh oo r"],
+["cow","yett","With бу.","y eh t t"],
+["sheep","ÜS-tahgh","With бу.","ü s t ah gh"],
+["goat","GAH-zah","With йу.","g ah z ah"],
+["hen","KOH-tahm","With йу.","k oh t ah m"],
+["dog","ZHʿA-lah","With ду.","zhʿ a l ah"]],
+"f":[
+["there","TSEE-gahh","","ts ee g ah hh"]],
+"p":[
+["There!","TSEE-gahh"]],
+"g":["Sheep and wolves","The mountain villages lived off their sheep: they gave meat, cheese, and the wool for the felt cloaks, верта, which served as coat, blanket and tent."]},
+
+{"n":"The wolf and the eagle",
+"w":[
+["wolf","borz","With йу.","b oh r z"],
+["lion","lom","","l oh m"],
+["bear","chah","With йу.","ch ah"],
+["eagle","AR-zoo","With йу.","a r z oo"],
+["fox","TSHHOH-gahl","With ду.","ts hh oh g ah l"],
+["deer","sy","With бу.","s ah y"]],
+"f":[
+["the most","OOG-gah-reh","","oo g g ah r eh"],
+["and/also","ah","","ah"],
+["bird","OL-khah-zahr","","oh l kh ah z ah r"],
+["like/as","SAHN-nah","","s ah n n ah"],
+["brave","MY-rah","","m ah y r ah"]],
+"p":[
+["The eagle is the biggest bird.","AR-zoo OOG-gah-reh ah DOK-qkhah OL-khah-zahr doo."],
+["Brave as a wolf.","borz SAHN-nah MY-rah."]],
+"g":["Why the wolf","борз is the national animal. They tell that, when the end of the world brought a terrible wind, all the animals fled, and only the wolf stood still and faced it. It is the only one, they say, that dares to take on somebody stronger and looks at death without complaining."]},
+
+{"n":"Colours",
+"w":[
+["white","kʼighn","","kʼ ah y n"],
+["black","ʿAR-zhah","","ʿ a r zh ah"],
+["blue","SEE-nah","","s ee ee n ah"],
+["green","BATS-tsah-rah","","b a ts ts ah r ah"],
+["yellow","MOH-zhah","","m oh zh ah"],
+["light (in colour)/bright","SEER-lah","","s ee r l ah"]],
+"f":[
+["snow","loh","","l oh"],
+["white (short)/white","kʼy","","kʼ ah y"]],
+"p":[
+["Snow is white.","loh kʼy doo."]],
+"g":["Green, white and red","On the flag of Ichkeria, green is life; white, the road to a better future, and red, the blood it cost. The republic declared itself independent in 1991, and ceased to exist after two wars that killed tens of thousands of people."]},
+
+{"n":"The mountain",
+"w":[
+["mountain","lahm","With бу.","l ah m"],
+["stone","tʼoolg","With бу.","tʼ oo l g"],
+["tower","bʿoh","With йу.","bʿ oh oo"],
+["forest","hhoon","With йу.","hh oo n"],
+["valley","TOH-ghee","With йу.","t oh gh ee"],
+["road/way","neqʼ","With бу.","n eh qʼ"]],
+"f":[
+["of mountains","LAH-mah-nahn","","l ah m ah n ah n"],
+["country/land","mokhk","","m oh kh k"]],
+"p":[
+["A country of mountains.","LAH-mah-nahn mokhk."],
+["A mountain eagle.","LAH-mah-nahn AR-zoo."]],
+"g":["Towers of one year","The war towers have four or five floors and are up to twenty-five metres high, and they end in a stone pyramid. They had to be built within a year: if not, they brought misfortune to the family. Only the master builder went up to lay the last stone, and he was paid with an ox."]},
+
+{"n":"The sky",
+"w":[
+["sky","STEE-gahl","With йу.","s t ee g ah l"],
+["sun","mahlkh","With бу.","m ah l kh"],
+["moon/month","boott","With бу.","b oo t t"],
+["star","SEH-dah","With бу.","s eh d ah"],
+["rain","DOH-ghah","With ду.","d oh gh ah"],
+["earth","LAHT-tah","With ду.","l ah t t ah"]],
+"f":[
+["in the beginning","YÜ-hhahn-tsah","","y ü hh ah n ts ah"],
+["God (the one who does it)/God","DAH-lah","","d ah l ah"],
+["created","QKHÖL-lee-rah","","qkh · ö l l ee r ah"],
+["the heavens and","STEE-gahlsh-shee","","s t ee g ah l sh sh ee ee"],
+["and the earth","LAHT-tee","","l ah t t ee ee"]],
+"p":[
+["In the beginning God created the heavens and the earth.","YÜ-hhahn-tsah DAH-lah QKHÖL-lee-rah STEE-gahlsh-shee, LAHT-tee."]],
+"g":["“And” is said twice","To join two things, Chechen lengthens both: стигалшший, латтий is “the heavens too, and the earth too”. With short words, а is put after each one. The sentence is the beginning of Genesis, and it goes on in the texts."]},
+
+{"n":"Water and fire",
+"w":[
+["sea","hord","With бу.","h oh r d"],
+["wind","mokh","With бу.","m oh kh"],
+["smoke","kʼoor","With бу.","kʼ oo r"],
+["ice","shah","With бу.","sh ah"],
+["flame","AH-loo","With йу.","ah l oo"],
+["light","SER-loh","","s eh r l oh"]],
+"f":[
+["said","EH-lee-rah","","eh l ee r ah"],
+["let there be","KHÜ-lee-lah","","kh ü l ee ee l ah"],
+["then","TʼAHK-qkhah","","tʼ ah k qkh · ah"],
+["there was","KHEE-lee-rah","","kh ee l ee r ah"]],
+"p":[
+["God said: let there be light.","DAH-lah EH-lee-rah: KHÜ-lee-lah SER-loh."],
+["Then there was light.","TʼAHK-qkhah SER-loh KHEE-lee-rah."]],
+"g":["The one who stole fire","Пхьармат stole fire from Села, the god of thunder, and gave it to people. Села chained him to the top of Bashlam, Mount Kazbek, where a bird eats his liver every morning. The Greeks tell the same story about Prometheus, and in the same place."]},
+
+{"n":"The day",
+"w":[
+["day","deh","With ду.","d eh"],
+["night","BÜ-sah","With йу.","b ü ü s ah"],
+["evening","SÜ-reh","","s ü ü r eh"],
+["today","TAH-khah-nah","","t ah kh ah n ah"],
+["tomorrow","QKHAH-nah","","qkh · ah n ah"],
+["yesterday","SEL-khah-nah","","s eh l kh ah n ah"]],
+"f":[
+["may it be (with ду)/may it be","DOY-lah","","d oh y l ah"],
+["morning","ʿÜ-reh","","ʿ ü ü r eh"],
+["happy","DEH-qʼah-lah","","d eh qʼ ah l ah"]],
+"p":[
+["May the day be good!","deh DEE-kah DOY-lah!"],
+["May the evening be good!","SÜ-reh DEE-kah YOY-lah!"],
+["May the morning be good!","ʿÜ-reh DEE-kah YOY-lah!"],
+["May the night be happy!","BÜ-sah DEH-qʼah-lah YOY-lah!"]],
+"g":["They are all wishes","“Good day” is “may the day be good”. йойла and дойла are the same word: once more the letter changes with the class, because де goes with ду, and буьйса, with йу."]},
+
+{"n":"The week",
+"w":[
+["Monday","OR-shot","With ду.","oh r sh oh t"],
+["Tuesday","SHEE-nah-rah","With ду.","sh ee n ah r ah"],
+["Wednesday","QKHAH-ah-rah","With ду.","qkh · ah ah r ah"],
+["Thursday","YEH-ah-rah","With йу.","yeh ah r ah"],
+["Friday","PʼEH-rahs-kah","With ду.","pʼ eh r ah s k ah"],
+["Saturday","shot","With ду.","sh oh t"]],
+"f":[
+["dear/favourite","HHOH-meh","","hh oh m eh"],
+["of the week","KʼEE-rahn","","kʼ ee r ah n"]],
+"p":[
+["Which is your most favourite day of the week?","hhahn OOG-gah-reh HHOH-meh hoo KʼEE-rahn deh doo?"]],
+"g":["Counting from Monday","шинара is “the second”; кхаара, “the third”, and еара, “the fourth”. пӏераска comes from the Greek paraskeué, “preparation”, the Friday of the Christians, which some of them were until Islam came. Sunday, кӏиранде, also comes from the Greek kyriaké."]},
+
+{"n":"The year",
+"w":[
+["spring","BʿAS-teh","With йу.","bʿ a s t eh"],
+["summer","AKH-keh","With йу.","a kh k eh"],
+["autumn","GÜ-reh","With йу.","g ü ü r eh"],
+["winter","ʿah","With ду.","ʿ ah"],
+["time","khahn","With йу.","kh ah n"],
+["week","KʼEE-rah","With ду.","kʼ ee r ah"]],
+"f":[
+["to the autumn","GÜ-ren-nah","","g ü ü r eh n n ah"],
+["to the spring","BʿAS-ten-nah","","bʿ a s t eh n n ah"],
+["between","YOO-qʼahh","","y oo qʼ ah hh"]],
+"p":[
+["Between autumn and spring.","GÜ-ren-nah ah, BʿAS-ten-nah ah YOO-qʼahh."]],
+"g":["Between autumn and spring","This is how the Chechen Wikipedia defines winter. It has more than half a million articles, nearly all about villages and made by a program, and others written by hand by a few volunteers."]},
+
+{"n":"The body",
+"w":[
+["head","KOR-tah","With бу.","k oh r t ah"],
+["eye","bʿarg","With бу.","bʿ a r g"],
+["ear","lerg","With ду.","l eh r g"],
+["mouth","BAH-gah","With ду.","b ah g ah"],
+["hand","küg","With ду.","k ü g"],
+["foot","kog","With бу.","k oh g"]],
+"f":[
+["inside","chohh","","ch oh hh"],
+["there usually is/there is","KHÜ-loo","","kh ü l oo"],
+["brain","hheh","","hh eh"],
+["me (touching)/me","sökh","","s ö kh"],
+["hands","KÜ-gahsh","","k ü ü g ah sh"],
+["do not/not","mah","","m ah"],
+["touch","ʿEET-tahh","","ʿ ee t t ah hh"]],
+"p":[
+["Inside the head there usually is a brain.","KOR-tah chohh KHÜ-loo hheh."],
+["Do not touch me with your hands!","sökh KÜ-gahsh mah ʿEET-tahh!"]],
+"g":["Look but do not touch","A man and a woman who are not family do not shake hands or touch each other. If a woman throws her scarf between two men who are fighting, they must stop at once."]},
+
+{"n":"Inside",
+"w":[
+["heart","dog","With ду.","d oh g"],
+["blood","tsʼee","With ду.","tsʼ ee ee"],
+["body","degh","With ду.","d eh gh"],
+["back","booqʼ","With бу.","b oo qʼ"],
+["bone","DA-ʿahkhk","With йу.","d aʿ ah kh k"],
+["soul/my","sah","","s ah"]],
+"f":[
+["earth (the one that does it)/earth","LAT-toh","","l a t t oh"],
+["person","AH-dahm","","ah d ah m"],
+["feeds","QKHOH-boo","","qkh · oh b oo"],
+["mother (the one who does it)/mother","NAH-nahs","","n ah n ah s"]],
+"p":[
+["The earth feeds the person, and the mother feeds the child.","LAT-toh AH-dahm QKHOH-boo, NAH-nahs bayr QKHOH-boo."]],
+"g":["The one who does it carries a mark","латта is “the earth”; лаьтто, “the earth, which does something to another”. нана becomes нанас. It is the mark of the ergative. That is how you know who feeds whom even if the order changes. The sentence is a proverb."]},
+
+{"n":"Health",
+"w":[
+["healthy","MOH-goosh","","m oh g oo sh"],
+["pain/illness","LAH-zahr","","l ah z ah r"],
+["help","ghoh","","gh oh"],
+["companion","NAH-qʼost","With ву.","n ah qʼ oh s t"],
+["sleep","nahb","With йу.","n ah b"],
+["hunger","MAH-tsahl-lah","With йу.","m ah ts ah l l ah"]],
+"f":[
+["are you?/is there?","dooy","","d oo y"],
+["ill","TSOM-goosh","","ts oh m g oo sh"],
+["help (from a companion)/help","NAH-qʼos-tahl-lah","","n ah qʼ oh s t ah l l ah"]],
+"p":[
+["Are you healthy?","MOH-goosh dooy shoo?"],
+["I am ill.","soh TSOM-goosh voo."],
+["I need your help.","SOO-nah hhahn NAH-qʼos-tahl-lah Ö-shoo."]],
+"g":["Asking with a й","To ask a question the order does not change: -й is added to the verb. ду is “is” and дуй, “is it?”; молу, “I drink”, and молий, “do you drink?”. If there is already a word such as муха or мила, there is no need."]},
+
+{"n":"Doing and wanting",
+"w":[
+["to do","dahn","","d ah n"],
+["to eat","DAH-ah","","d ah ah"],
+["to drink","MAH-lah","","m ah l ah"],
+["to lie down","VEE-zhah","","v ee zh ah"],
+["to walk","LEH-lah","","l eh l ah"],
+["work","bolkh","With бу.","b oh l kh"]],
+"f":[
+["want","LA-ah","","l a ah"],
+["to school","SHKOH-leh","","sh k oh l eh"],
+["to go","VAH-khah","","v ah kh ah"],
+["doing","besh","","b eh sh"]],
+"p":[
+["I do not want to go to school.","SOO-nah tsah LA-ah SHKOH-leh VAH-khah."],
+["Where are you working?","MEE-chahh bolkh besh voo hhoh?"]],
+"g":["Verbs with a door","ваха is “to go” if a man goes, йаха, if a woman goes, and даха, if it is a child or an animal. Only some of the verbs change like this. In the dictionary they appear with д-: дан, “to do”, is бан when what you do is болх."]},
+
+{"n":"Love",
+"w":[
+["love","BEH-zahm","With бу.","b eh z ah m"],
+["bride","NOOS-kahl","With ду.","n oo s k ah l"],
+["wedding","LOH-zahr","With ду.","l oh oo z ah r"],
+["flower","ZEH-zahg","With ду.","z eh z ah g"],
+["dance","KHEL-khahr","","kh eh l kh ah r"],
+["beauty","KHAH-zahl-lah","","kh ah z ah l l ah"]],
+"f":[
+["loved (a woman)/loved","YEH-zah","","y eh z ah"],
+["meeting you","DEV-zee-nah","","d eh v z ee n ah"],
+["seems to me","KHEH-tah","","kh eh t ah"]],
+"p":[
+["You are loved by me.","SOO-nah hhoh YEH-zah."],
+["It seems nice to me to meet you.","DEV-zee-nah KHAH-zah KHEH-tah."]],
+"g":["Said to her and to him","To a woman you say Суна хьо йеза, and to a man, Суна хьо веза. At weddings the bride spends the feast standing in a corner, silent and veiled, until a relative of the groom “unties her tongue” by asking her for water."]},
+
+{"n":"The city",
+"w":[
+["city/castle","GHAH-lah","With йу.","gh ah l ah"],
+["village","yoort","With йу.","y oo r t"],
+["street","OO-rahm","With йу.","oo r ah m"],
+["market","BAH-zahr","With йу.","b ah z ah r"],
+["shop","TÜ-kah","","t ü k ah"],
+["bridge","tʼy","","tʼ ah y"]],
+"f":[
+["in Moscow","MOSK-vahh","","m oh s k v ah hh"]],
+"p":[
+["Where is your brother living?","hhahn VAH-shah MEE-chahh ʿahsh voo?"],
+["My brother is living in Moscow.","sahn VAH-shah MOSK-vahh ʿahsh voo."]],
+"g":["Thirteen years without a country","On 23 February 1944 Stalin deported all the Chechens to Central Asia, in cattle trucks and in the middle of winter. Perhaps one in four died. The villages were wiped off the map, and they were not allowed back until 1957."]},
+
+{"n":"The market",
+"w":[
+["money","AHKH-chah","With ду.","ah kh ch ah"],
+["price","mahkh","","m ah kh"],
+["cheap","DOH-rah-khah","","d oh r ah kh ah"],
+["expensive/heavy","DEH-zah","","d eh z ah"],
+["to buy","EH-tsah","","eh ts ah"],
+["sale","YOKH-kahr","","y oh kh k ah r"]],
+"f":[
+["of the ticket","BEE-leh-tahn","","b ee l eh t ah n"]],
+"p":[
+["What is the price of the ticket?","BEE-leh-tahn hoon mahkh boo?"]],
+"g":["A price with a class","мах goes with бу, and that is why the question ends in бу and not in ду. ахча, “money”, comes from the akçe, a silver coin of the Ottoman Turks."]},
+
+{"n":"Clothes",
+"w":[
+["hat","kooy","With бу.","k oo y"],
+["shirt/dress","koch","","k oh ch"],
+["shoe","MAH-chah","With йу.","m ah ch ah"],
+["belt","DÖKH-kah","","d ö kh k ah"],
+["dagger","SHAL-tah","With йу.","sh a l t ah"],
+["sock","PAH-zaht","","p ah z ah t"]],
+"f":[
+["widespread","DAR-zhee-nah","","d a r zh ee n ah"],
+["of men","BOH-zhah-reen","","b oh zh ah r ee ee n"],
+["clothing","BAHR-zahqʼ","","b ah r z ah qʼ"],
+["north","QʼEEL-bah-seh-dah","","qʼ ee l b ah s eh d ah"],
+["in the Caucasus","KAHV-kah-zehh","","k ah v k ah z eh hh"]],
+"p":[
+["The most widespread clothing of men in the North Caucasus.","OOG-gah-reh DAR-zhee-nah BOH-zhah-reen BAHR-zahqʼ QʼEEL-bah-seh-dah KAHV-kah-zehh."]],
+"g":["The чоа","It is about the чоа, the long close-fitting coat with tubes on the chest, which were for carrying gunpowder already measured. The fur hat was not to be touched: to knock off somebody's hat was a deadly insult. The dagger was drawn only if it was going to be used."]},
+
+{"n":"Music",
+"w":[
+["accordion/lute","PON-dahr","","p oh n d ah r"],
+["drum","VOH-tah","With йу.","v oh t ah"],
+["string","merz","With бу.","m eh r z"],
+["voice/sound","ahz","With ду.","ah z"],
+["photo/drawing","soort","","s oo r t"],
+["news","KHAH-bahr","","kh ah b ah r"]],
+"f":[
+["sing/play","LAH-qkhah","","l ah qkh · ah"],
+["take","DAHK-qkhah","","d ah k qkh · ah"]],
+"p":[
+["Sing!","LAH-qkhah"],
+["Take a photo.","soort DAHK-qkhah."]],
+"g":["The three-string lute","The дечиг-пондар is made from a single piece of wood. The илли are epic songs about raids and generous men. The dance, хелхар, is done by a couple who never touch: he, on the tips of his toes; she, as if she were gliding."]},
+
+{"n":"War",
+"w":[
+["war","tʼom","With бу.","tʼ oh m"],
+["peace","MAH-shahr","","m ah sh ah r"],
+["freedom","MAHR-shoh","","m ah r sh oh"],
+["enemy","MOS-tahgh","With ву.","m oh s t ah gh"],
+["weapon","gerz","With ду.","g eh r z"],
+["army","EHS-kahr","","eh s k ah r"]],
+"f":[
+["free","MAHR-shah","","m ah r sh ah"],
+["stay","ʿY-lah","","ʿ ah y l ah"]],
+"p":[
+["Stay free!","MAHR-shah ʿY-lah!"]],
+"g":["Tolstoy was there","Russia took nearly fifty years to subdue the Caucasus, until 1859. Tolstoy, who was a soldier, wrote down two Chechen songs, and at the end of his life he wrote “Hadji Murat”, where the heroes are the mountain people and the Russians burn the village."]},
+
+{"n":"Elders and youngsters",
+"w":[
+["honour","see","With ду.","s ee ee"],
+["agreement","bahrt","With бу.","b ah r t"],
+["quarrel","doh","With ду.","d oh oo"],
+["old","QʼEH-nah","","qʼ eh n ah"],
+["small/young","ZHEE-mah","","zh ee m ah"],
+["teaching","HHEH-khahr","","hh eh kh ah r"]],
+"f":[
+["to the elder","VOK-qkhah-choon","","v oh k qkh · ah ch oo n"],
+["do/day","deh","","d eh"],
+["to the younger","ZHEE-mah-choon","","zh ee m ah ch oo n"],
+["advice","HHEH-khahm","","hh eh kh ah m"],
+["do (with бу)/do","beh","","b eh"]],
+"p":[
+["Do honour to the elder, give advice to the younger.","VOK-qkhah-choon see deh, ZHEE-mah-choon HHEH-khahm beh."]],
+"g":["An assembly without a king","The Chechens had no kings or nobles: they drove out those who tried. They were ruled by clans, the тайпа, more than a hundred of them, with a council of elders. People still say that a Chechen is “free and equal, like the wolf”."]},
+
+{"n":"Proverbs",
+"w":[
+["wing","tʼahm","With бу.","tʼ ah m"],
+["falcon","LEH-chah","With ду.","l eh ch ah"],
+["tree","deett","With ду.","d ee t t"],
+["grass","boots","With йу.","b oo ts"],
+["deep","KʼOR-gah","","kʼ oh r g ah"],
+["high/tall","LEH-qkhah","","l eh qkh · ah"]],
+"f":[
+["without (a brother)/without","VOH-tsoo","","v oh ts oo"],
+["without (a wing)/without","BOH-tsoo","","b oh ts oo"],
+["if there is","KHEEL-chah","","kh ee l ch ah"]],
+"p":[
+["A brother without a brother is a falcon without a wing.","VAH-shah VOH-tsoo VAH-shah – tʼahm BOH-tsoo LEH-chah."],
+["If there is no son, there is usually no roof.","kʼahnt tsah KHEEL-chah, tkhoh tsah KHÜ-loo."]],
+"g":["No brother, no wing","воцу and боцу are the same word, “that does not have”: the first letter changes because ваша goes with ву, and тӏам, with бу. The second proverb is about a house where the sons stayed and the daughters left when they married."]},
+
+{"n":"The country",
+"w":[
+["flag","BY-rahqkh","With йу.","b ah y r ah qkh ·"],
+["world","DÜ-neh","With ду.","d ü n eh"],
+["nart/giant","nart","With ву.","n a r t"],
+["witch","YEH-shahp","With ду.","y eh sh ah p"],
+["king","PAHCH-chahh","","p ah ch ch ah hh"],
+["car","MAH-shen","With йу.","m ah sh eh n"]],
+"f":[
+["Chechens","NOKH-chee","","n oh kh ch ee ee"],
+["of the Caucasus","KAHV-kah-zahn","","k ah v k ah z ah n"],
+["nation/people","qʼahm","","qʼ ah m"],
+["now","HEEN-tsah","","h ee n ts ah"],
+["hearing","KHEH-zahsh","","kh eh z ah sh"],
+["I tell you","HHOO-nah","","hh oo n ah"]],
+"p":[
+["The Chechens are a people of the North Caucasus.","NOKH-chee – QʼEEL-bah-seh-dah KAHV-kah-zahn qʼahm."],
+["Now I do hear you.","HEEN-tsah SOO-nah hhoh KHEH-zahsh voo HHOO-nah."]],
+"g":["The narts","The наьрт are the giants of the legends shared by all the peoples of the Caucasus, the Chechens, the Ossetians and the Circassians. Chechen is related only to Ingush and to Bats, and perhaps, very distantly, to the languages of Dagestan. Nearly two million people speak it."]}],
+
+"poemas":{"titulo":"Texts in Chechen","texto":"A conversation to get to know each other, the beginning of Genesis and some proverbs about the family. Tap a line to see the translation and the words. Many words of the texts do not appear in the lessons.",
+"poemas":[
+{"a":"Wikibooks",
+"n":"Who is she?",
+"d":"a Chechen handbook, 2010",
+"c":"Two people are getting to know each other. It comes from a free handbook started by several volunteers. Notice how ву and йу tell you whether they are talking about a man or a woman.",
+"v":[
+["Peace be with you!","",[["the peace",""],["with you",""]]],
+["And peace be with you!","",[["and",""]]],
+["How are things?","",[["things, affairs",""]]],
+["They are fine, thank you.","",[["well",""]]],
+["Who is he?","",[["who",""]]],
+["He is my brother.","",[["brother",""]]],
+["And who is she?","",[["and",""]]],
+["I do not know her.","",[["known, of a woman",""]]],
+["Where does she live?","",[["living",""]]],
+["She lives at her parents'.","",[["parents",""],["at the home of",""]]],
+["May a happy night come!","",[["may it come",""]]]],
+"q":[
+["Who is he?","My brother","My father","I do not know"],
+["Where does she live?","With her parents","In Moscow","Alone"],
+["What does Муха ду гӏуллакхаш? ask?","How things are going","What time it is","How much it costs"]]},
+
+{"a":"Genesis",
+"n":"Let there be light",
+"d":"chapter 1, 1-4",
+"c":"The beginning of the Bible, put into Chechen by a Tatoeba contributor. Nearly all Chechens are Muslims, and this story is in the Quran too.",
+"v":[
+["In the beginning God created the heavens and the earth.","",[["in the beginning",""],["created",""]]],
+["The earth was empty and in disorder,","",[["empty",""],["in disorder",""],["was",""]]],
+["around it there was deep water and black darkness,","",[["around",""],["deep",""],["darkness",""]]],
+["and the Spirit of God was moving above the waters.","",[["of God",""],["waters",""],["above",""],["moving",""]]],
+["God said: let there be light. Then there was light.","",[["said",""],["light",""],["there was",""]]],
+["When God looked, that light seemed good to him.","",[["when he looked",""],["seemed to him",""]]],
+["Then God separated the light from the darkness.","",[["from the darkness",""],["separated",""]]]],
+"q":[
+["What was the earth like?","Empty and in disorder","Full of trees","Frozen"],
+["How did the light seem to God?","Good","Too strong","Small"],
+["What did he separate it from?","The darkness","The water","The sky"]]},
+
+{"a":"Proverbs",
+"n":"The old and the young",
+"d":"collected in an article of 2022",
+"c":"Chechen proverbs about elders, parents and brothers. Many of them play with two matching halves.",
+"v":[
+["Be modest before the elder and have compassion for the younger.","",[["shame, modesty",""],["have compassion",""]]],
+["A great misfortune came to the one who did not do what the elder said.","",[["what was said",""],["evil, misfortune",""],["came",""]]],
+["The earth feeds the person, and the mother, the child.","",[["feeds",""]]],
+["When the father dies one flower falls from the heart, and when the mother dies two fall.","",[["when he dies",""],["when she dies",""],["flower",""],["falls",""],["heart",""]]],
+["A brother without a brother is a falcon without a wing.","",[["wing",""],["falcon",""]]]],
+"q":[
+["How many flowers fall when the mother dies?","Two","One","None"],
+["What is a brother without a brother?","A falcon without a wing","A wolf without a forest","A house without a roof"]]}]},
+
+"alfabeto":{"texto":"Chechen has been written in Cyrillic since 1938. It has forty-nine letters, because many are pairs of signs: кх, хь, цӏ or аь count as a single one. Here are the ones used in Chechen words; ё, щ, ы, ю and я appear almost only in Russian words. The little stick ӏ, the palochka, is neither an i nor a one. The stress always falls on the first syllable. Tap a letter to see how it sounds and an example.",
+"letras":[
+["","ah","Short or long. At the end it hardly sounds."],
+["","a","The a in cat."],
+["","e","The e in bet."],
+["","ee",""],
+["","o","Almost “uo”."],
+["","ö","Lips for o and tongue for e, as in German schön."],
+["","oo",""],
+["","ü","The French u."],
+["","e","It is е, at the start of a word."],
+["","b",""],
+["","v","Almost a w. After a vowel it blends into it: говр rhymes with “lower” said quickly."],
+["","g",""],
+["","d",""],
+["","zh","The s in measure."],
+["","z",""],
+["short i","y",""],
+["","k",""],
+["","l",""],
+["","m",""],
+["","n",""],
+["","p",""],
+["","r",""],
+["","s",""],
+["","t",""],
+["","f","Only in foreign words."],
+["","ts",""],
+["","ch",""],
+["","sh",""],
+["","gh","The French r, as if gargling."],
+["","kh","The ch in Scottish loch."],
+["","hh","A very strong h, as when you steam up a pane of glass."],
+["","h","A soft breath, the h in hat."],
+["","qkh","A k from far back that ends in kh."],
+["","ʿ","The bottom of the throat closes: the Arabic ع."],
+["","qʼ","A k from far back, with a catch in the throat."],
+["","kʼ","A k that bursts, without air."],
+["","pʼ","A p that bursts."],
+["","tʼ","A t that bursts."],
+["","tsʼ",""],
+["","chʼ",""],
+["hard sign","ʼ","A break, as in “uh-oh!”."]],
+"grupos":[
+"The vowels. With ь after them they are said further forward, with rounded lips if the vowel had them.",
+"These sound the way they look, though the shape misleads you: в is v, н is n, р is r and с is s.",
+"The throat sounds. х, хь and хӏ are three different ones, from the roughest to the softest.",
+"The bursting ones: the throat closes, the consonant is let go and no air comes out. ъ is just the break."],
+"ejemplos":["football","fish"],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Northeast Caucasian",
+"Nakh",
+"Vainakh",
+"Chechen"
+],
+"hablantes": "Nearly 2 million",
+"detalle": "Most live in Chechnya, where it is official together with Russian. There are many in Dagestan, Ingushetia, Kazakhstan, Turkey, Jordan and Georgia, and since the wars of the nineties, in Austria, France, Belgium, Germany and Norway. Children speak it at home, but school is in Russian, and Unesco counts it among the vulnerable languages.",
+"historia": [
+"The Chechens and their neighbours the Ingush have been on the same slope of the Caucasus for thousands of years. Together they call themselves Vainakh, “our people”. Between the 14th and the 18th centuries they filled the high valleys with stone towers, and they gradually went from Christianity and their old gods to Islam.",
+"They resisted Russia from 1785, with Sheikh Mansur, until the defeat of Imam Shamil in 1859. In 1944 Stalin deported them all to Central Asia, and they could not return until 1957. In 1991 they proclaimed the republic of Ichkeria. Two wars, from 1994 to 1996 and from 1999, destroyed Grozny, and Russia regained control.",
+"It was first written in Arabic script, from 1925 in Latin letters and from 1938 in Cyrillic. In 1992 Ichkeria went back to some new Latin letters, which are the ones in the second line of this course. Today only Cyrillic is used, with a spelling reformed in 2020."
+],
+"fuentes": [
+[
+"Wikipedia: Chechen language",
+"https://en.wikipedia.org/wiki/Chechen_language"
+],
+[
+"Wikipedia: Chechens",
+"https://en.wikipedia.org/wiki/Chechens"
+],
+[
+"Wikipedia: Chechen Republic of Ichkeria",
+"https://en.wikipedia.org/wiki/Chechen_Republic_of_Ichkeria"
+]
+]
+},
+
+"arte":"A valley in the Caucasus at sunset: Chechen stone towers, a man in a cherkeska and a woman in red dancing, a wolf on a rock, an eagle and a felt rug with ram's horns",
+
+"creditos":"# Sources of the Chechen course\n\nVariety: common Chechen, in Cyrillic, with the spelling of 2020 (йу, йиша, and not ю, иша).\n\nSentences: none is invented. They are from [Tatoeba](https://tatoeba.org) (CC BY 2.0 FR), from the [Wikibooks](https://en.wikibooks.org/wiki/Chechen) handbook, from the Wikivoyage phrasebooks in English and Russian and from the [Chechen Wikipedia](https://ce.wikipedia.org) (CC BY-SA 4.0), and four are traditional proverbs collected in [Paremias in Arabic and Chechen](https://europeanproceedings.com/article/10.15405/epsbs.2022.11.70), of 2022. Those from Wikipedia are unbroken pieces of a longer sentence. All have been moved into the same spelling (in one, Лу has been corrected to Ло, “snow”, and in another, къиран to кӏиран), and the final vowels that contributors leave out because they are hardly heard have been filled in. We do not know whether everybody who wrote them is a native speaker.\n\nThe translations were written for the course and keep close to the letter.\n\nTexts: the dialogue is made of the sentences of the first two Wikibooks lessons, put one after another; Genesis is from Tatoeba, by YasinEl, and the proverbs, from the same article as those of the lessons.\n\nWords, classes and long vowels: from the [English Wiktionary](https://en.wiktionary.org/wiki/Category:Chechen_lemmas) (CC BY-SA 4.0), which is based on the dictionaries of Matsiev and of Nichols and Vagapov. A few very common ones, such as салам or баркалла, have no entry there.\n\nWriting: Cyrillic. The second line is in the Latin letters adopted by Ichkeria in 1992: ẋ is хь; q, кх; q̇, къ; ġ, гӏ; ə, ъ; j, ӏ. The reading is produced by a program of the course and is approximate: ʼ marks a catch in the throat; ʿ, the sound of the Arabic ع; hh, a very strong h; qkh, a k from far back that ends in kh, and gh, the French r. In conversation the final vowel almost disappears, and the reading does not show it.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them.\n\nFlag (`banderas/ichkeria.svg`): that of the Chechen Republic of Ichkeria, which proclaimed its independence in 1991, in the version with the wolf emblem. It was drawn for the app, with a simplified emblem. The author of the app asked for it. Today's official one is different, green, white and red, with a golden ornament.\n\nCover and border: own drawings, with the stone towers of the mountains, a man and a woman in traditional dress dancing, the wolf, an eagle and a house. The border imitates the felt rugs, истанг.\n\n## Freedom to you\n- Маршалла ду хьоьга! — There is a greeting to you! ([Tatoeba 11347490](https://tatoeba.org/en/sentences/show/11347490), by zama)\n- Доккха баркалла! — A big thank you! ([Tatoeba 3176165](https://tatoeba.org/en/sentences/show/3176165), by astru)\n- Ӏодика йойла! — Goodbye! ([Tatoeba 5952878](https://tatoeba.org/en/sentences/show/5952878), by astru)\n\n## You and I\n- Хьо муха ву? — How are you? (to a man) ([Tatoeba 11348520](https://tatoeba.org/en/sentences/show/11348520), by zama)\n- Хьо муха йу? — How are you? (to a woman) ([Tatoeba 11348521](https://tatoeba.org/en/sentences/show/11348521), by zama)\n- Дика ду, баркалла. — It is well, thank you. ([Wikibooks, *Chechen*](https://en.wikibooks.org/wiki/Chechen))\n\n## Questions\n- Иза мила ву? — Who is he? ([Wikibooks, *Chechen*](https://en.wikibooks.org/wiki/Chechen))\n- Иза мила йу? — Who is she? ([Wikibooks, *Chechen*](https://en.wikibooks.org/wiki/Chechen))\n- Хьо мичахь ӏаш ву? — Where are you living? ([Wikibooks, *Chechen*](https://en.wikibooks.org/wiki/Chechen))\n- Со Соьлжа-ГӀалахь ӏаш ву. — I am living in Grozny. ([Wikibooks, *Chechen*](https://en.wikibooks.org/wiki/Chechen))\n\n## The name\n- Хьан цӏе хӏу йу? — What is your name? ([Wikivoyage, *Chechen phrasebook*](https://en.wikivoyage.org/wiki/Chechen_phrasebook))\n- Салам, сан цӏе Пека ву. — Hello, my name is Pekka. ([Tatoeba 3183428](https://tatoeba.org/en/sentences/show/3183428), by astru)\n\n## Understanding\n- Со ца кхета. — I do not understand. ([Tatoeba 3183562](https://tatoeba.org/en/sentences/show/3183562), by astru)\n- Суна нохчийн мотт ца хаа. — I do not know the Chechen language. ([Wikibooks, *Chechen*](https://en.wikibooks.org/wiki/Chechen))\n- Хӏан-хӏа, суна английн мотт ца хаа. — No, I do not know the English language. ([Tatoeba 3183255](https://tatoeba.org/en/sentences/show/3183255), by astru)\n- Ас нохчийн мотт ца буьйцу. — I do not speak the Chechen language. ([Wikivoyage, *Chechen phrasebook*](https://en.wikivoyage.org/wiki/Chechen_phrasebook))\n\n## The family\n- Иза сан ваша ву. — He is my brother. ([Wikibooks, *Chechen*](https://en.wikibooks.org/wiki/Chechen))\n- Иза сан йиша йу. — She is my sister. ([Wikibooks, *Chechen*](https://en.wikibooks.org/wiki/Chechen))\n- Уьш сан да-нана бу. — They are my parents. ([Wikibooks, *Chechen*](https://en.wikibooks.org/wiki/Chechen))\n\n## People\n- Маршалла ду шуьга! — There is a greeting to you all! ([Tatoeba 11347492](https://tatoeba.org/en/sentences/show/11347492), by zama)\n- Бераш муха ду? — How are the children? ([Tatoeba 11348523](https://tatoeba.org/en/sentences/show/11348523), by zama)\n- Суна лор оьшу. — I need a doctor. ([Wikivoyage in Russian](https://ru.wikivoyage.org/wiki/%D0%A7%D0%B5%D1%87%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B7%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%BD%D0%B8%D0%BA))\n\n## The house\n- Са цӏен тхов цӏи бу. — The roof of my house is red. ([Tatoeba 14124041](https://tatoeba.org/en/sentences/show/14124041), by YasinEl)\n\n## Bread\n- Ас шура молу. — I drink milk. ([Tatoeba 12614632](https://tatoeba.org/en/sentences/show/12614632))\n- Лоьмо жижиг доу. — The lion eats meat. ([Tatoeba 13366364](https://tatoeba.org/en/sentences/show/13366364))\n\n## Drinks\n- Ахь чай молий? — Do you drink tea? ([Tatoeba 13366370](https://tatoeba.org/en/sentences/show/13366370))\n- Моз мерза ду. — Honey is sweet. (article [Моз](https://ce.wikipedia.org/wiki/%D0%9C%D0%BE%D0%B7) of the Chechen Wikipedia)\n\n## From one to six\n- Сан шиъ цициг ду. — I have two cats. ([Tatoeba 3081430](https://tatoeba.org/en/sentences/show/3081430), by astru)\n\n## From seven to a hundred\n- Маса шо ду хьан? — How many years do you have? ([Tatoeba 5952877](https://tatoeba.org/en/sentences/show/5952877), by astru)\n- Цхьаъ, шиъ, кхоъ, диъ, пхиъ, йалх, ворхӏ, бархӏ, исс, итт. — One, two, three, four, five, six, seven, eight, nine, ten. ([Tatoeba 3176171](https://tatoeba.org/en/sentences/show/3176171), by astru)\n\n## Animals\n- Цигахь! — There! ([Tatoeba 14123978](https://tatoeba.org/en/sentences/show/14123978), by YasinEl)\n\n## The wolf and the eagle\n- Аьрзу уггаре а доккха олхазар ду. — The eagle is the biggest bird. (article [Аьрзу](https://ce.wikipedia.org/wiki/%D0%90%D1%8C%D1%80%D0%B7%D1%83) of the Chechen Wikipedia)\n- Борз санна майра. — Brave as a wolf. (article [Борз](https://ce.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D0%B7) of the Chechen Wikipedia)\n\n## Colours\n- Ло кӏай ду. — Snow is white. ([Tatoeba 14124058](https://tatoeba.org/en/sentences/show/14124058), by YasinEl)\n\n## The mountain\n- Ламанан мохк. — A country of mountains. (article [Кавказ](https://ce.wikipedia.org/wiki/%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7) of the Chechen Wikipedia)\n- Ламанан аьрзу. — A mountain eagle. (article [Аьрзу](https://ce.wikipedia.org/wiki/%D0%90%D1%8C%D1%80%D0%B7%D1%83) of the Chechen Wikipedia)\n\n## The sky\n- Йуьхьанца Дала кхоьллира стигалшший, латтий. — In the beginning God created the heavens and the earth. ([Tatoeba 11347280](https://tatoeba.org/en/sentences/show/11347280), by zama)\n\n## Water and fire\n- Дала элира: хуьлийла серло. — God said: let there be light. ([Tatoeba 11347289](https://tatoeba.org/en/sentences/show/11347289), by zama)\n- Тӏаккха серло хилира. — Then there was light. ([Tatoeba 11347289](https://tatoeba.org/en/sentences/show/11347289), by zama)\n\n## The day\n- Де дика дойла! — May the day be good! ([Tatoeba 5952885](https://tatoeba.org/en/sentences/show/5952885), by astru)\n- Суьйре дика йойла! — May the evening be good! ([Tatoeba 5952894](https://tatoeba.org/en/sentences/show/5952894), by astru)\n- Ӏуьйре дика йойла! — May the morning be good! ([Tatoeba 5952881](https://tatoeba.org/en/sentences/show/5952881), by astru)\n- Буьйса декъала йойла! — May the night be happy! ([Tatoeba 5952879](https://tatoeba.org/en/sentences/show/5952879), by astru)\n\n## The week\n- Хьан уггаре хьоме хӏу кӏиран де ду? — Which is your most favourite day of the week? ([Tatoeba 14124056](https://tatoeba.org/en/sentences/show/14124056), by YasinEl)\n\n## The year\n- Гуьйренна а, бӏаьстенна а йукъахь. — Between autumn and spring. (article [Ӏа (шеран зама)](https://ce.wikipedia.org/wiki/%D3%80%D0%B0_%28%D1%88%D0%B5%D1%80%D0%B0%D0%BD_%D0%B7%D0%B0%D0%BC%D0%B0%29) of the Chechen Wikipedia)\n\n## The body\n- Корта чохь хуьлу хье. — Inside the head there usually is a brain. (article [Корта](https://ce.wikipedia.org/wiki/%D0%9A%D0%BE%D1%80%D1%82%D0%B0) of the Chechen Wikipedia)\n- Соьх куьйгаш ма ӏиттахь! — Do not touch me with your hands! ([Wikivoyage in Russian](https://ru.wikivoyage.org/wiki/%D0%A7%D0%B5%D1%87%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B7%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%BD%D0%B8%D0%BA))\n\n## Inside\n- Лаьтто адам кхобу, нанас бер кхобу. — The earth feeds the person, and the mother feeds the child. (proverb, in the article [Paremias in Arabic and Chechen](https://europeanproceedings.com/article/10.15405/epsbs.2022.11.70))\n\n## Health\n- Могуш дуй шу? — Are you healthy? ([Tatoeba 11347753](https://tatoeba.org/en/sentences/show/11347753), by zama)\n- Со цомгуш ву. — I am ill. ([Wikivoyage in Russian](https://ru.wikivoyage.org/wiki/%D0%A7%D0%B5%D1%87%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B7%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%BD%D0%B8%D0%BA))\n- Суна хьан накъосталла оьшу. — I need your help. ([Wikivoyage in Russian](https://ru.wikivoyage.org/wiki/%D0%A7%D0%B5%D1%87%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B7%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%BD%D0%B8%D0%BA))\n\n## Doing and wanting\n- Суна ца лаьа школе ваха. — I do not want to go to school. ([Tatoeba 13705679](https://tatoeba.org/en/sentences/show/13705679), by ninefi)\n- Мичахь болх беш ву хьо? — Where are you working? ([Tatoeba 6321260](https://tatoeba.org/en/sentences/show/6321260), by astru)\n\n## Love\n- Суна хьо йеза. — You are loved by me. ([Tatoeba 6321268](https://tatoeba.org/en/sentences/show/6321268), by astru)\n- Девзина хаза хета. — It seems nice to me to meet you. ([Wikibooks, *Chechen*](https://en.wikibooks.org/wiki/Chechen))\n\n## The city\n- Хьан ваша мичахь ӏаш ву? — Where is your brother living? ([Wikibooks, *Chechen*](https://en.wikibooks.org/wiki/Chechen))\n- Сан ваша Москвахь ӏаш ву. — My brother is living in Moscow. ([Wikibooks, *Chechen*](https://en.wikibooks.org/wiki/Chechen))\n\n## The market\n- Билетан хӏун мах бу? — What is the price of the ticket? ([Tatoeba 6321282](https://tatoeba.org/en/sentences/show/6321282), by astru)\n\n## Clothes\n- Уггаре даьржина божарийн барзакъ Къилбаседа Кавказехь. — The most widespread clothing of men in the North Caucasus. (article [Чоа](https://ce.wikipedia.org/wiki/%D0%A7%D0%BE%D0%B0) of the Chechen Wikipedia)\n\n## Music\n- Лакха! — Sing! ([Tatoeba 14123971](https://tatoeba.org/en/sentences/show/14123971), by YasinEl)\n- Сурт даккха. — Take a photo. ([Tatoeba 14123996](https://tatoeba.org/en/sentences/show/14123996), by YasinEl)\n\n## War\n- Марша ӏайла! — Stay free! ([Tatoeba 3176172](https://tatoeba.org/en/sentences/show/3176172), by astru)\n\n## Elders and youngsters\n- Воккхачун сий де, жимачун хьехам бе. — Do honour to the elder, give advice to the younger. (proverb, in the article [Paremias in Arabic and Chechen](https://europeanproceedings.com/article/10.15405/epsbs.2022.11.70))\n\n## Proverbs\n- Ваша воцу ваша – тӏам боцу леча. — A brother without a brother is a falcon without a wing. (proverb, in the article [Paremias in Arabic and Chechen](https://europeanproceedings.com/article/10.15405/epsbs.2022.11.70))\n- Кӏант ца хилча, тхов ца хуьлу. — If there is no son, there is usually no roof. (proverb, in the article [Paremias in Arabic and Chechen](https://europeanproceedings.com/article/10.15405/epsbs.2022.11.70))\n\n## The country\n- Нохчий – Къилбаседа Кавказан къам. — The Chechens are a people of the North Caucasus. (article [Нохчий](https://ce.wikipedia.org/wiki/%D0%9D%D0%BE%D1%85%D1%87%D0%B8%D0%B9) of the Chechen Wikipedia)\n- Хӏинца суна хьо хезаш ву хьуна. — Now I do hear you. ([Tatoeba 11460482](https://tatoeba.org/en/sentences/show/11460482), by Bamutho)\n"}

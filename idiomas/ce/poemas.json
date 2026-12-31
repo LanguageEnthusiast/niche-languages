@@ -1,0 +1,470 @@
+{
+"titulo": "Textos en checheno",
+"texto": "Una conversación para conocerse, el principio del Génesis y unos refranes sobre la familia. Toca una línea para ver la traducción y las palabras. Muchas palabras de los textos no salen en las lecciones.",
+"poemas": [
+{
+"a": "Wikilibros",
+"n": "¿Quién es ella?",
+"d": "manual de checheno, 2010",
+"c": "Dos personas se van conociendo. Es de un manual libre que empezaron varios voluntarios. Fíjate en cómo ву y йу dicen si se habla de un hombre o de una mujer.",
+"v": [
+[
+"Ассаламу ӏалайкум!",
+"Assalamu jalaykum!",
+"¡La paz sea con vosotros!",
+[
+[
+"ассаламу",
+"assalamu",
+"la paz"
+],
+[
+"ӏалайкум",
+"jalaykum",
+"con vosotros"
+]
+]
+],
+[
+"Ва ӏалайкум ассалам!",
+"Va jalaykum assalam!",
+"¡Y con vosotros la paz!",
+[
+[
+"ва",
+"va",
+"y"
+]
+]
+],
+[
+"Муха ду гӏуллакхаш?",
+"Muxa du ġullaqaş?",
+"¿Cómo van los asuntos?",
+[
+[
+"гӏуллакхаш",
+"ġullaqaş",
+"asuntos"
+]
+]
+],
+[
+"Дика ду, баркалла.",
+"Dika du, barkalla.",
+"Van bien, gracias.",
+[
+[
+"дика",
+"dika",
+"bien"
+]
+]
+],
+[
+"Иза мила ву?",
+"Iza mila vu?",
+"¿Quién es él?",
+[
+[
+"мила",
+"mila",
+"quién"
+]
+]
+],
+[
+"Иза сан ваша ву.",
+"Iza san vaşa vu.",
+"Es mi hermano.",
+[
+[
+"ваша",
+"vaşa",
+"hermano"
+]
+]
+],
+[
+"А иза мила йу?",
+"A iza mila yu?",
+"¿Y quién es ella?",
+[
+[
+"а",
+"a",
+"y"
+]
+]
+],
+[
+"Суна иза ца йовза.",
+"Suna iza ca yovza.",
+"No la conozco.",
+[
+[
+"йовза",
+"yovza",
+"conocida, de mujer"
+]
+]
+],
+[
+"Иза мичахь ӏаш йу?",
+"Iza miçaẋ jaş yu?",
+"¿Dónde vive?",
+[
+[
+"ӏаш",
+"jaş",
+"viviendo"
+]
+]
+],
+[
+"Иза да-нана долчохь ӏаш йу.",
+"Iza da-nana dolçoẋ jaş yu.",
+"Vive en casa de sus padres.",
+[
+[
+"да-нана",
+"da-nana",
+"padres"
+],
+[
+"долчохь",
+"dolçoẋ",
+"en casa de"
+]
+]
+],
+[
+"Буьйса декъала йогӏийла!",
+"Büysa deq̇ala yoġiyla!",
+"¡Que llegue feliz la noche!",
+[
+[
+"йогӏийла",
+"yoġiyla",
+"que llegue"
+]
+]
+]
+],
+"q": [
+[
+"¿Quién es él?",
+"Mi hermano",
+"Mi padre",
+"No lo sé"
+],
+[
+"¿Dónde vive ella?",
+"Con sus padres",
+"En Moscú",
+"Sola"
+],
+[
+"¿Qué pregunta Муха ду гӏуллакхаш?",
+"Cómo van las cosas",
+"Qué hora es",
+"Cuánto cuesta"
+]
+]
+},
+{
+"a": "Génesis",
+"n": "Que haya luz",
+"d": "capítulo 1, 1-4",
+"c": "El principio de la Biblia, puesto en checheno por un colaborador de Tatoeba. Casi todos los chechenos son musulmanes, y esta historia está también en el Corán.",
+"v": [
+[
+"Йуьхьанца Дала кхоьллира стигалшший, латтий.",
+"Yüẋanca Dala qöllira stigalşşiy, lattiy.",
+"Al principio Dios creó los cielos y la tierra.",
+[
+[
+"йуьхьанца",
+"yüẋanca",
+"al principio"
+],
+[
+"кхоьллира",
+"qöllira",
+"creó"
+]
+]
+],
+[
+"Ткъа латта даьсса а, кегарин а дара,",
+"Tq̇a latta dässa a, kegarin a dara,",
+"La tierra estaba vacía y revuelta,",
+[
+[
+"даьсса",
+"dässa",
+"vacía"
+],
+[
+"кегарин",
+"kegarin",
+"en desorden"
+],
+[
+"дара",
+"dara",
+"era, estaba"
+]
+]
+],
+[
+"гобаьккхина кӏорга хи а, ӏаьржа бода а бара,",
+"gobäkqina khorga xi a, järƶa boda a bara,",
+"alrededor había agua profunda y una oscuridad negra,",
+[
+[
+"гобаьккхина",
+"gobäkqina",
+"alrededor"
+],
+[
+"кӏорга",
+"khorga",
+"profunda"
+],
+[
+"бода",
+"boda",
+"oscuridad"
+]
+]
+],
+[
+"ткъа Делан Са хиш тӏехула лелаш дара.",
+"tq̇a Delan Sa xiş thexula lelaş dara.",
+"y el Espíritu de Dios andaba por encima de las aguas.",
+[
+[
+"Делан",
+"Delan",
+"de Dios"
+],
+[
+"хиш",
+"xiş",
+"aguas"
+],
+[
+"тӏехула",
+"thexula",
+"por encima"
+],
+[
+"лелаш",
+"lelaş",
+"andando"
+]
+]
+],
+[
+"Дала элира: хуьлийла серло. Тӏаккха серло хилира.",
+"Dala elira: xüliyla serlo. Thakqa serlo xilira.",
+"Dios dijo: que haya luz. Entonces hubo luz.",
+[
+[
+"элира",
+"elira",
+"dijo"
+],
+[
+"серло",
+"serlo",
+"luz"
+],
+[
+"хилира",
+"xilira",
+"hubo"
+]
+]
+],
+[
+"Дела хьаьжча, цунна и серло дика хийтира.",
+"Dela ẋäƶça, cunna i serlo dika xiytira.",
+"Cuando Dios miró, aquella luz le pareció buena.",
+[
+[
+"хьаьжча",
+"ẋäƶça",
+"cuando miró"
+],
+[
+"хийтира",
+"xiytira",
+"le pareció"
+]
+]
+],
+[
+"Тӏаккха Дала серло боданах къастийра.",
+"Thakqa Dala serlo bodanax q̇astiyra.",
+"Entonces Dios separó la luz de la oscuridad.",
+[
+[
+"боданах",
+"bodanax",
+"de la oscuridad"
+],
+[
+"къастийра",
+"q̇astiyra",
+"separó"
+]
+]
+]
+],
+"q": [
+[
+"¿Cómo estaba la tierra?",
+"Vacía y revuelta",
+"Llena de árboles",
+"Helada"
+],
+[
+"¿Qué le pareció la luz a Dios?",
+"Buena",
+"Demasiado fuerte",
+"Pequeña"
+],
+[
+"¿De qué la separó?",
+"De la oscuridad",
+"Del agua",
+"Del cielo"
+]
+]
+},
+{
+"a": "Refranes",
+"n": "Воккхий а, жима а",
+"d": "recogidos en un artículo de 2022",
+"c": "Refranes chechenos sobre los mayores, los padres y los hermanos. Muchos juegan con dos mitades iguales.",
+"v": [
+[
+"Воккхачух эхь хета, жимачух къахета.",
+"Vokqaçux eẋ xeta, ƶimaçux q̇axeta.",
+"Ten vergüenza ante el mayor y compasión del pequeño.",
+[
+[
+"эхь",
+"eẋ",
+"vergüenza"
+],
+[
+"къахета",
+"q̇axeta",
+"compadece"
+]
+]
+],
+[
+"Воккхачо аьлларг ца динарг, доккхачу вон тӏекхаьчна.",
+"Vokqaço ällarg ca dinarg, dokqaçu von theqäçna.",
+"A quien no hizo lo que dijo el mayor le llegó una gran desgracia.",
+[
+[
+"аьлларг",
+"ällarg",
+"lo dicho"
+],
+[
+"вон",
+"von",
+"mal, desgracia"
+],
+[
+"тӏекхаьчна",
+"theqäçna",
+"llegó"
+]
+]
+],
+[
+"Лаьтто адам кхобу, нанас бер кхобу.",
+"Lätto adam qobu, nanas ber qobu.",
+"La tierra alimenta a la persona, y la madre, al niño.",
+[
+[
+"кхобу",
+"qobu",
+"alimenta"
+]
+]
+],
+[
+"Да велча цхьа зезаг дужу даг тӏера, нана йелча шиъ дужу.",
+"Da velça cẋa zezag duƶu dag thera, nana yelça şiə duƶu.",
+"Cuando muere el padre cae una flor del corazón, y cuando muere la madre caen dos.",
+[
+[
+"велча",
+"velça",
+"al morir él"
+],
+[
+"йелча",
+"yelça",
+"al morir ella"
+],
+[
+"зезаг",
+"zezag",
+"flor"
+],
+[
+"дужу",
+"duƶu",
+"cae"
+],
+[
+"даг",
+"dag",
+"corazón"
+]
+]
+],
+[
+"Ваша воцу ваша – тӏам боцу леча.",
+"Vaşa vocu vaşa – tham bocu leça.",
+"Un hermano sin hermano es un halcón sin ala.",
+[
+[
+"тӏам",
+"tham",
+"ala"
+],
+[
+"леча",
+"leça",
+"halcón"
+]
+]
+]
+],
+"q": [
+[
+"¿Cuántas flores caen cuando muere la madre?",
+"Dos",
+"Una",
+"Ninguna"
+],
+[
+"¿Qué es un hermano sin hermano?",
+"Un halcón sin ala",
+"Un lobo sin bosque",
+"Una casa sin techo"
+]
+]
+}
+]
+}
