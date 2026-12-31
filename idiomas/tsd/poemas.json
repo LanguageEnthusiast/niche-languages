@@ -1,0 +1,556 @@
+{
+"titulo": "Textos en tsakonio",
+"texto": "Una canción muy antigua, una carta de hace casi doscientos años y tres cuentos de una sola frase. Toca una línea para ver la traducción y las palabras. Muchas palabras de los textos no salen en las lecciones.",
+"poemas": [
+{
+"a": "Canción popular",
+"n": "El ruiseñor",
+"d": "tradicional",
+"c": "La canción más conocida de Tsakonia. A un pájaro bien cuidado se le sube el moscatel a la cabeza, se le abre la jaula y se va. El dueño lo persigue haciéndole promesas.",
+"v": [
+[
+"Πουλάτσ̑ι έμα έχα τ̔ο κουιβί τσ̑αι μερουτέ νι έμα έχα.",
+"Pouláći éma écha tʰo kouiví ćai merouté ñi éma écha.",
+"Tenía un pajarito en la jaula, y lo tenía manso.",
+[
+[
+"πουλάτσ̑ι",
+"pouláći",
+"pajarito"
+],
+[
+"κουιβί",
+"kouiví",
+"jaula"
+],
+[
+"μερουτέ",
+"merouté",
+"amansado"
+]
+]
+],
+[
+"Ταχίγα νι έμα ζάχαρι, ποϊκίχα νι έμα μόσκο,",
+"Tachíga ñi éma záchari, poikícha ñi éma mósko,",
+"Le daba de comer azúcar, le daba de beber moscatel,",
+[
+[
+"ταχίγα",
+"tachíga",
+"dando de comer"
+],
+[
+"ζάχαρι",
+"záchari",
+"azúcar"
+],
+[
+"ποϊκίχα",
+"poikícha",
+"dando de beber"
+],
+[
+"μόσκο",
+"mósko",
+"moscatel"
+]
+]
+],
+[
+"τσ̑αι από το μόσκο το περσού τσ̑αι από τα νυρωδία",
+"ćai apó to mósko to persoú ćai apó ta ñyrodía",
+"y de tanto moscatel y de su aroma",
+[
+[
+"περσού",
+"persoú",
+"mucho"
+],
+[
+"νυρωδία",
+"ñyrodía",
+"olor"
+]
+]
+],
+[
+"εσκανταλίστε το κουιβί τσ̑' εφύντζε μι τ' αηδόνι.",
+"eskandalíste to kouiví ć' efýndze mi t' aidóñi.",
+"se abrió la jaula y se me fue el ruiseñor.",
+[
+[
+"εσκανταλίστε",
+"eskandalíste",
+"se soltó, se alborotó"
+],
+[
+"αηδόνι",
+"aidóñi",
+"ruiseñor"
+]
+]
+],
+[
+"Τσ̑' αφέγκη νι έκι τσ̑υνηγού με το κουιβί τ̔ο χέρε:",
+"Ć' aféngi ñi éki ćyñigoú me to kouiví tʰo chére:",
+"Y el dueño lo perseguía con la jaula en la mano:",
+[
+[
+"αφέγκη",
+"aféngi",
+"señor, dueño"
+],
+[
+"τσ̑υνηγού",
+"ćyñigoú",
+"persiguiendo"
+]
+]
+],
+[
+"«Έα, πουλί, τ̔ον τόπο ντι, έα τ̔α κατοικία ντι,",
+"«Éa, poulí, tʰon tópo di, éa tʰa katoikía di,",
+"«Ven, pájaro, a tu sitio, ven a tu casa,",
+[
+[
+"τόπο",
+"tópo",
+"lugar"
+],
+[
+"κατοικία",
+"katoikía",
+"casa"
+]
+]
+],
+[
+"να άτσου τα κουδούνια ντι, να βάλου άβα τσ̑αινούρτζα.»",
+"na átsou ta koudoúñia di, na válou áva ćainoúrdza.»",
+"que te cambie los cascabeles y te ponga otros nuevos.»",
+[
+[
+"άτσου",
+"átsou",
+"cambie"
+],
+[
+"κουδούνια",
+"koudoúñia",
+"cascabeles"
+],
+[
+"τσ̑αινούρτζα",
+"ćainoúrdza",
+"nuevos"
+]
+]
+]
+],
+"q": [
+[
+"¿Qué bebía el pájaro?",
+"Moscatel",
+"Agua",
+"Leche"
+],
+[
+"¿Qué hizo al final?",
+"Escaparse",
+"Dormirse",
+"Cantar"
+],
+[
+"¿Qué le promete el dueño?",
+"Cascabeles nuevos",
+"Más azúcar",
+"Otra jaula"
+]
+]
+},
+{
+"a": "El pope Antonis",
+"n": "A mi hermano el pope",
+"d": "carta de Leonidio, 1833",
+"c": "Un sacerdote escribe a otro. Les han pedido palabras tsakonias para estudiarlas, y él las manda, pero acaba de perder a su nieto. Es uno de los primeros textos largos en esta lengua.",
+"v": [
+[
+"Αϊθή μι παπά, ντ' ένι χαιρεκίζου.",
+"Aithí mi papá, d' éñi chairekízou.",
+"Hermano mío pope, te saludo.",
+[
+[
+"παπά",
+"papá",
+"pope, cura"
+],
+[
+"χαιρεκίζου",
+"chairekízou",
+"saludando"
+]
+]
+],
+[
+"Εμαθήκα τον καλέ ντι ερχομό τσ̑' εχαρήμα.",
+"Emathíka ton kalé di erchomó ć' echaríma.",
+"Supe de tu buena llegada y me alegré.",
+[
+[
+"εμαθήκα",
+"emathíka",
+"aprendí, supe"
+],
+[
+"ερχομό",
+"erchomó",
+"llegada"
+],
+[
+"εχαρήμα",
+"echaríma",
+"me alegré"
+]
+]
+],
+[
+"Απολ̣ύκαμέ ντι τσ̑αι κ̔αμπόσε λέξε γραφτέ τ̔α γρούσσα νάμου.",
+"Apoḷýkamé di ćai kʰambóse léxe grafté tʰa groússa námou.",
+"Te enviamos también unas cuantas palabras escritas en nuestra lengua.",
+[
+[
+"απολ̣ύκαμέ",
+"apoḷýkamé",
+"enviamos"
+],
+[
+"κ̔αμπόσε",
+"kʰambóse",
+"unas cuantas"
+],
+[
+"λέξε",
+"léxe",
+"palabras"
+],
+[
+"γραφτέ",
+"grafté",
+"escritas"
+]
+]
+],
+[
+"Έμαϊ θέντε να γράψομε πάσοι,",
+"Émai thénde na grápsome pásoi,",
+"Queríamos escribir muchas,",
+[
+[
+"θέντε",
+"thénde",
+"queriendo"
+],
+[
+"πάσοι",
+"pásoi",
+"muchas"
+]
+]
+],
+[
+"αμή ενίου μ' ερέτσ̑ε ο θάνατε του εγγόνου μι",
+"amí eñíou m' eréće o thánate tou engónou mi",
+"pero a mí me encontró la muerte de mi nieto",
+[
+[
+"ενίου",
+"eñíou",
+"a mí"
+],
+[
+"ερέτσ̑ε",
+"eréće",
+"encontró"
+],
+[
+"θάνατε",
+"thánate",
+"muerte"
+],
+[
+"εγγόνου",
+"engónou",
+"del nieto"
+]
+]
+],
+[
+"τσ̑αι μ' εφαρμακούτσ̑ε α κίκρα τα φύα τα καρδία μι όα.",
+"ćai m' efarmakoúće a kíkra ta fýa ta kardía mi óa.",
+"y la amargura me envenenó todas las hojas del corazón.",
+[
+[
+"εφαρμακούτσ̑ε",
+"efarmakoúće",
+"envenenó"
+],
+[
+"κίκρα",
+"kíkra",
+"amargura"
+],
+[
+"φύα",
+"fýa",
+"hojas"
+]
+]
+],
+[
+"Εμοζάτσ̑ε α ψούχα μι, αϊθή μι.",
+"Emozáće a psoúcha mi, aithí mi.",
+"Me dolió el alma, hermano mío.",
+[
+[
+"εμοζάτσ̑ε",
+"emozáće",
+"dolió"
+],
+[
+"ψούχα",
+"psoúcha",
+"alma"
+]
+]
+],
+[
+"Ο Θεό ν̂' εδούτσ̑ε, ο Θεό ν̂' άντζε.",
+"O Theó ñ' edoúće, o Theó ñ' ándze.",
+"Dios lo dio, Dios se lo llevó.",
+[
+[
+"Θεό",
+"Theó",
+"Dios"
+],
+[
+"άντζε",
+"ándze",
+"tomó"
+]
+]
+],
+[
+"Σα συμμαζουθούμε, έμε γράφουντε πάλι.",
+"Sa symmazouthoúme, éme gráfounde páli.",
+"Cuando nos repongamos, escribiremos otra vez.",
+[
+[
+"συμμαζουθούμε",
+"symmazouthoúme",
+"nos recojamos"
+],
+[
+"γράφουντε",
+"gráfounde",
+"escribiendo"
+]
+]
+],
+[
+"Κα ανταμώση να δει ο Θεό.",
+"Ka andamósi na dei o Theó.",
+"Que Dios nos dé un buen reencuentro.",
+[
+[
+"ανταμώση",
+"andamósi",
+"encuentro"
+],
+[
+"δει",
+"dei",
+"dé"
+]
+]
+]
+],
+"q": [
+[
+"¿Qué manda con la carta?",
+"Palabras escritas en tsakonio",
+"Dinero",
+"Un cuento"
+],
+[
+"¿Quién ha muerto?",
+"Su nieto",
+"Su hermano",
+"Su mujer"
+],
+[
+"¿Qué harán más adelante?",
+"Escribir otra vez",
+"Marcharse",
+"Olvidar la lengua"
+]
+]
+},
+{
+"a": "Fábulas de Esopo",
+"n": "Tres cuentos de una frase",
+"d": "contadas en Tyros",
+"c": "Comienzos de fábulas de Esopo, el esclavo que contaba historias de animales en el siglo VI antes de Cristo, dichos en la lengua de Tyros.",
+"v": [
+[
+"Νία κ̔αβουρίνα έκι ποία το περίπατε σι",
+"Ñía kʰavourína éki poía to perípate si",
+"Una cangreja daba su paseo",
+[
+[
+"κ̔αβουρίνα",
+"kʰavourína",
+"cangreja"
+],
+[
+"ποία",
+"poía",
+"haciendo, una hembra"
+],
+[
+"περίπατε",
+"perípate",
+"paseo"
+]
+]
+],
+[
+"με το καμπζιούλι σι, το μιτσή κ̔αβουράτσ̑ι, τ̔α βραχάτζα τ̔ο χειόθασσε.",
+"me to kambzioúli si, to mitsí kʰavouráći, tʰa vrachádza tʰo cheióthasse.",
+"con su hijito, el pequeño cangrejito, por las rocas de la orilla.",
+[
+[
+"καμπζιούλι",
+"kambzioúli",
+"hijito"
+],
+[
+"κ̔αβουράτσ̑ι",
+"kʰavouráći",
+"cangrejito"
+],
+[
+"βραχάτζα",
+"vrachádza",
+"rocas"
+],
+[
+"χειόθασσε",
+"cheióthasse",
+"orilla del mar"
+]
+]
+],
+[
+"Ο Προμηθέα, άμα τσ̑αι επράε τον άντρωπο,",
+"O Promithéa, áma ćai epráe ton ándropo,",
+"Prometeo, cuando modeló al hombre,",
+[
+[
+"άμα",
+"áma",
+"cuando"
+],
+[
+"επράε",
+"epráe",
+"modeló"
+]
+]
+],
+[
+"ν̂' εκρεμάτσ̑ε δύου πουγκάλια.",
+"ñ' ekremáće dýou poungália.",
+"le colgó dos bolsas.",
+[
+[
+"εκρεμάτσ̑ε",
+"ekremáće",
+"colgó"
+],
+[
+"πουγκάλια",
+"poungália",
+"bolsas"
+]
+]
+],
+[
+"Νία βοά κάκοιε οράτσ̑ε ένα παπόρι να βουλιάζει",
+"Ñía voá kákoie oráće éna papóri na vouliázei",
+"Una vez alguien vio un barco que se hundía",
+[
+[
+"βοά",
+"voá",
+"vez"
+],
+[
+"κάκοιε",
+"kákoie",
+"alguien"
+],
+[
+"βουλιάζει",
+"vouliázei",
+"se hunde"
+]
+]
+],
+[
+"τσ̑αι λογίστε ότσι οι θεοί ήγκιαϊ πρεσσιού άδιτσ̑οι.",
+"ćai logíste ótsi oi theoí íngiai pressioú ádićoi.",
+"y pensó que los dioses eran muy injustos.",
+[
+[
+"λογίστε",
+"logíste",
+"pensó"
+],
+[
+"ότσι",
+"ótsi",
+"que"
+],
+[
+"άδιτσ̑οι",
+"ádićoi",
+"injustos"
+]
+]
+]
+],
+"q": [
+[
+"¿Por dónde pasean los cangrejos?",
+"Por las rocas de la orilla",
+"Por el bosque",
+"Por la plaza"
+],
+[
+"¿Cuántas bolsas colgó Prometeo?",
+"Dos",
+"Una",
+"Tres"
+],
+[
+"¿Cómo eran los dioses, según el que miraba?",
+"Injustos",
+"Valientes",
+"Pequeños"
+]
+]
+}
+]
+}

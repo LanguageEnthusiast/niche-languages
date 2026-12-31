@@ -1,0 +1,30 @@
+{
+"familia": [
+"Indoeuropea",
+"Helénica",
+"Griego dorio",
+"Laconio",
+"Tsakonio"
+],
+"hablantes": "Entre unos cientos y 2.000",
+"detalle": "Lo hablan en Leonidio, Tyros y otros pueblos de Arcadia, entre el monte Parnón y el mar, casi solo personas mayores de cincuenta años. No es oficial, y se enseña poco y por voluntarios. La Unesco lo da por lengua en peligro crítico, el último grado antes de desaparecer. Muchos griegos lo consideran un dialecto, pero quien habla griego no lo entiende.",
+"historia": [
+"Hace tres mil años los dorios ocuparon el sur del Peloponeso, y su ciudad más fuerte fue Esparta. Hablaban laconio, un griego que decía a donde Atenas decía e. Cuando Alejandro y sus herederos extendieron el griego común, los demás dialectos se fueron apagando. El laconio aguantó en las montañas.",
+"Los tsakonios aparecen con ese nombre en el siglo X. Entonces su tierra llegaba hasta el sur del Peloponeso, y daban soldados a Bizancio. En 1668 el viajero turco Evliya Çelebi apuntó sus primeras treinta y cinco palabras. En 1826 Ibrahim Pachá quemó Prastós, la capital, y la gente bajó a la costa.",
+"Un filólogo alemán, Michael Deffner, demostró en 1881 que la lengua viene del laconio antiguo. En el siglo XX la escuela, la carretera y la televisión la fueron arrinconando. Hoy hay un archivo tsakonio, clases por internet y un proyecto digital con diccionario y traductor."
+],
+"fuentes": [
+[
+"Wikipedia: Tsakonian language",
+"https://en.wikipedia.org/wiki/Tsakonian_Greek"
+],
+[
+"Tsakonian Digital Vault",
+"https://jgchaparro.github.io/tsakonian_digital_vault/"
+],
+[
+"El portal de la lengua griega: textos tsakonios",
+"https://www.greek-language.gr/greekLang/modern_greek/studies/dialects/thema_b_12/texts.html"
+]
+]
+}

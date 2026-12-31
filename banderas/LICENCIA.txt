@@ -1,3 +1,4 @@
+tsakonia.svg está dibujada para la app: el escudo espartano con la lambda, sobre carmesí, y un friso dórico. No es oficial.
 ichkeria.svg está dibujada para la app con el diseño de la bandera de la República Chechena de Ichkeria, con el escudo del lobo simplificado.
 prusia.svg está dibujada para la app con el diseño de la bandera del Reino de Prusia, con el águila simplificada.
 spqr.svg es un dibujo propio, hecho para la app, con el águila de las legiones y las letras SPQR.

@@ -1,0 +1,886 @@
+{"niveles":[
+["Bread and water","Greetings, family, the house, food, numbers, animals, the body and the weather."],
+["The phalanx","Describing, speaking, coming and going, school, the fields, feelings, love, feasts and the past."],
+["The law of Lycurgus","Giving orders, arguing, shopping, the sea, the laws, proverbs and the language itself."]],
+
+"lecciones":[
+{"n":"Good hour",
+"w":[
+["good","kah-LEH","","k ah l eh"],
+["day","nah-MEH-rah","With α.","n ah m eh r ah"],
+["evening","es-PEH-rah","With α.","eh s p eh r ah"],
+["dawn","ksee-MEH-roo-mah","With το.","ks ee m eh r oo · m ah"],
+["hour/time","OO-rah","With α.","oo · r ah"],
+["well (when greeting)/welcome","kah-OOR","","k ah oo · r"]],
+"f":[
+["well/good","kah","","k ah"],
+["you came/you arrived","eh-KAH-nah-teh","","eh k ah n ah t eh"],
+["our/us","NAH-moo","","n ah m oo ·"]],
+"p":[
+["Good day!","kah nah-MEH-rah!"],
+["Good evening!","kah es-PEH-rah!"],
+["Good hour!","OO-rah kah!"],
+["Welcome!","kah-OOR eh-KAH-nah-teh!"],
+["A good dawn to us!","kah-LEH NAH-moo ksee-MEH-roo-mah!"]],
+"g":["The language of Sparta","It is the only living language that comes from Doric, the Greek of the Spartans. The other varieties of today come from the common Greek spread by Alexander. A Greek does not understand Tsakonian. Ούρα κα, “good hour”, is used to say goodbye, and Καλέ νάμου ξημέρουμα, to wish somebody good night."]},
+
+{"n":"You and I",
+"w":[
+["I","eh-ZOO","","eh z oo ·"],
+["you (one person)/you","eh-KYOO","","eh ky · oo ·"],
+["we","eh-NYEE","","eh ny ee ·"],
+["you (several people)/you","eh-MOO","","eh m oo ·"],
+["he/that one","eh-TEE-neh","","eh t ee n eh"],
+["she/that one","eh-TEE-nah","","eh t ee n ah"]],
+"f":[
+["am/I am","EH-nyee","","eh ny ee"],
+["are/you are","EH-see","","eh s ee"],
+["how","pʰoor","","pʰ oo · r"]],
+"p":[
+["How are you?","pʰoor EH-see?"],
+["I am well.","eh-ZOO kah EH-nyee."]],
+"g":["Pure Doric","εζού is the egó of the ancient Greeks, and ένι, their eimí. In Greek you ask with a semicolon: Π̔ουρ έσι; is “how are you?”. The sign ̔ above π̔ asks for a puff of air after the p."]},
+
+{"n":"Questions",
+"w":[
+["what","tsee","","ts · ee"],
+["who","PEE-eh","","p ee · eh"],
+["where","kyah","","ky · ah"],
+["when","POH-teh","","p oh t eh"],
+["because/why","yah-TSEE","","y · ah ts · ee"],
+["how much","POH-seh","","p oh s eh"]],
+"f":[
+["is","EH-nee","","eh n ee"],
+["grandfather","pah-POO","","p ah p · oo ·"],
+["and/also","cheh","","ch · eh ·"],
+["when (before a vowel)/when","POH-ter","","p oh t eh r"]],
+"p":[
+["What is it, grandfather?","tsee EH-nee, pah-POO?"],
+["Grandfather, where are you?","pah-POO, kyah EH-see?"],
+["And when is it?","cheh POH-ter EH-nee?"]],
+"g":["The r of the Spartans","πότε becomes πότερ before a vowel. That r is an ancient s: the Spartans already said r where the other Greeks said s at the end. ένι is “I am”, and έν̇ι, with a little dot, “he is”: the dot says that the n does not soften into ny."]},
+
+{"n":"The family",
+"w":[
+["mother","MAH-tee","With α.","m ah t ee"],
+["father","ah-FEN-gee","With ο.","ah f eh ng · ee"],
+["son","ee-ZEH","With ο.","ee z eh"],
+["daughter/girl","SAH-tee","With α.","s ah t ee"],
+["brother","ah-ee-THEE","With ο.","ah ee th ee"],
+["sister","ah-ee-THAH","With α.","ah ee th ah"]],
+"f":[
+["the (with α)/the","ah","","ah"],
+["the (with το)/the/it","toh","","t oh"],
+["child","kahmb-ZEE","","k ah mb · z ee"],
+["changing (a woman)/changing","AH-sah","","ah s · ah"],
+["having","EH-khoo","","eh kh oo ·"],
+["was/there was","EH-kee","","eh k ee"],
+["one (with α)/a","NYEE-ah","","ny ee ah"]],
+"p":[
+["The mother is changing the child.","ah MAH-tee EH-nee AH-sah toh kahmb-ZEE."],
+["I had a sister.","EH-khoo EH-kee NYEE-ah ah-ee-THAH."]],
+"g":["I am seeing, I was having","You do not say “I see” but “I am seeing”, and “he had” is έχου έκι, “having he was”. No other variety of Greek does this. The form changes with a man or a woman speaking: he says έχου, and she, έχα."]},
+
+{"n":"More family",
+"w":[
+["grandmother","mah-MOO","With α.","m ah m oo ·"],
+["aunt","TSEE-ah","With α.","ts · ee ah"],
+["woman","goo-NEH-kah","With α.","g oo · n eh · k ah"],
+["person","AHND-roh-poh","With ο.","ah nd · r oh p oh"],
+["old man","YEH-roo","With ο.","y eh r oo ·"],
+["friend (a woman)/friend","thee-leh-NAH-dhah","With α.","th ee l eh n ah dh ah"]],
+"f":[
+["the (whom)/the","tah","","t ah"],
+["remembering","thee-nyee-KʰOO-meh-neh","","th ee ny ee kʰ oo · m eh n eh"],
+["happened","eh-NAH-tʰeh","","eh n ah tʰ eh"],
+["Michalia","mee-khah-LYAH","","m ee kh ah ly · ah"]],
+"p":[
+["I am an old man.","YEH-roo EH-nyee."],
+["I am remembering aunt Michalia.","EH-nyee thee-nyee-KʰOO-meh-neh tah TSEE-ah mee-khah-LYAH."],
+["And what happened, my friend?","cheh tsee eh-NAH-tʰeh, thee-leh-NAH-dhah?"]],
+"g":["Women of Sparta","In Sparta girls ran, wrestled and threw the discus like the boys, and they could own land. Lycurgus, the lawgiver, wanted strong mothers for strong sons. The rest of Greece was scandalised."]},
+
+{"n":"The house",
+"w":[
+["house","CHEH-ah","With α.","ch · eh ah"],
+["door","POH-reh","With ο.","p oh r eh"],
+["window","pah-nah-THOO-ree","With το.","p ah n ah th oo · r ee"],
+["neighbourhood","yee-toh-NYEE-ah","With α.","y ee · t oh ny ee ah"],
+["bed","CHEE-tah","With α.","ch · ee · t ah"],
+["hut","kah-LYOO-tchee","With το.","k ah ly · oo · tch · ee"]],
+"f":[
+["your","dee","","d · ee"],
+["close","KLYEE-eh","","k ly ee · eh"],
+["the (him or it)/the","ton","","t oh n"]],
+"p":[
+["Where is your house?","kyah EH-nee ah CHEH-ah dee?"],
+["Close the door.","KLYEE-eh ton POH-reh."]],
+"g":["Houses without ornament","A law of Lycurgus ordered that ceilings be made with the axe alone and doors with the saw alone, so that nobody could show off. Those of Leonidio, centuries later, are something else: the white tower houses of rich merchants."]},
+
+{"n":"Bread",
+"w":[
+["bread","AHN-deh","With ο.","ah nd · eh"],
+["meat","KREE-eh","With το.","k r ee eh"],
+["fish","PSAH-zhee","With το.","ps ah zh ee"],
+["cheese","AHR-too-mah","With το.","ah r t oo · m ah"],
+["oil","AH-ee","With το.","ah ee"],
+["food","shoh-MOH","With το.","sh oh m oh"]],
+"f":[
+["it (before a vowel)/it","ny","","ny"],
+["you ate","eh-fah-EE-cheh-reh","","eh f ah ee ch · eh r eh"],
+["all (with ο)/all","OH-leh","","oh l eh"],
+["you warmed","eh-shoh-NYEE-eh-reh","","eh sh oh ny ee eh r eh"]],
+"p":[
+["Did you eat all the bread?","ny eh-fah-EE-cheh-reh OH-leh ton AHN-deh?"],
+["Did you warm the food?","ny eh-shoh-NYEE-eh-reh toh shoh-MOH?"]],
+"g":["The black broth","The Spartans ate together every night, because they had to, and each one put in barley, wine, cheese and figs. The famous dish was a black broth of pig's blood and vinegar. A foreigner tasted it and said that now he understood why they did not mind dying."]},
+
+{"n":"Drinks",
+"w":[
+["water","EE-oh","With το.","ee oh"],
+["milk","gah","With το.","g ah"],
+["wine","krah-SEE","With το.","k r ah s ee"],
+["coffee","kah-FEH","With ο.","k ah f eh"],
+["honey","MEH-lyee","With το.","m eh ly ee"],
+["glass","poh-KEE-ree","With το.","p oh k ee r ee"]],
+"f":[
+["brought","eh-NEND-zeh","","eh n eh nd · z eh"],
+["a/one","EH-nah","","eh n ah"],
+["little jug","BREE-chee","","b · r ee ch · ee"],
+["full","yoh-MAH-kyoo","","y · oh m ah ky · oo ·"]],
+"p":[
+["He brought us a little jug full of milk.","eh-NEND-zeh NAH-moo EH-nah BREE-chee yoh-MAH-kyoo gah."]],
+"g":["A very old water","The Greeks of today call water neró. The Tsakonians call it ύο, the ancient hýdor of “hydraulic” and “dehydrated”. They also keep άντε, “bread”, from ártos, when the others say psomí."]},
+
+{"n":"From two to seven",
+"w":[
+["two","DHEE-oo","","dh ee oo ·"],
+["three","TCHEE-ah","","tch · ee ah"],
+["four","TEH-seh-rah","","t eh s · eh r ah"],
+["five","PEN-deh","","p eh nd · eh"],
+["six","EH-kseh","","eh ks eh"],
+["seven","ef-TAH","","eh f t ah"]],
+"f":[
+["lasted","eh-kʰon-DOO-cheh","","eh kʰ oh nd · oo · ch · eh"],
+["three (with ο and α)/three","tchee","","tch · ee ·"],
+["months","MEE-nee","","m ee n ee ·"]],
+"p":[
+["It lasted three months.","eh-kʰon-DOO-cheh tchee MEE-nee."]],
+"g":["A three that changes","You say τσ̌ει with the words that take ο and α, and τσ̌ία with those that take το. There was a reason to count well: Spartan soldiers slept and fought in fixed groups, and in the phalanx each shield covered half of the companion on the left."]},
+
+{"n":"From eight to a hundred",
+"w":[
+["eight","okh-TOH","","oh kh t oh"],
+["nine","eh-NEE-ah","","eh n ee ah"],
+["ten","DHEH-kah","","dh eh k ah"],
+["twenty","EE-koh-see","","ee · k oh s ee"],
+["thirty","TRYAHN-dah","","t ry · ah nd · ah"],
+["hundred","eh-kah-TOH","","eh k ah t oh"]],
+"f":[
+["years old","khroh-NOO","","kh r oh n oo ·"]],
+"p":[
+["A child ten years old.","DHEH-kah khroh-NOO kahmb-ZEE."]],
+"g":["At seven","At seven the Spartan boy left home to live with others of his age: barefoot, with a single cloak and hungry, so that he would learn to find his own food. It was called the agogé, and it lasted until twenty. At that age you could join the common table, if nobody voted against you."]},
+
+{"n":"Farm animals",
+"w":[
+["dog","KOO-eh","With ο.","k oo · eh"],
+["cat","kah-TCHOO-ah","With α.","k ah tch · oo · ah"],
+["donkey","OH-neh","With ο.","oh n eh"],
+["cow","KOO-lyee-kah","With α.","k oo · ly ee k ah"],
+["goat","YEE-dhah","With α.","y ee dh ah"],
+["hen","KOH-tʰah","With α.","k oh tʰ ah"]],
+"f":[
+["chasing (a female)/chasing","chee-nyee-GOO-ah","","ch · ee ny ee g oo · ah"],
+["the (whom, several)/of the","too","","t oo ·"],
+["mice","pʰon-gee-CHEE","","pʰ oh ng · ee ch · ee ·"],
+["went","eh-ZAH-cheh","","eh z ah ch · eh"],
+["the (with ο)/the","oh","","oh"],
+["own","dhee-KOH","","dh ee k oh"]],
+"p":[
+["The cat is chasing the mice.","ah kah-TCHOO-ah EH-nee chee-nyee-GOO-ah too pʰon-gee-CHEE."],
+["Our own dog went too.","eh-ZAH-cheh cheh oh dhee-KOH NAH-moo KOO-eh."]],
+"g":["A v three thousand years old","“Lamb” is βάννε. That v is the digamma, a letter that Greek lost before Plato and that the Tsakonians still pronounce in this word. Laconian dogs, by the way, were the most sought after in Greece for hunting."]},
+
+{"n":"Wild animals",
+"w":[
+["wolf","LYOO-koh","With ο.","ly · oo · k oh"],
+["fox","ah-leh-POO","With α.","ah l eh p oo ·"],
+["hare","ah-GOH","With ο.","ah g oh"],
+["bird","poo-LYEE","With το.","p oo · ly ee"],
+["eagle","ah-ee-TEH","With ο.","ah ee t eh"],
+["lion","lyon-DAH-ree","With το.","ly · oh nd · ah r ee"]],
+"f":[
+["we were saved","eh-SOOS-mah-ee","","eh s oo · s m ah ee"],
+["from","ah-POH","","ah p oh"],
+["mouth","TʰOO-mah","","tʰ oo · m ah"],
+["wolf (whose)/wolf","LYOO-koo","","ly · oo · k oo ·"]],
+"p":[
+["We were saved from the mouth of the wolf.","eh-SOOS-mah-ee ah-POH toh TʰOO-mah too LYOO-koo."]],
+"g":["The boy's fox","They tell that a Spartan boy stole a fox and hid it under his cloak. He was questioned, and the fox was biting his belly. He said nothing, and fell down dead rather than be found out. Whoever stole was punished only for being clumsy."]},
+
+{"n":"The body",
+"w":[
+["head","tsoo-FAH","With α.","ts · oo · f ah"],
+["eye","eh-psee-LEH","With ο.","eh ps ee l eh"],
+["ear","ah-voo-TAH-nah","With α.","ah v oo · t ah n ah"],
+["hand","KHEH-rah","With α.","kh eh r ah"],
+["foot","POO-ah","With ο.","p oo · ah"],
+["heart","kahr-DHEE-ah","With α.","k ah r dh ee ah"]],
+"f":[
+["put","VAH-leh","","v ah l eh"],
+["saint/church","AH-yeh","","ah y · eh"],
+["John","YAH-nee","","y · ah n ee"],
+["purple/bruised","yeh-RAH-nyeh","","y eh r ah ny · eh"]],
+"p":[
+["Saint John, put your hand!","AH-yeh YAH-nee, VAH-leh tah KHEH-rah dee!"],
+["Your foot is purple.","oh POO-ah dee EH-nee yeh-RAH-nyeh."]],
+"g":["Long hair","The Spartans went to battle with long hair, and they combed it first. The Persian spies saw them doing it at Thermopylae and did not understand. Lycurgus used to say that long hair makes the handsome more handsome and the ugly more terrible."]},
+
+{"n":"The land",
+"w":[
+["mountain","SHEE-nah","With ο.","sh ee n ah"],
+["sea","THAH-sah","With α.","th ah s · ah"],
+["river","poh-tah-MOH","With ο.","p oh t ah m oh"],
+["fire","KʰAH-rah","With α.","kʰ ah r ah"],
+["star","AH-shee","With το.","ah sh ee"],
+["sky","oo-rah-NEH","With ο.","oo · r ah n eh"]],
+"f":[
+["here","oh-YEE","","oh y ee"],
+["there","oh-PAH","","oh p ah"],
+["turned black","eh-koo-vah-NYEE-eh","","eh k oo · v ah ny ee eh"]],
+"p":[
+["Fire here, fire there.","KʰAH-rah oh-YEE, KʰAH-rah oh-PAH."],
+["The sky turned black.","eh-koo-vah-NYEE-eh oh oo-rah-NEH."]],
+"g":["Locked in by mountains","The language has lasted thanks to Parnon, the range almost two thousand metres high that separates these villages from Sparta. Until the middle of the 20th century people reached Leonidio mostly by boat. With the road, the school and television it began to be lost."]},
+
+{"n":"The weather",
+"w":[
+["sun","EE-lyeh","With ο.","ee ly · eh"],
+["moon","fen-GAH-ree","With το.","f eh ng · ah r ee"],
+["north wind","voh-REE-ah","With ο.","v oh r ee ah"],
+["air","ah-EH-rah","With ο.","ah eh r ah"],
+["snow","KHYOH-nah","With α.","khy · oh n ah"],
+["weather/time","cheh-REH","With ο.","ch · eh · r eh"]],
+"f":[
+["damp","og-REH","","oh g r eh"],
+["all (with α)/all","OH-ah","","oh ah"],
+["night","NYOO-tʰah","","ny · oo · tʰ ah"],
+["raining","VREH-khoo","","v r eh kh oo ·"]],
+"p":[
+["The weather is damp.","oh cheh-REH EH-nee og-REH."],
+["All night it was raining.","OH-ah NYOO-tʰah EH-kee VREH-khoo."]],
+"g":["Letters that get eaten","Between vowels the l disappears: where the Greeks say óla, “all”, here they say όα; of thálassa, “sea”, θάσσα is left, and of gála, “milk”, only γα. The texts of the 10th century already write them like this."]},
+
+{"n":"The day",
+"w":[
+["day (the whole day)/day","ah-MEH-rah","With α.","ah m eh r ah"],
+["midday","mee-sah-MEH-ree","With το.","m ee s ah m eh r ee"],
+["today","SAH-meh-reh","","s ah m eh r eh"],
+["yesterday","eh-PʰEH-ree","","eh pʰ eh r ee"],
+["tomorrow","tah-KHEE-ah","","t ah kh ee ah"],
+["now","EH-dhah-ree","","eh dh ah r ee"]],
+"f":[
+["the (before a vowel)/the","tahn","","t ah n"],
+["reading","zvah-EE-khoo","","z v ah ee kh oo ·"],
+["(future)/will","thah","","th ah"],
+["arrive/come","MOH-loh-ee","","m oh l oh ee"],
+["good (several)/good","kah-LEER","","k ah l ee · r"],
+["days","ah-MEH-reh","","ah m eh r eh"]],
+"p":[
+["All day he was reading.","OH-ah tahn ah-MEH-rah EH-kee zvah-EE-khoo."],
+["Good days will come too.","thah MOH-loh-ee cheh kah-LEER ah-MEH-reh."]],
+"g":["The a of the Dorians","“Day” is ημέρα in Athens, and αμέρα in Sparta. Where the Athenians said a long e, which today sounds like ee, the Dorians kept the a. It is the proof that Tsakonian does not come from everybody's Greek. Another one: Attic mítir, “mother”, is μάτη here."]},
+
+{"n":"The week",
+"w":[
+["Monday","dhehf-TEH-rah","With α.","dh ehf · t eh r ah"],
+["Tuesday","TCHEE-tah","With α.","tch · ee t ah"],
+["Wednesday","TEE-teen-dah","With α.","t ee t ee nd · ah"],
+["Thursday","PEF-tah","With α.","p eh f t ah"],
+["Friday","pah-RAHS-tsee","With α.","p ah r ah s ts · ee"],
+["Saturday","SAHM-bah","With το.","s ah mb · ah"]],
+"f":[
+["were","EEN-gyah-ee","","ee ngy · · ah ee"],
+["birthday","yeh-NETH-lyah","","y eh n eh th ly · ah"],
+["Christ (whose)/Christ","khrees-TOO","","kh r ee s t oo ·"]],
+"p":[
+["Wednesday was the birthday of Christ.","tah TEE-teen-dah EEN-gyah-ee tah yeh-NETH-lyah too khrees-TOO."]],
+"g":["Second, third, fourth","Monday is “the second”, and so on until Thursday; Friday is “the preparation”, and Sunday, Τσ̑ουρακά, “the day of the Lord”. They do not call the Virgin Panagía, as the other Greeks do, but Δέσποινα, “the lady”, just as the Laconians of old called their goddesses."]},
+
+{"n":"The year",
+"w":[
+["week","ev-dhee-MAH","With α.","eh v dh ee m ah"],
+["month","MEE-nah","With ο.","m ee n ah"],
+["year","KHROH-neh","With ο.","kh r oh n eh"],
+["summer","kah-oo-CHEH-ree","With το.","k ah oo · ch · eh · r ee"],
+["winter","khee-moh-nyee-KOH","With το.","kh ee · m oh ny ee k oh"],
+["autumn","khee-NOH-poh-reh","With το.","kh ee n oh p oh r eh"]],
+"f":[
+["went out","em-bah-EE-cheh","","eh mb · ah ee ch · eh"],
+["came in","em-BAH-cheh","","eh mb · ah ch · eh"],
+["year (in greetings)/year","khroh-NYEE-ah","","kh r oh ny ee ah"],
+["gather","MAH-zoo","","m ah z oo ·"],
+["firewood","KAH-vah","","k ah v ah"],
+["for","yah","","y · ah"]],
+"p":[
+["Summer went out, autumn came in.","em-bah-EE-cheh toh kah-oo-CHEH-ree, em-BAH-cheh toh khee-NOH-poh-reh."],
+["Happy new year!","kah khroh-NYEE-ah!"],
+["Gather firewood for the winter.","MAH-zoo KAH-vah yah toh khee-moh-nyee-KOH."]],
+"g":["The aubergines of August","In August Leonidio holds the feast of its aubergine: long, sweet, purple with white stripes and with a protected name. They cook it stuffed, fried and even as a spoon sweet."]},
+
+{"n":"What things are like",
+"w":[
+["big","ah-TCHEH","","ah tch · eh"],
+["small","mee-TSEE","","m ee ts · ee"],
+["bad","kah-KOH","","k ah k oh"],
+["old","pah-LYEH","","p ah ly · eh"],
+["new/young","NEH-eh","","n eh eh"],
+["heavy","vah-RYOO","","v ah ry · oo ·"]],
+"f":[
+["this","EN-deh-nee","","eh nd · eh n ee"],
+["sack","SAH-koh","","s ah k oh"],
+["more","pyoh","","py · oh"],
+["other","AH-leh","","ah l · eh"],
+["we went down","eh-kʰahm-BAH-kah-meh","","eh kʰ ah mb · ah k ah m eh"],
+["under/down","KAH-too","","k ah t oo ·"],
+["bridge","yoh-FEE-ree","","y · oh f ee r ee"]],
+"p":[
+["This sack is heavier than the other.","EN-deh-nee oh SAH-koh EH-nee pyoh vah-RYOO ah-POH ton AH-leh."],
+["We went down under the old bridge.","eh-kʰahm-BAH-kah-meh KAH-too ah-POH toh pah-LYEH yoh-FEE-ree."]],
+"g":["Iron money","Lycurgus took away gold and silver, and put in an iron coin so heavy and worth so little that a cart was needed to carry ten minas. Nobody wanted to steal it, nobody wanted to change it, and luxuries stopped coming into Sparta."]},
+
+{"n":"Colours and shapes",
+"w":[
+["black","koo-VAH-neh","","k oo · v ah n eh"],
+["white","leh-KOH","","l eh k oh"],
+["blond","ROO-soo","","r oo · s oo ·"],
+["beautiful","OH-mor-foh","","oh m oh r f oh"],
+["tall/high","ah-pseh-LEH","","ah ps eh l eh"],
+["deep","vah-THYOO","","v ah thy · oo ·"]],
+"f":[
+["beautiful (things)/beautiful","OH-mor-fah","","oh m oh r f ah"],
+["filled","yoh-MAH-tah","","y · oh m ah t ah"],
+["big sack","mahn-dee-NEH-lah","","m ah nd · ee n eh l ah"],
+["but","ah-LAH","","ah l · ah"],
+["light (not heavy)/light","ahf-RAH","","ah f r ah"]],
+"p":[
+["It was beautiful!","OH-mor-fah EH-kee!"],
+["The big sack, full, but light.","yoh-MAH-tah ah mahn-dee-NEH-lah, ah-LAH ahf-RAH."]],
+"g":["The red of Sparta","The cloak of the Spartan soldier was crimson. According to Xenophon, Lycurgus ordered it because it was the colour least like women's dress and the most frightening in war. They also said that blood did not show on it. κουβάνε, “black”, is the ancient kyanós, the dark blue of “cyanide”."]},
+
+{"n":"Seeing, hearing, speaking",
+"w":[
+["to see","oh-ROO","","oh r oo ·"],
+["to hear","NYEE-oo","","ny ee oo ·"],
+["to say","ah-OO","","ah oo ·"],
+["to speak","nyoo","","ny · oo ·"],
+["to do/to make","PEE-oo","","p ee · oo ·"],
+["to know","KSEH-roo","","ks eh r oo ·"]],
+"f":[
+["but (at the start)/but","mah","","m ah"],
+["I am not/am not","OH-nyee","","oh ny ee"],
+["speak","NYEE-lyee","","ny ee ly ee"],
+["loud/loudly","dhee-nah-TAH","","dh ee n ah t ah"],
+["that/to","nah","","n ah"]],
+"p":[
+["But where are you? I do not see you.","mah kyah EH-see? OH-nyee oh-ROO dee."],
+["Speak louder, I do not hear you.","NYEE-lyee pyoh dhee-nah-TAH, OH-nyee NYEE-oo dee."],
+["What am I to do?","tsee nah PEE-oo?"]],
+"g":["Laconic","To speak little is called being “laconic” because of them. Philip of Macedon threatened them: “If I enter Laconia, I will throw you all out”. They answered him with one word: “If”. “Not” is stuck to the verb: ένι is “I am”, and όνι, “I am not”."]},
+
+{"n":"Wanting, going, eating",
+"w":[
+["to want","THEH-oo","","th eh oo ·"],
+["to go","EN-goo","","eh ng · oo ·"],
+["to eat","tchoo","","tch · oo ·"],
+["to drink","KEE-noo","","k ee n oo ·"],
+["to run","TCHAH-khoo","","tch · ah kh oo ·"],
+["to sleep","KYOO-foo","","ky · oo · f oo ·"]],
+"f":[
+["tell","AH-leh","","ah l eh"],
+["me/my","mee","","m ee"],
+["whatever/what","oh,tsee","","oh ts · ee"],
+["city","KHOH-rah","","kh oh r ah"],
+["are (you, several)/you are","EH-tʰeh","","eh tʰ eh"],
+["going (several)/going","EN-goon-deh","","eh ng · oo · nd · eh"]],
+"p":[
+["Tell me whatever you want.","AH-leh mee oh,tsee EH-see THEH-oo."],
+["I am going to the city.","EH-nyee EN-goo tah KHOH-rah."],
+["Where are you going?","eh-MOO kyah EH-tʰeh EN-goon-deh?"]],
+"g":["Verbs without an I","The verb on the cards is really “seeing”, “going”, said by a man. A woman says ένι θέα, “I want”, and not ένι θέου. With several people -ντε is added: έμε έγγουντε, “we are going”. “The city”, α χώρα, is always Leonidio, which they call Αγιελίδη."]},
+
+{"n":"The language",
+"w":[
+["language/tongue","GROO-sah","With α.","g r oo · s · ah"],
+["school","skoh-LYEE-eh","With το.","s k oh ly ee · eh"],
+["teacher","DHAHS-kah-leh","With ο.","dh ah s k ah l eh"],
+["books","khahr-KEE-ah","With τα.","kh ah r k ee ah"],
+["tale","pah-rah-NYEE-thee","With το.","p ah r ah ny ee th ee"],
+["word","LEH-ksee","With α.","l eh ks ee"]],
+"f":[
+["us (before a vowel)/us","nahm","","n ah m"],
+["said/told","eh-PEH-cheh","","eh p eh ch · eh"],
+["learn","mah-THEH-neh-teh","","m ah th eh · n eh t eh"],
+["feast (a day)/feast","yor-TAH","","y · oh r t ah"]],
+"p":[
+["The teacher told us a tale.","oh DHAHS-kah-leh nahm eh-PEH-cheh EH-nah pah-rah-NYEE-thee."],
+["Learn our language!","mah-THEH-neh-teh tah GROO-sah NAH-moo!"],
+["It is the feast of our language.","EH-nee ah yor-TAH tah GROO-sah NAH-moo."]],
+"g":["A sign at the entrance","At the entrance to Leonidio there is a sign in two languages: “Our language is Tsakonian. Ask and they will tell you”. It has no official recognition. Between a few hundred and some two thousand people speak it well, nearly all of them elderly, and Unesco puts it in the most serious of its categories."]},
+
+{"n":"The villages",
+"w":[
+["place","TOH-poh","With ο.","t oh p oh"],
+["road/way","poh-REE-ah","With α.","p oh r ee ah"],
+["square","plah-TEE-ah","With α.","p l ah t ee · ah"],
+["small village","khoh-ryoo-DHAH-chee","With το.","kh oh ry · oo · dh ah ch · ee"],
+["spring/fountain","VREE-see","With α.","v r ee s ee"],
+["world/people","KOS-moh","With ο.","k oh s m oh"]],
+"f":[
+["we go","ZAH-meh","","z ah m eh"],
+["August","AH-goos-teh","","ah g oo · s t eh"],
+["Melana","MEH-ah-neh","","m eh ah n eh"]],
+"p":[
+["And where shall we go?","cheh kyah thah ZAH-meh?"],
+["In August we will go to Melana.","ton AH-goos-teh thah ZAH-meh toh MEH-ah-neh."]],
+"g":["The burnt village","The capital of Tsakonia was Prastos, with a bishop of its own. In July 1826, during the war of independence, Ibrahim Pasha burned it all down. Those who escaped went down to Leonidio and Tyros, by the sea. Today a few families live there."]},
+
+{"n":"The fields",
+"w":[
+["field","KHOO-rah","With α.","kh oo · r ah"],
+["olive tree/olive","eh-LEE-ah","With α.","eh l ee ah"],
+["vineyard","AHM-beh-leh","With α.","ah mb · eh l eh"],
+["barley","KREE-sah","With τα.","k r ee s ah"],
+["sheep","PROO-ah-tah","With τα.","p r oo · ah t ah"],
+["work","dhoo-LEE-ah","With α.","dh oo · l ee · ah"]],
+"f":[
+["them (before a vowel)/in","s","","s"],
+["we reap","seh-REE-tsoo-meh","","s eh r ee ts · oo · m eh"],
+["they gathered","eh-mah-ZOO-kah-ee","","eh m ah z oo · k ah ee"],
+["the (whom, many)/the","toor","","t oo · r"],
+["olives","eh-LEE-eh","","eh l ee eh"]],
+"p":[
+["Today we will reap the barley.","SAH-meh-reh thah seh-REE-tsoo-meh tah KREE-sah."],
+["They gathered the olives.","s eh-mah-ZOO-kah-ee toor eh-LEE-eh."]],
+"g":["Those who were nobody","The Spartans did not work the land: it was worked by the helots, conquered Greeks who were many more than they were. Every year Sparta declared war on them, and so killing one was no crime. From that fear of a revolt came nearly everything else."]},
+
+{"n":"Fruit",
+"w":[
+["apple","MAH-lee","With το.","m ah l ee"],
+["fig","SOO-koh","With το.","s oo · k oh"],
+["grapes","VOH-tchoo","With οι.","v oh tch · oo ·"],
+["walnut","KAH-zhee","With το.","k ah zh ee"],
+["chestnut","GAHS-teh-neh","With το.","g ah s t eh n eh"],
+["pomegranate","roh-EE-dhee","With το.","r oh ee dh ee"]],
+"f":[
+["some/others","AH-lee","","ah l ee ·"],
+["are (they)/they are","EE-nyee","","ee · ny ee"],
+["having (several)/having","EH-khoon-deh","","eh kh oo · nd · eh"],
+["pips","poo-RAH-dhyah","","p oo · r ah dhy · ah"],
+["are not (they)/they are not","OO-nyee","","oo · ny ee"]],
+"p":[
+["Some grapes have pips, and others do not.","AH-lee VOH-tchoo EE-nyee EH-khoon-deh poo-RAH-dhyah, cheh AH-lee OO-nyee EH-khoon-deh."]],
+"g":["The chestnuts of Kastanitsa","They say that Kastanitsa is the oldest village in Tsakonia. It is named after its chestnut woods, and every October it holds the chestnut feast. There they spoke northern Tsakonian, which kept the l between vowels and has almost completely been lost."]},
+
+{"n":"What you feel",
+"w":[
+["joy","khah-RAH","With α.","kh ah r ah"],
+["fear","FOH-voh","With ο.","f oh v oh"],
+["sleep","EEP-reh","With ο.","ee p r eh"],
+["hunger","KEE-nah","With α.","k ee · n ah"],
+["health","ee-YEE-ah","With α.","ee y ee · ah"],
+["soul","PSOO-khah","With α.","ps oo · kh ah"]],
+"f":[
+["crying (a child)/crying","VOON-dah","","v oo · nd · ah"],
+["being hungry","kee-NOON-dah","","k ee · n oo · nd · ah"],
+["me (before a vowel)/with","m","","m"],
+["missing","LYEE-poo","","ly ee · p oo ·"]],
+"p":[
+["The child is crying because it is hungry.","toh kahmb-ZEE EH-nee VOON-dah yah-TSEE EH-nee kee-NOON-dah."],
+["I was missing sleep.","m EH-kee LYEE-poo oh EEP-reh."]],
+"g":["A temple to Fear","The Spartans had a shrine to Phobos, Fear, right next to the building of their rulers, and others to Sleep and to Death. Not to drive them away: they believed that a country holds together thanks to fear. ύπρε is the hýpnos of “hypnosis”."]},
+
+{"n":"Love and the wedding",
+"w":[
+["love","ah-GAH-kee","With α.","ah g ah k ee"],
+["bride","NYEE-ee-thee","With α.","ny ee ee th ee"],
+["bridegroom","gahmb-REH","With ο.","g ah mb · r eh"],
+["wedding","GAH-moh","With ο.","g ah m oh"],
+["kiss","THEE-lyee-mah","With το.","th ee ly ee m ah"],
+["blessing","ehf-CHEE","With α.","ehf · ch · ee"]],
+"f":[
+["bitter","keek-REH","","k ee k r eh"],
+["begged for","peh-ree-kah-leh-TAH","","p eh r ee k ah l eh t ah"],
+["cheeks","MAH-goo-ah","","m ah g oo · ah"],
+["have","EH-kheh","","eh kh eh"]],
+"p":[
+["Cheeks you have begged for, a bitter kiss.","peh-ree-kah-leh-TAH MAH-goo-ah, keek-REH THEE-lyee-mah."],
+["Have my blessing.","EH-kheh tahn ehf-CHEE mee."]],
+"g":["Stealing the bride","In Sparta the bridegroom kidnapped the bride, in pretence. Her hair was cut and she was dressed as a man, and he visited her in secret, at night. Years could go by, and children be born, without their having seen each other by daylight. The first sentence means that what you have to beg for does not taste good."]},
+
+{"n":"The feast",
+"w":[
+["Turkish delight","loo-KOO-mee","With το.","l oo · k oo · m ee"],
+["village fair","pah-nyee-YEE-ree","With το.","p ah ny ee y ee r ee"],
+["songs","trah-GOO-ee-dhah","With τα.","t r ah g oo · ee dh ah"],
+["violins","vyoh-LYEE-ah","With τα.","vy · oh ly ee ah"],
+["candle","ahm-BAH-dhah","With α.","ah mb · ah dh ah"],
+["cross","stahv-REH","With ο.","s t ahv · r eh"]],
+"f":[
+["truly","PRAH-mah-tee","","p r ah m ah t ee"],
+["lovely","oh-REH-ah","","oh r eh · ah"],
+["other (with α)/other","AH-vah","","ah v ah"],
+["we are","EH-meh","","eh m eh"],
+["big (with α)/big","ah-TCHAH","","ah tch · ah"]],
+"p":[
+["It is truly a lovely feast.","EH-nee PRAH-mah-tee oh-REH-ah yor-TAH."],
+["The other week we have the Great Week.","tahn AH-vah ev-dhee-MAH EH-meh EH-khoon-deh ah-TCHAH ev-dhee-MAH."]],
+"g":["Balloons of fire","On Easter night, when the priest sings that Christ is risen, every parish in Leonidio lets go hundreds of paper balloons with a flame inside. The neighbours make them over several weeks. They say that the custom was brought by sailors who saw it in Asia."]},
+
+{"n":"It has happened",
+"w":[
+["I went","eh-ZAH-kah","","eh z ah k ah"],
+["I saw","oh-RAH-kah","","oh r ah k ah"],
+["I said","eh-PEH-kah","","eh p eh k ah"],
+["I did/I made","em-BEE-kah","","eh mb · ee · k ah"],
+["I brought","eh-NEN-gah","","eh n eh ng · ah"],
+["I ate","eh-fah-EE-kah","","eh f ah ee k ah"]],
+"f":[
+["you saw","oh-RAH-cheh-reh","","oh r ah ch · eh r eh"],
+["to the/at the","tʰah","","tʰ ah"],
+["gave","eh-DHOO-cheh","","eh dh oo · ch · eh"],
+["sweets","kah-OO-ee-dhah","","k ah oo · ee dh ah"],
+["that thing/that","EH-kee-nyee","","eh k ee · ny ee"],
+["that (before a vowel)/which","pʰ","","pʰ"]],
+"p":[
+["What did you see?","tsee oh-RAH-cheh-reh?"],
+["I went to my aunt's and she gave me sweets.","eh-ZAH-kah tʰah TSEE-ah mee cheh m eh-DHOO-cheh kah-OO-ee-dhah."],
+["And what happened happened.","cheh eh-NAH-tʰeh EH-kee-nyee pʰ eh-NAH-tʰeh."]],
+"g":["A single word","The past, though, is said with one word: οράκα, “I saw”; οράτσ̑ερε, “you saw”; οράτσ̑ε, “he saw”. The κ comes from the ancient perfect, that of héureka, “I have found it”, the cry of Archimedes, who in his Syracuse also spoke Doric."]},
+
+{"n":"Do this",
+"w":[
+["come","EH-ah","","eh ah"],
+["go (away)/go","EH-dzeh","","eh dz · eh"],
+["sit down","KAH-tsah","","k ah ts · ah"],
+["look","OH-rah","","oh r ah"],
+["leave","AH-feh","","ah f eh"],
+["get up","EH-tʰah","","eh tʰ ah"]],
+"f":[
+["hey/man","vreh","","v r eh"],
+["complaints","pah-RAH-poh-nah","","p ah r ah p oh n ah"],
+["who (before a vowel)/who","PEE-er","","p ee · eh r"]],
+"p":[
+["Come on, grandfather, leave the complaints!","EH-ah, vreh pah-POO, AH-feh tah pah-RAH-poh-nah!"],
+["Get up, my daughter, and look who it is.","EH-tʰah, SAH-tee mee, cheh OH-rah PEE-er EH-nee."]],
+"g":["Arm in arm","The dance of the land is the Tsakonikos. Everybody goes in a line, very close together and arm in arm, and the leader winds and unwinds the line like a snake. Some say that it imitates the labyrinth that Theseus came out of, and others, the Python that Apollo killed."]},
+
+{"n":"Nothing, never, so",
+"w":[
+["nothing","TSEEP-tah","","ts · ee p t ah"],
+["never","poh-TEH","","p oh t eh"],
+["again","PAH-lyee","","p ah ly ee"],
+["still","ah-KOH-nyee","","ah k oh ny ee"],
+["so/like this","ET-roo","","eh t r oo ·"],
+["a lot","preh-see-OO","","p r eh s · ee oo ·"]],
+"f":[
+["say","ah-LEE-oo","","ah l ee oo ·"],
+["understanding","kah-tah-VEH-noo","","k ah t ah v eh · n oo ·"],
+["you got tired","ah-kees-TAH-tʰeh-reh","","ah k ee s t ah tʰ eh r eh"],
+["whoever","OH-pee-er","","oh p ee · eh r"],
+["not","oh","","oh"],
+["arriving","SOO-noo","","s oo · n oo ·"]],
+"p":[
+["What am I to say? I understand nothing.","tsee nah ah-LEE-oo? OH-nyee kah-tah-VEH-noo TSEEP-tah."],
+["You got very tired.","ah-kees-TAH-tʰeh-reh preh-see-OO."],
+["Whoever runs never arrives.","OH-pee-er EH-nee TCHAH-khoo, oh SOO-noo poh-TEH."]],
+"g":["Running is not Spartan","In the phalanx nobody ran. They advanced slowly, in step with the flutes, so as not to break the line, and when the enemy fled they did not chase it far. To lose your shield while running away was the worst thing: mothers asked their sons to come back “with it or on it”."]},
+
+{"n":"Truth and lies",
+"w":[
+["truth","ah-LYEE-ee-thah","With α.","ah ly ee ee th ah"],
+["lie","psehf-KEE-ah","With α.","ps ehf · k ee ah"],
+["dream","OH-nyee-reh","With το.","oh ny ee · r eh"],
+["name","OH-noo-mah","With το.","oh n oo · m ah"],
+["something","KAH-tsee","","k ah ts · ee"],
+["sense","NOH-ee-mah","With το.","n oh ee m ah"]],
+"f":[
+["ask","roh-TEE-oo","","r oh t ee oo ·"],
+["same","ee-EE-dheh","","ee ee dh eh"],
+["other (with το)/other","AH-lyoo","","ah ly · · oo ·"],
+["with","meh","","m eh"]],
+"p":[
+["Shall I ask you something?","nah dee roh-TEE-oo KAH-tsee?"],
+["What time is it?","tsee OO-rah EH-nee?"],
+["That is the same as the other.","EH-kee-nyee EH-nee toh ee-EE-dheh meh toh AH-lyoo."]],
+"g":["Who gave them the name","Nobody knows where “Tsakonian” comes from. Many believe that it is from éxo Lákones, “outer Laconians”, those who were left far from Sparta. The name already appears in the 10th century. In Byzantium there was a troop of Tsakonians, famous as castle guards."]},
+
+{"n":"Buying and selling",
+"w":[
+["salt","AH-tsee","With το.","ah ts · ee"],
+["merchant","EM-boh-rah","With ο.","eh mb · oh r ah"],
+["things","PRAH-mah-tah","With τα.","p r ah m ah t ah"],
+["money","pah-RAH-dheh","With οι.","p ah r ah dh eh"],
+["shop","mah-gah-ZEE","With το.","m ah g ah z ee"],
+["effort","KOH-poh","With ο.","k oh p oh"]],
+"f":[
+["in/to","seh","","s eh"],
+["one (short)/a","nyah","","ny · ah"],
+["buy","ah-goh-RAH-see","","ah g oh r ah s ee ·"],
+["taking out","BAH-noo","","b · ah n oo ·"],
+["many","preh-SEE","","p r eh s · ee ·"]],
+"p":[
+["A merchant went to another city to buy salt.","EH-nah EM-boh-rah eh-ZAH-cheh seh nyah AH-vah KHOH-rah nah ah-goh-RAH-see AH-tsee."],
+["I make a lot of money.","EH-nyee BAH-noo preh-SEE pah-RAH-dheh."],
+["Gather your things.","MAH-zoo tah PRAH-mah-tah dee."]],
+"g":["The rugs of Leonidio","The Tsakonians were merchants in Constantinople, in Odessa and in Smyrna. From there, they say, the women brought their looms: Tsakonian rugs are woven with a technique of their own, and they carry birds, trees and amphoras."]},
+
+{"n":"The sea",
+"w":[
+["fishing boat","kah-EE-chee","With το.","k ah ee ch · ee"],
+["ship","pah-POH-ree","With το.","p ah p oh r ee"],
+["fisherman","psah-RAH","With ο.","ps ah r ah"],
+["sailors","nahf-kee-CHEE","With οι.","n ahf · k ee ch · ee ·"],
+["gulf","KOR-foh","With ο.","k oh r f oh"],
+["rocks","vrah-KHAH-dzah","With τα.","v r ah kh ah dz · ah"]],
+"f":[
+["those who","OH-see","","oh s ee ·"],
+["near","kon-DAH","","k oh nd · ah"],
+["fishermen","psah-RAH-dheh","","ps ah r ah dh eh"],
+["the (several)/the","ee","","ee ·"],
+["nightshirts","nyeekh-tee-KAH","","ny ee kh t ee k ah"],
+["their","soo","","s oo ·"]],
+"p":[
+["Those who are near the sea are fishermen.","OH-see EE-nyee kon-DAH tah THAH-sah EE-nyee psah-RAH-dheh."],
+["Many are sailors.","preh-SEE EE-nyee nahf-kee-CHEE."],
+["The two sailors were in their nightshirts.","ee DHEE-oo nahf-kee-CHEE EEN-gyah-ee meh tah nyeekh-tee-KAH soo."]],
+"g":["Tsakonia overseas","There were Tsakonians in two villages on the Sea of Marmara, Vatika and Havoutsi. In the twenties, with the exchange of populations between Greece and Turkey, they were taken to northern Greece. Their way of speaking, the oldest of all in its grammar, died out around 1970."]},
+
+{"n":"The laws",
+"w":[
+["Spartan","spahr-TYAH-tah","With ο.","s p ah r ty · ah t ah"],
+["king","vah-see-LEE-ah","With ο.","v ah s ee l ee ah"],
+["war","POH-leh-moh","With ο.","p oh l eh m oh"],
+["law","NOH-moh","With ο.","n oh m oh"],
+["order","dhyah-tah-YEE","With α.","dhy · ah t ah y ee"],
+["culture","poh-lyee-kees-MOH","With ο.","p oh ly ee k ee s m oh"]],
+"f":[
+["making","FKYAH-noo","","f ky · ah n oo ·"],
+["hard","sklyee-REE","","s k ly ee r ee ·"],
+["laws","NOH-mee","","n oh m ee ·"],
+["what (before a vowel)/what","ts","","ts ·"],
+["saying (a woman)/saying","ah-OO-ah","","ah oo · ah"]],
+"p":[
+["He made hard laws.","EH-kee FKYAH-noo sklyee-REE NOH-mee."],
+["What did the king's order say?","ts EH-kee ah-OO-ah ah dhyah-tah-YEE too vah-see-LEE-ah?"]],
+"g":["The oath of Lycurgus","Lycurgus forbade writing down his laws: you had to know them. When he finished, he made everybody swear that they would change nothing until he came back from Delphi. He asked the oracle, which approved them, sent the answer to Sparta and let himself starve to death, so as never to come back. They kept them for five hundred years."]},
+
+{"n":"Being ill",
+"w":[
+["cholera","khoh-LEH-rah","With α.","kh oh l eh r ah"],
+["blood","EH-mah","With το.","eh · m ah"],
+["illness","ah-ros-CHEE-ah","With α.","ah r · oh s ch · ee ah"],
+["doctors","yaht-REE","With οι.","y · ah t r ee ·"],
+["voice","foh-NAH","With α.","f oh n ah"],
+["tear","DHAHK-ree","With το.","dh ah k r ee"]],
+"f":[
+["went away","eh-FEEND-zeh","","eh f ee nd · z eh"],
+["weep for","VAH-cheh","","v ah ch · eh"]],
+"p":[
+["The cholera went away.","ah khoh-LEH-rah eh-FEEND-zeh."],
+["Weep for me, mother, weep for me.","VAH-cheh mee, MAH-tee, VAH-cheh mee."]],
+"g":["The mother's lament","The women of Tsakonia, like those of neighbouring Mani, sang laments for their dead. Those of Sparta did not: a name was written on a tomb only if a man had died in war or a woman had died in childbirth."]},
+
+{"n":"Coming back",
+"w":[
+["patience","ee-poh-moh-NYEE","With α.","ee p oh m oh ny ee"],
+["better","kah-LYEE-teh-rah","","k ah ly ee t eh r ah"],
+["together","mah-ZEE","","m ah z ee"],
+["standing","or-THAH","","oh r th ah"],
+["fast","gor-GOH","","g oh r g oh"],
+["alone","moh-NEH","","m oh n eh"]],
+"f":[
+["you come back","yoo-REE-seh-reh","","y · oo · r ee s eh r eh"],
+["right here","OH-reh-yee","","oh r eh y ee"],
+["wait","ah-pahn-DEH-khoo","","ah p ah nd · eh kh oo ·"]],
+"p":[
+["May you come back well.","meh toh kah-LEH nah yoo-REE-seh-reh."],
+["I will be right here and I will wait.","eh-ZOO OH-reh-yee thah EH-nyee cheh thah ah-pahn-DEH-khoo."]],
+"g":["Three hundred","In 480 BC Leonidas defended the pass of Thermopylae with three hundred Spartans and a few thousand allies. He chose only fathers who already had a living son, because he did not expect any of them to come back. They spoke the ancestor of this language."]},
+
+{"n":"A riddle",
+"w":[
+["monks","kah-oh-YEH-ree","With οι.","k ah oh y eh r ee ·"],
+["blanket","PAH-poo-mah","With το.","p ah p oo · m ah"],
+["rock","VRAH-khoh","With ο.","v r ah kh oh"],
+["bone","KOH-kah-leh","With το.","k oh k ah l eh"],
+["grass","KHON-dee","With το.","kh oh nd · ee"],
+["lamb","VAH-neh","With ο.","v ah n · eh"]],
+"f":[
+["thousand","KHEE-lyee","","kh ee ly · ee ·"],
+["ten thousand","MEE-ree","","m ee r ee ·"],
+["sleeping (several)/sleeping","KYOO-foon-deh","","ky · oo · f oo · nd · eh"],
+["are (short)/are","een","","ee · n"]],
+"p":[
+["A thousand, ten thousand monks sleep in one blanket.","KHEE-lyee, MEE-ree kah-oh-YEH-ree, s EH-nah PAH-poo-mah een KYOO-foon-deh."]],
+"g":["The answer","It is το ροΐδι, the pomegranate: the monks are the seeds, and the blanket, the skin. The pomegranate was the fruit of Persephone, the queen of the dead, and still today people break one against the door at New Year, so that the house will have as much luck as seeds come flying out."]},
+
+{"n":"Our language",
+"w":[
+["Tsakonians","TSAH-koh-neh","With οι.","ts · ah k oh n eh"],
+["Tsakonia","tsah-koh-NYAH","With α.","ts · ah k oh ny · ah"],
+["friend (a man)/friend","THEE-leh","With ο.","th ee l eh"],
+["letters","GRAH-mah-tah","With τα.","g r ah m · ah t ah"],
+["to greet","kheh-reh-KEE-khoo","","kh eh · r eh k ee kh oo ·"],
+["to thank","ehf-khah-rees-TOO","","ehf · kh ah r ee s t oo ·"]],
+"f":[
+["proud","peh-REE-fah-nee","","p eh r ee f ah n ee ·"],
+["her (before a verb)/it/him","nyee","","ny ee"],
+["we speak","nyee-LEE-noo-meh","","ny ee l ee n oo · m eh"],
+["inside","TAH-soo","","t ah s oo ·"]],
+"p":[
+["Let us be proud of our language and let us speak it.","nah EH-meh peh-REE-fah-nee yah tah GROO-sah NAH-moo cheh nah nyee nyee-LEE-noo-meh."]],
+"g":["What is left","In 1668 the Turkish traveller Evliya Çelebi wrote down thirty-five words that he heard on the way. They are the first we have in centuries. Today there are grammars, a dictionary in three volumes, classes on the internet and even a translator. What is missing is people who speak it at home."]}],
+
+"poemas":{"titulo":"Texts in Tsakonian","texto":"A very old song, a letter from almost two hundred years ago and three tales of a single sentence. Tap a line to see the translation and the words. Many words of the texts do not appear in the lessons.",
+"poemas":[
+{"a":"Folk song",
+"n":"The nightingale",
+"d":"traditional",
+"c":"The best-known song of Tsakonia. A well-kept bird gets the muscat wine up to its head, its cage opens and it leaves. The owner goes after it making promises.",
+"v":[
+["I had a little bird in the cage, and I had it tame.","",[["little bird",""],["cage",""],["tamed",""]]],
+["I fed it sugar, I gave it muscat to drink,","",[["feeding",""],["sugar",""],["giving to drink",""],["muscat",""]]],
+["and from so much muscat and from its scent","",[["much",""],["scent",""]]],
+["the cage came open and my nightingale left me.","",[["came loose, was stirred up",""],["nightingale",""]]],
+["And the owner was chasing it with the cage in his hand:","",[["lord, owner",""],["chasing",""]]],
+["“Come, bird, to your place, come to your home,","",[["place",""],["home",""]]],
+["let me change your bells and put new ones on you.”","",[["I change",""],["bells",""],["new",""]]]],
+"q":[
+["What did the bird drink?","Muscat","Water","Milk"],
+["What did it do in the end?","Escape","Fall asleep","Sing"],
+["What does the owner promise?","New bells","More sugar","Another cage"]]},
+
+{"a":"Father Antonis",
+"n":"To my brother the priest",
+"d":"a letter from Leonidio, 1833",
+"c":"One priest writes to another. They have been asked for Tsakonian words to be studied, and he sends them, but he has just lost his grandson. It is one of the first long texts in this language.",
+"v":[
+["My brother the priest, I greet you.","",[["priest",""],["greeting",""]]],
+["I heard of your happy arrival and I was glad.","",[["I learned, I heard",""],["arrival",""],["I was glad",""]]],
+["We are sending you also a few words written in our language.","",[["we sent",""],["a few",""],["words",""],["written",""]]],
+["We wanted to write many,","",[["wanting",""],["many",""]]],
+["but I was found by the death of my grandson","",[["me",""],["found",""],["death",""],["of the grandson",""]]],
+["and bitterness poisoned all the leaves of my heart.","",[["poisoned",""],["bitterness",""],["leaves",""]]],
+["My soul was hurt, my brother.","",[["was hurt",""],["soul",""]]],
+["God gave him, God took him.","",[["God",""],["took",""]]],
+["When we recover, we will write again.","",[["we gather ourselves",""],["writing",""]]],
+["May God grant us a good reunion.","",[["meeting",""],["may he give",""]]]],
+"q":[
+["What does he send with the letter?","Words written in Tsakonian","Money","A tale"],
+["Who has died?","His grandson","His brother","His wife"],
+["What will they do later?","Write again","Leave","Forget the language"]]},
+
+{"a":"Aesop's fables",
+"n":"Three tales of one sentence",
+"d":"told in Tyros",
+"c":"Beginnings of fables by Aesop, the slave who told stories about animals in the 6th century BC, told in the language of Tyros.",
+"v":[
+["A mother crab was taking her walk","",[["mother crab",""],["doing, a female",""],["walk",""]]],
+["with her little child, the small crab, along the rocks of the shore.","",[["little child",""],["little crab",""],["rocks",""],["seashore",""]]],
+["Prometheus, when he shaped man,","",[["when",""],["shaped",""]]],
+["hung two bags on him.","",[["hung",""],["bags",""]]],
+["Once somebody saw a ship sinking","",[["time, once",""],["somebody",""],["sinks",""]]],
+["and he thought that the gods were very unjust.","",[["thought",""],["that",""],["unjust",""]]]],
+"q":[
+["Where do the crabs walk?","Along the rocks of the shore","In the forest","In the square"],
+["How many bags did Prometheus hang?","Two","One","Three"],
+["What were the gods like, according to the man who was watching?","Unjust","Brave","Small"]]}]},
+
+"alfabeto":{"texto":"Tsakonian is written with the Greek alphabet and some signs invented by Thanasis Kostakis, a teacher from the village of Melana, for the sounds that Greek does not have. There is no official spelling. The stress is always marked, except in words of one syllable. ν̂ writes an ny that comes from joining two words. Tap a letter to see how it sounds and an example.",
+"letras":[
+["alpha","ah",""],
+["epsilon","eh",""],
+["eta","ee","It looks like an n, but it is an ee."],
+["iota","ee","Without a dot."],
+["omicron","oh","The small o."],
+["upsilon","ee","It is an ee too. With ο before it, it changes."],
+["omega","oh","The big o. Today it sounds the same as ο."],
+["beta","v",""],
+["kappa","k",""],
+["mu","m",""],
+["nu","n","It is an n, not a v. Before ee it sounds ny."],
+["rho","r","It is an r, not a p."],
+["tau","t",""],
+["chi","kh","The ch in Scottish loch."],
+["zeta","z",""],
+["gamma","g","A very soft g. Before e and ee, a y."],
+["delta","dh","The th in this."],
+["theta","th","The th in think."],
+["lambda","l","Before ee it sounds ly."],
+["xi","ks",""],
+["pi","p",""],
+["sigma","s","At the end of a word it is written ς, but in Tsakonian that hardly ever happens."],
+["phi","f",""],
+["psi","ps",""],
+["omicron-upsilon","oo",""],
+["alpha-iota","eh",""],
+["epsilon-iota","ee",""],
+["omicron-iota","ee",""],
+["mu-pi","b","Inside a word, mb."],
+["nu-tau","d","Inside a word, nd."],
+["gamma-kappa","ng","At the start of a word, just g."],
+["tau-sigma","ts",""],
+["kappa with a puff","kʰ","A k followed by a puff of air, as in kin."],
+["tau with a puff","tʰ","A t followed by a puff of air, as in top."],
+["pi with a puff","pʰ","A p followed by a puff of air, as in pit."],
+["sigma with a wedge","sh",""],
+["zeta with a wedge","zh","The s in measure."],
+["tau-sigma with an arch","ch","A soft ch, with the tongue on the teeth."],
+["tau-sigma with a wedge","tch","A harder ch."],
+["nu with a dot","n","An n that does not soften even if ee follows."],
+["lambda with a dot","l","An l that does not soften even if ee follows."]],
+"grupos":[
+"The vowels. There are three ways of writing ee, η, ι and υ, and two of writing o: in ancient times they sounded different.",
+"These look like ours, and nearly all of them mislead you: ν is n, ρ is r and χ is kh.",
+"The ones that do not look like ours. You will know many of them from mathematics.",
+"Two letters, one sound.",
+"The ones that only Tsakonian has, with their signs."],
+"ejemplos":["lambs","taking out","your"],
+"aclaraciones":{}},
+
+"info":{
+"familia": [
+"Indo-European",
+"Hellenic",
+"Doric Greek",
+"Laconian",
+"Tsakonian"
+],
+"hablantes": "Between a few hundred and 2,000",
+"detalle": "It is spoken in Leonidio, Tyros and other villages of Arcadia, between Mount Parnon and the sea, almost only by people over fifty. It is not official, and it is taught little, and by volunteers. Unesco lists it as critically endangered, the last degree before disappearing. Many Greeks regard it as a dialect, but a Greek speaker does not understand it.",
+"historia": [
+"Three thousand years ago the Dorians occupied the south of the Peloponnese, and their strongest city was Sparta. They spoke Laconian, a Greek that said a where Athens said e. When Alexander and his heirs spread common Greek, the other dialects gradually died out. Laconian held on in the mountains.",
+"The Tsakonians appear under that name in the 10th century. At that time their land reached the south of the Peloponnese, and they gave soldiers to Byzantium. In 1668 the Turkish traveller Evliya Çelebi wrote down its first thirty-five words. In 1826 Ibrahim Pasha burned Prastos, the capital, and the people went down to the coast.",
+"A German scholar, Michael Deffner, proved in 1881 that the language comes from ancient Laconian. In the 20th century the school, the road and television pushed it into a corner. Today there is a Tsakonian archive, classes on the internet and a digital project with a dictionary and a translator."
+],
+"fuentes": [
+[
+"Wikipedia: Tsakonian language",
+"https://en.wikipedia.org/wiki/Tsakonian_Greek"
+],
+[
+"Tsakonian Digital Vault",
+"https://jgchaparro.github.io/tsakonian_digital_vault/"
+],
+[
+"El portal de la lengua griega: textos tsakonios",
+"https://www.greek-language.gr/greekLang/modern_greek/studies/dialects/thema_b_12/texts.html"
+]
+]
+},
+
+"arte":"The Spartan phalanx with crimson cloaks, crested helmets and shields with the lambda; in front, the lawgiver Lycurgus with his cloak and staff, a Doric temple, olive trees and the Parnon range",
+
+"creditos":"# Sources of the Tsakonian course\n\nVariety: southern Tsakonian, that of Tyros and Leonidio, in the Kostakis spelling: Greek letters with signs above or below.\n\nSentences: none is invented. Most are from the [Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark), by Jaime García Chaparro (Tsakonian Digital project), under a [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence. Its author warns that he moved them into the Kostakis spelling and checked them himself, having learned the language as an adult, and not a native speaker. The rest are short quotations from other corpora of the same project, which carry no licence: they come from a handbook by Ioannis Kamvysis, from the *Chronicles of the Tsakonians*, from Panos Marneris's website and from proverbs and riddles. Some are a piece of a longer sentence, and missing commas have been added.\n\nThe translations were made from Modern Greek for the course and keep close to the letter.\n\nTexts: “The nightingale” is a traditional song, taken from [Wikipedia](https://en.wikipedia.org/wiki/Tsakonian_Greek) (CC BY-SA 4.0) and moved into the Kostakis spelling. Father Antonis's letter is from 1833 and is published on the [Portal for the Greek Language](https://www.greek-language.gr/greekLang/modern_greek/studies/dialects/thema_b_12/texts.html), which takes it from the Kostakis dictionary; here it is shortened. The fables are sentences from the Tsakonian Digital Benchmark.\n\nWords: from the sentences, from the [Tsakonian Digital Vault](https://jgchaparro.github.io/tsakonian_digital_vault/), which sums up the Kostakis grammars, and from [Wiktionary](https://en.wiktionary.org/wiki/Category:Tsakonian_lemmas). The article that goes with each noun is from the Vault or is worked out from the sentences.\n\nReading: it is produced by a program of the course with the rules of the Vault, and it is approximate. ʰ is a puff of air; ch, a soft ch, with the tongue almost on the teeth; tch, a harder one; zh, the s in measure; ny, the ni in onion, and ly, the lli in million. The second line, in Latin letters, was also made for the course.\n\nRule of the course: no sentence contains a word that has not been taught before, among the words of the lesson or its forms. Translations, pronunciation, grammar and culture notes were written for the course. No speaker has reviewed them. What is told about Lycurgus and Sparta comes mostly from Plutarch and Xenophon, and a good part of it is legend: it is not even known whether Lycurgus existed.\n\nFlag (`banderas/tsakonia.svg`): own drawing, at the request of the author of the app, who wanted a Doric symbol. It is not official, because Tsakonia has no flag. It is the Spartan shield with the Λ of Lacedaemon, on the crimson of the cloaks and with the frieze of a Doric temple.\n\nCover and border: own drawings, with the Spartan phalanx, Lycurgus and a Doric temple. The border is a Doric frieze, with its triglyphs.\n\n## Good hour\n- Κα ναμέρα! — Good day! ([Tsakonian Digital Vault](https://jgchaparro.github.io/tsakonian_digital_vault/))\n- Κα εσπέρα! — Good evening! ([Tsakonian Digital Vault](https://jgchaparro.github.io/tsakonian_digital_vault/))\n- Ούρα κα! — Good hour! ([Tsakonian Digital Vault](https://jgchaparro.github.io/tsakonian_digital_vault/))\n- Καούρ εκάνατε! — Welcome! ([Tsakonian Digital Vault](https://jgchaparro.github.io/tsakonian_digital_vault/))\n- Καλέ νάμου ξημέρουμα! — A good dawn to us! ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 29946)\n\n## You and I\n- Π̔ουρ έσι; — How are you? ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 32768)\n- Εζού κα ένι. — I am well. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 32768)\n\n## Questions\n- Τσι έν̇ι, παππού; — What is it, grandfather? ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 33528)\n- Παππού, κια έσι; — Grandfather, where are you? ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 29276)\n- Τσ̑αι πότερ έν̇ι; — And when is it? ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 24848)\n\n## The family\n- Α μάτη έν̇ι άσσα το καμπζί. — The mother is changing the child. (*Για να κ̔οντούμε τα γρούσσα νάμου*, by Ioannis Kamvysis, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-1))\n- Έχου έκι νία αϊθά. — I had a sister. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 37944)\n\n## More family\n- Γέρου ένι. — I am an old man. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 34941)\n- Ένι θυνικ̔ούμενε τα τσία Μιχαλιά. — I am remembering aunt Michalia. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 37309)\n- Τσ̑αι τσι ενάτ̔ε, θιλενάδα; — And what happened, my friend? ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 41077)\n\n## The house\n- Κια έν̇ι α τσ̑έα ντι; — Where is your house? ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 24174)\n- Κλείε τον πόρε. — Close the door. (*Για να κ̔οντούμε τα γρούσσα νάμου*, by Ioannis Kamvysis, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-1))\n\n## Bread\n- Ν̂' εφαήτσ̑ερε όλε τον άντε; — Did you eat all the bread? (*Για να κ̔οντούμε τα γρούσσα νάμου*, by Ioannis Kamvysis, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-1))\n- Ν̂' εσ̌ονίερε το σ̌ομό; — Did you warm the food? ([Tsakonian corpus of Language Garden](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-ml-alpaca))\n\n## Drinks\n- Ενέντζε νάμου ένα μπρίτσ̑ι γιομάκιου γα. — He brought us a little jug full of milk. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 21300)\n\n## From two to seven\n- Εκ̔οντούτσ̑ε τσ̌ει μήν̇οι. — It lasted three months. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 21407)\n\n## From eight to a hundred\n- Δέκα χρονού καμπζί. — A child ten years old. ([Tsakonian Digital Vault](https://jgchaparro.github.io/tsakonian_digital_vault/))\n\n## Farm animals\n- Α κατσ̌ούα έν̇ι τσ̑υνηγούα του π̔ογκιτσ̑οί. — The cat is chasing the mice. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 25778)\n- Εζάτσ̑ε τσ̑αι ο δικό νάμου κούε. — Our own dog went too. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 40395)\n\n## Wild animals\n- Εσούσμαϊ από το τ̔ούμα του λιούκου. — We were saved from the mouth of the wolf. (*Για να κ̔οντούμε τα γρούσσα νάμου*, by Ioannis Kamvysis, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-1))\n\n## The body\n- Άγιε Γιάν̇η, βάλε τα χέρα ντι! — Saint John, put your hand! ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 29480)\n- Ο πούα ντι έν̇ι γεράνιε. — Your foot is purple. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 26856)\n\n## The land\n- Κ̔άρα ογί, κ̔άρα οπά. — Fire here, fire there. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 25069)\n- Εκουβανίε ο ουρανέ. — The sky turned black. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 28028)\n\n## The weather\n- Ο τσ̑αιρέ έν̇ι ογρέ. — The weather is damp. (*Για να κ̔οντούμε τα γρούσσα νάμου*, by Ioannis Kamvysis, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-1))\n- Όα νιούτ̔α έκι βρέχου. — All night it was raining. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 40552)\n\n## The day\n- Όα ταν αμέρα έκι ζβαΐχου. — All day he was reading. (*Για να κ̔οντούμε τα γρούσσα νάμου*, by Ioannis Kamvysis, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-1))\n- Θα μόλωϊ τσ̑αι καλ̣οίρ αμέρε. — Good days will come too. (*Για να κ̔οντούμε τα γρούσσα νάμου*, by Ioannis Kamvysis, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-1))\n\n## The week\n- Τα Τίτιντα ήγκιαϊ τα γενέθλια του Χριστού. — Wednesday was the birthday of Christ. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 30249)\n\n## The year\n- Εμπαήτσ̑ε το καουτσ̑αίρι, εμπάτσ̑ε το χινόπωρε. — Summer went out, autumn came in. ([Tsakonian corpus of Language Garden](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-ml-alpaca))\n- Κα χρονία! — Happy new year! ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 39419)\n- Μάζου κάβα για το χειμωνικό. — Gather firewood for the winter. ([Tsakonian corpus of Language Garden](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-ml-alpaca))\n\n## What things are like\n- Έντεν̇η ο σάκο έν̇ι πιο βαριού από τον άλλε. — This sack is heavier than the other. (*Για να κ̔οντούμε τα γρούσσα νάμου*, by Ioannis Kamvysis, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-1))\n- Εκ̔αμπάκαμε κάτου από το παλιέ γιοφύρι. — We went down under the old bridge. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 37406)\n\n## Colours and shapes\n- Όμορφα έκι! — It was beautiful! ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 26537)\n- Γιομάτα α μαντινέλα, αλλά αφρά. — The big sack, full, but light. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 32935)\n\n## Seeing, hearing, speaking\n- Μα κια έσι; Όνι ορού ντι. — But where are you? I do not see you. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 26934)\n- Νίλι πιο δυνατά, όνι νίου ντι. — Speak louder, I do not hear you. (*Για να κ̔οντούμε τα γρούσσα νάμου*, by Ioannis Kamvysis, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-1))\n- Τσι να ποίου; — What am I to do? ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 26797)\n\n## Wanting, going, eating\n- Άλε μι ό,τσι έσι θέου. — Tell me whatever you want. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 25039)\n- Ένι έγγου τα χώρα. — I am going to the city. ([Tsakonian corpus of Language Garden](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-ml-alpaca))\n- Εμού κια έτ̔ε έγγουντε; — Where are you going? (*Για να κ̔οντούμε τα γρούσσα νάμου*, by Ioannis Kamvysis, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-1))\n\n## The language\n- Ο δάσκαλε νάμ' επέτσ̑ε ένα παρανύθι. — The teacher told us a tale. (*Για να κ̔οντούμε τα γρούσσα νάμου*, by Ioannis Kamvysis, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-1))\n- Μαθαίνετε τα γρούσσα νάμου! — Learn our language! ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 31519)\n- Έν̇ι α γιορτά τα γρούσσα νάμου. — It is the feast of our language. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 23511)\n\n## The villages\n- Τσ̑αι κια θα ζάμε; — And where shall we go? ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 26573)\n- Τον Άγουστε θα ζάμε το Μέανε. — In August we will go to Melana. (*Για να κ̔οντούμε τα γρούσσα νάμου*, by Ioannis Kamvysis, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-1))\n\n## The fields\n- Σάμερε θα σερίτσουμε τα κρίσα. — Today we will reap the barley. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 41637)\n- Σ' εμαζούκαϊ τουρ ελ̣ίε. — They gathered the olives. ([Tsakonian corpus of Language Garden](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-ml-alpaca))\n\n## Fruit\n- Άλ̣οι βότσ̌ου είνι έχουντε πουράδια, τσ̑αι άλ̣οι ούνι έχουντε. — Some grapes have pips, and others do not. ([Tsakonian corpus of Language Garden](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-ml-alpaca))\n\n## What you feel\n- Το καμπζί έν̇ι βούντα γιατσί έν̇ι κεινούντα. — The child is crying because it is hungry. (*Για να κ̔οντούμε τα γρούσσα νάμου*, by Ioannis Kamvysis, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-1))\n- Μ' έκι λείπου ο ύπρε. — I was missing sleep. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 41625)\n\n## Love and the wedding\n- Περικαλετά μάγουα, κικρέ θίλημα. — Cheeks you have begged for, a bitter kiss. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 29144)\n- Έχε ταν ευτσ̑ή μι. — Have my blessing. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 26774)\n\n## The feast\n- Έν̇ι πράματι ωραία γιορτά. — It is truly a lovely feast. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 37259)\n- Ταν άβα εβδιμά έμε έχουντε ατσ̌ά εβδιμά. — The other week we have the Great Week. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 22109)\n\n## It has happened\n- Τσι οράτσ̑ερε; — What did you see? ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 24207)\n- Εζάκα τ̔α τσία μι τσ̑αι μ' εδούτσ̑ε καούιδα. — I went to my aunt's and she gave me sweets. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 25540)\n- Τσ̑αι ενάτ̔ε έκεινι π̔' ενάτ̔ε. — And what happened happened. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 37455)\n\n## Do this\n- Έα, βρε παππού, άφε τα παράπονα! — Come on, grandfather, leave the complaints! ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 33037)\n- Έτ̔α, σάτη μι, τσ̑αι όρα ποίερ έν̇ι. — Get up, my daughter, and look who it is. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 39186)\n\n## Nothing, never, so\n- Τσι να αλ̣ήου; Όνι καταβαίνου τσίπτα. — What am I to say? I understand nothing. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 30827)\n- Ακιστάτ̔ερε πρεσσιού. — You got very tired. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 32510)\n- Όποιερ έν̇ι τσ̌άχου, ό σούνου ποτέ. — Whoever runs never arrives. ([Tsakonian corpus of Language Garden](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-ml-alpaca))\n\n## Truth and lies\n- Να ντι ρωτήου κάτσι; — Shall I ask you something? ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 38553)\n- Τσι ούρα έν̇ι; — What time is it? ([Tsakonian corpus of Language Garden](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-ml-alpaca))\n- Έκεινι έν̇ι το ιίδε με το άλλιου. — That is the same as the other. (*Για να κ̔οντούμε τα γρούσσα νάμου*, by Ioannis Kamvysis, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-1))\n\n## Buying and selling\n- Ένα έμπορα εζάτσ̑ε σε νια άβα χώρα να αγοράσει άτσι. — A merchant went to another city to buy salt. (*Chronicles of the Tsakonians* or tsakonika.online, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-2))\n- Ένι μπάνου πρεσσοί παράδε. — I make a lot of money. ([Tsakonian corpus of Language Garden](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-ml-alpaca))\n- Μάζου τα πράματα ντι. — Gather your things. (*Για να κ̔οντούμε τα γρούσσα νάμου*, by Ioannis Kamvysis, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-1))\n\n## The sea\n- Όσοι είνι κοντά τα θάσσα είνι ψαράδε. — Those who are near the sea are fishermen. (*Chronicles of the Tsakonians* or tsakonika.online, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-2))\n- Πρεσσοί είνι ναυκιτσ̑οί. — Many are sailors. (*Chronicles of the Tsakonians* or tsakonika.online, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-2))\n- Οι δύου ναυκιτσ̑οί ήγκιαϊ με τα νυχτικά σου. — The two sailors were in their nightshirts. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 20972)\n\n## The laws\n- Έκι φκιάνου σκληροί νόμοι. — He made hard laws. (*Chronicles of the Tsakonians* or tsakonika.online, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-2))\n- Τσ' έκι αούα α διαταγή του βασιλ̣ία; — What did the king's order say? (*Chronicles of the Tsakonians* or tsakonika.online, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-2))\n\n## Being ill\n- Α χολέρα εφύντζε. — The cholera went away. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 21528)\n- Βάτσ̑ε μι, μάτη, βάτσ̑ε μι. — Weep for me, mother, weep for me. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 35183)\n\n## Coming back\n- Με το καλέ να γιουρίσερε. — May you come back well. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 24626)\n- Εζού όρεγι θα ένι τσ̑αι θα απαντέχου. — I will be right here and I will wait. ([Tsakonian Digital Benchmark](https://huggingface.co/datasets/jgchaparro/Tsakonian-Digital-Benchmark) sentence 25115)\n\n## A riddle\n- Χίλιοι, μύροι καογέροι, σ' ένα πάπουμα είν' κιούφουντε. — A thousand, ten thousand monks sleep in one blanket. ([Tsakonian corpus of Language Garden](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-ml-alpaca))\n\n## Our language\n- Να έμε περήφαν̇οι για τα γρούσσα νάμου τσ̑αι να νι νιλ̣ήνουμε. — Let us be proud of our language and let us speak it. (*Chronicles of the Tsakonians* or tsakonika.online, in [a Tsakonian Digital corpus](https://huggingface.co/datasets/jgchaparro/language_garden-tsd-evalset-2))\n"}

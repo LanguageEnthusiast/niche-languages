@@ -1,0 +1,743 @@
+{"niveles":[
+["A0","El pan y el agua","Saludar, la familia, la casa, la comida, los números, los animales, el cuerpo y el tiempo.",[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]],
+["A1","La falange","Describir, hablar, ir y venir, la escuela, el campo, sentir, el amor, las fiestas y el pasado.",[18,19,20,21,22,23,24,25,26,27,28,29]],
+["A2","La ley de Licurgo","Mandar, discutir, comprar, el mar, las leyes, los refranes y la propia lengua.",[30,31,32,33,34,35,36,37,38,39]]],
+"lecciones":[
+{"n":"Buena hora",
+"w":[
+["καλέ","kalé","bueno","k a l e","","kalé"],
+["ναμέρα","naméra","día","n a m e r a","Con α.","naméra"],
+["εσπέρα","espéra","tarde","e s p e r a","Con α.","espéra"],
+["ξημέρουμα","ximérouma","amanecer","ks i m e r u · m a","Con το.","ksiméruma"],
+["ούρα","oúra","hora","u · r a","Con α.","úra"],
+["καούρ","kaoúr","bien (al recibir)/bienvenido","k a u · r","","kaúr"]],
+"f":[
+["κα","ka","bien/buena/bueno","k a","","ka"],
+["εκάνατε","ekánate","llegasteis","e k a n a t e","","ekánate"],
+["νάμου","námou","nuestro/nos","n a m u ·","","námu"]],
+"p":[
+["Κα ναμέρα!","Ka naméra!","¡Buen día!",[],"ka naméra!"],
+["Κα εσπέρα!","Ka espéra!","¡Buena tarde!",[],"ka espéra!"],
+["Ούρα κα!","Oúra ka!","¡Buena hora!",[],"úra ka!"],
+["Καούρ εκάνατε!","Kaoúr ekánate!","¡Bienvenidos!",[],"kaúr ekánate!"],
+["Καλέ νάμου ξημέρουμα!","Kalé námou ximérouma!","¡Buen amanecer para nosotros!",[],"kalé námu ksiméruma!"]],
+"g":["La lengua de Esparta","Es la única lengua viva que viene del dorio, el griego de los espartanos. Las demás variedades de hoy vienen del griego común que extendió Alejandro. Un griego no entiende el tsakonio. Ούρα κα, «buena hora», sirve para despedirse, y Καλέ νάμου ξημέρουμα, para desear buenas noches.",[0,1,2,3,4]]},
+
+{"n":"Yo y tú",
+"w":[
+["εζού","ezoú","yo","e z u ·","","ezú"],
+["εκιού","ekioú","tú","e ky · u ·","","ekyú"],
+["ενεί","eñeí","nosotros","e ñ i ·","","eñí"],
+["εμού","emoú","vosotros","e m u ·","","emú"],
+["ετήνε","etíne","él/aquel","e t i n e","","etíne"],
+["ετήνα","etína","ella/aquella","e t i n a","","etína"]],
+"f":[
+["ένι","éñi","estoy/soy","e ñ i","","éñi"],
+["έσι","ési","estás/eres","e s i","","ési"],
+["π̔ουρ","pʰour","cómo","pʰ u · r","","pʰur"]],
+"p":[
+["Π̔ουρ έσι;","Pʰour ési?","¿Cómo estás?",[],"pʰur ési?"],
+["Εζού κα ένι.","Ezoú ka éñi.","Yo estoy bien.",[],"ezú ka éñi."]],
+"g":["Dorio puro","εζού es el egó de los griegos antiguos, y ένι, su eimí. En griego se pregunta con un punto y coma: Π̔ουρ έσι; es «¿cómo estás?». El signo ̔ encima de π̔ pide un soplo de aire detrás de la p.",[0,1]]},
+
+{"n":"Preguntas",
+"w":[
+["τσι","tsi","qué","ts · i","","tsi"],
+["ποίε","poíe","quién","p i · e","","píe"],
+["κια","kia","dónde/adónde","ky · a","","kya"],
+["πότε","póte","cuándo","p o t e","","póte"],
+["γιατσί","giatsí","porque/por qué","y · a ts · i","","yatsí"],
+["πόσε","póse","cuánto","p o s e","","póse"]],
+"f":[
+["έν̇ι","éṅi","está/es","e n i","","éni"],
+["παππού","pappoú","abuelo","p a p · u ·","","papú"],
+["τσ̑αι","ćai","y/también","ch · e ·","","che"],
+["πότερ","póter","cuándo (ante vocal)/cuándo","p o t e r","","póter"]],
+"p":[
+["Τσι έν̇ι, παππού;","Tsi éṅi, pappoú?","¿Qué es, abuelo?",[],"tsi éni, papú?"],
+["Παππού, κια έσι;","Pappoú, kia ési?","Abuelo, ¿dónde estás?",[],"papú, kya ési?"],
+["Τσ̑αι πότερ έν̇ι;","Ćai póter éṅi?","¿Y cuándo es?",[],"che póter éni?"]],
+"g":["La erre de los espartanos","πότε se vuelve πότερ delante de vocal. Esa r es una s antigua: los espartanos ya decían r donde los demás griegos decían s al final. ένι es «estoy», y έν̇ι, con un puntito, «está»: el punto dice que la n no se ablanda en ñ.",[0,1,2]]},
+
+{"n":"La familia",
+"w":[
+["μάτη","máti","madre","m a t i","Con α.","máti"],
+["αφέγκη","aféngi","padre","a f e ng · i","Con ο.","aféngui"],
+["υζέ","yzé","hijo","i z e","Con ο.","izé"],
+["σάτη","sáti","hija/chica","s a t i","Con α.","sáti"],
+["αϊθή","aithí","hermano","a i th i","Con ο.","aithí"],
+["αϊθά","aithá","hermana","a i th a","Con α.","aithá"]],
+"f":[
+["α","a","la","a","","a"],
+["το","to","el/lo","t o","","to"],
+["καμπζί","kambzí","niño","k a mb · z i","","kambzí"],
+["άσσα","ássa","cambiando (una mujer)/cambiando","a s · a","","ása"],
+["έχου","échou","teniendo","e j u ·","","éju"],
+["έκι","éki","estaba/era/había","e k i","","éki"],
+["νία","ñía","una","ñ i a","","ñía"]],
+"p":[
+["Α μάτη έν̇ι άσσα το καμπζί.","A máti éṅi ássa to kambzí.","La madre está cambiando al niño.",[],"a máti éni ása to kambzí."],
+["Έχου έκι νία αϊθά.","Échou éki ñía aithá.","Tenía una hermana.",[],"éju éki ñía aithá."]],
+"g":["Estoy viendo, estaba teniendo","No se dice «veo», sino «estoy viendo», y «tenía» es έχου έκι, «teniendo estaba». Ninguna otra variedad del griego lo hace. La forma cambia si habla un hombre o una mujer: él dice έχου, y ella, έχα.",[0,1]]},
+
+{"n":"Más familia",
+"w":[
+["μαμού","mamoú","abuela","m a m u ·","Con α.","mamú"],
+["τσία","tsía","tía","ts · i a","Con α.","tsía"],
+["γουναίκα","gounaíka","mujer","g u · n e · k a","Con α.","gunéka"],
+["άντρωπο","ándropo","persona","a nd · r o p o","Con ο.","ándropo"],
+["γέρου","gérou","viejo (anciano)/anciano","y e r u ·","Con ο.","yéru"],
+["θιλενάδα","thilenáda","amiga","th i l e n a d a","Con α.","thilenáda"]],
+"f":[
+["τα","ta","la (a quien)/la/los","t a","","ta"],
+["θυνικ̔ούμενε","thyñikʰoúmene","recordando","th i ñ i kʰ u · m e n e","","thiñikʰúmene"],
+["ενάτ̔ε","enátʰe","pasó/ocurrió","e n a tʰ e","","enátʰe"],
+["μιχαλιά","michaliá","Mijaliá","m i j a ll · a","","mijallá"]],
+"p":[
+["Γέρου ένι.","Gérou éñi.","Soy viejo.",[],"yéru éñi."],
+["Ένι θυνικ̔ούμενε τα τσία Μιχαλιά.","Éñi thyñikʰoúmene ta tsía Michaliá.","Me estoy acordando de la tía Mijaliá.",[],"éñi thiñikʰúmene ta tsía mijallá."],
+["Τσ̑αι τσι ενάτ̔ε, θιλενάδα;","Ćai tsi enátʰe, thilenáda?","¿Y qué pasó, amiga?",[],"che tsi enátʰe, thilenáda?"]],
+"g":["Mujeres de Esparta","En Esparta las chicas corrían, luchaban y lanzaban el disco como los chicos, y podían ser dueñas de tierras. Licurgo, el legislador, quería madres fuertes para hijos fuertes. En el resto de Grecia escandalizaba.",[0,1,2]]},
+
+{"n":"La casa",
+"w":[
+["τσ̑έα","ćéa","casa","ch · e a","Con α.","chéa"],
+["πόρε","póre","puerta","p o r e","Con ο.","póre"],
+["παναθούρι","panathoúri","ventana","p a n a th u · r i","Con το.","panathúri"],
+["γειτονία","geitoñía","barrio","y i · t o ñ i a","Con α.","yitoñía"],
+["τσ̑οίτα","ćoíta","cama","ch · i · t a","Con α.","chíta"],
+["καλιούτσ̌ι","kalioútši","cabaña","k a ll · u · tsh · i","Con το.","kallútshi"]],
+"f":[
+["ντι","di","tu/te","d⁠ · i","","di"],
+["κλείε","kleíe","cierra","k ll i · e","","kllíe"],
+["τον","ton","el (a quien)/el/la","t o n","","ton"]],
+"p":[
+["Κια έν̇ι α τσ̑έα ντι;","Kia éṅi a ćéa di?","¿Dónde está tu casa?",[],"kya éni a chéa di?"],
+["Κλείε τον πόρε.","Kleíe ton póre.","Cierra la puerta.",[],"kllíe ton póre."]],
+"g":["Casas sin adornos","Una ley de Licurgo mandaba hacer los techos solo con hacha y las puertas solo con sierra, para que nadie presumiera. Las de Leonidio, siglos después, son otra cosa: casas-torre blancas de comerciantes ricos.",[0,1]]},
+
+{"n":"El pan",
+"w":[
+["άντε","ánde","pan","a nd · e","Con ο.","ánde"],
+["κρίε","kríe","carne","k r i e","Con το.","kríe"],
+["ψάζ̌ι","psáži","pescado","ps a zh i","Con το.","psázhi"],
+["άρτουμα","ártouma","queso","a r t u · m a","Con το.","ártuma"],
+["άι","ái","aceite","a i","Con το.","ái"],
+["σ̌ομό","šomó","comida","sh o m o","Con το.","shomó"]],
+"f":[
+["ν̂'","ñ'","lo (ante vocal)/lo","ñ","","ñ'"],
+["εφαήτσ̑ερε","efaíćere","comiste","e f a i ch · e r e","","efaíchere"],
+["όλε","óle","todo","o l e","","óle"],
+["εσ̌ονίερε","ešoñíere","calentaste","e sh o ñ i e r e","","eshoñíere"]],
+"p":[
+["Ν̂' εφαήτσ̑ερε όλε τον άντε;","Ñ' efaíćere óle ton ánde?","¿Te comiste todo el pan?",[],"ñ' efaíchere óle ton ánde?"],
+["Ν̂' εσ̌ονίερε το σ̌ομό;","Ñ' ešoñíere to šomó?","¿Calentaste la comida?",[],"ñ' eshoñíere to shomó?"]],
+"g":["El caldo negro","Los espartanos comían juntos cada noche, por obligación, y cada uno ponía cebada, vino, queso e higos. El plato famoso era un caldo negro de sangre de cerdo y vinagre. Un forastero lo probó y dijo que ya entendía por qué no les importaba morir.",[0,1]]},
+
+{"n":"La bebida",
+"w":[
+["ύο","ýo","agua","i o","Con το.","ío"],
+["γα","ga","leche","g a","Con το.","ga"],
+["κρασί","krasí","vino","k r a s i","Con το.","krasí"],
+["καφέ","kafé","café","k a f e","Con ο.","kafé"],
+["μέλι","méli","miel","m e ll i","Con το.","mélli"],
+["ποκήρι","pokíri","vaso","p o k i r i","Con το.","pokíri"]],
+"f":[
+["ενέντζε","enéndze","trajo","e n e nd · z e","","enéndze"],
+["ένα","éna","uno/un","e n a","","éna"],
+["μπρίτσ̑ι","bríći","jarrito","b · r i ch · i","","bríchi"],
+["γιομάκιου","giomákiou","lleno","y · o m a ky · u ·","","yomákyu"]],
+"p":[
+["Ενέντζε νάμου ένα μπρίτσ̑ι γιομάκιου γα.","Enéndze námou éna bríći giomákiou ga.","Nos trajo un jarrito lleno de leche.",[],"enéndze námu éna bríchi yomákyu ga."]],
+"g":["Un agua muy antigua","Los griegos de hoy llaman al agua neró. Los tsakonios la llaman ύο, el hýdor antiguo, el de «hidráulico» y «deshidratado». También guardan άντε, «pan», de ártos, cuando los demás dicen psomí.",[0]]},
+
+{"n":"Del dos al siete",
+"w":[
+["δύου","dýou","dos","d i u ·","","díu"],
+["τσ̌ία","tšía","tres","tsh · i a","","tshía"],
+["τέσσερα","téssera","cuatro","t e s · e r a","","tésera"],
+["πέντε","pénde","cinco","p e nd · e","","pénde"],
+["έξε","éxe","seis","e ks e","","ékse"],
+["εφτά","eftá","siete","e f t a","","eftá"]],
+"f":[
+["εκ̔οντούτσ̑ε","ekʰondoúće","duró","e kʰ o nd · u · ch · e","","ekʰondúche"],
+["τσ̌ει","tšei","tres (con ο y α)/tres","tsh · i ·","","tshi"],
+["μήν̇οι","míṅoi","meses","m i n i ·","","míni"]],
+"p":[
+["Εκ̔οντούτσ̑ε τσ̌ει μήν̇οι.","Ekʰondoúće tšei míṅoi.","Duró tres meses.",[],"ekʰondúche tshi míni."]],
+"g":["Un tres que cambia","Se dice τσ̌ει con las palabras de ο y de α, y τσ̌ία con las de το. Había una razón para contar bien: los soldados espartanos dormían y luchaban en grupos fijos, y en la falange cada escudo tapaba la mitad del compañero de la izquierda.",[0]]},
+
+{"n":"Del ocho al cien",
+"w":[
+["οχτώ","ochtó","ocho","o j t o","","ojtó"],
+["εν̇ία","eṅía","nueve","e n i a","","enía"],
+["δέκα","déka","diez","d e k a","","déka"],
+["είκοσι","eíkosi","veinte","i · k o s i","","íkosi"],
+["τριάντα","triánda","treinta","t ry · a nd · a","","tryánda"],
+["εκατό","ekató","cien","e k a t o","","ekató"]],
+"f":[
+["χρονού","chronoú","de años","j r o n u ·","","jronú"]],
+"p":[
+["Δέκα χρονού καμπζί.","Déka chronoú kambzí.","Un niño de diez años.",[],"déka jronú kambzí."]],
+"g":["A los siete años","A los siete años, el niño espartano dejaba su casa para vivir con los de su edad: descalzo, con una sola capa y con hambre, para que aprendiera a buscarse la comida. Se llamaba agogé, y duraba hasta los veinte. En la mesa común se entraba a esa edad, si nadie votaba en contra.",[0]]},
+
+{"n":"Animales de casa",
+"w":[
+["κούε","koúe","perro","k u · e","Con ο.","kúe"],
+["κατσ̌ούα","katšoúa","gata/gato","k a tsh · u · a","Con α.","katshúa"],
+["όνε","óne","burro","o n e","Con ο.","óne"],
+["κούλικα","koúlika","vaca","k u · ll i k a","Con α.","kúllika"],
+["γίδα","gída","cabra","y i d a","Con α.","yída"],
+["κότ̔α","kótʰa","gallina","k o tʰ a","Con α.","kótʰa"]],
+"f":[
+["τσ̑υνηγούα","ćyñigoúa","cazando (una hembra)/cazando","ch · i ñ i g u · a","","chiñigúa"],
+["του","tou","a los/del","t u ·","","tu"],
+["π̔ογκιτσ̑οί","pʰongićoí","ratones","pʰ o ng · i ch · i ·","","pʰonguichí"],
+["εζάτσ̑ε","ezáće","fue (allá)/fue","e z a ch · e","","ezáche"],
+["ο","o","el (masculino)/el","o","","o"],
+["δικό","dikó","propio","d i k o","","dikó"]],
+"p":[
+["Α κατσ̌ούα έν̇ι τσ̑υνηγούα του π̔ογκιτσ̑οί.","A katšoúa éṅi ćyñigoúa tou pʰongićoí.","La gata está cazando a los ratones.",[],"a katshúa éni chiñigúa tu pʰonguichí."],
+["Εζάτσ̑ε τσ̑αι ο δικό νάμου κούε.","Ezáće ćai o dikó námou koúe.","Fue también nuestro propio perro.",[],"ezáche che o dikó námu kúe."]],
+"g":["Una v de hace tres mil años","«Cordero» es βάννε. Esa v es la digamma, una letra que el griego perdió antes de Platón y que los tsakonios siguen pronunciando en esta palabra. Los perros laconios, por cierto, eran los más buscados de Grecia para cazar.",[0,1]]},
+
+{"n":"Animales del monte",
+"w":[
+["λιούκο","lioúko","lobo","ll · u · k o","Con ο.","llúko"],
+["αλεπού","alepoú","zorro/zorra","a l e p u ·","Con α.","alepú"],
+["αγό","agó","liebre","a g o","Con ο.","agó"],
+["πουλί","poulí","pájaro","p u · ll i","Con το.","pullí"],
+["αητέ","aité","águila","a i t e","Con ο.","aité"],
+["λιοντάρι","liondári","león","ll · o nd · a r i","Con το.","llondári"]],
+"f":[
+["εσούσμαϊ","esoúsmai","nos salvamos","e s u · s m a i","","esúsmai"],
+["από","apó","de/desde","a p o","","apó"],
+["τ̔ούμα","tʰoúma","boca","tʰ u · m a","","tʰúma"],
+["λιούκου","lioúkou","lobo (de quién)/lobo","ll · u · k u ·","","llúku"]],
+"p":[
+["Εσούσμαϊ από το τ̔ούμα του λιούκου.","Esoúsmai apó to tʰoúma tou lioúkou.","Nos salvamos de la boca del lobo.",[],"esúsmai apó to tʰúma tu llúku."]],
+"g":["El zorro del niño","Cuentan que un niño espartano robó un zorro y se lo escondió bajo la capa. Lo interrogaron, y el zorro le mordía el vientre. No dijo nada, y cayó muerto antes que dejarse descubrir. Al que robaba se le castigaba solo por ser torpe.",[0]]},
+
+{"n":"El cuerpo",
+"w":[
+["τσουφά","tsoufá","cabeza","ts · u · f a","Con α.","tsufá"],
+["εψιλέ","epsilé","ojo","e ps i l e","Con ο.","epsilé"],
+["αβουτάνα","avoutána","oreja","a v u · t a n a","Con α.","avutána"],
+["χέρα","chéra","mano","j e r a","Con α.","jéra"],
+["πούα","poúa","pie","p u · a","Con ο.","púa"],
+["καρδία","kardía","corazón","k a r d i a","Con α.","kardía"]],
+"f":[
+["βάλε","vále","pon","v a l e","","vále"],
+["άγιε","ágie","santo/iglesia","a y · e","","áye"],
+["γιάν̇η","giáṅi","Juan","y · a n i","","yáni"],
+["γεράνιε","geráñie","morado","y e r a ñ · e","","yeráñe"]],
+"p":[
+["Άγιε Γιάν̇η, βάλε τα χέρα ντι!","Ágie Giáṅi, vále ta chéra di!","¡San Juan, pon tu mano!",[],"áye yáni, vále ta jéra di!"],
+["Ο πούα ντι έν̇ι γεράνιε.","O poúa di éṅi geráñie.","Tu pie está morado.",[],"o púa di éni yeráñe."]],
+"g":["La melena","Los espartanos iban a la batalla con el pelo largo, y se peinaban antes. Los espías persas los vieron hacerlo en las Termópilas y no lo entendieron. Licurgo decía que la melena hace más guapos a los guapos y más terribles a los feos.",[0,1]]},
+
+{"n":"La tierra",
+"w":[
+["σ̌ίνα","šína","montaña","sh i n a","Con ο.","shína"],
+["θάσσα","thássa","mar","th a s · a","Con α.","thása"],
+["ποταμό","potamó","río","p o t a m o","Con ο.","potamó"],
+["κ̔άρα","kʰára","fuego","kʰ a r a","Con α.","kʰára"],
+["άσ̌ι","áši","estrella","a sh i","Con το.","áshi"],
+["ουρανέ","ourané","cielo","u · r a n e","Con ο.","urané"]],
+"f":[
+["ογί","ogí","aquí","o y i","","oyí"],
+["οπά","opá","allí","o p a","","opá"],
+["εκουβανίε","ekouvañíe","se puso negro","e k u · v a ñ i e","","ekuvañíe"]],
+"p":[
+["Κ̔άρα ογί, κ̔άρα οπά.","Kʰára ogí, kʰára opá.","Fuego aquí, fuego allí.",[],"kʰára oyí, kʰára opá."],
+["Εκουβανίε ο ουρανέ.","Ekouvañíe o ourané.","El cielo se puso negro.",[],"ekuvañíe o urané."]],
+"g":["Encerrados entre montañas","La lengua ha durado gracias al Parnón, la sierra de casi dos mil metros que separa estos pueblos de Esparta. Hasta mediados del siglo XX a Leonidio se llegaba sobre todo en barco. Con la carretera, la escuela y la televisión empezó a perderse.",[0,1]]},
+
+{"n":"El tiempo que hace",
+"w":[
+["ήλιε","ílie","sol","i ll · e","Con ο.","ílle"],
+["φεγγάρι","fengári","luna","f e ng · a r i","Con το.","fengári"],
+["βορία","voría","viento del norte","v o r i a","Con ο.","voría"],
+["αέρα","aéra","aire","a e r a","Con ο.","aéra"],
+["χιόνα","chióna","nieve","jy · o n a","Con α.","jyóna"],
+["τσ̑αιρέ","ćairé","tiempo","ch · e · r e","Con ο.","cheré"]],
+"f":[
+["ογρέ","ogré","húmedo","o g r e","","ogré"],
+["όα","óa","toda","o a","","óa"],
+["νιούτ̔α","ñioútʰa","noche","ñ · u · tʰ a","","ñútʰa"],
+["βρέχου","vréchou","lloviendo","v r e j u ·","","vréju"]],
+"p":[
+["Ο τσ̑αιρέ έν̇ι ογρέ.","O ćairé éṅi ogré.","El tiempo está húmedo.",[],"o cheré éni ogré."],
+["Όα νιούτ̔α έκι βρέχου.","Óa ñioútʰa éki vréchou.","Toda la noche estaba lloviendo.",[],"óa ñútʰa éki vréju."]],
+"g":["Letras que se comen","Entre vocales, la l desaparece: donde los griegos dicen óla, «todo», aquí se dice όα; de thálassa, «mar», queda θάσσα, y de gála, «leche», solo γα. Los textos del siglo X ya los escriben así.",[0,1]]},
+
+{"n":"El día",
+"w":[
+["αμέρα","améra","día (entero)/día","a m e r a","Con α.","améra"],
+["μισαμέρι","misaméri","mediodía","m i s a m e r i","Con το.","misaméri"],
+["σάμερε","sámere","hoy","s a m e r e","","sámere"],
+["επ̔έρι","epʰéri","ayer","e pʰ e r i","","epʰéri"],
+["ταχία","tachía","mañana","t a j i a","","tajía"],
+["έδαρι","édari","ahora","e d a r i","","édari"]],
+"f":[
+["ταν","tan","la (ante vocal)/la","t a n","","tan"],
+["ζβαΐχου","zvaíchou","leyendo","z v a i j u ·","","zvaíju"],
+["θα","tha","(futuro)","th a","","tha"],
+["μόλωϊ","móloi","vengan","m o l o i","","móloi"],
+["καλ̣οίρ","kaḷoír","buenos (ante vocal)/buenos","k a l i · r","","kalír"],
+["αμέρε","amére","días","a m e r e","","amére"]],
+"p":[
+["Όα ταν αμέρα έκι ζβαΐχου.","Óa tan améra éki zvaíchou.","Todo el día estaba leyendo.",[],"óa tan améra éki zvaíju."],
+["Θα μόλωϊ τσ̑αι καλ̣οίρ αμέρε.","Tha móloi ćai kaḷoír amére.","Vendrán también días buenos.",[],"tha móloi che kalír amére."]],
+"g":["La a de los dorios","«Día» es ημέρα en Atenas, y αμέρα en Esparta. Donde los atenienses decían una e larga, que hoy suena i, los dorios dejaron la a. Es la prueba de que el tsakonio no viene del griego de todos. Otra: el ático mítir, «madre», es aquí μάτη.",[0,1]]},
+
+{"n":"La semana",
+"w":[
+["δευτέρα","deftéra","lunes","d ef · t e r a","Con α.","deftéra"],
+["τσ̌ίτα","tšíta","martes","tsh · i t a","Con α.","tshíta"],
+["τίτιντα","títinda","miércoles","t i t i nd · a","Con α.","títinda"],
+["πέφτα","péfta","jueves","p e f t a","Con α.","péfta"],
+["παράστσι","parástsi","viernes","p a r a s ts · i","Con α.","parástsi"],
+["σάμπα","sámba","sábado","s a mb · a","Con το.","sámba"]],
+"f":[
+["ήγκιαϊ","íngiai","eran/estaban","i ngy · · a i","","íngyai"],
+["γενέθλια","genéthlia","cumpleaños","y e n e th ll · a","","yenéthlla"],
+["χριστού","christoú","Cristo (de quién)/Cristo","j r i s t u ·","","jristú"]],
+"p":[
+["Τα Τίτιντα ήγκιαϊ τα γενέθλια του Χριστού.","Ta Títinda íngiai ta genéthlia tou Christoú.","El miércoles era el cumpleaños de Cristo.",[],"ta títinda íngyai ta yenéthlla tu jristú."]],
+"g":["Segundo, tercero, cuarto","El lunes es «la segunda», y así hasta el jueves; el viernes es «la preparación», y el domingo, Τσ̑ουρακά, «el día del Señor». A la Virgen no la llaman Panagía, como los demás griegos, sino Δέσποινα, «la señora», igual que los laconios de antes llamaban a sus diosas.",[0]]},
+
+{"n":"El año",
+"w":[
+["εβδιμά","evdimá","semana","e v d i m a","Con α.","evdimá"],
+["μήνα","mína","mes","m i n a","Con ο.","mína"],
+["χρόνε","chróne","año","j r o n e","Con ο.","jróne"],
+["καουτσ̑αίρι","kaoućaíri","verano","k a u · ch · e · r i","Con το.","kauchéri"],
+["χειμωνικό","cheimoñikó","invierno","j i · m o ñ i k o","Con το.","jimoñikó"],
+["χινόπωρε","chinópore","otoño","j i n o p o r e","Con το.","jinópore"]],
+"f":[
+["εμπαήτσ̑ε","embaíće","salió","e mb · a i ch · e","","embaíche"],
+["εμπάτσ̑ε","embáće","entró","e mb · a ch · e","","embáche"],
+["χρονία","chroñía","año (al felicitar)/año","j r o ñ i a","","jroñía"],
+["μάζου","mázou","recoge","m a z u ·","","mázu"],
+["κάβα","káva","leña","k a v a","","káva"],
+["για","gia","para/por","y · a","","ya"]],
+"p":[
+["Εμπαήτσ̑ε το καουτσ̑αίρι, εμπάτσ̑ε το χινόπωρε.","Embaíće to kaoućaíri, embáće to chinópore.","Salió el verano, entró el otoño.",[],"embaíche to kauchéri, embáche to jinópore."],
+["Κα χρονία!","Ka chroñía!","¡Buen año!",[],"ka jroñía!"],
+["Μάζου κάβα για το χειμωνικό.","Mázou káva gia to cheimoñikó.","Recoge leña para el invierno.",[],"mázu káva ya to jimoñikó."]],
+"g":["Las berenjenas de agosto","En agosto Leonidio celebra la fiesta de su berenjena: larga, dulce, morada con rayas blancas y con denominación de origen. La hacen rellena, frita y hasta en dulce de cucharilla.",[0,1,2]]},
+
+{"n":"Cómo son las cosas",
+"w":[
+["ατσ̌έ","atšé","grande","a tsh · e","","atshé"],
+["μιτσή","mitsí","pequeño","m i ts · i","","mitsí"],
+["κακό","kakó","malo","k a k o","","kakó"],
+["παλιέ","palié","viejo","p a ll · e","","pallé"],
+["νέε","née","nuevo/joven","n e e","","née"],
+["βαριού","varioú","pesado","v a ry · u ·","","varyú"]],
+"f":[
+["έντεν̇η","éndeṅi","este","e nd · e n i","","éndeni"],
+["σάκο","sáko","saco","s a k o","","sáko"],
+["πιο","pio","más","py · o","","pyo"],
+["άλλε","álle","otro","a l · e","","ále"],
+["εκ̔αμπάκαμε","ekʰambákame","bajamos","e kʰ a mb · a k a m e","","ekʰambákame"],
+["κάτου","kátou","abajo/debajo","k a t u ·","","kátu"],
+["γιοφύρι","giofýri","puente","y · o f i r i","","yofíri"]],
+"p":[
+["Έντεν̇η ο σάκο έν̇ι πιο βαριού από τον άλλε.","Éndeṅi o sáko éṅi pio varioú apó ton álle.","Este saco es más pesado que el otro.",[],"éndeni o sáko éni pyo varyú apó ton ále."],
+["Εκ̔αμπάκαμε κάτου από το παλιέ γιοφύρι.","Ekʰambákame kátou apó to palié giofýri.","Bajamos por debajo del puente viejo.",[],"ekʰambákame kátu apó to pallé yofíri."]],
+"g":["Dinero de hierro","Licurgo quitó el oro y la plata, y puso una moneda de hierro tan pesada y de tan poco valor que hacía falta un carro para llevar diez minas. Nadie quería robarla, nadie quería cambiarla, y en Esparta dejaron de entrar lujos.",[0,1]]},
+
+{"n":"Colores y formas",
+"w":[
+["κουβάνε","kouváne","negro","k u · v a n e","","kuváne"],
+["λεκό","lekó","blanco","l e k o","","lekó"],
+["ρούσου","roúsou","rubio","r u · s u ·","","rúsu"],
+["όμορφο","ómorfo","bonito","o m o r f o","","ómorfo"],
+["αψελέ","apselé","alto","a ps e l e","","apselé"],
+["βαθιού","vathioú","profundo","v a thy · u ·","","vathyú"]],
+"f":[
+["όμορφα","ómorfa","bonito (cosas)/bonito","o m o r f a","","ómorfa"],
+["γιομάτα","giomáta","llena","y · o m a t a","","yomáta"],
+["μαντινέλα","mandinéla","costal/saco","m a nd · i n e l a","","mandinéla"],
+["αλλά","allá","pero (sino)/pero","a l · a","","alá"],
+["αφρά","afrá","ligera","a f r a","","afrá"]],
+"p":[
+["Όμορφα έκι!","Ómorfa éki!","¡Era bonito!",[],"ómorfa éki!"],
+["Γιομάτα α μαντινέλα, αλλά αφρά.","Giomáta a mandinéla, allá afrá.","El costal, lleno, pero ligero.",[],"yomáta a mandinéla, alá afrá."]],
+"g":["El rojo de Esparta","La capa del soldado espartano era carmesí. Según Jenofonte, lo mandó Licurgo porque era el color menos parecido al de las mujeres y el que más miedo daba en la guerra. Decían también que así no se notaba la sangre. κουβάνε, «negro», es el kyanós antiguo, el azul oscuro de «cianuro».",[0,1]]},
+
+{"n":"Ver, oír, hablar",
+"w":[
+["ορού","oroú","ver","o r u ·","","orú"],
+["νίου","ñíou","oír","ñ i u ·","","ñíu"],
+["αού","aoú","decir","a u ·","","aú"],
+["νιού","ñioú","hablar","ñ · u ·","","ñú"],
+["ποίου","poíou","hacer","p i · u ·","","píu"],
+["ξέρου","xérou","saber","ks e r u ·","","kséru"]],
+"f":[
+["μα","ma","pero","m a","","ma"],
+["όνι","óñi","no estoy/no soy","o ñ i","","óñi"],
+["νίλι","ñíli","habla","ñ i ll i","","ñílli"],
+["δυνατά","dynatá","fuerte","d i n a t a","","dinatá"],
+["να","na","que/a (con verbo)","n a","","na"]],
+"p":[
+["Μα κια έσι; Όνι ορού ντι.","Ma kia ési? Óñi oroú di.","¿Pero dónde estás? No te veo.",[],"ma kya ési? óñi orú di."],
+["Νίλι πιο δυνατά, όνι νίου ντι.","Ñíli pio dynatá, óñi ñíou di.","Habla más fuerte, no te oigo.",[],"ñílli pyo dinatá, óñi ñíu di."],
+["Τσι να ποίου;","Tsi na poíou?","¿Qué voy a hacer?",[],"tsi na píu?"]],
+"g":["Lacónico","Hablar poco se llama ser «lacónico» por ellos. Filipo de Macedonia los amenazó: «Si entro en Laconia, os echaré a todos». Le contestaron con una palabra: «Si». El no va pegado al verbo: ένι es «estoy», y όνι, «no estoy».",[0,1,2]]},
+
+{"n":"Querer, ir, comer",
+"w":[
+["θέου","théou","querer","th e u ·","","théu"],
+["έγγου","éngou","ir","e ng · u ·","","éngu"],
+["τσ̌ού","tšoú","comer","tsh · u ·","","tshú"],
+["κίνου","kínou","beber","k i n u ·","","kínu"],
+["τσ̌άχου","tšáchou","correr","tsh · a j u ·","","tsháju"],
+["κιούφου","kioúfou","dormir","ky · u · f u ·","","kyúfu"]],
+"f":[
+["άλε","ále","di","a l e","","ále"],
+["μι","mi","me/mi","m i","","mi"],
+["ό,τσι","ó,tsi","lo que","o ts · i","","ó,tsi"],
+["χώρα","chóra","ciudad","j o r a","","jóra"],
+["έτ̔ε","étʰe","estáis/sois","e tʰ e","","étʰe"],
+["έγγουντε","éngounde","yendo (varios)/yendo","e ng · u · nd · e","","éngunde"]],
+"p":[
+["Άλε μι ό,τσι έσι θέου.","Ále mi ó,tsi ési théou.","Dime lo que quieras.",[],"ále mi ó,tsi ési théu."],
+["Ένι έγγου τα χώρα.","Éñi éngou ta chóra.","Voy a la ciudad.",[],"éñi éngu ta jóra."],
+["Εμού κια έτ̔ε έγγουντε;","Emoú kia étʰe éngounde?","¿Adónde vais vosotros?",[],"emú kya étʰe éngunde?"]],
+"g":["Verbos sin yo","El verbo de las tarjetas es en realidad «viendo», «yendo», dicho por un hombre. Una mujer dice ένι θέα, «quiero», y no ένι θέου. Con varios se añade -ντε: έμε έγγουντε, «vamos». «La ciudad», α χώρα, es siempre Leonidio, que ellos llaman Αγιελίδη.",[0,1,2]]},
+
+{"n":"La lengua",
+"w":[
+["γρούσσα","groússa","lengua","g r u · s · a","Con α.","grúsa"],
+["σκολείε","skoleíe","escuela","s k o ll i · e","Con το.","skollíe"],
+["δάσκαλε","dáskale","maestro","d a s k a l e","Con ο.","dáskale"],
+["χαρκία","charkía","libros","j a r k i a","Con τα.","jarkía"],
+["παρανύθι","parañýthi","cuento","p a r a ñ i th i","Con το.","parañíthi"],
+["λέξη","léxi","palabra","l e ks i","Con α.","léksi"]],
+"f":[
+["νάμ'","nám'","nos (ante vocal)/nos","n a m","","nám'"],
+["επέτσ̑ε","epéće","dijo","e p e ch · e","","epéche"],
+["μαθαίνετε","mathaínete","aprended","m a th e · n e t e","","mathénete"],
+["γιορτά","giortá","fiesta","y · o r t a","","yortá"]],
+"p":[
+["Ο δάσκαλε νάμ' επέτσ̑ε ένα παρανύθι.","O dáskale nám' epéće éna parañýthi.","El maestro nos contó un cuento.",[],"o dáskale nám' epéche éna parañíthi."],
+["Μαθαίνετε τα γρούσσα νάμου!","Mathaínete ta groússa námou!","¡Aprended nuestra lengua!",[],"mathénete ta grúsa námu!"],
+["Έν̇ι α γιορτά τα γρούσσα νάμου.","Éṅi a giortá ta groússa námou.","Es la fiesta de nuestra lengua.",[],"éni a yortá ta grúsa námu."]],
+"g":["Un cartel en la entrada","A la entrada de Leonidio hay un cartel en dos lenguas: «Nuestra lengua es el tsakonio. Preguntad y os lo dirán». No tiene ningún reconocimiento oficial. La hablan bien entre unos cientos y unos dos mil, casi todos mayores, y la Unesco la da por la más grave de sus categorías.",[0,1,2]]},
+
+{"n":"Los pueblos",
+"w":[
+["τόπο","tópo","lugar","t o p o","Con ο.","tópo"],
+["πορία","poría","camino","p o r i a","Con α.","poría"],
+["πλατεία","plateía","plaza","p l a t i · a","Con α.","platía"],
+["χωριουδάτσ̑ι","chorioudáći","aldea","j o ry · u · d a ch · i","Con το.","joryudáchi"],
+["βρύση","vrýsi","fuente","v r i s i","Con α.","vrísi"],
+["κόσμο","kósmo","mundo/gente","k o s m o","Con ο.","kósmo"]],
+"f":[
+["ζάμε","záme","vayamos","z a m e","","záme"],
+["άγουστε","ágouste","agosto","a g u · s t e","","águste"],
+["μέανε","méane","Mélana","m e a n e","","méane"]],
+"p":[
+["Τσ̑αι κια θα ζάμε;","Ćai kia tha záme?","¿Y adónde iremos?",[],"che kya tha záme?"],
+["Τον Άγουστε θα ζάμε το Μέανε.","Ton Ágouste tha záme to Méane.","En agosto iremos a Mélana.",[],"ton águste tha záme to méane."]],
+"g":["El pueblo quemado","La capital de Tsakonia era Prastós, con su propio obispo. En julio de 1826, durante la guerra de independencia, Ibrahim Pachá la quemó entera. Los que escaparon bajaron a Leonidio y a Tyros, junto al mar. Hoy viven allí unas pocas familias.",[0,1]]},
+
+{"n":"El campo",
+"w":[
+["χούρα","choúra","campo","j u · r a","Con α.","júra"],
+["ελ̣ία","eḷía","olivo/aceituna","e l i a","Con α.","elía"],
+["άμπελε","ámbele","viña","a mb · e l e","Con α.","ámbele"],
+["κρίσα","krísa","cebada","k r i s a","Con τα.","krísa"],
+["προύατα","proúata","ovejas","p r u · a t a","Con τα.","prúata"],
+["δουλ̣εία","douḷeía","trabajo","d u · l i · a","Con α.","dulía"]],
+"f":[
+["σ'","s'","los (ante vocal)/en","s","","s'"],
+["σερίτσουμε","serítsoume","seguemos","s e r i ts · u · m e","","serítsume"],
+["εμαζούκαϊ","emazoúkai","recogieron","e m a z u · k a i","","emazúkai"],
+["τουρ","tour","los/las (a quien)","t u · r","","tur"],
+["ελ̣ίε","eḷíe","aceitunas","e l i e","","elíe"]],
+"p":[
+["Σάμερε θα σερίτσουμε τα κρίσα.","Sámere tha serítsoume ta krísa.","Hoy segaremos la cebada.",[],"sámere tha serítsume ta krísa."],
+["Σ' εμαζούκαϊ τουρ ελ̣ίε.","S' emazoúkai tour eḷíe.","Recogieron las aceitunas.",[],"s' emazúkai tur elíe."]],
+"g":["Los que no eran nadie","Los espartanos no trabajaban la tierra: la trabajaban los hilotas, griegos sometidos que eran muchos más que ellos. Cada año Esparta les declaraba la guerra, y así matar a uno no era delito. De aquel miedo a una rebelión venía casi todo lo demás.",[0,1]]},
+
+{"n":"La fruta",
+"w":[
+["μάλ̣ι","máḷi","manzana","m a l i","Con το.","máli"],
+["σούκο","soúko","higo","s u · k o","Con το.","súko"],
+["βότσ̌ου","vótšou","racimos/uvas","v o tsh · u ·","Con οι.","vótshu"],
+["κάζ̌υ","kážy","nuez","k a zh i","Con το.","kázhi"],
+["γάστενε","gástene","castaña","g a s t e n e","Con το.","gástene"],
+["ροΐδι","roídi","granada","r o i d i","Con το.","roídi"]],
+"f":[
+["άλ̣οι","áḷoi","unos/otros","a l i ·","","áli"],
+["είνι","eíñi","son/están","i · ñ i","","íñi"],
+["έχουντε","échounde","teniendo (varios)/teniendo","e j u · nd · e","","éjunde"],
+["πουράδια","pourádia","pepitas","p u · r a dy · a","","purádya"],
+["ούνι","oúñi","no son/no están","u · ñ i","","úñi"]],
+"p":[
+["Άλ̣οι βότσ̌ου είνι έχουντε πουράδια, τσ̑αι άλ̣οι ούνι έχουντε.","Áḷoi vótšou eíñi échounde pourádia, ćai áḷoi oúñi échounde.","Unas uvas tienen pepitas, y otras no tienen.",[],"áli vótshu íñi éjunde purádya, che áli úñi éjunde."]],
+"g":["Las castañas de Kastánitsa","Dicen que Kastánitsa es el pueblo más antiguo de Tsakonia. Se llama así por sus castañares, y cada octubre celebra la fiesta de la castaña. Allí se hablaba el tsakonio del norte, que conservaba la l entre vocales, y que se ha perdido casi del todo.",[0]]},
+
+{"n":"Lo que se siente",
+"w":[
+["χαρά","chará","alegría","j a r a","Con α.","jará"],
+["φόβο","fóvo","miedo","f o v o","Con ο.","fóvo"],
+["ύπρε","ýpre","sueño","i p r e","Con ο.","ípre"],
+["κείνα","keína","hambre","k i · n a","Con α.","kína"],
+["υγεία","ygeía","salud","i y i · a","Con α.","iyía"],
+["ψούχα","psoúcha","alma","ps u · j a","Con α.","psúja"]],
+"f":[
+["βούντα","voúnda","llorando (un niño)/llorando","v u · nd · a","","vúnda"],
+["κεινούντα","keinoúnda","teniendo hambre","k i · n u · nd · a","","kinúnda"],
+["μ'","m'","me (ante vocal)/con","m","","m'"],
+["λείπου","leípou","faltando","ll i · p u ·","","llípu"]],
+"p":[
+["Το καμπζί έν̇ι βούντα γιατσί έν̇ι κεινούντα.","To kambzí éṅi voúnda giatsí éṅi keinoúnda.","El niño llora porque tiene hambre.",[],"to kambzí éni vúnda yatsí éni kinúnda."],
+["Μ' έκι λείπου ο ύπρε.","M' éki leípou o ýpre.","Me faltaba el sueño.",[],"m' éki llípu o ípre."]],
+"g":["Un templo para el Miedo","Los espartanos tenían un santuario dedicado a Fobos, el Miedo, pegado al edificio de sus gobernantes, y otros al Sueño y a la Muerte. No para ahuyentarlos: creían que un país se sostiene gracias al miedo. ύπρε es el hýpnos de «hipnosis».",[0,1]]},
+
+{"n":"El amor y la boda",
+"w":[
+["αγάκη","agáki","amor","a g a k i","Con α.","agáki"],
+["νύιθη","ñýithi","novia","ñ i i th i","Con α.","ñíithi"],
+["γαμπρέ","gambré","novio","g a mb · r e","Con ο.","gambré"],
+["γάμο","gámo","boda","g a m o","Con ο.","gámo"],
+["θίλημα","thílima","beso","th i ll i m a","Con το.","thíllima"],
+["ευτσ̑ή","efćí","bendición","ef · ch · i","Con α.","efchí"]],
+"f":[
+["κικρέ","kikré","amargo","k i k r e","","kikré"],
+["περικαλετά","perikaletá","rogadas","p e r i k a l e t a","","perikaletá"],
+["μάγουα","mágoua","mejillas","m a g u · a","","mágua"],
+["έχε","éche","ten","e j e","","éje"]],
+"p":[
+["Περικαλετά μάγουα, κικρέ θίλημα.","Perikaletá mágoua, kikré thílima.","Mejillas rogadas, beso amargo.",[],"perikaletá mágua, kikré thíllima."],
+["Έχε ταν ευτσ̑ή μι.","Éche tan efćí mi.","Ten mi bendición.",[],"éje tan efchí mi."]],
+"g":["Robar a la novia","En Esparta el novio raptaba a la novia, de mentira. A ella le cortaban el pelo y la vestían de hombre, y él la visitaba a escondidas, de noche. Podían pasar años y tener hijos sin haberse visto a la luz del día. La primera frase viene a decir que lo que hay que suplicar no sabe bien.",[0,1]]},
+
+{"n":"La fiesta",
+"w":[
+["λουκούμι","loukoúmi","delicia turca","l u · k u · m i","Con το.","lukúmi"],
+["πανηγύρι","pañigýri","romería","p a ñ i y i r i","Con το.","pañiyíri"],
+["τραγούιδα","tragoúida","canciones","t r a g u · i d a","Con τα.","tragúida"],
+["βιολία","violía","violines","vy · o ll i a","Con τα.","vyollía"],
+["αμπάδα","ambáda","cirio","a mb · a d a","Con α.","ambáda"],
+["σταυρέ","stavré","cruz","s t av · r e","Con ο.","stavré"]],
+"f":[
+["πράματι","prámati","de verdad","p r a m a t i","","prámati"],
+["ωραία","oraía","preciosa","o r e · a","","oréa"],
+["άβα","áva","otra","a v a","","áva"],
+["έμε","éme","estamos/somos","e m e","","éme"],
+["ατσ̌ά","atšá","grande (con α)/grande","a tsh · a","","atshá"]],
+"p":[
+["Έν̇ι πράματι ωραία γιορτά.","Éṅi prámati oraía giortá.","Es de verdad una fiesta preciosa.",[],"éni prámati oréa yortá."],
+["Ταν άβα εβδιμά έμε έχουντε ατσ̌ά εβδιμά.","Tan áva evdimá éme échounde atšá evdimá.","La otra semana tenemos la Semana Grande.",[],"tan áva evdimá éme éjunde atshá evdimá."]],
+"g":["Globos de fuego","La noche de Pascua, cuando el cura canta que Cristo ha resucitado, cada parroquia de Leonidio suelta cientos de globos de papel con una llama dentro. Los hacen los vecinos durante semanas. Dicen que la costumbre la trajeron marineros que la vieron en Asia.",[0,1]]},
+
+{"n":"Ya ha pasado",
+"w":[
+["εζάκα","ezáka","fui","e z a k a","","ezáka"],
+["οράκα","oráka","vi","o r a k a","","oráka"],
+["επέκα","epéka","dije","e p e k a","","epéka"],
+["εμποίκα","emboíka","hice","e mb · i · k a","","embíka"],
+["ενέγκα","enénga","traje","e n e ng · a","","enénga"],
+["εφαήκα","efaíka","comí","e f a i k a","","efaíka"]],
+"f":[
+["οράτσ̑ερε","oráćere","viste","o r a ch · e r e","","oráchere"],
+["τ̔α","tʰa","a la/en los","tʰ a","","tʰa"],
+["εδούτσ̑ε","edoúće","dio","e d u · ch · e","","edúche"],
+["καούιδα","kaoúida","golosinas","k a u · i d a","","kaúida"],
+["έκεινι","ékeiñi","eso/aquello","e k i · ñ i","","ékiñi"],
+["π̔'","pʰ'","que (ante vocal)/que","pʰ","","pʰ'"]],
+"p":[
+["Τσι οράτσ̑ερε;","Tsi oráćere?","¿Qué viste?",[],"tsi oráchere?"],
+["Εζάκα τ̔α τσία μι τσ̑αι μ' εδούτσ̑ε καούιδα.","Ezáka tʰa tsía mi ćai m' edoúće kaoúida.","Fui a la casa de mi tía y me dio golosinas.",[],"ezáka tʰa tsía mi che m' edúche kaúida."],
+["Τσ̑αι ενάτ̔ε έκεινι π̔' ενάτ̔ε.","Ćai enátʰe ékeiñi pʰ' enátʰe.","Y pasó lo que pasó.",[],"che enátʰe ékiñi pʰ' enátʰe."]],
+"g":["Una sola palabra","El pasado sí se dice con una palabra: οράκα, «vi»; οράτσ̑ερε, «viste»; οράτσ̑ε, «vio». La κ viene del antiguo perfecto, el de héurika, «lo he encontrado», el grito de Arquímedes, que en su Siracusa también hablaba dorio.",[0,1,2]]},
+
+{"n":"Haz esto",
+"w":[
+["έα","éa","ven","e a","","éa"],
+["έτζε","édze","ve (vete)/ve","e dz · e","","édze"],
+["κάτσα","kátsa","siéntate","k a ts · a","","kátsa"],
+["όρα","óra","mira","o r a","","óra"],
+["άφε","áfe","deja","a f e","","áfe"],
+["έτ̔α","étʰa","levántate","e tʰ a","","étʰa"]],
+"f":[
+["βρε","vre","eh/hombre","v r e","","vre"],
+["παράπονα","parápona","quejas","p a r a p o n a","","parápona"],
+["ποίερ","poíer","quién (ante vocal)/quién","p i · e r","","píer"]],
+"p":[
+["Έα, βρε παππού, άφε τα παράπονα!","Éa, vre pappoú, áfe ta parápona!","¡Ven, hombre, abuelo, deja las quejas!",[],"éa, vre papú, áfe ta parápona!"],
+["Έτ̔α, σάτη μι, τσ̑αι όρα ποίερ έν̇ι.","Étʰa, sáti mi, ćai óra poíer éṅi.","Levántate, hija mía, y mira quién es.",[],"étʰa, sáti mi, che óra píer éni."]],
+"g":["De mano en mano","El baile de la tierra es el Tsakónikos. Todos van en fila, muy juntos y cogidos del brazo, y el que guía enrosca y desenrosca la fila como una serpiente. Unos dicen que imita el laberinto del que salió Teseo, y otros, a la Pitón que mató Apolo.",[0,1]]},
+
+{"n":"Nada, nunca, así",
+"w":[
+["τσίπτα","tsípta","nada","ts · i p t a","","tsípta"],
+["ποτέ","poté","nunca","p o t e","","poté"],
+["πάλι","páli","otra vez","p a ll i","","pálli"],
+["ακόνη","akóñi","todavía","a k o ñ i","","akóñi"],
+["έτρου","étrou","así","e t r u ·","","étru"],
+["πρεσσιού","pressioú","mucho","p r e s · i u ·","","presiú"]],
+"f":[
+["αλ̣ήου","aḷíou","diga/decir","a l i u ·","","alíu"],
+["καταβαίνου","katavaínou","entendiendo","k a t a v e · n u ·","","katavénu"],
+["ακιστάτ̔ερε","akistátʰere","te cansaste","a k i s t a tʰ e r e","","akistátʰere"],
+["όποιερ","ópoier","el que","o p i · e r","","ópier"],
+["ό","ó","no","o","","ó"],
+["σούνου","soúnou","llegando","s u · n u ·","","súnu"]],
+"p":[
+["Τσι να αλ̣ήου; Όνι καταβαίνου τσίπτα.","Tsi na aḷíou? Óñi katavaínou tsípta.","¿Qué voy a decir? No entiendo nada.",[],"tsi na alíu? óñi katavénu tsípta."],
+["Ακιστάτ̔ερε πρεσσιού.","Akistátʰere pressioú.","Te cansaste mucho.",[],"akistátʰere presiú."],
+["Όποιερ έν̇ι τσ̌άχου, ό σούνου ποτέ.","Ópoier éṅi tšáchou, ó soúnou poté.","El que corre no llega nunca.",[],"ópier éni tsháju, ó súnu poté."]],
+"g":["Correr no es de espartanos","En la falange nadie corría. Avanzaban despacio, al paso que marcaban las flautas, para no romper la fila, y cuando el enemigo huía no lo perseguían mucho. Perder el escudo al huir era lo peor: las madres pedían a los hijos que volvieran «con él o sobre él».",[0,1,2]]},
+
+{"n":"Verdad y mentira",
+"w":[
+["αλήιθα","alíitha","verdad","a ll i i th a","Con α.","allíitha"],
+["ψευκία","psefkía","mentira","ps ef · k i a","Con α.","psefkía"],
+["όνειρε","óñeire","sueño (soñado)/sueño","o ñ i · r e","Con το.","óñire"],
+["όνουμα","ónouma","nombre","o n u · m a","Con το.","ónuma"],
+["κάτσι","kátsi","algo","k a ts · i","","kátsi"],
+["νόημα","nóima","sentido","n o i m a","Con το.","nóima"]],
+"f":[
+["ρωτήου","rotíou","pregunte","r o t i u ·","","rotíu"],
+["ιίδε","iíde","mismo","i i d e","","iíde"],
+["άλλιου","álliou","otro (con το)/otro","a ly · · u ·","","ályu"],
+["με","me","con","m e","","me"]],
+"p":[
+["Να ντι ρωτήου κάτσι;","Na di rotíou kátsi?","¿Te pregunto algo?",[],"na di rotíu kátsi?"],
+["Τσι ούρα έν̇ι;","Tsi oúra éṅi?","¿Qué hora es?",[],"tsi úra éni?"],
+["Έκεινι έν̇ι το ιίδε με το άλλιου.","Ékeiñi éṅi to iíde me to álliou.","Eso es lo mismo que lo otro.",[],"ékiñi éni to iíde me to ályu."]],
+"g":["Quién les puso el nombre","Nadie sabe de dónde sale «tsakonio». Muchos creen que de éxo Lákones, «laconios de fuera», los que quedaron lejos de Esparta. El nombre aparece ya en el siglo X. En Bizancio había una tropa de tsakonios, famosos como guardianes de castillos.",[0,1,2]]},
+
+{"n":"Comprar y vender",
+"w":[
+["άτσι","átsi","sal","a ts · i","Con το.","átsi"],
+["έμπορα","émbora","comerciante","e mb · o r a","Con ο.","émbora"],
+["πράματα","prámata","cosas","p r a m a t a","Con τα.","prámata"],
+["παράδε","paráde","dinero","p a r a d e","Con οι.","paráde"],
+["μαγαζί","magazí","tienda","m a g a z i","Con το.","magazí"],
+["κόπο","kópo","esfuerzo","k o p o","Con ο.","kópo"]],
+"f":[
+["σε","se","en/a","s e","","se"],
+["νια","ñia","una (corto)/una","ñ · a","","ña"],
+["αγοράσει","agorásei","compre","a g o r a s i ·","","agorási"],
+["μπάνου","bánou","sacando","b · a n u ·","","bánu"],
+["πρεσσοί","pressoí","muchos","p r e s · i ·","","presí"]],
+"p":[
+["Ένα έμπορα εζάτσ̑ε σε νια άβα χώρα να αγοράσει άτσι.","Éna émbora ezáće se ñia áva chóra na agorásei átsi.","Un comerciante fue a otra ciudad a comprar sal.",[],"éna émbora ezáche se ña áva jóra na agorási átsi."],
+["Ένι μπάνου πρεσσοί παράδε.","Éñi bánou pressoí paráde.","Gano mucho dinero.",[],"éñi bánu presí paráde."],
+["Μάζου τα πράματα ντι.","Mázou ta prámata di.","Recoge tus cosas.",[],"mázu ta prámata di."]],
+"g":["Tapices de Leonidio","Los tsakonios fueron comerciantes en Constantinopla, en Odesa y en Esmirna. De allí, dicen, trajeron las mujeres sus telares: los tapices tsakonios se tejen con un nudo propio, y llevan pájaros, árboles y ánforas.",[0,1,2]]},
+
+{"n":"El mar",
+"w":[
+["καΐτσ̑ι","kaíći","barca","k a i ch · i","Con το.","kaíchi"],
+["παπόρι","papóri","barco","p a p o r i","Con το.","papóri"],
+["ψαρά","psará","pescador","ps a r a","Con ο.","psará"],
+["ναυκιτσ̑οί","nafkićoí","marineros","n af · k i ch · i ·","Con οι.","nafkichí"],
+["κόρφο","kórfo","bahía","k o r f o","Con ο.","kórfo"],
+["βραχάτζα","vrachádza","rocas","v r a j a dz · a","Con τα.","vrajádza"]],
+"f":[
+["όσοι","ósoi","los que","o s i ·","","ósi"],
+["κοντά","kondá","cerca","k o nd · a","","kondá"],
+["ψαράδε","psaráde","pescadores","ps a r a d e","","psaráde"],
+["οι","oi","los (sujeto)/los","i ·","","i"],
+["νυχτικά","ñychtiká","camisones","ñ i j t i k a","","ñijtiká"],
+["σου","sou","sus","s u ·","","su"]],
+"p":[
+["Όσοι είνι κοντά τα θάσσα είνι ψαράδε.","Ósoi eíñi kondá ta thássa eíñi psaráde.","Los que están cerca del mar son pescadores.",[],"ósi íñi kondá ta thása íñi psaráde."],
+["Πρεσσοί είνι ναυκιτσ̑οί.","Pressoí eíñi nafkićoí.","Muchos son marineros.",[],"presí íñi nafkichí."],
+["Οι δύου ναυκιτσ̑οί ήγκιαϊ με τα νυχτικά σου.","Oi dýou nafkićoí íngiai me ta ñychtiká sou.","Los dos marineros estaban con sus camisones.",[],"i díu nafkichí íngyai me ta ñijtiká su."]],
+"g":["Tsakonia de ultramar","Hubo tsakonios en dos pueblos del mar de Mármara, Vátika y Javutsí. En los años veinte, con el intercambio de poblaciones entre Grecia y Turquía, los llevaron al norte de Grecia. Su manera de hablar, la más antigua de todas en la gramática, se apagó hacia 1970.",[0,1,2]]},
+
+{"n":"Las leyes",
+"w":[
+["σπαρτιάτα","spartiáta","espartano","s p a r ty · a t a","Con ο.","spartyáta"],
+["βασιλ̣ία","vasiḷía","rey","v a s i l i a","Con ο.","vasilía"],
+["πόλεμο","pólemo","guerra","p o l e m o","Con ο.","pólemo"],
+["νόμο","nómo","ley","n o m o","Con ο.","nómo"],
+["διαταγή","diatagí","orden","dy · a t a y i","Con α.","dyatayí"],
+["πολικισμό","polikismó","cultura","p o ll i k i s m o","Con ο.","pollikismó"]],
+"f":[
+["φκιάνου","fkiánou","fabricando","f ky · a n u ·","","fkyánu"],
+["σκληροί","skliroí","duros","s k ll i r i ·","","skllirí"],
+["νόμοι","nómoi","leyes","n o m i ·","","nómi"],
+["τσ'","ts'","qué (ante vocal)/qué","ts ·","","ts'"],
+["αούα","aoúa","diciendo (una mujer)/diciendo","a u · a","","aúa"]],
+"p":[
+["Έκι φκιάνου σκληροί νόμοι.","Éki fkiánou skliroí nómoi.","Hacía leyes duras.",[],"éki fkyánu skllirí nómi."],
+["Τσ' έκι αούα α διαταγή του βασιλ̣ία;","Ts' éki aoúa a diatagí tou vasiḷía?","¿Qué decía la orden del rey?",[],"ts' éki aúa a dyatayí tu vasilía?"]],
+"g":["El juramento de Licurgo","Licurgo prohibió escribir sus leyes: había que saberlas. Al acabar, hizo jurar a todos que no cambiarían nada hasta que él volviera de Delfos. Preguntó al oráculo, que las dio por buenas, mandó la respuesta a Esparta y se dejó morir de hambre, para no volver nunca. Las guardaron quinientos años.",[0,1]]},
+
+{"n":"Estar malo",
+"w":[
+["χολέρα","choléra","cólera (enfermedad)","j o l e r a","Con α.","joléra"],
+["αίμα","aíma","sangre","e · m a","Con το.","éma"],
+["αρρωστσ̑ία","arrosćía","enfermedad","a r · o s ch · i a","Con α.","aroschía"],
+["γιατροί","giatroí","médicos","y · a t r i ·","Con οι.","yatrí"],
+["φωνά","foná","voz","f o n a","Con α.","foná"],
+["δάκρυ","dákry","lágrima","d a k r i","Con το.","dákri"]],
+"f":[
+["εφύντζε","efýndze","se fue","e f i nd · z e","","efíndze"],
+["βάτσ̑ε","váće","llora","v a ch · e","","váche"]],
+"p":[
+["Α χολέρα εφύντζε.","A choléra efýndze.","El cólera se fue.",[],"a joléra efíndze."],
+["Βάτσ̑ε μι, μάτη, βάτσ̑ε μι.","Váće mi, máti, váće mi.","Llórame, madre, llórame.",[],"váche mi, máti, váche mi."]],
+"g":["El coro de la madre","Las mujeres de Tsakonia, como las del vecino Mani, cantaban lamentos a sus muertos. Las de Esparta no: solo se escribía el nombre en la tumba si uno había muerto en la guerra o si una había muerto al dar a luz.",[0,1]]},
+
+{"n":"Volver",
+"w":[
+["υπομονή","ypomoñí","paciencia","i p o m o ñ i","Con α.","ipomoñí"],
+["καλύτερα","kalýtera","mejor","k a ll i t e r a","","kallítera"],
+["μαζί","mazí","juntos","m a z i","","mazí"],
+["ορθά","orthá","de pie","o r th a","","orthá"],
+["γοργό","gorgó","rápido","g o r g o","","gorgó"],
+["μονέ","moné","solo","m o n e","","moné"]],
+"f":[
+["γιουρίσερε","giourísere","vuelvas","y · u · r i s e r e","","yurísere"],
+["όρεγι","óregi","aquí mismo","o r e y i","","óreyi"],
+["απαντέχου","apandéchou","espere","a p a nd · e j u ·","","apandéju"]],
+"p":[
+["Με το καλέ να γιουρίσερε.","Me to kalé na giourísere.","Que vuelvas con bien.",[],"me to kalé na yurísere."],
+["Εζού όρεγι θα ένι τσ̑αι θα απαντέχου.","Ezoú óregi tha éñi ćai tha apandéchou.","Yo estaré aquí mismo y esperaré.",[],"ezú óreyi tha éñi che tha apandéju."]],
+"g":["Trescientos","En el 480 antes de Cristo, Leónidas defendió el paso de las Termópilas con trescientos espartanos y unos miles de aliados. Escogió solo a padres que ya tuvieran un hijo vivo, porque no contaba con que volviera ninguno. Hablaban el antepasado de esta lengua.",[0,1]]},
+
+{"n":"Una adivinanza",
+"w":[
+["καογέροι","kaogéroi","monjes","k a o y e r i ·","Con οι.","kaoyéri"],
+["πάπουμα","pápouma","manta","p a p u · m a","Con το.","pápuma"],
+["βράχο","vrácho","roca","v r a j o","Con ο.","vrájo"],
+["κόκαλε","kókale","hueso","k o k a l e","Con το.","kókale"],
+["χόντι","chóndi","hierba","j o nd · i","Con το.","jóndi"],
+["βάννε","vánne","cordero","v a n · e","Con ο.","váne"]],
+"f":[
+["χίλιοι","chílioi","mil","j i ll · i ·","","jílli"],
+["μύροι","mýroi","diez mil","m i r i ·","","míri"],
+["κιούφουντε","kioúfounde","durmiendo (varios)/durmiendo","ky · u · f u · nd · e","","kyúfunde"],
+["είν'","eín'","están (corto)/están","i · n","","ín'"]],
+"p":[
+["Χίλιοι, μύροι καογέροι, σ' ένα πάπουμα είν' κιούφουντε.","Chílioi, mýroi kaogéroi, s' éna pápouma eín' kioúfounde.","Mil, diez mil monjes duermen en una manta.",[],"jílli, míri kaoyéri, s' éna pápuma ín' kyúfunde."]],
+"g":["La solución","Es το ροΐδι, la granada: los monjes son los granos, y la manta, la cáscara. La granada era la fruta de Perséfone, la reina de los muertos, y todavía hoy se rompe una contra la puerta en Año Nuevo, para que la casa tenga tanta suerte como granos salten.",[0]]},
+
+{"n":"Nuestra lengua",
+"w":[
+["τσάκωνε","tsákone","tsakonios","ts · a k o n e","Con οι.","tsákone"],
+["τσακωνιά","tsakoñiá","Tsakonia","ts · a k o ñ · a","Con α.","tsakoñá"],
+["θίλε","thíle","amigo","th i l e","Con ο.","thíle"],
+["γράμματα","grámmata","letras","g r a m · a t a","Con τα.","grámata"],
+["χαιρεκίχου","chairekíchou","saludar","j e · r e k i j u ·","","jerekíju"],
+["ευχαριστού","efcharistoú","dar las gracias","ef · j a r i s t u ·","","efjaristú"]],
+"f":[
+["περήφαν̇οι","perífaṅoi","orgullosos","p e r i f a n i ·","","perífani"],
+["νι","ñi","la (delante de verbo)/lo/la","ñ i","","ñi"],
+["νιλ̣ήνουμε","ñiḷínoume","hablemos","ñ i l i n u · m e","","ñilínume"],
+["τάσου","tásou","dentro","t a s u ·","","tásu"]],
+"p":[
+["Να έμε περήφαν̇οι για τα γρούσσα νάμου τσ̑αι να νι νιλ̣ήνουμε.","Na éme perífaṅoi gia ta groússa námou ćai na ñi ñiḷínoume.","Que estemos orgullosos de nuestra lengua y que la hablemos.",[],"na éme perífani ya ta grúsa námu che na ñi ñilínume."]],
+"g":["Lo que queda","En 1668 el viajero turco Evliya Çelebi apuntó treinta y cinco palabras que oyó por el camino. Son las primeras que tenemos en siglos. Hoy hay gramáticas, un diccionario en tres tomos, clases por internet y hasta un traductor. Lo que falta es gente que la hable en casa.",[0]]}]}
