@@ -3,7 +3,7 @@ import {$,json,abrir,vestir} from './motor.js';
 import {creditos,aviso} from './creditos.js';
 import {T,EN,enLengua} from './lengua.js';
 import {novedades} from './novedades.js';
-import {migrar,copia,traer,usar,general,ajustar,hechas,racha} from './progreso.js';
+import {migrar,copia,traer,usar,leer,general,ajustar,hechas,racha} from './progreso.js';
 const NOMBRE='Niche Languages';
 let indice=[],todos=[],ctl; // todos: el registro entero, para el progreso; indice: los que hay en la lengua de la app
 // de entrada solo salen las lenguas vivas; el botón de la portada y el del mapa cambian a las muertas (historica). Las inventadas (inventada) van aparte, con su botón, y no salen en el mapa
@@ -58,4 +58,4 @@ $('fichero').addEventListener('change',async e=>{const f=e.target.files[0];if(!f
 $('traer').addEventListener('submit',e=>{e.preventDefault();recibe($('pegado').value)});
 function recibe(t){const l=traer(todos,t).map(I=>indice.find(x=>x.codigo===I.codigo)||I);if(l.length){$('pegado').value='';inicio()}
  $('traido').textContent=l.length?T`Hecho. ${l.map(I=>I.nombre+': '+T`${hechas(I)} de ${I.lecciones} lecciones`).join('. ')}.`:T`Eso no parece un progreso de la app. Prueba a guardarlo o copiarlo de nuevo.`}
-try{todos=await json('idiomas/indice.json');migrar(todos);indice=await enLengua(todos);addEventListener('hashchange',ruta);novedades(indice,bandera);await ruta()}catch(e){falla(e)}
+try{todos=await json('idiomas/indice.json');migrar(todos);const nadie=!Object.keys(general()).length&&!todos.some(I=>leer(I.codigo));indice=await enLengua(todos);addEventListener('hashchange',ruta);novedades(indice,bandera,nadie);await ruta()}catch(e){falla(e)}
